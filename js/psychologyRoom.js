@@ -205,6 +205,7 @@
           if (theory) renderTheoryDetail(theory);
           else renderTheoryList();
         }
+        else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
@@ -1615,6 +1616,59 @@
     });
   }
 
+  // Deduplicate exact URLs while preserving every theory-specific source annotation.
+  function researchCatalog() {
+    const grouped = new Map();
+    for (const theory of dataCache?.theories || []) {
+      for (const source of theory.reference_links || []) {
+        if (!source?.title || !source.supports || !/^https:\/\/[^\s"'<>]+$/.test(String(source.url || ""))) continue;
+        let parsed;
+        try { parsed = new URL(source.url); } catch { continue; }
+        if (parsed.protocol !== "https:" || parsed.username || parsed.password) continue;
+        if (!grouped.has(source.url)) grouped.set(source.url,{url:source.url,title:source.title,host:parsed.hostname,uses:[]});
+        grouped.get(source.url).uses.push({theoryId:theory.id,theoryTitle:theory.title,chapterId:theory.chapter_id,
+          sourceTitle:source.title,supports:source.supports});
+      }
+    }
+    return [...grouped.values()].sort((a,b)=>a.title.localeCompare(b.title,"nb"));
+  }
+  function renderResearchLibrary() {
+    setActiveSection("theories");
+    const catalog=researchCatalog();
+    const chapters=dataCache?.theoryChapters || [];
+    setContent(shell(backButton("theories")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">FORSKNINGSBIBLIOTEKET</div>
+      <h3>Fra teori til kilde</h3><p>Søk i kildene som allerede er registrert i Psykoteori. Se hva hver referanse underbygger, og hvilke teorier den er knyttet til.</p>
+      <p class="psychology-room-muted">${catalog.length} unike nettadresser · ${catalog.reduce((n,r)=>n+r.uses.length,0)} faglige kildekoblinger. Registeret inneholder blant annet forskningsartikler, bøker, arkiver og institusjonskilder. Tilgjengelighet, fagfellevurdering og fulltekst er ikke kontrollert på nytt.</p>
+      <div class="research-filters"><label>Søk i kilder<input id="research-search" type="search" placeholder="Tittel, teori eller faglig tema" autocomplete="off"></label>
+      <label>Fagkapittel<select id="research-chapter"><option value="">Alle fagkapitler</option>${chapters.map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.title)}</option>`).join("")}</select></label></div></section>
+      <p id="research-count" role="status"></p><section id="research-results" class="research-results" aria-label="Kilder"></section>
+      <button type="button" class="psychology-room-back" id="research-more">Vis flere kilder</button>`));
+    bindBack();
+    const search=document.getElementById("research-search"),chapter=document.getElementById("research-chapter");
+    const result=document.getElementById("research-results"),count=document.getElementById("research-count"),more=document.getElementById("research-more");
+    let limit=20;
+    function renderResults(){
+      const terms=String(search.value||"").toLocaleLowerCase("nb").trim().split(/\s+/).filter(Boolean);
+      const filtered=catalog.filter(r=>{
+        const uses=r.uses.filter(u=>!chapter.value||u.chapterId===chapter.value);
+        const hay=[r.title,r.host,...uses.flatMap(u=>[u.theoryTitle,u.sourceTitle,u.supports])].join(" ").toLocaleLowerCase("nb");
+        return uses.length&&terms.every(term=>hay.includes(term));
+      });
+      count.textContent=filtered.length+" av "+catalog.length+" kilder";
+      result.innerHTML=filtered.slice(0,limit).map(r=>`<article class="research-source"><p class="research-host">${escapeHtml(r.host)}</p><h4><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a></h4>
+        <h5>Faglig bruk</h5><ul>${r.uses.filter(u=>!chapter.value||u.chapterId===chapter.value).map(u=>`<li><button type="button" class="research-theory-link" data-library-theory="${escapeHtml(u.theoryId)}">${escapeHtml(u.theoryTitle)} →</button><p>${escapeHtml(u.supports)}</p></li>`).join("")}</ul></article>`).join("")||"<p>Ingen kilder passer søket.</p>";
+      more.hidden=filtered.length<=limit;
+      result.querySelectorAll("[data-library-theory]").forEach(button=>button.addEventListener("click",()=>{
+        const theory=findById(dataCache?.theories||[],button.dataset.libraryTheory);
+        if(theory)renderTheoryDetail(theory);
+      }));
+    }
+    for(const input of [search,chapter])input.addEventListener(input===search?"input":"change",()=>{limit=20;renderResults();});
+    more.addEventListener("click",()=>{limit+=20;renderResults();});
+    renderResults();
+  }
+
   function renderTheoryList() {
     setActiveSection("theories");
     const chapters = dataCache?.theoryChapters || [];
@@ -1631,10 +1685,11 @@
     }).join("");
     setContent(shell(backButton() + '<section class="psychology-room-section"><h3>Psykoteori</h3><p class="psychology-room-muted">' +
       escapeHtml(dataCache?.theoryIntroduction || "Innføring i psykologiske teorier.") +
-      '</p><a class="psychology-room-fagverk-link" href="https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi">Åpne hele psykologifagverket ↗</a></section>' +
+      '</p><button type="button" class="psychology-room-primary" data-open-library="1">Åpne Forskningsbiblioteket →</button><p><a class="psychology-room-fagverk-link" href="https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi">Åpne hele psykologifagverket ↗</a></p></section>' +
       (sections || '<p class="psychology-room-muted">Ingen teorier funnet.</p>') + 
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '')));
     bindBack();
+    document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
     document.querySelectorAll("[data-theory-id]").forEach((button) => {
       button.addEventListener("click", () => {
         const theory = findById(theories, button.dataset.theoryId);
@@ -1757,6 +1812,7 @@
         </div>
       </section>
       <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOAKADEMIET</div><h3>Lær psykologi systematisk</h3><p>Fagstoff, praktiske eksempler og kunnskapsspørsmål. ${academyCompleted().size} av ${dataCache?.academyModules.length || 0} grunnmoduler fullført.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="academy">Åpne akademiet →</button></section>
+      <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">FORSKNINGSBIBLIOTEKET</div><h3>Utforsk forskningen bak psykologien</h3><p>${researchCatalog().length} registrerte kilder fra Psykoteori.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="library">Åpne biblioteket →</button></section>
       <section class="psychology-room-section psychology-room-journey">
         <div class="psychology-room-section-heading">
           <div><div class="psychology-room-eyebrow">ET SAMMENHENGENDE LØP</div><h3>Fra opplevelse til innsikt</h3></div>
@@ -1797,6 +1853,7 @@
     `));
 
     document.querySelectorAll("[data-psych-action='workbench']").forEach((button) => button.addEventListener("click", renderWorkbench));
+    document.querySelector("[data-psych-action='library']")?.addEventListener("click", renderResearchLibrary);
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-psych-action='academy']")?.addEventListener("click", renderAcademy);
     document.querySelector("[data-psych-action='tests']")?.addEventListener("click", renderTestList);

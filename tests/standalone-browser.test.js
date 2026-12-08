@@ -65,6 +65,24 @@ for(const [name,engine,options] of [
     await nav.click();
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
+   await page.locator('[data-psych-action="library"]').click();
+   assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
+   assert.equal(await page.locator('.research-source').count(),20);
+   await page.locator('#research-more').click();
+   assert.equal(await page.locator('.research-source').count(),40);
+   await page.locator('#research-search').fill('Freud Museum');
+   assert.ok(await page.locator('.research-source').count()>0);
+   assert.ok(await page.locator('.research-source').count()<20);
+   await page.locator('#research-chapter').selectOption('sosialpsykologi-normalitet-og-stigma');
+   assert.match(await page.locator('#research-count').innerText(),/^0 av/);
+   await page.locator('#research-search').fill('');
+   assert.ok(await page.locator('.research-source').count()>0);
+   await page.locator('[data-library-theory]').first().click();
+   assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
+   await page.locator('[data-psych-nav="theories"]').click();
+   await page.locator('[data-open-library]').click();
+   assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
+   await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),6);
    await page.locator('[data-academy-module="metode"]').click();
