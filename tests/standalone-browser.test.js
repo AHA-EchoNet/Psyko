@@ -65,6 +65,26 @@ for(const [name,engine,options] of [
     await nav.click();
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
+   const beforeRelationships=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-relationships]').click();
+   assert.equal(await page.locator('[data-relationship-id]').count(),6);
+   for(const id of ['naerhet','kommunikasjon','grenser','konflikt','tilhorighet','trygghet']){
+     await page.locator('[data-relationship-id="'+id+'"]').click();
+     assert.equal(await page.locator('[data-relationship-choice]').count(),3);
+     const feedback=new Set();
+     for(let i=0;i<3;i++){
+       await page.locator('[data-relationship-choice="'+i+'"]').click();
+       assert.equal(await page.locator('[data-relationship-choice][aria-pressed="true"]').count(),1);
+       feedback.add(await page.locator('#relationship-feedback').innerText());
+     }
+     assert.equal(feedback.size,3);
+     assert.ok(await page.locator('[data-relationship-theory]').isVisible());
+     await page.locator('[data-psych-back="relationships"]').click();
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeRelationships);
+   await page.locator('[data-relationship-library]').click();
+   assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
+   await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="library"]').click();
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    assert.equal(await page.locator('.research-source').count(),20);
