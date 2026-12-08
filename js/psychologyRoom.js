@@ -1473,11 +1473,11 @@
   // Learning cards reference canonical Fagverk chapter and emne IDs. They never
   // score mental health, modify psychology competence, or award insight points.
   function theoryChapterLink(chapterId) {
-    return "fagverk.html?subject=psykologi&chapter=" + encodeURIComponent(chapterId);
+    return "https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi&chapter=" + encodeURIComponent(chapterId);
   }
 
   function theoryEmneLink(emneId) {
-    return "fagverk.html?subject=psykologi&emne=" + encodeURIComponent(emneId);
+    return "https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi&emne=" + encodeURIComponent(emneId);
   }
 
   function renderTheoryList() {
@@ -1496,7 +1496,7 @@
     }).join("");
     setContent(shell(backButton() + '<section class="psychology-room-section"><h3>Psykoteori</h3><p class="psychology-room-muted">' +
       escapeHtml(dataCache?.theoryIntroduction || "Innføring i psykologiske teorier.") +
-      '</p><a class="psychology-room-fagverk-link" href="fagverk.html?subject=psykologi">Åpne hele psykologifagverket ↗</a></section>' +
+      '</p><a class="psychology-room-fagverk-link" href="https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi">Åpne hele psykologifagverket ↗</a></section>' +
       (sections || '<p class="psychology-room-muted">Ingen teorier funnet.</p>') + 
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '')));
     bindBack();
@@ -2223,7 +2223,7 @@
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "psykologirommet-kryptert-" + new Date().toISOString().slice(0, 10) + ".json";
+        link.download = "psykorom-kryptert-" + new Date().toISOString().slice(0, 10) + ".json";
         link.className = "psychology-room-inner-open";
         link.textContent = "Last ned kryptert fil (" + result.count + " refleksjoner)";
         downloadArea.appendChild(link);
