@@ -1,6 +1,17 @@
 name: PsykoRom Pages
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'css/**'
+      - 'js/**'
+      - 'data/psychology/**'
+      - 'scripts/stage-pages.mjs'
+      - 'tests/**'
+      - 'package.json'
+      - '.github/workflows/pages.yml'
 permissions:
   contents: read
   pages: write
