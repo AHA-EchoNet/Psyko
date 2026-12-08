@@ -114,6 +114,22 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
    await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-open-life-history]').click();
+   const id=await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].id);
+   await page.locator('#life-form [name=entry]').selectOption(id);
+   await page.locator('#life-form [name=year]').fill('2018');
+   await page.locator('#life-form [name=title]').fill('Synthetic life event');
+   await page.locator('#life-form button[type=submit]').click();
+   assert.equal(await page.locator('.life-year').innerText(),'2018');
+   await page.locator('[data-life-edit]').click();
+   await page.locator('#life-form [name=year]').fill('2019');
+   await page.locator('#life-form button[type=submit]').click();
+   assert.equal(await page.locator('.life-year').innerText(),'2019');
+   await page.locator('[data-life-remove]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getLifeHistory().length),0);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.setLifeEvent(window.PsychologyRoom.getWorkbenchEntries()[0].id,{year:2019,title:'Synthetic life event'}).ok),true);
+   await page.locator('[data-psych-nav="profile"]').click();
    const exportForm=page.locator('#psychologyPrivateBackupExport');
    await exportForm.locator('[name=password]').fill('synthetic-test-password');
    await exportForm.locator('[name=confirm_password]').fill('synthetic-test-password');
@@ -142,6 +158,7 @@ for(const [name,engine,options] of [
     await restore.locator('button[type=submit]').click();
     await dest.waitForFunction(()=>window.PsychologyRoom.getWorkbenchEntries().length===1);
     assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+    assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getLifeHistory()[0].life_event.year),2019);
     await dest.locator('[data-psych-nav="academy"]').click();
     assert.match(await dest.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
    } finally {await target.close();}
