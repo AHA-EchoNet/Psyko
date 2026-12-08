@@ -2168,23 +2168,25 @@
       'aria-labelledby="psychologyPrivateBackupHeading">' +
       '<h3 id="psychologyPrivateBackupHeading">Min krypterte sikkerhetskopi</h3>' +
       '<p class="psychology-room-muted">Lagre Tankeverksted-notater og Mitt indre kart i én passordkryptert fil. ' +
-      'Du velger selv når du laster den ned. Filen inneholder ikke screening, profil eller sjudagersløp.</p>' +
+      'Du velger selv når du laster den ned. Standardfilen inneholder ikke screening, profil eller sjudagersløp. Velg komplett lokalt arkiv for å inkludere disse. Komplett arkiv skal ikke lastes opp i AHA-kontohvelvet.</p>' +
       '<form id="psychologyPrivateBackupExport" class="psychology-room-form">' +
       '<label>Velg passord (minst 12 tegn)<input type="password" name="password" minlength="12" ' +
       'maxlength="512" autocomplete="new-password" required></label>' +
       '<label>Gjenta passordet<input type="password" name="confirm_password" minlength="12" ' +
       'maxlength="512" autocomplete="new-password" required></label>' +
+      '<label><input type="checkbox" name="full_archive"> Inkluder hele den lokale historikken (også screening og profil)</label>' +
       '<button type="submit" class="psychology-room-primary">Lag kryptert sikkerhetskopi</button>' +
       '<p role="status" aria-live="polite" class="psychology-room-muted"></p>' +
       '<div class="psychology-room-backup-download"></div></form>' +
       '<details class="psychology-room-backup-restore"><summary>Gjenopprett fra kryptert fil</summary>' +
       '<p class="psychology-room-privacy">Av sikkerhetshensyn er gjenoppretting bare tilgjengelig ' +
       'når denne nettleseren ikke har noen lagrede Tankeverksted-notater eller kartdata. ' +
-      'Ingen eksisterende notater overskrives.</p>' +
+      'Ingen eksisterende notater overskrives. Komplett arkiv krever at alle sju lokale datalagre er tomme. Lukk andre faner av PsykoRom før gjenoppretting.</p>' +
       '<form id="psychologyPrivateBackupRestore" class="psychology-room-form">' +
       '<label>Kryptert fil<input type="file" name="file" accept=".json,application/json" required></label>' +
       '<label>Passord<input type="password" name="password" minlength="12" ' +
       'maxlength="512" autocomplete="off" required></label>' +
+      '<label><input type="checkbox" name="full_archive"> Filen er et komplett PsykoRom-arkiv</label>' +
       '<label class="psychology-room-backup-consent"><input type="checkbox" name="confirm" required> ' +
       'Jeg vil gjenopprette denne filen i et tomt lokalt arkiv.</label>' +
       '<button type="submit" class="psychology-room-primary">Gjenopprett lokalt</button>' +
@@ -2218,14 +2220,15 @@
       downloadArea.replaceChildren();
       try {
         const backup = await loadPrivateBackupScript();
-        const result = await backup.exportEncrypted(localStorage, input.value);
+        const full = /** @type {HTMLInputElement | null} */ (form.querySelector('input[name="full_archive"]'))?.checked === true;
+        const result = full ? await backup.exportFullEncrypted(localStorage, input.value) : await backup.exportEncrypted(localStorage, input.value);
         const blob = new Blob([result.text], { type: "application/json" });
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "psykorom-kryptert-" + new Date().toISOString().slice(0, 10) + ".json";
+        link.download = (full ? "psykorom-komplett-" : "psykorom-kryptert-") + new Date().toISOString().slice(0, 10) + ".json";
         link.className = "psychology-room-inner-open";
-        link.textContent = "Last ned kryptert fil (" + result.count + " refleksjoner)";
+        link.textContent = "Last ned kryptert fil (" + result.count + (full ? " datalagre)" : " refleksjoner)");
         downloadArea.appendChild(link);
         link.addEventListener("click", () => window.setTimeout(() => URL.revokeObjectURL(url), 60000),
           { once: true });
@@ -2249,8 +2252,10 @@
       try {
         const backup = await loadPrivateBackupScript();
         if (file.size > backup.maxFileBytes) throw Object.assign(new Error("too large"), { code: "too_large" });
-        const restored = await backup.restoreEncrypted(localStorage, await file.text(), passwordField.value);
-        window.showToast?.("Gjenopprettet " + restored.count + " refleksjoner lokalt.");
+        const full = /** @type {HTMLInputElement | null} */ (form.querySelector('input[name="full_archive"]'))?.checked === true;
+        const text = await file.text();
+        const restored = full ? await backup.restoreFullEncrypted(localStorage, text, passwordField.value) : await backup.restoreEncrypted(localStorage, text, passwordField.value);
+        window.showToast?.("Gjenopprettet " + restored.count + (full ? " datalagre lokalt." : " refleksjoner lokalt."));
         renderProfile();
       } catch (error) {
         status.textContent = backupErrorMessage(error?.code, true);
@@ -2270,7 +2275,7 @@
     const workbenchEntries = getWorkbenchEntries();
     const mapCount = getInnerMapIds().length;
     const overviewHtml = '<section class="psychology-room-section psychology-room-personal-overview">' +
-      '<div class="psychology-room-eyebrow">MITT PSYKOLOGIROM</div><h3>Min oversikt</h3>' +
+      '<div class="psychology-room-eyebrow">MITT PSYKOROM</div><h3>Min oversikt</h3>' +
       '<p class="psychology-room-muted">Samle trådene i egne refleksjoner, oppfølginger og løp. Ingen automatisk personanalyse.</p>' +
       '<div class="psychology-room-inner-stats"><div><strong>' + workbenchEntries.length +
       '</strong><span>situasjoner</span></div><div><strong>' + mapCount +
