@@ -37,7 +37,8 @@ for(const [name,engine,options] of [
    await page.route(/^https?:\/\//,route=>{if(!route.request().url().startsWith(origin+'/')){external.push(route.request().url());return route.abort();}return route.continue();});
    await page.goto(origin+'/');
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
-   assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'PsykoRom');
+   assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
+   assert.equal(await page.title(),'Psyko');
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
      const primary=el.querySelector('.psychology-room-hero-primary');
      const style=getComputedStyle(primary);
