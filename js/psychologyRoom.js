@@ -117,20 +117,23 @@
       (paths[kind] || paths.home) + '</svg>';
   }
 
-  function makeOverlay() {
+  function mountApp() {
     let overlay = document.getElementById("psychologyRoomOverlay");
     if (overlay) return overlay;
 
     overlay = document.createElement("div");
     overlay.id = "psychologyRoomOverlay";
-    overlay.className = "psychology-room-overlay";
-    overlay.setAttribute("aria-hidden", "true");
+    overlay.className = "psychology-room-overlay psykorom-app";
     overlay.innerHTML = `
-      <div class="psychology-room-panel" role="dialog" aria-modal="true" aria-labelledby="psychologyRoomTitle">
-        <button class="psychology-room-close" type="button" aria-label="Lukk PsykoRom">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
-        </button>
-        <div class="psychology-room-content"></div>
+      <div class="psychology-room-panel">
+        <header class="psychology-room-header">
+          <div class="psychology-room-header-logo" aria-hidden="true">Ψ</div>
+          <div class="psychology-room-header-copy">
+            <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
+            <h1 id="psychologyRoomTitle">PsykoRom</h1>
+          </div>
+        </header>
+        <main class="psychology-room-content" id="psykorom-content"></main>
         <nav class="psychology-room-footer" aria-label="Navigasjon i PsykoRom">
           <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
           <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
@@ -141,7 +144,7 @@
       </div>
     `;
     document.body.appendChild(overlay);
-    overlay.querySelector(".psychology-room-close")?.addEventListener("click", close);
+    document.getElementById("start")?.remove();
     const navigation = {
       home: renderHome,
       phenomena: renderPhenomenaList,
@@ -152,12 +155,6 @@
     Object.entries(navigation).forEach(([section, action]) => {
       overlay.querySelector('[data-psych-nav="' + section + '"]')?.addEventListener("click", () => action());
     });
-    overlay.addEventListener("click", (event) => {
-      if (event.target === overlay) close();
-    });
-    document.addEventListener?.("keydown", (event) => {
-      if (event.key === "Escape" && overlay.classList.contains("is-open")) close();
-    });
     return overlay;
   }
 
@@ -166,11 +163,11 @@
   }
 
   function setContent(html) {
-    const overlay = makeOverlay();
+    const overlay = mountApp();
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
       content.innerHTML = html;
-      content.scrollTop = 0;
+      window.scrollTo?.(0, 0);
     }
     overlay.dataset.activeSection = activeSection;
     for (const section of ["home", "phenomena", "practice", "theories", "profile"]) {
@@ -179,29 +176,10 @@
       else button?.removeAttribute?.("aria-current");
     }
     overlay.classList.add("is-open");
-    overlay.setAttribute("aria-hidden", "false");
+
   }
 
-  function close() {
-    const overlay = document.getElementById("psychologyRoomOverlay");
-    if (!overlay) return;
-    overlay.classList.remove("is-open");
-    overlay.setAttribute("aria-hidden", "true");
-  }
-
-  function shell(body) {
-    return `
-      <header class="psychology-room-header">
-        <div class="psychology-room-header-logo" aria-hidden="true">Ψ</div>
-        <div class="psychology-room-header-copy">
-          <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
-          <h2 id="psychologyRoomTitle">PsykoRom</h2>
-          <p>Forstå · Utforsk · Prøv · Lær</p>
-        </div>
-      </header>
-      ${body}
-    `;
-  }
+  function shell(body) { return body; }
 
   function backButton(target = "home") {
     const label = target === "home" ? "Tilbake til PsykoRom" : "Tilbake i PsykoRom";
@@ -2335,7 +2313,6 @@
 
   window.PsychologyRoom = {
     open,
-    close,
     getProfile,
     getPathProgress,
     getToolCompletions,

@@ -496,10 +496,10 @@
 .psychology-room-overlay {
   --psyche-bg: #0e121a;
   --psyche-surface: #171e28;
-  --psyche-border: rgba(208, 226, 232, .16);
+  --psyche-border: rgba(169, 184, 207, .16);
   --psyche-text: #f3f5f0;
   --psyche-muted: #acbac2;
-  --psyche-accent: #88efd9;
+  --psyche-accent: #709efa;
   --psyche-violet: #c4b5fa;
   position: fixed;
   inset: 0;
@@ -545,7 +545,7 @@
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
   padding: 0 clamp(16px, 4vw, 34px) 28px;
-  scrollbar-color: rgba(136, 239, 217, .3) transparent;
+  scrollbar-color: rgba(112, 158, 250, .3) transparent;
   scrollbar-width: thin;
 }
 .psychology-room-close {
@@ -561,8 +561,8 @@
   display: grid;
   place-items: center;
   background: #252d36;
-  color: #e5ecec;
-  border: 1px solid rgba(210, 230, 231, .24);
+  color: #eef2fa;
+  border: 1px solid rgba(169, 184, 207, .24);
   border-radius: 50%;
   cursor: pointer;
   box-shadow: 0 3px 13px rgba(0,0,0,.16);
@@ -581,7 +581,7 @@
   margin: 0 calc(-1 * clamp(16px, 4vw, 34px)) 24px;
   padding: 17px 66px 15px clamp(16px, 4vw, 34px);
   background: rgba(14, 19, 26, .96);
-  border-bottom: 1px solid rgba(195, 220, 224, .15);
+  border-bottom: 1px solid rgba(169, 184, 207, .15);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -591,9 +591,9 @@
   flex: 0 0 45px;
   height: 45px;
   border-radius: 14px;
-  color: #95f3dc;
-  background: #1d3839;
-  border: 1px solid rgba(138, 239, 220, .3);
+  color: #709efa;
+  background: #141e31;
+  border: 1px solid rgba(112, 158, 250, .3);
   font: 600 31px/1 Georgia, serif;
 }
 .psychology-room-header-copy { min-width: 0; }
@@ -606,8 +606,8 @@
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-.psychology-room-header .psychology-room-kicker { color: #a9c4c6; }
-.psychology-room-header .psychology-room-kicker span { color: #7e9398; margin: 0 4px; }
+.psychology-room-header .psychology-room-kicker { color: #a9b8cf; }
+.psychology-room-header .psychology-room-kicker span { color: #a9b8cf; margin: 0 4px; }
 .psychology-room-header h2 {
   margin: 2px 0 0;
   font-size: clamp(20px, 3.3vw, 26px);
@@ -617,7 +617,7 @@
 }
 .psychology-room-header p {
   margin: 3px 0 0;
-  color: #a5b3b9;
+  color: #a9b8cf;
   font-size: 11px;
   line-height: 1.25;
   letter-spacing: .03em;
@@ -667,21 +667,21 @@
   touch-action: manipulation;
 }
 .psychology-room-footer button svg { width: 21px; height: 21px; display: block; }
-.psychology-room-footer button:hover { background: rgba(146, 226, 213, .075); color: #e8f9f2; }
+.psychology-room-footer button:hover { background: rgba(112, 158, 250, .075); color: #eef2fa; }
 .psychology-room-overlay[data-active-section="home"] [data-psych-nav="home"],
 .psychology-room-overlay[data-active-section="phenomena"] [data-psych-nav="phenomena"],
 .psychology-room-overlay[data-active-section="practice"] [data-psych-nav="practice"],
 .psychology-room-overlay[data-active-section="theories"] [data-psych-nav="theories"],
 .psychology-room-overlay[data-active-section="profile"] [data-psych-nav="profile"] {
-  color: #9bf4df;
-  background: rgba(110, 227, 204, .115);
-  border-color: rgba(126, 238, 217, .18);
+  color: #709efa;
+  background: rgba(112, 158, 250, .115);
+  border-color: rgba(112, 158, 250, .18);
 }
 .psychology-room-overlay[data-active-section="home"] [data-psych-nav="home"] svg,
 .psychology-room-overlay[data-active-section="phenomena"] [data-psych-nav="phenomena"] svg,
 .psychology-room-overlay[data-active-section="practice"] [data-psych-nav="practice"] svg,
 .psychology-room-overlay[data-active-section="theories"] [data-psych-nav="theories"] svg,
-.psychology-room-overlay[data-active-section="profile"] [data-psych-nav="profile"] svg { filter: drop-shadow(0 0 6px rgba(136,239,217,.24)); }
+.psychology-room-overlay[data-active-section="profile"] [data-psych-nav="profile"] svg { filter: drop-shadow(0 0 6px rgba(112, 158, 250, .24)); }
 
 /* Home: asymmetric editorial hero instead of an equal-weight button wall. */
 .psychology-room-hero {
@@ -692,7 +692,7 @@
   border: 1px solid rgba(169, 200, 217, .16);
   border-radius: 22px;
   background: radial-gradient(circle at 85% 22%, rgba(146, 113, 199, .32), transparent 37%),
-    radial-gradient(circle at 90% 100%, rgba(70, 191, 176, .14), transparent 35%),
+    radial-gradient(circle at 90% 100%, rgba(112, 158, 250, .14), transparent 35%),
     linear-gradient(143deg, #233543 0%, #1a2632 43%, #111923 100%);
 }
 .psychology-room-hero::after {
@@ -703,7 +703,7 @@
   color: rgba(227, 237, 245, .05);
   pointer-events: none;
 }
-.psychology-room-spark { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: #93f5de; box-shadow: 0 0 10px rgba(148,245,222,.7); }
+.psychology-room-spark { display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: #709efa; box-shadow: 0 0 10px rgba(112, 158, 250, .7); }
 .psychology-room-hero h3 {
   position: relative; z-index: 1;
   margin: 20px 0 12px;
@@ -711,20 +711,20 @@
   font: 650 clamp(32px, 5vw, 43px)/1.06 system-ui, sans-serif;
   letter-spacing: -.055em;
 }
-.psychology-room-hero h3 em { color: #9cf1dc; font: italic 500 1.03em/1.06 Georgia, serif; }
-.psychology-room-hero > p { position: relative; z-index: 1; max-width: 410px; margin: 0 0 20px; color: #d0dce0; font-size: 14px; line-height: 1.65; }
+.psychology-room-hero h3 em { color: #709efa; font: italic 500 1.03em/1.06 Georgia, serif; }
+.psychology-room-hero > p { position: relative; z-index: 1; max-width: 410px; margin: 0 0 20px; color: #a9b8cf; font-size: 14px; line-height: 1.65; }
 .psychology-room-hero-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
 .psychology-room-hero-primary,
 .psychology-room-hero-secondary {
   display: inline-flex; justify-content: space-between; align-items: center; gap: 14px;
   min-height: 45px; padding: 10px 15px; border-radius: 12px;
-  border: 1px solid rgba(135, 240, 218, .33);
+  border: 1px solid rgba(112, 158, 250, .33);
   font-size: 13px !important; font-weight: 750 !important;
 }
-.psychology-room-hero-primary { background: #a1f1dd; color: #142d31; }
-.psychology-room-hero-primary:hover { background: #c1ffec; }
-.psychology-room-hero-secondary { background: rgba(13, 22, 30, .55); color: #e2edf1; }
-.psychology-room-hero-secondary:hover { background: rgba(136, 239, 217, .17); }
+.psychology-room-hero-primary { background: #709efa; color: #121c2e; }
+.psychology-room-hero-primary:hover { background: #aac4ff; }
+.psychology-room-hero-secondary { background: rgba(13, 22, 30, .55); color: #eef2fa; }
+.psychology-room-hero-secondary:hover { background: rgba(112, 158, 250, .17); }
 .psychology-room-section { margin-top: 24px; }
 .psychology-room-section-heading { display: flex; gap: 12px; align-items: end; justify-content: space-between; }
 .psychology-room-section-heading h3 { margin: 7px 0 0; font-size: clamp(20px, 3.6vw, 25px); line-height: 1.1; }
@@ -735,10 +735,10 @@
   padding: 17px; border: 1px solid var(--psyche-border); border-radius: 15px; background: rgba(26, 36, 47, .85);
   display: flex; flex-direction: column; align-items: flex-start;
 }
-.psychology-room-journey-index { color: #86eed9; font: 700 12px/1 ui-monospace, SFMono-Regular, monospace; margin-bottom: 12px; }
+.psychology-room-journey-index { color: #709efa; font: 700 12px/1 ui-monospace, SFMono-Regular, monospace; margin-bottom: 12px; }
 .psychology-room-journey-item strong { font-size: 16px; }
-.psychology-room-journey-item p { margin: 7px 0 11px; color: #b6c4c9; font-size: 12px; line-height: 1.5; }
-.psychology-room-journey-item button { padding: 0; margin-top: auto; border: 0; background: transparent; color: #9cefdc; font-size: 12px; font-weight: 750; text-align: left; }
+.psychology-room-journey-item p { margin: 7px 0 11px; color: #a9b8cf; font-size: 12px; line-height: 1.5; }
+.psychology-room-journey-item button { padding: 0; margin-top: auto; border: 0; background: transparent; color: #709efa; font-size: 12px; font-weight: 750; text-align: left; }
 .psychology-room-journey-item button:hover { color: white; }
 .psychology-room-featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 9px; margin-top: 15px; }
 .psychology-room-featured-card {
@@ -746,9 +746,9 @@
   display: flex; flex-direction: column; align-items: flex-start; gap: 9px;
   border: 1px solid rgba(187, 174, 244, .2); border-radius: 16px; background: #211e32; color: #f3f1fa; text-align: left;
 }
-.psychology-room-featured-card:nth-child(2) { background: #182d36; border-color: rgba(119,210,218,.2); }
+.psychology-room-featured-card:nth-child(2) { background: #131d2f; border-color: rgba(112, 158, 250, .2); }
 .psychology-room-featured-card:nth-child(3) { background: #32272a; border-color: rgba(246,181,167,.2); }
-.psychology-room-featured-card:hover { border-color: #9eeedc; background-color: #2b3440; }
+.psychology-room-featured-card:hover { border-color: #709efa; background-color: #2b3440; }
 .psychology-room-featured-number { color: #aea0e7; font: 700 11px/1 ui-monospace, SFMono-Regular, monospace; }
 .psychology-room-featured-card strong { font-size: 15px; line-height: 1.2; }
 .psychology-room-featured-card > span:nth-last-child(2) { color: #c2c5d3; font-size: 12px; line-height: 1.46; }
@@ -759,15 +759,15 @@
 }
 .psychology-room-continue h3 { font-size: 19px; margin: 7px 0; }
 .psychology-room-continue p { font-size: 13px; color: var(--psyche-muted); line-height: 1.5; margin: 0; }
-.psychology-room-meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; color: #96efd9; font-size: 11px; }
-.psychology-room-continue-button { padding: 11px 15px; min-height: 44px; border: 1px solid rgba(138, 237, 217, .35); background: rgba(116,231,207,.09); color: #a8f3df; border-radius: 12px; font-weight: 750 !important; }
-.psychology-room-continue-button:hover { background: rgba(116,231,207,.2); }
+.psychology-room-meta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; color: #709efa; font-size: 11px; }
+.psychology-room-continue-button { padding: 11px 15px; min-height: 44px; border: 1px solid rgba(112, 158, 250, .35); background: rgba(112, 158, 250, .09); color: #aac4ff; border-radius: 12px; font-weight: 750 !important; }
+.psychology-room-continue-button:hover { background: rgba(112, 158, 250, .2); }
 .psychology-room-utility-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin: 14px 0; }
-.psychology-room-utility-row button { min-height: 52px; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #202836; color: #e8eff1; border: 1px solid var(--psyche-border); border-radius: 13px; font-weight: 700; }
-.psychology-room-safety-inline { margin: 17px 0 4px; color: #96a7ac; font-size: 11px; line-height: 1.5; }
+.psychology-room-utility-row button { min-height: 52px; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #202836; color: #eef2fa; border: 1px solid var(--psyche-border); border-radius: 13px; font-weight: 700; }
+.psychology-room-safety-inline { margin: 17px 0 4px; color: #a9b8cf; font-size: 11px; line-height: 1.5; }
 
 /* Shared content pages: readable typography and functional controls. */
-.psychology-room-back { display: inline-flex; align-items: center; min-height: 42px; margin: 0 0 16px; padding: 9px 12px; background: #202c34; color: #b9f3e5; border-radius: 11px; }
+.psychology-room-back { display: inline-flex; align-items: center; min-height: 42px; margin: 0 0 16px; padding: 9px 12px; background: #202c34; color: #aac4ff; border-radius: 11px; }
 /* Only navigation arrows are compact; the other .psychology-room-back actions retain their text. */
 .psychology-room-back.psychology-room-back-nav {
   display: inline-flex; align-items: center; justify-content: center;
@@ -777,9 +777,9 @@
 }
 
 .psychology-room-primary, .psychology-room-actions button {
-  background: #a0f2dc; color: #143337; border: 1px solid rgba(160,242,220,.35); font-weight: 750; text-align: left;
+  background: #709efa; color: #131d2f; border: 1px solid rgba(112, 158, 250, .35); font-weight: 750; text-align: left;
 }
-.psychology-room-primary:hover, .psychology-room-actions button:hover { background: #c6fff0; }
+.psychology-room-primary:hover, .psychology-room-actions button:hover { background: #aac4ff; }
 .psychology-room-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
 .psychology-room-list-item,
 .psychology-room-insight,
@@ -787,47 +787,47 @@
 .psychology-room-day,
 .psychology-room-mini-action,
 .psychology-room-score,
-.psychology-room-safety-note { background: #1a2530; border: 1px solid rgba(199, 223, 230, .16); color: #f0f3f2; }
+.psychology-room-safety-note { background: #1a2530; border: 1px solid rgba(170, 196, 255, .16); color: #eef2fa; }
 .psychology-room-list-item { min-width: 0; text-align: left; padding: 17px; }
-.psychology-room-list-item:hover, .psychology-room-mini-action:hover { border-color: rgba(136,239,217,.65); background: #233641; }
+.psychology-room-list-item:hover, .psychology-room-mini-action:hover { border-color: rgba(112, 158, 250, .65); background: #233641; }
 .psychology-room-list-item span, .psychology-room-mini-action span { color: #b4c4cb; }
 .psychology-room-theory-group { margin-top: 26px; }
 .psychology-room-theory-group .psychology-room-list-item { background: #1a2530; }
-.psychology-room-theory-head a, .psychology-room-fagverk-link, .psychology-room-theory-references a { color: #9deeda; }
-.psychology-room-mini-action strong { color: #a6efdd; }
+.psychology-room-theory-head a, .psychology-room-fagverk-link, .psychology-room-theory-references a { color: #709efa; }
+.psychology-room-mini-action strong { color: #aac4ff; }
 .psychology-room-detail { gap: 17px; }
 .psychology-room-detail h3 { font-size: clamp(25px, 4vw, 34px); line-height: 1.15; margin: 4px 0; }
 .psychology-room-detail p, .psychology-room-detail li { line-height: 1.68; }
 .psychology-room-detail > section { border-top: 1px solid var(--psyche-border); padding-top: 16px; }
-.psychology-room-tag { color: #b5d8d6; border-color: rgba(139, 230, 211, .2); background: #1b3236; }
-.psychology-room-guidance { border-color: #8af1db; }
-.psychology-room-textarea-label textarea { box-sizing: border-box; background: #141f28; color: #f3f5f4; border: 1px solid rgba(193,228,228,.27); min-height: 86px; }
-.psychology-room-textarea-label textarea:focus-visible { outline: 2px solid #a1f4de; outline-offset: 2px; }
+.psychology-room-tag { color: #a9b8cf; border-color: rgba(112, 158, 250, .2); background: #141e30; }
+.psychology-room-guidance { border-color: #709efa; }
+.psychology-room-textarea-label textarea { box-sizing: border-box; background: #141f28; color: #eef2fa; border: 1px solid rgba(170, 196, 255, .27); min-height: 86px; }
+.psychology-room-textarea-label textarea:focus-visible { outline: 2px solid #aac4ff; outline-offset: 2px; }
 .psychology-room-scale { grid-template-columns: repeat(5,minmax(0,1fr)); }
 .psychology-room-scale label { min-width: 0; min-height: 43px; background: #24303b; }
 .psychology-room-theory-group .psychology-room-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
-.psychology-room-theory-source summary { color: #9ceede; }
-.psychology-room-panel :is(button, a, input, textarea, summary):focus-visible { outline: 2px solid #a0f1df; outline-offset: 3px; }
+.psychology-room-theory-source summary { color: #709efa; }
+.psychology-room-panel :is(button, a, input, textarea, summary):focus-visible { outline: 2px solid #709efa; outline-offset: 3px; }
 .psychology-room-panel :is(button, a) { -webkit-tap-highlight-color: transparent; }
 
 /* Phenomenon details connect actual existing tools, exercises, tests, theories. */
-.psychology-room-lead { font-size: 17px; color: #dcebe9; font-weight: 650; line-height: 1.5; }
+.psychology-room-lead { font-size: 17px; color: #eef2fa; font-weight: 650; line-height: 1.5; }
 .psychology-room-next {
   display: grid; gap: 10px; margin-top: 18px; padding: 20px;
-  border-radius: 19px; border: 1px solid rgba(139,237,217,.2); background: #16262c;
+  border-radius: 19px; border: 1px solid rgba(112, 158, 250, .2); background: #121c2d;
 }
 .psychology-room-next h3 { margin: 0 0 3px; font-size: 23px; }
 .psychology-room-related { display: grid; gap: 9px; }
-.psychology-room-related h4 { font-size: 13px; color: #bdd7d5; margin: 5px 0 0; }
+.psychology-room-related h4 { font-size: 13px; color: #a9b8cf; margin: 5px 0 0; }
 .psychology-room-related-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
 .psychology-room-related-action {
   display: flex; align-items: center; justify-content: space-between; gap: 9px;
-  min-width: 0; min-height: 52px; padding: 12px; border: 1px solid rgba(158, 232, 218, .23);
-  border-radius: 12px; background: #234047; color: #ecfaf5; text-align: left;
+  min-width: 0; min-height: 52px; padding: 12px; border: 1px solid rgba(112, 158, 250, .23);
+  border-radius: 12px; background: #162135; color: #eef2fa; text-align: left;
 }
 .psychology-room-related-action strong { min-width: 0; font-size: 13px; line-height: 1.35; }
-.psychology-room-related-action span { color: #9deedb; }
-.psychology-room-related-action:hover { background: #2b5557; border-color: rgba(166,248,222,.65); }
+.psychology-room-related-action span { color: #709efa; }
+.psychology-room-related-action:hover { background: #182439; border-color: rgba(170, 196, 255, .65); }
 
 @media (max-width: 560px) {
   .psychology-room-panel { width: calc(100vw - 12px); border-radius: 19px; top: calc(var(--hg-visual-header-height, 74px) + 5px); bottom: calc(var(--hg-bottom-nav-height, 72px) + 3px); }
@@ -896,7 +896,7 @@
 }
 .psychology-room-workbench .psychology-room-textarea-label > span {
   display: block;
-  color: #e4f4ef;
+  color: #eef2fa;
 }
 .psychology-room-workbench-grid {
   display: grid;
@@ -905,10 +905,10 @@
 }
 .psychology-room-privacy {
   padding: 13px 15px;
-  border: 1px solid rgba(163, 208, 208, .22);
+  border: 1px solid rgba(169, 184, 207, .22);
   border-radius: 12px;
-  background: #1a2d34;
-  color: #c0dedb;
+  background: #131d2f;
+  color: #a9b8cf;
   font-size: 12px;
   line-height: 1.65;
 }
@@ -919,14 +919,14 @@
   gap: 8px;
   padding: 17px;
   border-radius: 15px;
-  border: 1px solid rgba(136, 239, 217, .27);
-  background: #183137;
+  border: 1px solid rgba(112, 158, 250, .27);
+  background: #131e2f;
 }
 .psychology-room-workbench-next { margin-bottom: 18px; }
 .psychology-room-workbench-recent > span,
 .psychology-room-workbench-next > span,
 .psychology-room-journey-context > span {
-  color: #94efdc;
+  color: #709efa;
   font-size: 11px;
   letter-spacing: .09em;
   font-weight: 750;
@@ -939,7 +939,7 @@
   font-size: 16px;
   line-height: 1.45;
 }
-.psychology-room-workbench-next p { color: #bbd2d2; margin: 0; font-size: 13px; line-height: 1.55; }
+.psychology-room-workbench-next p { color: #a9b8cf; margin: 0; font-size: 13px; line-height: 1.55; }
 .psychology-room-journey-finish h4 { margin: 5px 0 0; font-size: 18px; }
 .psychology-room-journey-finish .psychology-room-related-grid { margin-bottom: 12px; }
 @media (max-width: 560px) {
@@ -956,32 +956,32 @@
   padding: 15px 17px;
   text-align: left;
   background: #1a2530;
-  border: 1px solid rgba(199, 223, 230, .2);
+  border: 1px solid rgba(170, 196, 255, .2);
   border-radius: 14px;
-  color: #f0f3f2;
+  color: #eef2fa;
 }
-.psychology-room-workbench-entry:hover { background: #243641; border-color: #9ceede; }
+.psychology-room-workbench-entry:hover { background: #243641; border-color: #709efa; }
 .psychology-room-workbench-entry strong { overflow-wrap: anywhere; font-size: 15px; line-height: 1.5; }
-.psychology-room-workbench-entry-arrow { color: #9deeda; font-weight: 700; font-size: 12px; }
-.psychology-room-note-meta { color: #a9d3d0; font-size: 12px; }
+.psychology-room-workbench-entry-arrow { color: #709efa; font-weight: 700; font-size: 12px; }
+.psychology-room-note-meta { color: #a9b8cf; font-size: 12px; }
 .psychology-room-note-section { display: grid; gap: 14px; min-width: 0; }
 .psychology-room-note-section > h4,
-.psychology-room-workbench-detail form > h4 { margin: 0; font-size: 19px; color: #e8f5f1; }
+.psychology-room-workbench-detail form > h4 { margin: 0; font-size: 19px; color: #eef2fa; }
 .psychology-room-note-fields, .psychology-room-followup-card { display: grid; gap: 10px; }
 .psychology-room-note-field {
   padding: 13px 15px;
   border-radius: 12px;
   background: #1a2933;
-  border: 1px solid rgba(199, 223, 230, .15);
+  border: 1px solid rgba(170, 196, 255, .15);
   min-width: 0;
 }
-.psychology-room-note-field h4 { margin: 0 0 6px; font-size: 12px; color: #9deeda; }
-.psychology-room-note-field p { margin: 0; color: #eef1f1; overflow-wrap: anywhere; white-space: pre-wrap; line-height: 1.6; font-size: 14px; }
+.psychology-room-note-field h4 { margin: 0 0 6px; font-size: 12px; color: #709efa; }
+.psychology-room-note-field p { margin: 0; color: #eef2fa; overflow-wrap: anywhere; white-space: pre-wrap; line-height: 1.6; font-size: 14px; }
 .psychology-room-followup-card {
   padding: 15px;
   border-radius: 15px;
-  border: 1px solid rgba(136, 239, 217, .28);
-  background: #182b33;
+  border: 1px solid rgba(112, 158, 250, .28);
+  background: #131d2f;
 }
 .psychology-room-workbench-detail .psychology-room-form { display: grid; gap: 14px; }
 
@@ -992,11 +992,11 @@
   gap: 10px;
   min-width: 0;
   padding: 17px;
-  border: 1px solid rgba(136, 239, 217, .27);
+  border: 1px solid rgba(112, 158, 250, .27);
   border-radius: 15px;
-  background: #182b33;
+  background: #131d2f;
 }
-.psychology-room-path-link h4, .psychology-room-linked-path h4 { margin: 0; color: #a0f2dc; }
+.psychology-room-path-link h4, .psychology-room-linked-path h4 { margin: 0; color: #709efa; }
 .psychology-room-path-link strong, .psychology-room-linked-path strong {
   overflow-wrap: anywhere;
   line-height: 1.5;
@@ -1008,12 +1008,12 @@
   min-height: 44px;
   padding: 10px;
   background: #14222b;
-  border: 1px solid rgba(193, 228, 228, .32);
+  border: 1px solid rgba(170, 196, 255, .32);
   border-radius: 10px;
-  color: #f3f5f4;
+  color: #eef2fa;
 }
 .psychology-room-path-link button, .psychology-room-linked-path button { justify-self: start; max-width: 100%; }
-.psychology-room-panel select:focus-visible { outline: 2px solid #a0f1df; outline-offset: 3px; }
+.psychology-room-panel select:focus-visible { outline: 2px solid #709efa; outline-offset: 3px; }
 
 /* 7-day paths: keep the active step in view; let people open the long plan. */
 .psychology-room-days-disclosure { min-width: 0; }
@@ -1023,10 +1023,10 @@
   display: list-item;
   cursor: pointer;
   padding: 12px 15px;
-  border: 1px solid rgba(136,239,217,.32);
+  border: 1px solid rgba(112, 158, 250, .32);
   border-radius: 12px;
-  background: #1a2d34;
-  color: #c4f6e9;
+  background: #131d2f;
+  color: #aac4ff;
   font-weight: 700;
 }
 .psychology-room-days-disclosure[open] > summary { margin-bottom: 12px; }
@@ -1050,7 +1050,7 @@
   gap: 3px;
   min-width: 0;
   padding: 16px;
-  border: 1px solid rgba(174, 221, 217, .22);
+  border: 1px solid rgba(112, 158, 250, .22);
   border-radius: 15px;
   background: #1a2b33;
 }
@@ -1058,11 +1058,11 @@
 .psychology-room-inner-overview strong {
   font-size: clamp(23px, 4vw, 34px);
   line-height: 1;
-  color: #b1f0df;
+  color: #aac4ff;
 }
 .psychology-room-inner-stats span,
 .psychology-room-inner-overview span {
-  color: #c1d8d8;
+  color: #a9b8cf;
   font-size: 12px;
 }
 .psychology-room-inner-actions {
@@ -1087,13 +1087,13 @@
 .psychology-room-inner-case,
 .psychology-room-inner-empty {
   min-width: 0;
-  border: 1px solid rgba(170, 237, 216, .34);
+  border: 1px solid rgba(170, 196, 255, .34);
   border-radius: 18px;
-  background: linear-gradient(145deg, #14252f, #192c32);
+  background: linear-gradient(145deg, #14252f, #131d2f);
   padding: 17px;
 }
 .psychology-room-inner-empty strong {
-  color: #b5f2e1;
+  color: #aac4ff;
 }
 .psychology-room-inner-case-head {
   display: flex;
@@ -1115,7 +1115,7 @@
   list-style: none;
   padding: 0 0 0 12px;
   margin: 17px 0;
-  border-left: 2px solid rgba(160, 235, 212, .38);
+  border-left: 2px solid rgba(112, 158, 250, .38);
 }
 .psychology-room-inner-node {
   display: grid;
@@ -1129,8 +1129,8 @@
   width: 30px;
   height: 30px;
   place-items: center;
-  background: #a9ecda;
-  color: #10232b;
+  background: #aac4ff;
+  color: #121b2c;
   border-radius: 50%;
   font-size: 12px;
   font-weight: 800;
@@ -1139,11 +1139,11 @@
   min-width: 0;
   padding: 11px 13px;
   border-radius: 12px;
-  border: 1px solid rgba(180, 234, 224, .19);
+  border: 1px solid rgba(170, 196, 255, .19);
   background: #22343d;
 }
 .psychology-room-inner-node strong {
-  color: #b7f1e2;
+  color: #aac4ff;
   font-size: 12px;
 }
 .psychology-room-inner-node p {
@@ -1160,9 +1160,9 @@
   padding: 12px 14px;
   min-height: 44px;
   border-radius: 12px;
-  border: 1px solid rgba(170, 237, 216, .3);
-  background: #1a343a;
-  color: #c0f2e5;
+  border: 1px solid rgba(170, 196, 255, .3);
+  background: #141e30;
+  color: #aac4ff;
   font: inherit;
   text-align: left;
   cursor: pointer;
@@ -1176,13 +1176,13 @@
 .psychology-room-inner-picker strong { font-size: 14px; }
 .psychology-room-inner-open:hover,
 .psychology-room-inner-picker:hover {
-  background: #25484c;
-  border-color: #a0f1df;
+  background: #172236;
+  border-color: #709efa;
 }
 .psychology-room-inner-map button:focus-visible,
 .psychology-room-personal-overview button:focus-visible,
 .psychology-room-inner-action button:focus-visible {
-  outline: 2px solid #a9ecda;
+  outline: 2px solid #aac4ff;
   outline-offset: 3px;
 }
 @media (max-width: 560px) {
@@ -1210,7 +1210,7 @@
    These lines communicate only a manually chosen relation, never a diagnosis. */
 .psychology-room-inner-links {
   min-width: 0;
-  border-top: 1px solid rgba(170, 237, 216, .24);
+  border-top: 1px solid rgba(170, 196, 255, .24);
   padding-top: 16px;
 }
 .psychology-room-inner-link-list {
@@ -1224,8 +1224,8 @@
   display: grid;
   gap: 11px;
   min-width: 0;
-  border: 1px solid rgba(170, 237, 216, .28);
-  background: #162931;
+  border: 1px solid rgba(170, 196, 255, .28);
+  background: #131c2e;
   border-radius: 15px;
   padding: 13px;
 }
@@ -1240,7 +1240,7 @@
   padding: 11px 12px;
   background: #263943;
   border-radius: 11px;
-  color: #f1f7f4;
+  color: #eef2fa;
   overflow-wrap: anywhere;
   line-height: 1.45;
 }
@@ -1250,7 +1250,7 @@
   justify-items: center;
   font-weight: 700;
   font-size: 12px;
-  color: #a9f0df;
+  color: #aac4ff;
   text-align: center;
 }
 .psychology-room-inner-link > button {
@@ -1269,9 +1269,9 @@
   min-width: 0;
   min-height: 46px;
   padding: 10px 12px;
-  color: #f3f7f5;
+  color: #eef2fa;
   background: #20343e;
-  border: 1px solid rgba(170, 237, 216, .44);
+  border: 1px solid rgba(170, 196, 255, .44);
   border-radius: 11px;
   font: inherit;
 }
@@ -1290,23 +1290,23 @@
   min-width: 0;
   display: grid;
   gap: 10px;
-  border: 1px solid rgba(169,236,218,.3);
+  border: 1px solid rgba(170, 196, 255, .3);
   background: #14242d;
   padding: 14px;
   border-radius: 16px;
 }
-.psychology-room-map-section h4 { margin: 0; color: #c5f3e8; }
+.psychology-room-map-section h4 { margin: 0; color: #aac4ff; }
 .psychology-room-map-viewport {
   min-width: 0;
   width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
   border-radius: 12px;
-  border: 1px solid rgba(169,236,218,.24);
+  border: 1px solid rgba(170, 196, 255, .24);
   scrollbar-width: thin;
 }
 .psychology-room-map-viewport:focus-visible {
-  outline: 2px solid #a9ecda;
+  outline: 2px solid #aac4ff;
   outline-offset: 3px;
 }
 .psychology-room-map-stage {
@@ -1314,8 +1314,8 @@
   min-width: 700px;
   height: 560px;
   position: relative;
-  background-color: #10232b;
-  background-image: radial-gradient(rgba(182,239,221,.18) 1px, transparent 1px);
+  background-color: #121b2c;
+  background-image: radial-gradient(rgba(170, 196, 255, .18) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 .psychology-room-map-edges {
@@ -1326,7 +1326,7 @@
   pointer-events: none;
 }
 .psychology-room-map-edge {
-  stroke: #a9ecda;
+  stroke: #aac4ff;
   stroke-width: 2;
   vector-effect: non-scaling-stroke;
   opacity: .8;
@@ -1343,10 +1343,10 @@
   max-height: 100px;
   overflow: hidden;
   padding: 12px;
-  border: 1px solid rgba(189,248,230,.7);
+  border: 1px solid rgba(170, 196, 255, .7);
   border-radius: 12px;
-  background: #24444a;
-  color: #f1fbf7;
+  background: #162236;
+  color: #eef2fa;
   box-shadow: 0 5px 14px rgba(0,0,0,.25);
   font: inherit;
   font-size: 13px;
@@ -1358,14 +1358,14 @@
 }
 .psychology-room-map-node:active { cursor: grabbing; }
 .psychology-room-map-node:focus-visible {
-  outline: 3px solid #d7fff1;
+  outline: 3px solid #eef2fa;
   outline-offset: 2px;
   z-index: 2;
 }
 .psychology-room-map-node-grip {
   flex: none;
   font-size: 20px;
-  color: #a9ecda;
+  color: #aac4ff;
 }
 .psychology-room-map-node-title {
   display: -webkit-box;
@@ -1399,17 +1399,17 @@
   flex-wrap: wrap;
   padding: 11px;
   border-radius: 12px;
-  background: #20333b;
-  border: 1px solid rgba(170, 237, 216, .24);
+  background: #151f32;
+  border: 1px solid rgba(170, 196, 255, .24);
 }
 .psychology-room-map-group-item strong {
   flex: 1 1 120px;
   min-width: 0;
   overflow-wrap: anywhere;
-  color: #e6faf2;
+  color: #eef2fa;
 }
 .psychology-room-map-group-item > span:not(.psychology-room-map-group-dot) {
-  color: #b7d9d2;
+  color: #a9b8cf;
   font-size: 12px;
 }
 .psychology-room-map-group-item button { min-height: 44px; }
@@ -1418,7 +1418,7 @@
   height: 14px;
   flex: 0 0 14px;
   border-radius: 50%;
-  background: #9ec8d7;
+  background: #709efa;
 }
 .psychology-room-map-group-dot.group-1 { background: #82c9f4; }
 .psychology-room-map-group-dot.group-2 { background: #d6adfc; }
@@ -1429,12 +1429,12 @@
 .psychology-room-map-node[data-psych-group="group-1"] { border-color: #82c9f4; background: #1a3e55; }
 .psychology-room-map-node[data-psych-group="group-2"] { border-color: #d6adfc; background: #473552; }
 .psychology-room-map-node[data-psych-group="group-3"] { border-color: #f1b28e; background: #564038; }
-.psychology-room-map-node[data-psych-group="group-4"] { border-color: #90d5a3; background: #254a39; }
+.psychology-room-map-node[data-psych-group="group-4"] { border-color: #90d5a3; background: #162236; }
 .psychology-room-map-node[data-psych-group="group-5"] { border-color: #f4d47e; background: #53482b; }
 .psychology-room-map-node[data-psych-group="group-6"] { border-color: #b8bccb; background: #424651; }
 .psychology-room-map-group-label {
   display: block;
-  color: #f4fbf8;
+  color: #eef2fa;
   font-size: 11px;
   font-weight: 500;
   margin-top: 4px;
@@ -1449,11 +1449,11 @@
   box-sizing: border-box;
   width: 100%;
   min-height: 46px;
-  border: 1px solid rgba(170, 237, 216, .43);
+  border: 1px solid rgba(170, 196, 255, .43);
   border-radius: 10px;
   padding: 10px;
   background: #20343e;
-  color: #f3f7f5;
+  color: #eef2fa;
   font: inherit;
 }
 .psychology-room-map-groups form label {
@@ -1461,7 +1461,7 @@
   gap: 6px;
 }
 .psychology-room-map-timeline-list {
-  border-left: 2px solid rgba(170, 237, 216, .42);
+  border-left: 2px solid rgba(170, 196, 255, .42);
   margin-left: 11px;
 }
 .psychology-room-map-timeline-item {
@@ -1479,11 +1479,11 @@
   width: 11px;
   height: 11px;
   border-radius: 50%;
-  background: #a9ecda;
+  background: #aac4ff;
 }
 .psychology-room-map-timeline-date {
   font-size: 12px;
-  color: #b8e5da;
+  color: #aac4ff;
 }
 .psychology-room-map-timeline-item button {
   display: grid;
@@ -1509,8 +1509,8 @@
   gap: 11px;
   padding: 14px;
   border-radius: 14px;
-  border: 1px solid rgba(169,236,218,.24);
-  background: #182d35;
+  border: 1px solid rgba(170, 196, 255, .24);
+  background: #131d2f;
 }
 .psychology-room-private-backup .psychology-room-form label {
   display: grid;
@@ -1524,9 +1524,9 @@
   min-height: 44px;
   border-radius: 10px;
   padding: 10px;
-  border: 1px solid rgba(169,236,218,.35);
-  background: #203b43;
-  color: #f1f8f6;
+  border: 1px solid rgba(170, 196, 255, .35);
+  background: #152033;
+  color: #eef2fa;
   font: inherit;
 }
 .psychology-room-private-backup .psychology-room-backup-consent {
@@ -1540,7 +1540,7 @@
   min-height: 44px;
   box-sizing: border-box;
   cursor: pointer;
-  border: 1px solid rgba(169,236,218,.28);
+  border: 1px solid rgba(170, 196, 255, .28);
   border-radius: 12px;
 }
 .psychology-room-backup-restore[open] > summary { margin-bottom: 12px; }

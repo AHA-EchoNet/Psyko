@@ -38,6 +38,25 @@ for(const [name,engine,options] of [
    await page.goto(origin+'/');
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'PsykoRom');
+   const palette=await page.locator('.psykorom-app').evaluate(el=>{
+     const primary=el.querySelector('.psychology-room-hero-primary');
+     const style=getComputedStyle(primary);
+     return {background:style.backgroundColor,foreground:style.color,appBackground:getComputedStyle(el.querySelector('.psychology-room-panel')).backgroundColor};
+   });
+   assert.equal(palette.background,'rgb(36, 89, 204)');
+   assert.equal(palette.foreground,'rgb(255, 255, 255)');
+   assert.equal(palette.appBackground,'rgb(13, 20, 32)');
+
+   assert.equal(await page.locator('[role="dialog"],[aria-modal],.psychology-room-close,#open-room').count(),0,'no modal or close launcher');
+   assert.equal(await page.locator('main#psykorom-content').count(),1);
+   assert.equal(await page.locator('.psykorom-app').evaluate(el=>getComputedStyle(el).position),'static');
+   await page.keyboard.press('Escape');
+   assert.ok(await page.locator('#psychologyRoomTitle').isVisible(),'Escape cannot close the app');
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no horizontal page overflow');
+   await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
+   await page.waitForFunction(()=>window.scrollY>0);
+   assert.ok(await page.locator('.psychology-room-footer').isVisible(),'persistent navigation while scrolling');
+   await page.evaluate(()=>window.scrollTo(0,0));
    const footer=await page.locator('.psychology-room-footer').boundingBox();
    const viewport=page.viewportSize();
    assert.ok(footer&&footer.y>=0&&footer.y+footer.height<=viewport.height+2,'bottom navigation fits viewport');
