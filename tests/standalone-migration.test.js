@@ -111,3 +111,19 @@ test('restore rechecks destination after asynchronous decryption',async()=>{
  assert.equal(dest.getItem(keys[0]),'{"insight_points":99}');
  assert.ok(keys.slice(1).every(k=>dest.getItem(k)===null));
 });
+
+test('academy modules have valid existing chapter and resource references',()=>{
+ const read=name=>JSON.parse(fs.readFileSync('data/psychology/'+name+'.json','utf8'));
+ const academy=read('psykoakademiet'),theories=read('psychology_theories'),phenomena=read('psychology_phenomena'),tools=read('cbt_tools');
+ assert.equal(academy.modules.length,6);
+ const chapters=new Set(academy.modules.map(m=>m.chapter));
+ assert.equal(chapters.size,theories.chapters.length);
+ assert.equal(new Set(academy.modules.map(m=>m.id)).size,6);
+ for(const m of academy.modules){
+  assert.ok(theories.theories.some(t=>t.id===m.theory&&t.chapter_id===m.chapter));
+  assert.ok(phenomena.phenomena.some(t=>t.id===m.phenomenon));
+  if(m.tool)assert.ok(tools.tools.some(t=>t.id===m.tool));
+  assert.equal(m.questions.length,2);
+  for(const q of m.questions){assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);}
+ }
+});
