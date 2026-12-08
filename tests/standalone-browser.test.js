@@ -101,6 +101,28 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
    await page.locator('[data-psych-nav="home"]').click();
+
+   const beforeLab=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-lab]').click();
+   assert.equal(await page.locator('[data-lab-id]').count(),3);
+   await page.locator('[data-lab-id="anchor"]').click();
+   assert.match(await page.locator('.lab-difference').innerText(),/15 poeng/);
+   await page.locator('#lab-weight').selectOption('0');
+   assert.match(await page.locator('.lab-difference').innerText(),/0 poeng/);
+   await page.locator('[data-psych-back="lab"]').click();
+   await page.locator('[data-lab-id="recall"]').click();
+   assert.match(await page.locator('.lab-difference').innerText(),/-7 poeng/);
+   await page.locator('#lab-delay').selectOption('week');
+   assert.match(await page.locator('.lab-difference').innerText(),/25 poeng/);
+   await page.locator('[data-psych-back="lab"]').click();
+   await page.locator('[data-lab-id="confound"]').click();
+   assert.match(await page.locator('.lab-difference').innerText(),/-14 poeng/);
+   await page.locator('#lab-balance').selectOption('equal');
+   assert.match(await page.locator('.lab-difference').innerText(),/10 poeng/);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeLab);
+   await page.locator('[data-lab-theory]').click();
+   assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
+   await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="workbench"]').first().click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
