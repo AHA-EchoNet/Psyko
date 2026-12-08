@@ -210,6 +210,7 @@
         else if (target === "theories") renderTheoryList();
         else if (target === "phenomena") renderPhenomenaList();
         else if (target === "workbench") renderWorkbench();
+        else if (target === "life-history") renderLifeHistory();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
           const phenomenon = findById(dataCache?.phenomena || [], target.slice(11));
@@ -2391,6 +2392,63 @@
     });
   }
 
+  // User-curated timeline; original reflection text remains in the workbench.
+  function getLifeHistory() {
+    return getWorkbenchEntries().filter(e=>e.life_event && Number.isInteger(e.life_event.year) &&
+      e.life_event.year>=1000 && e.life_event.year<=9999 && typeof e.life_event.title==="string" && e.life_event.title.trim())
+      .sort((a,b)=>a.life_event.year-b.life_event.year||a.life_event.title.localeCompare(b.life_event.title,"nb"));
+  }
+  function setLifeEvent(id, event) {
+    const current=readWorkbenchForWrite();
+    if(!current.ok)return current;
+    const index=current.entries.findIndex(e=>e.id===id);
+    if(index<0)return {ok:false,reason:"not_found"};
+    const entry={...current.entries[index]};
+    if(event===null)delete entry.life_event;
+    else {
+      const year=Number(event.year),title=String(event.title||"").trim();
+      if(!Number.isInteger(year)||year<1000||year>new Date().getFullYear()||!title||title.length>120)return {ok:false,reason:"invalid_event"};
+      entry.life_event={year,title};
+    }
+    current.entries[index]=entry;
+    try {localStorage.setItem(STORAGE_KEYS.workbench,JSON.stringify(current.entries));return {ok:true};}
+    catch{return {ok:false,reason:"storage_failed"};}
+  }
+  function renderLifeHistory(editId=null) {
+    setActiveSection("profile");
+    const entries=getWorkbenchEntries(),events=getLifeHistory(),edit=entries.find(e=>e.id===editId);
+    setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">MIN LIVSHISTORIE</div><h3>En tidslinje du selv former</h3>
+      <p>Velg hvilke refleksjoner fra Tankeverkstedet du vil knytte til et år og en overskrift. Du bestemmer betydningen selv. Du trenger ikke beskrive belastende erfaringer.</p>
+      <p class="psychology-room-muted">Tidslinjen lagres på denne enheten i vanlig, ukryptert nettleserlagring. Bruk kryptert sikkerhetskopi ved behov. Ingen automatisk analyse eller opplasting.</p>
+      <button type="button" class="psychology-room-primary" data-life-new>Ny refleksjon i Tankeverkstedet →</button></section>
+      <section class="psychology-room-section"><h4>${edit?"Rediger tidslinjepunkt":"Legg en refleksjon på tidslinjen"}</h4>
+      ${entries.length?`<form class="psychology-room-form life-form" id="life-form">
+      <label>Refleksjon<select name="entry" required><option value="">Velg refleksjon</option>${entries.map(e=>`<option value="${escapeHtml(e.id)}"${e.id===editId?" selected":""}>${escapeHtml(e.situation.slice(0,100))}</option>`).join("")}</select></label>
+      <label>År (kan være omtrentlig)<input type="number" name="year" min="1000" max="${new Date().getFullYear()}" step="1" value="${edit?.life_event?.year||""}" required></label>
+      <label>Din egen overskrift<input name="title" maxlength="120" value="${escapeHtml(edit?.life_event?.title||"")}" required></label>
+      <button type="submit" class="psychology-room-primary">Lagre tidslinjepunkt</button><p id="life-status" role="status"></p></form>`:"<p>Lag først en refleksjon i Tankeverkstedet.</p>"}</section>
+      <section class="psychology-room-section"><h4>Mine valgte livshendelser · ${events.length}</h4>
+      <ol class="life-timeline">${events.map(e=>`<li><span class="life-year">${e.life_event.year}</span><article><h4>${escapeHtml(e.life_event.title)}</h4><p>${escapeHtml(e.situation.slice(0,240))}</p>
+      <div class="life-actions"><button type="button" class="psychology-room-back" data-life-open="${escapeHtml(e.id)}">Åpne refleksjon</button><button type="button" class="psychology-room-back" data-life-edit="${escapeHtml(e.id)}">Rediger</button><button type="button" class="psychology-room-back" data-life-remove="${escapeHtml(e.id)}">Fjern fra tidslinjen</button></div></article></li>`).join("")||"<li>Ingen valgte livshendelser ennå.</li>"}</ol>
+      <p class="psychology-room-muted">Å fjerne et tidslinjepunkt sletter ikke den opprinnelige refleksjonen eller kartforbindelsene.</p><button type="button" class="psychology-room-back" data-life-map>Mitt indre kart →</button></section>`));
+    bindBack();
+    document.querySelector("[data-life-new]")?.addEventListener("click",renderWorkbench);
+    document.querySelector("[data-life-map]")?.addEventListener("click",renderInnerMap);
+    document.querySelectorAll("[data-life-open]").forEach(b=>b.addEventListener("click",()=>renderWorkbenchEntry(b.dataset.lifeOpen)));
+    document.querySelectorAll("[data-life-edit]").forEach(b=>b.addEventListener("click",()=>renderLifeHistory(b.dataset.lifeEdit)));
+    document.querySelectorAll("[data-life-remove]").forEach(b=>b.addEventListener("click",()=>{
+      if(setLifeEvent(b.dataset.lifeRemove,null).ok)renderLifeHistory();
+      else window.showToast?.("Kunne ikke endre tidslinjen");
+    }));
+    const form=document.getElementById("life-form");
+    form?.addEventListener("submit",e=>{
+      e.preventDefault();const fields=new FormData(form);
+      const result=setLifeEvent(fields.get("entry"),{year:fields.get("year"),title:fields.get("title")});
+      if(result.ok)renderLifeHistory();else document.getElementById("life-status").textContent="Kunne ikke lagre. Kontroller år og overskrift.";
+    });
+  }
+
   function renderProfile() {
     setActiveSection("profile");
     const profile = getProfile();
@@ -2411,6 +2469,7 @@
       '<div class="psychology-room-inner-actions">' +
       '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
+      '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
       '</div></section>';
     const workbenchHtml = '<section class="psychology-room-section"><div class="psychology-room-section-heading"><h3>Tankeverkstedet mitt</h3></div>' +
       (workbenchEntries.length ? '<p class="psychology-room-muted">Åpne en tidligere situasjon for å se hele refleksjonen og legge til hva som skjedde etterpå.</p>' +
@@ -2432,6 +2491,7 @@
     bindPrivateBackup();
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
+    document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
       button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychOpenWorkbench));
     });
@@ -2465,6 +2525,8 @@
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
+    getLifeHistory,
+    setLifeEvent,
     getInnerMapIds,
     getInnerMapModel,
     getInnerMapLinks,
