@@ -127,3 +127,10 @@ button { cursor: pointer; }
 .research-theory-link { color:var(--psyche-accent); background:transparent; padding:7px 0; border:0; text-align:left; font-weight:700; min-height:44px; }
 #research-more[hidden] { display:none; }
 @media(max-width:560px) { .research-filters { grid-template-columns:minmax(0,1fr); } .research-source { padding:14px; } }
+
+/* Relationship room: explore alternatives, never score a person. */
+.relationship-options { display:grid; gap:10px; }
+.relationship-options button { min-height:48px; width:100%; line-height:1.5; }
+.relationship-options button[aria-pressed="true"] { border-color:#8ab1ff; background:#213354; color:#f1f5fb; }
+#relationship-feedback { background:#182232; border-left:3px solid #5484ec; padding:14px; line-height:1.6; min-height:64px; }
+.relationship-lesson section > button { min-height:44px; max-width:100%; white-space:normal; }
