@@ -10,7 +10,9 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
  const actual=(await readdir(root,{recursive:true,withFileTypes:true}))
   .filter(x=>x.isFile()).map(x=>relative(root,resolve(x.parentPath??x.path,x.name)).split(sep).join('/')).sort();
  assert.deepEqual(actual,[...publicFiles,'.nojekyll'].sort());
- const prefix='/PsykoRom/';
+ const repositoryName=process.env.GITHUB_REPOSITORY?.split('/').pop()||'Psyko';
+ assert.match(repositoryName,/^[A-Za-z0-9_.-]+$/);
+ const prefix='/'+repositoryName+'/';
  const server=createServer(async(req,res)=>{
   const pathname=new URL(req.url,'http://localhost').pathname;
   if(!pathname.startsWith(prefix)){res.writeHead(404).end();return;}
