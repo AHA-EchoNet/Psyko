@@ -127,3 +127,15 @@ button { cursor: pointer; }
 .research-theory-link { color:var(--psyche-accent); background:transparent; padding:7px 0; border:0; text-align:left; font-weight:700; min-height:44px; }
 #research-more[hidden] { display:none; }
 @media(max-width:560px) { .research-filters { grid-template-columns:minmax(0,1fr); } .research-source { padding:14px; } }
+
+/* Life history: explicit chronology, no inferred psychological narrative. */
+.life-form label { display:grid;gap:6px;min-width:0; }
+.life-form input,.life-form select { width:100%;min-width:0;min-height:44px;padding:10px;background:#111b29;color:#f1f5fb;border:1px solid #435879;border-radius:8px;font:inherit; }
+.life-timeline { list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid #435879;display:grid;gap:18px; }
+.life-timeline li { position:relative;min-width:0; }
+.life-year { display:block;color:#a8c4ff;font-weight:700;margin-bottom:8px; }
+.life-year::before { content:"";position:absolute;left:-23px;top:6px;width:12px;height:12px;background:#5484ec;border-radius:50%; }
+.life-timeline article { padding:16px;border:1px solid var(--psyche-border);background:var(--psyche-surface);border-radius:12px;overflow-wrap:anywhere; }
+.life-timeline h4 { margin:0; }
+.life-actions { display:flex;flex-wrap:wrap;gap:8px; }
+.life-actions button { margin:0;min-height:44px; }
