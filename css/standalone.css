@@ -1,8 +1,8 @@
 html { color-scheme: dark; scroll-padding-top: 80px; scroll-padding-bottom: 92px; }
-body { margin: 0; background: #10151d; color: #f1f7f4; font: 16px system-ui, sans-serif; }
+body { margin: 0; background: #0d1420; color: #f1f5fb; font: 16px system-ui, sans-serif; }
 * { box-sizing: border-box; }
 #start { padding: 24px; }
-a { color: #a9f0df; }
+a { color: #a8c4ff; }
 button { cursor: pointer; }
 .psychology-room-overlay.psykorom-app {
   position: static; inset: auto; display: block; padding: 0;
@@ -44,3 +44,46 @@ button { cursor: pointer; }
   .psykorom-app .psychology-room-footer button { font-size: 10px; }
   .psykorom-app .psychology-room-journey-item { min-height: 145px; }
 }
+
+/* Independent app identity: one clear accent, neutral professional surfaces.
+   User-assigned map group colors retain their semantic distinction. */
+.psykorom-app {
+  --psyche-bg: #0d1420;
+  --psyche-surface: #182232;
+  --psyche-border: #2c394b;
+  --psyche-text: #f1f5fb;
+  --psyche-muted: #b2bfd1;
+  --psyche-accent: #9bbcff;
+  --psyche-violet: #b4b9db;
+  --psyko-primary: #2459cc;
+  --psyko-primary-hover: #1d49aa;
+}
+.psykorom-app .psychology-room-panel { background: var(--psyche-bg); }
+.psykorom-app .psychology-room-header,
+.psykorom-app .psychology-room-footer { background: #111b29; border-color: var(--psyche-border); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.psykorom-app .psychology-room-header-logo { background: #1e3f80; border-color: #4065a9; color: #fff; border-radius: 10px; }
+.psykorom-app .psychology-room-header .psychology-room-kicker { color: #a9b8d0; }
+.psykorom-app .psychology-room-hero { background: #16243b; border-color: #334663; border-radius: 14px; }
+.psykorom-app .psychology-room-hero::after { color: rgba(175, 197, 237, .06); }
+.psykorom-app .psychology-room-hero h3 em { color: #a8c4ff; font-family: inherit; font-style: normal; font-weight: inherit; }
+.psykorom-app .psychology-room-spark { background: #8ab1ff; box-shadow: none; }
+.psykorom-app :is(.psychology-room-primary,.psychology-room-hero-primary,.psychology-room-actions button) {
+  background: var(--psyko-primary); border: 1px solid #426ed4; color: #fff; border-radius: 9px;
+}
+.psykorom-app :is(.psychology-room-primary,.psychology-room-hero-primary,.psychology-room-actions button):hover {
+  background: var(--psyko-primary-hover); color: #fff;
+}
+.psykorom-app :is(.psychology-room-hero-secondary,.psychology-room-continue-button,.psychology-room-related-action) {
+  color: #d6e4ff; background: #1d2c44; border-color: #435879; border-radius: 9px;
+}
+.psykorom-app :is(.psychology-room-hero-secondary,.psychology-room-continue-button,.psychology-room-related-action):hover {
+  background: #293d5d; color: #fff;
+}
+.psykorom-app .psychology-room-journey-item,
+.psykorom-app .psychology-room-featured-card,
+.psykorom-app .psychology-room-continue { background: var(--psyche-surface); border-color: var(--psyche-border); border-radius: 12px; color: var(--psyche-text); }
+.psykorom-app .psychology-room-featured-card:hover { background: #22324b; border-color: #678ed6; }
+.psykorom-app :is(.psychology-room-featured-number,.psychology-room-featured-arrow,.psychology-room-eyebrow,.psychology-room-journey-index) { color: var(--psyche-accent); }
+.psykorom-app .psychology-room-footer button[aria-current="page"] { color: #b4ceff; background: #213354; border-color: #344c74; }
+.psykorom-app .psychology-room-footer button svg { filter: none; }
+.psykorom-app :is(button,a,input,textarea,select,summary):focus-visible { outline-color: #a8c4ff; }
