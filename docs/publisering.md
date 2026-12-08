@@ -16,7 +16,7 @@ Arbeidsflyten kjøres manuelt. Den kjører syntakskontroll, refleksjons- og migr
 - Test den publiserte adressen på fysisk iPad.
 - Test kryptert eksport fra det gamle domenet og import på det nye domenet, med syntetiske notater.
 - Verifiser AHA-kontohvelvet separat; det er fortsatt en pilot.
-- Aktivitetsprofil, screeninghistorikk, frie refleksjoner og 7-dagersløp omfattes ikke av dagens krypterte fil. Behold den gamle appen inntil migreringsomfanget er avklart.
+- Standardarkivet omfatter Tankeverksted og Mitt indre kart. Det separate komplette arkivet omfatter alle sju lokale datalagre, inkludert aktivitetsprofil, screeninghistorikk, refleksjoner og 7-dagersløp. Behold gammel app og originaldata til praktisk migreringstest er godkjent. Komplett arkiv må ikke lastes opp til AHA-piloten.
 - Lokal lagring er ikke kryptert. Ikke legg inn sensitive opplysninger i en offentlig testversjon.
 - Ikke fjern den gamle inngangen eller lokal lagring.
 

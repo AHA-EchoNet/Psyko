@@ -10,3 +10,7 @@ History Go og PsykoRom har forskjellige nettleser-origins. Ikke slett eksisteren
 Denne filen inneholder ikke øvrig aktivitetsprofil, screeninghistorikk, 7-dagersløp eller øvrige refleksjonslagre. Disse trenger en egen migreringsløsning. Kontohvelvets pilot må verifiseres separat. Lokale notater er ikke kryptert i nettleseren.
 
 Test med syntetiske opplysninger, ikke personlige helseopplysninger. GitHub Pages er ikke aktivert av denne endringen.
+
+## Komplett arkiv (1.4, under testing)
+
+Velg «Inkluder hele den lokale historikken» ved eksport, og «Filen er et komplett PsykoRom-arkiv» ved import. Alle sju lokale PsykoRom-lagre må være tomme i målappen. Lukk andre faner. Behold originalen. Det komplette arkivet inkluderer screening og andre private data: ikke last det opp i AHA-piloten eller GitHub. Det gamle arkivformatet for Tankeverksted og kart er fortsatt standard. Eksport fra History Go krever den tilsvarende kildeoppdateringen.

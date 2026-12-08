@@ -34,3 +34,80 @@ test('all seven local data sources are valid JSON',()=>{
  const data=JSON.parse(fs.readFileSync('data/psychology/'+name+'.json','utf8'));assert.ok(data&&typeof data==='object');
  }
 });
+
+const keys=Array.from(api.fullKeys);
+const fixtures=[
+ {insight_points:4,completed_sessions:1,last_session_at:'2026-12-08',screening:{synthetic:25},psychology_competence:0},
+ [{id:'session-1',type:'screening',title:'Synthetic',source_id:'test',reflection:'',answers:{q1:2},dimensions:{synthetic:25},top_score:25}],
+ [{id:'insight-1',type:'journal',title:'Synthetic',reflection:'Private synthetic journal text'}],
+ {path:{path_id:'path',current_day:2,completed_days:[1],started_at:'2026-12-08',workbench_entry_id:'note'}},
+ {path:{1:{reflection:'Synthetic path reflection',updated_at:'2026-12-08'}}},
+ [{id:'note',situation:'Synthetic situation'}],
+ {version:4,selected_ids:['note'],links:[],layout:{note:{x:.4,y:.5}},groups:[],assignments:{}}
+];
+const raw=Object.fromEntries(keys.map((key,i)=>[key,JSON.stringify(fixtures[i])]));
+test('full archive transfers all seven stores, excluding unrelated data and without modifying source',async()=>{
+ const source=storage({...raw,unrelated:'unrelated private data'});
+ const file=await api.exportFullEncrypted(source,password);
+ assert.equal(file.count,7);
+ assert.equal(JSON.parse(file.text).format,api.fullFormat);
+ assert.ok(!file.text.includes('Private synthetic journal text'));
+ const dest=storage({unrelated:'keep me'});
+ await assert.rejects(api.restoreFullEncrypted(dest,file.text,'wrong-password-123'),e=>e.code==='cannot_decrypt');
+ assert.ok(keys.every(k=>dest.getItem(k)===null));
+ await assert.rejects(api.decryptBackup(file.text,password),e=>e.code==='invalid_file');
+ await api.restoreFullEncrypted(dest,file.text,password);
+ for(const key of keys){assert.deepEqual(JSON.parse(dest.getItem(key)),JSON.parse(raw[key]));assert.equal(source.getItem(key),raw[key]);}
+ assert.equal(dest.getItem('unrelated'),'keep me');
+ await assert.rejects(api.restoreFullEncrypted(dest,file.text,password),e=>e.code==='archive_not_empty');
+});
+test('full archive rejects malformed data, nonempty target and rolls back simulated quota failure',async()=>{
+ await assert.rejects(api.exportFullEncrypted(storage({...raw,[keys[1]]:'[null]'}),password),e=>e.code==='invalid_backup');
+ const file=await api.exportFullEncrypted(storage(raw),password);
+ const occupied=storage({[keys[4]]:'{}'});
+ await assert.rejects(api.restoreFullEncrypted(occupied,file.text,password),e=>e.code==='archive_not_empty');
+ assert.equal(occupied.getItem(keys[4]),'{}');
+ const dest=storage({unrelated:'preserved'});
+ const set=dest.setItem;
+ dest.setItem=(k,v)=>{if(k===keys[3])throw Error('synthetic quota');set(k,v);};
+ await assert.rejects(api.restoreFullEncrypted(dest,file.text,password),e=>e.code==='storage_failed');
+ assert.ok(keys.every(k=>dest.getItem(k)===null));assert.equal(dest.getItem('unrelated'),'preserved');
+});
+test('legacy backup remains separate and absent stores remain absent',async()=>{
+ const source=storage({[keys[5]]:raw[keys[5]]});
+ const old=await api.exportEncrypted(source,password);
+ await assert.rejects(api.decryptFullArchive(old.text,password),e=>e.code==='invalid_file');
+ const full=await api.exportFullEncrypted(source,password);
+ const dest=storage();await api.restoreFullEncrypted(dest,full.text,password);
+ assert.equal(dest.getItem(keys[5]),raw[keys[5]]);
+ assert.ok(keys.filter(k=>k!==keys[5]).every(k=>dest.getItem(k)===null));
+});
+
+test('full export rejects corrupt null or malformed stored JSON',async()=>{
+ for(const key of keys) {
+   const source=storage({...raw,[key]:'null'});
+   await assert.rejects(api.exportFullEncrypted(source,password),e=>e.code==='invalid_stored_data');
+   assert.equal(source.getItem(key),'null');
+ }
+ await assert.rejects(api.exportFullEncrypted(storage({[keys[0]]:'{'}),password),e=>e.code==='invalid_stored_data');
+});
+test('tampered ciphertext is rejected without writing any local data',async()=>{
+ const file=await api.exportFullEncrypted(storage(raw),password);
+ const envelope=JSON.parse(file.text);
+ const bytes=Buffer.from(envelope.data,'base64');
+ bytes[0]^=1;
+ envelope.data=bytes.toString('base64');
+ const dest=storage({unrelated:'keep'});
+ await assert.rejects(api.restoreFullEncrypted(dest,JSON.stringify(envelope),password),e=>e.code==='cannot_decrypt');
+ assert.ok(keys.every(k=>dest.getItem(k)===null));
+ assert.equal(dest.getItem('unrelated'),'keep');
+});
+test('restore rechecks destination after asynchronous decryption',async()=>{
+ const file=await api.exportFullEncrypted(storage(raw),password);
+ const dest=storage();
+ const pending=api.restoreFullEncrypted(dest,file.text,password);
+ dest.setItem(keys[0],'{"insight_points":99}');
+ await assert.rejects(pending,e=>e.code==='archive_not_empty');
+ assert.equal(dest.getItem(keys[0]),'{"insight_points":99}');
+ assert.ok(keys.slice(1).every(k=>dest.getItem(k)===null));
+});
