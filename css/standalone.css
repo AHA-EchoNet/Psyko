@@ -88,6 +88,24 @@ button { cursor: pointer; }
 .psykorom-app .psychology-room-footer button svg { filter: none; }
 .psykorom-app :is(button,a,input,textarea,select,summary):focus-visible { outline-color: #a8c4ff; }
 
+
+/* Laboratory: transparent synthetic experiments, accessible native controls. */
+.lab-controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+.lab-controls label { display:grid; gap:6px; font-size:14px; }
+.lab-controls select { width:100%; min-width:0; min-height:44px; background:#111b29; color:#f1f5fb; border:1px solid #435879; border-radius:8px; padding:10px; font:inherit; }
+.lab-results { display:grid; gap:16px; padding:16px; border:1px solid var(--psyche-border); border-radius:12px; background:var(--psyche-surface); }
+.lab-bar { display:grid; gap:8px; }
+.lab-bar > div { display:flex; justify-content:space-between; align-items:start; gap:12px; }
+.lab-bar meter { width:100%; height:20px; }
+.lab-bar meter::-webkit-meter-bar { background:#101a28; border:0; border-radius:5px; }
+.lab-bar meter::-webkit-meter-optimum-value { background:#5484ec; border-radius:5px; }
+.lab-bar meter::-moz-meter-bar { background:#5484ec; }
+.lab-difference { color:#b4ceff; font-weight:700; margin:0; }
+.lab-table { width:100%; border-collapse:collapse; table-layout:fixed; font-size:14px; }
+.lab-table caption { text-align:left; color:var(--psyche-muted); margin-bottom:12px; }
+.lab-table th,.lab-table td { padding:10px 4px; text-align:left; border-bottom:1px solid var(--psyche-border); overflow-wrap:anywhere; }
+@media(max-width:560px){ .lab-results { padding:12px; } .lab-table { font-size:12px; } }
+
 /* PsykoAkademiet: academic progress is separate from personal wellbeing. */
 .psykorom-app .psychology-room-footer { grid-template-columns: repeat(6,minmax(0,1fr)); }
 .academy-intro { margin-top: 0; padding: clamp(16px,3vw,28px); border: 1px solid var(--psyche-border); border-radius: 12px; background: var(--psyche-surface); }
@@ -134,3 +152,15 @@ button { cursor: pointer; }
 .relationship-options button[aria-pressed="true"] { border-color:#8ab1ff; background:#213354; color:#f1f5fb; }
 #relationship-feedback { background:#182232; border-left:3px solid #5484ec; padding:14px; line-height:1.6; min-height:64px; }
 .relationship-lesson section > button { min-height:44px; max-width:100%; white-space:normal; }
+
+/* Life history: explicit chronology, no inferred psychological narrative. */
+.life-form label { display:grid;gap:6px;min-width:0; }
+.life-form input,.life-form select { width:100%;min-width:0;min-height:44px;padding:10px;background:#111b29;color:#f1f5fb;border:1px solid #435879;border-radius:8px;font:inherit; }
+.life-timeline { list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid #435879;display:grid;gap:18px; }
+.life-timeline li { position:relative;min-width:0; }
+.life-year { display:block;color:#a8c4ff;font-weight:700;margin-bottom:8px; }
+.life-year::before { content:"";position:absolute;left:-23px;top:6px;width:12px;height:12px;background:#5484ec;border-radius:50%; }
+.life-timeline article { padding:16px;border:1px solid var(--psyche-border);background:var(--psyche-surface);border-radius:12px;overflow-wrap:anywhere; }
+.life-timeline h4 { margin:0; }
+.life-actions { display:flex;flex-wrap:wrap;gap:8px; }
+.life-actions button { margin:0;min-height:44px; }
