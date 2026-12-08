@@ -87,3 +87,27 @@ button { cursor: pointer; }
 .psykorom-app .psychology-room-footer button[aria-current="page"] { color: #b4ceff; background: #213354; border-color: #344c74; }
 .psykorom-app .psychology-room-footer button svg { filter: none; }
 .psykorom-app :is(button,a,input,textarea,select,summary):focus-visible { outline-color: #a8c4ff; }
+
+/* PsykoAkademiet: academic progress is separate from personal wellbeing. */
+.psykorom-app .psychology-room-footer { grid-template-columns: repeat(6,minmax(0,1fr)); }
+.academy-intro { margin-top: 0; padding: clamp(16px,3vw,28px); border: 1px solid var(--psyche-border); border-radius: 12px; background: var(--psyche-surface); }
+.academy-intro h3 { margin: 4px 0; font-size: clamp(24px,4vw,34px); }
+.academy-intro p { line-height: 1.6; }
+.academy-intro label { display: grid; gap: 8px; font-weight: 650; }
+.academy-intro progress { width: 100%; height: 12px; accent-color: #5484ec; }
+.academy-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.academy-module { display: grid; gap: 8px; align-content: start; min-height: 140px; overflow-wrap: anywhere; }
+.academy-module strong { font-size: 19px; }
+.academy-module span:first-child,.academy-module span:last-child { color: var(--psyche-accent); font-size: 12px; font-weight: 650; }
+.academy-lesson { max-width: 860px; margin: 0 auto; }
+.academy-question { min-width: 0; display: grid; gap: 10px; }
+.academy-question legend { font-weight: 650; max-width: 100%; overflow-wrap: anywhere; }
+.academy-question label { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; padding: 10px; border-radius: 8px; background: #152033; }
+.academy-question input { flex: none; margin-top: 4px; accent-color: #5484ec; }
+.academy-question p:empty { display: none; }
+.academy-question p { margin: 0; color: #c5d7ff; }
+#academy-result { color: #d6e4ff; }
+@media (max-width: 560px) {
+ .academy-grid { grid-template-columns: minmax(0,1fr); }
+ .psykorom-app .psychology-room-footer button { font-size: 9px; }
+}
