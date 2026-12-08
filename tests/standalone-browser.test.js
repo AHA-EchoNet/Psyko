@@ -65,6 +65,24 @@ for(const [name,engine,options] of [
     await nav.click();
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.equal(await page.locator('[data-academy-module]').count(),6);
+   await page.locator('[data-academy-module="metode"]').click();
+   assert.equal(await page.locator('[data-academy-theory]').count(),9);
+   await page.locator('input[name="academy_0"][value="1"]').check();
+   await page.locator('input[name="academy_1"][value="1"]').check();
+   await page.locator('#academy-quiz button[type="submit"]').click();
+   assert.match(await page.locator('#academy-result').innerText(),/1 av 2/);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getProfile().insight_points),0);
+   await page.locator('input[name="academy_0"][value="0"]').check();
+   await page.locator('#academy-quiz button[type="submit"]').click();
+   assert.match(await page.locator('#academy-result').innerText(),/Modulen er fullført/);
+   await page.locator('#academy-quiz button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==="academy_lesson").length),1);
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
+   await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="workbench"]').first().click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
@@ -106,6 +124,8 @@ for(const [name,engine,options] of [
     await restore.locator('button[type=submit]').click();
     await dest.waitForFunction(()=>window.PsychologyRoom.getWorkbenchEntries().length===1);
     assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+    await dest.locator('[data-psych-nav="academy"]').click();
+    assert.match(await dest.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
    } finally {await target.close();}
    assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
   }finally{await browser.close();}

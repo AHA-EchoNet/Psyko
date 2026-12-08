@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "title": "PsykoAkademiet",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "Psykologi som vitenskap",
+      "goal": "Skille mellom måling, teori og gyldige konklusjoner.",
+      "case": "En skole bruker et nytt spørreskjema. Elevene svarer omtrent likt to ganger, men ingen har undersøkt om skjemaet faktisk måler det skolen ønsker.",
+      "questions": [
+        {
+          "prompt": "Hva forteller stabile svar først og fremst?",
+          "options": [
+            "At målingen kan være pålitelig.",
+            "At skjemaet er diagnostisk gyldig.",
+            "At alle elever har samme egenskaper."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Stabilitet er en form for pålitelighet.",
+            "Validitet krever egne bevis.",
+            "Like måleegenskaper betyr ikke like mennesker."
+          ]
+        },
+        {
+          "prompt": "Hva må undersøkes videre?",
+          "options": [
+            "Bare hvor raskt elevene svarer.",
+            "Om tolkningen av skåren er gyldig for formålet.",
+            "Om alle skårer er høye."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hastighet viser ikke i seg selv validitet.",
+            "Validitet handler om begrunnelsen for tolkning og bruk.",
+            "Høye skårer beviser ikke at riktig konstrukt måles."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias"
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Tenkning og beslutninger",
+      "goal": "Forstå heuristikker uten å stemple mennesker som irrasjonelle.",
+      "case": "To grupper vurderer samme tilbud, men får ulike startverdier som referanse. Gjennomsnittsvurderingene blir forskjellige.",
+      "questions": [
+        {
+          "prompt": "Hva er en relevant hypotese?",
+          "options": [
+            "Alle deltakere mangler logikk.",
+            "Startverdien kan påvirke vurderingen.",
+            "Tilbudet må være objektivt forskjellig."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En gruppeeffekt sier ikke dette om enkeltpersoner.",
+            "En mulig ankereffekt kan undersøkes eksperimentelt.",
+            "Tilbudet er det samme; referansen varierer."
+          ]
+        },
+        {
+          "prompt": "Hvordan vurderes en heuristikk faglig?",
+          "options": [
+            "Alltid som en feil.",
+            "Ut fra én persons resultat alene.",
+            "I lys av oppgaven, informasjonen og beslutningsmiljøet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En enkel regel kan også være nyttig.",
+            "Ett resultat gir begrenset grunnlag.",
+            "Konteksten er avgjørende for om regelen fungerer."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1"
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Utvikling og læring",
+      "goal": "Skille mellom opplevd mestring og kunnskap som kan hentes fram senere.",
+      "case": "To elever øver like lenge. Den ene leser teksten på nytt, den andre prøver å forklare den uten å se og fordeler øvingen over flere dager.",
+      "questions": [
+        {
+          "prompt": "Hva er den mest informative måten å sammenligne læringen på?",
+          "options": [
+            "Spørre hvem som synes teksten virker kjent.",
+            "Teste gjenhenting etter et tidsrom.",
+            "Telle antall sider i teksten."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Gjenkjennelse er ikke det samme som varig læring.",
+            "En senere test kan vise hva som faktisk huskes.",
+            "Sidetal måler ikke læringsutbytte."
+          ]
+        },
+        {
+          "prompt": "Hva bør vi unngå å konkludere med?",
+          "options": [
+            "At én metode alltid virker best for alle.",
+            "At oppgavens vanskelighet kan påvirke resultatet.",
+            "At forkunnskaper kan spille en rolle."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ingen metode er universelt best.",
+            "Vanskelighet er en relevant betingelse.",
+            "Forkunnskaper påvirker også læringssituasjonen."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne"
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "Mennesket i gruppen",
+      "goal": "Undersøke sosial påvirkning som et situasjonsavhengig fenomen.",
+      "case": "En gruppe svarer høyt på en enkel oppgave. En deltaker endrer svaret sitt etter å ha hørt flertallet.",
+      "questions": [
+        {
+          "prompt": "Hva kan dette illustrere?",
+          "options": [
+            "En fast personlighetstype.",
+            "En sikker diagnose.",
+            "Sosial påvirkning på et svar."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Én situasjon fastslår ikke personlighet.",
+            "Dette er ikke diagnostisk informasjon.",
+            "Atferden kan undersøkes som mulig konformitet."
+          ]
+        },
+        {
+          "prompt": "Hva gjør en sammenligning mer informativ?",
+          "options": [
+            "Bruke samme oppgave med og uten gruppetrykk.",
+            "Anta samme effekt i alle kulturer.",
+            "Bare registrere flertallets mening."
+          ],
+          "correct": 0,
+          "feedback": [
+            "En kontrollert sammenligning kan belyse betydningen av situasjonen.",
+            "Effekten varierer mellom kontekster.",
+            "Flertallet alene sier lite om påvirkningen på deltakeren."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning"
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Belastning, støtte og resiliens",
+      "goal": "Forstå tilpasning i samspill med relasjoner og omgivelser.",
+      "case": "To fiktive personer opplever lignende belastninger, men har svært ulike støttenettverk og praktiske ressurser.",
+      "questions": [
+        {
+          "prompt": "Hvilket perspektiv passer best?",
+          "options": [
+            "Resiliens er en uforanderlig egenskap.",
+            "Tilpasning kan avhenge av ressurser, relasjoner og miljø.",
+            "De to personene vil nødvendigvis reagere likt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resiliens er ikke en fast rangering av mennesker.",
+            "Resiliens forstås i samspill med betingelsene rundt personen.",
+            "Lignende belastning betyr ikke lik tilpasning."
+          ]
+        },
+        {
+          "prompt": "Hva kan en observasjonsstudie alene ikke sikkert avgjøre?",
+          "options": [
+            "Om forskerne har registrert støtte.",
+            "Om deltakerne har ulike erfaringer.",
+            "Om én bestemt faktor forårsaket et individuelt utfall."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Støtte kan registreres.",
+            "Ulike erfaringer kan observeres.",
+            "Sammenheng alene beviser ikke årsak."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons"
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Psykisk helse og faglige modeller",
+      "goal": "Forstå flere forklaringsnivåer uten å gjøre en personlig utredning.",
+      "case": "En fiktiv person sover dårlig i en periode med mye arbeid, uregelmessige rutiner og lite sosial støtte.",
+      "questions": [
+        {
+          "prompt": "Hvilket spørsmål passer den biopsykososiale modellen?",
+          "options": [
+            "Hvilke biologiske, psykologiske og sosiale forhold kan undersøkes?",
+            "Hvilken enkeltfaktor må være årsaken?",
+            "Hvilken diagnose følger automatisk?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Modellen åpner for flere nivåer som må undersøkes.",
+            "Modellen angir ikke én ferdig årsak.",
+            "En slik kort beskrivelse kan ikke gi en diagnose."
+          ]
+        },
+        {
+          "prompt": "Hva er modellens begrensning?",
+          "options": [
+            "Den kan ikke brukes til å stille forskningsspørsmål.",
+            "Den angir ikke hvor mye hver faktor bidrar i en bestemt situasjon.",
+            "Den utelukker sosiale forhold."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Modellen kan hjelpe med å formulere spørsmål.",
+            "Konkrete forklaringer krever egne undersøkelser.",
+            "Sosiale forhold er en del av modellen."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering"
+    }
+  ]
+}
