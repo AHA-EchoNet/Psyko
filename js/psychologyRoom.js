@@ -205,6 +205,7 @@
           if (theory) renderTheoryDetail(theory);
           else renderTheoryList();
         }
+        else if (target === "lab") renderLaboratory();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
         else if (target === "phenomena") renderPhenomenaList();
@@ -1495,13 +1496,80 @@
       <h3>Psykologi som fag</h3><p>Selvstudium gjennom fagstoff, fiktive eksempler og kunnskapskontroll. Dette er ikke en formell utdanning eller klinisk vurdering.</p>
       <label>Fullførte grunnmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
+      <button type="button" class="psychology-room-back" data-open-lab="1">Psykologilaboratoriet →</button>
       <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>MODUL ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
     bindBack();
+    document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
       const module=modules.find(m=>m.id===button.dataset.academyModule);
       if(module) renderAcademyModule(module);
     }));
   }
+
+  // All laboratory numbers are illustrative, generated from explicit toy models.
+  // No actual participants, assessment of the user, storage or network requests.
+  const LAB_EXPERIMENTS = [
+    {id:"anchor",title:"Ankereffekt",theory:"heuristikker",question:"Hvordan kan en startverdi påvirke en vurdering?",description:"Sammenlign to fiktive grupper som får ulike referanseverdier."},
+    {id:"recall",title:"Læring og hukommelse",theory:"hukommelse_gjenhenting",question:"Hvorfor måler vi læring også etter en forsinkelse?",description:"Sammenlign to oppdiktede øvingsgrupper på ulike tidspunkter."},
+    {id:"confound",title:"Sammenheng eller årsak?",theory:"psykometri_validitet",question:"Kan et samlet gjennomsnitt skjule viktige forskjeller?",description:"Undersøk hvordan ulik fordeling av forkunnskaper påvirker en sammenligning."}
+  ];
+  function renderLaboratory() {
+    setActiveSection("academy");
+    setContent(shell(backButton("academy")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">PSYKOLOGILABORATORIET · METODEVERKSTED</div><h3>Undersøk, varier, sammenlign</h3>
+      <p>Her kan du manipulere variabler og undersøke hvordan resultatene endrer seg. Alle tall er konstruerte undervisningsdata, ikke resultater fra virkelige forskningsstudier. Ingen personlige svar lagres.</p></section>
+      <section class="academy-grid">${LAB_EXPERIMENTS.map((lab,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-lab-id="${lab.id}"><span>EKSPERIMENT ${i+1}</span><strong>${lab.title}</strong><span>${lab.description}</span><span>Start simulering →</span></button>`).join("")}</section>`));
+    bindBack();
+    document.querySelectorAll("[data-lab-id]").forEach(button=>button.addEventListener("click",()=>{
+      const lab=LAB_EXPERIMENTS.find(e=>e.id===button.dataset.labId);if(lab)renderLabExperiment(lab);
+    }));
+  }
+  function renderLabExperiment(lab) {
+    setActiveSection("academy");
+    const theory=findById(dataCache?.theories||[],lab.theory);
+    const controls=lab.id==="anchor"?
+      '<label>Lav referanseverdi<select id="lab-low"><option value="20">20</option><option value="40">40</option></select></label><label>Høy referanseverdi<select id="lab-high"><option value="80">80</option><option value="100">100</option></select></label><label>Antatt påvirkning i modellen<select id="lab-weight"><option value="0">Ingen</option><option value="0.25" selected>25 %</option><option value="0.5">50 %</option></select></label>':
+      lab.id==="recall"?
+      '<label>Tidspunkt for kunnskapstest<select id="lab-delay"><option value="immediate">Rett etter øving</option><option value="week">Etter én uke</option></select></label>':
+      '<label>Fordeling av forkunnskaper<select id="lab-balance"><option value="unequal">Ulik fordeling</option><option value="equal">Lik fordeling</option></select></label>';
+    setContent(shell(backButton("lab")+`<article class="academy-lesson psychology-room-detail lab-lesson"><div class="psychology-room-eyebrow">SIMULERT EKSPERIMENT</div><h3>${lab.title}</h3><p>${lab.question}</p>
+      <p class="psychology-room-safety-note">Illustrasjon med oppdiktede tall. Ikke en måling av deg, og ikke empiriske effektstørrelser.</p>
+      <section><h4>Endre forsøksoppsettet</h4><div class="lab-controls">${controls}</div></section>
+      <section><h4>Resultater i modellen</h4><div id="lab-result" class="lab-results" aria-live="polite"></div></section>
+      <section><h4>Hva kan vi lære?</h4><p id="lab-explanation"></p><h4>Hva kan vi ikke konkludere med?</h4><p id="lab-limit"></p></section>
+      ${theory?`<button type="button" class="psychology-room-primary" data-lab-theory="1">Les teorien: ${escapeHtml(theory.title)} →</button>`:""}
+      </article>`));
+    bindBack();
+    document.querySelector("[data-lab-theory]")?.addEventListener("click",()=>{if(theory)renderTheoryDetail(theory);});
+    const result=document.getElementById("lab-result"),explanation=document.getElementById("lab-explanation"),limit=document.getElementById("lab-limit");
+    const get=id=>document.getElementById(id)?.value;
+    const bar=(title,value)=>`<div class="lab-bar"><div><strong>${title}</strong><span>${value}</span></div><meter min="0" max="100" value="${value}">${value} av 100</meter></div>`;
+    function update(){
+      if(lab.id==="anchor"){
+        const low=Number(get("lab-low")),high=Number(get("lab-high")),weight=Number(get("lab-weight"));
+        const a=Math.round(50*(1-weight)+low*weight),b=Math.round(50*(1-weight)+high*weight);
+        result.innerHTML=bar("Gruppe A",a)+bar("Gruppe B",b)+`<p class="lab-difference">Forskjell: ${b-a} poeng</p>`;
+        explanation.textContent="Modellen begynner med samme grunnverdi (50) i begge grupper. Hvert gjennomsnitt = 50 × (1 − påvirkning) + referanseverdi × påvirkning, avrundet. Endre påvirkningen og se om gruppene nærmer seg hverandre.";
+        limit.textContent="Den valgte påvirkningen er en antakelse, ikke en målt ankereffekt. Et virkelig forsøk krever kontrollert oppsett og data fra deltakere.";
+      }else if(lab.id==="recall"){
+        const delayed=get("lab-delay")==="week",a=delayed?45:85,b=delayed?70:78;
+        result.innerHTML=bar("Gruppe A – gjenlesing",a)+bar("Gruppe B – aktiv gjenhenting",b)+`<p class="lab-difference">Forskjell B − A: ${b-a} poeng</p>`;
+        explanation.textContent="I dette konstruerte eksempelet er resultatene ulike rett etter øving og etter én uke. Tallene er valgt for å illustrere forskjellen mellom umiddelbar prestasjon og senere gjenhenting.";
+        limit.textContent="Disse tallene er ikke hentet fra en studie og sier ikke hvor stor en virkelig læringseffekt er. Tidspunkt, forkunnskaper, oppgaver og tilbakemelding må undersøkes.";
+      }else{
+        const equal=get("lab-balance")==="equal";
+        // Group A: 40/80; group B: 50/90, with low/high prior knowledge.
+        const aLow=equal?50:20,bLow=equal?50:80;
+        const a=(40*aLow+80*(100-aLow))/100,b=(50*bLow+90*(100-bLow))/100;
+        result.innerHTML=`<table class="lab-table"><caption>Konstruerte gruppedata, 100 deltakere i hver gruppe</caption><thead><tr><th>Forkunnskap</th><th>A: antall / snitt</th><th>B: antall / snitt</th></tr></thead><tbody><tr><th>Lav</th><td>${aLow} / 40</td><td>${bLow} / 50</td></tr><tr><th>Høy</th><td>${100-aLow} / 80</td><td>${100-bLow} / 90</td></tr></tbody></table>`+bar("A – samlet snitt",a)+bar("B – samlet snitt",b)+`<p class="lab-difference">Forskjell B − A: ${b-a} poeng</p>`;
+        explanation.textContent="B har 10 poeng høyere gjennomsnitt innen begge forkunnskapsnivåene. Likevel kan det samlede resultatet snu når gruppene har ulik sammensetning. Sammenlign med lik fordeling.";
+        limit.textContent="Et gruppesnitt alene beviser ikke årsak. En virkelig studie må undersøke relevante bakgrunnsvariabler og forskningsdesignet. Denne tabellen er et matematisk eksempel.";
+      }
+    }
+    document.querySelectorAll(".lab-controls select").forEach(el=>el.addEventListener("change",update));
+    update();
+  }
+
   function renderAcademyModule(module) {
     setActiveSection("academy");
     const theory=findById(dataCache?.theories || [],module.theory);
@@ -1719,6 +1787,7 @@
         </div>
         <button type="button" class="psychology-room-continue-button" data-psych-action="profile">Min oversikt →</button>
       </section>
+      <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOLOGILABORATORIET</div><h3>Prøv psykologiske eksperimenter</h3><p>Undersøk hvordan et forskningsoppsett påvirker hva vi kan konkludere med.</p></div><button type="button" class="psychology-room-continue-button" data-open-lab="1">Åpne laboratoriet →</button></section>
       <section class="psychology-room-utility-row psychology-room-utility-row--three">
         <button type="button" data-psych-action="journal">Fri refleksjon <span aria-hidden="true">↗</span></button>
         <button type="button" data-psych-action="paths">7-dagersløp <span aria-hidden="true">↗</span></button>
@@ -1728,6 +1797,7 @@
     `));
 
     document.querySelectorAll("[data-psych-action='workbench']").forEach((button) => button.addEventListener("click", renderWorkbench));
+    document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-psych-action='academy']")?.addEventListener("click", renderAcademy);
     document.querySelector("[data-psych-action='tests']")?.addEventListener("click", renderTestList);
     document.querySelector("[data-psych-action='exercises']")?.addEventListener("click", renderExerciseList);
