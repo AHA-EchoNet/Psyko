@@ -44,6 +44,16 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     assert.equal(await download.failure(),null);
     const envelope=JSON.parse(await readFile(await download.path(),'utf8'));
     assert.equal(envelope.format,'history-go-psychology-encrypted-backup-v1');
+    await form.locator('[name=password]').fill('synthetic-release-password');
+    await form.locator('[name=confirm_password]').fill('synthetic-release-password');
+    await form.locator('[name=full_archive]').check();
+    await form.locator('button[type=submit]').click();
+    const fullLink=form.locator('a[download]');
+    await fullLink.waitFor();
+    const [fullDownload]=await Promise.all([page.waitForEvent('download'),fullLink.click()]);
+    assert.equal(await fullDownload.failure(),null);
+    const fullEnvelope=JSON.parse(await readFile(await fullDownload.path(),'utf8'));
+    assert.equal(fullEnvelope.format,'psykorom-full-encrypted-archive-v1');
     assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
    }finally{await browser.close();}
   }
