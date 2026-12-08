@@ -34,7 +34,7 @@ for(const [name,engine,options] of [
    const errors=[],failed=[],external=[];
    page.on('pageerror',e=>errors.push(String(e)));
    page.on('response',r=>{if(r.status()>=400)failed.push(r.url());});
-   await page.route('**/*',route=>{if(!route.request().url().startsWith(origin+'/')){external.push(route.request().url());return route.abort();}return route.continue();});
+   await page.route(/^https?:\/\//,route=>{if(!route.request().url().startsWith(origin+'/')){external.push(route.request().url());return route.abort();}return route.continue();});
    await page.goto(origin+'/');
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'PsykoRom');
@@ -67,7 +67,9 @@ for(const [name,engine,options] of [
    const link=exportForm.locator('a[download]');
    await link.waitFor();
    assert.match(await link.getAttribute('download'),/^psykorom-komplett-/);
-   const archive=await link.evaluate(async el=>await (await fetch(el.href)).text());
+   const [download]=await Promise.all([page.waitForEvent('download'),link.click()]);
+   assert.equal(await download.failure(),null);
+   const archive=await fs.readFile(await download.path(),'utf8');
    assert.equal(JSON.parse(archive).format,'psykorom-full-encrypted-archive-v1');
    assert.ok(!archive.includes('Synthetic paper boat test'));
    const target=await browser.newContext(options);
