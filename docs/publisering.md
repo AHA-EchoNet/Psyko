@@ -4,10 +4,10 @@ PsykoRom er en statisk applikasjon. Denne arbeidsflyten publiserer kun applikasj
 
 ## Engangsoppsett
 
-1. Åpne https://github.com/HistoryGo/PsykoRom/settings/pages.
+1. Åpne https://github.com/HistoryGo/Psyko/settings/pages.
 2. Under Build and deployment, velg GitHub Actions.
 3. Åpne Actions > PsykoRom Pages > Run workflow. Velg main.
-4. Vent på verifisering og deployment. Bruk GitHubs rapporterte adresse; forventet adresse er https://historygo.github.io/PsykoRom/.
+4. Vent på verifisering og deployment. Bruk GitHubs rapporterte adresse; forventet adresse er https://historygo.github.io/Psyko/.
 
 Arbeidsflyten kjøres automatisk ved relevante endringer på main, og kan også startes manuelt. Den kjører syntakskontroll, refleksjons- og migreringstester samt tre nettlesertester før publisering. Deploy skjer bare fra main.
 
