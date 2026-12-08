@@ -205,6 +205,7 @@
           if (theory) renderTheoryDetail(theory);
           else renderTheoryList();
         }
+        else if (target === "relationships") renderRelationships();
         else if (target === "library") renderResearchLibrary();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
@@ -1722,6 +1723,175 @@
         escapeHtml(item.id) + '">' + escapeHtml(item.title) + ' →</button>').join("") + '</div></section>';
   }
 
+
+  // Fictional situations for education; choices are never scored or stored.
+  const RELATIONSHIP_SCENARIOS = [
+  {
+    "id": "naerhet",
+    "title": "Nærhet og trygghet",
+    "theory": "tilknytning",
+    "scene": "En venn ønsker mer kontakt enn vanlig, mens den andre trenger tid alene. Begge er usikre på hva forskjellen betyr.",
+    "question": "Hvilken tilnærming gir plass til begge behov?",
+    "options": [
+      [
+        "Bestem hvilken tilknytningstype vennen har.",
+        "En enkelt situasjon kan ikke fastslå en tilknytningstype. Slike merkelapper kan skjule hva som faktisk skjer."
+      ],
+      [
+        "Spør hva slags kontakt hver av dem ønsker, uten å anta motiv.",
+        "Dette åpner for at behov og forventninger kan uttrykkes, uten at en person må endre seg for å passe en kategori."
+      ],
+      [
+        "Anta at ønsket om alenetid betyr avvisning.",
+        "Det er én mulig tolkning, men ikke et observert faktum."
+      ]
+    ],
+    "reflection": "Hva er observert, og hva er antatt? Hvilke behov har blitt uttrykt direkte?"
+  },
+  {
+    "id": "kommunikasjon",
+    "title": "Kommunikasjon og misforståelser",
+    "theory": "hverdagsattribusjon_og_vaner",
+    "scene": "En kollega svarer kort på en melding. Mottakeren tolker det som irritasjon, men kjenner ikke omstendighetene.",
+    "question": "Hva kan skille observasjon fra tolkning?",
+    "options": [
+      [
+        "Beskriv det korte svaret og spør om tidspunktet passer.",
+        "Dette skiller det observerbare fra mulige forklaringer og åpner for avklaring."
+      ],
+      [
+        "Konkluder med at kollegaen er respektløs.",
+        "Atferden alene gir ikke sikker informasjon om personlighet eller motiv."
+      ],
+      [
+        "Søk bare etter tidligere eksempler som støtter tolkningen.",
+        "Det kan gjøre andre forklaringer vanskeligere å få øye på."
+      ]
+    ],
+    "reflection": "Hvilke alternative forklaringer finnes? Hva kan avklares uten anklager?"
+  },
+  {
+    "id": "grenser",
+    "title": "Grenser og selvbestemmelse",
+    "theory": "selvbestemmelsesteori",
+    "scene": "En person blir invitert til en sosial aktivitet, men ønsker å avslå. Gruppen argumenterer for at alle bør delta.",
+    "question": "Hvordan kan valgfrihet ivaretas?",
+    "options": [
+      [
+        "Krev at personen forklarer private grunner.",
+        "Et nei kan respekteres uten at personen må utlevere seg."
+      ],
+      [
+        "Avtal at personen må delta for å bevise lojalitet.",
+        "Dette gjør tilhørighet betinget av ettergivenhet."
+      ],
+      [
+        "Respekter avslaget og la en ny invitasjon være frivillig.",
+        "Det gir rom for selvbestemmelse samtidig som kontakten kan fortsette."
+      ]
+    ],
+    "reflection": "Hvilke valg er faktisk frivillige? Hvordan kan et nei mottas respektfullt?"
+  },
+  {
+    "id": "konflikt",
+    "title": "Følelser i en uenighet",
+    "theory": "emosjonsregulering",
+    "scene": "To venner blir frustrerte under en diskusjon. Den ene ønsker en kort pause, den andre vil fortsette.",
+    "question": "Hvilken mulighet kan vurderes dersom begge føler seg trygge?",
+    "options": [
+      [
+        "Krev at begge skjuler følelsene.",
+        "Å skjule uttrykk er ikke det samme som å endre følelsene eller løse uenigheten."
+      ],
+      [
+        "Avtal en pause og et frivillig tidspunkt for å fortsette.",
+        "En pause kan gi rom for å samle seg, uten at det er en garanti for enighet."
+      ],
+      [
+        "Anta at den roligste har rett.",
+        "Synlig ro viser ikke nødvendigvis følelsen eller kvaliteten på argumentet."
+      ]
+    ],
+    "reflection": "Hva trenger hver person for å kunne delta frivillig og respektfullt?"
+  },
+  {
+    "id": "tilhorighet",
+    "title": "Tilhørighet og sosialt press",
+    "theory": "konformitet",
+    "scene": "En vennegruppe er enige om et valg. En person har en annen mening, men vurderer å tie for å passe inn.",
+    "question": "Hvordan kan gruppen åpne for flere syn?",
+    "options": [
+      [
+        "Be alle skrive sin egen mening før gruppediskusjonen.",
+        "Det kan redusere direkte svarpress i denne situasjonen og gjøre ulike syn synlige."
+      ],
+      [
+        "Tolke stillhet som full enighet.",
+        "Stillhet kan ha flere forklaringer og beviser ikke enighet."
+      ],
+      [
+        "Anta at flertallet alltid vet best.",
+        "Flertallet kan ta feil. Antall personer er ikke i seg selv bevis."
+      ]
+    ],
+    "reflection": "Hva gjør det lettere eller vanskeligere å uttrykke et avvikende syn?"
+  },
+  {
+    "id": "trygghet",
+    "title": "Trygghet og handlefrihet",
+    "theory": "vold_belastning_tvangskontroll",
+    "scene": "En fiktiv person forteller at en nærstående overvåker kontaktene deres og truer dem når de ønsker å møte venner.",
+    "question": "Hva bør prioriteres i en slik situasjon?",
+    "options": [
+      [
+        "Be personen konfrontere den nærstående alene.",
+        "Konfrontasjon kan øke risikoen. Trygghet og tilgang til hjelp kommer først."
+      ],
+      [
+        "Gjør det til et spørsmål om å kommunisere bedre.",
+        "Trusler og begrensning av handlefrihet er ikke bare en vanlig misforståelse."
+      ],
+      [
+        "Ta bekymringen på alvor og støtt personens egne valg om trygg hjelp.",
+        "Trygghet og selvbestemmelse er viktig. Ved akutt fare i Norge: ring 112. Krisesenter eller andre hjelpetjenester kan gi støtte."
+      ]
+    ],
+    "reflection": "Hvilke trygge støttemuligheter finnes? Ingen må dele erfaringer eller konfrontere noen for å gjennomføre denne øvelsen."
+  }
+];
+  function renderRelationships() {
+    setActiveSection("home");
+    setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">RELASJONSROMMET · FAG OG REFLEKSJON</div><h3>Forstå samspill</h3><p>Utforsk fiktive situasjoner og ulike handlingsmuligheter. Ingen personlighetstyper, partneranalyser eller vurderinger av dine relasjoner. Valgene lagres ikke.</p></section>
+      <section class="academy-grid">${RELATIONSHIP_SCENARIOS.map((r,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-relationship-id="${r.id}"><span>TEMA ${i+1}</span><strong>${escapeHtml(r.title)}</strong><span>${escapeHtml(r.scene)}</span><span>Utforsk situasjonen →</span></button>`).join("")}</section>
+      <section class="psychology-room-section"><h4>Arbeid videre med egne erfaringer</h4><button type="button" class="psychology-room-primary" data-relationship-workbench>Åpne Tankeverkstedet</button><button type="button" class="psychology-room-back" data-relationship-map>Mitt indre kart →</button><button type="button" class="psychology-room-back" data-relationship-library>Forskningsbiblioteket →</button></section>`));
+    bindBack();
+    document.querySelectorAll("[data-relationship-id]").forEach(button=>button.addEventListener("click",()=>{
+      const scenario=RELATIONSHIP_SCENARIOS.find(r=>r.id===button.dataset.relationshipId);if(scenario)renderRelationshipScenario(scenario);
+    }));
+    document.querySelector("[data-relationship-workbench]")?.addEventListener("click",renderWorkbench);
+    document.querySelector("[data-relationship-map]")?.addEventListener("click",renderInnerMap);
+    document.querySelector("[data-relationship-library]")?.addEventListener("click",renderResearchLibrary);
+  }
+  function renderRelationshipScenario(r) {
+    setActiveSection("home");
+    const theory=findById(dataCache?.theories||[],r.theory);
+    const reading=theory?.teaching_view||theory;
+    setContent(shell(backButton("relationships")+`<article class="academy-lesson psychology-room-detail relationship-lesson"><div class="psychology-room-eyebrow">RELASJONSROMMET · FIKTIV SITUASJON</div><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(r.scene)}</p>
+      <section><h4>${escapeHtml(r.question)}</h4><div class="relationship-options">${r.options.map(([choice],i)=>`<button type="button" aria-pressed="false" class="psychology-room-list-item" data-relationship-choice="${i}">${escapeHtml(choice)}</button>`).join("")}</div><p id="relationship-feedback" role="status">Velg en tilnærming for å utforske hva den kan innebære.</p></section>
+      <section><h4>Refleksjon</h4><p>${escapeHtml(r.reflection)}</p></section>
+      ${reading?`<section><h4>Faglig perspektiv: ${escapeHtml(theory.title)}</h4><p>${escapeHtml(reading.idea)}</p><h4>Begrensninger</h4><p>${escapeHtml(reading.limit)}</p><button type="button" class="psychology-room-back" data-relationship-theory>Les teorien og kildene →</button></section>`:""}
+      <section><p>Du kan utforske alle alternativene. Valgene blir ikke lagret eller brukt til å analysere deg.</p><button type="button" class="psychology-room-primary" data-relationship-workbench>Reflekter frivillig i Tankeverkstedet →</button></section></article>`));
+    bindBack();
+    const buttons=document.querySelectorAll("[data-relationship-choice]");
+    buttons.forEach(button=>button.addEventListener("click",()=>{
+      const option=r.options[Number(button.dataset.relationshipChoice)];if(!option)return;
+      buttons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+      const feedback=document.getElementById("relationship-feedback");if(feedback)feedback.textContent=option[1];
+    }));
+    document.querySelector("[data-relationship-theory]")?.addEventListener("click",()=>{if(theory)renderTheoryDetail(theory);});
+    document.querySelector("[data-relationship-workbench]")?.addEventListener("click",renderWorkbench);
+  }
+
   function renderHome() {
     setActiveSection("home");
     const profile = getProfile();
@@ -1757,6 +1927,7 @@
           <div class="psychology-room-journey-item"><span class="psychology-room-journey-index">04</span><strong>Lær</strong><p>Se hvordan forskere har undersøkt fenomenet.</p><button type="button" data-psych-action="theories">Utforsk Psykoteori →</button></div>
         </div>
       </section>
+      <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">RELASJONSROMMET</div><h3>Forstå samspillet mellom mennesker</h3><p>Utforsk nærhet, kommunikasjon, grenser, konflikter og trygghet.</p></div><button type="button" class="psychology-room-continue-button" data-open-relationships="1">Åpne Relasjonsrommet →</button></section>
       <section class="psychology-room-section psychology-room-featured">
         <div class="psychology-room-section-heading"><div><div class="psychology-room-eyebrow">UTFORSK ET MØNSTER</div><h3>Et sted å begynne</h3></div></div>
         <div class="psychology-room-featured-grid">
@@ -1784,6 +1955,7 @@
     `));
 
     document.querySelectorAll("[data-psych-action='workbench']").forEach((button) => button.addEventListener("click", renderWorkbench));
+    document.querySelector("[data-open-relationships]")?.addEventListener("click", renderRelationships);
     document.querySelector("[data-psych-action='library']")?.addEventListener("click", renderResearchLibrary);
     document.querySelector("[data-psych-action='academy']")?.addEventListener("click", renderAcademy);
     document.querySelector("[data-psych-action='tests']")?.addEventListener("click", renderTestList);
