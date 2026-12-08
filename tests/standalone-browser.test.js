@@ -1,0 +1,64 @@
+const assert = require('node:assert/strict');
+const {test,before,after} = require('node:test');
+const http = require('node:http');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const {chromium,webkit,devices} = require('playwright');
+const root=path.resolve(__dirname,'..');
+let server,origin;
+before(async()=>{
+ server=http.createServer(async(req,res)=>{
+  const url=new URL(req.url,'http://localhost');
+  const file=path.resolve(root,'.'+(url.pathname==='/'?'/index.html':url.pathname));
+  if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
+  try{
+   const types={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json'};
+   res.setHeader('content-type',(types[path.extname(file)]||'application/octet-stream')+'; charset=utf-8');
+   res.end(await fs.readFile(file));
+  }catch{res.writeHead(404).end();}
+ });
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ origin='http://127.0.0.1:'+server.address().port;
+});
+after(async()=>{if(server)await new Promise(resolve=>server.close(resolve));});
+for(const [name,engine,options] of [
+ ['desktop Chromium',chromium,{viewport:{width:1440,height:900}}],
+ ['mobile Chromium',chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]){
+ test(name+' standalone navigation and local notes',async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const context=await browser.newContext(options);
+   const page=await context.newPage();
+   const errors=[],failed=[],external=[];
+   page.on('pageerror',e=>errors.push(String(e)));
+   page.on('response',r=>{if(r.status()>=400)failed.push(r.url());});
+   await page.route('**/*',route=>{if(!route.request().url().startsWith(origin+'/')){external.push(route.request().url());return route.abort();}return route.continue();});
+   await page.goto(origin+'/');
+   await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
+   assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'PsykoRom');
+   const footer=await page.locator('.psychology-room-footer').boundingBox();
+   const viewport=page.viewportSize();
+   assert.ok(footer&&footer.y>=0&&footer.y+footer.height<=viewport.height+2,'bottom navigation fits viewport');
+   for(const section of ['phenomena','practice','theories','profile','home']){
+    const nav=page.locator('[data-psych-nav="'+section+'"]');
+    await nav.click();
+    assert.equal(await nav.getAttribute('aria-current'),'page');
+   }
+   await page.locator('[data-psych-action="workbench"]').first().click();
+   await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
+   await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
+   await page.reload();
+   await page.locator('#psychologyRoomTitle').waitFor();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'Synthetic paper boat test');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-overview-map]').click();
+   await page.locator('[data-psych-map-add]').first().click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
+  }finally{await browser.close();}
+ });
+}
