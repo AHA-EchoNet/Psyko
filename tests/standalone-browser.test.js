@@ -58,6 +58,34 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-overview-map]').click();
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   await page.locator('[data-psych-nav="profile"]').click();
+   const exportForm=page.locator('#psychologyPrivateBackupExport');
+   await exportForm.locator('[name=password]').fill('synthetic-test-password');
+   await exportForm.locator('[name=confirm_password]').fill('synthetic-test-password');
+   await exportForm.locator('[name=full_archive]').check();
+   await exportForm.locator('button[type=submit]').click();
+   const link=exportForm.locator('a[download]');
+   await link.waitFor();
+   assert.match(await link.getAttribute('download'),/^psykorom-komplett-/);
+   const archive=await link.evaluate(async el=>await (await fetch(el.href)).text());
+   assert.equal(JSON.parse(archive).format,'psykorom-full-encrypted-archive-v1');
+   assert.ok(!archive.includes('Synthetic paper boat test'));
+   const target=await browser.newContext(options);
+   try {
+    const dest=await target.newPage();
+    await dest.goto(origin+'/');
+    await dest.locator('#psychologyRoomTitle').waitFor();
+    await dest.locator('[data-psych-nav="profile"]').click();
+    await dest.locator('.psychology-room-backup-restore summary').click();
+    const restore=dest.locator('#psychologyPrivateBackupRestore');
+    await restore.locator('[name=file]').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(archive)});
+    await restore.locator('[name=password]').fill('synthetic-test-password');
+    await restore.locator('[name=full_archive]').check();
+    await restore.locator('[name=confirm]').check();
+    await restore.locator('button[type=submit]').click();
+    await dest.waitForFunction(()=>window.PsychologyRoom.getWorkbenchEntries().length===1);
+    assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   } finally {await target.close();}
    assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
   }finally{await browser.close();}
  });
