@@ -82,3 +82,32 @@ test('legacy backup remains separate and absent stores remain absent',async()=>{
  assert.equal(dest.getItem(keys[5]),raw[keys[5]]);
  assert.ok(keys.filter(k=>k!==keys[5]).every(k=>dest.getItem(k)===null));
 });
+
+test('full export rejects corrupt null or malformed stored JSON',async()=>{
+ for(const key of keys) {
+   const source=storage({...raw,[key]:'null'});
+   await assert.rejects(api.exportFullEncrypted(source,password),e=>e.code==='invalid_stored_data');
+   assert.equal(source.getItem(key),'null');
+ }
+ await assert.rejects(api.exportFullEncrypted(storage({[keys[0]]:'{'}),password),e=>e.code==='invalid_stored_data');
+});
+test('tampered ciphertext is rejected without writing any local data',async()=>{
+ const file=await api.exportFullEncrypted(storage(raw),password);
+ const envelope=JSON.parse(file.text);
+ const bytes=Buffer.from(envelope.data,'base64');
+ bytes[0]^=1;
+ envelope.data=bytes.toString('base64');
+ const dest=storage({unrelated:'keep'});
+ await assert.rejects(api.restoreFullEncrypted(dest,JSON.stringify(envelope),password),e=>e.code==='cannot_decrypt');
+ assert.ok(keys.every(k=>dest.getItem(k)===null));
+ assert.equal(dest.getItem('unrelated'),'keep');
+});
+test('restore rechecks destination after asynchronous decryption',async()=>{
+ const file=await api.exportFullEncrypted(storage(raw),password);
+ const dest=storage();
+ const pending=api.restoreFullEncrypted(dest,file.text,password);
+ dest.setItem(keys[0],'{"insight_points":99}');
+ await assert.rejects(pending,e=>e.code==='archive_not_empty');
+ assert.equal(dest.getItem(keys[0]),'{"insight_points":99}');
+ assert.ok(keys.slice(1).every(k=>dest.getItem(k)===null));
+});
