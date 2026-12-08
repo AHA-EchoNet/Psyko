@@ -1,0 +1,50 @@
+name: PsykoRom Pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: psykorom-pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm run check && npm test
+      - run: npm install --no-save --package-lock=false playwright@1.61.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node --test tests/standalone-browser.test.js
+      - name: Stage only public application files
+        run: |
+          mkdir -p _site/js _site/css _site/data
+          cp index.html _site/
+          cp css/psychologyRoom.css css/standalone.css _site/css/
+          cp js/psychologyRoom.js js/psychologyPrivateBackup.js js/standalone.js _site/js/
+          cp -r data/psychology _site/data/
+          touch _site/.nojekyll
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PsykoRom-static-preview
+          path: _site/
+          include-hidden-files: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site/
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy verified app
+        id: deployment
+        uses: actions/deploy-pages@v4

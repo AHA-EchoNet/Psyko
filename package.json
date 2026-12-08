@@ -1,7 +1,7 @@
 {
   "name": "psykorom",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "scripts": {
     "test": "node tests/civication-psychology-room-tools.test.js && node --test tests/standalone-migration.test.js",
     "check": "node --check js/psychologyRoom.js && node --check js/psychologyPrivateBackup.js && node --check js/standalone.js"
