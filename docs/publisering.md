@@ -9,7 +9,7 @@ PsykoRom er en statisk applikasjon. Denne arbeidsflyten publiserer kun applikasj
 3. Åpne Actions > PsykoRom Pages > Run workflow. Velg main.
 4. Vent på verifisering og deployment. Bruk GitHubs rapporterte adresse; forventet adresse er https://historygo.github.io/PsykoRom/.
 
-Arbeidsflyten kjøres manuelt. Den kjører syntakskontroll, refleksjons- og migreringstester samt tre nettlesertester før publisering. Deploy skjer bare fra main.
+Arbeidsflyten kjøres automatisk ved relevante endringer på main, og kan også startes manuelt. Den kjører syntakskontroll, refleksjons- og migreringstester samt tre nettlesertester før publisering. Deploy skjer bare fra main.
 
 ## Før produksjonsovergang fra History Go
 
