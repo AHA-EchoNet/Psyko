@@ -1,4 +1,4 @@
-name: PsykoRom Pages
+name: Psyko Pages
 on:
   workflow_dispatch:
   push:
