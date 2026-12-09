@@ -212,6 +212,7 @@
         else if (target === "theories") renderTheoryList();
         else if (target === "phenomena") renderPhenomenaList();
         else if (target === "workbench") renderWorkbench();
+        else if (target === "development") renderDevelopment();
         else if (target === "life-history") renderLifeHistory();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -1967,7 +1968,7 @@
     const pathProgress = readPathProgress();
     const activePaths = Object.values(pathProgress).filter((item) => item && !item.completed_at).length;
     const sessions = readJson(STORAGE_KEYS.sessions, []);
-    const recent = Array.isArray(sessions) ? sessions[sessions.length - 1] : null;
+    const recent = Array.isArray(sessions) ? sessions.filter(e=>e && e.type!=="development_goal").slice(-1)[0] : null;
     const suggested = [
       "unngaelsesforsterkning", "ruminasjon", "bekreftelsesbias"
     ].map((id) => findById(dataCache?.phenomena || [], id)).filter(Boolean);
@@ -2691,6 +2692,98 @@
     });
   }
 
+  // Activity counts describe use of Psyko, not mental health or personal worth.
+  // Explicitly chosen goals, stored in the existing full-archive session store.
+  function getDevelopmentGoals() {
+    const raw=readJson(STORAGE_KEYS.sessions,[]);
+    return Array.isArray(raw)?raw.filter(e=>e?.type==="development_goal"&&typeof e.id==="string"&&typeof e.title==="string"&&["active","done"].includes(e.goal_status)):[];
+  }
+  function changeDevelopmentGoal(id, action, title="") {
+    try {
+      const raw=localStorage.getItem(STORAGE_KEYS.sessions);
+      const records=raw===null?[]:JSON.parse(raw);
+      if(!Array.isArray(records)||records.some(e=>!e||typeof e!=="object"||Array.isArray(e)))return false;
+      const clean=String(title).trim();
+      const index=records.findIndex(e=>e.type==="development_goal"&&e.id===id);
+      if(action==="add"){
+        if(!clean||clean.length>160||records.filter(e=>e.type==="development_goal").length>=100)return false;
+        let next="development_goal_"+Date.now(),n=1;
+        while(records.some(e=>e.id===next))next="development_goal_"+Date.now()+"_"+n++;
+        records.push({id:next,type:"development_goal",title:clean,goal_status:"active",created_at:new Date().toISOString(),insight_points:0});
+      }else{
+        if(index<0)return false;
+        if(action==="remove")records.splice(index,1);
+        else if(action==="toggle")records[index]={...records[index],goal_status:records[index].goal_status==="done"?"active":"done"};
+        else if(action==="rename"&&clean&&clean.length<=160)records[index]={...records[index],title:clean};
+        else return false;
+      }
+      localStorage.setItem(STORAGE_KEYS.sessions,JSON.stringify(records));
+      return true;
+    }catch{return false;}
+  }
+  function renderDevelopment(editGoalId=null) {
+    setActiveSection("profile");
+    const modules=dataCache?.academyModules||[],completed=academyCompleted(),notes=getWorkbenchEntries();
+    const raw=readJson(STORAGE_KEYS.sessions,[]),sessions=Array.isArray(raw)?raw:[];
+    const practices=sessions.filter(e=>e&&["exercise","tool","journal"].includes(e.type));
+    const paths=(dataCache?.paths||[]).map(p=>({path:p,progress:getPathProgress(p.id)})).filter(p=>p.progress);
+    const done=paths.filter(p=>p.progress.completed_at),active=paths.filter(p=>!p.progress.completed_at);
+    const followUps=notes.reduce((n,e)=>n+(Array.isArray(e.follow_ups)?e.follow_ups.length:0),0);
+    const stats=[["Refleksjoner",notes.length],["Oppfølginger",followUps],["Øvelser og verktøy",practices.length],["Fullførte 7-dagersløp",done.length]];
+    // Aggregate dates only; never display sensitive note text or screening scores here.
+    const dates=new Map();
+    function add(date,key){
+      if(typeof date!=="string"||!/^\d{4}-\d{2}-\d{2}/.test(date)||!Number.isFinite(Date.parse(date)))return;
+      const day=date.slice(0,10),item=dates.get(day)||{learning:0,reflection:0,practice:0};
+      item[key]++;dates.set(day,item);
+    }
+    const seen=new Set();
+    for(const e of sessions){
+      if(e?.type==="academy_lesson"&&completed.has(e.source_id)&&!seen.has(e.source_id)){seen.add(e.source_id);add(e.created_at,"learning");}
+      else if(e&&["exercise","tool","journal"].includes(e.type))add(e.created_at,"practice");
+    }
+    for(const e of notes){add(e.created_at,"reflection");for(const f of Array.isArray(e.follow_ups)?e.follow_ups:[])add(f?.created_at,"reflection");}
+    const days=[...dates.entries()].sort(([a],[b])=>b.localeCompare(a)).slice(0,14);
+    const goals=getDevelopmentGoals(),editing=goals.find(g=>g.id===editGoalId);
+    setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">MIN UTVIKLING</div><h3>Din faglige og personlige arbeidsprosess</h3>
+      <p>Se hva du har arbeidet med. Du velger selv tempo, tema og neste steg. Aktivitetstallene er ikke et mål på psykisk helse, fremgang i behandling eller hvor godt du mestrer livet.</p></section>
+      <section class="development-section"><h4>Faglig læring</h4><p id="development-academy">${completed.size} av ${modules.length} grunnmoduler fullført</p><progress aria-label="Fullførte grunnmoduler" max="${modules.length||1}" value="${completed.size}"></progress>
+      <button type="button" class="psychology-room-primary" data-development-academy>Fortsett i PsykoAkademiet →</button></section>
+      <section class="development-section"><h4>Frivillig refleksjonsaktivitet</h4><div class="development-stats">${stats.map(([label,value])=>`<div><strong>${value}</strong><span>${label}</span></div>`).join("")}</div>
+      <div class="life-actions"><button type="button" class="psychology-room-back" data-development-workbench>Tankeverkstedet</button><button type="button" class="psychology-room-back" data-development-life>Min livshistorie</button><button type="button" class="psychology-room-back" data-development-map>Mitt indre kart</button></div></section>
+      <section class="development-section"><h4>Mine egne mål</h4><p>Velg noe du ønsker å utforske, lære eller prøve. Du kan endre, avslutte eller fjerne et mål når du vil. Ingen poeng eller tidsfrister.</p>
+      <form id="development-goal-form" class="psychology-room-form life-form"><label>${editing?"Endre målet":"Et mål jeg velger selv"}<input name="title" maxlength="160" required value="${escapeHtml(editing?.title||"")}" placeholder="For eksempel: lese om hukommelse"></label><button type="submit" class="psychology-room-primary">${editing?"Lagre endring":"Legg til mål"}</button>${editing?'<button type="button" class="psychology-room-back" data-goal-cancel>Avbryt redigering</button>':""}<p id="goal-status" role="status"></p></form>
+      <div class="development-goals">${goals.map(g=>`<article class="development-path"><strong>${escapeHtml(g.title)}</strong><span>${g.goal_status==="done"?"Avsluttet av deg":"Aktivt mål"}</span><div class="life-actions"><button type="button" class="psychology-room-back" data-goal-toggle="${escapeHtml(g.id)}">${g.goal_status==="done"?"Gjenåpne":"Marker som avsluttet"}</button><button type="button" class="psychology-room-back" data-goal-edit="${escapeHtml(g.id)}">Rediger</button><button type="button" class="psychology-room-back" data-goal-remove="${escapeHtml(g.id)}">Fjern</button></div></article>`).join("")||"<p>Ingen egne mål ennå.</p>"}</div>
+      <p class="psychology-room-muted">Mål lagres kun i denne nettleseren, ukryptert lokalt. De inngår i komplett kryptert arkiv, ikke standardarkivet. Ikke legg inn sensitive opplysninger du ikke ønsker lagret.</p></section>
+      <section class="development-section"><h4>Mine valgte utviklingsløp</h4><p>${active.length} aktive · ${done.length} fullførte</p>
+      ${active.map(({path,progress})=>`<div class="development-path"><strong>${escapeHtml(path.title)}</strong><span>${new Set(progress.completed_days.filter(d=>Number.isInteger(d)&&d>=1&&d<=7)).size} av 7 dager fullført</span><button type="button" class="psychology-room-back" data-development-path="${escapeHtml(path.id)}">Fortsett løpet →</button></div>`).join("")}
+      <button type="button" class="psychology-room-back" data-development-paths>Se alle 7-dagersløp →</button></section>
+      <section class="development-section"><h4>Seneste aktivitetsdager</h4><p>Opptil 14 dager med registrert aktivitet, ikke en daglig plikt eller en helseindikator.</p>
+      ${days.length?`<table class="lab-table"><thead><tr><th>Dato</th><th>Fagmoduler</th><th>Refleksjon</th><th>Øving</th></tr></thead><tbody>${days.map(([date,item])=>`<tr><th>${escapeHtml(date)}</th><td>${item.learning}</td><td>${item.reflection}</td><td>${item.practice}</td></tr>`).join("")}</tbody></table>`:"<p>Ingen aktivitet registrert ennå.</p>"}
+      <p class="psychology-room-muted">Aktivitetstall beregnes lokalt fra eksisterende opplysninger. Screeningresultater inngår ikke. Egne mål lagres bare når du velger å lagre dem.</p></section>`));
+    bindBack();
+    const goalForm=document.getElementById("development-goal-form");
+    goalForm?.addEventListener("submit",e=>{
+      e.preventDefault();
+      const title=new FormData(goalForm).get("title");
+      if(changeDevelopmentGoal(editing?.id,editing?"rename":"add",title))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke lagre målet. Kontroller teksten og lokal lagring.";
+    });
+    document.querySelector("[data-goal-cancel]")?.addEventListener("click",()=>renderDevelopment());
+    document.querySelectorAll("[data-goal-edit]").forEach(b=>b.addEventListener("click",()=>renderDevelopment(b.dataset.goalEdit)));
+    for(const action of ["toggle","remove"])document.querySelectorAll("[data-goal-"+action+"]").forEach(b=>b.addEventListener("click",()=>{
+      if(action==="remove"&&!window.confirm("Fjerne dette målet fra denne enheten?"))return;
+      if(changeDevelopmentGoal(b.getAttribute("data-goal-"+action),action))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke endre målet.";
+    }));
+    const actions={"academy":renderAcademy,"workbench":renderWorkbench,"life":()=>renderLifeHistory(),"map":renderInnerMap,"paths":renderPathsList};
+    for(const [key,action] of Object.entries(actions))document.querySelector("[data-development-"+key+"]")?.addEventListener("click",action);
+    document.querySelectorAll("[data-development-path]").forEach(button=>button.addEventListener("click",()=>{
+      const p=findById(dataCache?.paths||[],button.dataset.developmentPath);if(p)renderPathDetail(p);
+    }));
+  }
+
   function renderProfile() {
     setActiveSection("profile");
     const profile = getProfile();
@@ -2712,6 +2805,7 @@
       '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
       '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
+      '<button type="button" class="psychology-room-back" data-open-development="1">Min utvikling →</button>' +
       '</div></section>';
     const workbenchHtml = '<section class="psychology-room-section"><div class="psychology-room-section-heading"><h3>Tankeverkstedet mitt</h3></div>' +
       (workbenchEntries.length ? '<p class="psychology-room-muted">Åpne en tidligere situasjon for å se hele refleksjonen og legge til hva som skjedde etterpå.</p>' +
@@ -2734,6 +2828,7 @@
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
     document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
+    document.querySelector("[data-open-development]")?.addEventListener("click",()=>renderDevelopment());
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
       button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychOpenWorkbench));
     });
