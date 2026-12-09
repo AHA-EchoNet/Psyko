@@ -160,6 +160,17 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
+   for(const id of ['metode','kognisjon','laring','sosial','krise','helse']){
+    await page.locator('[data-academy-module="'+id+'"]').click();
+    const reading=page.locator('[data-academy-reading]');
+    assert.ok(await reading.isVisible());
+    assert.equal(await reading.locator('h5').count(),3);
+    assert.equal(await reading.locator('section > p').count(),6);
+    await reading.locator('summary').click();
+    assert.ok(await reading.locator('a[href^="https://"]').count()>0);
+    assert.ok(await page.locator('#academy-quiz').isVisible());
+    await page.locator('[data-psych-back="academy"]').click();
+   }
    await page.locator('[data-academy-module="fordypning_bevissthet"]').click();
    assert.equal(await page.locator('.academy-question').count(),3);
    assert.match(await page.locator('.academy-lesson h3').innerText(),/Bevissthet og globalt arbeidsrom/);

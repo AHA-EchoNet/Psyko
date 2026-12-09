@@ -39,7 +39,39 @@
           ]
         }
       ],
-      "phenomenon": "bekreftelsesbias"
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra egenskap til måling",
+            "paragraphs": [
+              "Psykologiske konstrukt som konsentrasjon og motivasjon kan ikke leses direkte av en person. Forskeren velger derfor observerbare indikatorer, for eksempel svar på oppgaver. En skåre er et resultat av denne operasjonaliseringen, ikke selve egenskapen. To ulike instrumenter kan legge vekt på ulike sider ved samme konstrukt.",
+              "Et viktig skille er reliabilitet, som handler om konsistens, og validitet, som handler om hvor godt evidensen støtter en bestemt tolkning og bruk. En stabil skåre er ikke nødvendigvis en relevant skåre."
+            ]
+          },
+          {
+            "title": "Hvordan vurderes målingen?",
+            "paragraphs": [
+              "Tenk deg to termometre som alltid viser fem grader for mye. De kan gi konsistente resultater, men avviket gjør målingen misvisende. Analogien viser hvorfor stabilitet alene ikke er nok; psykologiske konstrukt er dessuten mer sammensatte enn temperatur.",
+              "Cronbach og Meehl knyttet konstruktvaliditet til teori og forventede sammenhenger. Undersøk hvilke andre mål et konsentrasjonsskjema bør henge sammen med, hvilke det bør skille seg fra, og hvordan språk og oppgaveformat kan påvirke svarene."
+            ]
+          },
+          {
+            "title": "Les resultatet kritisk",
+            "paragraphs": [
+              "I skolens fiktive eksempel er et spørreskjema som gir stabile svar bare et første steg. Man må begrunne formålet, undersøke feilkilder og vurdere om instrumentet fungerer rettferdig for gruppene det brukes på.",
+              "Formuler én påstand som resultatet kan støtte, og én påstand som krever mer informasjon. Det er en faglig ferdighet å avgrense hva måledata faktisk sier."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
     },
     {
       "id": "kognisjon",
@@ -79,7 +111,39 @@
         }
       ],
       "phenomenon": "tilgjengelighetsheuristikk",
-      "tool": "bevis_for_mot_v1"
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Når vi må vurdere under usikkerhet",
+            "paragraphs": [
+              "En heuristikk er en forenklet fremgangsmåte som gjør en vurdering mulig uten full oversikt. Tilgjengelighet innebærer at det som er lett å hente frem i tankene, kan få stor betydning. Representativitet handler om likhet med en forestilt kategori, mens ankring viser hvordan en utgangsverdi kan prege senere vurderinger.",
+              "Slike fremgangsmåter trenger ikke være dårlige. En enkel regel kan være hensiktsmessig når informasjonen er begrenset og miljøet gir relevante signaler."
+            ]
+          },
+          {
+            "title": "Fra eksempel til eksperiment",
+            "paragraphs": [
+              "I modulens eksempel får to grupper ulike startverdier. Hvis oppgaven og øvrige betingelser er de samme, kan en systematisk forskjell gi støtte til hypotesen om ankring. Tilfeldig fordeling kan redusere risikoen for at gruppene var forskjellige allerede før forsøket.",
+              "Et enkelt forsøk avklarer likevel ikke hvor lenge en effekt varer eller om den overføres til andre beslutninger. Forskerne må gjøre sammenligningsgrunnlaget og normmodellen tydelig."
+            ]
+          },
+          {
+            "title": "Vurder beslutningsmiljøet",
+            "paragraphs": [
+              "Tversky og Kahnemans forskning belyser systematiske avvik i bestemte oppgaver. Forskning på adaptive heuristikker spør også når en enkel regel fungerer godt i sitt miljø. Perspektivene kan derfor undersøke ulike sider ved samme beslutning.",
+              "Beskriv en situasjon der rask vurdering kan være nyttig, og en der det kan være viktig å undersøke flere opplysninger. Unngå å slutte fra gruppedata til en bestemt persons dømmekraft."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
     },
     {
       "id": "laring",
@@ -118,7 +182,39 @@
           ]
         }
       ],
-      "phenomenon": "arbeidsminne"
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å kjenne igjen er ikke det samme som å kunne",
+            "paragraphs": [
+              "Når du leser en tekst på nytt, kan den oppleves mer kjent. Gjenhenting stiller et annet krav: du må forsøke å rekonstruere kunnskapen uten å se svaret. Innkoding, bevaring og gjenhenting er ulike sider ved hukommelse.",
+              "Et undervisningsopplegg kan derfor skille mellom umiddelbar flyt i læringssituasjonen og det eleven kan forklare etter en tidsforsinkelse."
+            ]
+          },
+          {
+            "title": "To måter å organisere øving",
+            "paragraphs": [
+              "Gjenhentingsøving kan for eksempel innebære å formulere hovedpoenger fra hukommelsen og deretter kontrollere dem mot teksten. Fordelt øving handler om å organisere økter over tid i stedet for å samle dem i én økt.",
+              "I det fiktive forsøket sammenlignes lesing og gjenhenting. For å tolke resultatet bør gruppene ha sammenlignbar øvingstid, materiale og vurderingsbetingelser. En senere prøve undersøker et annet utfall enn en prøve rett etter økten."
+            ]
+          },
+          {
+            "title": "Fra forsøksfunn til læringssituasjon",
+            "paragraphs": [
+              "Roediger og Karpicke undersøkte gjenhenting med ulike tidsforsinkelser, mens Cepeda og kolleger sammenstilte forskning på fordelt øving. Resultatene må tolkes i lys av hva som ble lært, og når det ble målt.",
+              "En faglig oppgave er å forklare hvorfor gode resultater rett etter lesing ikke nødvendigvis betyr bedre langtidsbevaring. Det finnes ikke ett optimalt øvingsintervall for alle typer kunnskap."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      }
     },
     {
       "id": "sosial",
@@ -157,7 +253,38 @@
           ]
         }
       ],
-      "phenomenon": "sosial_sammenligning"
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sosial påvirkning i situasjonen",
+            "paragraphs": [
+              "Konformitet beskriver hvordan et svar eller en handling kan endres i møte med gruppens normer. En person kan være usikker på hva som er riktig, eller legge vekt på å unngå å skille seg ut. Et synlig svar forteller ikke nødvendigvis hva personen tenker privat.",
+              "Skillet mellom informativ og normativ påvirkning gir to mulige forklaringer. De kan opptre samtidig, og forskeren kan ikke avgjøre hvilken som gjelder bare ved å se at svaret endres."
+            ]
+          },
+          {
+            "title": "Hvordan undersøkes gruppetrykk?",
+            "paragraphs": [
+              "I Asch-lignende forsøk sammenlignes svar når en deltaker møter et enstemmig flertall. En kontrollbetingelse uten samme press gir et grunnlag for å vurdere betydningen av situasjonen.",
+              "Forsøket må skilles fra bredere spørsmål om lydighet og gruppemedlemskap. Bond og Smiths forskningssyntese undersøkte variasjon mellom land og perioder i avgrensede oppgaver, ikke alle situasjoner der mennesker påvirkes av andre."
+            ]
+          },
+          {
+            "title": "Tolk handling uten å stemple personen",
+            "paragraphs": [
+              "Hvis en fiktiv deltaker endrer svar, finnes flere mulige forklaringer: tvil om egen vurdering, et ønske om å passe inn eller en reaksjon på hvordan oppgaven er organisert.",
+              "Foreslå en endring i forsøket som kan gjøre én forklaring mer eller mindre sannsynlig. For eksempel kan offentlige og private svar sammenlignes, men en slik forskjell gir fortsatt ikke en full forklaring på enkeltpersonens motivasjon."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      }
     },
     {
       "id": "krise",
@@ -196,7 +323,37 @@
           ]
         }
       ],
-      "phenomenon": "stressrespons"
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilpasning i en bestemt sammenheng",
+            "paragraphs": [
+              "Resiliens handler om tilpasningsprosesser under betydelige belastninger. Begrepet forutsetter at man avgrenser både hvilken belastning som undersøkes, hvilket tidsrom det gjelder, og hva som regnes som tilpasning.",
+              "Et barn kan fungere godt på ett område og streve på et annet. Ressurser i familie, skole og nærmiljø inngår i utviklingsbetingelsene. Begrepet bør derfor ikke brukes som en moralsk vurdering av hvor sterk en person er."
+            ]
+          },
+          {
+            "title": "Hvorfor følge utvikling over tid?",
+            "paragraphs": [
+              "Longitudinelle studier som Kauai-forskningen kan undersøke hvordan utviklingsforløp endres. De kan også vise mønstre mellom oppvekstvilkår, støtte og senere utfall. Forskeren må gjøre risiko- og utfallskriterier tydelige.",
+              "At støtte og et bestemt utfall opptrer sammen, betyr ikke alene at støtten forårsaket utfallet. Andre forhold kan påvirke begge deler, og frafall kan endre bildet av hvem som blir representert."
+            ]
+          },
+          {
+            "title": "Fra forskning til faglig vurdering",
+            "paragraphs": [
+              "I modulens fiktive situasjon møter to personer lignende belastninger, men har ulike nettverk og praktiske ressurser. En faglig analyse kan undersøke forskjeller i betingelsene uten å rangere personene.",
+              "Spør hvilke opplysninger som mangler for å forstå utviklingen over tid. Ikke bruk en kort situasjonsbeskrivelse til å forutsi et individuelt forløp eller avgjøre hvilken hjelp noen trenger."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      }
     },
     {
       "id": "helse",
@@ -235,7 +392,36 @@
           ]
         }
       ],
-      "phenomenon": "affektregulering"
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tre nivåer i samme spørsmål",
+            "paragraphs": [
+              "Engels biopsykososiale modell inviterer til å undersøke biologiske, psykologiske og sosiale forhold sammen. Kroppslige prosesser, erfaringer og forventninger, relasjoner og materielle vilkår kan gi forskjellige innganger til å studere et fenomen.",
+              "Modellen er et rammeverk for å formulere spørsmål. Den gir ikke automatisk en årsaksforklaring, og den sier ikke at hvert nivå bidrar like mye i alle situasjoner."
+            ]
+          },
+          {
+            "title": "Fra bredt perspektiv til testbar hypotese",
+            "paragraphs": [
+              "For å undersøke et konkret spørsmål må forskeren definere hva som skal observeres. I et fiktivt eksempel med søvn kan det være søvnmønster, rapporterte bekymringer og arbeidstid. Variablene må måles på en måte som passer spørsmålet.",
+              "En studie kan undersøke sammenhenger mellom disse forholdene. For å vurdere årsaksretning trengs ytterligere begrunnelse og et egnet studiedesign. At flere nivåer er relevante, betyr ikke at alle er bekreftet som årsaker."
+            ]
+          },
+          {
+            "title": "Skille analyse fra personlig utredning",
+            "paragraphs": [
+              "Den fiktive personen i modulen sover dårlig i en periode med krevende arbeidsforhold. Man kan formulere spørsmål på flere nivåer, men opplysningene gir ikke grunnlag for en diagnose.",
+              "Foreslå en avgrenset forskningshypotese, og beskriv hva som måtte måles for å undersøke den. Dette er en øvelse i modellbruk, ikke en vurdering av en virkelig persons helse eller behandlingsbehov."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      }
     },
     {
       "id": "fordypning_atferd",
