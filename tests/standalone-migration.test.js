@@ -115,12 +115,13 @@ test('restore rechecks destination after asynchronous decryption',async()=>{
 test('academy modules have valid existing chapter and resource references',()=>{
  const read=name=>JSON.parse(fs.readFileSync('data/psychology/'+name+'.json','utf8'));
  const academy=read('psykoakademiet'),theories=read('psychology_theories'),phenomena=read('psychology_phenomena'),tools=read('cbt_tools');
- assert.equal(academy.modules.length,12);
- assert.equal(academy.modules.filter(m=>m.level==='advanced').length,6);
- assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),30);
+ assert.equal(academy.modules.length,20);
+ assert.equal(academy.modules.filter(m=>m.level==='advanced').length,14);
+ assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),54);
  const chapters=new Set(academy.modules.map(m=>m.chapter));
  assert.equal(chapters.size,theories.chapters.length);
- assert.equal(new Set(academy.modules.map(m=>m.id)).size,12);
+ assert.equal(new Set(academy.modules.map(m=>m.id)).size,20);
+ assert.equal(new Set(academy.modules.map(m=>m.theory)).size,20);
  assert.equal(new Set(academy.modules.filter(m=>m.level==='advanced').map(m=>m.chapter)).size,theories.chapters.length);
  for(const m of academy.modules){
   assert.ok(theories.theories.some(t=>t.id===m.theory&&t.chapter_id===m.chapter));

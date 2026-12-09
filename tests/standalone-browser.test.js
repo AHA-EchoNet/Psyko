@@ -112,7 +112,7 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    const beforeKnowledge=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-knowledge]').click();
-   assert.match(await page.locator('#knowledge-count').innerText(),/89 fagoppføringer/);
+   assert.match(await page.locator('#knowledge-count').innerText(),/97 fagoppføringer/);
    await page.locator('#knowledge-query').fill('Hva er tilknytning?');
    const result=page.locator('.research-source').filter({has:page.locator('[data-knowledge-open="theory:tilknytning"]')});
    await result.locator('summary').click();
@@ -159,7 +159,11 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
-   assert.equal(await page.locator('[data-academy-module]').count(),12);
+   assert.equal(await page.locator('[data-academy-module]').count(),20);
+   await page.locator('[data-academy-module="fordypning_tilknytning"]').click();
+   assert.equal(await page.locator('.academy-question').count(),3);
+   assert.match(await page.locator('.academy-lesson h3').innerText(),/Tilknytning og trygg utforskning/);
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-academy-module="fordypning_arbeidsminne"]').click();
    assert.equal(await page.locator('.academy-question').count(),3);
    assert.match(await page.locator('.academy-lesson .psychology-room-eyebrow').innerText(),/FORDYPNING/);
@@ -217,7 +221,7 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="profile"]').click();
    const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-development]').click();
-   assert.match(await page.locator('#development-academy').innerText(),/1 av 12/);
+   assert.match(await page.locator('#development-academy').innerText(),/1 av 20/);
    assert.equal(await page.locator('.development-stats strong').first().innerText(),'1');
    assert.equal(await page.locator('.development-section table tbody tr').count(),1);
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeDevelopment);
