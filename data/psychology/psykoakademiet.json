@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "title": "PsykoAkademiet",
   "modules": [
     {
@@ -978,6 +978,801 @@
             "Ulike spørsmål trenger relevante kilder.",
             "Formelle mål og faktisk praksis må skilles.",
             "En begrepsmodell kan ikke alene fastslå virkningen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Bevissthet og globalt arbeidsrom",
+      "goal": "Skille informasjonsbearbeiding, bevisst rapportering og teoretisk forklaring.",
+      "case": "I et fiktivt forsøk vises korte, maskerte symboler. Forskerne sammenligner rapporterte inntrykk, oppgaveprestasjon og hjerneaktivitet.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva forsøker arbeidsromsmodellen å forklare?",
+          "options": [
+            "Når informasjon blir tilgjengelig for flere oppgaver og rapportering.",
+            "At all hjerneaktivitet er bevisst.",
+            "At én hjernemåling forklarer all erfaring."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tilgjengelighet på tvers av oppgaver er sentralt i modellen.",
+            "Bearbeiding kan forekomme uten rapportert bevissthet.",
+            "Én måling gir ikke en fullstendig teori om bevissthet."
+          ]
+        },
+        {
+          "prompt": "Hvorfor sammenligne flere typer målinger?",
+          "options": [
+            "For å erstatte deltakernes rapporter med antakelser.",
+            "For å teste avgrensede hypoteser om forholdet mellom bearbeiding og rapport.",
+            "For å bevise at alle målene er identiske."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Rapportene er selv en del av forskningsmaterialet.",
+            "Ulike mål kan belyse forskjellige deler av hypotesen.",
+            "Målene kan avvike og må tolkes særskilt."
+          ]
+        },
+        {
+          "prompt": "Hva følger ikke av at et symbol ikke blir rapportert?",
+          "options": [
+            "At rapportering kan undersøkes.",
+            "At forsøket har en avgrenset oppgave.",
+            "At all opplevelse og bearbeiding sikkert var fraværende."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Rapportering er en relevant målvariabel.",
+            "Oppsettet har begrenset rekkevidde.",
+            "Manglende rapport er ikke sikker dokumentasjon av fravær av all erfaring."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Kognitive prosesser og modeller",
+      "goal": "Vurdere hvordan oppgaver kan skille mellom konkurrerende prosessmodeller.",
+      "case": "To fiktive modeller for ordgjenkjenning gir samme forventede reaksjonstid i en enkel oppgave. Forskerne planlegger en ny oppgave.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er en mental representasjon i dette fagstoffet?",
+          "options": [
+            "En fysisk gjenstand direkte synlig i forsøket.",
+            "Et teoretisk begrep brukt til å forklare mentale prosesser.",
+            "En klinisk kategori."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En representasjon er ikke direkte observert som en slik gjenstand.",
+            "Modeller knytter mentale prosesser til observerbare resultater.",
+            "Kognitive modeller er ikke diagnosekategorier."
+          ]
+        },
+        {
+          "prompt": "Hva kan like gode tilpasninger til samme data bety?",
+          "options": [
+            "At begge modeller er bevist universelt.",
+            "At data ikke har noen verdi.",
+            "At oppgaven foreløpig ikke skiller modellene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tilpasning alene beviser ikke universell gyldighet.",
+            "Data kan støtte eller avgrense hypoteser selv om flere passer.",
+            "En ny oppgave med forskjellige forutsigelser kan være informativ."
+          ]
+        },
+        {
+          "prompt": "Hvordan undersøke rekkevidden til en modell?",
+          "options": [
+            "Prøve konkrete forutsigelser i andre oppgaver og utvalg.",
+            "Anta at ett forsøk dekker all tenkning.",
+            "Velge modellen med det mest overbevisende navnet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Nye oppgaver kan vise når forklaringen holder.",
+            "Ett resultat har avgrenset rekkevidde.",
+            "Navn og appell erstatter ikke empirisk vurdering."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_humanisme",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "humanistisk_psykologi",
+      "title": "Humanistisk psykologi og mening",
+      "goal": "Skille subjektiv erfaring, teoretiske behovsmodeller og empirisk dokumentasjon.",
+      "case": "En fiktiv faggruppe sammenholder beskrivelser av mening i studielivet med Maslows behovsteori og Rogers' relasjonsperspektiv.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er et sentralt tema i humanistisk psykologi?",
+          "options": [
+            "Bare observerbare reaksjonstider.",
+            "En fast inndeling av alle mennesker.",
+            "Subjektiv erfaring, mening og relasjoner."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reaksjonstid alene dekker ikke tradisjonens spørsmål.",
+            "Tradisjonen kan ikke reduseres til en slik inndeling.",
+            "Erfaring, motivasjon og relasjoner er sentrale temaer."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør Maslows behovshierarki presenteres?",
+          "options": [
+            "Som en innflytelsesrik teori, ikke en universelt bekreftet trapp.",
+            "Som en obligatorisk utviklingsplan.",
+            "Som et diagnostisk skjema."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Historisk betydning og empirisk støtte må skilles.",
+            "Behov følger ikke dokumentert samme rekkefølge hos alle.",
+            "Behovsteorien er ikke en diagnosemanual."
+          ]
+        },
+        {
+          "prompt": "Hva må skilles ved vurdering av Rogers' bidrag?",
+          "options": [
+            "Alle teorier fra all forskning.",
+            "Foreslåtte relasjonsbetingelser fra studier av faktisk behandlingseffekt.",
+            "Subjektiv erfaring fra enhver faglig undersøkelse."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Teori og forskning kan sammenholdes, ikke isoleres fullstendig.",
+            "En teoretisk betingelse beviser ikke tilstrekkelighet i alle forløp.",
+            "Subjektiv erfaring kan undersøkes systematisk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "emosjonsregulering",
+      "title": "Emosjonsregulering og uttrykk",
+      "goal": "Skille endret tolkning, uttrykkshemming og forskjellige mål på følelser.",
+      "case": "I et fiktivt filmforsøk får én gruppe instruksjon om å vurdere en scene annerledes og en annen om ikke å vise følelsen.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er forskjellen mellom instruksjonene?",
+          "options": [
+            "Den første retter seg mot tolkning, den andre mot uttrykk.",
+            "Begge sikrer at følelsen forsvinner.",
+            "Begge måler bare personlighet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Revurdering og uttrykkshemming retter seg mot forskjellige prosesser.",
+            "Ingen instruksjon garanterer fravær av følelse.",
+            "Forsøket undersøker reguleringsstrategier, ikke faste typer."
+          ]
+        },
+        {
+          "prompt": "En deltaker ser rolig ut. Hva kan forskeren ikke anta?",
+          "options": [
+            "At ansiktsuttrykket kan observeres.",
+            "At følelsen nødvendigvis er borte.",
+            "At andre mål kan være relevante."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uttrykket kan registreres.",
+            "Synlig uttrykk og opplevd følelse er ulike mål.",
+            "Egenrapport og kroppslige mål kan belyse andre sider."
+          ]
+        },
+        {
+          "prompt": "Hva kreves for å vurdere strategier i andre situasjoner?",
+          "options": [
+            "At filmen er lang nok.",
+            "At alle får samme instruksjon i alle livssituasjoner.",
+            "Egne undersøkelser av kontekst, mål og konsekvenser."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Lengde alene etablerer ikke overførbarhet.",
+            "Ett oppsett gir ikke en universell anbefaling.",
+            "Rekkevidde og kontekst må undersøkes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "hverdagsattribusjon_og_vaner",
+      "title": "Hverdagsforklaringer, valg og vaner",
+      "goal": "Skille observerbar handling fra tilskrevet motiv og undersøke kontekst.",
+      "case": "I et konstruert forsøk får lesere samme beskrivelse av en forsinkelse, men ulike opplysninger om transportproblemer.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan den varierte informasjonen belyse?",
+          "options": [
+            "Om alle forsinkelser har samme årsak.",
+            "Hvordan situasjonsinformasjon påvirker forklaringen av handlingen.",
+            "Om personen har et fast skjult motiv."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Årsaker kan variere mellom hendelser.",
+            "Attribusjoner kan undersøkes ved å variere kontekst.",
+            "Oppgaven gir ikke sikker tilgang til personens motiv."
+          ]
+        },
+        {
+          "prompt": "Hva bør en god hypotese gjøre mulig?",
+          "options": [
+            "Å forklare alle utfall i ettertid uten forskjell.",
+            "Å avvise data som ikke passer.",
+            "Å skille den fra alternative forklaringer med data."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En hypotese trenger avgrensede, prøvbare forventninger.",
+            "Avvikende resultater er relevante.",
+            "Forskjellige forutsigelser kan hjelpe forskeren å skille hypoteser."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør en gjentatt vane forstås?",
+          "options": [
+            "I lys av situasjonen og signalene der handlingen gjentas.",
+            "Som sikker dokumentasjon av karakter.",
+            "Som bevis for at rask tenkning alltid er feil."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Miljøet kan bidra til hvordan vanen læres og opprettholdes.",
+            "Handling alene fastslår ikke karakter.",
+            "Raske regler kan også fungere godt i en kontekst."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stress",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "stressvurdering",
+      "title": "Stress, situasjonskrav og mestringsressurser",
+      "goal": "Forstå vurderingsmodellen uten å redusere belastning til tanker eller skyld.",
+      "case": "En fiktiv dagbokstudie registrerer arbeidskrav, tilgjengelig støtte, vurderinger og opplevd belastning over flere uker.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva beskriver vurderingsmodellen?",
+          "options": [
+            "At belastning bare skyldes tanker.",
+            "At samme krav alltid gir samme reaksjon.",
+            "Samspill mellom krav, vurderinger og mestringsmuligheter."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ytre forhold og ressurser er også relevante.",
+            "Kontekst og tilgjengelige ressurser kan variere.",
+            "Modellen undersøker flere sider av situasjonen."
+          ]
+        },
+        {
+          "prompt": "Hva kan dagbokdata bidra med?",
+          "options": [
+            "Mønstre mellom situasjoner, vurderinger og rapporterte utfall.",
+            "Sikker årsaksfordeling for alle deltakere.",
+            "En rangering av personlig styrke."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Gjennom gjentatte registreringer kan sammenhenger beskrives.",
+            "Observasjonsdata alene beviser ikke årsak.",
+            "Modellen er ikke et mål på personlig verdi eller styrke."
+          ]
+        },
+        {
+          "prompt": "Hvilke forhold må ikke utelates fra forklaringen?",
+          "options": [
+            "Alle forhold utenfor tankene.",
+            "Fysiologiske forhold og reelle ytre belastninger.",
+            "Alt annet enn den første dagboknoteringen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reelle belastninger kan ikke reduseres til vurdering.",
+            "Vurderingsmodellen erstatter ikke fysiologisk eller sosial forskning.",
+            "Flere observasjoner og relevante forklaringer trengs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "sosial_laring",
+      "title": "Observasjonslæring og mestringstro",
+      "goal": "Skille observasjon av andres handlinger fra forventninger om egen oppgaveløsning.",
+      "case": "I et fiktivt læringsverksted ser elever en demonstrasjon av en byggeoppgave. Senere registreres hva de gjør og hva de forventer å klare.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva undersøker observasjonslæring?",
+          "options": [
+            "Hvordan læring kan skje ved å se andre.",
+            "Om elever automatisk kopierer alt de ser.",
+            "Om læring alltid krever egen belønning først."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observasjon kan bidra til læring før egen belønning.",
+            "Kopiering er ikke automatisk og avhenger av betingelser.",
+            "Egen belønning er ikke nødvendig i alle former for læring."
+          ]
+        },
+        {
+          "prompt": "Hva gjelder mestringstro?",
+          "options": [
+            "En sikker måling av hele personligheten.",
+            "Forventningen om å klare en bestemt oppgave.",
+            "Et bevis på at oppgaven allerede er mestret."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mestringstro er oppgavespesifikk.",
+            "Forventning om mestring kan undersøkes særskilt.",
+            "Forventning og faktisk prestasjon må skilles."
+          ]
+        },
+        {
+          "prompt": "Hvordan vurdere om resultatet gjelder i en annen skole?",
+          "options": [
+            "Anta identisk atferd.",
+            "Bruke bare demonstrasjonens lengde.",
+            "Prøve hypotesene i det nye læringsmiljøet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Resultater avhenger blant annet av oppgave og kontekst.",
+            "Lengde alene gir ikke evidens for overføring.",
+            "Nye miljøer krever egne undersøkelser."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_identitet",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "identitetsutvikling_erikson_marcia",
+      "title": "Identitet, utforskning og forpliktelse",
+      "goal": "Forstå identitetsbegreper som redskaper for forskning, ikke personetiketter.",
+      "case": "En fiktiv langtidsstudie følger unge voksnes beskrivelser av utdanningsvalg og livssyn gjennom flere intervjuer.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hvilke spørsmål passer identitetsforskningen?",
+          "options": [
+            "Hvilken fast type alle deltakere tilhører.",
+            "Hvilke muligheter som utforskes, og hva deltakerne velger å stå for.",
+            "Hvilken diagnose som følger av ett valg."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Forskningsbegrepene bør ikke brukes som faste personetiketter.",
+            "Utforskning og forpliktelse er relevante begreper.",
+            "Identitetsvalg er ikke diagnostiske kriterier."
+          ]
+        },
+        {
+          "prompt": "Hvorfor gjennomføre flere intervjurunder?",
+          "options": [
+            "For å sikre at ingen endrer mening.",
+            "For å tvinge alle inn i samme utviklingsplan.",
+            "For å undersøke endring og stabilitet over tid."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Endring er nettopp noe studien kan undersøke.",
+            "Utvikling følger ikke én fast plan.",
+            "Gjentatte intervjuer kan belyse både endring og kontinuitet."
+          ]
+        },
+        {
+          "prompt": "Hva er en forsvarlig tolkning av et enkelt intervju?",
+          "options": [
+            "Et avgrenset innblikk i personens beskrevne situasjon.",
+            "En sikker livslang identitetsstatus.",
+            "En universell regel for alle på samme alder."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Intervjuet gir kontekstbundet materiale.",
+            "En kort samtale fastslår ikke en permanent status.",
+            "Utvikling og erfaring kan variere."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "stigma_sosial_merking",
+      "title": "Stigma, sosial merking og institusjoner",
+      "goal": "Skille merking, sosial samhandling og dokumenterte institusjonelle hindringer.",
+      "case": "En fiktiv studie sammenligner søkeres erfaringer med en tjeneste, skriftlige regler og registrerte beslutninger.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan stigma omfatte utover personlige fordommer?",
+          "options": [
+            "Bare individets egen oppfatning.",
+            "En klinisk diagnose.",
+            "Hindringer for deltakelse og tilgang til muligheter."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Stigma omfatter også sosial samhandling og institusjoner.",
+            "Sosial merking er ikke det samme som diagnostikk.",
+            "Makt og fordeling av muligheter kan være relevante."
+          ]
+        },
+        {
+          "prompt": "Hvorfor sammenholde flere datakilder?",
+          "options": [
+            "For å undersøke forskjellen mellom regler, samhandling og faktisk praksis.",
+            "For å anta at alle erfaringer er like.",
+            "For å la en merkelapp erstatte dokumentasjon."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kildene belyser forskjellige mekanismer og nivåer.",
+            "Personer kan møte og oppleve hindringer forskjellig.",
+            "Påstander må knyttes til relevant dokumentasjon."
+          ]
+        },
+        {
+          "prompt": "Hva kreves for å underbygge en påstand om diskriminering i studien?",
+          "options": [
+            "Bare en teori om stigma.",
+            "Dokumenterte hendelser eller mønstre som er relevante for påstanden.",
+            "En antakelse om alle ansattes motiv."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En teori gir begreper, men ikke bevis for en bestemt hendelse.",
+            "Dokumentasjon må tilpasses det konkrete spørsmålet.",
+            "Motiv kan ikke fastslås ved antakelse alene."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "kollektiv_krise_flerniva",
+      "title": "Kollektive kriser og forskning på flere nivåer",
+      "goal": "Skille felles hendelse fra individuelle erfaringer og vurdere langtidsstudier.",
+      "case": "I et fiktivt forskningsprosjekt etter en naturhendelse følges ulike grupper over tid. Forskerne registrerer støtte, tjenester og egenrapporterte erfaringer.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva innebærer det at mange har opplevd samme hendelse?",
+          "options": [
+            "At felles eksponering kan undersøkes, men erfaringer kan variere.",
+            "At alle får samme diagnose.",
+            "At alle får samme fremtidige behov."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Felles hendelse betyr ikke identisk opplevelse.",
+            "Eksponering alene fastslår ikke diagnose.",
+            "Behov og utvikling kan variere mellom personer."
+          ]
+        },
+        {
+          "prompt": "Hva er en viktig metodisk utfordring i flere intervjurunder?",
+          "options": [
+            "At alle forskere må få samme svar.",
+            "Frafall og forskjeller i hvem som svarer.",
+            "At alle reaksjoner må måles med én variabel."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Enighet om alle svar er ikke målet.",
+            "Frafall kan påvirke tolkningen av utvikling over tid.",
+            "Flere mål kan belyse ulike sider av erfaringene."
+          ]
+        },
+        {
+          "prompt": "Hvilke nivåer kan kriseforskning undersøke?",
+          "options": [
+            "Bare individets følelser.",
+            "Bare antallet tjenester.",
+            "Individuelle reaksjoner, sosiale forbindelser og tjenester."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Individuelle reaksjoner er ett av flere nivåer.",
+            "Tjenestetall alene dekker ikke erfaringer eller støtte.",
+            "Et flernivåperspektiv holder disse spørsmålene sammen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_tvangskontroll",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "vold_belastning_tvangskontroll",
+      "title": "Vold, handlefrihet og vedvarende belastning",
+      "goal": "Forstå betydningen av dokumenterte mønstre og skille forskning fra klinisk og juridisk vurdering.",
+      "case": "En fiktiv faggruppe undersøker beskrivelser av gjentatte trusler, isolasjon og endringer i tilgang til støtte før og etter et samlivsbrudd.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan et mønsterperspektiv belyse?",
+          "options": [
+            "At belastning alltid stopper ved et brudd.",
+            "Hvordan gjentatte handlinger kan begrense handlefrihet over tid.",
+            "At én enkelt reaksjon beviser alle hendelser."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Belastning kan fortsette etter et brudd.",
+            "Mønstre og endring over tid er relevante i fagstoffet.",
+            "Reaksjoner alene dokumenterer ikke konkrete hendelser."
+          ]
+        },
+        {
+          "prompt": "Hvilken informasjon er relevant for forskningen?",
+          "options": [
+            "Bare antakelser om skjulte motiv.",
+            "Bare ett øyeblikksbilde av følelsene.",
+            "Dokumenterte hendelser, sikkerhet, levekår og tilgang til hjelp."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Motiv må ikke gjettes ut fra en merkelapp.",
+            "En enkelt observasjon dekker ikke et vedvarende mønster.",
+            "Flere kilder kan belyse belastning og beskyttelse."
+          ]
+        },
+        {
+          "prompt": "Hva er en viktig avgrensning av undervisningsbegrepet?",
+          "options": [
+            "Det erstatter ikke juridisk vurdering, klinisk utredning eller beskyttelse.",
+            "Det gir en ferdig dom i enhver situasjon.",
+            "Det fastslår automatisk en diagnose."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Fagbegrep, bevisvurdering og hjelp har ulike funksjoner.",
+            "En generell modell avgjør ikke en konkret sak.",
+            "Klinisk vurdering krever et annet grunnlag."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognitiv_terapi",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kognitiv_terapi",
+      "title": "Kognitiv terapi: modell, metode og effekt",
+      "goal": "Skille kognitive forklaringsmodeller, klinisk metode og dokumentasjon av virkning.",
+      "case": "En fiktiv faggruppe sammenligner en beskrivelse av kognitiv terapi med en behandlingsstudie og en forskningsoversikt.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva undersøker den kognitive modellen?",
+          "options": [
+            "Bare fysiologi uten sammenheng med handling.",
+            "En fast personlighetstype.",
+            "Forholdet mellom tolkninger, tanker, følelser og handlinger."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Modellen retter seg mot flere sammenhengende prosesser.",
+            "Den er ikke en typeinndeling av mennesker.",
+            "Samspillet mellom disse prosessene er sentralt."
+          ]
+        },
+        {
+          "prompt": "Hva må tas med ved vurdering av effekt?",
+          "options": [
+            "Problemstilling, metode og sammenligningsgruppe.",
+            "Bare navnet på behandlingen.",
+            "Antakelsen om at alle reagerer likt."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Effektstudier må tolkes i lys av oppsett og deltakere.",
+            "Metodenavnet gir ikke en effektstørrelse.",
+            "Resultater kan variere mellom situasjoner og grupper."
+          ]
+        },
+        {
+          "prompt": "Hva beviser et positivt behandlingsresultat ikke alene?",
+          "options": [
+            "At utfallet kan undersøkes.",
+            "At endrede tanker var den eneste årsaken til endringen.",
+            "At studiens metode er relevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utfallet er nettopp noe studien kan registrere.",
+            "Effekt og virkningsmekanisme er forskjellige forskningsspørsmål.",
+            "Metoden har betydning for tolkningen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "psykiatri_institusjonshistorie",
+      "title": "Norsk psykiatris institusjonshistorie",
+      "goal": "Sammenholde arkitektur, lovverk, pasienterfaringer og tidsfestet praksis.",
+      "case": "En fiktiv museumsgruppe sammenligner historiske plantegninger, sykehusarkiver og pasientfortellinger fra forskjellige perioder.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan en historisk plantegning dokumentere?",
+          "options": [
+            "Hvordan rommene var utformet, men ikke alene pasientenes opplevelser.",
+            "At alle pasienter fikk samme behandling.",
+            "At praksisen tilsvarte dagens standard."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Arkitektur er én kilde til institusjonens historie.",
+            "En plantegning viser ikke alle behandlingsforløp.",
+            "Historisk utforming etablerer ikke dagens faglige standard."
+          ]
+        },
+        {
+          "prompt": "Hva må undersøkes for å forstå hvordan lovverket virket?",
+          "options": [
+            "Bare tidspunktet da loven ble vedtatt.",
+            "Hvordan regler ble etterlevd i dokumentert praksis.",
+            "Bare bygningens fasade."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vedtaksdato er relevant, men dekker ikke praksis.",
+            "Lovtekst og etterlevelse er forskjellige spørsmål.",
+            "Fasaden gir ikke tilstrekkelig informasjon om rettigheter."
+          ]
+        },
+        {
+          "prompt": "Hvordan belyse pasientlivet mer nyansert?",
+          "options": [
+            "Erstatte fortellinger med plantegninger.",
+            "Anta at én kilde dekker alle perioder.",
+            "Sammenholde flere kilder og deres historiske kontekst."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kildetypene belyser ulike sider av historien.",
+            "Kildenes rekkevidde må vurderes.",
+            "Pasienterfaringer, arkiver og tidsfestet praksis kan utfylle hverandre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_omsorg",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "behandling_omsorg_relationshistorie",
+      "title": "Behandling, omsorg og sammenhengende tjenester",
+      "goal": "Skille faglige tiltak fra praktisk støtte, verdighet og kontinuitet.",
+      "case": "En fiktiv evaluering sammenholder tjenestenes retningslinjer med pasientforløp, opplevd støtte og samarbeidsbrudd.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er forholdet mellom behandling og omsorg i fagstoffet?",
+          "options": [
+            "De er alltid identiske.",
+            "De henger sammen, men belyser ulike sider av hjelp.",
+            "Omsorg er uten betydning for pasientforløp."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Begrepene er beslektet, ikke identiske.",
+            "Behandling gjelder faglige tiltak; omsorg omfatter også støtte og kontinuitet.",
+            "Praktisk støtte og verdighet er relevante sider av omsorg."
+          ]
+        },
+        {
+          "prompt": "Hva viser en retningslinje først og fremst?",
+          "options": [
+            "At alle har fått den beskrevne hjelpen.",
+            "At ethvert tiltak har dokumentert effekt.",
+            "Hvilke mål eller framgangsmåter som er anbefalt."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Faktisk praksis må undersøkes særskilt.",
+            "Anbefalinger er ikke automatisk effektbevis.",
+            "Retningslinjer beskriver mål og anbefalt praksis."
+          ]
+        },
+        {
+          "prompt": "Hvilke kilder trengs for å undersøke en tjeneste?",
+          "options": [
+            "Kilder som belyser både utfall, rettigheter og pasienterfaring.",
+            "Bare en historisk teori.",
+            "Bare antall registrerte samtaler."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ulike spørsmål trenger ulike typer dokumentasjon.",
+            "Historiske bidrag viser ikke alene kvaliteten i et bestemt forløp.",
+            "Kontakttall forteller ikke hele historien om hjelpens innhold."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kriseintervensjon_historie",
+      "title": "Kriseintervensjon og tjenesteutvikling",
+      "goal": "Skille historiske krisemodeller, anbefalinger og undersøkelser av tjenestevirkning.",
+      "case": "En fiktiv forskergruppe leser historiske krisetekster, en moderne tjenesteveiledning og evalueringer av oppfølging.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva omfatter krisehjelp ifølge fagstoffet?",
+          "options": [
+            "Bare én bestemt samtalemetode.",
+            "Bare registrering av kontakt.",
+            "Praktisk støtte, faglig vurdering og videre oppfølging."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Krisehjelp kan ha flere komponenter.",
+            "Kontaktregistrering er bare én mulig opplysning.",
+            "De tre sidene kan være relevante og må forstås i kontekst."
+          ]
+        },
+        {
+          "prompt": "Hva må undersøkes for å si noe om tjenestens virkning?",
+          "options": [
+            "Relevant praksis og utfall i egne undersøkelser.",
+            "Bare alderen på den historiske modellen.",
+            "Bare om en veiledning er publisert."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tjenestevirkning krever egnet dokumentasjon.",
+            "Historisk opprinnelse fastslår ikke effekt.",
+            "En veiledning beskriver anbefalinger, ikke automatisk resultater."
+          ]
+        },
+        {
+          "prompt": "Hva er en viktig begrensning?",
+          "options": [
+            "Alle kriser følger samme utvikling.",
+            "En krise er ikke i seg selv en diagnose, og kontakt beviser ikke at behov er møtt.",
+            "En registrert henvendelse viser at all hjelp er fullført."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ingen enkelt modell beskriver alle kriser.",
+            "Fagbegrepet og registrert kontakt har begrenset rekkevidde.",
+            "Videre behov og faktisk oppfølging må undersøkes."
           ]
         }
       ]
