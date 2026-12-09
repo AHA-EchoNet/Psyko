@@ -86,6 +86,24 @@ for(const [name,engine,options] of [
    await page.locator('[data-relationship-library]').click();
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    await page.locator('[data-psych-nav="home"]').click();
+   const beforeKnowledge=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-knowledge]').click();
+   assert.match(await page.locator('#knowledge-count').innerText(),/77 fagoppføringer/);
+   await page.locator('[data-knowledge-topic="tilknytning"]').click();
+   assert.ok(await page.locator('#knowledge-results .research-source').count()>0);
+   await page.locator('#knowledge-kind').selectOption('theory');
+   await page.locator('[data-knowledge-open="theory:tilknytning"]').click();
+   assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-open-knowledge]').click();
+   await page.locator('#knowledge-query').fill('zzzzunmatchedsynthetic');
+   assert.match(await page.locator('#knowledge-count').innerText(),/^0 faglige treff/);
+   assert.equal(await page.locator('[data-knowledge-open]').count(),0);
+   await page.locator('#knowledge-query').fill('tanke eller fakta');
+   await page.locator('#knowledge-kind').selectOption('tool');
+   assert.ok(await page.locator('[data-knowledge-open="tool:tanke_fakta_v1"]').isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
+   await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="library"]').click();
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    assert.equal(await page.locator('.research-source').count(),20);
@@ -157,6 +175,29 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
    await page.locator('[data-psych-nav="profile"]').click();
+   const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-development]').click();
+   assert.match(await page.locator('#development-academy').innerText(),/1 av 6/);
+   assert.equal(await page.locator('.development-stats strong').first().innerText(),'1');
+   assert.equal(await page.locator('.development-section table tbody tr').count(),1);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeDevelopment);
+   await page.locator('#development-goal-form [name=title]').fill('Synthetic learning goal');
+   await page.locator('#development-goal-form button[type=submit]').click();
+   assert.match(await page.locator('.development-goals').innerText(),/Synthetic learning goal/);
+   await page.locator('[data-goal-edit]').click();
+   await page.locator('#development-goal-form [name=title]').fill('Synthetic revised goal');
+   await page.locator('#development-goal-form button[type=submit]').click();
+   await page.locator('[data-goal-toggle]').click();
+   assert.match(await page.locator('.development-goals').innerText(),/Avsluttet av deg/);
+   await page.locator('[data-goal-toggle]').click();
+   assert.match(await page.locator('.development-goals').innerText(),/Aktivt mål/);
+   await page.locator('#development-goal-form [name=title]').fill('Temporary synthetic goal');
+   await page.locator('#development-goal-form button[type=submit]').click();
+   page.once('dialog',dialog=>dialog.accept());
+   await page.locator('.development-goals article').filter({hasText:'Temporary synthetic goal'}).locator('[data-goal-remove]').click();
+   assert.equal(await page.locator('.development-goals article').count(),1);
+
+   await page.locator('[data-psych-back="profile"]').click();
    await page.locator('[data-open-life-history]').click();
    const id=await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].id);
    await page.locator('#life-form [name=entry]').selectOption(id);
@@ -202,6 +243,10 @@ for(const [name,engine,options] of [
     await dest.waitForFunction(()=>window.PsychologyRoom.getWorkbenchEntries().length===1);
     assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
     assert.equal(await dest.evaluate(()=>window.PsychologyRoom.getLifeHistory()[0].life_event.year),2019);
+    await dest.locator('[data-psych-nav="profile"]').click();
+    await dest.locator('[data-open-development]').click();
+    assert.match(await dest.locator('.development-goals').innerText(),/Synthetic revised goal/);
+
     await dest.locator('[data-psych-nav="academy"]').click();
     assert.match(await dest.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
    } finally {await target.close();}

@@ -206,12 +206,14 @@
           else renderTheoryList();
         }
         else if (target === "relationships") renderRelationships();
+        else if (target === "knowledge") renderKnowledge();
         else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
         else if (target === "phenomena") renderPhenomenaList();
         else if (target === "workbench") renderWorkbench();
+        else if (target === "development") renderDevelopment();
         else if (target === "life-history") renderLifeHistory();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -1634,6 +1636,56 @@
     }
     return [...grouped.values()].sort((a,b)=>a.title.localeCompare(b.title,"nb"));
   }
+  // First local retrieval adapter. It only reads public teaching catalogs.
+  // No generated advice, model inference, session storage or query transmission.
+  function knowledgeIndex() {
+    const catalog=dataCache||{};
+    return [
+      ...(catalog.theories||[]).map(t=>({id:t.id,kind:"theory",title:t.title,
+        summary:t.teaching_view?.idea||t.idea||"",limit:t.teaching_view?.limit||t.limit||"",
+        terms:[t.founders,t.chapter_id,t.id],source:t})),
+      ...(catalog.phenomena||[]).map(t=>({id:t.id,kind:"phenomenon",title:t.title,
+        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description],source:t})),
+      ...(catalog.tools||[]).map(t=>({id:t.id,kind:"tool",title:t.title,
+        summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],source:t}))
+    ];
+  }
+  function renderKnowledge() {
+    setActiveSection("theories");
+    const index=knowledgeIndex(),labels={theory:"Psykoteori",phenomenon:"Fenomen",tool:"Refleksjonsverktøy"};
+    setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.1</div><h3>Søk i fagkunnskapen</h3>
+      <p>Søk etter fagord, forskere eller tema. Dette er et kildebasert oppslag, ikke en språkmodell eller en samtalepartner. Du får eksisterende fagtekst, ikke et generert svar.</p>
+      <p class="psychology-room-muted">Ingen private notater, screeningdata eller mål leses. Søket kjøres lokalt og lagres ikke. Bruk fagord fremfor personlige helseopplysninger.</p>
+      <div class="research-filters"><label>Fagord<input id="knowledge-query" type="search" maxlength="120" autocomplete="off" placeholder="For eksempel hukommelse"></label>
+      <label>Innholdstype<select id="knowledge-kind"><option value="">Alle typer</option><option value="theory">Teori</option><option value="phenomenon">Fenomen</option><option value="tool">Verktøy</option></select></label></div>
+      <div class="life-actions">${["hukommelse","tilknytning","konformitet","bekreftelsesbias"].map(q=>`<button type="button" class="psychology-room-back" data-knowledge-topic="${q}">${q}</button>`).join("")}</div></section>
+      <p id="knowledge-count" role="status"></p><section class="research-results" id="knowledge-results" aria-label="Faglige treff"></section>`));
+    bindBack();
+    const query=document.getElementById("knowledge-query"),kind=document.getElementById("knowledge-kind"),results=document.getElementById("knowledge-results"),count=document.getElementById("knowledge-count");
+    const normalize=v=>String(v||"").toLocaleLowerCase("nb").replace(/[_-]/g," ");
+    function update(){
+      const terms=normalize(query.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+      if(!terms.length){count.textContent=index.length+" fagoppføringer tilgjengelig";results.innerHTML="<p>Velg et tema eller skriv et fagord for å begynne.</p>";return;}
+      const matches=index.filter(e=>!kind.value||e.kind===kind.value).map(e=>{
+        const title=normalize(e.title),body=normalize([e.summary,...e.terms].join(" "));
+        const score=terms.every(t=>title.includes(t)||body.includes(t))?terms.reduce((n,t)=>n+(title.includes(t)?5:1),0):0;
+        return {e,score};
+      }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.e.title.localeCompare(b.e.title,"nb"));
+      count.textContent=matches.length+" faglige treff"+(matches.length>12?" · viser de 12 første":"");
+      results.innerHTML=matches.slice(0,12).map(({e})=>`<article class="research-source"><p class="research-host">${labels[e.kind]} · ${escapeHtml(e.id)}</p><h4>${escapeHtml(e.title)}</h4><p>${escapeHtml(e.summary)}</p><p class="psychology-room-muted">${escapeHtml(e.limit)}</p>
+        <button type="button" class="psychology-room-back" data-knowledge-open="${escapeHtml(e.kind+":"+e.id)}">Åpne original fagoppføring${e.kind==="theory"?" og kilder":""} →</button></article>`).join("")||"<p>Ingen fagoppføringer samsvarer med søket. Prøv et kortere fagord. Oppslaget gir ikke personlig helsehjelp.</p>";
+      results.querySelectorAll("[data-knowledge-open]").forEach(b=>b.addEventListener("click",()=>{
+        const e=index.find(x=>x.kind+":"+x.id===b.dataset.knowledgeOpen);if(!e)return;
+        if(e.kind==="theory")renderTheoryDetail(e.source);
+        else if(e.kind==="phenomenon")renderPhenomenonDetail(e.source);
+        else renderToolDetail(e.source);
+      }));
+    }
+    query.addEventListener("input",update);kind.addEventListener("change",update);
+    document.querySelectorAll("[data-knowledge-topic]").forEach(b=>b.addEventListener("click",()=>{query.value=b.dataset.knowledgeTopic;kind.value="";update();}));
+    update();
+  }
+
   function renderResearchLibrary() {
     setActiveSection("theories");
     const catalog=researchCatalog();
@@ -1967,7 +2019,7 @@
     const pathProgress = readPathProgress();
     const activePaths = Object.values(pathProgress).filter((item) => item && !item.completed_at).length;
     const sessions = readJson(STORAGE_KEYS.sessions, []);
-    const recent = Array.isArray(sessions) ? sessions[sessions.length - 1] : null;
+    const recent = Array.isArray(sessions) ? sessions.filter(e=>e && e.type!=="development_goal").slice(-1)[0] : null;
     const suggested = [
       "unngaelsesforsterkning", "ruminasjon", "bekreftelsesbias"
     ].map((id) => findById(dataCache?.phenomena || [], id)).filter(Boolean);
@@ -1984,6 +2036,7 @@
       </section>
       <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOAKADEMIET</div><h3>Lær psykologi systematisk</h3><p>Fagstoff, praktiske eksempler og kunnskapsspørsmål. ${academyCompleted().size} av ${dataCache?.academyModules.length || 0} grunnmoduler fullført.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="academy">Åpne akademiet →</button></section>
       <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">FORSKNINGSBIBLIOTEKET</div><h3>Utforsk forskningen bak psykologien</h3><p>${researchCatalog().length} registrerte kilder fra Psykoteori.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="library">Åpne biblioteket →</button></section>
+      <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOAI · FAGOPPSLAG</div><h3>Finn kunnskap på tvers av Psyko</h3><p>Søk lokalt i teorier, fenomener og verktøy. Første trinn mot AHA Knowledge Engine.</p></div><button type="button" class="psychology-room-continue-button" data-open-knowledge>Åpne fagoppslaget →</button></section>
       <section class="psychology-room-section psychology-room-journey">
         <div class="psychology-room-section-heading">
           <div><div class="psychology-room-eyebrow">ET SAMMENHENGENDE LØP</div><h3>Fra opplevelse til innsikt</h3></div>
@@ -2026,6 +2079,7 @@
 
     document.querySelectorAll("[data-psych-action='workbench']").forEach((button) => button.addEventListener("click", renderWorkbench));
     document.querySelector("[data-open-relationships]")?.addEventListener("click", renderRelationships);
+    document.querySelector("[data-open-knowledge]")?.addEventListener("click", renderKnowledge);
     document.querySelector("[data-psych-action='library']")?.addEventListener("click", renderResearchLibrary);
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-psych-action='academy']")?.addEventListener("click", renderAcademy);
@@ -2691,6 +2745,98 @@
     });
   }
 
+  // Activity counts describe use of Psyko, not mental health or personal worth.
+  // Explicitly chosen goals, stored in the existing full-archive session store.
+  function getDevelopmentGoals() {
+    const raw=readJson(STORAGE_KEYS.sessions,[]);
+    return Array.isArray(raw)?raw.filter(e=>e?.type==="development_goal"&&typeof e.id==="string"&&typeof e.title==="string"&&["active","done"].includes(e.goal_status)):[];
+  }
+  function changeDevelopmentGoal(id, action, title="") {
+    try {
+      const raw=localStorage.getItem(STORAGE_KEYS.sessions);
+      const records=raw===null?[]:JSON.parse(raw);
+      if(!Array.isArray(records)||records.some(e=>!e||typeof e!=="object"||Array.isArray(e)))return false;
+      const clean=String(title).trim();
+      const index=records.findIndex(e=>e.type==="development_goal"&&e.id===id);
+      if(action==="add"){
+        if(!clean||clean.length>160||records.filter(e=>e.type==="development_goal").length>=100)return false;
+        let next="development_goal_"+Date.now(),n=1;
+        while(records.some(e=>e.id===next))next="development_goal_"+Date.now()+"_"+n++;
+        records.push({id:next,type:"development_goal",title:clean,goal_status:"active",created_at:new Date().toISOString(),insight_points:0});
+      }else{
+        if(index<0)return false;
+        if(action==="remove")records.splice(index,1);
+        else if(action==="toggle")records[index]={...records[index],goal_status:records[index].goal_status==="done"?"active":"done"};
+        else if(action==="rename"&&clean&&clean.length<=160)records[index]={...records[index],title:clean};
+        else return false;
+      }
+      localStorage.setItem(STORAGE_KEYS.sessions,JSON.stringify(records));
+      return true;
+    }catch{return false;}
+  }
+  function renderDevelopment(editGoalId=null) {
+    setActiveSection("profile");
+    const modules=dataCache?.academyModules||[],completed=academyCompleted(),notes=getWorkbenchEntries();
+    const raw=readJson(STORAGE_KEYS.sessions,[]),sessions=Array.isArray(raw)?raw:[];
+    const practices=sessions.filter(e=>e&&["exercise","tool","journal"].includes(e.type));
+    const paths=(dataCache?.paths||[]).map(p=>({path:p,progress:getPathProgress(p.id)})).filter(p=>p.progress);
+    const done=paths.filter(p=>p.progress.completed_at),active=paths.filter(p=>!p.progress.completed_at);
+    const followUps=notes.reduce((n,e)=>n+(Array.isArray(e.follow_ups)?e.follow_ups.length:0),0);
+    const stats=[["Refleksjoner",notes.length],["Oppfølginger",followUps],["Øvelser og verktøy",practices.length],["Fullførte 7-dagersløp",done.length]];
+    // Aggregate dates only; never display sensitive note text or screening scores here.
+    const dates=new Map();
+    function add(date,key){
+      if(typeof date!=="string"||!/^\d{4}-\d{2}-\d{2}/.test(date)||!Number.isFinite(Date.parse(date)))return;
+      const day=date.slice(0,10),item=dates.get(day)||{learning:0,reflection:0,practice:0};
+      item[key]++;dates.set(day,item);
+    }
+    const seen=new Set();
+    for(const e of sessions){
+      if(e?.type==="academy_lesson"&&completed.has(e.source_id)&&!seen.has(e.source_id)){seen.add(e.source_id);add(e.created_at,"learning");}
+      else if(e&&["exercise","tool","journal"].includes(e.type))add(e.created_at,"practice");
+    }
+    for(const e of notes){add(e.created_at,"reflection");for(const f of Array.isArray(e.follow_ups)?e.follow_ups:[])add(f?.created_at,"reflection");}
+    const days=[...dates.entries()].sort(([a],[b])=>b.localeCompare(a)).slice(0,14);
+    const goals=getDevelopmentGoals(),editing=goals.find(g=>g.id===editGoalId);
+    setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">MIN UTVIKLING</div><h3>Din faglige og personlige arbeidsprosess</h3>
+      <p>Se hva du har arbeidet med. Du velger selv tempo, tema og neste steg. Aktivitetstallene er ikke et mål på psykisk helse, fremgang i behandling eller hvor godt du mestrer livet.</p></section>
+      <section class="development-section"><h4>Faglig læring</h4><p id="development-academy">${completed.size} av ${modules.length} grunnmoduler fullført</p><progress aria-label="Fullførte grunnmoduler" max="${modules.length||1}" value="${completed.size}"></progress>
+      <button type="button" class="psychology-room-primary" data-development-academy>Fortsett i PsykoAkademiet →</button></section>
+      <section class="development-section"><h4>Frivillig refleksjonsaktivitet</h4><div class="development-stats">${stats.map(([label,value])=>`<div><strong>${value}</strong><span>${label}</span></div>`).join("")}</div>
+      <div class="life-actions"><button type="button" class="psychology-room-back" data-development-workbench>Tankeverkstedet</button><button type="button" class="psychology-room-back" data-development-life>Min livshistorie</button><button type="button" class="psychology-room-back" data-development-map>Mitt indre kart</button></div></section>
+      <section class="development-section"><h4>Mine egne mål</h4><p>Velg noe du ønsker å utforske, lære eller prøve. Du kan endre, avslutte eller fjerne et mål når du vil. Ingen poeng eller tidsfrister.</p>
+      <form id="development-goal-form" class="psychology-room-form life-form"><label>${editing?"Endre målet":"Et mål jeg velger selv"}<input name="title" maxlength="160" required value="${escapeHtml(editing?.title||"")}" placeholder="For eksempel: lese om hukommelse"></label><button type="submit" class="psychology-room-primary">${editing?"Lagre endring":"Legg til mål"}</button>${editing?'<button type="button" class="psychology-room-back" data-goal-cancel>Avbryt redigering</button>':""}<p id="goal-status" role="status"></p></form>
+      <div class="development-goals">${goals.map(g=>`<article class="development-path"><strong>${escapeHtml(g.title)}</strong><span>${g.goal_status==="done"?"Avsluttet av deg":"Aktivt mål"}</span><div class="life-actions"><button type="button" class="psychology-room-back" data-goal-toggle="${escapeHtml(g.id)}">${g.goal_status==="done"?"Gjenåpne":"Marker som avsluttet"}</button><button type="button" class="psychology-room-back" data-goal-edit="${escapeHtml(g.id)}">Rediger</button><button type="button" class="psychology-room-back" data-goal-remove="${escapeHtml(g.id)}">Fjern</button></div></article>`).join("")||"<p>Ingen egne mål ennå.</p>"}</div>
+      <p class="psychology-room-muted">Mål lagres kun i denne nettleseren, ukryptert lokalt. De inngår i komplett kryptert arkiv, ikke standardarkivet. Ikke legg inn sensitive opplysninger du ikke ønsker lagret.</p></section>
+      <section class="development-section"><h4>Mine valgte utviklingsløp</h4><p>${active.length} aktive · ${done.length} fullførte</p>
+      ${active.map(({path,progress})=>`<div class="development-path"><strong>${escapeHtml(path.title)}</strong><span>${new Set(progress.completed_days.filter(d=>Number.isInteger(d)&&d>=1&&d<=7)).size} av 7 dager fullført</span><button type="button" class="psychology-room-back" data-development-path="${escapeHtml(path.id)}">Fortsett løpet →</button></div>`).join("")}
+      <button type="button" class="psychology-room-back" data-development-paths>Se alle 7-dagersløp →</button></section>
+      <section class="development-section"><h4>Seneste aktivitetsdager</h4><p>Opptil 14 dager med registrert aktivitet, ikke en daglig plikt eller en helseindikator.</p>
+      ${days.length?`<table class="lab-table"><thead><tr><th>Dato</th><th>Fagmoduler</th><th>Refleksjon</th><th>Øving</th></tr></thead><tbody>${days.map(([date,item])=>`<tr><th>${escapeHtml(date)}</th><td>${item.learning}</td><td>${item.reflection}</td><td>${item.practice}</td></tr>`).join("")}</tbody></table>`:"<p>Ingen aktivitet registrert ennå.</p>"}
+      <p class="psychology-room-muted">Aktivitetstall beregnes lokalt fra eksisterende opplysninger. Screeningresultater inngår ikke. Egne mål lagres bare når du velger å lagre dem.</p></section>`));
+    bindBack();
+    const goalForm=document.getElementById("development-goal-form");
+    goalForm?.addEventListener("submit",e=>{
+      e.preventDefault();
+      const title=new FormData(goalForm).get("title");
+      if(changeDevelopmentGoal(editing?.id,editing?"rename":"add",title))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke lagre målet. Kontroller teksten og lokal lagring.";
+    });
+    document.querySelector("[data-goal-cancel]")?.addEventListener("click",()=>renderDevelopment());
+    document.querySelectorAll("[data-goal-edit]").forEach(b=>b.addEventListener("click",()=>renderDevelopment(b.dataset.goalEdit)));
+    for(const action of ["toggle","remove"])document.querySelectorAll("[data-goal-"+action+"]").forEach(b=>b.addEventListener("click",()=>{
+      if(action==="remove"&&!window.confirm("Fjerne dette målet fra denne enheten?"))return;
+      if(changeDevelopmentGoal(b.getAttribute("data-goal-"+action),action))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke endre målet.";
+    }));
+    const actions={"academy":renderAcademy,"workbench":renderWorkbench,"life":()=>renderLifeHistory(),"map":renderInnerMap,"paths":renderPathsList};
+    for(const [key,action] of Object.entries(actions))document.querySelector("[data-development-"+key+"]")?.addEventListener("click",action);
+    document.querySelectorAll("[data-development-path]").forEach(button=>button.addEventListener("click",()=>{
+      const p=findById(dataCache?.paths||[],button.dataset.developmentPath);if(p)renderPathDetail(p);
+    }));
+  }
+
   function renderProfile() {
     setActiveSection("profile");
     const profile = getProfile();
@@ -2712,6 +2858,7 @@
       '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
       '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
+      '<button type="button" class="psychology-room-back" data-open-development="1">Min utvikling →</button>' +
       '</div></section>';
     const workbenchHtml = '<section class="psychology-room-section"><div class="psychology-room-section-heading"><h3>Tankeverkstedet mitt</h3></div>' +
       (workbenchEntries.length ? '<p class="psychology-room-muted">Åpne en tidligere situasjon for å se hele refleksjonen og legge til hva som skjedde etterpå.</p>' +
@@ -2734,6 +2881,7 @@
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
     document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
+    document.querySelector("[data-open-development]")?.addEventListener("click",()=>renderDevelopment());
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
       button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychOpenWorkbench));
     });

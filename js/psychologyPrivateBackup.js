@@ -339,6 +339,11 @@
       for (const entry of list) {
         requireValid(record(entry) && typeof entry.id === "string" &&
           typeof entry.type === "string" && typeof entry.title === "string");
+        if (entry.type === "development_goal") {
+          requireValid(list === sessions && entry.title.trim().length > 0 && entry.title.length <= 160 &&
+            ["active","done"].includes(entry.goal_status) && entry.insight_points === 0 &&
+            typeof entry.created_at === "string");
+        }
         for (const key of ["source_id","reflection","created_at","path_id","top_dimension","result_title","result_text","recommended_exercise_id"]) {
           requireValid(optionalString(entry[key]));
         }
