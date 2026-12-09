@@ -115,7 +115,17 @@
       practice: '<path d="M7 3h10v4H7zM5 7h14v14H5z"/><path d="m9 14 2 2 4-5"/>',
       theories: '<path d="M12 6C9.3 4.3 6.4 4 3 5v14c3.4-1 6.3-.7 9 1 2.7-1.7 5.6-2 9-1V5c-3.4-1-6.3-.7-9 1zM12 6v14"/>',
       academy: '<path d="m2 8 10-5 10 5-10 5zM5 10v6c4 3 10 3 14 0v-6M22 8v7"/>',
-      profile: '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>'
+      profile: '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',
+      library: '<path d="M3 4h4v16H3zM10 4h4v16h-4zM17 5l4-1 3 15-4 1z"/>',
+      knowledge: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/><circle cx="12" cy="12" r="5"/>',
+      lab: '<path d="M9 3h6M10 3v7L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-9V3M7 15h10"/>',
+      relationships: '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20v-2a6 6 0 0 1 12 0v2M15 13a5 5 0 0 1 7 5v2"/>',
+      workbench: '<path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h5"/>',
+      map: '<circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10 8-4 7m8-7 4 7M8 18h8"/>',
+      life: '<path d="M6 3v18M6 6h12M6 12h8M6 18h12"/><circle cx="6" cy="6" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="18" r="2"/>',
+      development: '<path d="M3 3v18h18M7 16l4-5 4 2 6-7M17 6h4v4"/>',
+      paths: '<path d="M4 5h6a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h12M16 15l4 4-4 4"/>',
+      journal: '<path d="M4 3h14v18H4zM8 7h6M8 11h4M8 15h4M14 16l6-6 2 2-6 6-3 1z"/>'
     };
     return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
       (paths[kind] || paths.home) + '</svg>';
@@ -2026,23 +2036,23 @@
         {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
         {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:(dataCache?.theories||[]).length+" teorier"},
         {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
-        {id:"library",title:"Forskningsbiblioteket",text:"Undersøk kilder og hva de underbygger.",icon:"theories",meta:researchCatalog().length+" kilder"},
-        {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"phenomena",meta:knowledgeIndex().length+" fagoppføringer"},
-        {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"practice",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
+        {id:"library",title:"Forskningsbiblioteket",text:"Undersøk kilder og hva de underbygger.",icon:"library",meta:researchCatalog().length+" kilder"},
+        {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"knowledge",meta:knowledgeIndex().length+" fagoppføringer"},
+        {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"lab",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
       ]},
       {title:"Utforsk og reflekter",subtitle:"Praktisk arbeid på dine egne premisser",items:[
-        {id:"workbench",title:"Tankeverkstedet",text:"Skill observasjoner fra tanker og tolkninger.",icon:"practice"},
-        {id:"relationships",title:"Relasjonsrommet",text:"Utforsk fiktive situasjoner og mulige perspektiver.",icon:"phenomena",meta:RELATIONSHIP_SCENARIOS.length+" verksteder"},
+        {id:"workbench",title:"Tankeverkstedet",text:"Skill observasjoner fra tanker og tolkninger.",icon:"workbench"},
+        {id:"relationships",title:"Relasjonsrommet",text:"Utforsk fiktive situasjoner og mulige perspektiver.",icon:"relationships",meta:RELATIONSHIP_SCENARIOS.length+" verksteder"},
         {id:"tools",title:"Refleksjonsverktøy",text:"Strukturerte, frivillige verktøy.",icon:"practice"},
         {id:"exercises",title:"Øvelser",text:"Finn korte øvelser i fagrommet.",icon:"practice"},
-        {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"practice"},
-        {id:"journal",title:"Fri refleksjon",text:"Skriv med egne ord.",icon:"practice"}
+        {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"paths"},
+        {id:"journal",title:"Fri refleksjon",text:"Skriv med egne ord.",icon:"journal"}
       ]},
       {title:"Mitt Psyko",subtitle:"Din private arbeidsflate",items:[
         {id:"profile",title:"Min oversikt",text:"Dine refleksjoner og sikkerhetskopier.",icon:"profile"},
-        {id:"inner-map",title:"Mitt indre kart",text:"Lag dine egne forbindelser mellom refleksjoner.",icon:"phenomena"},
-        {id:"life",title:"Min livshistorie",text:"Bygg en tidslinje med selvvalgte hendelser.",icon:"profile"},
-        {id:"development",title:"Min utvikling",text:"Følg faglig læring og egne mål.",icon:"profile"}
+        {id:"inner-map",title:"Mitt indre kart",text:"Lag dine egne forbindelser mellom refleksjoner.",icon:"map"},
+        {id:"life",title:"Min livshistorie",text:"Bygg en tidslinje med selvvalgte hendelser.",icon:"life"},
+        {id:"development",title:"Min utvikling",text:"Følg faglig læring og egne mål.",icon:"development"}
       ]}
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
