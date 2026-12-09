@@ -981,7 +981,40 @@
             "Quizen kan undersøke begrepsforståelse."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra sykdomsforløp til felles klassifikasjon",
+            "paragraphs": [
+              "En klassifikasjon ordner beskrivelser av fenomener etter et sett av kriterier. I psykiatrihistorien la Kraepelin vekt på mønstre i symptomer og sykdomsforløp. Senere manualer som DSM og ICD har gitt fagpersoner standardiserte betegnelser og mer eksplisitte krav til klinisk vurdering.",
+              "En felles terminologi kan gjøre det lettere å sammenligne statistikk og forskning, men dette betyr ikke at kategoriene er uforanderlige. Endringer mellom manualutgaver viser at også kunnskap, institusjoner og faglige prioriteringer har betydning."
+            ]
+          },
+          {
+            "title": "To forskjellige spørsmål om kvalitet",
+            "paragraphs": [
+              "Reliabilitet i klassifikasjon handler blant annet om hvorvidt forskjellige vurderere kommer frem til samme kategori med samme tilgjengelige informasjon. Validitet stiller et annet spørsmål: hvor godt begrunnet er kategorien og de slutningene som trekkes fra den?",
+              "Tenk deg en konstruert manual med tydelige kriterier som alle vurderere følger. De kan være enige om kategoriseringen selv om den ikke skiller godt mellom forskjellige underliggende mekanismer. Enighet alene avgjør derfor ikke kategoriens vitenskapelige gyldighet."
+            ]
+          },
+          {
+            "title": "Historisk sammenligning uten anakronismer",
+            "paragraphs": [
+              "Når eldre journaler eller manualer studeres, må forskeren undersøke hvilke begreper som var tilgjengelige på det aktuelle tidspunktet. Samme ord kan ha hatt forskjellig betydning, og ulike ord kan ha beskrevet delvis overlappende erfaringer.",
+              "Sammenlign to oppdiktede manualutgaver ved å beskrive hvilke krav som er endret og hvilke opplysninger som ville vært nødvendige for en faglig vurdering. Oppgaven gjelder klassifikasjonssystemer, ikke diagnostisering av virkelige mennesker."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
     },
     {
       "id": "fordypning_psykoanalyse",
@@ -1140,7 +1173,39 @@
             "En enkelt illusjon gir ikke grunnlag for en generell personvurdering."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sansning, informasjon og tolkning",
+            "paragraphs": [
+              "Persepsjon handler om hvordan omgivelsene blir tilgjengelige gjennom sanser og handling. Når en figur er tvetydig, kan den oppfattes forskjellig selv om de synlige linjene er uendret. Det illustrerer forskjellen mellom et fysisk stimulus og en perseptuell opplevelse.",
+              "Helmholtz fremhevet betydningen av tolkning under usikkerhet. Gibson undersøkte derimot hvordan informasjon i omgivelsene kan være tilgjengelig direkte gjennom aktiv utforskning. Perspektivene gir ulike forklaringer på hvordan et menneske orienterer seg."
+            ]
+          },
+          {
+            "title": "Forventning og prediktive modeller",
+            "paragraphs": [
+              "Prediktive modeller foreslår at forventninger inngår i behandlingen av sanseinformasjon. Når informasjon avviker fra en forventning, kan modellen beskrive et signal som har betydning for videre bearbeiding. Men en slik beskrivelse må omsettes til konkrete hypoteser.",
+              "I et undervisningsforsøk kan to grupper få samme tvetydige figur etter forskjellige kontekstsignaler. En forskjell i svarene kan vise betydningen av konteksten, men den fastslår ikke alene hvilken mekanisme i nervesystemet som forklarer resultatet."
+            ]
+          },
+          {
+            "title": "Hvordan skille konkurrerende forklaringer?",
+            "paragraphs": [
+              "Gibsons tilnærming legger vekt på informasjon i samspillet mellom person og miljø. Forskningsopplegg kan derfor variere både tilgjengelig sanseinformasjon og muligheten for aktiv utforskning. Andre forsøk varierer forventninger og måler responsen på bestemte stimuli.",
+              "Walsh og kollegers oversikt diskuterer hvorvidt nevrofysiologiske funn skiller prediktive modeller fra andre forklaringer. Formuler to mulige forklaringer på samme observasjon, og beskriv hvilken ytterligere informasjon som kunne hjelpe oss å skille dem."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
     },
     {
       "id": "fordypning_tilknytning",
@@ -1193,7 +1258,39 @@
             "Tilknytningsmønstre kan endres gjennom utviklingen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilknytning som relasjonell prosess",
+            "paragraphs": [
+              "Bowlby beskrev tilknytning som et samspill mellom barnets nærhetssøkende handlinger og omsorgspersonens respons. Begrepet handler ikke bare om fysisk nærhet, men om hvordan en relasjon kan inngå i barnets trygghet og utforskning av omgivelsene.",
+              "Et barn som undersøker et ukjent rom og deretter vender tilbake til en omsorgsperson, kan gi forskeren anledning til å studere samspillet mellom utforskning og nærhet. En enkelt observasjon er likevel ikke en komplett beskrivelse av relasjonen."
+            ]
+          },
+          {
+            "title": "Systematisk observasjon fremfor personlighetstype",
+            "paragraphs": [
+              "Ainsworths Strange Situation ble utviklet som en standardisert observasjonsprosedyre med episoder som omfatter nærvær, separasjon og gjenforening. Forskerne registrerte blant annet hvordan barnets handlinger var organisert i møte med omsorgspersonen.",
+              "Kategoriene beskriver observerte mønstre under bestemte betingelser. Prosedyren er ikke et randomisert behandlingsforsøk, og mønstrene er ikke en skala fra mindre verdifulle til mer verdifulle mennesker. Også den kulturelle konteksten må vurderes."
+            ]
+          },
+          {
+            "title": "Utvikling, stabilitet og forandring",
+            "paragraphs": [
+              "Forskning på tilknytning over tid undersøker både kontinuitet og endring. Det er nødvendig å skille mellom måten relasjonen blir undersøkt på, forhold som kan endre omsorgssituasjonen, og hvor stabile observerte mønstre er i ulike utvalg.",
+              "I et fiktivt kasus kan eleven foreslå hva som bør observeres på flere tidspunkter og hvordan ulike situasjoner kan påvirke barnets handlinger. Undervisningsøvelsen gir ikke grunnlag for å klassifisere virkelige barn, voksne eller omsorgspersoner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+        ]
+      }
     },
     {
       "id": "fordypning_ensomhet",
@@ -1246,7 +1343,39 @@
             "Nettverkstall kan ikke brukes som en individuell helseindikator her."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilhørighet har flere dimensjoner",
+            "paragraphs": [
+              "Weiss skilte mellom emosjonell ensomhet, som gjelder opplevelsen av manglende nærhet, og sosial ensomhet, som gjelder manglende integrasjon i et fellesskap. Skillet gjør det mulig å stille mer presise spørsmål om hva slags relasjoner som oppleves som betydningsfulle.",
+              "Sosial isolasjon handler derimot om observerbare forhold ved sosiale forbindelser. En person kan ha mange kontakter og likevel savne fortrolighet. En annen kan velge å tilbringe tid alene uten å oppleve dette som ensomhet."
+            ]
+          },
+          {
+            "title": "Hva måler vi egentlig?",
+            "paragraphs": [
+              "Forskere kan kartlegge antall kontakter, hyppigheten av samvær, opplevd støtte og subjektiv ensomhet med ulike metoder. Disse målene kan henge sammen, men de er ikke utskiftbare og bør ikke slås sammen uten en faglig begrunnelse.",
+              "I et konstruert eksempel får en gruppe tilgang til en møteplass. Hvis oppmøtet øker, viser det en endring i deltakelse, men ikke nødvendigvis at følelsen av tilhørighet har endret seg. For å undersøke det siste trengs egne mål."
+            ]
+          },
+          {
+            "title": "Fra nettverk til meningsfulle forbindelser",
+            "paragraphs": [
+              "Baumeister og Leary sammenstilte forskning om behovet for tilhørighet. Dette perspektivet kan brukes til å stille spørsmål om relasjoners varighet og kvalitet, samtidig som forskeren må ta hensyn til forskjellige ønsker, livssituasjoner og kulturelle forventninger.",
+              "Foreslå hvordan et fiktivt sosialt tilbud kunne evalueres med både nettverksmål og deltakernes egne beskrivelser. Unngå å tolke ensomhet ut fra utseende, antall venner eller én enkelt observasjon av en person."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+        ]
+      }
     },
     {
       "id": "fordypning_krisetrygghet",
@@ -1299,7 +1428,38 @@
             "Førstehjelp og terapi har ulike formål."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Trygghet er mer enn en følelse",
+            "paragraphs": [
+              "I kriseforskning er det viktig å skille mellom faktisk beskyttelse mot fare og opplevelsen av sikkerhet. Tilgang til pålitelig informasjon, praktiske ressurser og tilgjengelige tjenester kan også være relevante sider ved situasjonen.",
+              "Hobfoll og kolleger beskrev fem overordnede prinsipper for støtte etter omfattende belastninger: trygghet, ro, individuell og kollektiv mestringsevne, sosial forbindelse og håp. Prinsippene er et faglig rammeverk, ikke en garanti for et bestemt individuelt utfall."
+            ]
+          },
+          {
+            "title": "Praktisk støtte og forskningsgrunnlag",
+            "paragraphs": [
+              "Psykososial førstehjelp beskrives i WHOs veiledning som human og praktisk støtte med respekt for menneskers behov og valgfrihet. Den må skilles fra en bestemt psykoterapi, diagnostisering og obligatorisk gjennomgang av traumatiske opplevelser.",
+              "Når en tjeneste evalueres, kan forskeren undersøke om informasjon nådde fram, om grunnleggende behov ble ivaretatt, og hvordan støtten ble opplevd. En veileder beskriver anbefalte prinsipper, men er ikke i seg selv en effektstudie av alle tiltak."
+            ]
+          },
+          {
+            "title": "Analyser den fiktive tjenestesituasjonen",
+            "paragraphs": [
+              "Tenk deg at et hjelpetilbud har informert alle registrerte deltakere, men at enkelte fremdeles mangler praktisk tilgang til hjelp. Det viser hvorfor registrert kontakt og faktisk tilgjengelighet bør undersøkes separat.",
+              "Beskriv et mål på reell tilgjengelighet og et annet på opplevd trygghet. Drøft hvilke grupper som kan mangle i datamaterialet. Oppgaven gjelder evaluering av tjenester, ikke en vurdering av hvordan et virkelig kriserammet menneske bør reagere."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      }
     },
     {
       "id": "fordypning_medvirkning",
@@ -1352,7 +1512,38 @@
             "En begrepsmodell kan ikke alene fastslå virkningen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra mottakerrolle til samarbeid",
+            "paragraphs": [
+              "Pasientrollen har vært forstått forskjellig gjennom fag- og institusjonshistorien. Parsons analyserte sykerollen i lys av sosiale forventninger, mens senere arbeid om delt beslutningstaking vektlegger hvordan fagkunnskap, alternativer og personens mål kan inngå i en beslutning.",
+              "Perspektivene er utviklet i bestemte historiske og medisinske sammenhenger. De kan brukes til å undersøke rollefordeling, men ikke som en påstand om at alle tidligere pasienter var passive eller at alle moderne tjenester gir reell medvirkning."
+            ]
+          },
+          {
+            "title": "Tre sider ved medvirkning",
+            "paragraphs": [
+              "Formelle muligheter for medvirkning, faktisk innflytelse i en beslutning og personens opplevelse av å bli hørt er analytisk forskjellige. En underskrevet plan dokumenterer et beslutningstrinn, men sier ikke nødvendigvis hvordan samtalen foregikk.",
+              "I et fiktivt kasus kan flere alternativer være presentert uten at personen opplever å ha forstått forskjellene. Forskeren kan undersøke dokumenterte beslutningstrinn og deltakernes beskrivelser separat for å belyse begge sider."
+            ]
+          },
+          {
+            "title": "Fra erfaring til evaluering",
+            "paragraphs": [
+              "Kvalitative intervjuer kan gi kunnskap om hvordan mennesker opplever samarbeid. Journalstudier kan vise hva som er dokumentert, mens spørreskjemaer kan kartlegge mønstre i større grupper. Ingen av metodene svarer alene på alle spørsmål om medvirkning.",
+              "Hvis man vil undersøke om et nytt beslutningsverktøy påvirker behandlingsutfall, trengs et design som vurderer alternative forklaringer og seleksjon. Oppgaven gjelder faglig analyse av medvirkning, ikke juridiske eller kliniske avgjørelser om enkeltpersoner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
     },
     {
       "id": "fordypning_bevissthet",

@@ -160,7 +160,7 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
-   for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse"]){
+   for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning"]){
     await page.locator('[data-academy-module="'+id+'"]').click();
     const reading=page.locator('[data-academy-reading]');
     assert.ok(await reading.isVisible());
