@@ -1968,7 +1968,7 @@
     const pathProgress = readPathProgress();
     const activePaths = Object.values(pathProgress).filter((item) => item && !item.completed_at).length;
     const sessions = readJson(STORAGE_KEYS.sessions, []);
-    const recent = Array.isArray(sessions) ? sessions[sessions.length - 1] : null;
+    const recent = Array.isArray(sessions) ? sessions.filter(e=>e && e.type!=="development_goal").slice(-1)[0] : null;
     const suggested = [
       "unngaelsesforsterkning", "ruminasjon", "bekreftelsesbias"
     ].map((id) => findById(dataCache?.phenomena || [], id)).filter(Boolean);
@@ -2693,7 +2693,35 @@
   }
 
   // Activity counts describe use of Psyko, not mental health or personal worth.
-  function renderDevelopment() {
+  // Explicitly chosen goals, stored in the existing full-archive session store.
+  function getDevelopmentGoals() {
+    const raw=readJson(STORAGE_KEYS.sessions,[]);
+    return Array.isArray(raw)?raw.filter(e=>e?.type==="development_goal"&&typeof e.id==="string"&&typeof e.title==="string"&&["active","done"].includes(e.goal_status)):[];
+  }
+  function changeDevelopmentGoal(id, action, title="") {
+    try {
+      const raw=localStorage.getItem(STORAGE_KEYS.sessions);
+      const records=raw===null?[]:JSON.parse(raw);
+      if(!Array.isArray(records)||records.some(e=>!e||typeof e!=="object"||Array.isArray(e)))return false;
+      const clean=String(title).trim();
+      const index=records.findIndex(e=>e.type==="development_goal"&&e.id===id);
+      if(action==="add"){
+        if(!clean||clean.length>160||records.filter(e=>e.type==="development_goal").length>=100)return false;
+        let next="development_goal_"+Date.now(),n=1;
+        while(records.some(e=>e.id===next))next="development_goal_"+Date.now()+"_"+n++;
+        records.push({id:next,type:"development_goal",title:clean,goal_status:"active",created_at:new Date().toISOString(),insight_points:0});
+      }else{
+        if(index<0)return false;
+        if(action==="remove")records.splice(index,1);
+        else if(action==="toggle")records[index]={...records[index],goal_status:records[index].goal_status==="done"?"active":"done"};
+        else if(action==="rename"&&clean&&clean.length<=160)records[index]={...records[index],title:clean};
+        else return false;
+      }
+      localStorage.setItem(STORAGE_KEYS.sessions,JSON.stringify(records));
+      return true;
+    }catch{return false;}
+  }
+  function renderDevelopment(editGoalId=null) {
     setActiveSection("profile");
     const modules=dataCache?.academyModules||[],completed=academyCompleted(),notes=getWorkbenchEntries();
     const raw=readJson(STORAGE_KEYS.sessions,[]),sessions=Array.isArray(raw)?raw:[];
@@ -2716,6 +2744,7 @@
     }
     for(const e of notes){add(e.created_at,"reflection");for(const f of Array.isArray(e.follow_ups)?e.follow_ups:[])add(f?.created_at,"reflection");}
     const days=[...dates.entries()].sort(([a],[b])=>b.localeCompare(a)).slice(0,14);
+    const goals=getDevelopmentGoals(),editing=goals.find(g=>g.id===editGoalId);
     setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
       <div class="psychology-room-eyebrow">MIN UTVIKLING</div><h3>Din faglige og personlige arbeidsprosess</h3>
       <p>Se hva du har arbeidet med. Du velger selv tempo, tema og neste steg. Aktivitetstallene er ikke et mål på psykisk helse, fremgang i behandling eller hvor godt du mestrer livet.</p></section>
@@ -2723,13 +2752,31 @@
       <button type="button" class="psychology-room-primary" data-development-academy>Fortsett i PsykoAkademiet →</button></section>
       <section class="development-section"><h4>Frivillig refleksjonsaktivitet</h4><div class="development-stats">${stats.map(([label,value])=>`<div><strong>${value}</strong><span>${label}</span></div>`).join("")}</div>
       <div class="life-actions"><button type="button" class="psychology-room-back" data-development-workbench>Tankeverkstedet</button><button type="button" class="psychology-room-back" data-development-life>Min livshistorie</button><button type="button" class="psychology-room-back" data-development-map>Mitt indre kart</button></div></section>
+      <section class="development-section"><h4>Mine egne mål</h4><p>Velg noe du ønsker å utforske, lære eller prøve. Du kan endre, avslutte eller fjerne et mål når du vil. Ingen poeng eller tidsfrister.</p>
+      <form id="development-goal-form" class="psychology-room-form life-form"><label>${editing?"Endre målet":"Et mål jeg velger selv"}<input name="title" maxlength="160" required value="${escapeHtml(editing?.title||"")}" placeholder="For eksempel: lese om hukommelse"></label><button type="submit" class="psychology-room-primary">${editing?"Lagre endring":"Legg til mål"}</button>${editing?'<button type="button" class="psychology-room-back" data-goal-cancel>Avbryt redigering</button>':""}<p id="goal-status" role="status"></p></form>
+      <div class="development-goals">${goals.map(g=>`<article class="development-path"><strong>${escapeHtml(g.title)}</strong><span>${g.goal_status==="done"?"Avsluttet av deg":"Aktivt mål"}</span><div class="life-actions"><button type="button" class="psychology-room-back" data-goal-toggle="${escapeHtml(g.id)}">${g.goal_status==="done"?"Gjenåpne":"Marker som avsluttet"}</button><button type="button" class="psychology-room-back" data-goal-edit="${escapeHtml(g.id)}">Rediger</button><button type="button" class="psychology-room-back" data-goal-remove="${escapeHtml(g.id)}">Fjern</button></div></article>`).join("")||"<p>Ingen egne mål ennå.</p>"}</div>
+      <p class="psychology-room-muted">Mål lagres kun i denne nettleseren, ukryptert lokalt. De inngår i komplett kryptert arkiv, ikke standardarkivet. Ikke legg inn sensitive opplysninger du ikke ønsker lagret.</p></section>
       <section class="development-section"><h4>Mine valgte utviklingsløp</h4><p>${active.length} aktive · ${done.length} fullførte</p>
       ${active.map(({path,progress})=>`<div class="development-path"><strong>${escapeHtml(path.title)}</strong><span>${new Set(progress.completed_days.filter(d=>Number.isInteger(d)&&d>=1&&d<=7)).size} av 7 dager fullført</span><button type="button" class="psychology-room-back" data-development-path="${escapeHtml(path.id)}">Fortsett løpet →</button></div>`).join("")}
       <button type="button" class="psychology-room-back" data-development-paths>Se alle 7-dagersløp →</button></section>
       <section class="development-section"><h4>Seneste aktivitetsdager</h4><p>Opptil 14 dager med registrert aktivitet, ikke en daglig plikt eller en helseindikator.</p>
       ${days.length?`<table class="lab-table"><thead><tr><th>Dato</th><th>Fagmoduler</th><th>Refleksjon</th><th>Øving</th></tr></thead><tbody>${days.map(([date,item])=>`<tr><th>${escapeHtml(date)}</th><td>${item.learning}</td><td>${item.reflection}</td><td>${item.practice}</td></tr>`).join("")}</tbody></table>`:"<p>Ingen aktivitet registrert ennå.</p>"}
-      <p class="psychology-room-muted">Oversikten beregnes lokalt fra eksisterende opplysninger. Screeningresultater inngår ikke. Ingen nye persondata lagres.</p></section>`));
+      <p class="psychology-room-muted">Aktivitetstall beregnes lokalt fra eksisterende opplysninger. Screeningresultater inngår ikke. Egne mål lagres bare når du velger å lagre dem.</p></section>`));
     bindBack();
+    const goalForm=document.getElementById("development-goal-form");
+    goalForm?.addEventListener("submit",e=>{
+      e.preventDefault();
+      const title=new FormData(goalForm).get("title");
+      if(changeDevelopmentGoal(editing?.id,editing?"rename":"add",title))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke lagre målet. Kontroller teksten og lokal lagring.";
+    });
+    document.querySelector("[data-goal-cancel]")?.addEventListener("click",()=>renderDevelopment());
+    document.querySelectorAll("[data-goal-edit]").forEach(b=>b.addEventListener("click",()=>renderDevelopment(b.dataset.goalEdit)));
+    for(const action of ["toggle","remove"])document.querySelectorAll("[data-goal-"+action+"]").forEach(b=>b.addEventListener("click",()=>{
+      if(action==="remove"&&!window.confirm("Fjerne dette målet fra denne enheten?"))return;
+      if(changeDevelopmentGoal(b.getAttribute("data-goal-"+action),action))renderDevelopment();
+      else document.getElementById("goal-status").textContent="Kunne ikke endre målet.";
+    }));
     const actions={"academy":renderAcademy,"workbench":renderWorkbench,"life":()=>renderLifeHistory(),"map":renderInnerMap,"paths":renderPathsList};
     for(const [key,action] of Object.entries(actions))document.querySelector("[data-development-"+key+"]")?.addEventListener("click",action);
     document.querySelectorAll("[data-development-path]").forEach(button=>button.addEventListener("click",()=>{
@@ -2781,7 +2828,7 @@
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
     document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
-    document.querySelector("[data-open-development]")?.addEventListener("click",renderDevelopment);
+    document.querySelector("[data-open-development]")?.addEventListener("click",()=>renderDevelopment());
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
       button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychOpenWorkbench));
     });
