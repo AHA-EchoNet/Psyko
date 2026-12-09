@@ -134,11 +134,11 @@
           <div class="psychology-room-header-logo" aria-hidden="true">Ψ</div>
           <div class="psychology-room-header-copy">
             <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
-            <h1 id="psychologyRoomTitle">PsykoRom</h1>
+            <h1 id="psychologyRoomTitle">Psyko</h1>
           </div>
         </header>
         <main class="psychology-room-content" id="psykorom-content"></main>
-        <nav class="psychology-room-footer" aria-label="Navigasjon i PsykoRom">
+        <nav class="psychology-room-footer" aria-label="Navigasjon i Psyko">
           <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
           <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
           <button type="button" data-psych-nav="practice" aria-label="Øvelser og verktøy">${navigationIcon("practice")}<span>Øvelser</span></button>
@@ -188,7 +188,7 @@
   function shell(body) { return body; }
 
   function backButton(target = "home") {
-    const label = target === "home" ? "Tilbake til PsykoRom" : "Tilbake i PsykoRom";
+    const label = target === "home" ? "Tilbake til Psyko" : "Tilbake i Psyko";
     return `<button class="psychology-room-back psychology-room-back-nav" type="button" data-psych-back="${escapeHtml(target)}" aria-label="${label}" title="${label}">←</button>`;
   }
 
@@ -2419,7 +2419,7 @@
       <section class="psychology-room-journey-finish">
         <div class="psychology-room-eyebrow">TRINN 03 AVSLUTTET / VIDERE TIL KUNNSKAP</div>
         <h3>Du har gjennomført en øvelse</h3>
-        <p>«${escapeHtml(completedTitle)}» er lagret i PsykoRom. Det gir ingen vurdering av deg eller din psykiske helse.</p>
+        <p>«${escapeHtml(completedTitle)}» er lagret i Psyko. Det gir ingen vurdering av deg eller din psykiske helse.</p>
         <div class="psychology-room-journey-context"><span>Fenomenet du valgte</span><strong>${escapeHtml(phenomenon.title)}</strong></div>
         <h4>Trinn 04: Utforsk forskningen</h4>
         <div class="psychology-room-related-grid">
@@ -2466,7 +2466,7 @@
     }
     saveProfile(profile);
 
-    window.showToast?.(`PsykoRom: refleksjon lagret · +${points} innsikt`);
+    window.showToast?.(`Psyko: refleksjon lagret · +${points} innsikt`);
     if (options?.returnPathId) {
       const path = findById(dataCache?.paths || [], options.returnPathId);
       if (path) {
@@ -2550,12 +2550,12 @@
       '<details class="psychology-room-backup-restore"><summary>Gjenopprett fra kryptert fil</summary>' +
       '<p class="psychology-room-privacy">Av sikkerhetshensyn er gjenoppretting bare tilgjengelig ' +
       'når denne nettleseren ikke har noen lagrede Tankeverksted-notater eller kartdata. ' +
-      'Ingen eksisterende notater overskrives. Komplett arkiv krever at alle sju lokale datalagre er tomme. Lukk andre faner av PsykoRom før gjenoppretting.</p>' +
+      'Ingen eksisterende notater overskrives. Komplett arkiv krever at alle sju lokale datalagre er tomme. Lukk andre faner av Psyko før gjenoppretting.</p>' +
       '<form id="psychologyPrivateBackupRestore" class="psychology-room-form">' +
       '<label>Kryptert fil<input type="file" name="file" accept=".json,application/json" required></label>' +
       '<label>Passord<input type="password" name="password" minlength="12" ' +
       'maxlength="512" autocomplete="off" required></label>' +
-      '<label><input type="checkbox" name="full_archive"> Filen er et komplett PsykoRom-arkiv</label>' +
+      '<label><input type="checkbox" name="full_archive"> Filen er et komplett Psyko-arkiv</label>' +
       '<label class="psychology-room-backup-consent"><input type="checkbox" name="confirm" required> ' +
       'Jeg vil gjenopprette denne filen i et tomt lokalt arkiv.</label>' +
       '<button type="submit" class="psychology-room-primary">Gjenopprett lokalt</button>' +
@@ -2701,7 +2701,7 @@
     const workbenchEntries = getWorkbenchEntries();
     const mapCount = getInnerMapIds().length;
     const overviewHtml = '<section class="psychology-room-section psychology-room-personal-overview">' +
-      '<div class="psychology-room-eyebrow">MITT PSYKOROM</div><h3>Min oversikt</h3>' +
+      '<div class="psychology-room-eyebrow">MITT PSYKO</div><h3>Min oversikt</h3>' +
       '<p class="psychology-room-muted">Samle trådene i egne refleksjoner, oppfølginger og løp. Ingen automatisk personanalyse.</p>' +
       '<div class="psychology-room-inner-stats"><div><strong>' + workbenchEntries.length +
       '</strong><span>situasjoner</span></div><div><strong>' + mapCount +
@@ -2757,7 +2757,7 @@
       renderHome();
     } catch (err) {
       console.warn("[PsychologyRoom.open]", err);
-      window.showToast?.("PsykoRom kunne ikke lastes");
+      window.showToast?.("Psyko kunne ikke lastes");
     }
   }
 
