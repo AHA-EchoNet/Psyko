@@ -89,6 +89,15 @@
       if (typeof value !== "string" || value.length > 2400) throw failure("invalid_backup");
       normalized[field] = value;
     }
+    if (entry.life_event !== undefined) {
+      const event = entry.life_event;
+      if (!event || typeof event !== "object" || Array.isArray(event) ||
+          !Number.isInteger(event.year) || event.year < 1000 || event.year > 9999 ||
+          typeof event.title !== "string" || !event.title.trim() || event.title.length > 120) {
+        throw failure("invalid_backup");
+      }
+      normalized.life_event = { year: event.year, title: event.title };
+    }
     if (entry.follow_ups !== undefined) {
       if (!Array.isArray(entry.follow_ups) || entry.follow_ups.length > 200) {
         throw failure("invalid_backup");
