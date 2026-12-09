@@ -1,4 +1,4 @@
-# PsykoRom
+# Psyko
 
 Selvstendig fagrom for psykologi og refleksjon. Kilde: [History Go](https://github.com/Paradispartiet/History-Go).
 
@@ -15,3 +15,7 @@ Migrering under utvikling. Ikke helsehjelp eller diagnostikk. Ingen private bruk
 - `data/psychology/cbt_tools.json`: 064d72020277ffa2415d5369661f0ea3d63ba4f3
 - `data/psychology/psychology_paths.json`: 69bf013686bc89b07ef5859bc06edaaeee73f687
 - `data/psychology/psychology_theories.json`: b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9
+
+## Planlagt overføring til AHA-EchoNet
+
+Psyko skal videreføres som selvstendig app i `AHA-EchoNet/Psyko`. Behold eksisterende repository-ID, commit-historikk og pull requests ved eierskapsoverføring. Før bytte av produksjonsadresse: verifiser kryptert eksport/import av lokale brukerdata. Etter overføring: kontroller GitHub Pages, innlogging/redirects, navigasjonslenker fra AHA og History Go samt kontohvelv. GitHub Pages-adresser omdirigeres ikke automatisk. Ikke endre lokale lagringsnøkler eller arkivformat som del av navnebyttet.
