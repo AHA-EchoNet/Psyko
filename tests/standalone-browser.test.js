@@ -157,6 +157,13 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
    await page.locator('[data-psych-nav="profile"]').click();
+   const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-development]').click();
+   assert.match(await page.locator('#development-academy').innerText(),/1 av 6/);
+   assert.equal(await page.locator('.development-stats strong').first().innerText(),'1');
+   assert.equal(await page.locator('.development-section table tbody tr').count(),1);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeDevelopment);
+   await page.locator('[data-psych-back="profile"]').click();
    await page.locator('[data-open-life-history]').click();
    const id=await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].id);
    await page.locator('#life-form [name=entry]').selectOption(id);
