@@ -206,6 +206,7 @@
           else renderTheoryList();
         }
         else if (target === "relationships") renderRelationships();
+        else if (target === "knowledge") renderKnowledge();
         else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
         else if (target === "academy") renderAcademy();
@@ -1635,6 +1636,56 @@
     }
     return [...grouped.values()].sort((a,b)=>a.title.localeCompare(b.title,"nb"));
   }
+  // First local retrieval adapter. It only reads public teaching catalogs.
+  // No generated advice, model inference, session storage or query transmission.
+  function knowledgeIndex() {
+    const catalog=dataCache||{};
+    return [
+      ...(catalog.theories||[]).map(t=>({id:t.id,kind:"theory",title:t.title,
+        summary:t.teaching_view?.idea||t.idea||"",limit:t.teaching_view?.limit||t.limit||"",
+        terms:[t.founders,t.chapter_id,t.id],source:t})),
+      ...(catalog.phenomena||[]).map(t=>({id:t.id,kind:"phenomenon",title:t.title,
+        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description],source:t})),
+      ...(catalog.tools||[]).map(t=>({id:t.id,kind:"tool",title:t.title,
+        summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],source:t}))
+    ];
+  }
+  function renderKnowledge() {
+    setActiveSection("theories");
+    const index=knowledgeIndex(),labels={theory:"Psykoteori",phenomenon:"Fenomen",tool:"Refleksjonsverktøy"};
+    setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.1</div><h3>Søk i fagkunnskapen</h3>
+      <p>Søk etter fagord, forskere eller tema. Dette er et kildebasert oppslag, ikke en språkmodell eller en samtalepartner. Du får eksisterende fagtekst, ikke et generert svar.</p>
+      <p class="psychology-room-muted">Ingen private notater, screeningdata eller mål leses. Søket kjøres lokalt og lagres ikke. Bruk fagord fremfor personlige helseopplysninger.</p>
+      <div class="research-filters"><label>Fagord<input id="knowledge-query" type="search" maxlength="120" autocomplete="off" placeholder="For eksempel hukommelse"></label>
+      <label>Innholdstype<select id="knowledge-kind"><option value="">Alle typer</option><option value="theory">Teori</option><option value="phenomenon">Fenomen</option><option value="tool">Verktøy</option></select></label></div>
+      <div class="life-actions">${["hukommelse","tilknytning","konformitet","bekreftelsesbias"].map(q=>`<button type="button" class="psychology-room-back" data-knowledge-topic="${q}">${q}</button>`).join("")}</div></section>
+      <p id="knowledge-count" role="status"></p><section class="research-results" id="knowledge-results" aria-label="Faglige treff"></section>`));
+    bindBack();
+    const query=document.getElementById("knowledge-query"),kind=document.getElementById("knowledge-kind"),results=document.getElementById("knowledge-results"),count=document.getElementById("knowledge-count");
+    const normalize=v=>String(v||"").toLocaleLowerCase("nb").replace(/[_-]/g," ");
+    function update(){
+      const terms=normalize(query.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+      if(!terms.length){count.textContent=index.length+" fagoppføringer tilgjengelig";results.innerHTML="<p>Velg et tema eller skriv et fagord for å begynne.</p>";return;}
+      const matches=index.filter(e=>!kind.value||e.kind===kind.value).map(e=>{
+        const title=normalize(e.title),body=normalize([e.summary,...e.terms].join(" "));
+        const score=terms.every(t=>title.includes(t)||body.includes(t))?terms.reduce((n,t)=>n+(title.includes(t)?5:1),0):0;
+        return {e,score};
+      }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.e.title.localeCompare(b.e.title,"nb"));
+      count.textContent=matches.length+" faglige treff"+(matches.length>12?" · viser de 12 første":"");
+      results.innerHTML=matches.slice(0,12).map(({e})=>`<article class="research-source"><p class="research-host">${labels[e.kind]} · ${escapeHtml(e.id)}</p><h4>${escapeHtml(e.title)}</h4><p>${escapeHtml(e.summary)}</p><p class="psychology-room-muted">${escapeHtml(e.limit)}</p>
+        <button type="button" class="psychology-room-back" data-knowledge-open="${escapeHtml(e.kind+":"+e.id)}">Åpne original fagoppføring${e.kind==="theory"?" og kilder":""} →</button></article>`).join("")||"<p>Ingen fagoppføringer samsvarer med søket. Prøv et kortere fagord. Oppslaget gir ikke personlig helsehjelp.</p>";
+      results.querySelectorAll("[data-knowledge-open]").forEach(b=>b.addEventListener("click",()=>{
+        const e=index.find(x=>x.kind+":"+x.id===b.dataset.knowledgeOpen);if(!e)return;
+        if(e.kind==="theory")renderTheoryDetail(e.source);
+        else if(e.kind==="phenomenon")renderPhenomenonDetail(e.source);
+        else renderToolDetail(e.source);
+      }));
+    }
+    query.addEventListener("input",update);kind.addEventListener("change",update);
+    document.querySelectorAll("[data-knowledge-topic]").forEach(b=>b.addEventListener("click",()=>{query.value=b.dataset.knowledgeTopic;kind.value="";update();}));
+    update();
+  }
+
   function renderResearchLibrary() {
     setActiveSection("theories");
     const catalog=researchCatalog();
@@ -1985,6 +2036,7 @@
       </section>
       <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOAKADEMIET</div><h3>Lær psykologi systematisk</h3><p>Fagstoff, praktiske eksempler og kunnskapsspørsmål. ${academyCompleted().size} av ${dataCache?.academyModules.length || 0} grunnmoduler fullført.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="academy">Åpne akademiet →</button></section>
       <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">FORSKNINGSBIBLIOTEKET</div><h3>Utforsk forskningen bak psykologien</h3><p>${researchCatalog().length} registrerte kilder fra Psykoteori.</p></div><button type="button" class="psychology-room-continue-button" data-psych-action="library">Åpne biblioteket →</button></section>
+      <section class="psychology-room-section psychology-room-continue"><div class="psychology-room-continue-copy"><div class="psychology-room-eyebrow">PSYKOAI · FAGOPPSLAG</div><h3>Finn kunnskap på tvers av Psyko</h3><p>Søk lokalt i teorier, fenomener og verktøy. Første trinn mot AHA Knowledge Engine.</p></div><button type="button" class="psychology-room-continue-button" data-open-knowledge>Åpne fagoppslaget →</button></section>
       <section class="psychology-room-section psychology-room-journey">
         <div class="psychology-room-section-heading">
           <div><div class="psychology-room-eyebrow">ET SAMMENHENGENDE LØP</div><h3>Fra opplevelse til innsikt</h3></div>
@@ -2027,6 +2079,7 @@
 
     document.querySelectorAll("[data-psych-action='workbench']").forEach((button) => button.addEventListener("click", renderWorkbench));
     document.querySelector("[data-open-relationships]")?.addEventListener("click", renderRelationships);
+    document.querySelector("[data-open-knowledge]")?.addEventListener("click", renderKnowledge);
     document.querySelector("[data-psych-action='library']")?.addEventListener("click", renderResearchLibrary);
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-psych-action='academy']")?.addEventListener("click", renderAcademy);
