@@ -212,6 +212,7 @@
         else if (target === "theories") renderTheoryList();
         else if (target === "phenomena") renderPhenomenaList();
         else if (target === "workbench") renderWorkbench();
+        else if (target === "development") renderDevelopment();
         else if (target === "life-history") renderLifeHistory();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -2691,6 +2692,51 @@
     });
   }
 
+  // Activity counts describe use of Psyko, not mental health or personal worth.
+  function renderDevelopment() {
+    setActiveSection("profile");
+    const modules=dataCache?.academyModules||[],completed=academyCompleted(),notes=getWorkbenchEntries();
+    const raw=readJson(STORAGE_KEYS.sessions,[]),sessions=Array.isArray(raw)?raw:[];
+    const practices=sessions.filter(e=>e&&["exercise","tool","journal"].includes(e.type));
+    const paths=(dataCache?.paths||[]).map(p=>({path:p,progress:getPathProgress(p.id)})).filter(p=>p.progress);
+    const done=paths.filter(p=>p.progress.completed_at),active=paths.filter(p=>!p.progress.completed_at);
+    const followUps=notes.reduce((n,e)=>n+(Array.isArray(e.follow_ups)?e.follow_ups.length:0),0);
+    const stats=[["Refleksjoner",notes.length],["Oppfølginger",followUps],["Øvelser og verktøy",practices.length],["Fullførte 7-dagersløp",done.length]];
+    // Aggregate dates only; never display sensitive note text or screening scores here.
+    const dates=new Map();
+    function add(date,key){
+      if(typeof date!=="string"||!/^\d{4}-\d{2}-\d{2}/.test(date)||!Number.isFinite(Date.parse(date)))return;
+      const day=date.slice(0,10),item=dates.get(day)||{learning:0,reflection:0,practice:0};
+      item[key]++;dates.set(day,item);
+    }
+    const seen=new Set();
+    for(const e of sessions){
+      if(e?.type==="academy_lesson"&&completed.has(e.source_id)&&!seen.has(e.source_id)){seen.add(e.source_id);add(e.created_at,"learning");}
+      else if(e&&["exercise","tool","journal"].includes(e.type))add(e.created_at,"practice");
+    }
+    for(const e of notes){add(e.created_at,"reflection");for(const f of Array.isArray(e.follow_ups)?e.follow_ups:[])add(f?.created_at,"reflection");}
+    const days=[...dates.entries()].sort(([a],[b])=>b.localeCompare(a)).slice(0,14);
+    setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
+      <div class="psychology-room-eyebrow">MIN UTVIKLING</div><h3>Din faglige og personlige arbeidsprosess</h3>
+      <p>Se hva du har arbeidet med. Du velger selv tempo, tema og neste steg. Aktivitetstallene er ikke et mål på psykisk helse, fremgang i behandling eller hvor godt du mestrer livet.</p></section>
+      <section class="development-section"><h4>Faglig læring</h4><p id="development-academy">${completed.size} av ${modules.length} grunnmoduler fullført</p><progress aria-label="Fullførte grunnmoduler" max="${modules.length||1}" value="${completed.size}"></progress>
+      <button type="button" class="psychology-room-primary" data-development-academy>Fortsett i PsykoAkademiet →</button></section>
+      <section class="development-section"><h4>Frivillig refleksjonsaktivitet</h4><div class="development-stats">${stats.map(([label,value])=>`<div><strong>${value}</strong><span>${label}</span></div>`).join("")}</div>
+      <div class="life-actions"><button type="button" class="psychology-room-back" data-development-workbench>Tankeverkstedet</button><button type="button" class="psychology-room-back" data-development-life>Min livshistorie</button><button type="button" class="psychology-room-back" data-development-map>Mitt indre kart</button></div></section>
+      <section class="development-section"><h4>Mine valgte utviklingsløp</h4><p>${active.length} aktive · ${done.length} fullførte</p>
+      ${active.map(({path,progress})=>`<div class="development-path"><strong>${escapeHtml(path.title)}</strong><span>${new Set(progress.completed_days.filter(d=>Number.isInteger(d)&&d>=1&&d<=7)).size} av 7 dager fullført</span><button type="button" class="psychology-room-back" data-development-path="${escapeHtml(path.id)}">Fortsett løpet →</button></div>`).join("")}
+      <button type="button" class="psychology-room-back" data-development-paths>Se alle 7-dagersløp →</button></section>
+      <section class="development-section"><h4>Seneste aktivitetsdager</h4><p>Opptil 14 dager med registrert aktivitet, ikke en daglig plikt eller en helseindikator.</p>
+      ${days.length?`<table class="lab-table"><thead><tr><th>Dato</th><th>Fagmoduler</th><th>Refleksjon</th><th>Øving</th></tr></thead><tbody>${days.map(([date,item])=>`<tr><th>${escapeHtml(date)}</th><td>${item.learning}</td><td>${item.reflection}</td><td>${item.practice}</td></tr>`).join("")}</tbody></table>`:"<p>Ingen aktivitet registrert ennå.</p>"}
+      <p class="psychology-room-muted">Oversikten beregnes lokalt fra eksisterende opplysninger. Screeningresultater inngår ikke. Ingen nye persondata lagres.</p></section>`));
+    bindBack();
+    const actions={"academy":renderAcademy,"workbench":renderWorkbench,"life":()=>renderLifeHistory(),"map":renderInnerMap,"paths":renderPathsList};
+    for(const [key,action] of Object.entries(actions))document.querySelector("[data-development-"+key+"]")?.addEventListener("click",action);
+    document.querySelectorAll("[data-development-path]").forEach(button=>button.addEventListener("click",()=>{
+      const p=findById(dataCache?.paths||[],button.dataset.developmentPath);if(p)renderPathDetail(p);
+    }));
+  }
+
   function renderProfile() {
     setActiveSection("profile");
     const profile = getProfile();
@@ -2712,6 +2758,7 @@
       '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
       '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
+      '<button type="button" class="psychology-room-back" data-open-development="1">Min utvikling →</button>' +
       '</div></section>';
     const workbenchHtml = '<section class="psychology-room-section"><div class="psychology-room-section-heading"><h3>Tankeverkstedet mitt</h3></div>' +
       (workbenchEntries.length ? '<p class="psychology-room-muted">Åpne en tidligere situasjon for å se hele refleksjonen og legge til hva som skjedde etterpå.</p>' +
@@ -2734,6 +2781,7 @@
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
     document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
+    document.querySelector("[data-open-development]")?.addEventListener("click",renderDevelopment);
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
       button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychOpenWorkbench));
     });
