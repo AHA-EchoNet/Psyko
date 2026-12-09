@@ -1507,12 +1507,12 @@
     const modules = dataCache?.academyModules || [];
     const completed = academyCompleted();
     setContent(shell(backButton()+`<section class="psychology-room-section academy-intro">
-      <div class="psychology-room-eyebrow">PSYKOAKADEMIET · GRUNNSTUDIUM</div>
+      <div class="psychology-room-eyebrow">PSYKOAKADEMIET · GRUNN- OG FORDYPNINGSMODULER</div>
       <h3>Psykologi som fag</h3><p>Selvstudium gjennom fagstoff, fiktive eksempler og kunnskapskontroll. Dette er ikke en formell utdanning eller klinisk vurdering.</p>
-      <label>Fullførte grunnmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
+      <label>Fullførte fagmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       <button type="button" class="psychology-room-back" data-open-lab="1">Psykologilaboratoriet →</button>
-      <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>MODUL ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
+      <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
     bindBack();
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
@@ -1594,7 +1594,7 @@
     const phenomenon=findById(dataCache?.phenomena || [],module.phenomenon);
     const tool=findById(dataCache?.tools || [],module.tool);
     setContent(shell(backButton("academy")+`<article class="academy-lesson psychology-room-detail">
-      <div class="psychology-room-eyebrow">PSYKOAKADEMIET · GRUNNMODUL</div><h3>${escapeHtml(module.title)}</h3>
+      <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
       <p>${escapeHtml(module.goal)}</p>
       ${reading ? [["Kjerneidé",reading.idea],["Hvordan undersøkes dette?",reading.method],["Begrensninger",reading.limit]].map(([title,value])=>`<section><h4>${title}</h4><p>${escapeHtml(value)}</p></section>`).join("") : "<p>Fagstoffet kunne ikke lastes.</p>"}
       <section><h4>Fiktivt undervisningseksempel</h4><p>${escapeHtml(module.case)}</p></section>
@@ -1625,7 +1625,7 @@
       const result=document.getElementById("academy-result");
       if(!result)return;
       if(correct===questions.length){
-        result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste grunnmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
+        result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
       }else result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";
     });
   }
@@ -2772,7 +2772,7 @@
     setContent(shell(backButton("profile")+`<section class="academy-intro psychology-room-section">
       <div class="psychology-room-eyebrow">MIN UTVIKLING</div><h3>Din faglige og personlige arbeidsprosess</h3>
       <p>Se hva du har arbeidet med. Du velger selv tempo, tema og neste steg. Aktivitetstallene er ikke et mål på psykisk helse, fremgang i behandling eller hvor godt du mestrer livet.</p></section>
-      <section class="development-section"><h4>Faglig læring</h4><p id="development-academy">${completed.size} av ${modules.length} grunnmoduler fullført</p><progress aria-label="Fullførte grunnmoduler" max="${modules.length||1}" value="${completed.size}"></progress>
+      <section class="development-section"><h4>Faglig læring</h4><p id="development-academy">${completed.size} av ${modules.length} fagmoduler fullført</p><progress aria-label="Fullførte fagmoduler" max="${modules.length||1}" value="${completed.size}"></progress>
       <button type="button" class="psychology-room-primary" data-development-academy>Fortsett i PsykoAkademiet →</button></section>
       <section class="development-section"><h4>Frivillig refleksjonsaktivitet</h4><div class="development-stats">${stats.map(([label,value])=>`<div><strong>${value}</strong><span>${label}</span></div>`).join("")}</div>
       <div class="life-actions"><button type="button" class="psychology-room-back" data-development-workbench>Tankeverkstedet</button><button type="button" class="psychology-room-back" data-development-life>Min livshistorie</button><button type="button" class="psychology-room-back" data-development-map>Mitt indre kart</button></div></section>
