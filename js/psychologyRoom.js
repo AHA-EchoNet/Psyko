@@ -1643,28 +1643,30 @@
     return [
       ...(catalog.theories||[]).map(t=>({id:t.id,kind:"theory",title:t.title,
         summary:t.teaching_view?.idea||t.idea||"",limit:t.teaching_view?.limit||t.limit||"",
-        terms:[t.founders,t.chapter_id,t.id],source:t})),
+        terms:[t.founders,t.chapter_id,t.id],catalogPath:"data/psychology/psychology_theories.json",source:t})),
       ...(catalog.phenomena||[]).map(t=>({id:t.id,kind:"phenomenon",title:t.title,
-        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description],source:t})),
+        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description],catalogPath:"data/psychology/psychology_phenomena.json",source:t})),
       ...(catalog.tools||[]).map(t=>({id:t.id,kind:"tool",title:t.title,
-        summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],source:t}))
+        summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],catalogPath:"data/psychology/cbt_tools.json",source:t})),
+      ...(catalog.academyModules||[]).map(t=>({id:t.id,kind:"academy",title:t.title,summary:t.goal||"",limit:"Introduksjon til fagstoff, ikke formell utdanning.",terms:[t.id,t.theory,t.chapter,t.goal],catalogPath:"data/psychology/psykoakademiet.json",source:t}))
     ];
   }
   function renderKnowledge() {
     setActiveSection("theories");
-    const index=knowledgeIndex(),labels={theory:"Psykoteori",phenomenon:"Fenomen",tool:"Refleksjonsverktøy"};
-    setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.1</div><h3>Søk i fagkunnskapen</h3>
-      <p>Søk etter fagord, forskere eller tema. Dette er et kildebasert oppslag, ikke en språkmodell eller en samtalepartner. Du får eksisterende fagtekst, ikke et generert svar.</p>
+    const index=knowledgeIndex(),labels={theory:"Psykoteori",phenomenon:"Fenomen",tool:"Refleksjonsverktøy",academy:"PsykoAkademiet"};
+    setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.2</div><h3>Søk i fagkunnskapen</h3>
+      <p>Søk etter fagord, forskere eller tema. Du kan også skrive «Hva er tilknytning?» eller «Forklar konformitet». Dette er et kildebasert oppslag, ikke en språkmodell eller en samtalepartner. Du får eksisterende fagtekst, ikke et generert svar.</p>
       <p class="psychology-room-muted">Ingen private notater, screeningdata eller mål leses. Søket kjøres lokalt og lagres ikke. Bruk fagord fremfor personlige helseopplysninger.</p>
       <div class="research-filters"><label>Fagord<input id="knowledge-query" type="search" maxlength="120" autocomplete="off" placeholder="For eksempel hukommelse"></label>
-      <label>Innholdstype<select id="knowledge-kind"><option value="">Alle typer</option><option value="theory">Teori</option><option value="phenomenon">Fenomen</option><option value="tool">Verktøy</option></select></label></div>
+      <label>Innholdstype<select id="knowledge-kind"><option value="">Alle typer</option><option value="theory">Teori</option><option value="phenomenon">Fenomen</option><option value="tool">Verktøy</option><option value="academy">Fagmodul</option></select></label></div>
       <div class="life-actions">${["hukommelse","tilknytning","konformitet","bekreftelsesbias"].map(q=>`<button type="button" class="psychology-room-back" data-knowledge-topic="${q}">${q}</button>`).join("")}</div></section>
       <p id="knowledge-count" role="status"></p><section class="research-results" id="knowledge-results" aria-label="Faglige treff"></section>`));
     bindBack();
     const query=document.getElementById("knowledge-query"),kind=document.getElementById("knowledge-kind"),results=document.getElementById("knowledge-results"),count=document.getElementById("knowledge-count");
     const normalize=v=>String(v||"").toLocaleLowerCase("nb").replace(/[_-]/g," ");
     function update(){
-      const terms=normalize(query.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+      const cleaned=normalize(query.value).trim().replace(/^(hva (er|betyr)|forklar|definer|hva menes med)\s+/u,"");
+      const terms=cleaned.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
       if(!terms.length){count.textContent=index.length+" fagoppføringer tilgjengelig";results.innerHTML="<p>Velg et tema eller skriv et fagord for å begynne.</p>";return;}
       const matches=index.filter(e=>!kind.value||e.kind===kind.value).map(e=>{
         const title=normalize(e.title),body=normalize([e.summary,...e.terms].join(" "));
@@ -1672,12 +1674,14 @@
         return {e,score};
       }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.e.title.localeCompare(b.e.title,"nb"));
       count.textContent=matches.length+" faglige treff"+(matches.length>12?" · viser de 12 første":"");
+      const registeredSources=e=>{const theory=e.kind==="theory"?e.source:e.kind==="academy"?findById(dataCache?.theories||[],e.source.theory):null;return (theory?.reference_links||[]).filter(r=>r?.title&&r.supports&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).slice(0,3);};
       results.innerHTML=matches.slice(0,12).map(({e})=>`<article class="research-source"><p class="research-host">${labels[e.kind]} · ${escapeHtml(e.id)}</p><h4>${escapeHtml(e.title)}</h4><p>${escapeHtml(e.summary)}</p><p class="psychology-room-muted">${escapeHtml(e.limit)}</p>
-        <button type="button" class="psychology-room-back" data-knowledge-open="${escapeHtml(e.kind+":"+e.id)}">Åpne original fagoppføring${e.kind==="theory"?" og kilder":""} →</button></article>`).join("")||"<p>Ingen fagoppføringer samsvarer med søket. Prøv et kortere fagord. Oppslaget gir ikke personlig helsehjelp.</p>";
+        <details class="knowledge-provenance"><summary>Kildegrunnlag og oppførings-ID</summary><p class="research-host">${escapeHtml(e.catalogPath)} · ${escapeHtml(e.id)}</p>${registeredSources(e).length?`<p>Registrerte referanser ${e.kind==="academy"?"for tilknyttet teori":"for teorien"} (ikke kontrollert på nytt):</p><ul>${registeredSources(e).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul>`:"<p>Ingen direkte forskningsreferanser vises for denne oppføringen. Les originaloppføringen og eventuelt relatert fagstoff.</p>"}</details><button type="button" class="psychology-room-back" data-knowledge-open="${escapeHtml(e.kind+":"+e.id)}">Åpne original fagoppføring${e.kind==="theory"?" og kilder":""} →</button></article>`).join("")||"<p>Ingen fagoppføringer samsvarer med søket. Prøv et kortere fagord. Oppslaget gir ikke personlig helsehjelp.</p>";
       results.querySelectorAll("[data-knowledge-open]").forEach(b=>b.addEventListener("click",()=>{
         const e=index.find(x=>x.kind+":"+x.id===b.dataset.knowledgeOpen);if(!e)return;
         if(e.kind==="theory")renderTheoryDetail(e.source);
         else if(e.kind==="phenomenon")renderPhenomenonDetail(e.source);
+        else if(e.kind==="academy")renderAcademyModule(e.source);
         else renderToolDetail(e.source);
       }));
     }
