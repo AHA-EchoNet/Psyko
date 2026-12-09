@@ -2593,7 +2593,7 @@
       '<h4>Kryptert kontohvelv i AHA – begrenset pilot</h4>' +
       '<p>Ordinær kontolagring er ikke åpnet. Bare godkjente pilotkontoer kan laste opp, og da kun syntetiske testfiler. Ikke bruk ekte private refleksjoner.</p>' +
       '<p>Åpne AHA separat. Ingen fil, tekst eller passord følger med lenken. Du velger selv filen i AHA.</p>' +
-      '<a href="https://aha-echo-net.vercel.app/psykologi-vault.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Åpne kontohvelvets testpilot (ny fane)</a>' +
+      '<a href="https://echonetaha.github.io/AHA-EchoNet/psykologi-vault.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Åpne kontohvelvets testpilot (ny fane)</a>' +
       '</div></section>';
   }
 
