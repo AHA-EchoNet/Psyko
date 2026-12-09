@@ -1067,7 +1067,39 @@
             "Fortellingens overbevisningskraft erstatter ikke kildekritikk."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Et historisk brudd med overflateforklaringer",
+            "paragraphs": [
+              "Psykoanalysen vokste fram i møtet mellom kliniske observasjoner og fortolkninger av erfaringer som ikke nødvendigvis var tilgjengelige for bevisst refleksjon. Breuer og Freud beskrev kasus der de forsøkte å knytte symptomer til tidligere opplevelser. Freud utviklet senere teorier om blant annet drømmer og ubevisste konflikter.",
+              "Det er viktig å skille mellom en historisk tradisjons betydning for psykologifaget og hvorvidt de enkelte hypotesene er empirisk underbygget. En interessant fortolkning av en fortelling er ikke automatisk en demonstrasjon av årsaken til et symptom."
+            ]
+          },
+          {
+            "title": "Kasus som kunnskapsgrunnlag",
+            "paragraphs": [
+              "Et klinisk kasus kan gi detaljer om utvikling, samspill og mulige sammenhenger som lett forsvinner i statistiske oversikter. Samtidig er det vanskelig å skille mellom observasjon, behandlerens fortolkning og alternative forklaringer når materialet er selektert og mangler sammenligningsbetingelser.",
+              "Breuer og Freud beskrev selv begrensninger ved publisering av kliniske observasjoner av hensyn til pasientenes identitet. Det synliggjør en reell spenning mellom vern av privatliv og muligheten for uavhengig etterprøving."
+            ]
+          },
+          {
+            "title": "Fortolkning og behandlingseffekt er ulike spørsmål",
+            "paragraphs": [
+              "Moderne psykodynamisk psykoterapi kan undersøkes med kliniske forsøk og systematiske forskningsoversikter. Selv om et behandlingsopplegg gir bedre utfall under bestemte betingelser, er det ikke dermed vist at Freuds historiske drømmeteori eller én bestemt konfliktmekanisme er riktig.",
+              "Ta utgangspunkt i en oppdiktet fortelling med flere mulige fortolkninger. Beskriv hvilke observasjoner som støtter hver av dem, og hva som kunne tale imot. Øvelsen gjelder kritisk teoribruk, ikke analyse av en virkelig persons ubevisste motiver."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      }
     },
     {
       "id": "fordypning_trekk",
@@ -1808,7 +1840,39 @@
             "Raske regler kan også fungere godt i en kontekst."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Når handlinger får forklaringer",
+            "paragraphs": [
+              "Attribusjon betegner hvordan mennesker tilskriver hendelser og handlinger mulige årsaker. Heider undersøkte hvordan hverdagslige forklaringer kan rette seg mot personens egenskaper eller forhold ved situasjonen. De to forklaringstypene kan også være relevante samtidig.",
+              "Tenk deg at en elev møter sent til undervisningen. Forsinkelsen er en observasjon, mens påstander om manglende interesse eller transportproblemer er hypoteser. Å skille disse nivåene er nødvendig dersom forklaringene skal kunne undersøkes."
+            ]
+          },
+          {
+            "title": "Beslutninger og vaner",
+            "paragraphs": [
+              "Heuristikker er forenklede vurderingsregler som kan være nyttige eller misvisende avhengig av oppgaven. Vaner handler om hvordan gjentatte handlinger blir knyttet til signaler i omgivelsene. Et rutinepreget valg trenger derfor ikke være resultatet av en ny og omfattende vurdering hver gang.",
+              "I et fiktivt forsøk kan forskeren endre plasseringen av en vanlig gjenstand og undersøke om en rutine endres. Forsøket belyser betydningen av situasjonssignaler, men fastslår ikke alene hva deltakerne ønsker eller hvilke personlighetstrekk de har."
+            ]
+          },
+          {
+            "title": "Fra plausibilitet til etterprøving",
+            "paragraphs": [
+              "En forklaring bør vurderes både ut fra hva den gjør forståelig, og hva slags observasjon som kunne utfordret den. Opplysninger om ulike situasjoner, gjentatte handlinger og personens egen beskrivelse kan hjelpe forskeren med å skille alternative hypoteser.",
+              "Formuler to mulige årsaker til samme fiktive handling, og foreslå hvordan hver kan undersøkes. Ikke bruk én enkelt hendelse til å karakterisere en virkelig person som irrasjonell, lat eller manipulerende."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      }
     },
     {
       "id": "fordypning_stress",
@@ -1914,7 +1978,37 @@
             "Nye miljøer krever egne undersøkelser."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å lære ved å observere andre",
+            "paragraphs": [
+              "Banduras forskning utfordret forestillingen om at læring alltid krever at personen selv først har fått en bestemt konsekvens av en handling. Gjennom observasjon kan en person få informasjon om hvordan andre gjennomfører en oppgave, og senere prøve handlingen selv.",
+              "Det er likevel forskjell på å ha lært en fremgangsmåte og å utføre den. En elev kan forstå hvordan en medelev løser en oppgave, uten å vise samme fremgangsmåte i den aktuelle situasjonen."
+            ]
+          },
+          {
+            "title": "Hva demonstrerer modellæringsforsøk?",
+            "paragraphs": [
+              "Bandura, Ross og Ross undersøkte i 1961 hvordan barn imiterte handlinger fra voksne modeller under bestemte forsøksbetingelser. En sammenligning mellom grupper kan gi informasjon om modellens betydning når øvrige betingelser er tilstrekkelig like.",
+              "Forsøket dokumenterer ikke at all observert atferd kopieres, eller at ett kort møte med en modell fastsetter barnets fremtidige handlinger. Overføring til andre miljøer, oppgaver og tidspunkter krever særskilte undersøkelser."
+            ]
+          },
+          {
+            "title": "Mestringstro som eget begrep",
+            "paragraphs": [
+              "Bandura utviklet senere begrepet mestringstro for forventningen om å kunne gjennomføre bestemte handlinger. Det er ikke det samme som en generell vurdering av egen verdi eller en sikker prognose for om handlingen vil lykkes.",
+              "I en konstruert læringssituasjon kan forskeren måle forventning om å mestre en bestemt oppgave og faktisk utførelse separat. Drøft hvorfor tidligere erfaring, oppgavens vanskelighet og tilgjengelig støtte bør tas med i tolkningen."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      }
     },
     {
       "id": "fordypning_identitet",
@@ -2020,7 +2114,39 @@
             "Motiv kan ikke fastslås ved antakelse alene."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra sosial merking til makt",
+            "paragraphs": [
+              "Goffman undersøkte hvordan sosialt miskrediterte identiteter påvirker samhandling og hvordan mennesker forholder seg til andres forventninger. Link og Phelan knyttet senere stigma til en kombinasjon av merking, stereotyper, sosial atskillelse, statustap og diskriminering i sammenhenger preget av ulik makt.",
+              "Et negativt utsagn er derfor ikke nødvendigvis tilstrekkelig til å dokumentere hele denne prosessen. Forskeren må undersøke hvilke kategorier som brukes, hvilke konsekvenser de får, og hvilke aktører som har mulighet til å påvirke konsekvensene."
+            ]
+          },
+          {
+            "title": "Individuelle, sosiale og strukturelle nivåer",
+            "paragraphs": [
+              "Offentlig stigma gjelder blant annet negative forestillinger og reaksjoner i omgivelsene. Internalisert stigma betegner at slike forestillinger kan tas opp i en persons egen selvforståelse. Strukturelt stigma retter oppmerksomheten mot regler og institusjonelle ordninger som kan begrense muligheter.",
+              "En undersøkelse av holdninger sier ikke nødvendigvis hva som skjer ved ansettelser eller tilgang til tjenester. For å undersøke ulike nivåer kan forskere kombinere intervjuer, regelanalyse og data om faktiske beslutninger."
+            ]
+          },
+          {
+            "title": "En kategori kan ha ulike konsekvenser",
+            "paragraphs": [
+              "I et fiktivt eksempel gir en faglig kategori tilgang til et tilrettelagt tilbud, men kan samtidig bli brukt av andre til å begrense forventningene til deltakeren. Eksemplet viser hvorfor en kategori og dens sosiale konsekvenser ikke er det samme fenomenet.",
+              "Beskriv hvordan man kunne undersøke om et konstruert tiltak endrer faktisk tilgang til en tjeneste. Skill mellom endrede holdninger, endret praksis og deltakernes egne erfaringer; ingen av dem kan uten videre erstatte de andre."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      }
     },
     {
       "id": "fordypning_kollektiv_krise",
@@ -2073,7 +2199,40 @@
             "Et flernivåperspektiv holder disse spørsmålene sammen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "En felles hendelse, forskjellige erfaringer",
+            "paragraphs": [
+              "Kollektive kriser kan påvirke flere nivåer av et samfunn samtidig: menneskers hverdagsliv, relasjoner, institusjoner og tilgang til nødvendige tjenester. En felles historisk hendelse betyr likevel ikke at alle berørte har samme erfaring eller utviklingsforløp.",
+              "Lindemanns tidlige kliniske observasjoner og senere psykososiale forskningsrammer illustrerer forskjellige måter å studere kriser på. Historiske observasjoner kan bidra med spørsmål, men må ikke brukes som en universell tidslinje for menneskers reaksjoner."
+            ]
+          },
+          {
+            "title": "Forskningsdesign på flere nivåer",
+            "paragraphs": [
+              "Longitudinelle undersøkelser gjør det mulig å studere endring på flere tidspunkter. Et gjennomsnitt ved én måling sier mindre om individuelle forløp enn gjentatte observasjoner, men også slike studier må vurdere frafall og hvordan utvalget er sammensatt.",
+              "Forskere kan undersøke sosial støtte, tilgang til tjenester og selvrapporterte erfaringer som separate variabler. Sammenhenger mellom dem er ikke automatisk bevis for én bestemt årsaksretning eller for at et bestemt hjelpetiltak har virket."
+            ]
+          },
+          {
+            "title": "Historisk erindring og tjenesteevaluering",
+            "paragraphs": [
+              "Et historisk arkiv eller minnesenter kan dokumentere hendelser og hvordan de er blitt forstått over tid. Det er en annen kunnskapsoppgave enn å undersøke om en tjeneste har nådd bestemte grupper eller hvordan disse opplever støtten.",
+              "Lag en enkel evalueringsplan for et fiktivt lokalsamfunn etter en naturhendelse. Skill historisk dokumentasjon, individuelle erfaringer og institusjonelle forhold, og beskriv hva slags data som mangler. Oppgaven skal ikke brukes til å forutsi virkelige personers helse."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      }
     },
     {
       "id": "fordypning_tvangskontroll",
@@ -2179,7 +2338,40 @@
             "Metoden har betydning for tolkningen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra kliniske observasjoner til en modell",
+            "paragraphs": [
+              "Becks tidlige kliniske forskning beskrev tankeinnhold hos pasienter med depresjon og foreslo sammenhenger mellom selvvurderinger, tolkninger og følelser. Ellis utviklet en egen tradisjon der fortolkning og vurdering av hendelser hadde en sentral plass.",
+              "En kognitiv modell er en måte å formulere mulige mekanismer på. Den sier ikke at vanskelige følelser alltid skyldes feilaktig tenkning, eller at biologiske og sosiale forhold kan utelates fra en faglig analyse."
+            ]
+          },
+          {
+            "title": "Forskjellen mellom modell og metode",
+            "paragraphs": [
+              "Kognitiv atferdsterapi omfatter forskjellige behandlingsmetoder med kognitive og atferdsrettede elementer. Et fiktivt undervisningseksempel kan illustrere hvordan en situasjon kan fortolkes på flere måter, uten at eleven behøver å ta stilling til hvilken behandling en virkelig person trenger.",
+              "En historisk observasjonsstudie av tankeinnhold svarer på andre spørsmål enn et forsøk der deltakere fordeles mellom behandlingsbetingelser. Det siste kan undersøke forskjeller i utfall, men forklarer ikke nødvendigvis mekanismen bak en eventuell forskjell."
+            ]
+          },
+          {
+            "title": "Hva kan behandlingsforskning vise?",
+            "paragraphs": [
+              "Systematiske oversikter som Cuijpers og kollegers analyse av CBT ved depresjon sammenstiller forsøk under forskjellige betingelser. For å forstå resultatene må man blant annet vurdere sammenligningsgruppen, variasjon mellom studiene og risiko for systematiske skjevheter.",
+              "En forbedring etter behandling beviser ikke i seg selv at endringen i tanker kom før endringen i følelser. Formuler et forskningsspørsmål om tidsrekkefølgen mellom disse endringene, og skill det fra spørsmålet om behandlingens samlede effekt."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://doi.org/10.1080/00221309.1958.9710170",
+          "https://www.sciencedirect.com/science/article/pii/0165032781900240"
+        ]
+      }
     },
     {
       "id": "fordypning_institusjoner",
