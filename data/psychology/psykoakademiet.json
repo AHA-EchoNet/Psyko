@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "title": "PsykoAkademiet",
   "modules": [
     {
@@ -236,6 +236,327 @@
         }
       ],
       "phenomenon": "affektregulering"
+    },
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Atferd, læring og konsekvenser",
+      "goal": "Skille forsterkning fra straff og vurdere læringsforsøkets rekkevidde.",
+      "case": "I et konstruert læringsforsøk øker en handling når den fører til at en ubehagelig lyd stopper. Forskerne registrerer hvor ofte handlingen skjer.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Hvilket begrep beskriver at handlingen øker når lyden fjernes?",
+          "options": [
+            "Negativ forsterkning.",
+            "Straff, fordi lyden er ubehagelig.",
+            "Utslokking, fordi all læring opphører."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Fjerning av et ubehagelig stimulus etter handlingen, når handlingen øker, er negativ forsterkning.",
+            "Straff beskriver en konsekvens som reduserer en handling. Her øker handlingen.",
+            "Handlingen øker; forsøket viser ikke utslokking."
+          ]
+        },
+        {
+          "prompt": "Hva kan forsøket ikke alene forklare?",
+          "options": [
+            "Om handlingen ble registrert.",
+            "Deltakerens samlede subjektive erfaring og sosiale situasjon.",
+            "Om handlingen forekommer oftere i forsøket."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Registrering er en del av oppsettet.",
+            "Atferdsregistrering alene dekker ikke alle andre forklaringsnivåer.",
+            "Endring i hyppighet kan måles direkte i oppsettet."
+          ]
+        },
+        {
+          "prompt": "Hva vil være en faglig forsiktig konklusjon?",
+          "options": [
+            "Samme konsekvens virker alltid likt for alle.",
+            "All menneskelig motivasjon er forklart.",
+            "Atferden endret seg under de observerte betingelsene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Overføring til nye situasjoner må undersøkes.",
+            "Forsøket undersøker en avgrenset sammenheng.",
+            "Konklusjonen avgrenses til det forsøket faktisk undersøkte."
+          ]
+        }
+      ],
+      "level": "advanced"
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Arbeidsminne og samtidige oppgaver",
+      "goal": "Forstå arbeidsminnemodellen og forskjellen mellom prestasjonsmønster og årsaksforklaring.",
+      "case": "To fiktive grupper løser samme språkoppgave. Den ene gruppen må samtidig huske en tallrekke. Forskerne sammenligner prestasjonen.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Hvilken hypotese kan oppsettet undersøke?",
+          "options": [
+            "Om deltakerne har én bestemt personlighet.",
+            "Om samtidige oppgaver konkurrerer om ressurser i arbeidsminnet.",
+            "Om alle elever har samme kapasitet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Oppgaven måler ikke personlighet.",
+            "Et slikt oppsett kan undersøke hvordan samtidige krav påvirker prestasjon.",
+            "Lik kapasitet kan ikke antas fra gruppesammenligningen."
+          ]
+        },
+        {
+          "prompt": "Hva representerer delene i arbeidsminnemodellen?",
+          "options": [
+            "Fysiske bokser som kan sees direkte.",
+            "Diagnostiske kategorier.",
+            "Modeller som forsøker å forklare prestasjonsmønstre."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Delene er teoretiske forklaringer, ikke anatomiske bokser.",
+            "Modellen er ikke en diagnosemanual.",
+            "Modellen vurderes blant annet mot mønstre i forsøksdata."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør en svak prestasjon i denne oppgaven tolkes?",
+          "options": [
+            "Som et avgrenset resultat i oppgaven.",
+            "Som bevis for lav generell intelligens.",
+            "Som en sikker klinisk diagnose."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Oppgavebetingelser og alternative forklaringer må tas med.",
+            "Én prestasjon fastslår ikke generell intelligens.",
+            "Et slikt undervisningseksempel gir ikke diagnostisk grunnlag."
+          ]
+        }
+      ],
+      "level": "advanced"
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motivasjon og selvbestemmelse",
+      "goal": "Skille ulike begrunnelser for handling og undersøke betydningen av læringsmiljøet.",
+      "case": "Tre fiktive elever gjør samme oppgave: én for en premie, én fordi temaet er viktig for henne, én fordi han frykter kritikk.",
+      "questions": [
+        {
+          "prompt": "Hva illustrerer forskjellen mellom elevenes begrunnelser?",
+          "options": [
+            "At alle har nøyaktig samme motivasjon.",
+            "At bare ytre belønning kan motivere.",
+            "At samme handling kan ha ulike motivasjonsgrunnlag."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Lik handling innebærer ikke lik begrunnelse.",
+            "Motivasjon kan også knyttes til egen interesse eller opplevd betydning.",
+            "Selvbestemmelsesteori undersøker blant annet hvorfor handlinger utføres."
+          ]
+        },
+        {
+          "prompt": "Hva er autonomi ikke det samme som?",
+          "options": [
+            "Fravær av alle regler.",
+            "Mulighet til å oppleve et valg som selvvalgt.",
+            "En relevant side ved motivasjon."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Autonomi kan finnes innenfor tydelige rammer.",
+            "Opplevelse av selvbestemmelse er relevant.",
+            "Autonomi er et sentralt begrep i teorien."
+          ]
+        },
+        {
+          "prompt": "Hva må undersøkes før vi konkluderer om virkningen av en premie?",
+          "options": [
+            "Bare om premien er dyr.",
+            "Oppgaven, læringsmiljøet og hvordan premien brukes.",
+            "Om elevene tilhører samme aldersgruppe, og ingenting annet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pris alene sier lite om motivasjon.",
+            "Virkningen av belønning må forstås i sin kontekst.",
+            "Alder alene dekker ikke de relevante betingelsene."
+          ]
+        }
+      ],
+      "level": "advanced"
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Gruppetilhørighet og sosial kategorisering",
+      "goal": "Undersøke kategorisering uten å trekke bastante slutninger om enkeltpersoner.",
+      "case": "I et fiktivt forsøk deles deltakere tilfeldig i to grupper. Deretter fordeler de poeng mellom anonyme gruppemedlemmer.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "Hva kan et slikt oppsett undersøke?",
+          "options": [
+            "Om kategorisering påvirker fordelingen av poeng.",
+            "Om alle gruppemedlemmer har samme personlighet.",
+            "Om det nødvendigvis finnes en langvarig konflikt."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Oppsettet kan belyse forholdet mellom kategorisering og valg.",
+            "Gruppetilhørighet innebærer ikke lik personlighet.",
+            "Gruppene ble nettopp konstruert; langvarig konflikt er ikke gitt."
+          ]
+        },
+        {
+          "prompt": "Hva følger ikke av et gjennomsnittlig gruppemønster?",
+          "options": [
+            "At mønsteret kan undersøkes videre.",
+            "At vi sikkert vet hvordan en bestemt deltaker vil handle.",
+            "At forsøksbetingelser er relevante."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Videre undersøkelser kan være informative.",
+            "Et gruppemønster fastslår ikke enkeltpersonens handling.",
+            "Forsøksbetingelser må inngå i tolkningen."
+          ]
+        },
+        {
+          "prompt": "Hvordan kan overføring til virkelige konflikter vurderes?",
+          "options": [
+            "Anta at laboratoriet forklarer alt.",
+            "Se bort fra historiske forhold.",
+            "Undersøke reelle kontekster og andre forklaringer særskilt."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Konstruerte forsøk har avgrenset rekkevidde.",
+            "Historiske og sosiale forhold kan ha betydning.",
+            "Overføring krever egne undersøkelser."
+          ]
+        }
+      ],
+      "level": "advanced"
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Sorg og tilpasning over tid",
+      "goal": "Forstå dobbelprosessmodellen uten å gjøre sorg til en obligatorisk faserekke.",
+      "case": "En fiktiv person veksler mellom å minnes en avdød venn og å ivareta hverdagsrutiner. Noen dager står savnet i sentrum, andre dager praktiske oppgaver.",
+      "questions": [
+        {
+          "prompt": "Hvilket perspektiv passer med dobbelprosessmodellen?",
+          "options": [
+            "Sorg må alltid følge fem bestemte faser.",
+            "Oppmerksomheten kan veksle mellom tap og hverdagsliv.",
+            "Praktiske oppgaver viser at sorgen er avsluttet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Modellen forutsetter ikke en fast faserekke.",
+            "Veksling mellom tapsorientering og gjenoppbygging er sentralt.",
+            "Å fungere praktisk er ikke bevis for at savnet er borte."
+          ]
+        },
+        {
+          "prompt": "Hva kan vi slutte av at personen ler en dag?",
+          "options": [
+            "At personen ikke sørger.",
+            "At personen skjuler sorgen med sikkerhet.",
+            "At én observasjon ikke viser hele personens opplevelse."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Glede og sorg kan forekomme i samme livsperiode.",
+            "Et ytre uttrykk fastslår ikke skjulte følelser.",
+            "En enkelt observasjon gir begrenset informasjon."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør modellen anvendes i undervisning?",
+          "options": [
+            "Som et perspektiv på variasjon, ikke en tidsfrist.",
+            "Som krav om at alle må reagere likt.",
+            "Som en test som fastsetter personens sorgstadium."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Modellen beskriver en mulig prosess, ikke en plikt.",
+            "Sorgreaksjoner varierer.",
+            "Modellen er ikke en slik diagnostisk test."
+          ]
+        }
+      ],
+      "level": "advanced"
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Terapeutisk allianse og samarbeid",
+      "goal": "Skille relasjon, mål og oppgaver fra påstander om dokumentert behandlingseffekt.",
+      "case": "I et fiktivt forskningsmateriale rapporterer klienter om samarbeid med behandleren og om endringer i løpet av behandlingen.",
+      "questions": [
+        {
+          "prompt": "Hvilke sider er sentrale i alliansebegrepet?",
+          "options": [
+            "Bare innredningen av rommet.",
+            "Bare antall samtaler.",
+            "Samarbeid om mål, oppgaver og relasjonell forbindelse."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Rommet alene beskriver ikke alliansen.",
+            "Antall kontakter sier ikke hvordan samarbeidet oppleves.",
+            "Mål, oppgaver og relasjon inngår i Bordins modell."
+          ]
+        },
+        {
+          "prompt": "Hva beviser ikke en sammenheng mellom allianse og utfall?",
+          "options": [
+            "At alliansen alene forårsaket endringen.",
+            "At forskerne kan beskrive samvariasjon.",
+            "At sammenhengen kan undersøkes videre."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Samvariasjon alene fastslår ikke årsak.",
+            "Samvariasjon kan beskrives i materialet.",
+            "Det er mulig å undersøke alternative forklaringer."
+          ]
+        },
+        {
+          "prompt": "Hva trenger vi for å forstå en bestemt klients opplevelse?",
+          "options": [
+            "Bare et bilde av terapirommet.",
+            "Relevant informasjon om samarbeidet og klientens egen erfaring.",
+            "En antakelse om at alle klienter opplever det samme."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Et romfoto gir ikke innsyn i den relasjonelle erfaringen.",
+            "Klientens perspektiv er relevant for å forstå det konkrete samarbeidet.",
+            "Opplevelser varierer og må ikke antas å være like."
+          ]
+        }
+      ],
+      "level": "advanced"
     }
   ]
 }
