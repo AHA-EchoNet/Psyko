@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "title": "PsykoAkademiet",
   "modules": [
     {
@@ -557,6 +557,430 @@
         }
       ],
       "level": "advanced"
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "Diagnosehistorie og klassifikasjon",
+      "goal": "Skille historiske kategorier, vurdererenighet og gyldighet.",
+      "case": "To fiktive forskere sammenligner diagnosemanualer fra ulike perioder. De finner endrede betegnelser og krav til vurdering.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan sammenligningen dokumentere?",
+          "options": [
+            "Hvordan kategorier og kriterier har endret seg.",
+            "At gamle diagnoser alltid var korrekte.",
+            "At kategoriene har uforanderlige biologiske grenser."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Manualene er tidsfestede kilder til endringer i klassifikasjon.",
+            "Historisk bruk er ikke bevis for gyldighet.",
+            "En kategori alene fastslår ikke biologiske grenser."
+          ]
+        },
+        {
+          "prompt": "To vurderere bruker samme kategori. Hva viser dette først og fremst?",
+          "options": [
+            "At kategorien er biologisk bevist.",
+            "At vurdererne er enige i dette tilfellet.",
+            "At ingen videre undersøkelse trengs."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Enighet er ikke i seg selv biologisk evidens.",
+            "Enighet og gyldighet er forskjellige spørsmål.",
+            "Tolkning og gyldighet trenger selvstendig vurdering."
+          ]
+        },
+        {
+          "prompt": "Hva kan en kort kunnskapsquiz brukes til her?",
+          "options": [
+            "Å stille en diagnose.",
+            "Å klassifisere en medstudent.",
+            "Å undersøke forståelsen av klassifikasjonshistorien."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En kunnskapsquiz er ikke en klinisk utredning.",
+            "Oppgaven handler om fagkunnskap, ikke om å kategorisere mennesker.",
+            "Quizen kan undersøke begrepsforståelse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Psykoanalyse og fortolkning",
+      "goal": "Skille historiske hypoteser fra dokumentasjon av behandlingseffekt.",
+      "case": "En fiktiv faggruppe leser en historisk kasusfortelling og en nyere studie av psykodynamisk behandling.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan kasusfortellingen bidra med?",
+          "options": [
+            "Universelle årsaksbevis.",
+            "Innsikt i hvordan en historisk fortolkning ble utviklet.",
+            "En sikker konklusjon om alle pasienter."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En enkelt fortelling kan ikke etablere en universell årsak.",
+            "Kasusmateriale kan belyse fortolkninger og hypoteser.",
+            "Rekkevidden er begrenset til materialet og dets kontekst."
+          ]
+        },
+        {
+          "prompt": "En nyere behandlingsstudie finner positive resultater. Hva følger ikke automatisk?",
+          "options": [
+            "At studien kan vurderes metodisk.",
+            "At behandlingen kan undersøkes videre.",
+            "At alle Freuds historiske teorier er bekreftet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Metodisk vurdering er fortsatt relevant.",
+            "Videre forskning kan belyse behandlingens virkning.",
+            "Behandlingseffekt og historiske forklaringsmodeller må vurderes separat."
+          ]
+        },
+        {
+          "prompt": "Hvordan kan man sammenligne de to kildene?",
+          "options": [
+            "Skille historisk betydning, metode og hva hver kilde underbygger.",
+            "Behandle dem som samme forsøk.",
+            "Velge fortellingen fordi den er mest overbevisende."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kildenes forskjellige formål og metoder må bevares.",
+            "En kasusfortelling og en behandlingsstudie er ulike typer materiale.",
+            "Fortellingens overbevisningskraft erstatter ikke kildekritikk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Personlighetstrekk og målemodeller",
+      "goal": "Forstå kontinuerlige trekkdimensjoner og begrensningene ved enkeltmålinger.",
+      "case": "I et fiktivt forskningsprosjekt analyseres spørreskjemasvar fra ulike utvalg. Forskerne sammenligner trekkmønstrene.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva beskriver femfaktormodellen?",
+          "options": [
+            "Fem gjensidig utelukkende mennesketyper.",
+            "Fem kliniske diagnoser.",
+            "Fem kontinuerlige trekkdimensjoner."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Trekk er dimensjoner, ikke faste typer.",
+            "Modellen er ikke en diagnosemanual.",
+            "En person kan ha ulike plasseringer langs flere dimensjoner."
+          ]
+        },
+        {
+          "prompt": "Hva er et relevant metodisk spørsmål?",
+          "options": [
+            "Om mønstrene gjentas i ulike språk og utvalg.",
+            "Om alle personer får samme skår.",
+            "Om én skår kan erstatte all annen informasjon."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Gjentakelse og målekvalitet er relevante for modellens rekkevidde.",
+            "Individuelle forskjeller er en del av det som undersøkes.",
+            "En skår dekker ikke alle forhold ved en person."
+          ]
+        },
+        {
+          "prompt": "Hva innebærer en høy trekkverdi ikke nødvendigvis?",
+          "options": [
+            "At den hører til en dimensjon.",
+            "At vi vet hva personen vil gjøre i enhver situasjon.",
+            "At målingen må tolkes i lys av metode."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Trekkverdien beskrives langs en dimensjon.",
+            "Situasjon og andre forhold har betydning for konkrete handlinger.",
+            "Målemetoden må alltid tas med i tolkningen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Persepsjon, forventning og kontekst",
+      "goal": "Sammenligne mulige forklaringer på hvordan kontekst påvirker sanseinntrykk.",
+      "case": "I et fiktivt forsøk vises samme tvetydige figur i to forskjellige visuelle omgivelser.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan forskerne undersøke?",
+          "options": [
+            "Om visuell kontekst påvirker hvordan figuren oppfattes.",
+            "Om deltakerne har en bestemt psykisk lidelse.",
+            "Om alle sanseinntrykk er upålitelige."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kontekst kan varieres systematisk mens figuren holdes konstant.",
+            "En persepsjonsoppgave gir ikke klinisk grunnlag.",
+            "Et avgrenset forsøk kan ikke begrunne en slik generell påstand."
+          ]
+        },
+        {
+          "prompt": "Hvis forventning påvirker svaret, hva er fortsatt åpent?",
+          "options": [
+            "Om noen svarte på oppgaven.",
+            "Om alternative teorier også kan forklare resultatet.",
+            "Om forsøket hadde en figur."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Svar kan registreres direkte.",
+            "Flere teorier kan være forenlige med samme resultat.",
+            "Figuren inngår i forsøksoppsettet."
+          ]
+        },
+        {
+          "prompt": "Hva forteller en optisk illusjon ikke alene?",
+          "options": [
+            "Hvordan en bestemt figur ble oppfattet.",
+            "At persepsjon kan undersøkes.",
+            "Hvordan en person generelt forstår virkeligheten."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Det konkrete inntrykket kan beskrives.",
+            "Oppgaven kan brukes til avgrenset forskning.",
+            "En enkelt illusjon gir ikke grunnlag for en generell personvurdering."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_tilknytning",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "tilknytning",
+      "title": "Tilknytning og trygg utforskning",
+      "goal": "Skille relasjonelle forskningsbegreper fra faste personlighetstyper.",
+      "case": "I et fiktivt undervisningseksempel observeres barns utforskning og kontakt med en kjent omsorgsperson i et standardisert oppsett.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er et sentralt spørsmål innen tilknytningsteori?",
+          "options": [
+            "Hvilken uforanderlig personlighetstype barnet har.",
+            "Hvordan trygghet og utforskning henger sammen i relasjonen.",
+            "Om bare biologiske foreldre kan gi trygghet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tilknytning forstås relasjonelt, ikke som en fast type.",
+            "Omsorgsrelasjonen kan være et utgangspunkt for trygg utforskning.",
+            "Teorien krever ikke én bestemt biologisk omsorgsperson."
+          ]
+        },
+        {
+          "prompt": "Hva er Strange Situation i fagstoffet?",
+          "options": [
+            "En diagnosemanual.",
+            "En fullstendig vurdering av en familie.",
+            "En standardisert forskningsmetode."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Metoden er ikke et klassifikasjonssystem for diagnoser.",
+            "En avgrenset observasjon dekker ikke hele familien.",
+            "Oppsettet brukes til å studere atskillelse og gjenforening."
+          ]
+        },
+        {
+          "prompt": "Hva bør tas med når funnene tolkes?",
+          "options": [
+            "Alder, kultur, situasjon og senere erfaringer.",
+            "Bare ett observert uttrykk.",
+            "En antakelse om at utviklingen ikke kan endres."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Funn må forstås i utviklingsmessig og sosial kontekst.",
+            "En enkelthandling gir begrenset grunnlag.",
+            "Tilknytningsmønstre kan endres gjennom utviklingen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_ensomhet",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "ensomhet_sosial_tilhorighet",
+      "title": "Ensomhet, nettverk og tilhørighet",
+      "goal": "Skille subjektiv opplevelse av sosial forbindelse fra observerbar nettverksstørrelse.",
+      "case": "En fiktiv studie sammenligner deltakernes egne beskrivelser av sosial forbindelse med antall registrerte kontakter.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva er forskjellen mellom de to målene?",
+          "options": [
+            "De måler alltid nøyaktig det samme.",
+            "Antall kontakter gir automatisk en diagnose.",
+            "Egenrapportert ensomhet og nettverksstørrelse beskriver ulike forhold."
+          ],
+          "correct": 2,
+          "feedback": [
+            "De kan henge sammen uten å være identiske.",
+            "Nettverksstørrelse er ikke diagnostisk informasjon.",
+            "Opplevelse og observerbar nettverksstørrelse må skilles."
+          ]
+        },
+        {
+          "prompt": "Hva kan vi vite om en person som sitter alene?",
+          "options": [
+            "Ikke sikkert om personen opplever ensomhet, uten mer informasjon.",
+            "At personen nødvendigvis er ensom.",
+            "At personen ikke ønsker relasjoner."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Alenetid avslører ikke i seg selv den subjektive opplevelsen.",
+            "Å være alene er ikke det samme som å føle ensomhet.",
+            "Ønsker og behov kan ikke utledes fra observasjonen alene."
+          ]
+        },
+        {
+          "prompt": "En studie finner sammenheng mellom sosial støtte og helse. Hva gjenstår?",
+          "options": [
+            "Å anta at ett tiltak virker for alle.",
+            "Å undersøke alternative forklaringer og virkningen av konkrete tiltak.",
+            "Å bruke nettverkstall som helsescore."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En sammenheng etablerer ikke et universelt tiltak.",
+            "Tiltakseffekt krever egne undersøkelser.",
+            "Nettverkstall kan ikke brukes som en individuell helseindikator her."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "trygghet_tillit_krisehjelp",
+      "title": "Trygghet, støtte og krisehjelp",
+      "goal": "Skille opplevd trygghet, faktisk beskyttelse og tilgang til støtte.",
+      "case": "I et fiktivt evalueringsarbeid registrerer en tjeneste at et støttetilbud er opprettet. Forskerne undersøker også om de berørte faktisk får tilgang til det.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva viser det at et tilbud er opprettet?",
+          "options": [
+            "At tilbudet finnes, men ikke nødvendigvis at behovene blir møtt.",
+            "At alle berørte har mottatt hjelpen.",
+            "At tilbudets effekt er sikkert dokumentert."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tilgjengelighet på papiret må skilles fra faktisk tilgang.",
+            "Opprettelse sier ikke hvem som mottar støtte.",
+            "Effekt må undersøkes særskilt."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør trygghet undersøkes?",
+          "options": [
+            "Bare ved å telle telefonhenvendelser.",
+            "Ved å skille opplevd trygghet fra faktisk beskyttelse og støtte.",
+            "Ved å anta at et rolig uttrykk beviser sikkerhet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kontaktregistrering alene dekker ikke trygghet.",
+            "De forskjellige sidene av trygghet kan undersøkes hver for seg.",
+            "Synlig ro er ikke bevis for fysisk sikkerhet."
+          ]
+        },
+        {
+          "prompt": "Hva er en viktig avgrensning av psykososial førstehjelp?",
+          "options": [
+            "At den erstatter alle tjenester.",
+            "At en veileder beviser faktisk effekt.",
+            "At den ikke er det samme som terapi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Praktisk støtte erstatter ikke alle former for hjelp.",
+            "Anbefalt praksis og dokumentert virkning er ulike spørsmål.",
+            "Førstehjelp og terapi har ulike formål."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "pasientrolle_medvirkning_historie",
+      "title": "Pasientrolle, rettigheter og medvirkning",
+      "goal": "Skille formell informasjon, dokumenterte valg og opplevd deltakelse.",
+      "case": "En fiktiv forsker sammenholder behandlingsplaner med intervjuer om hvordan pasientene opplevde å delta i beslutninger.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Hva kan dokumenterte valg og pasientintervjuer belyse?",
+          "options": [
+            "At alle opplevde beslutningene identisk.",
+            "Ulike sider ved medvirkning.",
+            "At planer alltid gir god behandlingseffekt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Opplevelsene kan variere.",
+            "Dokumentasjon og opplevd deltakelse er forskjellige kunnskapskilder.",
+            "En plan alene dokumenterer ikke behandlingseffekt."
+          ]
+        },
+        {
+          "prompt": "Hva innebærer medvirkning i fagstoffet?",
+          "options": [
+            "Bare at pasienten mottar en brosjyre.",
+            "At én pasient representerer alle andre.",
+            "Mer enn informasjon; pasientens erfaring og deltakelse er relevante."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Informasjon alene dokumenterer ikke reell deltakelse.",
+            "En enkelt fortelling kan ikke representere alle.",
+            "Pasienten er både rettighetshaver og kilde til kunnskap om eget forløp."
+          ]
+        },
+        {
+          "prompt": "Hvordan bør man vurdere om en ordning virker?",
+          "options": [
+            "Undersøke praksis, pasienterfaring og relevante utfall særskilt.",
+            "Anta at ordningen virker fordi den er formelt beskrevet.",
+            "Bruke én modell som bevis for alle resultater."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ulike spørsmål trenger relevante kilder.",
+            "Formelle mål og faktisk praksis må skilles.",
+            "En begrepsmodell kan ikke alene fastslå virkningen."
+          ]
+        }
+      ]
     }
   ]
 }
