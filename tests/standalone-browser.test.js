@@ -39,6 +39,30 @@ for(const [name,engine,options] of [
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
+   assert.equal(await page.locator('.psyko-workspace-group').count(),3);
+   assert.equal(await page.locator('[data-workspace-id]').count(),16);
+   assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),16);
+   const originalViewport=page.viewportSize();
+   for(const width of [320,390,768,1024,1440]){
+     await page.setViewportSize({width,height:originalViewport.height});
+     const layout=await page.locator('.psyko-workspace-tile').evaluateAll(tiles=>{
+       const boxes=tiles.map(t=>t.getBoundingClientRect());
+       const contained=tiles.every(t=>{
+         const outer=t.getBoundingClientRect(),copy=t.querySelector('.psyko-workspace-copy'),text=copy.getBoundingClientRect();
+         return outer.width>0&&outer.height>=44&&text.left>=outer.left&&text.right<=outer.right+1&&text.bottom<=outer.bottom+1&&copy.scrollWidth<=copy.clientWidth+1;
+       });
+       const disjoint=boxes.every((a,i)=>boxes.slice(i+1).every(b=>a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1));
+       return {contained,disjoint,overflow:document.documentElement.scrollWidth>innerWidth+2};
+     });
+     assert.deepEqual(layout,{contained:true,disjoint:true,overflow:false},'workspace layout at '+width+'px');
+   }
+   await page.setViewportSize(originalViewport);
+   for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']){
+     await page.locator('[data-workspace-id="'+id+'"]').click();
+     assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no overflow in '+id);
+     await page.locator('[data-psych-nav="home"]').click();
+   }
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
      const primary=el.querySelector('.psychology-room-hero-primary');
      const style=getComputedStyle(primary);

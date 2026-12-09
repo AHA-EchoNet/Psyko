@@ -176,3 +176,23 @@ button { cursor: pointer; }
 .development-path { display:grid;gap:8px;padding:12px;border:1px solid var(--psyche-border);border-radius:8px; }
 .development-section button { justify-self:start;max-width:100%;white-space:normal; }
 @media(min-width:900px){.development-stats{grid-template-columns:repeat(4,minmax(0,1fr));}}
+
+/* Psyko workspace: responsive directory, no clipped or overlapping labels. */
+.psykorom-app .psyko-workspace-hero { margin-bottom:28px; }
+.psyko-workspace-groups { display:grid;gap:28px; }
+.psyko-workspace-group { min-width:0; }
+.psyko-workspace-group header { margin-bottom:12px; }
+.psyko-workspace-group h3 { font-size:clamp(20px,3vw,24px);margin:0 0 5px;line-height:1.3; }
+.psyko-workspace-group header p { color:var(--psyche-muted);font-size:14px;margin:0;line-height:1.5; }
+.psyko-workspace-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px; }
+.psyko-workspace-tile { display:grid;grid-template-columns:32px minmax(0,1fr) 16px;gap:12px;align-items:start;text-align:left;min-width:0;min-height:120px;padding:15px;background:var(--psyche-surface);color:var(--psyche-text);border:1px solid var(--psyche-border);border-radius:10px;font:inherit; }
+.psyko-workspace-tile:hover { border-color:#648ad0;background:#202f46; }
+.psyko-workspace-icon { display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:#213354;color:var(--psyche-accent); }
+.psyko-workspace-icon svg { width:20px;height:20px; }
+.psyko-workspace-copy { display:grid;gap:5px;min-width:0;overflow-wrap:anywhere; }
+.psyko-workspace-copy strong { font-size:16px;line-height:1.35; }
+.psyko-workspace-copy > span { color:var(--psyche-muted);font-size:13px;line-height:1.5; }
+.psyko-workspace-copy small { color:var(--psyche-accent);font-size:12px;line-height:1.4; }
+.psyko-workspace-arrow { color:var(--psyche-accent);text-align:right;line-height:1.5; }
+@media(min-width:900px){.psyko-workspace-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:560px){.psyko-workspace-grid{grid-template-columns:minmax(0,1fr);}.psyko-workspace-tile{min-height:92px;padding:12px;}}
