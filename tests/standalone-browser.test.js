@@ -39,6 +39,15 @@ for(const [name,engine,options] of [
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
+   assert.equal(await page.locator('.psyko-workspace-group').count(),3);
+   assert.equal(await page.locator('[data-workspace-id]').count(),16);
+   assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),16);
+   for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']){
+     await page.locator('[data-workspace-id="'+id+'"]').click();
+     assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no overflow in '+id);
+     await page.locator('[data-psych-nav="home"]').click();
+   }
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
      const primary=el.querySelector('.psychology-room-hero-primary');
      const style=getComputedStyle(primary);
