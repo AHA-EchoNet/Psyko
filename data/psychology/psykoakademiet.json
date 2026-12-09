@@ -475,7 +475,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Atferd som forskningsobjekt",
+            "paragraphs": [
+              "Behaviorismen flyttet oppmerksomheten mot handlinger som kunne observeres og måles systematisk. Watsons metodiske program og Skinners operante analyse er beslektede, men ikke identiske. Operant læring undersøker særlig hvordan konsekvenser henger sammen med endringer i sannsynligheten for en handling.",
+              "En konsekvens betegnes ut fra funksjonen den har i en bestemt situasjon. Det er altså ikke forskerens hensikt, men den observerte endringen i handlingen, som er avgjørende for om en konsekvens fungerer forsterkende eller straffende."
+            ]
+          },
+          {
+            "title": "Forsterkning er ikke det samme som belønning",
+            "paragraphs": [
+              "Positiv forsterkning innebærer at noe tilføres etter en handling og at handlingen blir vanligere. Ved negativ forsterkning fjernes eller opphører noe, og handlingen øker. Straff beskriver derimot konsekvenser som reduserer handlingens forekomst.",
+              "I modulens konstruerte forsøk opphører en lyd etter en bestemt handling. Dersom handlingen blir hyppigere under disse betingelsene, er negativ forsterkning en relevant beskrivelse. Lydens ubehagelige karakter gjør ikke konsekvensen til straff."
+            ]
+          },
+          {
+            "title": "Fra registrering til forklaring",
+            "paragraphs": [
+              "En undersøkelse kan registrere atferdsfrekvens før og etter at betingelsene endres. Det er nyttig å holde andre forhold så konstante som mulig og undersøke om endringen gjentas når konsekvensbetingelsen varieres.",
+              "En målt atferdsendring sier ikke nødvendigvis hvordan personen opplever situasjonen. Skill mellom det forsøket undersøker, og spørsmål om erfaring, forventning, kroppslige forhold og sosial kontekst som krever andre data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
     },
     {
       "id": "fordypning_arbeidsminne",
@@ -529,7 +560,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å holde informasjon tilgjengelig mens vi arbeider",
+            "paragraphs": [
+              "Arbeidsminne handler om midlertidig tilgjengelig informasjon mens vi forstår, resonnerer eller løser en oppgave. Når en setning leses, kan tidligere ord måtte holdes tilgjengelige mens resten av meningen bygges opp.",
+              "Baddeley og Hitch foreslo flere samvirkende funksjoner fremfor ett passivt lager. Modellen beskriver blant annet verbal og visuelt-romlig bearbeiding og en kontrollfunksjon. En episodisk buffer ble senere foreslått for å forklare sammenbinding av informasjon."
+            ]
+          },
+          {
+            "title": "Hvorfor bruke samtidige oppgaver?",
+            "paragraphs": [
+              "Hvis to oppgaver stiller krav til lignende prosesser, kan utførelsen av én oppgave påvirkes når begge må gjøres samtidig. Ved å variere typen og belastningen i den andre oppgaven kan forskeren undersøke hvilke mønstre en modell må forklare.",
+              "I det fiktive forsøket utfører begge grupper en språkoppgave, men én gruppe skal også huske tall. Det er viktig å undersøke både språkprestasjonen og talloppgaven. Ellers kan en tilsynelatende uendret språkprestasjon skjule at deltakerne nedprioriterer tallene."
+            ]
+          },
+          {
+            "title": "Modell, måling og alternative forklaringer",
+            "paragraphs": [
+              "Arbeidsminnets komponenter er teoretiske beskrivelser av funksjoner. De er ikke bokser som kan observeres direkte i hjernen. Konkurrerende modeller kan forklare noen av de samme resultatene på ulike måter.",
+              "Et svakt resultat i én oppgave kan påvirkes av språk, oppgaveforståelse, forkunnskaper eller situasjonen. Foreslå en ekstra sammenligningsbetingelse som kan gjøre to ulike forklaringer mer etterprøvbare."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      }
     },
     {
       "id": "fordypning_motivasjon",
@@ -582,7 +644,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Hvorfor gjør vi det vi gjør?",
+            "paragraphs": [
+              "Selvbestemmelsesteori skiller mellom motivasjonens styrke og dens kvalitet. En person kan arbeide intenst av interesse, fordi oppgaven oppleves meningsfull, eller fordi det forventes en belønning eller en negativ reaksjon dersom arbeidet uteblir.",
+              "Ytre motivasjon er derfor ikke én ensartet kategori. En aktivitet som ikke er morsom i seg selv, kan likevel oppleves som selvvalgt dersom personen ser betydningen av den."
+            ]
+          },
+          {
+            "title": "Tre behov i teorien",
+            "paragraphs": [
+              "Autonomi betegner opplevd eierskap til handlinger, kompetanse opplevelsen av å kunne mestre relevante utfordringer, og tilhørighet det å oppleve forbindelse med andre. Selvbestemmelsesteori undersøker hvordan miljøbetingelser kan støtte eller hemme disse behovene.",
+              "Tydelig struktur kan eksistere sammen med autonomi. I undervisning kan læreren gi en begrunnelse for kravene og skape rom for valg innenfor rammene. Teorien gir likevel ikke en automatisk oppskrift som virker likt for alle elever."
+            ]
+          },
+          {
+            "title": "Undersøk forskjellene mellom elevene",
+            "paragraphs": [
+              "De tre fiktive elevene gjennomfører samme oppgave av ulike grunner. Vi kan ikke avgjøre motivasjonskvaliteten bare ved å registrere at alle har levert. Undersøkelser må også avklare hvordan elevene opplever oppgaven og miljøet.",
+              "Forskning på belønning og behovsstøtte omfatter ulike oppgaver, målinger og studiedesign. Skill mellom det en kontrollert studie kan si om en bestemt betingelse, og hva en spørreundersøkelse kan si om sammenhenger i skolen."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      }
     },
     {
       "id": "fordypning_grupper",
@@ -636,7 +729,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra individuell til sosial identitet",
+            "paragraphs": [
+              "Sosial identitet viser til hvordan gruppetilhørighet kan bli en del av forståelsen av hvem vi er. Sosial kategorisering gjør at mennesker i en situasjon kan oppfattes som medlemmer av grupper, fremfor bare som enkeltpersoner.",
+              "Hvilken gruppe som blir viktig, avhenger av situasjonen. Samme person kan identifisere seg med en skoleklasse i én sammenheng og et idrettslag i en annen. Gruppemedlemskap alene avgjør ikke hvordan personen vil handle."
+            ]
+          },
+          {
+            "title": "Hva undersøker minimalgruppeforsøk?",
+            "paragraphs": [
+              "I minimalgruppeforskning blir deltakerne kategorisert etter et avgrenset eller vilkårlig kriterium. Forskerne kan deretter undersøke om kategoriseringen påvirker fordelingen av goder mellom medlemmer av egen og andre grupper.",
+              "Slike forsøk gjør det mulig å undersøke gruppekategorisering uten å forutsette langvarig konflikt. De viser likevel ikke at alle grupper utvikler fiendtlighet, eller at enhver forskjell mellom grupper skyldes sosial identitet."
+            ]
+          },
+          {
+            "title": "Fra forsøksgrupper til hverdagsliv",
+            "paragraphs": [
+              "I virkelige fellesskap virker flere forhold sammen, som gruppenormer, historie, maktforhold og praktiske interesser. Feltstudier kan undersøke disse forholdene, men må skille mellom selvvalgt gruppemedlemskap og virkningen av situasjonen.",
+              "Analyser et fiktivt samarbeid der to grupper får et felles mål. Beskriv hva en forsker kunne registrere for å undersøke endret gruppeidentifikasjon, og hvorfor et enkelt valg ikke gir grunnlag for å karakterisere en persons holdninger."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      }
     },
     {
       "id": "fordypning_sorg",
@@ -689,7 +813,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sorg som forandring, ikke en fast kalender",
+            "paragraphs": [
+              "Sorg kan omfatte savn, minner, praktiske endringer og skiftende følelsesmessige reaksjoner. Historiske fasemodeller har hatt betydning for hvordan sorg omtales, men må ikke forstås som en obligatorisk rekkefølge for alle etterlatte.",
+              "Kübler-Ross' arbeid tok utgangspunkt i samtaler knyttet til døden og tap. At noen reaksjoner gjenkjennes i mange beskrivelser, er ikke dokumentasjon for at alle mennesker går gjennom de samme fasene på samme måte."
+            ]
+          },
+          {
+            "title": "Dobbelprosessmodellens to orienteringer",
+            "paragraphs": [
+              "Stroebe og Schut beskriver en tapsorientering, der oppmerksomheten blant annet kan være rettet mot minner og savn, og en gjenoppbyggingsorientering, der endrede roller og hverdagsoppgaver står i sentrum.",
+              "Modellen åpner for at oppmerksomheten kan veksle mellom orienteringene. En fiktiv person kan være opptatt av minnene en dag og av praktiske gjøremål en annen. Det er ikke nødvendigvis en bevegelse fra et tidligere til et senere sorgstadium."
+            ]
+          },
+          {
+            "title": "Hvordan kan modellen undersøkes?",
+            "paragraphs": [
+              "En forsker kan følge deltakere over tid og undersøke hvordan oppmerksomhet, aktiviteter og rapporterte erfaringer endres. For å tolke funnene må man også ta hensyn til relasjonen, tapsomstendighetene og kulturelle rammer.",
+              "Modellen er et teoretisk rammeverk, ikke en regel for hvordan en person bør sørge. I et undervisningseksempel kan vi diskutere alternative forklaringer uten å rangere sorgen, fastsette en diagnose eller foreskrive individuell behandling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      }
     },
     {
       "id": "fordypning_allianse",
@@ -742,7 +897,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Samarbeid i en profesjonell relasjon",
+            "paragraphs": [
+              "Terapeutisk allianse beskriver kvaliteten på samarbeidet om behandling. Rogers' vektlegging av empati og aksept og Bordins beskrivelse av arbeidsalliansen representerer beslektede perspektiver, men begrepene bør ikke behandles som identiske.",
+              "Bordin skiller mellom enighet om mål, enighet om arbeidsoppgaver og det relasjonelle båndet. En vennlig samtale alene er derfor ikke nødvendigvis det samme som et velfungerende samarbeid om det behandlingen skal oppnå."
+            ]
+          },
+          {
+            "title": "Ulike perspektiver på alliansen",
+            "paragraphs": [
+              "Klient, terapeut og uavhengig observatør kan beskrive en samtale ulikt. Forskning på allianse må derfor gjøre tydelig hvem som vurderer den, når vurderingen skjer, og hvilke sider ved samarbeidet instrumentet forsøker å måle.",
+              "I et fiktivt kasus kan begge parter være enige om et mål, men uenige om arbeidsformen. Det illustrerer hvorfor mål og oppgaver er analytisk forskjellige, og hvorfor observasjon av selve rommet ikke fastslår hvordan samarbeidet oppleves."
+            ]
+          },
+          {
+            "title": "Sammenheng er ikke en ferdig årsaksforklaring",
+            "paragraphs": [
+              "Flückiger og kollegers forskningssyntese undersøkte sammenhengen mellom allianse og behandlingsutfall. En positiv samvariasjon kan være forenlig med at samarbeidet har betydning, men også med at tidlig bedring påvirker senere vurderinger av alliansen.",
+              "En faglig oppgave er å foreslå målinger på flere tidspunkter og diskutere alternative forklaringer. Undervisningsteksten skal ikke brukes til å bedømme en virkelig terapeut eller klient ut fra en kort observasjon, eller til å velge personlig behandling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      }
     },
     {
       "id": "fordypning_klassifikasjon",

@@ -117,7 +117,7 @@ test('academy modules have valid existing chapter and resource references',()=>{
  const academy=read('psykoakademiet'),theories=read('psychology_theories'),phenomena=read('psychology_phenomena'),tools=read('cbt_tools');
  assert.equal(academy.modules.length,35);
  const expanded=academy.modules.filter(m=>m.lesson);
- assert.deepEqual(expanded.map(m=>m.id).sort(),['metode','kognisjon','laring','sosial','krise','helse'].sort());
+ assert.deepEqual(expanded.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse"].sort());
  for(const m of expanded){
   const theory=theories.theories.find(t=>t.id===m.theory);
   assert.equal(m.lesson.editorial_state,'draft_not_independently_reviewed');

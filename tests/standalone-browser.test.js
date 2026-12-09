@@ -160,12 +160,12 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
-   for(const id of ['metode','kognisjon','laring','sosial','krise','helse']){
+   for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse"]){
     await page.locator('[data-academy-module="'+id+'"]').click();
     const reading=page.locator('[data-academy-reading]');
     assert.ok(await reading.isVisible());
     assert.equal(await reading.locator('h5').count(),3);
-    assert.equal(await reading.locator('section > p').count(),6);
+    assert.equal(await reading.locator(':scope > section > p').count(),6);
     await reading.locator('summary').click();
     assert.ok(await reading.locator('a[href^="https://"]').count()>0);
     assert.ok(await page.locator('#academy-quiz').isVisible());
