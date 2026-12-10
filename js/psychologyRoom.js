@@ -84,6 +84,7 @@
       paths: Array.isArray(paths.paths) ? paths.paths : [],
       pathsSafetyNote: String(paths.safety_note || "").trim(),
       academyModules: Array.isArray(academy.modules) ? academy.modules : [],
+      academyExams: Array.isArray(academy.chapter_exams) ? academy.chapter_exams : [],
       theoryChapters: Array.isArray(theoryCatalog.chapters) ? theoryCatalog.chapters : [],
       theories: Array.isArray(theoryCatalog.theories) ? theoryCatalog.theories : [],
       theoryIntroduction: String(theoryCatalog.introduction || "").trim(),
@@ -1512,13 +1513,46 @@
       <label>Fullførte fagmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       <button type="button" class="psychology-room-back" data-open-lab="1">Psykologilaboratoriet →</button>
+      ${dataCache?.academyExams?.length?`<button type="button" class="psychology-room-back" data-open-exams="1">Kapittelprøver →</button>`:""}
       <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
     bindBack();
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
+    document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
       const module=modules.find(m=>m.id===button.dataset.academyModule);
       if(module) renderAcademyModule(module);
     }));
+  }
+
+  function renderAcademyExams(){
+    setActiveSection("academy");
+    const exams=dataCache?.academyExams||[];
+    const title=e=>findById(dataCache?.theoryChapters||[],e.chapter)?.title||e.chapter;
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><h3>Kapittelprøver</h3><p>Velg fagområde. Du får faglige forklaringer og forslag til repetisjon etter innsending. Prøvene er frivillige, ikke formell vurdering. Svar og resultat lagres ikke.</p></section><section class="academy-grid">${exams.map(e=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-exam="${escapeHtml(e.id)}"><strong>${escapeHtml(title(e))}</strong><span>${e.questions.length} spørsmål</span><span>Start prøve →</span></button>`).join("")}</section>`));
+    bindBack();
+    document.querySelectorAll("[data-academy-exam]").forEach(button=>button.addEventListener("click",()=>{const e=findById(exams,button.dataset.academyExam);if(e)renderAcademyExam(e);}));
+  }
+  function renderAcademyExam(exam){
+    setActiveSection("academy");
+    const title=findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
+    const questions=exam.questions||[];
+    const modules=dataCache?.academyModules||[];
+    setContent(shell(backButton("academy")+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>Alle kapittelprøver</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Ingen resultater lagres.</p><form id="academy-exam-form" class="psychology-room-form">${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    bindBack();
+    document.querySelector("[data-exam-list]")?.addEventListener("click",renderAcademyExams);
+    const form=document.getElementById("academy-exam-form");
+    form?.addEventListener("submit",event=>{
+      event.preventDefault();
+      const answers=questions.map((q,i)=>{const input=form.querySelector('input[name="exam_'+i+'"]:checked');return input?Number(input.value):-1;});
+      if(answers.some(a=>a<0)||!questions.length)return;
+      const score=questions.filter((q,i)=>q.correct===answers[i]).length;
+      const result=document.getElementById("academy-exam-result");
+      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
+      form.hidden=true;
+      result.querySelector("[data-exam-score]")?.focus();
+      result.querySelector("[data-exam-retry]")?.addEventListener("click",()=>renderAcademyExam(exam));
+      result.querySelectorAll("[data-exam-module]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.examModule);if(m)renderAcademyModule(m);}));
+    });
   }
 
   // All laboratory numbers are illustrative, generated from explicit toy models.

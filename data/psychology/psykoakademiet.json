@@ -4734,5 +4734,574 @@
         ]
       }
     }
+  ],
+  "chapter_exams": [
+    {
+      "id": "exam_fagtradisjoner-teori-og-sinnet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "metode",
+          "prompt": "En test gir samme rangering ved gjentakelse, men endrer rangeringen når teksten forenkles. Hva er hovedspørsmålet?",
+          "correct": 1,
+          "options": [
+            "Er testen lang nok?",
+            "Påvirker lesekravet tolkningen av skåren?",
+            "Er stabilitet tilstrekkelig?"
+          ],
+          "feedback": [
+            "Lengde kan påvirke presisjon, men avklarer ikke betydningen av språkkravet.",
+            "Dette undersøker konstruktvaliditet og mulig irrelevant variasjon.",
+            "Reliabilitet alene dokumenterer ikke gyldighet."
+          ]
+        },
+        {
+          "module_id": "fordypning_atferd",
+          "prompt": "En handling blir sjeldnere etter at en attraktiv stimulus fjernes. Hvordan klassifiseres konsekvensen?",
+          "correct": 1,
+          "options": [
+            "Negativ forsterkning.",
+            "Negativ straff.",
+            "Positiv forsterkning."
+          ],
+          "feedback": [
+            "Forsterkning innebærer økning i handlingens forekomst.",
+            "Fjerning av en stimulus sammen med redusert forekomst passer denne funksjonelle betegnelsen.",
+            "Her tilføres ikke en stimulus og handlingen øker ikke."
+          ]
+        },
+        {
+          "module_id": "fordypning_klassifikasjon",
+          "prompt": "To historiske manualer bruker samme navn om ulike kriterier. Hva må forskeren gjøre?",
+          "correct": 1,
+          "options": [
+            "Slå tallene sammen direkte.",
+            "Sammenholde kriterier og historiske kontekster.",
+            "Diagnostisere personene på nytt fra navnene."
+          ],
+          "feedback": [
+            "Lik betegnelse garanterer ikke sammenlignbare kategorier.",
+            "Dette gjør endringer i klassifikasjonens innhold synlige.",
+            "Navn alene gir ikke tilstrekkelig klinisk informasjon."
+          ]
+        },
+        {
+          "module_id": "fordypning_psykoanalyse",
+          "prompt": "En behandling virker i et kontrollert forsøk. Hva trengs for å teste en historisk konfliktforklaring?",
+          "correct": 2,
+          "options": [
+            "Bare en større effektstørrelse.",
+            "En mer overbevisende kasusfortelling.",
+            "Egne operasjonaliserte mekanismehypoteser og data."
+          ],
+          "feedback": [
+            "Effektens størrelse avgjør ikke hvilken mekanisme som virket.",
+            "Fortolkning trenger etterprøvbare forventninger.",
+            "Mekanismepåstander må undersøkes separat fra behandlingseffekt."
+          ]
+        },
+        {
+          "module_id": "fordypning_trekk",
+          "prompt": "Et trekkspørreskjema fungerer ulikt i to språk. Hva er mest relevant?",
+          "correct": 0,
+          "options": [
+            "Undersøke om skårene har sammenlignbar mening.",
+            "Rangere språkgruppenes personlighet.",
+            "Tvinge begge utvalg til samme resultat."
+          ],
+          "feedback": [
+            "Måleinvarians og oversettelse er relevante for sammenligning.",
+            "Ulike måleegenskaper gir ikke grunnlag for verdimessig rangering.",
+            "Det kan skjule forskjeller i målingen."
+          ]
+        },
+        {
+          "module_id": "fordypning_bevissthet",
+          "prompt": "En deltaker løser en stimulusoppgave over sjansenivå uten å rapportere inntrykket. Hva må skilles?",
+          "correct": 0,
+          "options": [
+            "Bearbeiding, rapportering og subjektiv erfaring.",
+            "Alle nevrale signaler og all atferd.",
+            "Bevissthet og personlighetstype."
+          ],
+          "feedback": [
+            "De kan være knyttet sammen uten at én oppgave gjør dem identiske.",
+            "Begge er relevante data, men det er tolkningen som må avgrenses.",
+            "Oppgaven gir ikke grunnlag for personlighetstyper."
+          ]
+        },
+        {
+          "module_id": "fordypning_kognisjon",
+          "prompt": "To modeller forutsier samme gjennomsnitt, men ulike feil. Hva er en god test?",
+          "correct": 1,
+          "options": [
+            "Mål bare gjennomsnittet på nytt.",
+            "Undersøk feilfordelingen under kontrollerte vilkår.",
+            "Velg modellen med flest parametere."
+          ],
+          "feedback": [
+            "Det vil ikke nødvendigvis skille modellene.",
+            "Den kan gi forskjellig empirisk støtte til modellene.",
+            "Flere parametere er ikke automatisk bedre forklaring."
+          ]
+        },
+        {
+          "module_id": "fordypning_humanisme",
+          "prompt": "En elev rapporterer mer mening uten endret oppmøte. Hvordan tolkes funnet?",
+          "correct": 2,
+          "options": [
+            "Mening kan ikke ha endret seg.",
+            "Hele behovshierarkiet er bekreftet.",
+            "Erfaring og deltakelse kan utvikle seg ulikt."
+          ],
+          "feedback": [
+            "Oppmøte er ikke et direkte mål på subjektiv mening.",
+            "Ett erfaringsmål tester ikke en universell behovsrekkefølge.",
+            "Humanistiske begreper må undersøkes med relevante mål."
+          ]
+        },
+        {
+          "module_id": "fordypning_emosjoner",
+          "prompt": "To grupper rapporterer samme følelse, men uttrykker den ulikt. Hva viser det?",
+          "correct": 0,
+          "options": [
+            "Uttrykk og opplevelse er forskjellige mål.",
+            "Den ene gruppen har ingen følelse.",
+            "Én strategi er alltid best."
+          ],
+          "feedback": [
+            "Resultatet gir grunnlag for å analysere reguleringens ulike sider.",
+            "Synlig uttrykk dokumenterer ikke fravær av opplevelse.",
+            "Avgrensede utfall avgjør ikke strategiens virkning i alle situasjoner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_kognisjon-folelser-og-atferd",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "kognisjon",
+          "prompt": "En prisvurdering endres med en tilfeldig referanseverdi. Hva er mest presist?",
+          "correct": 2,
+          "options": [
+            "Alle deltakerne er irrasjonelle.",
+            "Referanseverdien må være markedsprisen.",
+            "Vilkåret kan ha påvirket vurderingen."
+          ],
+          "feedback": [
+            "En oppgave gir ikke grunnlag for en generell personbeskrivelse.",
+            "En tilfeldig referanse er ikke nødvendigvis relevant prisinformasjon.",
+            "En kontrollert forskjell kan støtte ankring i den aktuelle oppgaven."
+          ]
+        },
+        {
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "En samtidig oppgave svekker tallgjenkalling, men ikke lesing. Hva bør du kontrollere?",
+          "correct": 2,
+          "options": [
+            "Bare hvor interessante tekstene er.",
+            "Om deltakerne har en hukommelsesdiagnose.",
+            "Prestasjon i hver oppgave alene og samtidig."
+          ],
+          "feedback": [
+            "Interesse kan spille en rolle, men begge oppgavenes prestasjon må undersøkes.",
+            "Forsøket gir ikke grunnlag for klinisk klassifikasjon.",
+            "Det gir et sammenligningsgrunnlag for mulig avveining mellom krav."
+          ]
+        },
+        {
+          "module_id": "fordypning_persepsjon",
+          "prompt": "Et uventet stimulus gir sterkere nevral respons. Hvilket spørsmål står igjen?",
+          "correct": 1,
+          "options": [
+            "Om signalet finnes i datasettet.",
+            "Om responsen skiller prediksjonsfeil fra alternative mekanismer.",
+            "Om alle opplevelser nå er forklart."
+          ],
+          "feedback": [
+            "Den observerte forskjellen er allerede oppgitt.",
+            "Oppmerksomhet og tilpasning kan også forklare responsforskjeller.",
+            "En enkelt oppgave avgjør ikke alle persepsjonsteorier."
+          ]
+        },
+        {
+          "module_id": "fordypning_attribusjon",
+          "prompt": "En observatør forklarer en forsinkelse med latskap uten informasjon om reisen. Hva er dette?",
+          "correct": 1,
+          "options": [
+            "En dokumentert årsak.",
+            "En persontilskrivning som må prøves mot alternativer.",
+            "Et direkte mål på personlighet."
+          ],
+          "feedback": [
+            "Den faktiske årsaken er ikke undersøkt.",
+            "Attribusjon er en forklaring, ikke automatisk en verifisert årsak.",
+            "En enkelt hendelse gir ikke en pålitelig trekkmåling."
+          ]
+        },
+        {
+          "module_id": "fordypning_stress",
+          "prompt": "Arbeidsmengden er uendret, men ansatte får mer praktisk støtte. Hva er modellens relevante spørsmål?",
+          "correct": 2,
+          "options": [
+            "Om all belastning er innbilt.",
+            "Om ansatte har én fast mestringstype.",
+            "Om vurderte og faktiske handlingsmuligheter endres."
+          ],
+          "feedback": [
+            "Reelle krav og ressurser inngår i modellen.",
+            "Vurdering og mestring kan variere med konteksten.",
+            "Dette kan belyse samspillet mellom ressursbetingelser og stressvurdering."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_utvikling-oppvekst-og-laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "laring",
+          "prompt": "To øvingsformer gir lik umiddelbar prestasjon, men ulik prestasjon etter en måned. Hva viser dette?",
+          "correct": 0,
+          "options": [
+            "Måletidspunktet har betydning for læringsutfallet.",
+            "Metodene er identiske.",
+            "Elevenes motivasjon er dermed forklart."
+          ],
+          "feedback": [
+            "Umiddelbar utførelse og senere retensjon kan gi forskjellige resultater.",
+            "Den utsatte prøven viser en forskjell som den første ikke fanget.",
+            "Hukommelsesresultatet må ikke forveksles med motivasjonskvalitet."
+          ]
+        },
+        {
+          "module_id": "fordypning_motivasjon",
+          "prompt": "En elev gjennomfører en kjedelig oppgave fordi den oppleves personlig viktig. Hvilket begrep passer best?",
+          "correct": 0,
+          "options": [
+            "Relativt selvbestemt ytre motivasjon.",
+            "Indre motivasjon per definisjon.",
+            "Alltid kontrollert motivasjon."
+          ],
+          "feedback": [
+            "Aktiviteten er ikke nødvendigvis interessant i seg selv, men begrunnelsen kan være internalisert.",
+            "Personlig betydning er ikke identisk med interesse for selve aktiviteten.",
+            "Ytre motivasjon kan ha forskjellige grader av selvbestemmelse."
+          ]
+        },
+        {
+          "module_id": "fordypning_tilknytning",
+          "prompt": "Et barn viser ulik utforskning i to standardiserte situasjoner. Hva kan konkluderes?",
+          "correct": 2,
+          "options": [
+            "Barnets personlighet er permanent endret.",
+            "Omsorgens kvalitet er fullt kartlagt.",
+            "Kontekst og relasjonelle betingelser bør undersøkes."
+          ],
+          "feedback": [
+            "Observasjonene gir ikke grunnlag for en stabil personlighetsetikett.",
+            "En avgrenset prosedyre er ingen komplett omsorgsvurdering.",
+            "Tilknytningsforskning krever tolkning av mønstre og situasjon."
+          ]
+        },
+        {
+          "module_id": "fordypning_sosial_laring",
+          "prompt": "En elev kan demonstrere en løsning, men forventer å feile neste gang. Hva bør skilles?",
+          "correct": 0,
+          "options": [
+            "Ferdighet og oppgavespesifikk mestringstro.",
+            "Læring og all sosial kontakt.",
+            "Mestringstro og generell menneskeverd."
+          ],
+          "feedback": [
+            "Utførelse og forventning er ulike, selv om de kan påvirke hverandre.",
+            "Observasjonslæring skjer nettopp gjennom informasjon fra andre.",
+            "Mestringstro gjelder bestemte handlinger, ikke menneskets verdi."
+          ]
+        },
+        {
+          "module_id": "fordypning_identitet",
+          "prompt": "En student har forpliktet seg til et yrkesvalg, men utforsker livssyn. Hva er mest presist?",
+          "correct": 1,
+          "options": [
+            "En person må ha samme status på alle områder.",
+            "Utforskning og forpliktelse må knyttes til hvert område.",
+            "Identitetsutviklingen har stoppet."
+          ],
+          "feedback": [
+            "Identitetsprosesser kan variere mellom livsområder.",
+            "Dette bevarer modellens avgrensning og åpner for endring.",
+            "Et valg på ett område avslutter ikke all utvikling."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_sosialpsykologi-normalitet-og-stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "sosial",
+          "prompt": "En gruppe endrer svar oftere offentlig enn privat. Hvilken oppfølging er mest relevant?",
+          "correct": 1,
+          "options": [
+            "Gi gruppen en lydighetsskåre.",
+            "Undersøk privat overbevisning og opplevde normer separat.",
+            "Anta at private svar aldri påvirkes."
+          ],
+          "feedback": [
+            "En situasjonsavhengig respons gir ikke en generell personlighetsskåre.",
+            "Det kan belyse informativ og normativ påvirkning uten å likestille dem.",
+            "Privat svarbetingelse utelukker ikke sosial påvirkning."
+          ]
+        },
+        {
+          "module_id": "fordypning_grupper",
+          "prompt": "Tilfeldig gruppeinndeling påvirker poengfordeling uten kjent ressurskonflikt. Hva belyser funnet?",
+          "correct": 1,
+          "options": [
+            "At alle grupper er fiendtlige.",
+            "At kategorisering kan ha betydning i oppgaven.",
+            "At trekkmodeller er ugyldige."
+          ],
+          "feedback": [
+            "En fordelingsforskjell dokumenterer ikke universell fiendtlighet.",
+            "Dette er forenlig med et avgrenset minimalgruppefunn.",
+            "Situasjonseffekter motbeviser ikke modeller for individuelle forskjeller."
+          ]
+        },
+        {
+          "module_id": "fordypning_ensomhet",
+          "prompt": "En person har mange kontakter, men savner en fortrolig relasjon. Hva belyser eksemplet?",
+          "correct": 0,
+          "options": [
+            "Sosial kontakt og emosjonell ensomhet er forskjellige.",
+            "Personen kan ikke være ensom.",
+            "En bestemt psykisk diagnose."
+          ],
+          "feedback": [
+            "Nettverksstørrelse fanger ikke nødvendigvis ønsket nærhet.",
+            "Mange kontakter utelukker ikke subjektiv ensomhet.",
+            "Relasjonsbeskrivelsen gir ikke grunnlag for diagnostikk."
+          ]
+        },
+        {
+          "module_id": "fordypning_stigma",
+          "prompt": "En regel begrenser tilgang for en sosial kategori uten å bruke negative ord. Hva bør undersøkes?",
+          "correct": 2,
+          "options": [
+            "Bare hvor høflig språket er.",
+            "Om alle ansatte har samme motiv.",
+            "Regelens konsekvenser, statusforskjeller og makt."
+          ],
+          "feedback": [
+            "Høflighet utelukker ikke institusjonelle barrierer.",
+            "En regel dokumenterer ikke den enkeltes motiv.",
+            "Stigmaperspektivet kan belyse strukturelle prosesser utover holdninger."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_traume-krise-resiliens-og-omsorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "krise",
+          "prompt": "Et prosjekt finner at skolefungering bedres, mens andre utfall er uendret. Hvordan beskrives tilpasningen?",
+          "correct": 2,
+          "options": [
+            "Tilpasningen er mislykket på alle områder.",
+            "Alle deltakerne er nå robuste.",
+            "Tilpasningen er områdespesifikk i materialet."
+          ],
+          "feedback": [
+            "Ulike utfall kan utvikle seg forskjellig.",
+            "Gruppemønsteret gir ingen sikker individuell prognose.",
+            "Resiliens må knyttes til definerte utfall og tidsrom."
+          ]
+        },
+        {
+          "module_id": "fordypning_sorg",
+          "prompt": "En person i et fiktivt materiale veksler mellom minner og praktiske gjøremål. Hvilken tolkning passer?",
+          "correct": 2,
+          "options": [
+            "Sorg må være avsluttet når personen arbeider.",
+            "Forløpet må følge fem faste faser.",
+            "Veksling kan belyses med taps- og gjenoppbyggingsorientering."
+          ],
+          "feedback": [
+            "Praktisk aktivitet utelukker ikke savn.",
+            "Dobbelprosessmodellen krever ingen fast kalender.",
+            "Begrepene beskriver mulige prosesser, ikke en obligatorisk individuell bane."
+          ]
+        },
+        {
+          "module_id": "fordypning_krisetrygghet",
+          "prompt": "Et hjelpesenter har høy besøksrate, men enkelte mangler fysisk tilgang. Hva bør rapporteres?",
+          "correct": 1,
+          "options": [
+            "Alle behov er møtt.",
+            "Bruk og tilgjengelighet er ulike utfall.",
+            "Opplevd trygghet er automatisk forbedret."
+          ],
+          "feedback": [
+            "Besøksrate dokumenterer ikke dekning blant dem som ikke nås.",
+            "Dette synliggjør barrierer som fremmøtedata alene overser.",
+            "Trygghetsopplevelse må undersøkes separat."
+          ]
+        },
+        {
+          "module_id": "fordypning_kollektiv_krise",
+          "prompt": "En kommune gjenåpner alle tjenester, men utvalget av innbyggere i oppfølgingen er skjevt. Hva er hovedproblemet?",
+          "correct": 0,
+          "options": [
+            "Institusjonelt utfall og representativ individuell oppfølging må skilles.",
+            "Gjenåpningen beviser god helse hos alle.",
+            "Alle tidligere data må forkastes."
+          ],
+          "feedback": [
+            "Tjenestestatus og individuelle erfaringer krever egne data.",
+            "Samfunnsnivået kan ikke erstatte individuelle utfall.",
+            "Frafall krever vurdering, ikke automatisk sletting av tidligere observasjoner."
+          ]
+        },
+        {
+          "module_id": "fordypning_tvangskontroll",
+          "prompt": "En tjenestestudie finner redusert stress, men mangler data om kontrollhandlingene. Hva kan ikke fastslås?",
+          "correct": 1,
+          "options": [
+            "At stressmålet endret seg.",
+            "At skadelige handlinger og faktisk fare har opphørt.",
+            "At videre dokumentasjon er relevant."
+          ],
+          "feedback": [
+            "Endringen er oppgitt som et målt utfall.",
+            "Psykologisk belastning og sikkerhet er separate forhold.",
+            "Manglende opplysninger gjør nettopp videre undersøkelser relevante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_psykisk-helse-institusjoner-og-behandling",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "helse",
+          "prompt": "En studie finner sammenheng mellom søvn, arbeidstid og sosial støtte. Hva tilfører den biopsykososiale modellen?",
+          "correct": 0,
+          "options": [
+            "Et rammeverk for å undersøke samspillet mellom nivåene.",
+            "En diagnose basert på tre variabler.",
+            "En lik årsaksandel for hvert nivå."
+          ],
+          "feedback": [
+            "Modellen organiserer hypoteser, men fastsetter ikke årsaksretningen.",
+            "Gruppedata er ikke en individuell klinisk utredning.",
+            "Rammeverket gir ingen universell prosentfordeling."
+          ]
+        },
+        {
+          "module_id": "fordypning_allianse",
+          "prompt": "Klienter vurderer mål høyt og arbeidsoppgaver lavt. Hva er mest presist?",
+          "correct": 0,
+          "options": [
+            "Alliansens dimensjoner kan vurderes forskjellig.",
+            "Alliansen er entydig god.",
+            "Behandlingen har dokumentert effekt."
+          ],
+          "feedback": [
+            "Bordins rammeverk skiller mål, oppgaver og bånd.",
+            "En høy målskåre kan ikke erstatte vurdering av oppgavene.",
+            "Alliansevurdering er ikke det samme som et behandlingsutfall."
+          ]
+        },
+        {
+          "module_id": "fordypning_medvirkning",
+          "prompt": "En plan er forstått av pasienten, men alternativer ble ikke diskutert. Hva er uavklart?",
+          "correct": 2,
+          "options": [
+            "Om planen finnes.",
+            "Om informasjon alltid er unødvendig.",
+            "Hvor stor faktisk innflytelse personen hadde."
+          ],
+          "feedback": [
+            "Dokumentasjonen er allerede oppgitt.",
+            "Forståelig informasjon er en viktig, men ikke eneste side ved medvirkning.",
+            "Medvirkning krever mer enn å forstå en ferdig beslutning."
+          ]
+        },
+        {
+          "module_id": "fordypning_kognitiv_terapi",
+          "prompt": "To terapier gir lignende utfall, men måler ulike prosesser. Hva er den faglige konklusjonen?",
+          "correct": 2,
+          "options": [
+            "De har bevist samme mekanisme.",
+            "Den ene må være uvitenskapelig.",
+            "Effekt og mekanisme må undersøkes hver for seg."
+          ],
+          "feedback": [
+            "Liknende utfall etablerer ikke lik årsaksprosess.",
+            "Forskjellige modeller kan undersøkes med egne empiriske design.",
+            "Prosessmål og utfall svarer på ulike spørsmål."
+          ]
+        },
+        {
+          "module_id": "fordypning_institusjoner",
+          "prompt": "Et historisk reglement foreskriver fri adgang til hagen, men pasientfortellinger beskriver begrensning. Hva gjør forskeren?",
+          "correct": 0,
+          "options": [
+            "Sammenholder norm og praksis med kildekritikk.",
+            "Velger automatisk reglementet som sannhet.",
+            "Generaliserer én fortelling til alle sykehus."
+          ],
+          "feedback": [
+            "Ulike kildetyper kan vise avstanden mellom plan og erfaring.",
+            "Formelle regler dokumenterer ikke all faktisk praksis.",
+            "En enkelt kilde gir ikke grunnlag for en universell historie."
+          ]
+        },
+        {
+          "module_id": "fordypning_omsorg",
+          "prompt": "En tjeneste har dokumentert henvisning, men ingen registrert oppfølgingskontakt. Hvilket spørsmål er relevant?",
+          "correct": 1,
+          "options": [
+            "Om dokumentet har riktig skrifttype.",
+            "Om ansvar og faktisk overgang ble ivaretatt.",
+            "Om pasienten nødvendigvis avslo hjelp."
+          ],
+          "feedback": [
+            "Utforming av dokumentet avklarer ikke tjenestekontinuitet.",
+            "Planlagt henvisning og mottatt hjelp må undersøkes separat.",
+            "Manglende kontakt dokumenterer ikke årsaken til bruddet."
+          ]
+        },
+        {
+          "module_id": "fordypning_kriseintervensjon",
+          "prompt": "En veileder anbefaler et tiltak og en rapport teller kontakter. Hva mangler for å vurdere virkning?",
+          "correct": 2,
+          "options": [
+            "En ny tittel på veilederen.",
+            "Bare flere registrerte kontakter.",
+            "Relevante utfall, tidsforløp og vurdering av alternativer."
+          ],
+          "feedback": [
+            "Publikasjonens navn gir ingen effektdata.",
+            "Kontakt er et prosessmål, ikke et bevis for varig utfall.",
+            "Normative anbefalinger og prosessdata må suppleres med egnet evaluering."
+          ]
+        }
+      ]
+    }
   ]
 }
