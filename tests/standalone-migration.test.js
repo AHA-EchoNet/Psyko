@@ -139,6 +139,28 @@ test('academy modules have valid existing chapter and resource references',()=>{
   assert.ok(academy.modules.some(n=>n.theory===c.target_theory&&n.lesson));
   for(const key of ['shared','difference','synthesis','question','model_answer'])assert.ok(typeof c[key]==='string'&&c[key].trim().length>60);
  }
+ const practiced=academy.modules.filter(m=>m.practice);
+ assert.equal(practiced.length,35);
+ assert.equal(new Set(practiced.map(m=>m.practice.title)).size,35);
+ assert.equal(practiced.reduce((n,m)=>n+m.practice.stages.length,0),70);
+ assert.equal(practiced.flatMap(m=>m.practice.stages).reduce((n,s)=>n+s.options.length,0),210);
+ const allFeedback=practiced.flatMap(m=>m.practice.stages.flatMap(s=>s.options.map(o=>o.feedback)));
+ assert.equal(new Set(allFeedback).size,210);
+ for(const m of practiced){
+  const p=m.practice;
+  assert.equal(p.editorial_state,'draft_not_independently_reviewed');
+  assert.ok(p.title.trim());
+  assert.equal(p.stages.length,2);
+  assert.notEqual(p.stages[0].evidence,p.stages[1].evidence);
+  for(const s of p.stages){
+   assert.ok(s.evidence.trim().length>30&&s.prompt.trim().length>10);
+   assert.equal(s.options.length,3);
+   assert.ok(Number.isInteger(s.best)&&s.best>=0&&s.best<3);
+   assert.equal(new Set(s.options.map(o=>o.label)).size,3);
+   assert.equal(new Set(s.options.map(o=>o.feedback)).size,3);
+   assert.ok(s.options.every(o=>o.label.trim().length>3&&o.feedback.trim().length>=30));
+  }
+ }
  assert.equal(academy.modules.filter(m=>m.level==='advanced').length,29);
  assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),99);
  const chapters=new Set(academy.modules.map(m=>m.chapter));
