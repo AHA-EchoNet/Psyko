@@ -219,3 +219,23 @@ test('all academy modules have the authored content needed by the local learning
  assert.equal(d.modules.length,35);
  for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
 });
+
+test('Psyko Design 2.0 retains every feature in focused room navigation',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const css=fs.readFileSync('css/standalone.css','utf8');
+ const home=source.slice(source.indexOf('function renderHome(room'),source.indexOf('function renderTestList()'));
+ const ids=[...home.matchAll(/\{id:"([^"]+)",title:/g)].map(m=>m[1]);
+ assert.deepEqual(ids,['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']);
+ assert.equal(new Set(ids).size,16);
+ const nav=source.slice(source.indexOf('<nav class="psychology-room-footer"'),source.indexOf('</nav>'));
+ assert.deepEqual([...nav.matchAll(/data-psych-nav="([^"]+)"/g)].map(m=>m[1]),['home','practice','academy','profile']);
+ assert.ok(home.includes('groups[room].items.map(renderTile)'));
+ assert.ok(home.includes('data-psyko-room="-1"'));
+ assert.ok(home.includes('data-workspace-id="tests"'));
+ assert.ok(home.includes('ukryptert i nettleseren'));
+ assert.ok(source.includes('practice: () => renderHome(1)'));
+ assert.ok(source.includes('profile: () => renderHome(2)'));
+ assert.ok(css.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
+ assert.ok(css.includes('height:100dvh'));
+ assert.ok(css.includes('overflow-y:auto'));
+});
