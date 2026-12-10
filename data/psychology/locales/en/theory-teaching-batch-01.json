@@ -1,0 +1,74 @@
+{
+  "locale": "en",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Diagnostic classification – Kraepelin, DSM and ICD",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kraepelin developed psychiatric classification in the nineteenth century. DSM appeared in 1952; WHO adopted ICD-11 in 2019 and published clinical diagnostic requirements in 2024.",
+        "idea": "A diagnostic manual gives qualified professionals a common language for conditions and symptoms. Categories and requirements have changed with research and the organization of healthcare.",
+        "method": "Historians examine editions of manuals and how categories are defined. Researchers distinguish agreement between assessors from the validity of categories.",
+        "limit": "A diagnostic manual is not a definitive account of a person's biology. A short quiz, image or observation cannot establish a clinical diagnosis.",
+        "featured_reference_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103"
+        ]
+      }
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psychoanalysis",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "In 1895 Breuer and Freud published Studies on Hysteria. Around 1900 Freud developed psychoanalysis into a distinct theoretical and therapeutic tradition.",
+        "idea": "Psychoanalysis arose from attempts to understand symptoms through patients' narratives, experiences and hypotheses about unconscious conflicts. It has greatly influenced the history of psychology, although many of Freud's specific explanations are disputed.",
+        "method": "Freud and Breuer historically relied on clinical conversations, case histories and interpretation. Later psychodynamic therapies are studied by other methods, including treatment trials. Historical theories and modern treatment effects must be evaluated separately.",
+        "limit": "Case histories can provide insights but cannot alone establish universal causes of psychological difficulties. Research on newer psychodynamic therapy does not automatically confirm Freud's theories about dreams, sexuality or the unconscious.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/76454571/",
+          "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+        ]
+      }
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Behaviorism and operant learning",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "John B. Watson presented his behaviorist program in 1913. B. F. Skinner developed operant learning through systematic behavioral experiments and published Science and Human Behavior in 1953.",
+        "idea": "Behaviorism studies relationships between situations, actions and consequences. In Skinner's account, reinforcement can increase the probability of an action; negative reinforcement is not punishment.",
+        "method": "Researchers vary learning conditions in controlled settings, count observable actions and examine whether effects recur. Findings outside the laboratory must be tested separately.",
+        "limit": "Learning experiments alone do not explain subjective experiences, biological conditions or social context. Behavioral change in one setting cannot be generalized to every person.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Consciousness – from James to the global workspace",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "William James described the stream of experience in 1890. Bernard Baars formulated a global workspace model in 1988; around 2001–2011 Dehaene and colleagues studied how information becomes consciously accessible.",
+        "idea": "The brain can process information without our being able to report it. Global workspace theory seeks to explain when information becomes accessible to multiple tasks and conscious report.",
+        "method": "In experiments using very brief or masked stimuli, researchers compare what participants report seeing with responses and brain activity. These differences test specific hypotheses.",
+        "limit": "What we can report is not necessarily everything we experience. No single brain measurement or theory currently offers a universally accepted complete explanation of consciousness.",
+        "featured_reference_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
+    }
+  ]
+}
