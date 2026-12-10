@@ -1603,6 +1603,7 @@
       ${module.lesson?.sections?.length?`<section class="academy-teaching-text" data-academy-reading><h4>Undervisningstekst</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${module.lesson.sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>Kildegrunnlag for undervisningsteksten</summary><p>Referanser fra tilknyttet Psykoteori, ikke kontrollert på nytt for denne teksten.</p><ul>${(theory?.reference_links||[]).filter(r=>module.lesson.source_urls.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details></section>`:""}
       ${comparison&&comparisonTheory&&comparisonModule?`<section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section>`:""}
       <section><h4>Fiktivt undervisningseksempel</h4><p>${escapeHtml(module.case)}</p></section>
+      ${module.practice?`<section class="academy-practice" data-academy-practice><h4>Praktisk kasusverksted</h4><p>Fiktiv fagøvelse med to beslutninger. Valgene påvirker ikke quizresultatet eller lagret progresjon. Ikke uavhengig fagvurdert.</p><details data-practice-workshop><summary>${escapeHtml(module.practice.title)} – start kasus</summary><div data-practice-content></div></details></section>`:""}
       <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>
       ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
       <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p></form>
@@ -1616,6 +1617,7 @@
     document.querySelector("[data-comparison-module]")?.addEventListener("click",()=>{if(comparisonModule)renderAcademyModule(comparisonModule);});
     document.querySelector("[data-academy-phenomenon]")?.addEventListener("click",()=>{if(phenomenon)renderPhenomenonDetail(phenomenon);});
     document.querySelector("[data-academy-tool]")?.addEventListener("click",()=>{if(tool)renderToolDetail(tool);});
+    if(module.practice)bindAcademyPractice(module.practice);
     const form=document.getElementById("academy-quiz");
     form?.addEventListener("submit",event=>{
       event.preventDefault();
@@ -1634,6 +1636,33 @@
         result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
       }else result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";
     });
+  }
+
+  function bindAcademyPractice(practice) {
+    const host=document.querySelector("[data-practice-content]");
+    if(!host||!Array.isArray(practice.stages)||!practice.stages.length)return;
+    let step=0,selected=null,finished=false;
+    const draw=(moveFocus=false)=>{
+      if(finished){
+        host.innerHTML='<h5 tabindex="-1" data-practice-heading>Kasuset er gjennomført</h5><p>Du har vurdert begge beslutningene. Gå gjerne tilbake til teorisammenligningen og begrunn valgene med egne ord.</p><button type="button" class="psychology-room-back" data-practice-reset>Prøv på nytt</button>';
+        host.querySelector("[data-practice-reset]").addEventListener("click",()=>{step=0;selected=null;finished=false;draw(true);});
+      }else{
+        const stage=practice.stages[step];
+        host.innerHTML=`<h5 tabindex="-1" data-practice-heading data-practice-step>Beslutning ${step+1} av ${practice.stages.length}</h5><p>${escapeHtml(stage.evidence)}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(stage.prompt)}</legend>${stage.options.map((option,i)=>`<label><input type="radio" name="academy_practice_choice" value="${i}" ${selected===i?"checked":""}> <span>${escapeHtml(option.label)}</span></label>`).join("")}</fieldset><p data-practice-feedback role="status">${selected===null?"":escapeHtml((selected===stage.best?"Godt begrunnet valg. ":"Vurder dette videre. ")+stage.options[selected].feedback)}</p><button type="button" class="psychology-room-primary" data-practice-next ${selected===null?"disabled":""}>${step+1===practice.stages.length?"Avslutt kasus":"Neste beslutning"}</button>`;
+        host.querySelectorAll('input[name="academy_practice_choice"]').forEach(input=>input.addEventListener("change",()=>{
+          selected=Number(input.value);
+          host.querySelector("[data-practice-feedback]").textContent=(selected===stage.best?"Godt begrunnet valg. ":"Vurder dette videre. ")+stage.options[selected].feedback;
+          host.querySelector("[data-practice-next]").disabled=false;
+        }));
+        host.querySelector("[data-practice-next]").addEventListener("click",()=>{
+          if(selected===null)return;
+          if(step+1===practice.stages.length)finished=true;else step++;
+          selected=null;draw(true);
+        });
+      }
+      if(moveFocus)host.querySelector("[data-practice-heading]")?.focus();
+    };
+    draw();
   }
 
   // Deduplicate exact URLs while preserving every theory-specific source annotation.
