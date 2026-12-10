@@ -251,3 +251,13 @@ button { cursor: pointer; }
 .reflection-thread p,.reflection-continuation p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;}
 .reflection-continuation{padding:16px;margin:12px 0;border:1px solid var(--psyche-border);border-left:3px solid #5484ec;border-radius:8px;background:#152033;}
 .reflection-thread button{margin:6px 0;min-height:48px;}
+
+/* Reflection lenses: user-controlled educational perspectives. */
+.lens-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0;}
+.lens-grid:has(> :only-child){grid-template-columns:minmax(0,1fr);}
+.lens-grid :is(p,li){font-size:16px;line-height:1.65;overflow-wrap:anywhere;}
+.lens-grid h5{font-size:16px;margin:16px 0 8px;}
+[data-lens-synthesis][hidden]{display:none;}
+[data-lens-synthesis]{margin:18px 0;}
+[data-lens-followup]{min-height:48px;}
+@media(max-width:720px){.lens-grid{grid-template-columns:minmax(0,1fr);}}

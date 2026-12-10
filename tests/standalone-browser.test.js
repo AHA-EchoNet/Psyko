@@ -503,6 +503,32 @@ for(const [name,engine,options] of [
    },archiveSnapshot);
    await page.locator('[data-psych-nav="profile"]').click();
    await page.locator('[data-psych-open-workbench]').first().click();
+   const lensBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const lensNetwork=external.length;
+   await page.locator('[data-reflection-lenses]').click();
+   assert.equal(await page.locator('#lens-first option').count(),36);
+   assert.equal(await page.locator('[data-lens-card]').count(),0);
+   const lensIds=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
+   for(const id of lensIds){
+    await page.locator('#lens-first').selectOption(id);
+    assert.equal(await page.locator('[data-lens-card]').count(),1);
+    assert.equal(await page.locator('[data-lens-card] li').count(),2);
+   }
+   await page.locator('#lens-first').selectOption('fordypning_attribusjon');
+   await page.locator('#lens-second').selectOption('fordypning_stress');
+   assert.equal(await page.locator('[data-lens-card]').count(),2);
+   assert.ok(await page.locator('[data-lens-synthesis]').isVisible());
+   await page.locator('[data-lens-module]').first().click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back^="lens:"]').click();
+   assert.equal(await page.locator('#lens-first').inputValue(),'fordypning_attribusjon');
+   assert.equal(await page.locator('#lens-second').inputValue(),'fordypning_stress');
+   await page.locator('#lens-second').selectOption('fordypning_attribusjon');
+   assert.equal(await page.locator('[data-lens-card]').count(),1);
+   await page.locator('[data-lens-followup]').click();
+   assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),lensBefore);
+   assert.equal(external.length,lensNetwork);
    const beforeHandoff=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const externalBefore=external.length;
    await page.evaluate(()=>{

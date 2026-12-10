@@ -233,7 +233,9 @@
         else if (target === "workbench") renderWorkbench();
         else if (target === "development") renderDevelopment();
         else if (target === "life-history") renderLifeHistory();
+        else if(target.startsWith("lens:")){const [id,returnTo="profile",first="",second=""]=target.slice(5).split("|").map(decodeURIComponent);renderReflectionLenses(id,returnTo,first,second);}
         else if (target === "followups") renderReflectionFollowUps();
+        else if(target.startsWith("note:")){const [id,returnTo="profile"]=target.slice(5).split("|").map(decodeURIComponent);renderWorkbenchEntry(id,returnTo);}
         else if (target === "archive") renderReflectionArchive();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -1024,6 +1026,7 @@
           <h4>Den første refleksjonen</h4>
           <div class="psychology-room-note-fields">${originalHtml}</div>
         </section>
+        <section class="psychology-room-note-section"><h4>Teori møter praksis</h4><p>Velg selv ett eller to faglige perspektiver. De kan åpne spørsmål, men forklarer ikke automatisk situasjonen din.</p><button type="button" class="psychology-room-primary" data-reflection-lenses>Utforsk faglige perspektiver →</button></section>
         <section class="psychology-room-note-section psychology-room-inner-action">
           <h4>Mitt indre kart</h4>
           <p class="psychology-room-muted">Du bestemmer om denne refleksjonen skal vises i kartet. Ingen automatisk tolkning.</p>
@@ -1076,6 +1079,7 @@
       </section>
     `));
     bindBack();
+    document.querySelector("[data-reflection-lenses]")?.addEventListener("click",()=>renderReflectionLenses(entry.id,returnTo));
     if(focusFollowUp)document.querySelector("[data-followup-heading]")?.focus();
     document.querySelector("[data-psych-toggle-map]")?.addEventListener("click", (event) => {
       const button = /** @type {HTMLElement} */ (event.currentTarget);
@@ -1129,6 +1133,29 @@
       window.showToast?.("Oppfølgingen er lagret på denne enheten");
       renderWorkbenchEntry(entry.id,returnTo);
     });
+  }
+
+  // User-selected lenses are transient, not classifications or inferred matches.
+  function renderReflectionLenses(entryId,returnTo="profile",first="",second=""){
+    const entry=getWorkbenchEntries().find(e=>e.id===entryId);
+    if(!entry){renderProfile();return;}
+    setActiveSection("profile");
+    const modules=(dataCache?.academyModules||[]).filter(m=>m.reflection_lens?.questions?.length===2);
+    const chapters=dataCache?.theoryChapters||[];
+    const encoded=(prefix,parts)=>prefix+parts.map(encodeURIComponent).join("|");
+    const options=selected=>'<option value="">Velg selv et perspektiv</option>'+chapters.map(ch=>`<optgroup label="${escapeHtml(ch.title)}">${modules.filter(m=>m.chapter===ch.id).map(m=>`<option value="${escapeHtml(m.id)}" ${m.id===selected?"selected":""}>${escapeHtml(m.title)}</option>`).join("")}</optgroup>`).join("");
+    setContent(shell(backButton(encoded("note:",[entryId,returnTo]))+`<section class="psychology-room-section"><div class="psychology-room-eyebrow">MITT PSYKO · TEORI MØTER PRAKSIS</div><h3>Utforsk flere perspektiver</h3><p>Du velger fagstoffet. Psyko analyserer ikke notatet, velger ikke teorier for deg og trekker ingen konklusjoner om deg eller andre. Dette er undervisning, ikke diagnostikk eller individuell helsehjelp.</p><details><summary>Se den opprinnelige situasjonen</summary><p>${escapeHtml(entry.situation)}</p></details><div class="archive-filters"><label>Første perspektiv<select id="lens-first">${options(first)}</select></label><label>Andre perspektiv (valgfritt)<select id="lens-second">${options(second)}</select></label></div><p>Valg lagres ikke. Personlig tekst deles ikke med PsykoAI, AHA eller en ekstern tjeneste.</p></section><div data-lens-results class="lens-grid"></div><section data-lens-synthesis hidden><h4>Fra forklaring til nye spørsmål</h4><p>Hva belyser perspektivene forskjellig? Hva kan utfylle hverandre? Hva mangler av opplysninger? Det er også mulig at ingen av perspektivene passer.</p></section><button type="button" class="psychology-room-primary" data-lens-followup>Skriv en egen oppfølging →</button>`));
+    bindBack();
+    const one=document.getElementById("lens-first"),two=document.getElementById("lens-second"),host=document.querySelector("[data-lens-results]");
+    const draw=()=>{
+      if(one.value&&one.value===two.value)two.value="";
+      const ids=[one.value,two.value].filter(Boolean),chosen=ids.map(id=>findById(modules,id)).filter(Boolean);
+      host.innerHTML=chosen.map(m=>{const theory=findById(dataCache?.theories||[],m.theory),reading=theory?.teaching_view||theory;return `<article class="archive-item" data-lens-card><h4>${escapeHtml(m.title)}</h4><h5>Faglig kjerneidé</h5><p>${escapeHtml(reading?.idea||"")}</p><h5>Begrensning</h5><p>${escapeHtml(reading?.limit||"")}</p><h5>Spørsmål å tenke videre på</h5><ol>${m.reflection_lens.questions.map(q=>`<li>${escapeHtml(q)}</li>`).join("")}</ol><p class="psychology-room-muted">Redaksjonelt undervisningsutkast. Ikke uavhengig fagvurdert.</p><button type="button" class="psychology-room-back" data-lens-module="${escapeHtml(m.id)}">Les fagstoff og kilder →</button></article>`;}).join("")||"<p>Velg et faglig perspektiv for å begynne.</p>";
+      document.querySelector("[data-lens-synthesis]").hidden=chosen.length!==2;
+      host.querySelectorAll("[data-lens-module]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.lensModule);if(m)renderAcademyModule(m,encoded("lens:",[entryId,returnTo,one.value,two.value]));}));
+    };
+    one.addEventListener("change",draw);two.addEventListener("change",draw);
+    document.querySelector("[data-lens-followup]").addEventListener("click",()=>renderWorkbenchEntry(entryId,returnTo,true));draw();
   }
 
   // The most recently appended valid follow-up supersedes the original next step.

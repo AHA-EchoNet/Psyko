@@ -124,6 +124,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva har jeg faktisk observert, og hva har jeg bare sluttet meg til?",
+          "Hvilke andre observasjoner ville utfordret min første tolkning?"
+        ]
       }
     },
     {
@@ -249,6 +256,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilken første opplysning kan ha påvirket vurderingen min?",
+          "Hvordan ville jeg vurdert samme situasjon med et annet utgangspunkt?"
+        ]
       }
     },
     {
@@ -373,6 +387,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva kan jeg gjengi uten å se på det jeg nettopp leste?",
+          "Hva ville skille en opplevelse av å forstå fra det jeg faktisk husker senere?"
+        ]
       }
     },
     {
@@ -496,6 +517,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var min egen vurdering før jeg fikk vite hva andre mente?",
+          "Hvilke forhold kunne påvirket svaret mitt uten at min private mening endret seg?"
+        ]
       }
     },
     {
@@ -618,6 +646,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke faktiske ressurser og betingelser har endret seg?",
+          "Hvilke ulike sider ved hverdagen vil jeg skille mellom når jeg beskriver endring?"
+        ]
       }
     },
     {
@@ -738,6 +773,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke kroppslige, psykologiske og sosiale forhold er relevante å holde atskilt?",
+          "Hva vet jeg ikke om samspillet mellom forholdene?"
         ]
       }
     },
@@ -877,6 +919,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke observerbare hendelser kom før og etter en handling?",
+          "Har handlingen faktisk endret hyppighet, eller antar jeg det?"
+        ]
       }
     },
     {
@@ -1015,6 +1064,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke samtidige oppgaver krevde oppmerksomhet?",
+          "Hvordan kan jeg skille vanskelighet i øyeblikket fra senere hukommelse?"
+        ]
       }
     },
     {
@@ -1151,6 +1207,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var viktig med oppgaven, uavhengig av om den var interessant?",
+          "Hvilken betydning kan valgfrihet, støtte og opplevd kompetanse ha hatt?"
         ]
       }
     },
@@ -1290,6 +1353,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke fellesskap og normer var relevante i situasjonen?",
+          "Hva kunne vært annerledes hvis gruppetilhørigheten ikke var gjort viktig?"
+        ]
       }
     },
     {
@@ -1427,6 +1497,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke ulike sider av hverdagen beskriver jeg, uten å rangere dem?",
+          "Hvilke praktiske og relasjonelle betingelser kan ha betydning for variasjonen?"
+        ]
       }
     },
     {
@@ -1563,6 +1640,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvordan kan jeg skille enighet om mål, arbeidsoppgaver og relasjon?",
+          "Hvilke opplysninger mangler hvis jeg bare kjenner én parts vurdering av samarbeidet?"
         ]
       }
     },
@@ -1703,6 +1787,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke beskrivelser er observasjoner, og hvilke er kategorier eller begreper?",
+          "Hva ville en kvalifisert vurdering kreve utover dette notatet?"
+        ]
       }
     },
     {
@@ -1841,6 +1932,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke fortolkninger er mulige uten å anta skjulte motiver som fakta?",
+          "Hva slags informasjon kunne tale imot en fortolkning?"
+        ]
       }
     },
     {
@@ -1977,6 +2075,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Er dette en enkelthendelse eller et gjentatt mønster på tvers av situasjoner?",
+          "Hvilke situasjonsforhold kan forklare variasjonen uten å bruke en personlighetsetikett?"
         ]
       }
     },
@@ -2116,6 +2221,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var tilgjengelig for sansene, og hva var en tolkning av inntrykket?",
+          "Hvordan kunne endret kontekst gi en annen oppfatning?"
+        ]
       }
     },
     {
@@ -2253,6 +2365,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke relasjonelle betingelser for trygghet og utforskning kan beskrives konkret?",
+          "Hva mangler før man kan si noe om et relasjonsmønster over tid?"
         ]
       }
     },
@@ -2392,6 +2511,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom kontakt, tilhørighet og fortrolighet i beskrivelsen?",
+          "Hvilke erfaringer kan ikke utledes bare fra antallet sosiale forbindelser?"
+        ]
       }
     },
     {
@@ -2529,6 +2655,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke faktiske forhold, tilgjengelige ressurser og opplevelser bør holdes atskilt?",
+          "Hvilke praktiske betingelser er fortsatt uavklarte i beskrivelsen?"
+        ]
       }
     },
     {
@@ -2665,6 +2798,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var forskjellen mellom å få informasjon og å få reell innflytelse?",
+          "Hvilke alternativer og mål ble faktisk diskutert?"
         ]
       }
     },
@@ -2805,6 +2945,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom å oppleve, rapportere og handle på informasjon?",
+          "Hvilke av disse prosessene har jeg faktisk opplysninger om?"
+        ]
       }
     },
     {
@@ -2940,6 +3087,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forskjellige mentale prosesser kunne være relevante for en oppgave?",
+          "Hvilken observasjon kunne skille to konkurrerende forklaringer?"
         ]
       }
     },
@@ -3078,6 +3232,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvordan kan mening og opplevd respekt beskrives med egne ord?",
+          "Hva ville være forskjellen mellom rapportert mening og observerbar deltakelse?"
+        ]
       }
     },
     {
@@ -3214,6 +3375,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom opplevd følelse og synlig uttrykk?",
+          "Hvilke forhold endret seg før følelsen eller uttrykket eventuelt endret seg?"
         ]
       }
     },
@@ -3353,6 +3521,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forklaringer tilskrev jeg hendelsen, og hvilke opplysninger hadde jeg?",
+          "Hvilke situasjonsforklaringer kunne jeg undersøke før jeg konkluderer om motiv?"
+        ]
       }
     },
     {
@@ -3489,6 +3664,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var de faktiske kravene, og hvilke ressurser var tilgjengelige?",
+          "Hvordan kan jeg skille endrede betingelser fra endret vurdering av dem?"
+        ]
       }
     },
     {
@@ -3624,6 +3806,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva ble observert hos andre, og hva ble prøvd selv?",
+          "Hvordan skiller jeg utførelse fra forventning om å mestre oppgaven?"
         ]
       }
     },
@@ -3763,6 +3952,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilket konkret livsområde gjelder utforskningen eller valget?",
+          "Hva er fortsatt åpent, uten at jeg trenger å definere hele identiteten min?"
+        ]
       }
     },
     {
@@ -3900,6 +4096,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke ord, regler eller beslutninger kan beskrives uten å gjette på andres motiv?",
+          "Hva er forskjellen mellom en holdning og en faktisk begrensning av muligheter?"
         ]
       }
     },
@@ -4040,6 +4243,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forhold gjelder individet, fellesskapet eller tjenestene?",
+          "Hva blir usynlig dersom ulike erfaringer slås sammen til én forklaring?"
+        ]
       }
     },
     {
@@ -4177,6 +4387,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er dokumenterte handlinger, og hva er beskrivelser av reaksjoner?",
+          "Hvilke opplysninger om faktisk sikkerhet og handlefrihet mangler?"
         ]
       }
     },
@@ -4317,6 +4534,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom en situasjon, en fortolkning og en observert reaksjon?",
+          "Hva kan ikke fastslås om årsak eller behandlingseffekt fra dette notatet?"
+        ]
       }
     },
     {
@@ -4454,6 +4678,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke opplysninger beskriver et formelt system, og hvilke beskriver faktisk praksis?",
+          "Hvilke andre kilder ville vært nødvendige før en historisk eller institusjonell konklusjon?"
         ]
       }
     },
@@ -4593,6 +4824,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var planlagt hjelp, og hva ble faktisk gjennomført?",
+          "Hvordan kan erfart omsorg og dokumentert kontinuitet beskrives hver for seg?"
+        ]
       }
     },
     {
@@ -4731,6 +4969,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom registrert kontakt, tilgang og videre oppfølging?",
+          "Hvilke utfall mangler dersom man vil vurdere om et tilbud fungerte?"
         ]
       }
     }
