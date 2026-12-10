@@ -80,6 +80,50 @@
         "synthesis": "En trekkmodell kan gi hypoteser om hvilke spørsmål som bør samvariere. Validitetsarbeidet kan utfordre modellen dersom disse sammenhengene ikke gjenfinnes, eller instrumentet måler noe annet enn planlagt.",
         "question": "Et nytt personlighetsskjema gir svært konsistente svar. Hvorfor er ikke det alene bevis for at det måler femfaktormodellens dimensjoner?",
         "model_answer": "Konsistens gjelder reliabilitet. Man trenger også belegg for trekkstrukturen, sammenhenger med andre relevante mål, og at tolkningen er begrunnet for den aktuelle bruken."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Et spørreskjema på prøve",
+        "stages": [
+          {
+            "evidence": "Skolen finner stabile skårer på en test som skal brukes til utvelgelse.",
+            "prompt": "Hva bør undersøkes først?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Test flere elever.",
+                "feedback": "Et større utvalg kan gi bedre presisjon, men avklarer ikke hva skårene måler."
+              },
+              {
+                "label": "Undersøk validitet og rettferdighet for formålet.",
+                "feedback": "Det knytter vurderingen til skårenes faktiske tolkning og anvendelse."
+              },
+              {
+                "label": "Bruk skårene fordi de er stabile.",
+                "feedback": "Stabilitet dokumenterer ikke alene gyldig utvelgelse."
+              }
+            ]
+          },
+          {
+            "evidence": "Skårene samvarierer med lesehastighet, men formålet er å måle konsentrasjon.",
+            "prompt": "Hvordan går du videre?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Likestill lesehastighet og konsentrasjon.",
+                "feedback": "Samvariasjon gjør ikke to konstrukt identiske."
+              },
+              {
+                "label": "Forkast all psykologisk måling.",
+                "feedback": "Et svakt instrument motbeviser ikke alle målemetoder."
+              },
+              {
+                "label": "Undersøk om leseferdighet påvirker målingen utilsiktet.",
+                "feedback": "Dette gir en konkret validitetshypotese som kan undersøkes med alternative oppgaver."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -161,6 +205,50 @@
         "synthesis": "I et konstruert forsøk kan en utgangsverdi påvirke en vurdering samtidig som gruppetilhørighet påvirker hvor troverdig informasjonen oppleves. Samspillet er en hypotese, ikke en ferdig dokumentert forklaring.",
         "question": "Hvordan kan forskeren skille effekten av et tallanker fra effekten av at informasjonen sies å komme fra egen gruppe?",
         "model_answer": "Varier tallankeret og avsenderens gruppetilhørighet uavhengig av hverandre. Sammenlign svarene under alle kombinasjoner; ikke anta at én forskjell forklares av begge teoriene."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Ankeret i tilbudet",
+        "stages": [
+          {
+            "evidence": "To grupper får samme produktinformasjon, men ulike foreslåtte startpriser.",
+            "prompt": "Hvordan isolerer du ankereffekten?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Fordel startprisene tilfeldig og hold øvrig informasjon lik.",
+                "feedback": "Forskjeller blir mer informative om betydningen av startprisen."
+              },
+              {
+                "label": "La deltakerne velge startpris.",
+                "feedback": "Tidligere prisoppfatninger kan påvirke gruppetilhørigheten."
+              },
+              {
+                "label": "Gi høy startpris til eksperter.",
+                "feedback": "Da blir ekspertise og ankerbetingelse sammenblandet."
+              }
+            ]
+          },
+          {
+            "evidence": "Ekspertene viser en mindre prisforskjell mellom ankerbetingelsene enn nybegynnerne.",
+            "prompt": "Hva bør undersøkes videre?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Kall nybegynnerne irrasjonelle.",
+                "feedback": "Et gruppemønster i én oppgave dokumenterer ikke et individuelt trekk."
+              },
+              {
+                "label": "Undersøk forkunnskaper og beslutningsmiljø.",
+                "feedback": "Dette kan avgrense når heuristikker er mer eller mindre nyttige."
+              },
+              {
+                "label": "Konkluder med at eksperter aldri påvirkes.",
+                "feedback": "Resultatet kan ikke generaliseres til alle oppgaver."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -241,6 +329,50 @@
         "synthesis": "Et undervisningsopplegg kan gi eleven valg mellom oppgaver og samtidig bruke gjenhenting. Det kan påvirke motivasjon og retensjon gjennom ulike prosesser; begge utfall må undersøkes særskilt.",
         "question": "En klasse får selv velge øvingsoppgaver og bruker samtidig gjenhenting. Klassen presterer bedre senere. Hva mangler for å skille forklaringene?",
         "model_answer": "Sammenlign øvingsform og valgfrihet uavhengig av hverandre, hold øvrige betingelser så like som mulig, og mål både motivasjon og senere gjenhenting."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Hva sitter igjen etter øvingen?",
+        "stages": [
+          {
+            "evidence": "To klasser prøver ulike øvingsmetoder, men har forskjellig faglig utgangspunkt.",
+            "prompt": "Hvordan forbedres sammenligningen?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mål bare hvor godt elevene liker metoden.",
+                "feedback": "Opplevd flyt må ikke forveksles med senere hukommelse."
+              },
+              {
+                "label": "Gi gjenhentingsgruppen dobbelt så mye tid.",
+                "feedback": "Da kan øvingstiden forklare en forskjell i utfall."
+              },
+              {
+                "label": "Balanser forkunnskaper, øvingstid og materiale.",
+                "feedback": "Det gjør øvingsformen mer meningsfull å sammenligne."
+              }
+            ]
+          },
+          {
+            "evidence": "Leserne presterer best straks etter øving; gjenhentingsgruppen best etter en uke.",
+            "prompt": "Hva er mest presist?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Skill umiddelbar prestasjon fra utsatt retensjon.",
+                "feedback": "Måletidspunktene undersøker forskjellige læringsutfall."
+              },
+              {
+                "label": "Bruk bare den første prøven.",
+                "feedback": "Det overser målet om varig læring."
+              },
+              {
+                "label": "Gjør én uke til et universelt intervall.",
+                "feedback": "Studien sammenlignet ikke alle intervaller og kunnskapstyper."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -320,6 +452,50 @@
         "synthesis": "En hypotese er at et flertall har ulik påvirkning avhengig av om deltakeren identifiserer seg med gruppen. Denne koblingen krever måling av gruppeidentifikasjon og en sammenlignbar påvirkningssituasjon.",
         "question": "En deltaker følger et flertall. Hvordan kan vi undersøke om gruppetilhørighet eller bare flertallets størrelse bidro?",
         "model_answer": "Varier gruppetilhørighet og flertallsstørrelse separat, og registrer svarendring. At deltakeren følger flertallet, viser ikke alene hvilken forklaring som passer."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Stemmer i klasserommet",
+        "stages": [
+          {
+            "evidence": "En gruppe svarer offentlig og en annen anonymt etter samme flertallssvar.",
+            "prompt": "Hvilke data gir best grunnlag?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Registrer bare flertallets svar.",
+                "feedback": "Det forteller ikke om deltakerne endret egne svar."
+              },
+              {
+                "label": "Registrer individuelle svar og en kontroll uten flertall.",
+                "feedback": "Det belyser påvirkning og forskjellen mellom svarbetingelsene."
+              },
+              {
+                "label": "Ranger elevenes lydighet som personlighet.",
+                "feedback": "En kort oppgave kan ikke underbygge en slik vurdering."
+              }
+            ]
+          },
+          {
+            "evidence": "Offentlige svar følger flertallet oftere enn anonyme svar.",
+            "prompt": "Hvordan bør funnet tolkes?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Alle tror egentlig flertallet har rett.",
+                "feedback": "Privat overbevisning er ikke målt direkte."
+              },
+              {
+                "label": "Anonymitet fjerner enhver påvirkning.",
+                "feedback": "Studien viser en forskjell, ikke nødvendigvis fravær av påvirkning."
+              },
+              {
+                "label": "Svarbetingelsen kan påvirke konformitet; motivene må undersøkes.",
+                "feedback": "Dette gir en avgrenset konklusjon med rom for alternative mekanismer."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -398,6 +574,50 @@
         "synthesis": "Gjentatte vurderinger av krav og ressurser kan inngå som én mulig forklaring på forskjeller i utviklingsforløp. Forskeren må samtidig undersøke reelle betingelser og unngå å legge ansvaret for belastning på individet.",
         "question": "En person rapporterer større mestringsmuligheter etter én uke. Er det tilstrekkelig til å konkludere om resiliens?",
         "model_answer": "Nei. Dette kan belyse en aktuell stressvurdering, men resiliens krever avgrensede kriterier for belastning og tilpasning, og informasjon om forløpet over relevant tid."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Tilpasning i to nabolag",
+        "stages": [
+          {
+            "evidence": "Et fiktivt prosjekt følger familier etter en flom; tilgang til transport og skole varierer.",
+            "prompt": "Hvordan undersøker du resiliens?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Definer belastning, ressurser og utfall på flere tidspunkter.",
+                "feedback": "Da blir tilpasningsforløp undersøkt i sin sammenheng."
+              },
+              {
+                "label": "Bruk én skåre for personlig styrke.",
+                "feedback": "Den kan overse ressurser og ulike former for tilpasning."
+              },
+              {
+                "label": "Registrer bare tilbakekomst til arbeid.",
+                "feedback": "Arbeid er ett mulig utfall, ikke et fullstendig bilde."
+              }
+            ]
+          },
+          {
+            "evidence": "Familier med støtte fungerer bedre, men hadde også mer økonomiske ressurser før flommen.",
+            "prompt": "Hvilken slutning er forsvarlig?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Støtten forklarer hele forskjellen.",
+                "feedback": "Tidligere ressurser kan påvirke både støtte og fungering."
+              },
+              {
+                "label": "Rapporter sammenhengen og undersøk tidligere forskjeller og frafall.",
+                "feedback": "Dette synliggjør alternative forklaringer i observasjonsdata."
+              },
+              {
+                "label": "Støtten er dermed irrelevant.",
+                "feedback": "Konfundering begrenser kausal tolkning, ikke relevansen av sammenhengen."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -475,6 +695,50 @@
         "synthesis": "Et prosjekt kan undersøke søvnmønster, arbeidsvilkår og opplevd mening i samme situasjon. Humanistiske begreper kan bidra med presise spørsmål om erfaring, mens det biopsykososiale rammeverket kan ordne flere forklaringsnivåer.",
         "question": "En fiktiv tjeneste registrerer bedre søvn og mer opplevd respekt etter en endring. Beviser det én felles årsak?",
         "model_answer": "Nei. De to målene beskriver ulike utfall. Undersøk tidsrekkefølge, andre endringer og sammenligningsbetingelser før du trekker slutninger om årsaker."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Et flerfaglig forskningsmøte",
+        "stages": [
+          {
+            "evidence": "En fiktiv gruppe undersøker søvn i en virksomhet med skiftarbeid.",
+            "prompt": "Hvilket opplegg passer modellen best?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mål bare arbeidstid.",
+                "feedback": "Det belyser ett forhold, men ikke flere forklaringsnivåer."
+              },
+              {
+                "label": "Anta at bekymring er hele årsaken.",
+                "feedback": "Modellen gir ikke en ferdig årsaksforklaring."
+              },
+              {
+                "label": "Registrer søvnmønster, bekymringer og arbeidsvilkår separat.",
+                "feedback": "Dette omsetter flere nivåer til konkrete forskningsvariabler."
+              }
+            ]
+          },
+          {
+            "evidence": "Arbeidstid og bekymringer samvarierer med søvn; alle mål er tatt samtidig.",
+            "prompt": "Hvordan går forskeren videre?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Undersøk alternative tidsrekkefølger med gjentatte målinger.",
+                "feedback": "Det gir bedre grunnlag for å studere samspill og retning."
+              },
+              {
+                "label": "Fordel årsaken likt mellom tre nivåer.",
+                "feedback": "Rammeverket angir ingen fast prosentfordeling."
+              },
+              {
+                "label": "Fastsett en diagnose for gruppen.",
+                "feedback": "Gruppemålinger gir ikke grunnlag for individuell diagnostikk."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -569,6 +833,50 @@
         "synthesis": "En fiktiv elev kan først observere en løsning og deretter gjenta den fordi den fungerer. Observasjon og konsekvenser kan da bidra på ulike stadier uten at én av forklaringene må utelukkes.",
         "question": "Hvordan kan vi skille læring ved observasjon fra virkningen av egne konsekvenser i et undervisningsforsøk?",
         "model_answer": "Gi noen deltakere en modell å observere og andre ikke, og varier egne konsekvenser etterpå uavhengig av dette. Registrer første utførelse og senere endring separat."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Læringsforsøket",
+        "stages": [
+          {
+            "evidence": "I en simulering forsvinner en visuell forstyrrelse etter knappetrykk; trykkene øker.",
+            "prompt": "Hvilket begrep passer mønsteret?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Straff.",
+                "feedback": "Straff innebærer at handlingens forekomst reduseres."
+              },
+              {
+                "label": "Negativ forsterkning.",
+                "feedback": "En stimulus fjernes etter handlingen og handlingen blir vanligere."
+              },
+              {
+                "label": "Positiv forsterkning.",
+                "feedback": "Her fjernes en stimulus fremfor at en tilføres."
+              }
+            ]
+          },
+          {
+            "evidence": "En ny gruppe trykker sjeldnere under samme konsekvensbetingelse.",
+            "prompt": "Hva bør forskeren undersøke?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Forkast alle læringsprinsipper.",
+                "feedback": "Konsekvensens funksjon kan variere mellom betingelser."
+              },
+              {
+                "label": "Gi deltakerne en personlighetsetikett.",
+                "feedback": "Handlingsfrekvens alene beskriver ikke personlighet."
+              },
+              {
+                "label": "Undersøk utgangsfrekvens, oppgaveforståelse og konsekvensens funksjon.",
+                "feedback": "Det gjør alternative forklaringer konkrete og etterprøvbare."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -663,6 +971,50 @@
         "synthesis": "Et forsøk kan variere samtidig minnebelastning under innlæring og senere gjenhenting. Slik kan forskeren undersøke om betingelser under bearbeidingen henger sammen med senere retensjon, uten å likestille målene.",
         "question": "En elev løser færre språkoppgaver når hun samtidig må huske tall. Viser det at hun vil huske mindre neste uke?",
         "model_answer": "Ikke nødvendigvis. Forsøket måler prestasjon under samtidige krav. En egen utsatt test av det lærte stoffet er nødvendig for å undersøke senere retensjon."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "To oppgaver samtidig",
+        "stages": [
+          {
+            "evidence": "Deltakere leser setninger og husker tall samtidig, med selvvalgt tempo.",
+            "prompt": "Hvilke data trenger forskeren?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Mål nøyaktighet og tempo i begge oppgaver.",
+                "feedback": "God leseprestasjon kan skjule at talloppgaven nedprioriteres."
+              },
+              {
+                "label": "Registrer bare antall leste ord.",
+                "feedback": "Det overser kvalitet og resultatet i den andre oppgaven."
+              },
+              {
+                "label": "Mål bare opplevd belastning.",
+                "feedback": "Subjektiv belastning erstatter ikke prestasjonsmål."
+              }
+            ]
+          },
+          {
+            "evidence": "Lesingen er like nøyaktig, men færre tall huskes ved samtidig utførelse.",
+            "prompt": "Hva er den beste tolkningen?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Arbeidsminnet er ubegrenset.",
+                "feedback": "Tallprestasjonen viser en mulig kostnad ved samtidige krav."
+              },
+              {
+                "label": "Resultatet kan vise en avveining mellom oppgavene.",
+                "feedback": "Sammenlign med enkeloppgaver før mekanismen fastslås."
+              },
+              {
+                "label": "Deltakerne har svak langtidshukommelse.",
+                "feedback": "Forsøket gjelder aktiv bearbeiding, ikke generell langtidsretensjon."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -756,6 +1108,50 @@
         "synthesis": "En elev kan tro at hun klarer en oppgave, men oppleve at hun gjør den under press. En annen kan oppleve at oppgaven er selvvalgt, men være usikker på egne ferdigheter. Perspektivene kan skille disse situasjonene.",
         "question": "Hvilke to spørsmål kan hjelpe en forsker med å skille mestringstro fra opplevd autonomi?",
         "model_answer": "Spør separat om deltakeren forventer å mestre den konkrete oppgaven, og om deltakeren opplever eierskap til beslutningen om å gjøre den. Ingen av svarene er alene et mål på den andre dimensjonen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Valg eller premie?",
+        "stages": [
+          {
+            "evidence": "Et kurs innfører temavalg samtidig med premie for deltakelse.",
+            "prompt": "Hvordan undersøker du motivasjonskvalitet?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tell bare innleverte oppgaver.",
+                "feedback": "Samme utførelse kan bygge på forskjellige begrunnelser."
+              },
+              {
+                "label": "Spør bare om elevene liker premien.",
+                "feedback": "Det måler ikke opplevd selvbestemmelse eller kompetanse."
+              },
+              {
+                "label": "Varier premie og valgmulighet separat; mål begrunnelser.",
+                "feedback": "Det kan skille motivasjonsbetingelser fra observerbar deltakelse."
+              }
+            ]
+          },
+          {
+            "evidence": "Deltakelsen er høy i begge grupper, men begrunnelsene varierer.",
+            "prompt": "Hvordan tolkes dette?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Samme handling kan ha ulike motivasjonsgrunnlag.",
+                "feedback": "Motivasjonens kvalitet må undersøkes i tillegg til mengden aktivitet."
+              },
+              {
+                "label": "Alle er indre motiverte.",
+                "feedback": "Høy deltakelse avslører ikke motivasjonsformen."
+              },
+              {
+                "label": "Premier er alltid skadelige.",
+                "feedback": "Forsøket dokumenterer ikke en universell virkning av belønning."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -850,6 +1246,50 @@
         "synthesis": "En forsker kan undersøke om en gruppeinndeling endrer vurderinger også blant deltakere med lignende trekkprofiler. Slik skilles mulige situasjonsbidrag fra mønstre i individuelle forskjeller.",
         "question": "To personer med lignende trekkprofiler vurderer en påstand ulikt når de plasseres i ulike grupper. Hva kan undersøkes videre?",
         "model_answer": "Undersøk om gruppetilhørighet faktisk endres ved tilfeldig tildeling og om vurderingen følger endringen. Trekkprofilene alene forklarer ikke situasjonseffekten, og én observasjon avgjør ikke mekanismen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Tilfeldige lag",
+        "stages": [
+          {
+            "evidence": "Deltakere fordeles på to fiktive lag før en anonym poengoppgave.",
+            "prompt": "Hva gir best sammenligningsgrunnlag?",
+            "best": 1,
+            "options": [
+              {
+                "label": "La venner velge lag.",
+                "feedback": "Tidligere relasjoner kan påvirke fordelingen."
+              },
+              {
+                "label": "Bruk tilfeldig tildeling og en kontrollbetingelse.",
+                "feedback": "Kategoriseringens betydning kan da undersøkes mer systematisk."
+              },
+              {
+                "label": "Gi ett lag flere poeng på forhånd.",
+                "feedback": "Ressursforskjellen blir en alternativ forklaring."
+              }
+            ]
+          },
+          {
+            "evidence": "Flere deltakere gir egen gruppe noe flere poeng.",
+            "prompt": "Hva er en forsvarlig tolkning?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Alle er fiendtlige mot den andre gruppen.",
+                "feedback": "Fordelingsforskjellen fastslår ikke individuell fiendtlighet."
+              },
+              {
+                "label": "Personlighet er hele forklaringen.",
+                "feedback": "Gruppebetingelsen kan også ha betydning."
+              },
+              {
+                "label": "Mønsteret kan støtte en situasjonsavhengig kategoriseringseffekt.",
+                "feedback": "Funnet må avgrenses til oppgaven og prøves mot alternativer."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -943,6 +1383,50 @@
         "synthesis": "Forskerne kan undersøke hvordan praktiske ressurser og sosial støtte henger sammen med muligheten for ulike aktiviteter etter et tap. God fungering på ett område utelukker ikke savn eller vanskeligheter på et annet.",
         "question": "En fiktiv person går tilbake til arbeid og opplever samtidig sterkt savn. Er disse observasjonene uforenlige med modellene?",
         "model_answer": "Nei. Dobbelprosessmodellen åpner for at taps- og gjenoppbyggingsorientering kan veksle, og resiliensforskning skiller mellom ulike tilpasningsområder. Én observasjon gir ikke en komplett vurdering."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "To sider av hverdagen",
+        "stages": [
+          {
+            "evidence": "En oppdiktet dagbok beskriver veksling mellom minner og praktiske oppgaver etter et tap.",
+            "prompt": "Hvordan analyseres materialet?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Undersøk taps- og gjenoppbyggingsorientering.",
+                "feedback": "Dette anvender dobbelprosessmodellen uten å fastsette en sorgkalender."
+              },
+              {
+                "label": "Plasser hver dag i en obligatorisk fase.",
+                "feedback": "Modellen beskriver ikke en pliktig rekkefølge."
+              },
+              {
+                "label": "Bruk arbeid som mål på fravær av sorg.",
+                "feedback": "Fungering og savn kan eksistere samtidig."
+              }
+            ]
+          },
+          {
+            "evidence": "En annen fiktiv deltaker har et annet aktivitetsmønster, men beskriver også savn.",
+            "prompt": "Hva bør studenten gjøre?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Konkluder med at personen sørger feil.",
+                "feedback": "Det finnes ikke ett universelt forløp alle skal følge."
+              },
+              {
+                "label": "Undersøk relasjon, situasjon og variasjon uten å rangere.",
+                "feedback": "Dette respekterer modellens begrensninger og forskjellige betingelser."
+              },
+              {
+                "label": "Gi begge samme diagnose.",
+                "feedback": "Dagboknotatene gir ikke grunnlag for klinisk klassifikasjon."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1036,6 +1520,50 @@
         "synthesis": "En studie kan undersøke om samarbeidet om oppgaver henger sammen med deltakelse i et bestemt behandlingsopplegg. Det er en hypotese om samspill, ikke bevis for at allianse eller metode alene forklarer utfallet.",
         "question": "Allianseskåren og behandlingsutfallet forbedres samtidig. Hvordan kan forskeren undersøke mulige årsaksretninger?",
         "model_answer": "Mål allianse og utfall flere ganger, undersøk om endring i det ene kommer før det andre, og vurder tidlig bedring og andre forklaringer. Tidsrekkefølge alene er heller ikke tilstrekkelig til å bevise årsak."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Samarbeid om behandling",
+        "stages": [
+          {
+            "evidence": "Klienter og behandlere er i et fiktivt materiale enige om mål, men uenige om oppgaver.",
+            "prompt": "Hva bør måles?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Bare hvor hyggelig samtalen var.",
+                "feedback": "Bånd, mål og arbeidsoppgaver er forskjellige alliansedimensjoner."
+              },
+              {
+                "label": "Bare terapeutens vurdering.",
+                "feedback": "Klientens perspektiv kan gi annen relevant informasjon."
+              },
+              {
+                "label": "Mål, oppgaver og relasjon fra flere perspektiver.",
+                "feedback": "Dette gir et differensiert grunnlag for å studere samarbeid."
+              }
+            ]
+          },
+          {
+            "evidence": "Allianseskåren stiger etter tidlig bedring i studien.",
+            "prompt": "Hva kan ikke fastslås?",
+            "best": 0,
+            "options": [
+              {
+                "label": "At alliansen alene forårsaket bedringen.",
+                "feedback": "Tidlig bedring kan påvirke alliansen; mekanismen krever egne undersøkelser."
+              },
+              {
+                "label": "At målingene ble gjort i en bestemt rekkefølge.",
+                "feedback": "Tidsrekkefølgen er oppgitt, men er ikke bevis på årsak."
+              },
+              {
+                "label": "At deltakerne rapporterte endringer.",
+                "feedback": "Det fremgår av det fiktive datamaterialet."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1131,6 +1659,50 @@
         "synthesis": "Psykometriske undersøkelser kan belyse hvor konsistent et instrument som inngår i en klinisk vurdering fungerer. Klassifikasjonens gyldighet krever samtidig egne kliniske og vitenskapelige argumenter.",
         "question": "To vurderere velger samme kategori etter å ha brukt et spørreskjema. Hva kan vi konkludere om henholdsvis enighet og validitet?",
         "model_answer": "Enigheten viser samsvar i dette tilfellet, ikke nødvendigvis god reliabilitet i et større utvalg. Validitet krever uavhengig støtte for tolkningen; det korte eksemplet gir heller ikke grunnlag for en klinisk diagnose."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Manualer fra to perioder",
+        "stages": [
+          {
+            "evidence": "To historiske manualer bruker samme kategorinavn, men ulike vurderingskrav.",
+            "prompt": "Hvordan sammenlignes materialet?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Slå sammen alle registreringer med samme navn.",
+                "feedback": "Samme navn kan ha ulik historisk betydning."
+              },
+              {
+                "label": "Dater utgavene og sammenlign definisjoner før tall tolkes.",
+                "feedback": "Da unngår man å likestille forskjellige klassifikasjonskriterier."
+              },
+              {
+                "label": "Klassifiser alle historiske personer på nytt.",
+                "feedback": "Materialet kan mangle nødvendige kliniske opplysninger."
+              }
+            ]
+          },
+          {
+            "evidence": "To vurderere følger samme manual og er ofte enige.",
+            "prompt": "Hva trengs for å undersøke validitet?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Flere trykte eksemplarer av manualen.",
+                "feedback": "Tilgjengelighet sier ikke noe om kategoriens gyldighet."
+              },
+              {
+                "label": "Bare enda høyere enighet.",
+                "feedback": "Reliabilitet og validitet er ulike krav."
+              },
+              {
+                "label": "Uavhengig evidens for kategorienes mening og bruk.",
+                "feedback": "Det belyser gyldighet utover vurderernes samsvar."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1225,6 +1797,50 @@
         "synthesis": "En fortolkning kan inspirere et konkret forskningsspørsmål om hvilke opplysninger som huskes eller overses. Det krever en selvstendig operasjonalisering, og et kognitivt funn om hukommelse beviser ikke en psykoanalytisk konfliktmekanisme.",
         "question": "En fiktiv deltaker husker ikke en detalj i en fortelling. Hvordan kan vi skille en fortolkning om konflikt fra en hypotese om begrenset oppmerksomhet?",
         "model_answer": "En forsker kan variere oppmerksomhetskravene og måle senere gjenhenting. En konfliktfortolkning må gi egne etterprøvbare forventninger og vurderes mot alternativer. Manglende hukommelse alene avgjør ikke hvilken forklaring som er riktig."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Fortolkning eller test?",
+        "stages": [
+          {
+            "evidence": "To fagstudenter foreslår ulike konfliktfortolkninger av en historisk kasusfortelling.",
+            "prompt": "Hvordan vurderes forslagene?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Skill observasjon fra fortolkning og etterspør alternativer.",
+                "feedback": "Da blir grunnlaget for hver tolkning tydeligere."
+              },
+              {
+                "label": "Velg den mest dramatiske forklaringen.",
+                "feedback": "En fengende fortelling gir ikke sterkere empiri."
+              },
+              {
+                "label": "Behandle uenighet som bekreftelse på begge.",
+                "feedback": "Forklaringer må kunne utfordres av relevante observasjoner."
+              }
+            ]
+          },
+          {
+            "evidence": "En moderne studie finner bedring etter psykodynamisk behandling.",
+            "prompt": "Hva kan resultatet ikke alene bekrefte?",
+            "best": 1,
+            "options": [
+              {
+                "label": "At studien undersøkte behandlingsutfall.",
+                "feedback": "Utfallet var det undersøkelsen målte."
+              },
+              {
+                "label": "At én bestemt historisk konfliktmekanisme er riktig.",
+                "feedback": "Behandlingseffekt og mekanisme er separate forskningsspørsmål."
+              },
+              {
+                "label": "At historiske og moderne arbeider kan sammenlignes.",
+                "feedback": "Sammenligning er mulig når evidenstypene holdes atskilt."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1318,6 +1934,50 @@
         "synthesis": "En person kan vise et relativt stabilt mønster av sosial aktivitet samtidig som gruppenormer påvirker handlingen i én bestemt situasjon. Samspillet mellom trekk og gruppetilhørighet kan undersøkes empirisk.",
         "question": "Hvordan kan en studie undersøke om endret gruppetilhørighet påvirker samarbeid uavhengig av deltakernes trekkprofiler?",
         "model_answer": "Mål trekk med et begrunnet instrument, varier gruppebetingelsen og sammenlign samarbeidsmål. Det er også nødvendig å undersøke om deltakerne faktisk identifiserer seg med gruppen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Trekk på tvers av utvalg",
+        "stages": [
+          {
+            "evidence": "Et spørreskjema gir fem faktorer i ett språk, men en annen struktur i et annet.",
+            "prompt": "Hvordan undersøkes forskjellen?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tving begge datasett inn i fem kategorier.",
+                "feedback": "Det kan skjule reelle måleforskjeller."
+              },
+              {
+                "label": "Ranger gruppenes personlighetskvalitet.",
+                "feedback": "Trekkdimensjoner er ikke en verdiskala."
+              },
+              {
+                "label": "Undersøk oversettelse, måleinvarians og alternative strukturer.",
+                "feedback": "Det belyser om skårene har sammenlignbar mening."
+              }
+            ]
+          },
+          {
+            "evidence": "En person skårer høyt på ekstraversjon, men deltar lite i ett møte.",
+            "prompt": "Hva er forsvarlig å si?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Trekk og konkret situasjonsatferd er ikke identiske.",
+                "feedback": "Et statistisk mønster forutsier ikke nødvendigvis hver handling."
+              },
+              {
+                "label": "Trekkmodellen er motbevist.",
+                "feedback": "En enkelt observasjon avgjør ikke modellens gyldighet."
+              },
+              {
+                "label": "Personen skjuler sin egentlige personlighet.",
+                "feedback": "Det finnes ikke grunnlag for en slik motivfortolkning."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1412,6 +2072,50 @@
         "synthesis": "Et forsøk kan undersøke om et visuelt inntrykk oppfattes forskjellig når deltakeren samtidig må holde annen informasjon tilgjengelig. Forskjellen kan belyse samspill uten at persepsjon og arbeidsminne blir samme begrep.",
         "question": "En deltaker gjenkjenner en figur umiddelbart, men klarer ikke beskrive den etter en kort distraksjon. Hvilke prosesser kan ha bidratt?",
         "model_answer": "Den første responsen kan belyse persepsjon, mens den senere oppgaven også krever bevaring og gjenhenting. Kontroller distraksjon, eksponering og responskrav før en mekanisme tilskrives forskjellen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Den tvetydige figuren",
+        "stages": [
+          {
+            "evidence": "Samme figur vises etter to kontekstbilder og gir ulike beskrivelser.",
+            "prompt": "Hvordan isolerer du kontekstbetingelsen?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Endre også figurens størrelse.",
+                "feedback": "Fysisk stimulus og kontekst blir sammenblandet."
+              },
+              {
+                "label": "Hold figuren identisk og varier konteksten systematisk.",
+                "feedback": "Det gjør responsforskjellen mer informativ om kontekst."
+              },
+              {
+                "label": "La deltakerne lese hverandres svar.",
+                "feedback": "Sosial påvirkning blir da en ny mulig forklaring."
+              }
+            ]
+          },
+          {
+            "evidence": "En hjernemåling viser sterkere respons på et uventet bilde.",
+            "prompt": "Hvilken oppfølging er mest informativ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Erklær all prediktiv prosessering bevist.",
+                "feedback": "En responsforskjell har flere mulige forklaringer."
+              },
+              {
+                "label": "Avvis alle nevrale målinger.",
+                "feedback": "De kan være relevante når de prøves mot alternativer."
+              },
+              {
+                "label": "Utled ulike prediksjoner for forventning, tilpasning og oppmerksomhet.",
+                "feedback": "Da kan konkurrerende mekanismeforklaringer sammenlignes empirisk."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1506,6 +2210,50 @@
         "synthesis": "En omsorgsperson kan både være en kilde til trygghet i et ukjent miljø og vise hvordan en oppgave utføres. Disse funksjonene kan bidra på forskjellige måter, men må måles separat.",
         "question": "Et barn nærmer seg en ny leke etter å ha sett en voksen bruke den. Hvilke opplysninger ville skille modellæring fra en hypotese om trygg utforskning?",
         "model_answer": "Undersøk effekten av demonstrasjon og omsorgspersonens tilgjengelighet separat, med etisk forsvarlige observasjoner. Én lekesituasjon kan ikke klassifisere barnets tilknytning."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Observasjon og relasjon",
+        "stages": [
+          {
+            "evidence": "Fiktive observasjoner beskriver utforskning og gjenforening i et standardisert oppsett.",
+            "prompt": "Hva bør studenten analysere?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Samspill mellom barnets handlinger og omsorgspersonens tilgjengelighet.",
+                "feedback": "Dette avgrenser tilknytning som en relasjonell prosess."
+              },
+              {
+                "label": "Bruk barnets smil som eneste mål.",
+                "feedback": "Ett uttrykk er ingen fullstendig relasjonsobservasjon."
+              },
+              {
+                "label": "Ranger omsorgspersonene fra best til verst.",
+                "feedback": "Prosedyren gir ikke en komplett omsorgsvurdering."
+              }
+            ]
+          },
+          {
+            "evidence": "Senere observasjoner viser et annet mønster etter endrede omgivelser.",
+            "prompt": "Hvordan tolkes endringen?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Det første mønsteret var nødvendigvis falskt.",
+                "feedback": "Observerte mønstre kan endres med utvikling og situasjon."
+              },
+              {
+                "label": "Undersøk kontekst, måling og forløp.",
+                "feedback": "Dette anerkjenner både kontinuitet og endring uten permanent merking."
+              },
+              {
+                "label": "Barnet må nå ha en diagnose.",
+                "feedback": "Prosedyren er ikke et klinisk diagnoseverktøy."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1600,6 +2348,50 @@
         "synthesis": "Et fellesskap kan gi en person sterk gruppeidentifikasjon uten å dekke behovet for fortrolighet. Forskning kan undersøke gruppeidentifikasjon, nettverk og opplevd nærhet som egne dimensjoner.",
         "question": "En deltaker identifiserer seg sterkt med et idrettslag, men rapporterer ensomhet. Hvorfor er ikke dette en motsetning mellom teoriene?",
         "model_answer": "Identifikasjon med en gruppe sier ikke automatisk noe om tilfredshet med nære relasjoner. Undersøk hva deltakeren mener mangler, fremfor å anta at gruppetilhørighet utelukker ensomhet."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Møteplassen",
+        "stages": [
+          {
+            "evidence": "En fiktiv møteplass rapporterer økt deltakelse, men har ikke undersøkt relasjonskvalitet.",
+            "prompt": "Hvilke mål trenger evalueringen?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Bare antall registrerte kontakter.",
+                "feedback": "Nettverksstørrelse viser ikke alene hvordan relasjonene oppleves."
+              },
+              {
+                "label": "Bare antall arrangementer.",
+                "feedback": "Tilbudets omfang dokumenterer ikke subjektiv tilhørighet."
+              },
+              {
+                "label": "Deltakelse, nettverk og opplevd tilhørighet separat.",
+                "feedback": "Dette skiller observerbar kontakt fra subjektiv erfaring."
+              }
+            ]
+          },
+          {
+            "evidence": "Deltakelsen øker, men gjennomsnittlig ensomhet er uendret.",
+            "prompt": "Hva er den beste rapporteringen?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Deltakelse økte; endring i ensomhet er ikke påvist.",
+                "feedback": "Dette skiller utfallene og åpner for å undersøke individuell variasjon."
+              },
+              {
+                "label": "Tiltaket fjernet ensomheten.",
+                "feedback": "Deltakelse erstatter ikke et mål på ensomhet."
+              },
+              {
+                "label": "Ingen hadde nytte av tilbudet.",
+                "feedback": "Gjennomsnittet sier ikke hvordan hver deltaker opplevde tilbudet."
+              }
+            ]
+          }
+        ]
       }
     },
     {
