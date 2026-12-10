@@ -53,3 +53,21 @@ jobs:
       - name: Deploy verified app
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify live Psyko after deployment
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          case "$PAGE_URL" in https://*) ;; *) echo 'Missing HTTPS Pages URL'; exit 1;; esac
+          base="${PAGE_URL%/}/"
+          fetch() { curl --fail --silent --show-error --location --retry 6 --retry-all-errors --retry-delay 10 --max-time 30 "$base$1" -o "$2"; }
+          fetch '' /tmp/psyko-index.html
+          grep -F '<title>Psyko</title>' /tmp/psyko-index.html
+          fetch 'js/psychologyRoom.js' /tmp/psyko-room.js
+          fetch 'js/psychologyPrivateBackup.js' /tmp/psyko-backup.js
+          fetch 'css/psychologyRoom.css' /tmp/psyko-room.css
+          fetch 'data/psychology/psykoakademiet.json' /tmp/psyko-academy.json
+          node --check /tmp/psyko-room.js
+          node --check /tmp/psyko-backup.js
+          test -s /tmp/psyko-room.css
+          node -e 'const d=JSON.parse(require("fs").readFileSync("/tmp/psyko-academy.json","utf8")); if(!Array.isArray(d.modules)||!d.modules.length)process.exit(1)'
