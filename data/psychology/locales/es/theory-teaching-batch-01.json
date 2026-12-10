@@ -1,0 +1,74 @@
+{
+  "locale": "es",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Clasificación diagnóstica – Kraepelin, DSM y CIE",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kraepelin desarrolló la clasificación psiquiátrica en el siglo XIX. El DSM apareció en 1952; la OMS adoptó la CIE-11 en 2019 y publicó los requisitos clínicos de diagnóstico en 2024.",
+        "idea": "Un manual diagnóstico ofrece a los profesionales cualificados un lenguaje común para los trastornos y síntomas. Las categorías y requisitos han cambiado con la investigación y la organización sanitaria.",
+        "method": "Los historiadores estudian diferentes ediciones de los manuales y las definiciones de las categorías. Los investigadores distinguen el acuerdo entre evaluadores de la validez de las categorías.",
+        "limit": "Un manual diagnóstico no es una explicación definitiva de la biología de una persona. Un cuestionario breve, una imagen o una observación nunca bastan para establecer un diagnóstico clínico.",
+        "featured_reference_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103"
+        ]
+      }
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psicoanálisis",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "En 1895, Breuer y Freud publicaron Estudios sobre la histeria. Hacia 1900, Freud desarrolló el psicoanálisis como una tradición teórica y terapéutica propia.",
+        "idea": "El psicoanálisis surgió de intentos de comprender los síntomas mediante relatos de pacientes, experiencias e hipótesis sobre conflictos inconscientes. Ha influido mucho en la historia de la psicología, aunque numerosas explicaciones concretas de Freud son controvertidas.",
+        "method": "Freud y Breuer se basaban en conversaciones clínicas, casos e interpretaciones. Las terapias psicodinámicas posteriores se investigan con otros métodos, entre ellos estudios de tratamiento. Las teorías históricas y la eficacia terapéutica moderna deben evaluarse por separado.",
+        "limit": "Los estudios de caso pueden aportar conocimientos, pero no prueban por sí solos causas universales de dificultades psicológicas. La investigación sobre terapia psicodinámica moderna no confirma automáticamente las teorías de Freud acerca de los sueños, la sexualidad o el inconsciente.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/76454571/",
+          "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+        ]
+      }
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Conductismo y aprendizaje operante",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "John B. Watson presentó su programa conductista en 1913. B. F. Skinner desarrolló el aprendizaje operante mediante experimentos sistemáticos y publicó Science and Human Behavior en 1953.",
+        "idea": "El conductismo estudia las relaciones entre situaciones, acciones y consecuencias. Para Skinner, el refuerzo puede aumentar la probabilidad de una acción; el refuerzo negativo no es castigo.",
+        "method": "Los investigadores modifican condiciones de aprendizaje en entornos controlados, cuentan acciones observables y comprueban si se repiten los efectos. Los resultados fuera del laboratorio deben evaluarse por separado.",
+        "limit": "Los experimentos de aprendizaje no explican por sí solos las experiencias subjetivas, las condiciones biológicas o el contexto social. Un cambio conductual observado en una situación no puede generalizarse a todas las personas.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Conciencia – de James al espacio de trabajo global",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "William James describió el flujo de la experiencia en 1890. Bernard Baars formuló un modelo de espacio de trabajo global en 1988; aproximadamente entre 2001 y 2011, Dehaene y sus colegas estudiaron cómo la información se vuelve conscientemente accesible.",
+        "idea": "El cerebro puede procesar información sin que podamos informar sobre ella. La teoría del espacio de trabajo global intenta explicar cuándo la información se vuelve accesible para varias tareas y para el informe consciente.",
+        "method": "En experimentos con estímulos muy breves o enmascarados, se compara lo que los participantes dicen haber visto con sus reacciones y actividad cerebral. Las diferencias permiten comprobar hipótesis específicas.",
+        "limit": "Lo que podemos comunicar no equivale necesariamente a todo lo que experimentamos. Ninguna medida cerebral ni teoría proporciona hoy una explicación completa y universalmente aceptada de la conciencia.",
+        "featured_reference_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
+    }
+  ]
+}
