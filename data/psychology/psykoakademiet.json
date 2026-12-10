@@ -5435,5 +5435,339 @@
         "order": 6
       }
     ]
-  }
+  },
+  "advanced_studies": [
+    {
+      "id": "measurement",
+      "title": "Når en måling skaper et skille",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "metode",
+        "fordypning_klassifikasjon",
+        "fordypning_trekk"
+      ],
+      "scenario": "En oppdiktet skole prøver ut et spørreskjema som skal fange opp behov for faglig støtte. Testen gir stabile resultater, men skårene varierer med lesespråk. To vurderere er enige om hvem som oppfyller et bestemt kriterium.",
+      "tasks": [
+        {
+          "prompt": "Hva skiller reliabilitet, validitet og vurdererenighet i dette eksemplet?",
+          "criterion": "En sterk analyse forklarer at stabilitet og enighet er forskjellige former for konsistens, mens gyldigheten av tolkningen krever egne belegg."
+        },
+        {
+          "prompt": "Hvordan kan en alternativ måling undersøke om språkkravet påvirker resultatet?",
+          "criterion": "Beskriv en sammenligning med like faglige krav og forskjellig språkbelastning; vurder om målene faktisk dekker samme konstrukt og om gruppene kan sammenlignes."
+        },
+        {
+          "prompt": "Hvilke slutninger bør skolen unngå?",
+          "criterion": "Avgrens konklusjonen til måleegenskaper og ikke til elevenes menneskeverd, diagnoser eller generelle evner."
+        }
+      ],
+      "model": "To stabile målinger kan gjenta samme systematiske skjevhet. Vurdererenighet kan dessuten være høy når et kriterium følges konsekvent, selv om kriteriet har begrenset gyldighet. Et forsøk med alternative, språklig sammenlignbare oppgaver og relevante eksterne mål kan belyse om skåren er egnet til formålet. Ingen av disse opplysningene alene rettferdiggjør individuell klassifikasjon."
+    },
+    {
+      "id": "mind_models",
+      "title": "Én observasjon, flere teorier",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_psykoanalyse",
+        "fordypning_atferd",
+        "fordypning_kognisjon",
+        "fordypning_humanisme",
+        "fordypning_bevissthet",
+        "fordypning_emosjoner"
+      ],
+      "scenario": "I et konstruert læringsmiljø fortsetter en deltaker å velge samme oppgave etter at belønningen forsvinner. Deltakeren forteller at oppgaven oppleves meningsfull, og en ny oppgave gir et annerledes reaksjonsmønster.",
+      "tasks": [
+        {
+          "prompt": "Formuler to alternative forklaringer med tydelig teoriforankring.",
+          "criterion": "Skill funksjonelle konsekvenser, forventninger og subjektiv mening; unngå å behandle en historisk fortolkning som et dokumentert motiv."
+        },
+        {
+          "prompt": "Hva slags observasjon ville kunne svekke hver hypotese?",
+          "criterion": "Angi ulike forutsigelser ved endret konsekvens, endrede oppgavebetingelser eller systematisk undersøkelse av deltakerens erfaring."
+        },
+        {
+          "prompt": "Hvorfor er rapportering og observerbar handling ikke tilstrekkelig til å avgjøre alle spørsmål om bevissthet?",
+          "criterion": "Skill rapport, informasjonsbearbeiding og subjektiv erfaring; vis hva målene ikke kan avgjøre."
+        }
+      ],
+      "model": "Atferdsanalyse kan undersøke tidligere og nåværende konsekvensbetingelser, mens kognitive modeller kan undersøke forventninger og oppgavekrav. Humanistiske begreper kan gi spørsmål om opplevd mening. Disse forklaringene er ikke nødvendigvis gjensidig utelukkende. En rapport om mening dokumenterer ikke alle mekanismer, og fravær av en ny belønning beviser ikke at tidligere læring er irrelevant."
+    },
+    {
+      "id": "decision_lab",
+      "title": "Forventning, oppmerksomhet og beslutning",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "kognisjon",
+        "fordypning_arbeidsminne",
+        "fordypning_persepsjon"
+      ],
+      "scenario": "En fiktiv forsøksgruppe skal tolke tvetydige bilder og anslå en mengde etter å ha fått et tilfeldig tall. Noen deltakere må samtidig holde en tallrekke tilgjengelig.",
+      "tasks": [
+        {
+          "prompt": "Hvordan skilles kontekstsignal, tallanker og samtidig minnekrav?",
+          "criterion": "Foreslå uavhengig variasjon av betingelsene og sammenlignbare stimuli."
+        },
+        {
+          "prompt": "Hvilke mål trengs for å fange opp avveining mellom oppgavene?",
+          "criterion": "Mål nøyaktighet og tidsbruk i begge oppgavene; ikke tolk uendret hovedprestasjon som fravær av kostnad."
+        },
+        {
+          "prompt": "Hva ville en forskjell mellom betingelsene ikke bevise?",
+          "criterion": "En god besvarelse avgrenser resultatet til forsøket og unngår å erklære én mental mekanisme eller generell irrasjonalitet som bevist."
+        }
+      ],
+      "model": "Et faktorielt opplegg kan variere kontekst, anker og minnebelastning separat. Både bildebeskrivelser og mengdeanslag bør registreres, sammen med prestasjonen i minneoppgaven. Eventuelle samspill kan undersøkes, men må ikke uten videre tilskrives én persepsjonsteori eller én begrensning i arbeidsminnet."
+    },
+    {
+      "id": "daily_explanations",
+      "title": "Hverdagsforklaringer og belastning",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_attribusjon",
+        "fordypning_stress",
+        "fordypning_emosjoner"
+      ],
+      "scenario": "To fiktive arbeidslag møter samme tidsfrist. Bare ett lag får informasjon om ekstra ressurser. Etterpå beskriver observatører forsinkelsen forskjellig, mens deltakerne rapporterer både ulike følelser og ulike handlingsmuligheter.",
+      "tasks": [
+        {
+          "prompt": "Skill observatørens attribusjon fra deltakernes stressvurdering.",
+          "criterion": "Den ene gjelder tilskrevet årsak til atferd, den andre gjelder hva som står på spill og hvilke ressurser som oppfattes tilgjengelige."
+        },
+        {
+          "prompt": "Hvordan undersøkes følelsesuttrykk og opplevelse uten å likestille dem?",
+          "criterion": "Registrer deltakernes rapporter og observerbare uttrykk separat; vurder situasjonen og eventuelle reguleringsinstruksjoner."
+        },
+        {
+          "prompt": "Hvordan unngår du å gjøre organisatoriske krav til individuelle feil?",
+          "criterion": "Dokumenter faktiske krav og ressurser, og avgrens slutninger om personlige motiver."
+        }
+      ],
+      "model": "Opplysninger om ekstra ressurser kan endre vurderingen av situasjonen. Observatørens forklaring på forsinkelsen er derimot ikke nødvendigvis den faktiske årsaken. Selvrapportert følelse, uttrykk og arbeidsbetingelser må behandles som forskjellige datakilder. Samtidig endring kan gi hypoteser om samspill, men ikke fastslå én årsak."
+    },
+    {
+      "id": "learning_design",
+      "title": "Et undervisningsforsøk med tre utfall",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "laring",
+        "fordypning_sosial_laring",
+        "fordypning_motivasjon"
+      ],
+      "scenario": "Et fiktivt kurs kombinerer demonstrasjon, valgfrihet og gjenhentingsøving. Etter kurset presterer deltakerne godt, men det er uklart hvilken del av opplegget som bidro.",
+      "tasks": [
+        {
+          "prompt": "Hvordan kan de tre undervisningselementene undersøkes separat?",
+          "criterion": "Varier elementene systematisk med sammenlignbart materiale, tid og utgangsnivå; vurder gjennomførbarhet."
+        },
+        {
+          "prompt": "Hvilke mål skiller ferdighet, varig læring og motivasjon?",
+          "criterion": "Registrer selvstendig utførelse, utsatt gjenhenting og begrunnede motivasjonsmål separat."
+        },
+        {
+          "prompt": "Hvordan tolkes et godt resultat med fortsatt lav mestringstro?",
+          "criterion": "Skill forventning om å mestre en konkret oppgave fra faktisk prestasjon; ikke bruk resultatet som generell personvurdering."
+        }
+      ],
+      "model": "Demonstrasjon kan påvirke tilegnelse av en fremgangsmåte, gjenhenting kan undersøkes gjennom senere retensjon, og valgfrihet kan påvirke opplevd eierskap. Et samlet godt resultat viser ikke hvilken komponent som var avgjørende. En kombinasjon av kontrollerte sammenligninger og separate utfall gjør forklaringene mer etterprøvbare."
+    },
+    {
+      "id": "development_paths",
+      "title": "Relasjon og identitet over tid",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_tilknytning",
+        "fordypning_identitet",
+        "fordypning_sosial_laring",
+        "fordypning_grupper"
+      ],
+      "scenario": "En oppdiktet langtidsstudie følger unge deltakeres beskrivelser av relasjoner, gruppetilhørighet og utdanningsvalg. Enkelte endrer valg etter å ha kommet inn i nye fellesskap.",
+      "tasks": [
+        {
+          "prompt": "Hvordan avgrenser du relasjonelle observasjoner og identitetsprosesser?",
+          "criterion": "Beskriv hvilke relasjoner, livsområder og tidspunkter dataene gjelder, uten faste personetiketter."
+        },
+        {
+          "prompt": "Hvordan kan gruppeidentifikasjon og observasjonslæring skilles fra personlig forpliktelse?",
+          "criterion": "Bruk egne mål på identifikasjon, observert læring og utforskning eller forpliktelse."
+        },
+        {
+          "prompt": "Hva kan frafall og endrede livsvilkår bety for resultatet?",
+          "criterion": "Vurder representativitet, alternative forklaringer og tidsrekkefølge; ingen enkel sammenheng gir individuell prognose."
+        }
+      ],
+      "model": "En endring i gruppetilhørighet kan sammenfalle med nye modeller å lære av og med utforskning av utdanningsvalg. Det gjør ikke begrepene identiske. Et longitudinelt opplegg må holde de ulike målene atskilt, undersøke hvem som faller fra og vurdere hvorvidt andre livsendringer kan forklare mønstrene."
+    },
+    {
+      "id": "group_dynamics",
+      "title": "Når flertall og identitet virker sammen",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "sosial",
+        "fordypning_grupper",
+        "fordypning_trekk"
+      ],
+      "scenario": "I et fiktivt eksperiment svarer noen deltakere offentlig og andre privat. Flertallet beskrives enten som egen gruppe eller som en annen gruppe.",
+      "tasks": [
+        {
+          "prompt": "Formuler hypoteser som skiller flertallspress fra gruppetilhørighet.",
+          "criterion": "Angi separate prediksjoner og et mulig samspill mellom svarbetingelse og identifikasjon."
+        },
+        {
+          "prompt": "Hvordan kan individuelle trekk inngå uten å bli en altforklarende faktor?",
+          "criterion": "Bruk et relevant måleinstrument og analyser trekk som en egen variabel; ikke trekk slutninger om personlighet fra ett svar."
+        },
+        {
+          "prompt": "Hvordan kan du undersøke om deltakerne faktisk identifiserte seg med gruppen?",
+          "criterion": "Beskriv en egen måling av opplevd tilhørighet og vurder om manipulasjonen virket som planlagt."
+        }
+      ],
+      "model": "Et kontrollert opplegg kan variere svarenes offentlighet og gruppens identitet uavhengig. En forskjell kan gi støtte til en situasjonseffekt, men det er nødvendig å undersøke gruppeidentifikasjon og privat overbevisning før bestemte mekanismer tilskrives resultatet. Trekkdata kan supplere, ikke erstatte, analysen av situasjonen."
+    },
+    {
+      "id": "access_belonging",
+      "title": "Tilhørighet, stigma og faktisk adgang",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_ensomhet",
+        "fordypning_stigma",
+        "fordypning_grupper",
+        "fordypning_medvirkning"
+      ],
+      "scenario": "En fiktiv organisasjon åpner et fellesskap, men en deltakergruppe møter en ekstra registreringsbarriere. Blant dem som deltar, rapporterer noen fortsatt lite fortrolighet.",
+      "tasks": [
+        {
+          "prompt": "Hvordan skilles nettverk, subjektiv ensomhet og adgang til tilbudet?",
+          "criterion": "Definer egne indikatorer for kontakt, erfaring og institusjonell tilgang."
+        },
+        {
+          "prompt": "Hvordan kan en studie undersøke strukturelle hindringer?",
+          "criterion": "Sammenhold regler og registrerte beslutninger med erfaringer; vurder alternative forklaringer og hvem som ikke blir registrert."
+        },
+        {
+          "prompt": "Hvilken rolle kan medvirkning spille i evalueringen?",
+          "criterion": "Inkluder berørtes erfaringer og påvirkning på beslutninger; ikke anta at deltakelse er det samme som innflytelse."
+        }
+      ],
+      "model": "Et tilbud kan gi økt kontakt uten at alle opplever nærhet. En regel kan samtidig påvirke hvem som får adgang, også uten negative uttalelser. Forskeren bør undersøke registreringsbarrieren og deltakernes erfaringer separat, og være oppmerksom på at de som ikke får adgang kan mangle i datamaterialet."
+    },
+    {
+      "id": "recovery_study",
+      "title": "Tilpasning etter en fiktiv naturhendelse",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "krise",
+        "fordypning_sorg",
+        "fordypning_kollektiv_krise",
+        "fordypning_krisetrygghet"
+      ],
+      "scenario": "Et oppdiktet lokalsamfunn følges etter en flom. Offentlige tjenester gjenåpner, men innbyggere beskriver ulike tap, ulik støtte og forskjellige endringer i hverdagen.",
+      "tasks": [
+        {
+          "prompt": "Definer relevante utfall på individ-, gruppe- og tjenestenivå.",
+          "criterion": "Velg separate indikatorer for tilpasning, tilgang, trygghet og tjenestestatus; angi tidsrom."
+        },
+        {
+          "prompt": "Hvordan kan sorgperspektivet bidra uten å pålegge et fast forløp?",
+          "criterion": "Drøft veksling mellom tap og praktisk gjenoppbygging, og skill dette fra bredere tilpasningsmål."
+        },
+        {
+          "prompt": "Hvordan vurderes seleksjon og frafall?",
+          "criterion": "Beskriv hvem som ikke nås, om dette kan henge sammen med belastning, og hvordan usikkerheten rapporteres."
+        }
+      ],
+      "model": "Gjenåpnede tjenester er et organisatorisk utfall. Individuelle erfaringer må undersøkes på egne premisser, og tilpasning i ett livsområde utelukker ikke vanskeligheter i et annet. Dobbelprosessmodellen kan belyse forskjellige orienteringer etter tap uten å kreve samme reaksjonsmønster. Frafall må undersøkes før funn generaliseres."
+    },
+    {
+      "id": "safety_evidence",
+      "title": "Trygghet og dokumentasjon",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_tvangskontroll",
+        "fordypning_krisetrygghet",
+        "fordypning_stress"
+      ],
+      "scenario": "En oppdiktet tjenesteevaluering registrerer mindre selvrapportert stress etter praktisk støtte, men har ufullstendige opplysninger om faktisk sikkerhet og videre tilgang til hjelp.",
+      "tasks": [
+        {
+          "prompt": "Hvilke kunnskapsnivåer må holdes atskilt?",
+          "criterion": "Skill opplevd belastning, dokumenterte handlinger, reell sikkerhet og tjenestetilgang; ikke bruk reaksjoner som bevis for ansvar."
+        },
+        {
+          "prompt": "Hvordan kan evalueringen avdekke mangler i oppfølgingen?",
+          "criterion": "Beskriv sikre, etisk forsvarlige måter å kartlegge tilgjengelighet og kontinuitet på uten å kreve personlige avsløringer."
+        },
+        {
+          "prompt": "Hvilken konklusjon er faglig og etisk forsvarlig?",
+          "criterion": "Rapporter stressendringen og kunnskapshullene; unngå kliniske eller juridiske avgjørelser basert på undervisningsmaterialet."
+        }
+      ],
+      "model": "Lavere rapportert stress er et avgrenset resultat. Det dokumenterer ikke at skadelige handlinger har opphørt eller at faktisk trygghet er oppnådd. Evalueringen trenger egne mål på tilgang og oppfølging, og skal ikke flytte ansvar til den utsattes reaksjoner. Fiktive data kan ikke brukes som individuell sikkerhetsvurdering."
+    },
+    {
+      "id": "therapy_evidence",
+      "title": "Behandlingseffekt, relasjon og forklaring",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "helse",
+        "fordypning_kognitiv_terapi",
+        "fordypning_allianse",
+        "fordypning_psykoanalyse"
+      ],
+      "scenario": "En fiktiv behandlingsstudie sammenligner to metoder. Begge grupper bedres, mens rapportert samarbeidskvalitet og tankeinnhold endres underveis. Gruppene har ulike frafallsmønstre.",
+      "tasks": [
+        {
+          "prompt": "Skill behandlingsutfall fra påstander om mekanismer.",
+          "criterion": "Definer hvilke utfall studien undersøker, og hvilke egne hypoteser som trengs om prosessene."
+        },
+        {
+          "prompt": "Hvordan kan alliansens mulige rolle undersøkes?",
+          "criterion": "Mål mål, oppgaver og relasjon gjentatte ganger; vurder om tidlig bedring kan påvirke senere alliansevurderinger."
+        },
+        {
+          "prompt": "Hvordan påvirker frafall og sammenligningsbetingelser tolkningen?",
+          "criterion": "Undersøk hvem som mangler i dataene, utgangspunkt og design; unngå å erklære like effekter uten egnet sammenligning."
+        }
+      ],
+      "model": "Bedring i begge grupper viser ikke automatisk at metodene er like effektive, og heller ikke at de virker gjennom samme mekanisme. Endring i samarbeid eller tankeinnhold kan undersøkes som mulige prosesser, men tidsrekkefølge og alternative forklaringer må vurderes. Biopsykososiale spørsmål kan utvide analysen, uten å erstatte et presist forskningsdesign."
+    },
+    {
+      "id": "services_history",
+      "title": "Fra institusjonsideal til erfart hjelp",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_institusjoner",
+        "fordypning_omsorg",
+        "fordypning_medvirkning",
+        "fordypning_kriseintervensjon"
+      ],
+      "scenario": "Et oppdiktet arkiv inneholder eldre plantegninger og reglementer, nyere tjenesteplaner og anonymiserte fiktive fortellinger om overganger mellom tjenester.",
+      "tasks": [
+        {
+          "prompt": "Hvordan skiller du historiske kilder fra moderne evaluering?",
+          "criterion": "Dater og vurder kildenes formål; skill planlagt organisering, normative anbefalinger og observerte utfall."
+        },
+        {
+          "prompt": "Hvilke data er nødvendige for å undersøke kontinuitet og medvirkning?",
+          "criterion": "Undersøk faktiske overganger, ansvarsavklaring, forståelig informasjon og erfart innflytelse separat."
+        },
+        {
+          "prompt": "Hva bør en faglig syntese unngå?",
+          "criterion": "Unngå å generalisere én fortelling til alle institusjoner, eller bruke formelle planer som bevis på kvalitet og virkning."
+        }
+      ],
+      "model": "Historiske kilder kan dokumentere organisatoriske idealer, men ikke alene den erfarte omsorgen. Moderne retningslinjer kan beskrive anbefalt praksis, mens tjenestedata og brukerperspektiver kan belyse hva som faktisk skjedde. En god syntese viser hvordan ulike kilder bidrar med forskjellig kunnskap og hvor dokumentasjonen fortsatt er utilstrekkelig."
+    }
+  ]
 }

@@ -86,6 +86,7 @@
       academyModules: Array.isArray(academy.modules) ? academy.modules : [],
       academyExams: Array.isArray(academy.chapter_exams) ? academy.chapter_exams : [],
       academyStudy: academy.study_program && Array.isArray(academy.study_program.chapters) ? academy.study_program : null,
+      academyAdvanced: Array.isArray(academy.advanced_studies) ? academy.advanced_studies : [],
       theoryChapters: Array.isArray(theoryCatalog.chapters) ? theoryCatalog.chapters : [],
       theories: Array.isArray(theoryCatalog.theories) ? theoryCatalog.theories : [],
       theoryIntroduction: String(theoryCatalog.introduction || "").trim(),
@@ -221,6 +222,8 @@
         else if (target === "knowledge") renderKnowledge();
         else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
+        else if (target.startsWith("project:")) {const p=findById(dataCache?.academyAdvanced||[],target.slice(8));if(p)renderAcademyProject(p);else renderAcademyAdvanced();}
+        else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
@@ -1515,6 +1518,7 @@
       <label>Fullførte fagmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1">Start eller fortsett studieprogrammet →</button>`:""}
+      ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1">Videregående fordypningsstudier →</button>`:""}
       <button type="button" class="psychology-room-back" data-open-lab="1">Psykologilaboratoriet →</button>
       ${dataCache?.academyExams?.length?`<button type="button" class="psychology-room-back" data-open-exams="1">Kapittelprøver →</button>`:""}
       <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
@@ -1522,6 +1526,7 @@
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
+    document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
       const module=modules.find(m=>m.id===button.dataset.academyModule);
       if(module) renderAcademyModule(module);
@@ -1544,6 +1549,21 @@
     document.querySelector("[data-study-next]")?.addEventListener("click",e=>openModule(e.currentTarget.dataset.studyNext));
     document.querySelectorAll("[data-study-module]").forEach(button=>button.addEventListener("click",()=>openModule(button.dataset.studyModule)));
     document.querySelectorAll("[data-study-exam]").forEach(button=>button.addEventListener("click",()=>{const exam=findById(exams,button.dataset.studyExam);if(exam)renderAcademyExam(exam,"study");}));
+  }
+
+  function renderAcademyAdvanced(){
+    setActiveSection("academy");
+    const projects=dataCache?.academyAdvanced||[],chapters=dataCache?.theoryChapters||[];
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><h3>Videregående fordypningsstudier</h3><p>Arbeid selvstendig med fiktive forskningsspørsmål. Sammenlign din faglige begrunnelse med vurderingskriteriene og et eksempel på syntese. Dette er ikke formell utdanning eller individuell helsevurdering.</p><p>Ingen personlige svar etterspørres eller lagres. Undervisningsutkastene er ikke uavhengig fagvurdert.</p></section>${chapters.map(ch=>`<section class="psychology-room-section"><h4>${escapeHtml(ch.title)}</h4><div class="academy-grid">${projects.filter(p=>p.chapter===ch.id).map(p=>`<button type="button" class="psychology-room-list-item academy-module" data-advanced-project="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${p.tasks.length} faglige oppgaver · ${p.module_ids.length} tilknyttede moduler</span><span>Åpne fordypningsstudium →</span></button>`).join("")}</div></section>`).join("")}`));
+    bindBack();
+    document.querySelectorAll("[data-advanced-project]").forEach(button=>button.addEventListener("click",()=>{const p=findById(projects,button.dataset.advancedProject);if(p)renderAcademyProject(p);}));
+  }
+  function renderAcademyProject(project){
+    setActiveSection("academy");
+    const modules=(project.module_ids||[]).map(id=>findById(dataCache?.academyModules||[],id)).filter(Boolean);
+    setContent(shell(backButton("advanced")+`<article class="academy-lesson psychology-room-detail"><div class="psychology-room-eyebrow">PSYKOAKADEMIET · FORDYPNINGSSTUDIUM</div><h3>${escapeHtml(project.title)}</h3><p>Fiktiv fagoppgave – ikke uavhengig fagvurdert. Formuler egne svar uten å dele personlige opplysninger.</p><section><h4>Forskningssituasjon</h4><p>${escapeHtml(project.scenario)}</p></section><section><h4>Oppgaver og vurderingskriterier</h4>${project.tasks.map((t,i)=>`<section data-advanced-task><h5>Oppgave ${i+1}</h5><p>${escapeHtml(t.prompt)}</p><details data-advanced-criterion><summary>Vis faglig vurderingskriterium</summary><p>${escapeHtml(t.criterion)}</p></details></section>`).join("")}</section><section><h4>Faglig syntese</h4><details data-advanced-model><summary>Vis eksempel på sammenhengende analyse</summary><p>${escapeHtml(project.model)}</p></details></section><section><h4>Les videre og kontroller kildene</h4><p>Modulene inneholder registrerte forskningsreferanser. Disse er ikke kontrollert på nytt for fordypningsoppgaven.</p><div class="academy-grid">${modules.map(m=>`<button type="button" class="psychology-room-list-item" data-advanced-module="${escapeHtml(m.id)}">${escapeHtml(m.title)} →</button>`).join("")}</div></section></article>`));
+    bindBack();
+    document.querySelectorAll("[data-advanced-module]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.advancedModule);if(m)renderAcademyModule(m,"project:"+project.id);}));
   }
 
   function renderAcademyExams(){

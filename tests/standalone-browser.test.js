@@ -160,6 +160,29 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
+   const advancedBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-advanced]').click();
+   assert.equal(await page.locator('[data-advanced-project]').count(),12);
+   const projects=[{"id":"measurement","modules":["metode","fordypning_klassifikasjon","fordypning_trekk"]},{"id":"mind_models","modules":["fordypning_psykoanalyse","fordypning_atferd","fordypning_kognisjon","fordypning_humanisme","fordypning_bevissthet","fordypning_emosjoner"]},{"id":"decision_lab","modules":["kognisjon","fordypning_arbeidsminne","fordypning_persepsjon"]},{"id":"daily_explanations","modules":["fordypning_attribusjon","fordypning_stress","fordypning_emosjoner"]},{"id":"learning_design","modules":["laring","fordypning_sosial_laring","fordypning_motivasjon"]},{"id":"development_paths","modules":["fordypning_tilknytning","fordypning_identitet","fordypning_sosial_laring","fordypning_grupper"]},{"id":"group_dynamics","modules":["sosial","fordypning_grupper","fordypning_trekk"]},{"id":"access_belonging","modules":["fordypning_ensomhet","fordypning_stigma","fordypning_grupper","fordypning_medvirkning"]},{"id":"recovery_study","modules":["krise","fordypning_sorg","fordypning_kollektiv_krise","fordypning_krisetrygghet"]},{"id":"safety_evidence","modules":["fordypning_tvangskontroll","fordypning_krisetrygghet","fordypning_stress"]},{"id":"therapy_evidence","modules":["helse","fordypning_kognitiv_terapi","fordypning_allianse","fordypning_psykoanalyse"]},{"id":"services_history","modules":["fordypning_institusjoner","fordypning_omsorg","fordypning_medvirkning","fordypning_kriseintervensjon"]}];
+   for(const p of projects){
+    await page.locator('[data-advanced-project="'+p.id+'"]').click();
+    assert.equal(await page.locator('[data-advanced-task]').count(),3);
+    const criterion=page.locator('[data-advanced-criterion]').first();
+    assert.ok(!(await criterion.locator('p').isVisible()));
+    await criterion.locator('summary').click();
+    assert.ok(await criterion.locator('p').isVisible());
+    const model=page.locator('[data-advanced-model]');
+    await model.locator('summary').click();
+    assert.ok(await model.locator('p').isVisible());
+    assert.equal(await page.locator('[data-advanced-module]').count(),p.modules.length);
+    await page.locator('[data-advanced-module]').first().click();
+    assert.ok(await page.locator('[data-academy-reading]').isVisible());
+    await page.locator('[data-psych-back="project:'+p.id+'"]').click();
+    assert.equal(await page.locator('[data-advanced-task]').count(),3);
+    await page.locator('[data-psych-back="advanced"]').click();
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),advancedBefore);
+   await page.locator('[data-psych-back="academy"]').click();
    const examBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('[data-open-exams]').click();
    assert.equal(await page.locator('[data-academy-exam]').count(),6);
