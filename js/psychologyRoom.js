@@ -233,6 +233,7 @@
         else if (target === "workbench") renderWorkbench();
         else if (target === "development") renderDevelopment();
         else if (target === "life-history") renderLifeHistory();
+        else if (target === "followups") renderReflectionFollowUps();
         else if (target === "archive") renderReflectionArchive();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -967,7 +968,7 @@
     });
   }
 
-  function renderWorkbenchEntry(entryId,returnTo="profile") {
+  function renderWorkbenchEntry(entryId,returnTo="profile",focusFollowUp=false) {
     const entry = getWorkbenchEntries().find((item) => item.id === entryId);
     if (!entry) {
       renderProfile();
@@ -983,7 +984,8 @@
       ["actions", "Hva gjorde jeg?"],
       ["next_step", "Hva ville jeg prøve?"]
     ];
-    const followUps = Array.isArray(entry.follow_ups) ? entry.follow_ups : [];
+    const followUps = Array.isArray(entry.follow_ups) ? entry.follow_ups.filter(f=>f&&typeof f==="object") : [];
+    const continuation=reflectionContinuation(entry);
     const originalHtml = originals.map(([key, heading]) =>
       `<div class="psychology-room-note-field"><h4>${escapeHtml(heading)}</h4><p>${escapeHtml(entry[key] || "Ikke fylt ut")}</p></div>`).join("");
     const followUpHtml = followUps.map((item, index) =>
@@ -1039,7 +1041,8 @@
           <p class="psychology-room-muted">Du velger selv løpet. Daglige refleksjoner vises her når løpet er knyttet til situasjonen, uten å endre originalnotatet.</p>
         </section>
         <form id="psychologyRoomWorkbenchFollowUpForm" class="psychology-room-form">
-          <h4>Legg til en oppfølging</h4>
+          <h4 tabindex="-1" data-followup-heading>Legg til en oppfølging</h4>
+          ${continuation.step?`<aside class="reflection-continuation"><h5>Dette skrev du sist at du ville undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
           <label class="psychology-room-textarea-label"><span>1. Hva prøvde du, eller valgte du å ikke gjøre?</span>
             <textarea name="tried" rows="3" maxlength="2400" required></textarea>
           </label>
@@ -1073,6 +1076,7 @@
       </section>
     `));
     bindBack();
+    if(focusFollowUp)document.querySelector("[data-followup-heading]")?.focus();
     document.querySelector("[data-psych-toggle-map]")?.addEventListener("click", (event) => {
       const button = /** @type {HTMLElement} */ (event.currentTarget);
       const result = toggleInnerMap(button.dataset.psychToggleMap);
@@ -1125,6 +1129,38 @@
       window.showToast?.("Oppfølgingen er lagret på denne enheten");
       renderWorkbenchEntry(entry.id,returnTo);
     });
+  }
+
+  // The most recently appended valid follow-up supersedes the original next step.
+  // A blank next step never silently resurrects an earlier intention.
+  function reflectionContinuation(entry){
+    const follow=Array.isArray(entry?.follow_ups)?entry.follow_ups.filter(f=>f&&typeof f==="object"&&!Array.isArray(f)):[];
+    const last=follow[follow.length-1]||entry||{};
+    const value=k=>typeof last[k]==="string"?last[k].trim():"";
+    const rawDate=value("created_at"),timestamp=Date.parse(rawDate);
+    return {step:value("next_step"),newView:follow.length?value("new_view"):"",outcome:follow.length?value("outcome"):"",date:Number.isFinite(timestamp)?rawDate.slice(0,10):"",timestamp:Number.isFinite(timestamp)?timestamp:null,count:follow.length};
+  }
+
+  function renderReflectionFollowUps(){
+    setActiveSection("profile");
+    const entries=getWorkbenchEntries().filter(e=>typeof e.id==="string").map(e=>({entry:e,...reflectionContinuation(e)}));
+    const planned=entries.filter(e=>e.step).length;
+    setContent(shell(backButton("profile")+`<section class="psychology-room-section archive-intro"><div class="psychology-room-eyebrow">MITT PSYKO · TIDLIGERE REFLEKSJONER</div><h3>Ta opp igjen en tråd</h3><p>Her finner du det du selv skrev at du ville undersøke videre. Du bestemmer om, når og hvordan du følger opp. Et tomt neste steg betyr bare at det ikke står en ny intensjon i siste notat, ikke at noe er fullført.</p><p data-followup-summary>${planned} refleksjoner med et skrevet neste steg · ${entries.length} totalt</p><div class="archive-filters"><label>Vis refleksjoner<select id="followup-filter"><option value="planned">Med skrevet neste steg</option><option value="all">Alle refleksjoner</option><option value="none">Uten nytt neste steg</option></select></label><label>Sorter etter siste notat<select id="followup-sort"><option value="new">Nyeste først</option><option value="old">Eldste først</option></select></label></div><p role="status" data-followup-count></p><p class="psychology-room-privacy">Ingen påminnelser sendes automatisk. Ingen ny lagring, analyse eller deling med AHA.</p></section><div class="archive-results" data-followup-results></div>`));
+    bindBack();
+    const filter=document.getElementById("followup-filter"),sort=document.getElementById("followup-sort"),host=document.querySelector("[data-followup-results]");
+    if(!planned)filter.value="all";
+    const draw=()=>{
+      const list=entries.filter(e=>filter.value==="all"||(filter.value==="planned"?Boolean(e.step):!e.step)).sort((a,b)=>{
+        if(a.timestamp===null)return b.timestamp===null?0:1;
+        if(b.timestamp===null)return -1;
+        return sort.value==="old"?a.timestamp-b.timestamp:b.timestamp-a.timestamp;
+      });
+      document.querySelector("[data-followup-count]").textContent=list.length+" av "+entries.length+" refleksjoner";
+      host.innerHTML=list.map(e=>`<article class="archive-item reflection-thread"><p class="psychology-room-note-meta">${escapeHtml(e.date||"Ukjent dato")} · ${e.count} oppfølginger</p><h4>${escapeHtml(e.entry.situation.slice(0,180))}</h4>${e.newView?`<h5>Sist skrevet om ny forståelse</h5><p>${escapeHtml(e.newView)}</p>`:""}${e.step?`<aside class="reflection-continuation"><h5>Mitt sist skrevne neste steg</h5><p>${escapeHtml(e.step)}</p></aside>`:"<p>Ingen ny intensjon skrevet i siste notat.</p>"}<button type="button" class="psychology-room-primary" data-followup-open="${escapeHtml(e.entry.id)}">Skriv en oppfølging →</button><button type="button" class="psychology-room-back" data-followup-read="${escapeHtml(e.entry.id)}">Les hele refleksjonen</button></article>`).join("")||"<p>Ingen refleksjoner samsvarer med filteret.</p>";
+      host.querySelectorAll("[data-followup-open]").forEach(button=>button.addEventListener("click",()=>renderWorkbenchEntry(button.dataset.followupOpen,"followups",true)));
+      host.querySelectorAll("[data-followup-read]").forEach(button=>button.addEventListener("click",()=>renderWorkbenchEntry(button.dataset.followupRead,"followups")));
+    };
+    filter.addEventListener("change",draw);sort.addEventListener("change",draw);draw();
   }
 
   // Archive reads the existing local workbench records. No secondary index, storage or network.
@@ -3066,6 +3102,7 @@
       '<div class="psychology-room-inner-actions">' +
       '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
+      '<button type="button" class="psychology-room-back" data-psych-overview-followups="1">Ta opp igjen en tråd →</button>' +
       '<button type="button" class="psychology-room-back" data-psych-overview-archive="1">Refleksjonsarkiv →</button>' +
       '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
       '<button type="button" class="psychology-room-back" data-open-development="1">Min utvikling →</button>' +
@@ -3091,6 +3128,7 @@
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
     document.querySelector("[data-psych-overview-new]")?.addEventListener("click", renderWorkbench);
     document.querySelector("[data-psych-overview-archive]")?.addEventListener("click",renderReflectionArchive);
+    document.querySelector("[data-psych-overview-followups]")?.addEventListener("click",renderReflectionFollowUps);
     document.querySelector("[data-open-life-history]")?.addEventListener("click",()=>renderLifeHistory());
     document.querySelector("[data-open-development]")?.addEventListener("click",()=>renderDevelopment());
     document.querySelectorAll("[data-psych-open-workbench]").forEach((button) => {
