@@ -529,6 +529,26 @@ for(const [name,engine,options] of [
    assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),lensBefore);
    assert.equal(external.length,lensNetwork);
+   // Explicit linking changes only the original note, never the selected perspective itself.
+   await page.locator('[data-reflection-lenses]').click();
+   await page.locator('#lens-first').selectOption('fordypning_stress');
+   await page.locator('[data-lens-add="stressvurdering"]').click();
+   assert.equal(await page.locator('[data-lens-remove="stressvurdering"]').count(),1);
+   assert.ok(await page.locator('[data-lens-add="stressvurdering"]').isDisabled());
+   assert.deepEqual(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].theory_ids),['stressvurdering']);
+   await page.locator('[data-psych-back^="note:"]').click();
+   assert.match(await page.locator('[data-reflection-link-count]').innerText(),/1 selvvalgte/);
+   await page.locator('[data-reflection-lenses]').click();
+   assert.equal(await page.locator('#lens-first').inputValue(),'fordypning_stress');
+   await page.locator('#lens-second').selectOption('fordypning_attribusjon');
+   await page.locator('[data-lens-add="hverdagsattribusjon_og_vaner"]').click();
+   assert.deepEqual(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].theory_ids),['stressvurdering','hverdagsattribusjon_og_vaner']);
+   await page.locator('[data-lens-remove="stressvurdering"]').click();
+   await page.locator('[data-lens-remove="hverdagsattribusjon_og_vaner"]').click();
+   assert.equal(await page.evaluate(()=>Object.hasOwn(window.PsychologyRoom.getWorkbenchEntries()[0],'theory_ids')),false);
+   await page.locator('[data-psych-back^="note:"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),lensBefore);
+   assert.equal(external.length,lensNetwork);
    const beforeHandoff=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const externalBefore=external.length;
    await page.evaluate(()=>{
