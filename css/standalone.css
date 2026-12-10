@@ -270,3 +270,15 @@ body:has(.psykorom-app.is-open){overflow:hidden;}
 @media(max-width:600px){.psyko-portals{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-stage-copy{max-width:85%;}.psyko-stage{min-height:190px;}.psyko-art{opacity:.45;}.psyko-portals button>span{height:64px;}.psyko-portals svg{width:32px;height:32px;}.psyko-home-v2{gap:12px;}}
 @media(min-width:900px) and (orientation:landscape){.psykorom-app .psychology-room-panel{grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);}.psykorom-app .psychology-room-header{grid-column:1/-1;}.psykorom-app .psychology-room-footer{grid-column:1;grid-row:2;display:flex;flex-direction:column;justify-content:flex-start;gap:12px;padding:16px 8px;}.psykorom-app .psychology-room-content{grid-column:2;grid-row:2;}.psyko-stage{min-height:clamp(170px,33dvh,320px);}}
 @media(prefers-reduced-motion:reduce){.psyko-home-v2 *{animation:none!important;transition:none!important;}}
+
+/* Four destinations: comfortable touch targets and consistent active indication. */
+.psykorom-app .psychology-room-footer{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;}
+.psykorom-app .psychology-room-footer button{min-height:52px;min-width:0;font-size:12px;background:transparent;border:0;border-radius:15px;color:#b9b5c8;white-space:normal;}
+.psykorom-app .psychology-room-footer button[aria-current="page"]{background:#29263b;color:#e1d4ff;border:0;}
+.psykorom-app .psychology-room-footer button svg{width:24px;height:24px;filter:none;}
+.psykorom-app .psychology-room-header .psychology-room-kicker{display:none;}
+.psykorom-app .psychology-room-header h1{font-size:26px;margin:0;}
+.psykorom-app .psychology-room-header-logo{font-size:26px;}
+.psykorom-app .psyko-portals button:focus-visible,.psykorom-app .psyko-room-back:focus-visible{outline:2px solid #e1d4ff;outline-offset:4px;}
+@media(min-width:900px) and (orientation:landscape){.psykorom-app .psychology-room-footer button{width:100%;min-height:64px;}}
+@media(max-height:720px) and (orientation:landscape){.psyko-home-v2{gap:12px;}.psyko-stage{min-height:170px;padding-block:18px;}.psyko-stage-copy h2{font-size:clamp(30px,5vw,48px);}.psyko-portals button>span{height:65px;}}
