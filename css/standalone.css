@@ -224,3 +224,12 @@ button { cursor: pointer; }
 :is(.academy-lesson,#tutor-content) button:disabled { opacity:.55; cursor:default; }
 [data-study-chapter] progress { width:100%; height:12px; accent-color:#5484ec; }
 @media(max-width:560px) { .academy-entry-actions,.academy-directory .research-filters { grid-template-columns:minmax(0,1fr); } }
+
+/* Multilingual navigation preview; untranslated articles retain Norwegian LTR. */
+.psykorom-app .psychology-room-header { flex-wrap: wrap; }
+.psyko-language-picker { margin-inline-start: auto; display: grid; gap: 3px; min-width: 0; max-width: 45%; font-size: 12px; }
+.psyko-language-picker select { min-height: 44px; max-width: 100%; width: 100%; padding: 5px 8px; border-radius: 8px; border: 1px solid #435879; color: #f1f5fb; background: #111b29; font: inherit; font-size: 15px; }
+.psyko-language-notice { max-width: 1060px; margin: 12px auto 0; padding-inline: 20px; font-size: 14px; color: #c5d7ff; }
+.psyko-language-notice[hidden] { display:none; }
+.psykorom-app .psychology-room-footer button span { overflow-wrap: anywhere; }
+.psykorom-app .psychology-room-footer[dir="rtl"] button { text-align: center; }
