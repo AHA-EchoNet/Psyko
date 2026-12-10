@@ -2,7 +2,7 @@
 
 Selvstendig fagrom for psykologi og refleksjon. Kilde: [History Go](https://github.com/Paradispartiet/History-Go).
 
-Migrering under utvikling. Ikke helsehjelp eller diagnostikk. Ingen private brukerdata i GitHub. Lokal nettleserlagring er separat fra History Go; kryptert eksport/import må testes før overgang.
+Selvstendig produksjonsapp. Ikke helsehjelp eller diagnostikk. Ingen private brukerdata i GitHub. Lokal nettleserlagring er separat fra History Go; flytting av egne data krever manuell kryptert eksport/import.
 
 ## Kilderevisjoner
 - `js/psychologyRoom.js`: d95105bd44ea96f916c2039d392c39c8b9d96237
@@ -18,16 +18,21 @@ Migrering under utvikling. Ikke helsehjelp eller diagnostikk. Ingen private bruk
 
 ## Overføring til AHA-EchoNet
 
-Repository-eierskapet er overført 10. desember 2026. [AHA-EchoNet/Psyko](https://github.com/AHA-EchoNet/Psyko) har fortsatt repository-ID `1488290808`; eksisterende PR #22 er bevart. Den forventede Pages-adressen er https://aha-echonet.github.io/Psyko/; faktisk publisering og funksjon må bekreftes før eksterne innganger endres.
+Repository-eierskapet er overført 10. desember 2026. [AHA-EchoNet/Psyko](https://github.com/AHA-EchoNet/Psyko) har fortsatt repository-ID `1488290808`; eksisterende PR #22 er bevart. Produksjonsadressen er https://aha-echonet.github.io/Psyko/. AHA bruker https://echonetaha.github.io/AHA-EchoNet/. Begge appene er publisert; [produksjonstest 48493867323](https://github.com/EchoNetAHA/AHA-EchoNet/actions/runs/48493867323) bestod 6/6 nettlesertester med syntetiske data.
 
 ### Sjekkliste for trygg overgang
 
 - [x] Bekreft eierskap, repository-ID og tilgang hos AHA-EchoNet.
-- [ ] Kontroller at Settings → Pages bruker GitHub Actions, og kjør Psyko Pages dersom nødvendig.
-- [ ] Kontroller at den publiserte adressen åpner Psyko og at JS, CSS og fagdata lastes.
-- [ ] Test på iPad med syntetiske data, inkludert navigasjon, kryptert eksport/import og gjenoppretting i et tomt lokalt arkiv.
-- [ ] Kontroller AHA-kontohvelvets separate pilot og eventuelle autentiserings-/redirect-innstillinger. Standalone-appen bruker lokal lagring; ikke anta at den har aktiv AHA-innlogging.
-- [ ] Oppdater innganger fra AHA og History Go først etter bekreftet publisering.
+- [x] Bekreftet GitHub Actions-publisering: [Psyko Pages](https://github.com/AHA-EchoNet/Psyko/actions/runs/48310146888).
+- [x] Bekreftet produksjonsadresse og initialisering via AHA-produksjonstesten.
+- [x] Automatiserte Chromium- og iPad WebKit-tester med syntetisk eksport/import og tomt lokalt arkiv (Psyko Pages-verifisering). Fysisk iPad er ikke testet her.
+- [x] Oppdatert inngang fra AHA og returlenke til kontohvelvet; gammel History Go-inngang beholdt for dataeksport.
+- [ ] Kontroller øvrige History Go-innganger og eventuell fysisk iPad-test.
+- [ ] Verifiser separat kontohvelvpilot med godkjent innlogget testkonto og syntetisk fil. Standalone-appen har ikke automatisk AHA-innlogging eller synkronisering.
+
+### Manuell innsiktsoverføring
+
+Kopier kun en selvvalgt kort tekst. Åpne AHA separat, lim inn teksten selv og gi samtykke før lokal lagring. Ingen privat tekst følger lenken, og ingen automatisk overføring eller kontosynkronisering er aktivert.
 
 ### Brukerdata
 

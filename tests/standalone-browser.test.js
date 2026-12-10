@@ -215,6 +215,35 @@ for(const [name,engine,options] of [
    await page.locator('#psychologyRoomTitle').waitFor();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'Synthetic paper boat test');
    await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   const handoff=page.locator('[data-psych-open-aha-manually]');
+   assert.equal(await handoff.getAttribute('href'),'https://echonetaha.github.io/AHA-EchoNet/psykologi.html');
+   assert.equal(await handoff.getAttribute('target'),'_blank');
+   assert.equal(await handoff.getAttribute('rel'),'noopener noreferrer');
+   assert.equal(await handoff.getAttribute('referrerpolicy'),'no-referrer');
+   const selected=page.locator('#psychologyRoomAhaShareForm [name="selected_insight"]');
+   assert.equal(await selected.inputValue(),'','private note must not be prefilled');
+   const beforeHandoff=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const externalBefore=external.length;
+   await page.evaluate(()=>{
+     window.__syntheticCopied=null;
+     Object.defineProperty(navigator,'clipboard',{configurable:true,value:{
+       writeText:async text=>{window.__syntheticCopied=text;}
+     }});
+   });
+   await selected.fill('Synthetic selected insight only');
+   assert.equal(await page.evaluate(()=>window.__syntheticCopied),null);
+   await page.locator('[data-psych-copy-aha]').click();
+   assert.equal(await page.evaluate(()=>window.__syntheticCopied),'Synthetic selected insight only');
+   assert.match(await page.locator('#psychologyRoomAhaShareStatus').innerText(),/Åpne AHA separat/);
+   assert.equal(await handoff.getAttribute('href'),'https://echonetaha.github.io/AHA-EchoNet/psykologi.html');
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeHandoff);
+   assert.equal(external.length,externalBefore,'copying must make no network requests');
+   assert.equal(context.pages().length,1,'copying must not open a window');
+   await page.locator('[data-psych-nav="profile"]').click();
+   const vault=page.locator('#psychologyAccountVaultPilot a');
+   assert.equal(await vault.getAttribute('href'),'https://echonetaha.github.io/AHA-EchoNet/psykologi-vault.html');
+   assert.equal(await vault.getAttribute('rel'),'noopener noreferrer');
    await page.locator('[data-psych-overview-map]').click();
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
