@@ -1122,6 +1122,15 @@
           "https://www.who.int/publications/b/68103",
           "https://www.testingstandards.net/about.html"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Begge fagområdene undersøker hvordan systematiske vurderinger kan gi et begrunnet og sammenlignbart kunnskapsgrunnlag. De deler et behov for å skille enighet fra gyldighet.",
+        "difference": "Klassifikasjon organiserer kliniske kategorier og beslutningskriterier. Psykometri undersøker kvaliteten på målinger og tolkningen av skårer. En kategori er ikke det samme som en målt dimensjon.",
+        "synthesis": "Psykometriske undersøkelser kan belyse hvor konsistent et instrument som inngår i en klinisk vurdering fungerer. Klassifikasjonens gyldighet krever samtidig egne kliniske og vitenskapelige argumenter.",
+        "question": "To vurderere velger samme kategori etter å ha brukt et spørreskjema. Hva kan vi konkludere om henholdsvis enighet og validitet?",
+        "model_answer": "Enigheten viser samsvar i dette tilfellet, ikke nødvendigvis god reliabilitet i et større utvalg. Validitet krever uavhengig støtte for tolkningen; det korte eksemplet gir heller ikke grunnlag for en klinisk diagnose."
       }
     },
     {
@@ -1207,6 +1216,15 @@
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
           "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Begge tradisjonene undersøker prosesser som ikke uten videre kan observeres direkte. De utfordrer forestillingen om at menneskers eksplisitte beskrivelser uttømmer alle forklaringer på handling.",
+        "difference": "Psykoanalytisk teori bruker blant annet klinisk fortolkning og hypoteser om ubevisste konflikter. Kognitiv psykologi undersøker avgrensede prosesser som oppmerksomhet og hukommelse gjennom etterprøvbare oppgaver.",
+        "synthesis": "En fortolkning kan inspirere et konkret forskningsspørsmål om hvilke opplysninger som huskes eller overses. Det krever en selvstendig operasjonalisering, og et kognitivt funn om hukommelse beviser ikke en psykoanalytisk konfliktmekanisme.",
+        "question": "En fiktiv deltaker husker ikke en detalj i en fortelling. Hvordan kan vi skille en fortolkning om konflikt fra en hypotese om begrenset oppmerksomhet?",
+        "model_answer": "En forsker kan variere oppmerksomhetskravene og måle senere gjenhenting. En konfliktfortolkning må gi egne etterprøvbare forventninger og vurderes mot alternativer. Manglende hukommelse alene avgjør ikke hvilken forklaring som er riktig."
       }
     },
     {
@@ -1291,6 +1309,15 @@
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
           "https://pubmed.ncbi.nlm.nih.gov/18453460/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Begge perspektiver kan belyse variasjon i handlinger og vurderinger. De behøver ikke være uforenlige selv om de prioriterer ulike forklaringsnivåer.",
+        "difference": "Femfaktormodellen beskriver individuelle forskjeller på relativt stabile dimensjoner. Sosial identitetsteori undersøker hvordan identifikasjon med grupper kan påvirke vurderinger i bestemte sammenhenger.",
+        "synthesis": "En person kan vise et relativt stabilt mønster av sosial aktivitet samtidig som gruppenormer påvirker handlingen i én bestemt situasjon. Samspillet mellom trekk og gruppetilhørighet kan undersøkes empirisk.",
+        "question": "Hvordan kan en studie undersøke om endret gruppetilhørighet påvirker samarbeid uavhengig av deltakernes trekkprofiler?",
+        "model_answer": "Mål trekk med et begrunnet instrument, varier gruppebetingelsen og sammenlign samarbeidsmål. Det er også nødvendig å undersøke om deltakerne faktisk identifiserer seg med gruppen."
       }
     },
     {
@@ -1376,6 +1403,15 @@
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
           "https://plato.stanford.edu/entries/perception-problem/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Begge perspektivene undersøker hvordan informasjon brukes i pågående aktiviteter. Oppmerksomhet og oppgavebetingelser kan ha betydning for begge typer prosesser.",
+        "difference": "Persepsjonsteorier undersøker hvordan sanseinformasjon blir til eller gir tilgang til oppfatninger av omgivelsene. Arbeidsminnemodeller undersøker midlertidig tilgjengelig informasjon som holdes og bearbeides under oppgaver.",
+        "synthesis": "Et forsøk kan undersøke om et visuelt inntrykk oppfattes forskjellig når deltakeren samtidig må holde annen informasjon tilgjengelig. Forskjellen kan belyse samspill uten at persepsjon og arbeidsminne blir samme begrep.",
+        "question": "En deltaker gjenkjenner en figur umiddelbart, men klarer ikke beskrive den etter en kort distraksjon. Hvilke prosesser kan ha bidratt?",
+        "model_answer": "Den første responsen kan belyse persepsjon, mens den senere oppgaven også krever bevaring og gjenhenting. Kontroller distraksjon, eksponering og responskrav før en mekanisme tilskrives forskjellen."
       }
     },
     {
@@ -1461,6 +1497,15 @@
           "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
           "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Begge teoriene undersøker utvikling i samspill med andre mennesker. Erfaringer med omsorgspersoner kan være relevante for både relasjonelle forventninger og lærte handlinger.",
+        "difference": "Tilknytningsteori undersøker blant annet nærhetssøking og trygg utforskning. Sosial læring undersøker observasjon av modeller, utførelse av handlinger og forventninger om mestring.",
+        "synthesis": "En omsorgsperson kan både være en kilde til trygghet i et ukjent miljø og vise hvordan en oppgave utføres. Disse funksjonene kan bidra på forskjellige måter, men må måles separat.",
+        "question": "Et barn nærmer seg en ny leke etter å ha sett en voksen bruke den. Hvilke opplysninger ville skille modellæring fra en hypotese om trygg utforskning?",
+        "model_answer": "Undersøk effekten av demonstrasjon og omsorgspersonens tilgjengelighet separat, med etisk forsvarlige observasjoner. Én lekesituasjon kan ikke klassifisere barnets tilknytning."
       }
     },
     {
@@ -1546,6 +1591,15 @@
           "https://www.who.int/news-room/questions-and-answers/item/social-connection",
           "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Begge perspektivene undersøker menneskets forhold til sosiale fellesskap og hvorfor relasjoner kan få psykologisk betydning.",
+        "difference": "Sosial identitetsteori undersøker blant annet gruppetilhørighet og selvkategorisering. Ensomhetsforskning undersøker subjektiv mangel på ønskede forbindelser, som ikke er identisk med antall kontakter eller gruppemedlemskap.",
+        "synthesis": "Et fellesskap kan gi en person sterk gruppeidentifikasjon uten å dekke behovet for fortrolighet. Forskning kan undersøke gruppeidentifikasjon, nettverk og opplevd nærhet som egne dimensjoner.",
+        "question": "En deltaker identifiserer seg sterkt med et idrettslag, men rapporterer ensomhet. Hvorfor er ikke dette en motsetning mellom teoriene?",
+        "model_answer": "Identifikasjon med en gruppe sier ikke automatisk noe om tilfredshet med nære relasjoner. Undersøk hva deltakeren mener mangler, fremfor å anta at gruppetilhørighet utelukker ensomhet."
       }
     },
     {
@@ -1630,6 +1684,15 @@
           "https://www.who.int/publications/i/item/9789241548205",
           "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kollektiv_krise_flerniva",
+        "shared": "Begge perspektivene undersøker hvordan belastende hendelser påvirker menneskers tilgang til ressurser, tjenester og sosial støtte.",
+        "difference": "Kollektiv kriseforskning undersøker flere nivåer og forløp etter en felles hendelse. Trygghetsperspektivet retter oppmerksomheten mot beskyttelse, opplevd sikkerhet, informasjon og praktisk støtte.",
+        "synthesis": "En evaluering av en fiktiv kommunal hjelpetjeneste kan undersøke både overordnet tilgjengelighet og hvordan ulike grupper faktisk opplever sikkerhet og støtte. Det kan avdekke forskjeller mellom planlagt og erfart hjelp.",
+        "question": "Et hjelpetilbud er formelt opprettet i hele kommunen. Hvordan kan forskeren undersøke om det også har bidratt til trygghet?",
+        "model_answer": "Kartlegg faktisk tilgang, reelle sikkerhetsforhold og innbyggernes erfaringer separat, på flere tidspunkter. Formell dekning er ikke et bevis for at behov er oppfylt eller at tryggheten er forbedret."
       }
     },
     {
@@ -1714,6 +1777,15 @@
           "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
           "https://www.who.int/publications/i/item/9789240025707"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behandling_omsorg_relationshistorie",
+        "shared": "Begge perspektiver undersøker kvaliteten på helsetjenester, blant annet hvordan mennesker møtes og hvordan samarbeid organiseres.",
+        "difference": "Omsorgsperspektivet undersøker blant annet praktisk hjelp, relasjon og kontinuitet. Medvirkningsperspektivet undersøker forståelig informasjon, personens mål og innflytelse over beslutninger.",
+        "synthesis": "En tjeneste kan ha god kontinuitet uten at personen får tilstrekkelig innflytelse på innholdet. Omvendt kan en god beslutningssamtale etterfølges av manglende oppfølging. Begge kvalitetsdimensjoner må undersøkes.",
+        "question": "En oppfølgingsplan er underskrevet og gjennomført. Hvilken informasjon mangler for å kunne vurdere reell medvirkning?",
+        "model_answer": "Undersøk hvilke alternativer som ble presentert, om informasjonen var forståelig, og hvordan personens mål og ønsker påvirket beslutningen. Gjennomført plan og opplevd innflytelse er forskjellige mål."
       }
     },
     {
@@ -1800,6 +1872,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/21521609/",
           "https://plato.stanford.edu/entries/consciousness/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Begge perspektiver undersøker informasjonsbearbeiding gjennom systematiske oppgaver og modeller som må vurderes mot observerbare resultater.",
+        "difference": "Kognitiv psykologi undersøker et bredt spekter av prosesser, også prosesser som ikke er bevisst rapportert. Globalt arbeidsrom retter seg mer spesifikt mot hvordan informasjon blir bredt tilgjengelig for samordnet bruk.",
+        "synthesis": "En kognitiv prosessmodell kan gi hypoteser om prestasjon uten eksplisitt rapportering. En bevissthetsteori kan i tillegg undersøke når informasjonen blir tilgjengelig for flere oppgaver; forholdet krever empirisk testing.",
+        "question": "En deltaker viser en liten prestasjonsforskjell mellom to stimuli uten å rapportere å ha sett dem. Hva er det relevante skillet mellom perspektivene?",
+        "model_answer": "Prestasjon kan gi informasjon om bearbeiding, mens manglende rapportering ikke alene fastslår fravær av subjektiv erfaring. Undersøk rapportkrav, oppmerksomhet og alternative modeller."
       }
     },
     {
@@ -1883,6 +1964,15 @@
           "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
           "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Begge tradisjoner søker systematiske sammenhenger mellom oppgavebetingelser og observerbare handlinger. De kan bruke kontrollerte forsøk som metode.",
+        "difference": "Operant behaviorisme beskriver blant annet endringer i handlinger under ulike konsekvensbetingelser. Kognitiv psykologi formulerer også hypoteser om mellomliggende mentale prosesser som forventning, oppmerksomhet og representasjon.",
+        "synthesis": "Et læringsforsøk kan registrere hvor ofte en handling gjentas samtidig som forskeren tester en modell for hvilke forventninger deltakeren har dannet. Forventning må måles eller testes selvstendig.",
+        "question": "To modeller for læring forutsier samme antall riktige svar. Hvordan kan forskeren skille dem?",
+        "model_answer": "Utled ulike prediksjoner for nye betingelser, for eksempel når tidligere lærte sammenhenger endres. Sammenlign respons, reaksjonstid og feilmønstre der modellene gir forskjellige forventninger."
       }
     },
     {
@@ -1967,6 +2057,15 @@
           "https://doi.org/10.1037/h0045357",
           "https://doi.org/10.1037/h0054346"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Begge tradisjoner kan undersøke betingelser som har betydning for menneskelig utvikling og endring, men bruker forskjellige begreper og forklaringsspørsmål.",
+        "difference": "Behaviorismen undersøker observerbare handlinger og læringsbetingelser. Humanistisk psykologi fremhever blant annet subjektiv erfaring, mening og kvaliteten på relasjoner.",
+        "synthesis": "En undervisningssituasjon kan undersøkes både ved å registrere endring i deltakelse og ved å spørre hvordan eleven opplever respekt og mening. Ingen av datatypene kan uten videre erstatte den andre.",
+        "question": "En elev deltar oftere etter en endring i undervisningen. Er dette tilstrekkelig til å konkludere om økt opplevd mening?",
+        "model_answer": "Nei. Registrert deltakelse viser en atferdsendring. Elevens erfaring må undersøkes særskilt, og eventuelle årsakspåstander om endringen krever sammenlignbare betingelser."
       }
     },
     {
@@ -2051,6 +2150,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/9457784/",
           "https://pubmed.ncbi.nlm.nih.gov/12212647/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Begge teoriene undersøker hvordan situasjon, fortolkning og respons kan henge sammen. De åpner for at prosessene endres etter hvert som en situasjon utvikler seg.",
+        "difference": "Stressvurderingsmodellen spør hva som står på spill og hvilke ressurser personen vurderer som tilgjengelige. Gross' modell undersøker hvor i følelsesforløpet forskjellige reguleringsstrategier kan virke.",
+        "synthesis": "Endret informasjon om en situasjon kan påvirke vurderingen av krav og samtidig endre følelsesforløpet. Det er mulig å undersøke begge perspektivene, men en endret vurdering er ikke automatisk en bevisst reguleringsstrategi.",
+        "question": "En fiktiv student blir roligere etter å ha fått vite at oppgaven kan utsettes. Hva må undersøkes for å skille de to forklaringene?",
+        "model_answer": "Undersøk hvordan faktiske krav, opplevde mestringsressurser, fortolkning og følelsesrespons endret seg. En mindre krevende situasjon kan forklare reaksjonen uten at studenten aktivt regulerte følelsen."
       }
     },
     {
