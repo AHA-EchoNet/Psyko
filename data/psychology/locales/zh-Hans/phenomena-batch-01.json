@@ -1,0 +1,508 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 15,
+    "total": 26
+  },
+  "description": "Psyko 的心理现象、认知模式和自助概念。",
+  "safety_note": "本内容用于自助、心理教育和反思，不能替代医疗或心理健康服务。",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "灾难化思维",
+      "category": "kognitivt_monster",
+      "short": "思维直接跳到最糟糕的可能结果。",
+      "description": "灾难化思维可能类似心理警报，把潜在问题迅速解读为即将发生的危机。即使结果尚不明确，也可能将不确定性视为危险。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "tankelesing",
+      "title": "读心式推断",
+      "category": "kognitivt_monster",
+      "short": "缺乏明确证据却假定自己知道他人在想什么。",
+      "description": "这种模式可能与社交中的不确定感有关，即用自己的假设填补对他人想法的未知部分。区分对方实际说过的话和自己的解读可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "非黑即白思维",
+      "category": "kognitivt_monster",
+      "short": "把事情理解为彻底成功或完全失败。",
+      "description": "这种模式可能类似忽略细微差别的二元判断。即使是小错误，也可能被视为一切都失败了的证据。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "过度概括",
+      "category": "kognitivt_monster",
+      "short": "把一次事件变成关于总是如此或从不如此的规则。",
+      "description": "过度概括可能反映出对单一经验赋予了过多的解释作用。寻找不符合这条规则的例外可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "negativt_filter",
+      "title": "负面过滤",
+      "category": "kognitivt_monster",
+      "short": "把全部注意力集中在负面信号上，忽略其他细节。",
+      "description": "负面过滤可能类似一种选择性注意，即低估进展顺利的方面。这可能与压力、自我批评或长期警觉有关。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "应该式思维",
+      "category": "kognitivt_monster",
+      "short": "内在规则变成不顾具体情境的严格要求。",
+      "description": "这种模式可能反映出僵化的标准。可以思考这些要求是在帮助自己前进，还是让自己陷入停滞。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "情绪化推理",
+      "category": "kognitivt_monster",
+      "short": "把某种感受当作事实的证据。",
+      "description": "情绪是信号，并非最终答案。情绪化推理可能把身体的唤醒状态与对现实的判断混为一谈。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "personalisering",
+      "title": "个人化",
+      "category": "kognitivt_monster",
+      "short": "为他人的反应承担过多责任。",
+      "description": "个人化可能使你把中性的事件理解为自己造成的。这可能与过度的责任感有关。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "消极预测",
+      "category": "kognitivt_monster",
+      "short": "假定未来会出现负面结果，仿佛结果已经确定。",
+      "description": "这种模式可能类似提前作出判断：在实际检验情境之前，就已经为失败做好准备。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "确认偏误",
+      "category": "bias",
+      "short": "寻找支持自己已有信念的线索。",
+      "description": "确认偏误可能让人忽略反面证据。同时考察支持和反对自己解读的证据可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "负面偏向",
+      "category": "bias",
+      "short": "赋予负面事件比正面事件更大的权重。",
+      "description": "这种偏向可能反映出威胁评估优先于学习，也可能与持续的唤醒状态有关。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "可得性启发法",
+      "category": "bias",
+      "short": "认为容易回忆起来的事情更有可能发生。",
+      "description": "鲜明的记忆可能主导判断。考察基础发生率可能有所帮助：这种事情实际上多久发生一次？",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "认知失调",
+      "category": "mestring",
+      "short": "思想、选择和价值观彼此不一致。",
+      "description": "认知失调可能表现为内在紧张感。自我反思可能帮助你更诚实地重新审视自己的行为或解读。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "ruminasjon",
+      "title": "反刍思维",
+      "category": "kognitivt_monster",
+      "short": "反复思考却在原地打转，无法解决问题。",
+      "description": "反刍思维可能类似在脑海中反复回顾同一主题，却没有转化为行动。记录反刍思维的日记可以帮助长期观察这种模式。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "回避行为的强化",
+      "category": "mestring",
+      "short": "回避带来短期缓解，却造成长期限制。",
+      "description": "这种模式可能涉及负强化：当下的不适减少，但恐惧日后可能持续或增加。可以考虑探索迈向所恐惧情境的小幅、安全且适当的步骤。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    }
+  ]
+}
