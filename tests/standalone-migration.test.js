@@ -177,3 +177,16 @@ test('academy modules have valid existing chapter and resource references',()=>{
   for(const q of m.questions){assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);}
  }
 });
+
+
+test('chapter exams cover every module with independent questions and feedback',()=>{
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const exams=data.chapter_exams;
+ assert.equal(exams.length,6);
+ assert.equal(new Set(exams.map(e=>e.id)).size,6);
+ const questions=exams.flatMap(e=>e.questions);
+ assert.equal(questions.length,35);
+ assert.deepEqual(questions.map(q=>q.module_id).sort(),data.modules.map(m=>m.id).sort());
+ assert.equal(new Set(questions.map(q=>q.prompt)).size,35);
+ for(const e of exams){assert.equal(e.editorial_state,'draft_not_independently_reviewed');assert.equal(e.questions.length,data.modules.filter(m=>m.chapter===e.chapter).length);for(const q of e.questions){assert.ok(data.modules.some(m=>m.id===q.module_id&&m.chapter===e.chapter));assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);assert.equal(new Set(q.options).size,3);assert.equal(new Set(q.feedback).size,3);assert.ok(q.feedback.every(f=>f.length>=25));assert.ok(!data.modules.flatMap(m=>m.questions).some(x=>x.prompt===q.prompt));}}
+});
