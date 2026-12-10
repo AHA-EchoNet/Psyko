@@ -129,7 +129,7 @@ test('academy modules have valid existing chapter and resource references',()=>{
   assert.ok(m.lesson.source_urls.every(url=>theory.reference_links.some(r=>r.url===url)));
  }
  const compared=academy.modules.filter(m=>m.comparison);
- assert.deepEqual(compared.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner"].sort());
+ assert.deepEqual(compared.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"].sort());
  assert.equal(new Set(compared.map(m=>m.chapter)).size,theories.chapters.length);
  for(const m of compared){
   const c=m.comparison, theory=theories.theories.find(t=>t.id===m.theory);
