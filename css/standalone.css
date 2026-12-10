@@ -196,3 +196,31 @@ button { cursor: pointer; }
 .psyko-workspace-arrow { color:var(--psyche-accent);text-align:right;line-height:1.5; }
 @media(min-width:900px){.psyko-workspace-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:560px){.psyko-workspace-grid{grid-template-columns:minmax(0,1fr);}.psyko-workspace-tile{min-height:92px;padding:12px;}}
+
+/* Academy 14.1: a clear learning directory, readable tasks and touch controls. */
+.academy-entry-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin:18px 0 28px; }
+.academy-entry-actions > button { min-height:52px; margin:0; white-space:normal; overflow-wrap:anywhere; }
+.academy-entry-actions > [data-open-study] { grid-column:1/-1; }
+.academy-directory { min-width:0; }
+.academy-directory h4 { font-size:clamp(20px,3vw,25px); margin:0; }
+.academy-directory .research-filters { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.academy-directory [data-academy-filter-count] { color:var(--psyche-muted); font-size:14px; }
+.academy-directory [data-academy-module][hidden],.academy-directory [data-academy-empty][hidden] { display:none; }
+.academy-lesson :is(p,li),#tutor-content :is(p,li) { font-size:clamp(16px,2vw,18px); line-height:1.7; overflow-wrap:anywhere; }
+.academy-lesson :is(h4,h5),#tutor-content :is(h4,h5) { line-height:1.35; }
+.academy-lesson h5,#tutor-content h5 { font-size:18px; }
+.academy-lesson details,#tutor-content details { min-width:0; margin:12px 0; }
+.academy-lesson summary,#tutor-content summary,[data-study-chapter] summary { display:list-item; cursor:pointer; padding:12px; min-height:44px; box-sizing:border-box; border:1px solid var(--psyche-border); border-radius:8px; color:var(--psyche-accent); }
+:is(.academy-lesson,#tutor-content) .psychology-room-question { min-width:0; display:grid; gap:10px; }
+:is(.academy-lesson,#tutor-content) .psychology-room-question legend { max-width:100%; overflow-wrap:anywhere; font-weight:650; }
+:is(.academy-lesson,#tutor-content) .psychology-room-question label { display:flex; gap:10px; align-items:flex-start; min-height:48px; padding:12px; background:#152033; border-radius:8px; line-height:1.5; }
+:is(.academy-lesson,#tutor-content) .psychology-room-question input { flex:none; margin-top:4px; accent-color:#5484ec; }
+:is(.academy-lesson,#tutor-content) [role="status"]:not(:empty) { padding:12px; border-left:3px solid #5484ec; background:#182232; }
+:is(.academy-lesson,#tutor-content) [role="status"]:empty { display:none; }
+#tutor-module { min-width:0; width:100%; min-height:48px; padding:12px; background:#111b29; color:var(--psyche-text); border:1px solid #435879; border-radius:8px; font:inherit; }
+[data-tutor-mode] { min-height:48px; }
+[data-tutor-mode][aria-pressed="true"] { background:#2459cc; color:white; border-color:#8ab1ff; }
+:is(.academy-lesson,#tutor-content) button { min-height:44px; max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+:is(.academy-lesson,#tutor-content) button:disabled { opacity:.55; cursor:default; }
+[data-study-chapter] progress { width:100%; height:12px; accent-color:#5484ec; }
+@media(max-width:560px) { .academy-entry-actions,.academy-directory .research-filters { grid-template-columns:minmax(0,1fr); } }
