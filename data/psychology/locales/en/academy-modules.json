@@ -1,0 +1,130 @@
+{
+  "locale": "en",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "Psychology as a science",
+      "goal": "Distinguish measurement, theory and valid conclusions.",
+      "case": "A school uses a new questionnaire. Students give roughly the same answers on two occasions, but no one has examined whether the questionnaire actually measures what the school intends.",
+      "questions": [
+        {
+          "prompt": "What do consistent answers primarily tell us?",
+          "options": [
+            "The measurement may be reliable.",
+            "The questionnaire is diagnostically valid.",
+            "All students have the same characteristics."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Stability is one form of reliability.",
+            "Validity requires its own evidence.",
+            "Similar measurement properties do not mean that people are alike."
+          ]
+        },
+        {
+          "prompt": "What should be investigated next?",
+          "options": [
+            "Only how quickly students answer.",
+            "Whether the interpretation of the score is valid for its intended purpose.",
+            "Whether all scores are high."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Speed does not in itself demonstrate validity.",
+            "Validity concerns the justification for interpretation and use.",
+            "High scores do not prove that the intended construct is being measured."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From characteristic to measurement",
+            "paragraphs": [
+              "Psychological constructs such as concentration and motivation cannot be read directly from a person. Researchers therefore select observable indicators, such as responses to tasks. A score is the result of this operationalization, not the characteristic itself. Two different instruments may emphasize different aspects of the same construct.",
+              "An important distinction is between reliability, which concerns consistency, and validity, which concerns how well evidence supports a particular interpretation and use. A stable score is not necessarily a relevant score."
+            ]
+          },
+          {
+            "title": "How is a measurement evaluated?",
+            "paragraphs": [
+              "Imagine two thermometers that always read five degrees too high. They may produce consistent results, but the discrepancy makes the measurements misleading. This analogy illustrates why stability alone is insufficient; psychological constructs are also more complex than temperature.",
+              "Cronbach and Meehl linked construct validity to theory and expected relationships. Consider which other measures a concentration questionnaire should be related to, which it should be distinguishable from, and how language and task format might affect responses."
+            ]
+          },
+          {
+            "title": "Interpret the result critically",
+            "paragraphs": [
+              "In the fictional school example, a questionnaire yielding consistent responses is only a first step. Its intended purpose must be justified, possible sources of error examined, and its fairness for the groups using it evaluated.",
+              "Formulate one claim that the result could support and another that requires more information. Defining the limits of what measurement data actually tell us is an important academic skill."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Both perspectives use systematic measurements to investigate characteristics that cannot be observed directly. A pattern across multiple responses can provide a basis for a theoretical description.",
+        "difference": "The Five-Factor Model proposes five broad trait dimensions. Psychometrics asks whether a particular instrument actually supports such an interpretation for the relevant purpose and sample.",
+        "synthesis": "A trait model can generate hypotheses about which questions should covary. Validity research can challenge the model if these relationships are not found, or if the instrument measures something other than what was intended.",
+        "question": "A new personality questionnaire produces very consistent responses. Why does that alone not prove that it measures the dimensions of the Five-Factor Model?",
+        "model_answer": "Consistency concerns reliability. Evidence for the trait structure, relationships with other relevant measures and justification of the interpretation for the intended use are also needed."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Putting a questionnaire to the test",
+        "stages": [
+          {
+            "evidence": "The school finds stable scores on a test intended for selection.",
+            "prompt": "What should be investigated first?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Test more students.",
+                "feedback": "A larger sample may improve precision, but does not establish what the scores measure."
+              },
+              {
+                "label": "Examine validity and fairness for the intended purpose.",
+                "feedback": "This connects the evaluation to the actual interpretation and use of the scores."
+              },
+              {
+                "label": "Use the scores because they are stable.",
+                "feedback": "Stability alone does not establish the validity of a selection decision."
+              }
+            ]
+          },
+          {
+            "evidence": "Scores covary with reading speed, but the intended purpose is to measure concentration.",
+            "prompt": "How would you proceed?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Treat reading speed and concentration as equivalent.",
+                "feedback": "Covariation does not make two constructs identical."
+              },
+              {
+                "label": "Reject all psychological measurement.",
+                "feedback": "A weak instrument does not invalidate every measurement method."
+              },
+              {
+                "label": "Investigate whether reading ability unintentionally affects the measurement.",
+                "feedback": "This provides a specific validity hypothesis that can be investigated using alternative tasks."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
