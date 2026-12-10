@@ -128,6 +128,17 @@ test('academy modules have valid existing chapter and resource references',()=>{
   assert.equal(new Set(m.lesson.source_urls).size,m.lesson.source_urls.length);
   assert.ok(m.lesson.source_urls.every(url=>theory.reference_links.some(r=>r.url===url)));
  }
+ const compared=academy.modules.filter(m=>m.comparison);
+ assert.deepEqual(compared.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"].sort());
+ assert.equal(new Set(compared.map(m=>m.chapter)).size,theories.chapters.length);
+ for(const m of compared){
+  const c=m.comparison, theory=theories.theories.find(t=>t.id===m.theory);
+  assert.equal(c.editorial_state,'draft_not_independently_reviewed');
+  assert.equal(c.target_theory,theory.compare_with);
+  assert.notEqual(c.target_theory,m.theory);
+  assert.ok(academy.modules.some(n=>n.theory===c.target_theory&&n.lesson));
+  for(const key of ['shared','difference','synthesis','question','model_answer'])assert.ok(typeof c[key]==='string'&&c[key].trim().length>60);
+ }
  assert.equal(academy.modules.filter(m=>m.level==='advanced').length,29);
  assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),99);
  const chapters=new Set(academy.modules.map(m=>m.chapter));
