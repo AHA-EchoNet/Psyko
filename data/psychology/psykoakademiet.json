@@ -2485,6 +2485,50 @@
         "synthesis": "En evaluering av en fiktiv kommunal hjelpetjeneste kan undersøke både overordnet tilgjengelighet og hvordan ulike grupper faktisk opplever sikkerhet og støtte. Det kan avdekke forskjeller mellom planlagt og erfart hjelp.",
         "question": "Et hjelpetilbud er formelt opprettet i hele kommunen. Hvordan kan forskeren undersøke om det også har bidratt til trygghet?",
         "model_answer": "Kartlegg faktisk tilgang, reelle sikkerhetsforhold og innbyggernes erfaringer separat, på flere tidspunkter. Formell dekning er ikke et bevis for at behov er oppfylt eller at tryggheten er forbedret."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Trygghet etter naturhendelsen",
+        "stages": [
+          {
+            "evidence": "En fiktiv kommune har åpnet et hjelpesenter, men noen berørte mangler transport dit.",
+            "prompt": "Hva bør evalueringen undersøke?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Antall brosjyrer som er delt ut.",
+                "feedback": "Informasjonsmengde dokumenterer ikke faktisk tilgang til hjelp."
+              },
+              {
+                "label": "Reell sikkerhet, opplevd trygghet og tilgang separat.",
+                "feedback": "Det skiller ulike betingelser som ikke nødvendigvis endres samtidig."
+              },
+              {
+                "label": "Bare hvor rolig de fremmøtte virker.",
+                "feedback": "Synlig atferd er ikke et tilstrekkelig mål på trygghet."
+              }
+            ]
+          },
+          {
+            "evidence": "Etter en uke rapporterer flere god informasjon, mens praktiske behov fortsatt er udekket.",
+            "prompt": "Hvordan tolkes resultatet?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Informasjonen viser at alle behov er oppfylt.",
+                "feedback": "God informasjon kan eksistere samtidig med manglende ressurser."
+              },
+              {
+                "label": "Tilbudet har ingen verdi.",
+                "feedback": "Resultatet kan vise en styrke ved informasjonen og en svakhet ved tilgangen."
+              },
+              {
+                "label": "Rapporter forbedring og mangler som forskjellige utfall.",
+                "feedback": "Dette gjør det mulig å undersøke hvilke deler av støtten som fortsatt ikke fungerer."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2578,6 +2622,50 @@
         "synthesis": "En tjeneste kan ha god kontinuitet uten at personen får tilstrekkelig innflytelse på innholdet. Omvendt kan en god beslutningssamtale etterfølges av manglende oppfølging. Begge kvalitetsdimensjoner må undersøkes.",
         "question": "En oppfølgingsplan er underskrevet og gjennomført. Hvilken informasjon mangler for å kunne vurdere reell medvirkning?",
         "model_answer": "Undersøk hvilke alternativer som ble presentert, om informasjonen var forståelig, og hvordan personens mål og ønsker påvirket beslutningen. Gjennomført plan og opplevd innflytelse er forskjellige mål."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Hvem fikk bestemme?",
+        "stages": [
+          {
+            "evidence": "Et fiktivt tjenestested dokumenterer underskrevne planer, men har ikke undersøkt hvordan valgene ble tatt.",
+            "prompt": "Hva bør forskeren legge til?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Intervjuer om alternativer, forståelse og faktisk innflytelse.",
+                "feedback": "Det belyser medvirkning utover at en plan er dokumentert."
+              },
+              {
+                "label": "Flere kopier av de underskrevne planene.",
+                "feedback": "Dokumentmengde gir ikke nødvendigvis ny kunnskap om beslutningsprosessen."
+              },
+              {
+                "label": "Bare personalets oppfatning av møtene.",
+                "feedback": "Den er relevant, men kan ikke erstatte brukerens perspektiv."
+              }
+            ]
+          },
+          {
+            "evidence": "En person forteller at informasjonen var tydelig, men at egne ønsker ikke påvirket beslutningen.",
+            "prompt": "Hva viser eksemplet?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Medvirkningen var nødvendigvis fullstendig.",
+                "feedback": "Forståelig informasjon er ikke identisk med reell innflytelse."
+              },
+              {
+                "label": "Informasjon og beslutningsinnflytelse må undersøkes separat.",
+                "feedback": "Det gir et mer presist bilde av hvilke sider av medvirkning som er ivaretatt."
+              },
+              {
+                "label": "All dokumentasjon er verdiløs.",
+                "feedback": "Dokumentasjon kan belyse formelle trinn, selv om den ikke dekker alle erfaringer."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2673,6 +2761,50 @@
         "synthesis": "En kognitiv prosessmodell kan gi hypoteser om prestasjon uten eksplisitt rapportering. En bevissthetsteori kan i tillegg undersøke når informasjonen blir tilgjengelig for flere oppgaver; forholdet krever empirisk testing.",
         "question": "En deltaker viser en liten prestasjonsforskjell mellom to stimuli uten å rapportere å ha sett dem. Hva er det relevante skillet mellom perspektivene?",
         "model_answer": "Prestasjon kan gi informasjon om bearbeiding, mens manglende rapportering ikke alene fastslår fravær av subjektiv erfaring. Undersøk rapportkrav, oppmerksomhet og alternative modeller."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Et symbol uten rapport",
+        "stages": [
+          {
+            "evidence": "I et fiktivt forsøk vises korte symboler; deltakerne må både velge svar og rapportere hva de så.",
+            "prompt": "Hvilket design gir mest relevant informasjon?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Registrer bare hjerneaktivitet.",
+                "feedback": "Nevrale signaler må tolkes i forhold til oppgave og rapporteringsbetingelser."
+              },
+              {
+                "label": "Spør bare om deltakerne var konsentrerte.",
+                "feedback": "Opplevd konsentrasjon er ikke et komplett mål på informasjonsbearbeiding."
+              },
+              {
+                "label": "Sammenlign prestasjon, rapportering og signaler under ulike betingelser.",
+                "feedback": "Dette gir flere empiriske mål som kan belyse konkurrerende modeller."
+              }
+            ]
+          },
+          {
+            "evidence": "Noen deltakere velger riktig oftere enn tilfeldig, men rapporterer ikke å ha sett symbolet.",
+            "prompt": "Hvilken slutning er mest forsvarlig?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Bearbeiding og rapportering kan være forskjellige; vurder målingene og alternative forklaringer.",
+                "feedback": "Resultatet kan være informativt uten å avgjøre all subjektiv erfaring."
+              },
+              {
+                "label": "Globalt arbeidsrom er dermed endelig motbevist.",
+                "feedback": "En enkelt oppgave avgjør ikke en hel teoris gyldighet."
+              },
+              {
+                "label": "Deltakerne mangler all bevisst erfaring.",
+                "feedback": "Fravær av rapport om ett symbol er ikke belegg for en slik konklusjon."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2765,6 +2897,50 @@
         "synthesis": "Et læringsforsøk kan registrere hvor ofte en handling gjentas samtidig som forskeren tester en modell for hvilke forventninger deltakeren har dannet. Forventning må måles eller testes selvstendig.",
         "question": "To modeller for læring forutsier samme antall riktige svar. Hvordan kan forskeren skille dem?",
         "model_answer": "Utled ulike prediksjoner for nye betingelser, for eksempel når tidligere lærte sammenhenger endres. Sammenlign respons, reaksjonstid og feilmønstre der modellene gir forskjellige forventninger."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "To konkurrerende modeller",
+        "stages": [
+          {
+            "evidence": "To fiktive ordgjenkjenningsmodeller forutsier samme gjennomsnittlige reaksjonstid.",
+            "prompt": "Hvordan kan forskerne skille dem?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Gjenta samme sammenligning uten å endre noe.",
+                "feedback": "Replikasjon kan styrke funnet, men vil ikke nødvendigvis skille modellene."
+              },
+              {
+                "label": "Utled ulike prediksjoner for nye oppgaver og feilmønstre.",
+                "feedback": "Det gjør modellene sammenlignbare i betingelser der de forventer ulike resultater."
+              },
+              {
+                "label": "Velg modellen med flest begreper.",
+                "feedback": "Kompleksitet er ikke et selvstendig bevis på forklaringskraft."
+              }
+            ]
+          },
+          {
+            "evidence": "I en ny oppgave passer modell A bedre, men begge passer den første oppgaven.",
+            "prompt": "Hvordan rapporterer du dette?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Modell B er aldri brukbar.",
+                "feedback": "Resultatet avgrenser dens forklaringskraft under den nye betingelsen."
+              },
+              {
+                "label": "Modell A beskriver direkte alt som skjer i hjernen.",
+                "feedback": "En prosessmodell er en teoretisk forklaring, ikke direkte observasjon av alle mekanismer."
+              },
+              {
+                "label": "Modell A støttes relativt bedre i den nye oppgaven; videre testing trengs.",
+                "feedback": "Dette uttrykker den komparative evidensen uten å overdrive dens rekkevidde."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2858,6 +3034,50 @@
         "synthesis": "En undervisningssituasjon kan undersøkes både ved å registrere endring i deltakelse og ved å spørre hvordan eleven opplever respekt og mening. Ingen av datatypene kan uten videre erstatte den andre.",
         "question": "En elev deltar oftere etter en endring i undervisningen. Er dette tilstrekkelig til å konkludere om økt opplevd mening?",
         "model_answer": "Nei. Registrert deltakelse viser en atferdsendring. Elevens erfaring må undersøkes særskilt, og eventuelle årsakspåstander om endringen krever sammenlignbare betingelser."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mening og deltakelse",
+        "stages": [
+          {
+            "evidence": "En fiktiv lærer endrer samtaleformen for å gi elevene mer rom til å beskrive egne mål.",
+            "prompt": "Hva bør undersøkes i evalueringen?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Opplevd respekt, mening og faktisk deltakelse som ulike mål.",
+                "feedback": "Det knytter subjektiv erfaring til observerbare forhold uten å blande dem sammen."
+              },
+              {
+                "label": "Bare antall oppmøter.",
+                "feedback": "Oppmøte sier ikke alene hvordan en elev opplever relasjonen."
+              },
+              {
+                "label": "Om alle elever passer inn i én behovstrapp.",
+                "feedback": "En universell fast rekkefølge er ikke dokumentert av teorien."
+              }
+            ]
+          },
+          {
+            "evidence": "Deltakelsen øker, men erfaringene varierer betydelig.",
+            "prompt": "Hva bør faggruppen konkludere?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Den nye formen har samme effekt på alle.",
+                "feedback": "Et gjennomsnitt skjuler variasjon i hvordan endringen oppleves."
+              },
+              {
+                "label": "Undersøk variasjonen og skill erfaring fra dokumentert effekt.",
+                "feedback": "Det gjør det mulig å vurdere flere sider ved læringsmiljøet."
+              },
+              {
+                "label": "Maslows og Rogers' teorier er dermed identiske.",
+                "feedback": "De retter seg mot ulike spørsmål om motivasjon og relasjon."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2951,6 +3171,50 @@
         "synthesis": "Endret informasjon om en situasjon kan påvirke vurderingen av krav og samtidig endre følelsesforløpet. Det er mulig å undersøke begge perspektivene, men en endret vurdering er ikke automatisk en bevisst reguleringsstrategi.",
         "question": "En fiktiv student blir roligere etter å ha fått vite at oppgaven kan utsettes. Hva må undersøkes for å skille de to forklaringene?",
         "model_answer": "Undersøk hvordan faktiske krav, opplevde mestringsressurser, fortolkning og følelsesrespons endret seg. En mindre krevende situasjon kan forklare reaksjonen uten at studenten aktivt regulerte følelsen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Følelse og uttrykk",
+        "stages": [
+          {
+            "evidence": "To grupper ser samme fiktive filmscene; én får instruksjon om revurdering, én om å begrense uttrykket.",
+            "prompt": "Hva bør måles?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Bare ansiktsuttrykket.",
+                "feedback": "Synlig uttrykk er ikke identisk med opplevd følelse."
+              },
+              {
+                "label": "Bare hvilken gruppe som følger instruksjonen.",
+                "feedback": "Det undersøker etterlevelse, men ikke de ulike følelsesutfallene."
+              },
+              {
+                "label": "Opplevelse, uttrykk og fysiologiske mål separat.",
+                "feedback": "Det gjør forskjeller mellom reguleringsstrategiene mer informative."
+              }
+            ]
+          },
+          {
+            "evidence": "Uttrykksgruppen viser færre synlige reaksjoner, men rapporterer like sterk følelse.",
+            "prompt": "Hva er den beste tolkningen?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Uttrykket endret seg uten tilsvarende påvist endring i opplevelsen.",
+                "feedback": "De separate målene viser hvorfor synlig atferd ikke er tilstrekkelig."
+              },
+              {
+                "label": "Gruppen har ingen følelser.",
+                "feedback": "Fravær av synlig uttrykk dokumenterer ikke fravær av følelse."
+              },
+              {
+                "label": "Uttrykkshemming er alltid skadelig.",
+                "feedback": "Den avgrensede observasjonen avgjør ikke virkningen i alle sammenhenger."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3045,6 +3309,50 @@
         "synthesis": "En observatør kan bruke en lett tilgjengelig forklaring når en kollega kommer sent. En forsker kan undersøke hvilke opplysninger som er tilgjengelige og hvilke årsaker observatøren tilskriver hendelsen, uten å anta at forklaringen er riktig.",
         "question": "En leser antar at en forsinket kollega mangler motivasjon. Hvordan kan vi undersøke om kontekstinformasjon endrer denne attribusjonen?",
         "model_answer": "Gi tilfeldig fordelte grupper ulike, men kontrollerte opplysninger om situasjonen. Mål årsaksforklaringene separat fra vurdering av kollegaen. Det viser mulige påvirkninger på attribusjonen, ikke kollegaens egentlige motiv."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Forsinkelsen",
+        "stages": [
+          {
+            "evidence": "To grupper leser samme fiktive forsinkelsesbeskrivelse, men bare én får opplysninger om transportstans.",
+            "prompt": "Hvordan undersøkes attribusjon?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Be gruppene avgjøre den virkelige årsaken.",
+                "feedback": "De har ikke tilstrekkelig informasjon til å fastslå hva som faktisk skjedde."
+              },
+              {
+                "label": "Mål hvilke årsaker leserne tilskriver hendelsen under hver betingelse.",
+                "feedback": "Det undersøker hvordan situasjonsinformasjon kan påvirke fortolkningen."
+              },
+              {
+                "label": "Gi gruppene forskjellige hovedpersoner og hendelser.",
+                "feedback": "Forskjellene gjør det vanskeligere å isolere informasjonsbetingelsen."
+              }
+            ]
+          },
+          {
+            "evidence": "Gruppen med transportinformasjon gir sjeldnere personforklaringer.",
+            "prompt": "Hva er mest presist?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Gruppen har bevist at transportstansen var årsaken.",
+                "feedback": "Lesernes vurderinger dokumenterer ikke den faktiske årsaken."
+              },
+              {
+                "label": "Alle uten informasjon er fordomsfulle.",
+                "feedback": "Et gruppemønster gir ikke grunnlag for en individuell karakteristikk."
+              },
+              {
+                "label": "Situasjonsinformasjonen kan påvirke attribusjonene i denne oppgaven.",
+                "feedback": "Det avgrenser funnet til det som faktisk er undersøkt."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3137,6 +3445,50 @@
         "synthesis": "Gjentatte mål av krav, handlingsmuligheter og støtte kan belyse mulige prosesser i et lengre tilpasningsforløp. De kan ikke erstatte mål av faktiske ressurser og utfall.",
         "question": "En arbeidsplass innfører bedre bemanning. Hvordan kan begge perspektiver brukes til å undersøke konsekvensene over tid?",
         "model_answer": "Mål arbeidskrav, opplevde ressurser og belastning før og etter endringen, og følg relevante tilpasningsutfall over lengre tid. Undersøk sammenligningsbetingelser før virkninger tilskrives bemanningen."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Arbeidskrav i endring",
+        "stages": [
+          {
+            "evidence": "En fiktiv virksomhet registrerer arbeidskrav, tilgjengelig hjelp og opplevd belastning ukentlig.",
+            "prompt": "Hvordan brukes stressvurderingsmodellen?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Skill faktiske krav, hva som står på spill og opplevde ressurser.",
+                "feedback": "Det gjør situasjon og primær og sekundær vurdering til egne forskningsspørsmål."
+              },
+              {
+                "label": "Mål bare hvor positivt de ansatte tenker.",
+                "feedback": "Det kan overse reelle arbeidsvilkår og tilgjengelig hjelp."
+              },
+              {
+                "label": "Bruk én skåre for personlig robusthet.",
+                "feedback": "En slik skåre dekker ikke de situasjonsavhengige prosessene."
+              }
+            ]
+          },
+          {
+            "evidence": "Etter bedre bemanning rapporteres mindre belastning, men også arbeidsoppgavene er endret.",
+            "prompt": "Hva bør undersøkes?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Tilskriv all endring til de ansattes tanker.",
+                "feedback": "Dette overser endrede arbeidsbetingelser."
+              },
+              {
+                "label": "Registrer begge organisatoriske endringer og vurder tidsrekkefølge og alternativer.",
+                "feedback": "Det gir et mer etterprøvbart grunnlag for å vurdere mulige forklaringer."
+              },
+              {
+                "label": "Bemanning er uten betydning fordi flere ting endret seg.",
+                "feedback": "Sammenblanding begrenser årsakstolkningen, men beviser ikke manglende effekt."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3229,6 +3581,50 @@
         "synthesis": "En deltaker kan lære en fremgangsmåte ved demonstrasjon, men velge å utføre den først når betingelsene gir anledning til det. Observerte ferdigheter og senere handlingsfrekvens er forskjellige utfall.",
         "question": "To elever har sett den samme demonstrasjonen. Den ene utfører oppgaven, den andre lar være. Beviser dette at bare én har lært?",
         "model_answer": "Nei. Læring og utførelse må undersøkes separat, for eksempel ved en senere oppgave med like betingelser. Mål også forventninger om mestring og vurder mulige virkninger av konsekvensene."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Demonstrasjonen",
+        "stages": [
+          {
+            "evidence": "Elever i et fiktivt verksted ser en modell løse en byggeoppgave; andre får bare instruksjon.",
+            "prompt": "Hva bør forskeren registrere?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Bare om elevene liker modellen.",
+                "feedback": "Det er ikke tilstrekkelig til å undersøke læring eller utførelse."
+              },
+              {
+                "label": "Bare tidligere skolekarakterer.",
+                "feedback": "De kan være relevante bakgrunnsdata, men måler ikke læring i oppgaven."
+              },
+              {
+                "label": "Første selvstendige utførelse og senere mestringstro under like vilkår.",
+                "feedback": "Det skiller observert læring fra forventningen om å mestre oppgaven."
+              }
+            ]
+          },
+          {
+            "evidence": "En elev utfører oppgaven riktig etter demonstrasjonen, men forventer fortsatt å mislykkes neste gang.",
+            "prompt": "Hva betyr dette?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Ferdighet og mestringstro er forskjellige, selv om de kan påvirke hverandre.",
+                "feedback": "Dette viser hvorfor utførelse og forventning bør registreres separat."
+              },
+              {
+                "label": "Eleven har egentlig ikke lært noe.",
+                "feedback": "Den registrerte utførelsen gir belegg for en ferdighet under de aktuelle vilkårene."
+              },
+              {
+                "label": "Mestringstro er et uforanderlig personlighetstrekk.",
+                "feedback": "Begrepet gjelder forventning om å mestre bestemte handlinger i en kontekst."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3323,6 +3719,50 @@
         "synthesis": "En ny gruppetilhørighet kan gi anledning til å utforske interesser og verdier, mens tidligere forpliktelser kan påvirke hvilke fellesskap som oppleves relevante. Dette er mulige forbindelser som kan undersøkes over tid.",
         "question": "En student skifter studieretning samtidig som hun blir medlem av et nytt fellesskap. Hvilke opplysninger trengs for å skille perspektivene?",
         "model_answer": "Undersøk utforskning og forpliktelse knyttet til utdanning, og mål gruppetilhørighet og identifikasjon separat. Samtidige endringer fastslår ikke at gruppen forårsaket utdanningsvalget."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Valg i et livsløp",
+        "stages": [
+          {
+            "evidence": "En fiktiv intervjustudie følger studenter som undersøker ulike utdanningsalternativer.",
+            "prompt": "Hvordan anvendes Marcias modell?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Gi hver student én permanent identitetskategori.",
+                "feedback": "Modellen beskriver mønstre på bestemte områder, ikke hele mennesket."
+              },
+              {
+                "label": "Undersøk utforskning og forpliktelse på flere tidspunkter.",
+                "feedback": "Det gjør identitetsutvikling til en prosess som kan endres."
+              },
+              {
+                "label": "Mål bare alder.",
+                "feedback": "Alder alene avklarer ikke utforskning eller forpliktelse."
+              }
+            ]
+          },
+          {
+            "evidence": "En student har tatt et utdanningsvalg, men utforsker fortsatt egne politiske verdier.",
+            "prompt": "Hva er faglig mest presist?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Personen må være i samme status på alle områder.",
+                "feedback": "Identitetsprosesser kan variere mellom livsområder."
+              },
+              {
+                "label": "Utdanningsvalget beviser at utviklingen er ferdig.",
+                "feedback": "Nye erfaringer kan endre tidligere forpliktelser."
+              },
+              {
+                "label": "Skill de to livsområdene og følg prosessene over tid.",
+                "feedback": "Det unngår å redusere sammensatt identitetsutvikling til en fast etikett."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3417,6 +3857,50 @@
         "synthesis": "En studie kan undersøke hvordan gruppetilhørighet henger sammen med holdninger, og samtidig kartlegge om institusjonelle beslutninger skaper ulike muligheter. Holdninger og dokumentert diskriminering er separate mål.",
         "question": "To grupper uttrykker ulike preferanser i et spørreskjema. Er det nok til å dokumentere strukturelt stigma?",
         "model_answer": "Nei. Undersøk hvilke regler, beslutninger og maktforhold som faktisk begrenser muligheter, og vurder alternative forklaringer. Gruppepreferanser alene dokumenterer ikke institusjonell diskriminering."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Regler og muligheter",
+        "stages": [
+          {
+            "evidence": "En fiktiv tjeneste bruker kategorier i søknadsbehandlingen; enkelte grupper får sjeldnere tilbud.",
+            "prompt": "Hva bør undersøkes?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Regler, beslutninger, kategorisering og søkernes erfaringer.",
+                "feedback": "Dette kan belyse hvordan holdninger og institusjonelle mekanismer virker sammen."
+              },
+              {
+                "label": "Bare hvor vennlig personalet oppfattes.",
+                "feedback": "Godt samspill utelukker ikke institusjonelle hindringer."
+              },
+              {
+                "label": "Anta at alle forskjeller er uttrykk for samme motiv.",
+                "feedback": "Ulike beslutningsprosesser kan ligge bak observerte forskjeller."
+              }
+            ]
+          },
+          {
+            "evidence": "En kartlegging viser at en regel skaper en ekstra barriere for én kategori.",
+            "prompt": "Hvordan følger forskeren opp?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Konkluder om alle ansattes personlige holdninger.",
+                "feedback": "En regel dokumenterer ikke hver ansatts motiv."
+              },
+              {
+                "label": "Undersøk regelens virkning og maktforhold, og vurder alternativer.",
+                "feedback": "Det belyser strukturell ulikhet uten å forveksle den med individuelle holdninger."
+              },
+              {
+                "label": "Ignorer regelen hvis ingen bruker negative ord.",
+                "feedback": "Institusjonelle hindringer kan eksistere uten uttalt negativ språkbruk."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3512,6 +3996,50 @@
         "synthesis": "En studie kan undersøke om tjenester gjenopprettes på ulike tidspunkter i ulike områder, og hvordan dette samvarierer med individuelle tilpasningsforløp. Samfunnsdata og persondata må holdes analytisk atskilt.",
         "question": "Et lokalsamfunn har gjenopprettet offentlige tjenester etter en naturhendelse. Viser dette at alle innbyggerne har tilpasset seg godt?",
         "model_answer": "Nei. Gjenopprettelse er et institusjonelt utfall. Individuelle erfaringer, ressurser og tilpasningsmål må undersøkes særskilt, og grupper som ikke nås av datainnsamlingen må vurderes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Samfunnet etter flommen",
+        "stages": [
+          {
+            "evidence": "En fiktiv langtidsstudie registrerer gjenåpning av tjenester og innbyggernes erfaringer etter en flom.",
+            "prompt": "Hvilke analysenivåer må skilles?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Bare den gjennomsnittlige opplevelsen i kommunen.",
+                "feedback": "Et gjennomsnitt kan skjule forskjeller mellom grupper og områder."
+              },
+              {
+                "label": "Bare tidspunktet da tjenestene åpnet.",
+                "feedback": "Tjenestestatus beskriver ikke automatisk innbyggernes erfaringer."
+              },
+              {
+                "label": "Institusjonelle forhold, gruppeforskjeller og individuelle forløp.",
+                "feedback": "Det gir en flernivåanalyse som ikke likestiller samfunns- og individutfall."
+              }
+            ]
+          },
+          {
+            "evidence": "Etter to år mangler svar fra flere med ustabil bosituasjon.",
+            "prompt": "Hva er en god forskningsbeslutning?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Undersøk frafallet og hvordan det kan påvirke konklusjonene.",
+                "feedback": "Systematisk frafall kan gjøre resultatene mindre representative."
+              },
+              {
+                "label": "Anta at de manglende svarene betyr god tilpasning.",
+                "feedback": "Fravær av data dokumenterer ikke fravær av belastning."
+              },
+              {
+                "label": "Slett alle data fra den første målingen.",
+                "feedback": "Tidligere målinger kan fortsatt være verdifulle for å vurdere forløp og frafall."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3606,6 +4134,50 @@
         "synthesis": "Forskning kan undersøke hvordan endret faktisk tilgang til støtte og ressurser henger sammen med opplevde handlingsmuligheter. Endringer i opplevelse kan aldri erstatte vurdering av faktisk sikkerhet eller ansvar.",
         "question": "En fiktiv tjenesteevaluering viser at en deltaker rapporterer mindre stress. Er dette dokumentasjon for at kontrollerende handlinger har opphørt?",
         "model_answer": "Nei. Opplevd belastning og dokumenterte handlinger må undersøkes separat. Faktisk sikkerhet og tilgang til støtte er egne spørsmål; psykologiske mål avgjør ikke ansvar eller juridiske forhold."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Belastning og dokumentasjon",
+        "stages": [
+          {
+            "evidence": "En fiktiv tjenesteevaluering undersøker rapporterte kontrollhandlinger og tilgang til støtte før og etter et brudd.",
+            "prompt": "Hva bør holdes analytisk atskilt?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Bare graden av synlig uro.",
+                "feedback": "Synlig uro kan ha mange forklaringer og dokumenterer ikke handlingene."
+              },
+              {
+                "label": "Dokumenterte handlinger, faktisk sikkerhet og opplevd belastning.",
+                "feedback": "Det bevarer skillet mellom ytre forhold, erfaring og ansvar."
+              },
+              {
+                "label": "Om personen har den riktige reaksjonen.",
+                "feedback": "Det finnes ingen obligatorisk reaksjon som avgjør om belastning har forekommet."
+              }
+            ]
+          },
+          {
+            "evidence": "Etter en periode rapporteres mindre stress, men sikkerhetsopplysninger er ufullstendige.",
+            "prompt": "Hva er faglig forsvarlig?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Kontrollerende handlinger har definitivt opphørt.",
+                "feedback": "Mindre stress gir ikke tilstrekkelig belegg for endret faktisk sikkerhet."
+              },
+              {
+                "label": "Personens tidligere rapporter var dermed uriktige.",
+                "feedback": "Endret belastning motbeviser ikke tidligere erfaring eller hendelser."
+              },
+              {
+                "label": "Rapporter stressendringen og marker at faktisk sikkerhet fortsatt ikke er avklart.",
+                "feedback": "Dette skiller utfall fra dokumentasjon og unngår kliniske eller juridiske slutninger."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3701,6 +4273,50 @@
         "synthesis": "En behandlingsstudie kan undersøke utfall i begge tilnærminger, mens mekanismestudier må måle endringer i de prosessene hver modell foreslår. Lik effekt betyr ikke at mekanismene er like.",
         "question": "To behandlingsgrupper viser tilsvarende bedring. Har forskeren dermed bekreftet både den kognitive og den psykoanalytiske årsaksmodellen?",
         "model_answer": "Nei. Resultatet gjelder de målte utfallene under studiens betingelser. Å teste mekanismene krever særskilte målinger, tidsrekkefølge og vurdering av konkurrerende forklaringer."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Effekt eller mekanisme?",
+        "stages": [
+          {
+            "evidence": "Et fiktivt kontrollert forsøk finner bedre utfall i en kognitiv behandlingsgruppe enn i kontrollgruppen.",
+            "prompt": "Hvilket spørsmål er fortsatt åpent?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Om den foreslåtte kognitive mekanismen forklarer endringen.",
+                "feedback": "Effekt på et utfall beviser ikke automatisk den teoretiske mekanismen."
+              },
+              {
+                "label": "Om studien inneholdt en kontrollgruppe.",
+                "feedback": "Kontrollbetingelsen er allerede oppgitt i det fiktive designet."
+              },
+              {
+                "label": "Om behandlingen er identisk med alle andre terapier.",
+                "feedback": "Det er ikke et relevant spørsmål som følger av utfallet."
+              }
+            ]
+          },
+          {
+            "evidence": "Tankeinnhold og humør endrer seg omtrent samtidig.",
+            "prompt": "Hvordan kan mekanismen undersøkes videre?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Anta at tankene nødvendigvis endret seg først.",
+                "feedback": "Samtidige målinger etablerer ikke en slik tidsrekkefølge."
+              },
+              {
+                "label": "Mål begge prosesser gjentatte ganger og vurder alternative forklaringer.",
+                "feedback": "Det kan belyse tidsrekkefølge, uten alene å bevise årsak."
+              },
+              {
+                "label": "Erklær at all effektforskning er overflødig.",
+                "feedback": "Mekanisme- og effektforskning svarer på forskjellige relevante spørsmål."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3795,6 +4411,50 @@
         "synthesis": "Historiske kilder kan belyse hvordan en institusjon la til rette for eller begrenset sosiale relasjoner. Et biopsykososialt forskningsspørsmål kan undersøke betydningen av slike forhold, men krever egne data om utfall.",
         "question": "En gammel plantegning viser store fellesrom. Hvilke slutninger kan vi trekke om pasientenes psykiske helse?",
         "model_answer": "Plantegningen dokumenterer planlagt fysisk organisering, ikke erfaringer eller helseutfall. Sammenhold faktisk bruk, historiske vitnesbyrd og andre relevante kilder før eventuelle sammenhenger undersøkes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Plantegningen og hverdagen",
+        "stages": [
+          {
+            "evidence": "En fiktiv museumsgruppe finner en historisk plantegning med store fellesrom.",
+            "prompt": "Hva kan kilden brukes til?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Fastslå at alle pasienter hadde god omsorg.",
+                "feedback": "Plantegningen dokumenterer ikke erfart praksis."
+              },
+              {
+                "label": "Fastslå hvilke diagnoser pasientene hadde.",
+                "feedback": "Arkitekturen kan ikke gi slike kliniske opplysninger."
+              },
+              {
+                "label": "Undersøke planlagt organisering og sammenholde den med andre kilder.",
+                "feedback": "Det behandler bygningen som historisk dokumentasjon med avgrenset rekkevidde."
+              }
+            ]
+          },
+          {
+            "evidence": "En samtidig dagbok beskriver at fellesrommet sjelden var tilgjengelig.",
+            "prompt": "Hva bør museumsgruppen gjøre?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Presenter forskjellen mellom plan og dokumentert praksis med kildeforbehold.",
+                "feedback": "Det gjør motstridende historiske opplysninger synlige fremfor å skjule dem."
+              },
+              {
+                "label": "Forkast automatisk plantegningen.",
+                "feedback": "Den er fortsatt relevant for å forstå planlegging og idealer."
+              },
+              {
+                "label": "Generaliser dagboken til alle institusjoner.",
+                "feedback": "Én kilde fra én kontekst gir ikke et slikt sammenligningsgrunnlag."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3889,6 +4549,50 @@
         "synthesis": "Sammenligning av historiske planer og dokumenterte tjenesteforløp kan belyse avstanden mellom organisatoriske idealer og faktisk praksis. Pasientperspektivet kan supplere institusjonens egen dokumentasjon.",
         "question": "En reform innfører en ny plan for samarbeid mellom tjenester. Hva mangler for å vise at omsorgen faktisk ble mer sammenhengende?",
         "model_answer": "Undersøk faktisk gjennomføring, overganger, brudd i oppfølging og deltakernes erfaringer, gjerne før og etter reformen. En organisasjonsplan alene dokumenterer verken kvalitet eller effekt."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Overgangen mellom tjenester",
+        "stages": [
+          {
+            "evidence": "En fiktiv reform gir tydeligere planer for overføring mellom to tjenester.",
+            "prompt": "Hvordan evalueres gjennomføringen?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Tell bare hvor mange planer som er skrevet.",
+                "feedback": "Planlegging er ikke det samme som faktisk kontinuitet."
+              },
+              {
+                "label": "Følg faktiske overganger, avtaler, brudd og brukererfaringer.",
+                "feedback": "Det gir informasjon om både organisatorisk praksis og erfart omsorg."
+              },
+              {
+                "label": "Mål bare tilfredsheten med dokumentenes utseende.",
+                "feedback": "Dette måler ikke kvaliteten på tjenesteforløpet."
+              }
+            ]
+          },
+          {
+            "evidence": "Planene er komplette, men flere opplever lange avbrudd i oppfølgingen.",
+            "prompt": "Hva bør konklusjonen være?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Reformen fungerer fullt ut fordi alle planer er komplette.",
+                "feedback": "Dokumentert planlegging er ikke dokumentert gjennomføring."
+              },
+              {
+                "label": "Alle ansatte har dårlig omsorgsevne.",
+                "feedback": "Materialet kan ikke etablere en slik individuell karakteristikk."
+              },
+              {
+                "label": "Skill forbedret dokumentasjon fra manglende kontinuitet og undersøk årsaker til bruddene.",
+                "feedback": "Dette viser hvor i forløpet evalueringen trenger ytterligere data."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3984,6 +4688,50 @@
         "synthesis": "En evaluering kan undersøke hvorvidt innledende kontakt gir tilgang til relevant støtte, og om ansvar og oppfølging blir ivaretatt. Kortsiktig trygghet og langsiktig tjenestekontinuitet er forskjellige utfall.",
         "question": "Et krisetilbud rapporterer høy kontaktdekning den første uken. Hvilke data trengs for å vurdere trygghet og videre oppfølging?",
         "model_answer": "Undersøk faktisk tilgjengelighet, opplevd sikkerhet, relevante behov, videre kontakt og frafall på flere tidspunkter. Kontaktdekning alene dokumenterer ikke sikkerhet eller virkning."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Fra kontakt til oppfølging",
+        "stages": [
+          {
+            "evidence": "En fiktiv krisetjeneste rapporterer høy kontaktdekning i første uke.",
+            "prompt": "Hva bør neste evaluering undersøke?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Tilgjengelighet, relevante behov, videre oppfølging og frafall.",
+                "feedback": "Det skiller kortsiktig kontakt fra faktisk tjenesteforløp."
+              },
+              {
+                "label": "Bare om alle kontaktene var like lange.",
+                "feedback": "Samtalelengde dokumenterer ikke om behov ble møtt."
+              },
+              {
+                "label": "Anta at høy dekning betyr varig effekt.",
+                "feedback": "Kortsiktig prosessinformasjon er ikke et langtidsutfall."
+              }
+            ]
+          },
+          {
+            "evidence": "Ved oppfølging viser det seg at noen grupper ikke fikk tilgang til videre hjelp.",
+            "prompt": "Hvordan brukes funnet?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Avvis alle tidligere registreringer av kontakt.",
+                "feedback": "De er fortsatt relevante som prosessdata."
+              },
+              {
+                "label": "Undersøk barrierer, ansvarsfordeling og forskjeller mellom grupper.",
+                "feedback": "Dette retter evalueringen mot konkrete mangler i tjenestens organisering."
+              },
+              {
+                "label": "Tilskriv forskjellen manglende personlig robusthet.",
+                "feedback": "Dette overser faktiske tilgangsforhold og plasserer ansvar uten belegg."
+              }
+            ]
+          }
+        ]
       }
     }
   ]
