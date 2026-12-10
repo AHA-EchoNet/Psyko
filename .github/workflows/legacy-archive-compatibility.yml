@@ -1,0 +1,27 @@
+name: Legacy Psyko archive compatibility
+on:
+  pull_request:
+    paths:
+      - 'js/psychologyPrivateBackup.js'
+      - 'tests/legacy-archive-compatibility.test.cjs'
+      - 'tests/fixtures/history-go-backup-20261210.txt'
+      - '.github/workflows/legacy-archive-compatibility.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'js/psychologyPrivateBackup.js'
+      - 'tests/legacy-archive-compatibility.test.cjs'
+      - 'tests/fixtures/history-go-backup-20261210.txt'
+      - '.github/workflows/legacy-archive-compatibility.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/legacy-archive-compatibility.test.cjs
