@@ -153,11 +153,9 @@
         <main class="psychology-room-content" id="psykorom-content"></main>
         <nav class="psychology-room-footer" aria-label="Navigasjon i Psyko">
           <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
-          <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
-          <button type="button" data-psych-nav="practice" aria-label="Øvelser og verktøy">${navigationIcon("practice")}<span>Øvelser</span></button>
-          <button type="button" data-psych-nav="theories" aria-label="Psykoteori">${navigationIcon("theories")}<span>Teori</span></button>
+          <button type="button" data-psych-nav="practice" aria-label="Utforsk">${navigationIcon("practice")}<span>Utforsk</span></button>
           <button type="button" data-psych-nav="academy" aria-label="PsykoAkademiet">${navigationIcon("academy")}<span>Akademi</span></button>
-          <button type="button" data-psych-nav="profile" aria-label="Min oversikt">${navigationIcon("profile")}<span>Oversikt</span></button>
+          <button type="button" data-psych-nav="profile" aria-label="Mitt Psyko">${navigationIcon("profile")}<span>Mitt Psyko</span></button>
         </nav>
       </div>
     `;
@@ -166,10 +164,10 @@
     const navigation = {
       home: () => renderHome(),
       phenomena: renderPhenomenaList,
-      practice: renderToolsList,
+      practice: () => renderHome(1),
       theories: renderTheoryList,
       academy: renderAcademy,
-      profile: renderProfile
+      profile: () => renderHome(2)
     };
     Object.entries(navigation).forEach(([section, action]) => {
       overlay.querySelector('[data-psych-nav="' + section + '"]')?.addEventListener("click", () => action());
@@ -192,7 +190,7 @@
     overlay.dataset.activeSection = activeSection;
     for (const section of ["home", "phenomena", "practice", "theories", "academy", "profile"]) {
       const button = overlay.querySelector('[data-psych-nav="' + section + '"]');
-      if (activeSection === section) button?.setAttribute("aria-current", "page");
+      if ((["phenomena","theories"].includes(activeSection) ? "home" : activeSection) === section) button?.setAttribute("aria-current", "page");
       else button?.removeAttribute?.("aria-current");
     }
     overlay.classList.add("is-open");
@@ -2209,7 +2207,7 @@
   // The start page is a directory of actual destinations, not a collection
   // of disconnected promotional panels. Keep the six established footer tabs.
   function renderHome(room = -1) {
-    setActiveSection("home");
+    setActiveSection(room === 1 ? "practice" : room === 2 ? "profile" : "home");
     const groups=[
       {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
         {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
