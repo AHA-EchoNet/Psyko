@@ -223,6 +223,7 @@
         else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
         else if (target.startsWith("project:")) {const p=findById(dataCache?.academyAdvanced||[],target.slice(8));if(p)renderAcademyProject(p);else renderAcademyAdvanced();}
+        else if (target === "tutor") renderAcademyTutor();
         else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
         else if (target === "academy") renderAcademy();
@@ -1519,6 +1520,7 @@
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1">Start eller fortsett studieprogrammet →</button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1">Videregående fordypningsstudier →</button>`:""}
+      ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1">PsykoAI · faglig læringsassistent →</button>`:""}
       <button type="button" class="psychology-room-back" data-open-lab="1">Psykologilaboratoriet →</button>
       ${dataCache?.academyExams?.length?`<button type="button" class="psychology-room-back" data-open-exams="1">Kapittelprøver →</button>`:""}
       <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section>`));
@@ -1527,6 +1529,7 @@
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
+    document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
       const module=modules.find(m=>m.id===button.dataset.academyModule);
       if(module) renderAcademyModule(module);
@@ -1564,6 +1567,50 @@
     setContent(shell(backButton("advanced")+`<article class="academy-lesson psychology-room-detail"><div class="psychology-room-eyebrow">PSYKOAKADEMIET · FORDYPNINGSSTUDIUM</div><h3>${escapeHtml(project.title)}</h3><p>Fiktiv fagoppgave – ikke uavhengig fagvurdert. Formuler egne svar uten å dele personlige opplysninger.</p><section><h4>Forskningssituasjon</h4><p>${escapeHtml(project.scenario)}</p></section><section><h4>Oppgaver og vurderingskriterier</h4>${project.tasks.map((t,i)=>`<section data-advanced-task><h5>Oppgave ${i+1}</h5><p>${escapeHtml(t.prompt)}</p><details data-advanced-criterion><summary>Vis faglig vurderingskriterium</summary><p>${escapeHtml(t.criterion)}</p></details></section>`).join("")}</section><section><h4>Faglig syntese</h4><details data-advanced-model><summary>Vis eksempel på sammenhengende analyse</summary><p>${escapeHtml(project.model)}</p></details></section><section><h4>Les videre og kontroller kildene</h4><p>Modulene inneholder registrerte forskningsreferanser. Disse er ikke kontrollert på nytt for fordypningsoppgaven.</p><div class="academy-grid">${modules.map(m=>`<button type="button" class="psychology-room-list-item" data-advanced-module="${escapeHtml(m.id)}">${escapeHtml(m.title)} →</button>`).join("")}</div></section></article>`));
     bindBack();
     document.querySelectorAll("[data-advanced-module]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.advancedModule);if(m)renderAcademyModule(m,"project:"+project.id);}));
+  }
+
+  // Local study guide: only authored curriculum content. No generative model, transmission or new storage.
+  function renderAcademyTutor(preferredId){
+    setActiveSection("academy");
+    const modules=dataCache?.academyModules||[],chapters=dataCache?.theoryChapters||[];
+    const completed=academyCompleted();
+    const order=(dataCache?.academyStudy?.chapters||[]).flatMap(c=>c.module_ids).map(id=>findById(modules,id)).filter(Boolean);
+    const recommended=(order.length?order:modules).find(m=>!completed.has(m.id));
+    const initial=findById(modules,preferredId)||recommended||modules[0];
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYKOAI · LOKAL LÆRINGSASSISTENT</div><h3>Hva vil du lære i dag?</h3><p>Velg en fagmodul og hvordan du vil arbeide. Assistenten viser ferdigskrevet fagstoff fra PsykoAkademiet, ikke genererte svar eller personlig helsehjelp. Ingen fritekst, svar eller resultater lagres eller sendes til en ekstern tjeneste.</p>${recommended?`<p data-tutor-recommendation>Anbefalt neste modul: ${escapeHtml(recommended.title)}</p>`:"<p>Alle fagmodulene er registrert som fullført. Repeter et tema du ønsker å fordype deg i.</p>"}<label>Fagmodul<select id="tutor-module">${chapters.map(ch=>`<optgroup label="${escapeHtml(ch.title)}">${modules.filter(m=>m.chapter===ch.id).map(m=>`<option value="${escapeHtml(m.id)}" ${m.id===initial?.id?"selected":""}>${escapeHtml(m.title)}</option>`).join("")}</optgroup>`).join("")}</select></label><div class="life-actions" aria-label="Læringsmåte">${[["explain","Forklar"],["compare","Sammenlign"],["practice","Øv på kasus"],["recall","Test deg selv"],["deepen","Fordyp deg"]].map(([id,label])=>`<button type="button" class="psychology-room-back" data-tutor-mode="${id}" aria-pressed="${id==="explain"}">${label}</button>`).join("")}</div></section><section id="tutor-content" class="psychology-room-detail" aria-label="Veiledet fagstoff"></section>`));
+    bindBack();
+    const select=document.getElementById("tutor-module"),host=document.getElementById("tutor-content");
+    let mode="explain",qIndex=0;
+    const draw=()=>{
+      const m=findById(modules,select.value);
+      if(!m){host.textContent="Velg en tilgjengelig fagmodul.";return;}
+      const theory=findById(dataCache?.theories||[],m.theory),reading=theory?.teaching_view||theory,c=m.comparison;
+      const paired=modules.find(n=>n.theory===c?.target_theory);
+      const sources=(theory?.reference_links||[]).filter(r=>r?.title&&r.supports&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))&&(m.lesson?.source_urls||[]).includes(r.url));
+      const section=(title,value)=>`<section><h5>${title}</h5><p>${escapeHtml(value)}</p></section>`;
+      const projects=(dataCache?.academyAdvanced||[]).filter(p=>p.module_ids.includes(m.id));
+      const question=(m.questions||[])[qIndex];
+      let body="";
+      if(mode==="explain")body=section("Læringsmål",m.goal)+section("Kjerneidé",reading?.idea||"")+section("Hvordan undersøkes dette?",reading?.method||"")+section("Hva kan vi ikke konkludere med?",reading?.limit||"")+(m.lesson?.sections||[]).map(s=>`<details><summary>${escapeHtml(s.title)}</summary>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</details>`).join("");
+      else if(mode==="compare"&&c)body=section("Likheter",c.shared)+section("Forskjeller",c.difference)+section("Mulig faglig syntese",c.synthesis)+section("Tenk selv",c.question)+`<details><summary>Vis faglig svarforslag</summary><p>${escapeHtml(c.model_answer)}</p></details>`+(paired?`<button type="button" class="psychology-room-back" data-tutor-paired="${escapeHtml(paired.id)}">Bytt til: ${escapeHtml(paired.title)} →</button>`:"");
+      else if(mode==="practice"&&m.practice)body=`<p>${escapeHtml(m.practice.title)}</p><div data-practice-content></div>`;
+      else if(mode==="recall"&&question)body=`<p data-tutor-question-count>Spørsmål ${qIndex+1} av ${m.questions.length}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(question.prompt)}</legend>${question.options.map((o,i)=>`<label><input type="radio" name="tutor_answer" value="${i}"> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset><p role="status" data-tutor-feedback></p><button type="button" class="psychology-room-back" data-tutor-next-question disabled>${qIndex+1===m.questions.length?"Start repetisjon på nytt":"Neste spørsmål"}</button>`;
+      else if(mode==="deepen")body=`<h5>Videregående studier</h5>${projects.map(p=>`<section><h5>${escapeHtml(p.title)}</h5><p>${escapeHtml(p.scenario)}</p><button type="button" class="psychology-room-back" data-tutor-project="${escapeHtml(p.id)}">Åpne fordypningsstudium →</button></section>`).join("")||"<p>Ingen fordypningsstudier er koblet til denne modulen.</p>"}`;
+      else body="<p>Dette fagstoffet er ikke tilgjengelig i den valgte modulen.</p>";
+      host.innerHTML=`<h4>${escapeHtml(m.title)}</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${body}<details data-tutor-sources><summary>Vis registrerte kilder og begrensninger</summary><p>Fagstoff fra PsykoAkademiet og Psykoteori. Referansene er ikke kontrollert på nytt.</p><ul>${sources.map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details><button type="button" class="psychology-room-back" data-tutor-full-module>Åpne hele undervisningsmodulen →</button>`;
+      if(mode==="practice"&&m.practice)bindAcademyPractice(m.practice);
+      if(mode==="recall"&&question){
+        const next=host.querySelector("[data-tutor-next-question]");
+        host.querySelectorAll('input[name="tutor_answer"]').forEach(input=>input.addEventListener("change",()=>{const i=Number(input.value);host.querySelector("[data-tutor-feedback]").textContent=(i===question.correct?"Riktig. ":"Vurder dette videre. ")+question.feedback[i];next.disabled=false;}));
+        next.addEventListener("click",()=>{qIndex=(qIndex+1)%m.questions.length;draw();});
+      }
+      host.querySelector("[data-tutor-full-module]").addEventListener("click",()=>renderAcademyModule(m,"tutor"));
+      host.querySelector("[data-tutor-paired]")?.addEventListener("click",()=>{if(paired){select.value=paired.id;qIndex=0;draw();}});
+      host.querySelectorAll("[data-tutor-project]").forEach(button=>button.addEventListener("click",()=>{const p=findById(projects,button.dataset.tutorProject);if(p)renderAcademyProject(p);}));
+    };
+    select.addEventListener("change",()=>{qIndex=0;draw();});
+    document.querySelectorAll("[data-tutor-mode]").forEach(button=>button.addEventListener("click",()=>{mode=button.dataset.tutorMode;qIndex=0;document.querySelectorAll("[data-tutor-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));draw();}));
+    draw();
   }
 
   function renderAcademyExams(){
@@ -1778,11 +1825,13 @@
     setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.2</div><h3>Søk i fagkunnskapen</h3>
       <p>Søk etter fagord, forskere eller tema. Du kan også skrive «Hva er tilknytning?» eller «Forklar konformitet». Dette er et kildebasert oppslag, ikke en språkmodell eller en samtalepartner. Du får eksisterende fagtekst, ikke et generert svar.</p>
       <p class="psychology-room-muted">Ingen private notater, screeningdata eller mål leses. Søket kjøres lokalt og lagres ikke. Bruk fagord fremfor personlige helseopplysninger.</p>
+      <button type="button" class="psychology-room-back" data-knowledge-tutor>PsykoAI · lær med akademiet →</button>
       <div class="research-filters"><label>Fagord<input id="knowledge-query" type="search" maxlength="120" autocomplete="off" placeholder="For eksempel hukommelse"></label>
       <label>Innholdstype<select id="knowledge-kind"><option value="">Alle typer</option><option value="theory">Teori</option><option value="phenomenon">Fenomen</option><option value="tool">Verktøy</option><option value="academy">Fagmodul</option></select></label></div>
       <div class="life-actions">${["hukommelse","tilknytning","konformitet","bekreftelsesbias"].map(q=>`<button type="button" class="psychology-room-back" data-knowledge-topic="${q}">${q}</button>`).join("")}</div></section>
       <p id="knowledge-count" role="status"></p><section class="research-results" id="knowledge-results" aria-label="Faglige treff"></section>`));
     bindBack();
+    document.querySelector("[data-knowledge-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     const query=document.getElementById("knowledge-query"),kind=document.getElementById("knowledge-kind"),results=document.getElementById("knowledge-results"),count=document.getElementById("knowledge-count");
     const normalize=v=>String(v||"").toLocaleLowerCase("nb").replace(/[_-]/g," ");
     function update(){

@@ -212,3 +212,10 @@ test('advanced studies cover every theory and include individual rubrics',()=>{
  for(const p of ps){assert.equal(p.editorial_state,'draft_not_independently_reviewed');assert.ok(p.scenario.length>80&&p.model.length>150);assert.equal(p.tasks.length,3);assert.ok(p.module_ids.length>=3);assert.equal(new Set(p.module_ids).size,p.module_ids.length);assert.ok(p.module_ids.every(id=>d.modules.some(m=>m.id===id)));for(const task of p.tasks)assert.ok(task.prompt.length>20&&task.criterion.length>40);}
  assert.equal(new Set(ps.flatMap(p=>p.tasks.map(t=>t.criterion))).size,36);
 });
+
+
+test('all academy modules have the authored content needed by the local learning assistant',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ assert.equal(d.modules.length,35);
+ for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
+});
