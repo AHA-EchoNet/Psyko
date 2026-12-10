@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.2.0",
   "scripts": {
-    "test": "node tests/civication-psychology-room-tools.test.js && node --test tests/standalone-migration.test.js && node --test tests/psychology-inner-map.test.js tests/psychology-workbench-storage.test.cjs tests/psychology-private-backup.test.cjs",
-    "check": "node --check js/psychologyRoom.js && node --check js/psychologyPrivateBackup.js && node --check js/standalone.js"
+    "test": "node tests/civication-psychology-room-tools.test.js && node --test tests/standalone-migration.test.js && node --test tests/psychology-inner-map.test.js tests/psychology-workbench-storage.test.cjs tests/psychology-private-backup.test.cjs && node --test tests/psyko-locale.test.cjs",
+    "check": "node --check js/psychologyRoom.js && node --check js/psychologyPrivateBackup.js && node --check js/standalone.js && node --check js/psykoLocale.js"
   }
 }
