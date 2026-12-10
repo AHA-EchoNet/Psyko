@@ -263,6 +263,24 @@ for(const [name,engine,options] of [
    await page.reload();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
+   const studyBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-open-study]').click();
+   assert.match(await page.locator('[data-study-progress]').innerText(),/1 av 35/);
+   assert.equal(await page.locator('[data-study-chapter]').count(),6);
+   assert.equal(await page.locator('[data-study-next]').getAttribute('data-study-next'),'fordypning_klassifikasjon');
+   const first=page.locator('[data-study-chapter]').first();
+   assert.match(await first.locator('[data-study-chapter-progress]').innerText(),/1 av 9/);
+   await first.locator('summary').click();
+   assert.equal(await first.locator('[data-study-module]').count(),9);
+   await page.locator('[data-study-next]').click();
+   assert.match(await page.locator('.academy-lesson h3').innerText(),/Diagnosehistorie/);
+   await page.locator('[data-psych-back="study"]').click();
+   await page.locator('[data-study-chapter]').first().locator('summary').click();
+   await page.locator('[data-study-exam]').first().click();
+   assert.equal(await page.locator('[data-exam-question]').count(),9);
+   await page.locator('[data-psych-back="study"]').click();
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),studyBefore);
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-psych-nav="home"]').click();
 
    const beforeLab=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
