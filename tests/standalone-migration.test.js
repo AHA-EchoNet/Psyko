@@ -116,6 +116,18 @@ test('academy modules have valid existing chapter and resource references',()=>{
  const read=name=>JSON.parse(fs.readFileSync('data/psychology/'+name+'.json','utf8'));
  const academy=read('psykoakademiet'),theories=read('psychology_theories'),phenomena=read('psychology_phenomena'),tools=read('cbt_tools');
  assert.equal(academy.modules.length,35);
+ const expanded=academy.modules.filter(m=>m.lesson);
+ assert.deepEqual(expanded.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"].sort());
+ for(const m of expanded){
+  const theory=theories.theories.find(t=>t.id===m.theory);
+  assert.equal(m.lesson.editorial_state,'draft_not_independently_reviewed');
+  assert.equal(m.lesson.sections.length,3);
+  assert.equal(new Set(m.lesson.sections.map(s=>s.title)).size,3);
+  for(const s of m.lesson.sections){assert.ok(s.title.trim());assert.equal(s.paragraphs.length,2);assert.ok(s.paragraphs.every(p=>p.trim().length>80));}
+  assert.ok(m.lesson.source_urls.length>=1);
+  assert.equal(new Set(m.lesson.source_urls).size,m.lesson.source_urls.length);
+  assert.ok(m.lesson.source_urls.every(url=>theory.reference_links.some(r=>r.url===url)));
+ }
  assert.equal(academy.modules.filter(m=>m.level==='advanced').length,29);
  assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),99);
  const chapters=new Set(academy.modules.map(m=>m.chapter));

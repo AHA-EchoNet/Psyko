@@ -160,6 +160,17 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
+   for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"]){
+    await page.locator('[data-academy-module="'+id+'"]').click();
+    const reading=page.locator('[data-academy-reading]');
+    assert.ok(await reading.isVisible());
+    assert.equal(await reading.locator('h5').count(),3);
+    assert.equal(await reading.locator(':scope > section > p').count(),6);
+    await reading.locator('summary').click();
+    assert.ok(await reading.locator('a[href^="https://"]').count()>0);
+    assert.ok(await page.locator('#academy-quiz').isVisible());
+    await page.locator('[data-psych-back="academy"]').click();
+   }
    await page.locator('[data-academy-module="fordypning_bevissthet"]').click();
    assert.equal(await page.locator('.academy-question').count(),3);
    assert.match(await page.locator('.academy-lesson h3').innerText(),/Bevissthet og globalt arbeidsrom/);

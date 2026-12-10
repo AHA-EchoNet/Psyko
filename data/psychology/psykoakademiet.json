@@ -39,7 +39,39 @@
           ]
         }
       ],
-      "phenomenon": "bekreftelsesbias"
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra egenskap til måling",
+            "paragraphs": [
+              "Psykologiske konstrukt som konsentrasjon og motivasjon kan ikke leses direkte av en person. Forskeren velger derfor observerbare indikatorer, for eksempel svar på oppgaver. En skåre er et resultat av denne operasjonaliseringen, ikke selve egenskapen. To ulike instrumenter kan legge vekt på ulike sider ved samme konstrukt.",
+              "Et viktig skille er reliabilitet, som handler om konsistens, og validitet, som handler om hvor godt evidensen støtter en bestemt tolkning og bruk. En stabil skåre er ikke nødvendigvis en relevant skåre."
+            ]
+          },
+          {
+            "title": "Hvordan vurderes målingen?",
+            "paragraphs": [
+              "Tenk deg to termometre som alltid viser fem grader for mye. De kan gi konsistente resultater, men avviket gjør målingen misvisende. Analogien viser hvorfor stabilitet alene ikke er nok; psykologiske konstrukt er dessuten mer sammensatte enn temperatur.",
+              "Cronbach og Meehl knyttet konstruktvaliditet til teori og forventede sammenhenger. Undersøk hvilke andre mål et konsentrasjonsskjema bør henge sammen med, hvilke det bør skille seg fra, og hvordan språk og oppgaveformat kan påvirke svarene."
+            ]
+          },
+          {
+            "title": "Les resultatet kritisk",
+            "paragraphs": [
+              "I skolens fiktive eksempel er et spørreskjema som gir stabile svar bare et første steg. Man må begrunne formålet, undersøke feilkilder og vurdere om instrumentet fungerer rettferdig for gruppene det brukes på.",
+              "Formuler én påstand som resultatet kan støtte, og én påstand som krever mer informasjon. Det er en faglig ferdighet å avgrense hva måledata faktisk sier."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
     },
     {
       "id": "kognisjon",
@@ -79,7 +111,39 @@
         }
       ],
       "phenomenon": "tilgjengelighetsheuristikk",
-      "tool": "bevis_for_mot_v1"
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Når vi må vurdere under usikkerhet",
+            "paragraphs": [
+              "En heuristikk er en forenklet fremgangsmåte som gjør en vurdering mulig uten full oversikt. Tilgjengelighet innebærer at det som er lett å hente frem i tankene, kan få stor betydning. Representativitet handler om likhet med en forestilt kategori, mens ankring viser hvordan en utgangsverdi kan prege senere vurderinger.",
+              "Slike fremgangsmåter trenger ikke være dårlige. En enkel regel kan være hensiktsmessig når informasjonen er begrenset og miljøet gir relevante signaler."
+            ]
+          },
+          {
+            "title": "Fra eksempel til eksperiment",
+            "paragraphs": [
+              "I modulens eksempel får to grupper ulike startverdier. Hvis oppgaven og øvrige betingelser er de samme, kan en systematisk forskjell gi støtte til hypotesen om ankring. Tilfeldig fordeling kan redusere risikoen for at gruppene var forskjellige allerede før forsøket.",
+              "Et enkelt forsøk avklarer likevel ikke hvor lenge en effekt varer eller om den overføres til andre beslutninger. Forskerne må gjøre sammenligningsgrunnlaget og normmodellen tydelig."
+            ]
+          },
+          {
+            "title": "Vurder beslutningsmiljøet",
+            "paragraphs": [
+              "Tversky og Kahnemans forskning belyser systematiske avvik i bestemte oppgaver. Forskning på adaptive heuristikker spør også når en enkel regel fungerer godt i sitt miljø. Perspektivene kan derfor undersøke ulike sider ved samme beslutning.",
+              "Beskriv en situasjon der rask vurdering kan være nyttig, og en der det kan være viktig å undersøke flere opplysninger. Unngå å slutte fra gruppedata til en bestemt persons dømmekraft."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
     },
     {
       "id": "laring",
@@ -118,7 +182,39 @@
           ]
         }
       ],
-      "phenomenon": "arbeidsminne"
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å kjenne igjen er ikke det samme som å kunne",
+            "paragraphs": [
+              "Når du leser en tekst på nytt, kan den oppleves mer kjent. Gjenhenting stiller et annet krav: du må forsøke å rekonstruere kunnskapen uten å se svaret. Innkoding, bevaring og gjenhenting er ulike sider ved hukommelse.",
+              "Et undervisningsopplegg kan derfor skille mellom umiddelbar flyt i læringssituasjonen og det eleven kan forklare etter en tidsforsinkelse."
+            ]
+          },
+          {
+            "title": "To måter å organisere øving",
+            "paragraphs": [
+              "Gjenhentingsøving kan for eksempel innebære å formulere hovedpoenger fra hukommelsen og deretter kontrollere dem mot teksten. Fordelt øving handler om å organisere økter over tid i stedet for å samle dem i én økt.",
+              "I det fiktive forsøket sammenlignes lesing og gjenhenting. For å tolke resultatet bør gruppene ha sammenlignbar øvingstid, materiale og vurderingsbetingelser. En senere prøve undersøker et annet utfall enn en prøve rett etter økten."
+            ]
+          },
+          {
+            "title": "Fra forsøksfunn til læringssituasjon",
+            "paragraphs": [
+              "Roediger og Karpicke undersøkte gjenhenting med ulike tidsforsinkelser, mens Cepeda og kolleger sammenstilte forskning på fordelt øving. Resultatene må tolkes i lys av hva som ble lært, og når det ble målt.",
+              "En faglig oppgave er å forklare hvorfor gode resultater rett etter lesing ikke nødvendigvis betyr bedre langtidsbevaring. Det finnes ikke ett optimalt øvingsintervall for alle typer kunnskap."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      }
     },
     {
       "id": "sosial",
@@ -157,7 +253,38 @@
           ]
         }
       ],
-      "phenomenon": "sosial_sammenligning"
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sosial påvirkning i situasjonen",
+            "paragraphs": [
+              "Konformitet beskriver hvordan et svar eller en handling kan endres i møte med gruppens normer. En person kan være usikker på hva som er riktig, eller legge vekt på å unngå å skille seg ut. Et synlig svar forteller ikke nødvendigvis hva personen tenker privat.",
+              "Skillet mellom informativ og normativ påvirkning gir to mulige forklaringer. De kan opptre samtidig, og forskeren kan ikke avgjøre hvilken som gjelder bare ved å se at svaret endres."
+            ]
+          },
+          {
+            "title": "Hvordan undersøkes gruppetrykk?",
+            "paragraphs": [
+              "I Asch-lignende forsøk sammenlignes svar når en deltaker møter et enstemmig flertall. En kontrollbetingelse uten samme press gir et grunnlag for å vurdere betydningen av situasjonen.",
+              "Forsøket må skilles fra bredere spørsmål om lydighet og gruppemedlemskap. Bond og Smiths forskningssyntese undersøkte variasjon mellom land og perioder i avgrensede oppgaver, ikke alle situasjoner der mennesker påvirkes av andre."
+            ]
+          },
+          {
+            "title": "Tolk handling uten å stemple personen",
+            "paragraphs": [
+              "Hvis en fiktiv deltaker endrer svar, finnes flere mulige forklaringer: tvil om egen vurdering, et ønske om å passe inn eller en reaksjon på hvordan oppgaven er organisert.",
+              "Foreslå en endring i forsøket som kan gjøre én forklaring mer eller mindre sannsynlig. For eksempel kan offentlige og private svar sammenlignes, men en slik forskjell gir fortsatt ikke en full forklaring på enkeltpersonens motivasjon."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      }
     },
     {
       "id": "krise",
@@ -196,7 +323,37 @@
           ]
         }
       ],
-      "phenomenon": "stressrespons"
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilpasning i en bestemt sammenheng",
+            "paragraphs": [
+              "Resiliens handler om tilpasningsprosesser under betydelige belastninger. Begrepet forutsetter at man avgrenser både hvilken belastning som undersøkes, hvilket tidsrom det gjelder, og hva som regnes som tilpasning.",
+              "Et barn kan fungere godt på ett område og streve på et annet. Ressurser i familie, skole og nærmiljø inngår i utviklingsbetingelsene. Begrepet bør derfor ikke brukes som en moralsk vurdering av hvor sterk en person er."
+            ]
+          },
+          {
+            "title": "Hvorfor følge utvikling over tid?",
+            "paragraphs": [
+              "Longitudinelle studier som Kauai-forskningen kan undersøke hvordan utviklingsforløp endres. De kan også vise mønstre mellom oppvekstvilkår, støtte og senere utfall. Forskeren må gjøre risiko- og utfallskriterier tydelige.",
+              "At støtte og et bestemt utfall opptrer sammen, betyr ikke alene at støtten forårsaket utfallet. Andre forhold kan påvirke begge deler, og frafall kan endre bildet av hvem som blir representert."
+            ]
+          },
+          {
+            "title": "Fra forskning til faglig vurdering",
+            "paragraphs": [
+              "I modulens fiktive situasjon møter to personer lignende belastninger, men har ulike nettverk og praktiske ressurser. En faglig analyse kan undersøke forskjeller i betingelsene uten å rangere personene.",
+              "Spør hvilke opplysninger som mangler for å forstå utviklingen over tid. Ikke bruk en kort situasjonsbeskrivelse til å forutsi et individuelt forløp eller avgjøre hvilken hjelp noen trenger."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      }
     },
     {
       "id": "helse",
@@ -235,7 +392,36 @@
           ]
         }
       ],
-      "phenomenon": "affektregulering"
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tre nivåer i samme spørsmål",
+            "paragraphs": [
+              "Engels biopsykososiale modell inviterer til å undersøke biologiske, psykologiske og sosiale forhold sammen. Kroppslige prosesser, erfaringer og forventninger, relasjoner og materielle vilkår kan gi forskjellige innganger til å studere et fenomen.",
+              "Modellen er et rammeverk for å formulere spørsmål. Den gir ikke automatisk en årsaksforklaring, og den sier ikke at hvert nivå bidrar like mye i alle situasjoner."
+            ]
+          },
+          {
+            "title": "Fra bredt perspektiv til testbar hypotese",
+            "paragraphs": [
+              "For å undersøke et konkret spørsmål må forskeren definere hva som skal observeres. I et fiktivt eksempel med søvn kan det være søvnmønster, rapporterte bekymringer og arbeidstid. Variablene må måles på en måte som passer spørsmålet.",
+              "En studie kan undersøke sammenhenger mellom disse forholdene. For å vurdere årsaksretning trengs ytterligere begrunnelse og et egnet studiedesign. At flere nivåer er relevante, betyr ikke at alle er bekreftet som årsaker."
+            ]
+          },
+          {
+            "title": "Skille analyse fra personlig utredning",
+            "paragraphs": [
+              "Den fiktive personen i modulen sover dårlig i en periode med krevende arbeidsforhold. Man kan formulere spørsmål på flere nivåer, men opplysningene gir ikke grunnlag for en diagnose.",
+              "Foreslå en avgrenset forskningshypotese, og beskriv hva som måtte måles for å undersøke den. Dette er en øvelse i modellbruk, ikke en vurdering av en virkelig persons helse eller behandlingsbehov."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      }
     },
     {
       "id": "fordypning_atferd",
@@ -289,7 +475,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Atferd som forskningsobjekt",
+            "paragraphs": [
+              "Behaviorismen flyttet oppmerksomheten mot handlinger som kunne observeres og måles systematisk. Watsons metodiske program og Skinners operante analyse er beslektede, men ikke identiske. Operant læring undersøker særlig hvordan konsekvenser henger sammen med endringer i sannsynligheten for en handling.",
+              "En konsekvens betegnes ut fra funksjonen den har i en bestemt situasjon. Det er altså ikke forskerens hensikt, men den observerte endringen i handlingen, som er avgjørende for om en konsekvens fungerer forsterkende eller straffende."
+            ]
+          },
+          {
+            "title": "Forsterkning er ikke det samme som belønning",
+            "paragraphs": [
+              "Positiv forsterkning innebærer at noe tilføres etter en handling og at handlingen blir vanligere. Ved negativ forsterkning fjernes eller opphører noe, og handlingen øker. Straff beskriver derimot konsekvenser som reduserer handlingens forekomst.",
+              "I modulens konstruerte forsøk opphører en lyd etter en bestemt handling. Dersom handlingen blir hyppigere under disse betingelsene, er negativ forsterkning en relevant beskrivelse. Lydens ubehagelige karakter gjør ikke konsekvensen til straff."
+            ]
+          },
+          {
+            "title": "Fra registrering til forklaring",
+            "paragraphs": [
+              "En undersøkelse kan registrere atferdsfrekvens før og etter at betingelsene endres. Det er nyttig å holde andre forhold så konstante som mulig og undersøke om endringen gjentas når konsekvensbetingelsen varieres.",
+              "En målt atferdsendring sier ikke nødvendigvis hvordan personen opplever situasjonen. Skill mellom det forsøket undersøker, og spørsmål om erfaring, forventning, kroppslige forhold og sosial kontekst som krever andre data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
     },
     {
       "id": "fordypning_arbeidsminne",
@@ -343,7 +560,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å holde informasjon tilgjengelig mens vi arbeider",
+            "paragraphs": [
+              "Arbeidsminne handler om midlertidig tilgjengelig informasjon mens vi forstår, resonnerer eller løser en oppgave. Når en setning leses, kan tidligere ord måtte holdes tilgjengelige mens resten av meningen bygges opp.",
+              "Baddeley og Hitch foreslo flere samvirkende funksjoner fremfor ett passivt lager. Modellen beskriver blant annet verbal og visuelt-romlig bearbeiding og en kontrollfunksjon. En episodisk buffer ble senere foreslått for å forklare sammenbinding av informasjon."
+            ]
+          },
+          {
+            "title": "Hvorfor bruke samtidige oppgaver?",
+            "paragraphs": [
+              "Hvis to oppgaver stiller krav til lignende prosesser, kan utførelsen av én oppgave påvirkes når begge må gjøres samtidig. Ved å variere typen og belastningen i den andre oppgaven kan forskeren undersøke hvilke mønstre en modell må forklare.",
+              "I det fiktive forsøket utfører begge grupper en språkoppgave, men én gruppe skal også huske tall. Det er viktig å undersøke både språkprestasjonen og talloppgaven. Ellers kan en tilsynelatende uendret språkprestasjon skjule at deltakerne nedprioriterer tallene."
+            ]
+          },
+          {
+            "title": "Modell, måling og alternative forklaringer",
+            "paragraphs": [
+              "Arbeidsminnets komponenter er teoretiske beskrivelser av funksjoner. De er ikke bokser som kan observeres direkte i hjernen. Konkurrerende modeller kan forklare noen av de samme resultatene på ulike måter.",
+              "Et svakt resultat i én oppgave kan påvirkes av språk, oppgaveforståelse, forkunnskaper eller situasjonen. Foreslå en ekstra sammenligningsbetingelse som kan gjøre to ulike forklaringer mer etterprøvbare."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      }
     },
     {
       "id": "fordypning_motivasjon",
@@ -396,7 +644,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Hvorfor gjør vi det vi gjør?",
+            "paragraphs": [
+              "Selvbestemmelsesteori skiller mellom motivasjonens styrke og dens kvalitet. En person kan arbeide intenst av interesse, fordi oppgaven oppleves meningsfull, eller fordi det forventes en belønning eller en negativ reaksjon dersom arbeidet uteblir.",
+              "Ytre motivasjon er derfor ikke én ensartet kategori. En aktivitet som ikke er morsom i seg selv, kan likevel oppleves som selvvalgt dersom personen ser betydningen av den."
+            ]
+          },
+          {
+            "title": "Tre behov i teorien",
+            "paragraphs": [
+              "Autonomi betegner opplevd eierskap til handlinger, kompetanse opplevelsen av å kunne mestre relevante utfordringer, og tilhørighet det å oppleve forbindelse med andre. Selvbestemmelsesteori undersøker hvordan miljøbetingelser kan støtte eller hemme disse behovene.",
+              "Tydelig struktur kan eksistere sammen med autonomi. I undervisning kan læreren gi en begrunnelse for kravene og skape rom for valg innenfor rammene. Teorien gir likevel ikke en automatisk oppskrift som virker likt for alle elever."
+            ]
+          },
+          {
+            "title": "Undersøk forskjellene mellom elevene",
+            "paragraphs": [
+              "De tre fiktive elevene gjennomfører samme oppgave av ulike grunner. Vi kan ikke avgjøre motivasjonskvaliteten bare ved å registrere at alle har levert. Undersøkelser må også avklare hvordan elevene opplever oppgaven og miljøet.",
+              "Forskning på belønning og behovsstøtte omfatter ulike oppgaver, målinger og studiedesign. Skill mellom det en kontrollert studie kan si om en bestemt betingelse, og hva en spørreundersøkelse kan si om sammenhenger i skolen."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      }
     },
     {
       "id": "fordypning_grupper",
@@ -450,7 +729,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra individuell til sosial identitet",
+            "paragraphs": [
+              "Sosial identitet viser til hvordan gruppetilhørighet kan bli en del av forståelsen av hvem vi er. Sosial kategorisering gjør at mennesker i en situasjon kan oppfattes som medlemmer av grupper, fremfor bare som enkeltpersoner.",
+              "Hvilken gruppe som blir viktig, avhenger av situasjonen. Samme person kan identifisere seg med en skoleklasse i én sammenheng og et idrettslag i en annen. Gruppemedlemskap alene avgjør ikke hvordan personen vil handle."
+            ]
+          },
+          {
+            "title": "Hva undersøker minimalgruppeforsøk?",
+            "paragraphs": [
+              "I minimalgruppeforskning blir deltakerne kategorisert etter et avgrenset eller vilkårlig kriterium. Forskerne kan deretter undersøke om kategoriseringen påvirker fordelingen av goder mellom medlemmer av egen og andre grupper.",
+              "Slike forsøk gjør det mulig å undersøke gruppekategorisering uten å forutsette langvarig konflikt. De viser likevel ikke at alle grupper utvikler fiendtlighet, eller at enhver forskjell mellom grupper skyldes sosial identitet."
+            ]
+          },
+          {
+            "title": "Fra forsøksgrupper til hverdagsliv",
+            "paragraphs": [
+              "I virkelige fellesskap virker flere forhold sammen, som gruppenormer, historie, maktforhold og praktiske interesser. Feltstudier kan undersøke disse forholdene, men må skille mellom selvvalgt gruppemedlemskap og virkningen av situasjonen.",
+              "Analyser et fiktivt samarbeid der to grupper får et felles mål. Beskriv hva en forsker kunne registrere for å undersøke endret gruppeidentifikasjon, og hvorfor et enkelt valg ikke gir grunnlag for å karakterisere en persons holdninger."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      }
     },
     {
       "id": "fordypning_sorg",
@@ -503,7 +813,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sorg som forandring, ikke en fast kalender",
+            "paragraphs": [
+              "Sorg kan omfatte savn, minner, praktiske endringer og skiftende følelsesmessige reaksjoner. Historiske fasemodeller har hatt betydning for hvordan sorg omtales, men må ikke forstås som en obligatorisk rekkefølge for alle etterlatte.",
+              "Kübler-Ross' arbeid tok utgangspunkt i samtaler knyttet til døden og tap. At noen reaksjoner gjenkjennes i mange beskrivelser, er ikke dokumentasjon for at alle mennesker går gjennom de samme fasene på samme måte."
+            ]
+          },
+          {
+            "title": "Dobbelprosessmodellens to orienteringer",
+            "paragraphs": [
+              "Stroebe og Schut beskriver en tapsorientering, der oppmerksomheten blant annet kan være rettet mot minner og savn, og en gjenoppbyggingsorientering, der endrede roller og hverdagsoppgaver står i sentrum.",
+              "Modellen åpner for at oppmerksomheten kan veksle mellom orienteringene. En fiktiv person kan være opptatt av minnene en dag og av praktiske gjøremål en annen. Det er ikke nødvendigvis en bevegelse fra et tidligere til et senere sorgstadium."
+            ]
+          },
+          {
+            "title": "Hvordan kan modellen undersøkes?",
+            "paragraphs": [
+              "En forsker kan følge deltakere over tid og undersøke hvordan oppmerksomhet, aktiviteter og rapporterte erfaringer endres. For å tolke funnene må man også ta hensyn til relasjonen, tapsomstendighetene og kulturelle rammer.",
+              "Modellen er et teoretisk rammeverk, ikke en regel for hvordan en person bør sørge. I et undervisningseksempel kan vi diskutere alternative forklaringer uten å rangere sorgen, fastsette en diagnose eller foreskrive individuell behandling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      }
     },
     {
       "id": "fordypning_allianse",
@@ -556,7 +897,38 @@
           ]
         }
       ],
-      "level": "advanced"
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Samarbeid i en profesjonell relasjon",
+            "paragraphs": [
+              "Terapeutisk allianse beskriver kvaliteten på samarbeidet om behandling. Rogers' vektlegging av empati og aksept og Bordins beskrivelse av arbeidsalliansen representerer beslektede perspektiver, men begrepene bør ikke behandles som identiske.",
+              "Bordin skiller mellom enighet om mål, enighet om arbeidsoppgaver og det relasjonelle båndet. En vennlig samtale alene er derfor ikke nødvendigvis det samme som et velfungerende samarbeid om det behandlingen skal oppnå."
+            ]
+          },
+          {
+            "title": "Ulike perspektiver på alliansen",
+            "paragraphs": [
+              "Klient, terapeut og uavhengig observatør kan beskrive en samtale ulikt. Forskning på allianse må derfor gjøre tydelig hvem som vurderer den, når vurderingen skjer, og hvilke sider ved samarbeidet instrumentet forsøker å måle.",
+              "I et fiktivt kasus kan begge parter være enige om et mål, men uenige om arbeidsformen. Det illustrerer hvorfor mål og oppgaver er analytisk forskjellige, og hvorfor observasjon av selve rommet ikke fastslår hvordan samarbeidet oppleves."
+            ]
+          },
+          {
+            "title": "Sammenheng er ikke en ferdig årsaksforklaring",
+            "paragraphs": [
+              "Flückiger og kollegers forskningssyntese undersøkte sammenhengen mellom allianse og behandlingsutfall. En positiv samvariasjon kan være forenlig med at samarbeidet har betydning, men også med at tidlig bedring påvirker senere vurderinger av alliansen.",
+              "En faglig oppgave er å foreslå målinger på flere tidspunkter og diskutere alternative forklaringer. Undervisningsteksten skal ikke brukes til å bedømme en virkelig terapeut eller klient ut fra en kort observasjon, eller til å velge personlig behandling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      }
     },
     {
       "id": "fordypning_klassifikasjon",
@@ -609,7 +981,40 @@
             "Quizen kan undersøke begrepsforståelse."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra sykdomsforløp til felles klassifikasjon",
+            "paragraphs": [
+              "En klassifikasjon ordner beskrivelser av fenomener etter et sett av kriterier. I psykiatrihistorien la Kraepelin vekt på mønstre i symptomer og sykdomsforløp. Senere manualer som DSM og ICD har gitt fagpersoner standardiserte betegnelser og mer eksplisitte krav til klinisk vurdering.",
+              "En felles terminologi kan gjøre det lettere å sammenligne statistikk og forskning, men dette betyr ikke at kategoriene er uforanderlige. Endringer mellom manualutgaver viser at også kunnskap, institusjoner og faglige prioriteringer har betydning."
+            ]
+          },
+          {
+            "title": "To forskjellige spørsmål om kvalitet",
+            "paragraphs": [
+              "Reliabilitet i klassifikasjon handler blant annet om hvorvidt forskjellige vurderere kommer frem til samme kategori med samme tilgjengelige informasjon. Validitet stiller et annet spørsmål: hvor godt begrunnet er kategorien og de slutningene som trekkes fra den?",
+              "Tenk deg en konstruert manual med tydelige kriterier som alle vurderere følger. De kan være enige om kategoriseringen selv om den ikke skiller godt mellom forskjellige underliggende mekanismer. Enighet alene avgjør derfor ikke kategoriens vitenskapelige gyldighet."
+            ]
+          },
+          {
+            "title": "Historisk sammenligning uten anakronismer",
+            "paragraphs": [
+              "Når eldre journaler eller manualer studeres, må forskeren undersøke hvilke begreper som var tilgjengelige på det aktuelle tidspunktet. Samme ord kan ha hatt forskjellig betydning, og ulike ord kan ha beskrevet delvis overlappende erfaringer.",
+              "Sammenlign to oppdiktede manualutgaver ved å beskrive hvilke krav som er endret og hvilke opplysninger som ville vært nødvendige for en faglig vurdering. Oppgaven gjelder klassifikasjonssystemer, ikke diagnostisering av virkelige mennesker."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
     },
     {
       "id": "fordypning_psykoanalyse",
@@ -662,7 +1067,39 @@
             "Fortellingens overbevisningskraft erstatter ikke kildekritikk."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Et historisk brudd med overflateforklaringer",
+            "paragraphs": [
+              "Psykoanalysen vokste fram i møtet mellom kliniske observasjoner og fortolkninger av erfaringer som ikke nødvendigvis var tilgjengelige for bevisst refleksjon. Breuer og Freud beskrev kasus der de forsøkte å knytte symptomer til tidligere opplevelser. Freud utviklet senere teorier om blant annet drømmer og ubevisste konflikter.",
+              "Det er viktig å skille mellom en historisk tradisjons betydning for psykologifaget og hvorvidt de enkelte hypotesene er empirisk underbygget. En interessant fortolkning av en fortelling er ikke automatisk en demonstrasjon av årsaken til et symptom."
+            ]
+          },
+          {
+            "title": "Kasus som kunnskapsgrunnlag",
+            "paragraphs": [
+              "Et klinisk kasus kan gi detaljer om utvikling, samspill og mulige sammenhenger som lett forsvinner i statistiske oversikter. Samtidig er det vanskelig å skille mellom observasjon, behandlerens fortolkning og alternative forklaringer når materialet er selektert og mangler sammenligningsbetingelser.",
+              "Breuer og Freud beskrev selv begrensninger ved publisering av kliniske observasjoner av hensyn til pasientenes identitet. Det synliggjør en reell spenning mellom vern av privatliv og muligheten for uavhengig etterprøving."
+            ]
+          },
+          {
+            "title": "Fortolkning og behandlingseffekt er ulike spørsmål",
+            "paragraphs": [
+              "Moderne psykodynamisk psykoterapi kan undersøkes med kliniske forsøk og systematiske forskningsoversikter. Selv om et behandlingsopplegg gir bedre utfall under bestemte betingelser, er det ikke dermed vist at Freuds historiske drømmeteori eller én bestemt konfliktmekanisme er riktig.",
+              "Ta utgangspunkt i en oppdiktet fortelling med flere mulige fortolkninger. Beskriv hvilke observasjoner som støtter hver av dem, og hva som kunne tale imot. Øvelsen gjelder kritisk teoribruk, ikke analyse av en virkelig persons ubevisste motiver."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      }
     },
     {
       "id": "fordypning_trekk",
@@ -715,7 +1152,38 @@
             "Målemetoden må alltid tas med i tolkningen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Personlighet som dimensjoner",
+            "paragraphs": [
+              "Femfaktormodellen organiserer beskrivelser av personlighet langs fem brede dimensjoner: ekstraversjon, omgjengelighet, planmessighet, nevrotisisme og åpenhet. Dimensjonene beskriver variasjon mellom mennesker, ikke fem separate typer. En person kan for eksempel beskrives som sosial i noen sammenhenger og tilbakeholden i andre.",
+              "Et trekk er en statistisk sammenfatning av mønstre på tvers av observasjoner. Det er ikke en direkte måling av et indre organ eller en uttømmende forklaring på hvem en person er."
+            ]
+          },
+          {
+            "title": "Hvordan trekkstrukturen undersøkes",
+            "paragraphs": [
+              "Faktoranalyse undersøker samvariasjon mellom mange beskrivelser eller spørreskjemasvar. Forskere vurderer om et mindre antall dimensjoner kan gjengi mønsteret i svarene. De må også undersøke målingens reliabilitet, validitet og om strukturen gjenfinnes i andre utvalg.",
+              "Selvrapport og rapport fra andre kan gi forskjellig informasjon. En studie må derfor gjøre det tydelig hvem som har beskrevet atferden, hvilke situasjoner spørsmålene gjelder, og hvordan resultatene er beregnet."
+            ]
+          },
+          {
+            "title": "Beskrivelse er ikke skjebne",
+            "paragraphs": [
+              "HEXACO representerer en alternativ organisering av personlighetstrekk. At ulike modeller kan beskrive delvis overlappende mønstre viser hvorfor forskerne må vurdere modellene mot data i stedet for å behandle én inndeling som naturgitte kategorier.",
+              "I et oppdiktet kasus skal eleven skille en beskrivelse av gjentatt atferd fra en forklaring på én konkret handling. Personlighetsskårer er ikke diagnoser og gir ikke grunnlag for å rangere mennesker."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
     },
     {
       "id": "fordypning_persepsjon",
@@ -768,7 +1236,39 @@
             "En enkelt illusjon gir ikke grunnlag for en generell personvurdering."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sansning, informasjon og tolkning",
+            "paragraphs": [
+              "Persepsjon handler om hvordan omgivelsene blir tilgjengelige gjennom sanser og handling. Når en figur er tvetydig, kan den oppfattes forskjellig selv om de synlige linjene er uendret. Det illustrerer forskjellen mellom et fysisk stimulus og en perseptuell opplevelse.",
+              "Helmholtz fremhevet betydningen av tolkning under usikkerhet. Gibson undersøkte derimot hvordan informasjon i omgivelsene kan være tilgjengelig direkte gjennom aktiv utforskning. Perspektivene gir ulike forklaringer på hvordan et menneske orienterer seg."
+            ]
+          },
+          {
+            "title": "Forventning og prediktive modeller",
+            "paragraphs": [
+              "Prediktive modeller foreslår at forventninger inngår i behandlingen av sanseinformasjon. Når informasjon avviker fra en forventning, kan modellen beskrive et signal som har betydning for videre bearbeiding. Men en slik beskrivelse må omsettes til konkrete hypoteser.",
+              "I et undervisningsforsøk kan to grupper få samme tvetydige figur etter forskjellige kontekstsignaler. En forskjell i svarene kan vise betydningen av konteksten, men den fastslår ikke alene hvilken mekanisme i nervesystemet som forklarer resultatet."
+            ]
+          },
+          {
+            "title": "Hvordan skille konkurrerende forklaringer?",
+            "paragraphs": [
+              "Gibsons tilnærming legger vekt på informasjon i samspillet mellom person og miljø. Forskningsopplegg kan derfor variere både tilgjengelig sanseinformasjon og muligheten for aktiv utforskning. Andre forsøk varierer forventninger og måler responsen på bestemte stimuli.",
+              "Walsh og kollegers oversikt diskuterer hvorvidt nevrofysiologiske funn skiller prediktive modeller fra andre forklaringer. Formuler to mulige forklaringer på samme observasjon, og beskriv hvilken ytterligere informasjon som kunne hjelpe oss å skille dem."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
     },
     {
       "id": "fordypning_tilknytning",
@@ -821,7 +1321,39 @@
             "Tilknytningsmønstre kan endres gjennom utviklingen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilknytning som relasjonell prosess",
+            "paragraphs": [
+              "Bowlby beskrev tilknytning som et samspill mellom barnets nærhetssøkende handlinger og omsorgspersonens respons. Begrepet handler ikke bare om fysisk nærhet, men om hvordan en relasjon kan inngå i barnets trygghet og utforskning av omgivelsene.",
+              "Et barn som undersøker et ukjent rom og deretter vender tilbake til en omsorgsperson, kan gi forskeren anledning til å studere samspillet mellom utforskning og nærhet. En enkelt observasjon er likevel ikke en komplett beskrivelse av relasjonen."
+            ]
+          },
+          {
+            "title": "Systematisk observasjon fremfor personlighetstype",
+            "paragraphs": [
+              "Ainsworths Strange Situation ble utviklet som en standardisert observasjonsprosedyre med episoder som omfatter nærvær, separasjon og gjenforening. Forskerne registrerte blant annet hvordan barnets handlinger var organisert i møte med omsorgspersonen.",
+              "Kategoriene beskriver observerte mønstre under bestemte betingelser. Prosedyren er ikke et randomisert behandlingsforsøk, og mønstrene er ikke en skala fra mindre verdifulle til mer verdifulle mennesker. Også den kulturelle konteksten må vurderes."
+            ]
+          },
+          {
+            "title": "Utvikling, stabilitet og forandring",
+            "paragraphs": [
+              "Forskning på tilknytning over tid undersøker både kontinuitet og endring. Det er nødvendig å skille mellom måten relasjonen blir undersøkt på, forhold som kan endre omsorgssituasjonen, og hvor stabile observerte mønstre er i ulike utvalg.",
+              "I et fiktivt kasus kan eleven foreslå hva som bør observeres på flere tidspunkter og hvordan ulike situasjoner kan påvirke barnets handlinger. Undervisningsøvelsen gir ikke grunnlag for å klassifisere virkelige barn, voksne eller omsorgspersoner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+        ]
+      }
     },
     {
       "id": "fordypning_ensomhet",
@@ -874,7 +1406,39 @@
             "Nettverkstall kan ikke brukes som en individuell helseindikator her."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tilhørighet har flere dimensjoner",
+            "paragraphs": [
+              "Weiss skilte mellom emosjonell ensomhet, som gjelder opplevelsen av manglende nærhet, og sosial ensomhet, som gjelder manglende integrasjon i et fellesskap. Skillet gjør det mulig å stille mer presise spørsmål om hva slags relasjoner som oppleves som betydningsfulle.",
+              "Sosial isolasjon handler derimot om observerbare forhold ved sosiale forbindelser. En person kan ha mange kontakter og likevel savne fortrolighet. En annen kan velge å tilbringe tid alene uten å oppleve dette som ensomhet."
+            ]
+          },
+          {
+            "title": "Hva måler vi egentlig?",
+            "paragraphs": [
+              "Forskere kan kartlegge antall kontakter, hyppigheten av samvær, opplevd støtte og subjektiv ensomhet med ulike metoder. Disse målene kan henge sammen, men de er ikke utskiftbare og bør ikke slås sammen uten en faglig begrunnelse.",
+              "I et konstruert eksempel får en gruppe tilgang til en møteplass. Hvis oppmøtet øker, viser det en endring i deltakelse, men ikke nødvendigvis at følelsen av tilhørighet har endret seg. For å undersøke det siste trengs egne mål."
+            ]
+          },
+          {
+            "title": "Fra nettverk til meningsfulle forbindelser",
+            "paragraphs": [
+              "Baumeister og Leary sammenstilte forskning om behovet for tilhørighet. Dette perspektivet kan brukes til å stille spørsmål om relasjoners varighet og kvalitet, samtidig som forskeren må ta hensyn til forskjellige ønsker, livssituasjoner og kulturelle forventninger.",
+              "Foreslå hvordan et fiktivt sosialt tilbud kunne evalueres med både nettverksmål og deltakernes egne beskrivelser. Unngå å tolke ensomhet ut fra utseende, antall venner eller én enkelt observasjon av en person."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+        ]
+      }
     },
     {
       "id": "fordypning_krisetrygghet",
@@ -927,7 +1491,38 @@
             "Førstehjelp og terapi har ulike formål."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Trygghet er mer enn en følelse",
+            "paragraphs": [
+              "I kriseforskning er det viktig å skille mellom faktisk beskyttelse mot fare og opplevelsen av sikkerhet. Tilgang til pålitelig informasjon, praktiske ressurser og tilgjengelige tjenester kan også være relevante sider ved situasjonen.",
+              "Hobfoll og kolleger beskrev fem overordnede prinsipper for støtte etter omfattende belastninger: trygghet, ro, individuell og kollektiv mestringsevne, sosial forbindelse og håp. Prinsippene er et faglig rammeverk, ikke en garanti for et bestemt individuelt utfall."
+            ]
+          },
+          {
+            "title": "Praktisk støtte og forskningsgrunnlag",
+            "paragraphs": [
+              "Psykososial førstehjelp beskrives i WHOs veiledning som human og praktisk støtte med respekt for menneskers behov og valgfrihet. Den må skilles fra en bestemt psykoterapi, diagnostisering og obligatorisk gjennomgang av traumatiske opplevelser.",
+              "Når en tjeneste evalueres, kan forskeren undersøke om informasjon nådde fram, om grunnleggende behov ble ivaretatt, og hvordan støtten ble opplevd. En veileder beskriver anbefalte prinsipper, men er ikke i seg selv en effektstudie av alle tiltak."
+            ]
+          },
+          {
+            "title": "Analyser den fiktive tjenestesituasjonen",
+            "paragraphs": [
+              "Tenk deg at et hjelpetilbud har informert alle registrerte deltakere, men at enkelte fremdeles mangler praktisk tilgang til hjelp. Det viser hvorfor registrert kontakt og faktisk tilgjengelighet bør undersøkes separat.",
+              "Beskriv et mål på reell tilgjengelighet og et annet på opplevd trygghet. Drøft hvilke grupper som kan mangle i datamaterialet. Oppgaven gjelder evaluering av tjenester, ikke en vurdering av hvordan et virkelig kriserammet menneske bør reagere."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      }
     },
     {
       "id": "fordypning_medvirkning",
@@ -980,7 +1575,38 @@
             "En begrepsmodell kan ikke alene fastslå virkningen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra mottakerrolle til samarbeid",
+            "paragraphs": [
+              "Pasientrollen har vært forstått forskjellig gjennom fag- og institusjonshistorien. Parsons analyserte sykerollen i lys av sosiale forventninger, mens senere arbeid om delt beslutningstaking vektlegger hvordan fagkunnskap, alternativer og personens mål kan inngå i en beslutning.",
+              "Perspektivene er utviklet i bestemte historiske og medisinske sammenhenger. De kan brukes til å undersøke rollefordeling, men ikke som en påstand om at alle tidligere pasienter var passive eller at alle moderne tjenester gir reell medvirkning."
+            ]
+          },
+          {
+            "title": "Tre sider ved medvirkning",
+            "paragraphs": [
+              "Formelle muligheter for medvirkning, faktisk innflytelse i en beslutning og personens opplevelse av å bli hørt er analytisk forskjellige. En underskrevet plan dokumenterer et beslutningstrinn, men sier ikke nødvendigvis hvordan samtalen foregikk.",
+              "I et fiktivt kasus kan flere alternativer være presentert uten at personen opplever å ha forstått forskjellene. Forskeren kan undersøke dokumenterte beslutningstrinn og deltakernes beskrivelser separat for å belyse begge sider."
+            ]
+          },
+          {
+            "title": "Fra erfaring til evaluering",
+            "paragraphs": [
+              "Kvalitative intervjuer kan gi kunnskap om hvordan mennesker opplever samarbeid. Journalstudier kan vise hva som er dokumentert, mens spørreskjemaer kan kartlegge mønstre i større grupper. Ingen av metodene svarer alene på alle spørsmål om medvirkning.",
+              "Hvis man vil undersøke om et nytt beslutningsverktøy påvirker behandlingsutfall, trengs et design som vurderer alternative forklaringer og seleksjon. Oppgaven gjelder faglig analyse av medvirkning, ikke juridiske eller kliniske avgjørelser om enkeltpersoner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
     },
     {
       "id": "fordypning_bevissthet",
@@ -1033,7 +1659,40 @@
             "Manglende rapport er ikke sikker dokumentasjon av fravær av all erfaring."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Opplevelse og tilgang til informasjon",
+            "paragraphs": [
+              "William James beskrev bevisst erfaring som en strøm snarere enn en samling isolerte øyeblikk. Senere forskning har blant annet skilt mellom subjektiv opplevelse og det at informasjon er tilgjengelig for rapportering, hukommelse og handling. Disse spørsmålene overlapper, men er ikke nødvendigvis identiske.",
+              "Baars' globale arbeidsrom er en modell der informasjon kan bli tilgjengelig for flere spesialiserte prosesser. Den nevronale varianten undersøker hvordan slik tilgjengelighet kan henge sammen med aktivitet på tvers av hjernen."
+            ]
+          },
+          {
+            "title": "Fra teori til eksperiment",
+            "paragraphs": [
+              "I et maskeringsforsøk kan et kort visuelt stimulus presenteres sammen med andre stimuli som reduserer hvor lett det oppdages. Forskerne sammenligner blant annet rapporter, oppgaveprestasjon og nevrale signaler under ulike betingelser.",
+              "For å tolke forskjellene må man skille signaler knyttet til selve opplevelsen fra signaler knyttet til oppmerksomhet, beslutning og rapportering. Det er nettopp denne avgrensningen som gjør sammenligning av bevissthetsmodeller krevende."
+            ]
+          },
+          {
+            "title": "Hva en modell ikke avgjør",
+            "paragraphs": [
+              "Globalt arbeidsrom beskriver en mulig mekanisme for bevisst tilgang. Selv om en modell forklarer hvorfor informasjon kan brukes i flere oppgaver, gjenstår spørsmålet om hvordan subjektiv erfaring skal forstås og hvordan konkurrerende modeller kan skilles empirisk.",
+              "Foreslå to forskjellige forklaringer på manglende rapportering i et fiktivt forsøk. Manglende respons alene gir ikke grunnlag for å konkludere om hvorvidt et virkelig menneske har bevisst erfaring."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
     },
     {
       "id": "fordypning_kognisjon",
@@ -1086,7 +1745,37 @@
             "Navn og appell erstatter ikke empirisk vurdering."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Mentale prosesser som forskningsspørsmål",
+            "paragraphs": [
+              "Kognitiv psykologi undersøker hvordan mennesker oppfatter, husker, forstår språk og løser problemer. Informasjonsbearbeiding er et rammeverk for å formulere hypoteser om prosesser mellom en situasjon og en observerbar respons, ikke en påstand om at mennesket fungerer nøyaktig som en datamaskin.",
+              "Mentale representasjoner er teoretiske størrelser. Forskeren kan undersøke dem indirekte ved å utlede forventninger om hvilke svar, feil eller reaksjonstider en modell skulle gi under forskjellige oppgavebetingelser."
+            ]
+          },
+          {
+            "title": "Hvordan sammenligne prosessmodeller",
+            "paragraphs": [
+              "I et konstruert forsøk skal to grupper finne en bokstav blant andre tegn. Oppgaven kan varieres ved å endre antallet tegn eller likheten mellom dem. Forskjeller i reaksjonstid og nøyaktighet kan gi informasjon om hvilke prosesser oppgaven krever.",
+              "En modell bør forklare flere trekk ved resultatene, ikke bare ett gjennomsnitt. Dersom to modeller forutsier samme resultat, må man utvikle en annen oppgave der de gir forskjellige forventninger."
+            ]
+          },
+          {
+            "title": "Fra laboratoriet til hverdagen",
+            "paragraphs": [
+              "Neissers Cognitive Psychology fra 1967 representerer et viktig historisk bidrag til fagtradisjonen. Kognitive teorier har senere utviklet seg gjennom mange forskjellige forskningsprogrammer; ingen enkelt modell dekker all tenkning, erfaring eller samhandling.",
+              "Beskriv hvordan et fiktivt hukommelsesforsøk kunne påvirkes av språk, forkunnskaper og oppgaveinstruksjon. Skill mellom et resultat på oppgaven og mer omfattende påstander om en persons generelle kognitive evner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
     },
     {
       "id": "fordypning_humanisme",
@@ -1139,7 +1828,38 @@
             "Subjektiv erfaring kan undersøkes systematisk."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Subjektiv erfaring som utgangspunkt",
+            "paragraphs": [
+              "Humanistisk psykologi legger vekt på personens erfaring, mening og utviklingsmuligheter. Rogers' personsentrerte perspektiv undersøker hvordan empati, aksept og ekthet kan inngå i en hjelpende relasjon. Maslows motivasjonsteori retter i større grad oppmerksomheten mot menneskelige behov.",
+              "De to bidragene deler en interesse for menneskelig erfaring, men de er ikke samme teori. En faglig sammenligning må undersøke hvilke fenomener hvert perspektiv forsøker å forklare, og hvilke begreper som brukes."
+            ]
+          },
+          {
+            "title": "Fra ideal til etterprøvbar påstand",
+            "paragraphs": [
+              "Rogers formulerte i 1957 teoretiske betingelser for terapeutisk endring. En beskrivelse av et ønskelig samspill er likevel ikke i seg selv dokumentasjon for at betingelsene alltid er nødvendige eller tilstrekkelige for et bestemt utfall.",
+              "Maslows behovshierarki kan brukes til å diskutere motivasjon, men det skal ikke forstås som en fast trapp alle må følge. Behov, mening og personlig vekst må avgrenses og operasjonaliseres dersom de skal undersøkes empirisk."
+            ]
+          },
+          {
+            "title": "Ulike former for kunnskap",
+            "paragraphs": [
+              "Kvalitative intervjuer kan belyse hvordan mennesker beskriver mening og relasjoner. Systematiske observasjoner og effektstudier kan undersøke andre spørsmål om samspill og endring. Metodene utfyller hverandre når forskningsspørsmålene holdes tydelig atskilt.",
+              "I et fiktivt undervisningskasus kan eleven foreslå hvordan opplevd respekt og faktisk deltakelse kan undersøkes hver for seg. Oppgaven skal ikke brukes til å vurdere en virkelig persons utviklingsnivå eller velge behandling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346"
+        ]
+      }
     },
     {
       "id": "fordypning_emosjoner",
@@ -1192,7 +1912,38 @@
             "Rekkevidde og kontekst må undersøkes."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Følelsesregulering som prosess",
+            "paragraphs": [
+              "Emosjonsregulering handler om prosesser som kan påvirke følelsers oppkomst, opplevelse og uttrykk. Gross' modell skiller mellom blant annet situasjonsvalg, endring av situasjonen, oppmerksomhetsstyring, fortolkning og regulering av respons. Prosessene kan opptre på forskjellige tidspunkter.",
+              "Kognitiv revurdering innebærer å endre hvordan en situasjon forstås. Uttrykkshemming retter seg mot det synlige uttrykket. De to strategiene er dermed ikke nødvendigvis rettet mot samme del av den emosjonelle prosessen."
+            ]
+          },
+          {
+            "title": "Tre forskjellige måter å måle følelser",
+            "paragraphs": [
+              "I Gross' laboratorieundersøkelse fra 1998 ble deltakere gitt ulike instruksjoner mens de så filmklipp. Forskerne undersøkte rapportert følelsesopplevelse, uttrykk og fysiologiske reaksjoner som separate utfall. Dette gjorde det mulig å observere at målene ikke nødvendigvis endret seg på samme måte.",
+              "Et ansikt som viser lite følelse gir derfor ikke alene informasjon om hvor sterkt følelsen oppleves. Fysiologisk aktivitet har også flere mulige forklaringer og kan ikke uten videre knyttes til én bestemt følelse."
+            ]
+          },
+          {
+            "title": "Strategier i sin sammenheng",
+            "paragraphs": [
+              "En strategi kan ha forskjellige konsekvenser avhengig av situasjon, mål, kultur og tidsperspektiv. Et avgrenset forsøk med filmklipp dokumenterer ikke at revurdering alltid er best eller at begrenset følelsesuttrykk alltid er skadelig.",
+              "Utform et fiktivt forskningsspørsmål om forskjellen mellom uttrykk og opplevelse. Beskriv hvilke data som trengs for å skille dem, uten å forsøke å lese virkelige menneskers følelser ut fra utseende eller enkelthandlinger."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/"
+        ]
+      }
     },
     {
       "id": "fordypning_attribusjon",
@@ -1245,7 +1996,39 @@
             "Raske regler kan også fungere godt i en kontekst."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Når handlinger får forklaringer",
+            "paragraphs": [
+              "Attribusjon betegner hvordan mennesker tilskriver hendelser og handlinger mulige årsaker. Heider undersøkte hvordan hverdagslige forklaringer kan rette seg mot personens egenskaper eller forhold ved situasjonen. De to forklaringstypene kan også være relevante samtidig.",
+              "Tenk deg at en elev møter sent til undervisningen. Forsinkelsen er en observasjon, mens påstander om manglende interesse eller transportproblemer er hypoteser. Å skille disse nivåene er nødvendig dersom forklaringene skal kunne undersøkes."
+            ]
+          },
+          {
+            "title": "Beslutninger og vaner",
+            "paragraphs": [
+              "Heuristikker er forenklede vurderingsregler som kan være nyttige eller misvisende avhengig av oppgaven. Vaner handler om hvordan gjentatte handlinger blir knyttet til signaler i omgivelsene. Et rutinepreget valg trenger derfor ikke være resultatet av en ny og omfattende vurdering hver gang.",
+              "I et fiktivt forsøk kan forskeren endre plasseringen av en vanlig gjenstand og undersøke om en rutine endres. Forsøket belyser betydningen av situasjonssignaler, men fastslår ikke alene hva deltakerne ønsker eller hvilke personlighetstrekk de har."
+            ]
+          },
+          {
+            "title": "Fra plausibilitet til etterprøving",
+            "paragraphs": [
+              "En forklaring bør vurderes både ut fra hva den gjør forståelig, og hva slags observasjon som kunne utfordret den. Opplysninger om ulike situasjoner, gjentatte handlinger og personens egen beskrivelse kan hjelpe forskeren med å skille alternative hypoteser.",
+              "Formuler to mulige årsaker til samme fiktive handling, og foreslå hvordan hver kan undersøkes. Ikke bruk én enkelt hendelse til å karakterisere en virkelig person som irrasjonell, lat eller manipulerende."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      }
     },
     {
       "id": "fordypning_stress",
@@ -1298,7 +2081,37 @@
             "Flere observasjoner og relevante forklaringer trengs."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Krav, vurdering og ressurser",
+            "paragraphs": [
+              "Lazarus og Folkmans transaksjonelle modell undersøker stress i samspillet mellom personen og omgivelsene. Primær vurdering gjelder hva som oppleves å stå på spill, mens sekundær vurdering gjelder hvilke handlingsmuligheter og ressurser som er tilgjengelige eller oppfattes som tilgjengelige.",
+              "En situasjon kan endre betydning når ny informasjon kommer til, eller når faktiske ressurser endres. Modellen innebærer ikke at ytre belastninger er uvirkelige eller kan fjernes bare ved å tenke annerledes."
+            ]
+          },
+          {
+            "title": "Mestring i en foranderlig situasjon",
+            "paragraphs": [
+              "I et fiktivt undervisningseksempel får to studenter samme oppgave, men den ene har fått relevant opplæring og den andre mangler nødvendig utstyr. Både situasjonens objektive krav og studentenes vurderinger kan være relevante for å forklare hvordan de møter oppgaven.",
+              "Forskeren kan undersøke forskjellige mestringsstrategier i lys av hva personen faktisk kan påvirke. En strategi må vurderes ut fra situasjonen, ikke automatisk plasseres i en kategori som alltid god eller dårlig."
+            ]
+          },
+          {
+            "title": "Undersøk endring over tid",
+            "paragraphs": [
+              "Dagbokstudier kan registrere situasjoner, vurderinger og utfall gjentatte ganger hos samme deltaker. Det gir mulighet til å studere variasjon innen en person, men selv gjentatte sammenhenger avgjør ikke nødvendigvis hvilken variabel som forårsaker endringen.",
+              "Foreslå hvordan en undersøkelse kan skille faktiske arbeidskrav fra opplevde ressurser. Stressvurdering og fysiologiske stressreaksjoner kan undersøkes sammen, men den ene tilnærmingen erstatter ikke den andre."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      }
     },
     {
       "id": "fordypning_sosial_laring",
@@ -1351,7 +2164,37 @@
             "Nye miljøer krever egne undersøkelser."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Å lære ved å observere andre",
+            "paragraphs": [
+              "Banduras forskning utfordret forestillingen om at læring alltid krever at personen selv først har fått en bestemt konsekvens av en handling. Gjennom observasjon kan en person få informasjon om hvordan andre gjennomfører en oppgave, og senere prøve handlingen selv.",
+              "Det er likevel forskjell på å ha lært en fremgangsmåte og å utføre den. En elev kan forstå hvordan en medelev løser en oppgave, uten å vise samme fremgangsmåte i den aktuelle situasjonen."
+            ]
+          },
+          {
+            "title": "Hva demonstrerer modellæringsforsøk?",
+            "paragraphs": [
+              "Bandura, Ross og Ross undersøkte i 1961 hvordan barn imiterte handlinger fra voksne modeller under bestemte forsøksbetingelser. En sammenligning mellom grupper kan gi informasjon om modellens betydning når øvrige betingelser er tilstrekkelig like.",
+              "Forsøket dokumenterer ikke at all observert atferd kopieres, eller at ett kort møte med en modell fastsetter barnets fremtidige handlinger. Overføring til andre miljøer, oppgaver og tidspunkter krever særskilte undersøkelser."
+            ]
+          },
+          {
+            "title": "Mestringstro som eget begrep",
+            "paragraphs": [
+              "Bandura utviklet senere begrepet mestringstro for forventningen om å kunne gjennomføre bestemte handlinger. Det er ikke det samme som en generell vurdering av egen verdi eller en sikker prognose for om handlingen vil lykkes.",
+              "I en konstruert læringssituasjon kan forskeren måle forventning om å mestre en bestemt oppgave og faktisk utførelse separat. Drøft hvorfor tidligere erfaring, oppgavens vanskelighet og tilgjengelig støtte bør tas med i tolkningen."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      }
     },
     {
       "id": "fordypning_identitet",
@@ -1404,7 +2247,39 @@
             "Utvikling og erfaring kan variere."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Identitet som utviklingsspørsmål",
+            "paragraphs": [
+              "Erikson beskrev identitetsutvikling som et psykososialt spørsmål der mennesker forholder seg til roller, verdier og mulige framtider. Marcia utviklet en mer avgrenset måte å undersøke slike prosesser gjennom dimensjonene utforskning og forpliktelse.",
+              "Utforskning beskriver hvordan alternativer undersøkes, mens forpliktelse gjelder hvorvidt en person har tatt stilling til eller investert i et valg. Begrepene må knyttes til bestemte livsområder fremfor å beskrive hele personen."
+            ]
+          },
+          {
+            "title": "Fra teori til forskningsoperasjonalisering",
+            "paragraphs": [
+              "Marcias studie fra 1966 brukte intervjuer og kriterier for å beskrive mønstre av utforskning og forpliktelse. Fire identitetsstatuser representerer forskjellige kombinasjoner av disse dimensjonene, ikke fire uforanderlige mennesketyper.",
+              "Det opprinnelige utvalget bestod av mannlige studenter. Forskere som vil overføre modellen til andre grupper eller livsfaser må undersøke om kriteriene fungerer i de aktuelle kulturelle og sosiale sammenhengene."
+            ]
+          },
+          {
+            "title": "Kontinuitet og nye muligheter",
+            "paragraphs": [
+              "En person kan ha tatt stilling til en utdanningsretning, men fortsatt utforske andre sider ved identiteten. Nye relasjoner, erfaringer og endrede livsbetingelser kan åpne tidligere spørsmål på nytt. Nyere identitetsforskning undersøker slike forløp over tid.",
+              "Beskriv to oppdiktede utviklingsforløp med ulike valg på forskjellige livsområder. Bruk modellen til å analysere prosessene uten å sette permanente merkelapper på virkelige mennesker eller anta at alle følger samme utviklingskalender."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      }
     },
     {
       "id": "fordypning_stigma",
@@ -1457,7 +2332,39 @@
             "Motiv kan ikke fastslås ved antakelse alene."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra sosial merking til makt",
+            "paragraphs": [
+              "Goffman undersøkte hvordan sosialt miskrediterte identiteter påvirker samhandling og hvordan mennesker forholder seg til andres forventninger. Link og Phelan knyttet senere stigma til en kombinasjon av merking, stereotyper, sosial atskillelse, statustap og diskriminering i sammenhenger preget av ulik makt.",
+              "Et negativt utsagn er derfor ikke nødvendigvis tilstrekkelig til å dokumentere hele denne prosessen. Forskeren må undersøke hvilke kategorier som brukes, hvilke konsekvenser de får, og hvilke aktører som har mulighet til å påvirke konsekvensene."
+            ]
+          },
+          {
+            "title": "Individuelle, sosiale og strukturelle nivåer",
+            "paragraphs": [
+              "Offentlig stigma gjelder blant annet negative forestillinger og reaksjoner i omgivelsene. Internalisert stigma betegner at slike forestillinger kan tas opp i en persons egen selvforståelse. Strukturelt stigma retter oppmerksomheten mot regler og institusjonelle ordninger som kan begrense muligheter.",
+              "En undersøkelse av holdninger sier ikke nødvendigvis hva som skjer ved ansettelser eller tilgang til tjenester. For å undersøke ulike nivåer kan forskere kombinere intervjuer, regelanalyse og data om faktiske beslutninger."
+            ]
+          },
+          {
+            "title": "En kategori kan ha ulike konsekvenser",
+            "paragraphs": [
+              "I et fiktivt eksempel gir en faglig kategori tilgang til et tilrettelagt tilbud, men kan samtidig bli brukt av andre til å begrense forventningene til deltakeren. Eksemplet viser hvorfor en kategori og dens sosiale konsekvenser ikke er det samme fenomenet.",
+              "Beskriv hvordan man kunne undersøke om et konstruert tiltak endrer faktisk tilgang til en tjeneste. Skill mellom endrede holdninger, endret praksis og deltakernes egne erfaringer; ingen av dem kan uten videre erstatte de andre."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      }
     },
     {
       "id": "fordypning_kollektiv_krise",
@@ -1510,7 +2417,40 @@
             "Et flernivåperspektiv holder disse spørsmålene sammen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "En felles hendelse, forskjellige erfaringer",
+            "paragraphs": [
+              "Kollektive kriser kan påvirke flere nivåer av et samfunn samtidig: menneskers hverdagsliv, relasjoner, institusjoner og tilgang til nødvendige tjenester. En felles historisk hendelse betyr likevel ikke at alle berørte har samme erfaring eller utviklingsforløp.",
+              "Lindemanns tidlige kliniske observasjoner og senere psykososiale forskningsrammer illustrerer forskjellige måter å studere kriser på. Historiske observasjoner kan bidra med spørsmål, men må ikke brukes som en universell tidslinje for menneskers reaksjoner."
+            ]
+          },
+          {
+            "title": "Forskningsdesign på flere nivåer",
+            "paragraphs": [
+              "Longitudinelle undersøkelser gjør det mulig å studere endring på flere tidspunkter. Et gjennomsnitt ved én måling sier mindre om individuelle forløp enn gjentatte observasjoner, men også slike studier må vurdere frafall og hvordan utvalget er sammensatt.",
+              "Forskere kan undersøke sosial støtte, tilgang til tjenester og selvrapporterte erfaringer som separate variabler. Sammenhenger mellom dem er ikke automatisk bevis for én bestemt årsaksretning eller for at et bestemt hjelpetiltak har virket."
+            ]
+          },
+          {
+            "title": "Historisk erindring og tjenesteevaluering",
+            "paragraphs": [
+              "Et historisk arkiv eller minnesenter kan dokumentere hendelser og hvordan de er blitt forstått over tid. Det er en annen kunnskapsoppgave enn å undersøke om en tjeneste har nådd bestemte grupper eller hvordan disse opplever støtten.",
+              "Lag en enkel evalueringsplan for et fiktivt lokalsamfunn etter en naturhendelse. Skill historisk dokumentasjon, individuelle erfaringer og institusjonelle forhold, og beskriv hva slags data som mangler. Oppgaven skal ikke brukes til å forutsi virkelige personers helse."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      }
     },
     {
       "id": "fordypning_tvangskontroll",
@@ -1563,7 +2503,39 @@
             "Klinisk vurdering krever et annet grunnlag."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Belastning som mønster over tid",
+            "paragraphs": [
+              "Tvangskontroll er et perspektiv på gjentatte kontrollerende handlinger og begrensninger av en annens handlingsrom. Det retter oppmerksomheten mot sammenhengen mellom hendelser, tilgang til ressurser og muligheten til å ta selvstendige valg, ikke bare enkeltstående synlige skader.",
+              "Starks begrepsarbeid kombinerer empiriske og teoretiske analyser. Det er viktig å holde ansvar for skadelige handlinger atskilt fra den utsattes reaksjoner, som kan variere betydelig mellom mennesker og situasjoner."
+            ]
+          },
+          {
+            "title": "Dokumentasjon og sikkerhetsbetingelser",
+            "paragraphs": [
+              "En studie kan undersøke dokumenterte hendelser over tid, endringer i praktisk trygghet og tilgang til støtte som separate forhold. Forskning på fortsettelsesvold undersøker hvorfor et formelt samlivsbrudd ikke nødvendigvis betyr at belastningen faktisk har opphørt.",
+              "Psykologiske reaksjoner alene gir ikke grunnlag for å fastslå hvilke hendelser en person har vært utsatt for. Forskningsdata må vurderes i lys av kildenes kvalitet, tidsrekkefølge og alternative forklaringer."
+            ]
+          },
+          {
+            "title": "Fra individbeskrivelse til tjenesteperspektiv",
+            "paragraphs": [
+              "I et fiktivt tjenestekasus kan det undersøkes om hjelpetilbud faktisk er tilgjengelige, om nødvendige ressurser er til stede og om den berørte personens handlingsrom er ivaretatt. Registrert kontakt med en tjeneste er ikke det samme som dokumentert trygghet.",
+              "Beskriv hvilke opplysninger en forsker trenger for å evaluere et slikt hjelpetilbud. Undervisningen skal ikke erstatte sikkerhetsvurdering, etterforskning eller juridisk bevisvurdering av virkelige situasjoner."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      }
     },
     {
       "id": "fordypning_kognitiv_terapi",
@@ -1616,7 +2588,40 @@
             "Metoden har betydning for tolkningen."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Fra kliniske observasjoner til en modell",
+            "paragraphs": [
+              "Becks tidlige kliniske forskning beskrev tankeinnhold hos pasienter med depresjon og foreslo sammenhenger mellom selvvurderinger, tolkninger og følelser. Ellis utviklet en egen tradisjon der fortolkning og vurdering av hendelser hadde en sentral plass.",
+              "En kognitiv modell er en måte å formulere mulige mekanismer på. Den sier ikke at vanskelige følelser alltid skyldes feilaktig tenkning, eller at biologiske og sosiale forhold kan utelates fra en faglig analyse."
+            ]
+          },
+          {
+            "title": "Forskjellen mellom modell og metode",
+            "paragraphs": [
+              "Kognitiv atferdsterapi omfatter forskjellige behandlingsmetoder med kognitive og atferdsrettede elementer. Et fiktivt undervisningseksempel kan illustrere hvordan en situasjon kan fortolkes på flere måter, uten at eleven behøver å ta stilling til hvilken behandling en virkelig person trenger.",
+              "En historisk observasjonsstudie av tankeinnhold svarer på andre spørsmål enn et forsøk der deltakere fordeles mellom behandlingsbetingelser. Det siste kan undersøke forskjeller i utfall, men forklarer ikke nødvendigvis mekanismen bak en eventuell forskjell."
+            ]
+          },
+          {
+            "title": "Hva kan behandlingsforskning vise?",
+            "paragraphs": [
+              "Systematiske oversikter som Cuijpers og kollegers analyse av CBT ved depresjon sammenstiller forsøk under forskjellige betingelser. For å forstå resultatene må man blant annet vurdere sammenligningsgruppen, variasjon mellom studiene og risiko for systematiske skjevheter.",
+              "En forbedring etter behandling beviser ikke i seg selv at endringen i tanker kom før endringen i følelser. Formuler et forskningsspørsmål om tidsrekkefølgen mellom disse endringene, og skill det fra spørsmålet om behandlingens samlede effekt."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://doi.org/10.1080/00221309.1958.9710170",
+          "https://www.sciencedirect.com/science/article/pii/0165032781900240"
+        ]
+      }
     },
     {
       "id": "fordypning_institusjoner",
@@ -1669,7 +2674,39 @@
             "Pasienterfaringer, arkiver og tidsfestet praksis kan utfylle hverandre."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Institusjonen som historisk ramme",
+            "paragraphs": [
+              "Psykiatrihistorien handler ikke bare om behandlingsteorier, men også om hvem som får tilgang til hjelp, hvordan tjenester organiseres og hvordan beslutningsmakt fordeles. Asyler og sykehus ble formet av samtidens medisinske idealer, offentlig administrasjon og sosiale forhold.",
+              "Gaustad, Dikemark og Vinderen representerer ulike kapitler i norsk institusjonshistorie. Bygninger, arkiver og gjenstander kan belyse hvordan institusjonenes oppgaver og organisering endret seg over tid."
+            ]
+          },
+          {
+            "title": "Hva forteller historiske kilder?",
+            "paragraphs": [
+              "En plantegning kan vise hvordan rom og avdelinger ble planlagt, mens et reglement beskriver hvordan driften skulle organiseres. Ingen av kildene dokumenterer alene hvordan hverdagen faktisk ble opplevd av pasienter og ansatte.",
+              "Ved å sammenholde arkivmateriale, historiske beskrivelser og dokumenterte pasientperspektiver kan forskere undersøke både institusjonens uttalte formål og praksis. Kilder må dateres, og motstridende opplysninger må ikke skjules."
+            ]
+          },
+          {
+            "title": "Fra institusjon til sammenhengende tjenester",
+            "paragraphs": [
+              "Moderne lokalsamfunnsorienterte og rettighetsbaserte tjenestemodeller representerer andre organisatoriske idealer. WHOs veiledning beskriver ønskede rammer, men dokumenterer ikke at enhver reform har gitt de samme konsekvensene i alle miljøer.",
+              "Sammenlign to fiktive tjenestebeskrivelser ved å undersøke kontinuitet, beslutningsmyndighet og pasientperspektiver. Historiske forhold skal ikke vurderes ut fra en antakelse om at alle institusjoner var like, eller presenteres som dagens behandlingsstandard."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
     },
     {
       "id": "fordypning_omsorg",
@@ -1722,7 +2759,39 @@
             "Kontakttall forteller ikke hele historien om hjelpens innhold."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Behandling og omsorg som overlappende oppgaver",
+            "paragraphs": [
+              "Behandling kan ha et tydelig faglig mål og en beskrevet metode. Omsorg omfatter også respekt, praktisk støtte, trygghet og kontinuitet. Peplaus sykepleieteori fremhever den profesjonelle relasjonen, mens Engels biopsykososiale modell retter oppmerksomheten mot flere forklaringsnivåer.",
+              "Disse perspektivene gir forskjellige spørsmål om hvordan hjelp organiseres og oppleves. En teori om relasjonell omsorg er ikke det samme som en effektstudie av en spesifikk psykoterapimetode."
+            ]
+          },
+          {
+            "title": "Overganger og ansvar",
+            "paragraphs": [
+              "Når en person møter flere tjenester, kan kvaliteten på samarbeidet mellom dem få betydning for om oppfølgingen er sammenhengende. En plan kan angi ansvar, forventede oppgaver og tidspunkt for kontakt, men planen alene viser ikke at overgangen faktisk fungerte.",
+              "I et fiktivt forløp kan forskeren kartlegge både dokumenterte avtaler og hva som skjedde etter overføringen. Det gir forskjellige mål på organisering, gjennomføring og erfaring."
+            ]
+          },
+          {
+            "title": "Evaluering av tjenestekvalitet",
+            "paragraphs": [
+              "Pasienters beskrivelser kan belyse verdighet, kommunikasjon og opplevelsen av kontinuitet. Registrerte data kan undersøke ventetid eller brudd i oppfølgingen. For å vurdere en tjeneste må målene knyttes til tydelige spørsmål og mulige feilkilder.",
+              "Lag en analyse av et fiktivt tjenesteforløp der oppfølgingen var planlagt, men ikke gjennomført som forventet. Skill mellom faglige mål, faktisk praksis og den erfarte omsorgen uten å gjøre en individuell klinisk eller juridisk vurdering."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      }
     },
     {
       "id": "fordypning_kriseintervensjon",
@@ -1775,7 +2844,40 @@
             "Videre behov og faktisk oppfølging må undersøkes."
           ]
         }
-      ]
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Krisehjelp som fag- og tjenestehistorie",
+            "paragraphs": [
+              "Kriseintervensjon betegner ulike former for situasjonstilpasset hjelp, ikke én avgrenset diagnose eller behandling. Lindemanns kliniske observasjoner av sorg og Caplans forebyggende perspektiv bidro med ulike spørsmål om belastning og tilgjengelige hjelpesystemer.",
+              "Senere veiledere og forskningssynteser retter oppmerksomheten mot blant annet praktisk støtte, trygghet og koordinering. Det er nødvendig å skille historiske fagprogrammer fra dokumentasjon av effekten til konkrete moderne tjenester."
+            ]
+          },
+          {
+            "title": "Forskjellige kunnskapsgrunnlag",
+            "paragraphs": [
+              "En klinisk observasjon kan gi hypoteser om erfaringer og behov, mens en forskningssyntese sammenholder resultater fra flere undersøkelser. Normativ veiledning beskriver anbefalte rammer og kan bygge på forskning og faglig konsensus, men er ikke i seg selv et kontrollert effektforsøk.",
+              "I et fiktivt lokalsamfunn kan forskeren undersøke om hjelpen var tilgjengelig, om deltakerne kunne medvirke, og om videre oppfølging faktisk fant sted. Registrert kontakt og varig effekt må måles separat."
+            ]
+          },
+          {
+            "title": "Fra kortsiktig kontakt til sammenhengende hjelp",
+            "paragraphs": [
+              "Krisehjelp kan omfatte praktiske, sosiale og helsefaglige oppgaver med forskjellige formål og kompetansekrav. Et tilbud som har nådd mange på kort tid er ikke automatisk dokumentert som egnet for alle behov eller som virkningsfullt over lengre tid.",
+              "Foreslå et opplegg for å evaluere en oppdiktet krisetjeneste på to tidspunkter. Beskriv mulige feilkilder og hvilke utfall som er relevante. Oppgaven gjelder tjenesteforskning og skal ikke brukes som individuell triage eller behandlingsanbefaling."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      }
     }
   ]
 }
