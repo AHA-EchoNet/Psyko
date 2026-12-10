@@ -456,6 +456,47 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-back="archive"]').click();
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),archiveBefore);
    assert.equal(external.length,archiveNetwork);
+   // Follow-up queue: the last explicit note supersedes earlier intentions.
+   await page.evaluate(()=>{
+    const key=window.PsychologyRoom.storageKeys.workbench;
+    const notes=JSON.parse(localStorage.getItem(key));
+    notes[0].next_step="Synthetic obsolete intention";
+    notes[1].next_step="Synthetic current intention";
+    localStorage.setItem(key,JSON.stringify(notes));
+   });
+   await page.locator('[data-psych-nav="profile"]').click();
+   const threadBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const threadNetwork=external.length;
+   await page.locator('[data-psych-overview-followups]').click();
+   assert.equal(await page.locator('[data-followup-open]').count(),1);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic current intention/);
+   assert.ok(!(await page.locator('[data-followup-results]').innerText()).includes('Synthetic obsolete intention'));
+   await page.locator('#followup-filter').selectOption('none');
+   assert.equal(await page.locator('[data-followup-open]').count(),1);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Ingen ny intensjon/);
+   await page.locator('#followup-filter').selectOption('all');
+   await page.locator('#followup-sort').selectOption('old');
+   assert.match(await page.locator('.reflection-thread').first().innerText(),/Synthetic paper boat/);
+   await page.locator('#followup-filter').selectOption('planned');
+   await page.locator('[data-followup-open]').click();
+   assert.match(await page.locator('.reflection-continuation').innerText(),/Synthetic current intention/);
+   assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
+   assert.equal(await page.locator('#psychologyRoomWorkbenchFollowUpForm textarea[name="tried"]').inputValue(),'');
+   await page.locator('[data-psych-back="followups"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),threadBefore);
+   assert.equal(external.length,threadNetwork);
+   await page.locator('[data-followup-open]').click();
+   const followForm=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   await followForm.locator('[name="tried"]').fill('Synthetic changed plan');
+   await followForm.locator('[name="outcome"]').fill('Synthetic outcome');
+   await followForm.locator('[name="new_view"]').fill('Synthetic revised understanding');
+   await followForm.locator('[name="next_step"]').fill('Synthetic new intention');
+   await followForm.locator('button[type="submit"]').click();
+   await page.locator('[data-psych-back="followups"]').click();
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic new intention/);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic revised understanding/);
+   assert.ok(!(await page.locator('[data-followup-results]').innerText()).includes('Synthetic current intention'));
+   assert.equal(external.length,threadNetwork);
    await page.evaluate(snapshot=>{
     const keys=[window.PsychologyRoom.storageKeys.workbench,window.PsychologyRoom.storageKeys.innerMap];
     keys.forEach((k,i)=>snapshot[i]===null?localStorage.removeItem(k):localStorage.setItem(k,snapshot[i]));
