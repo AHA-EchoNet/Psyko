@@ -115,13 +115,59 @@ test('restore rechecks destination after asynchronous decryption',async()=>{
 test('academy modules have valid existing chapter and resource references',()=>{
  const read=name=>JSON.parse(fs.readFileSync('data/psychology/'+name+'.json','utf8'));
  const academy=read('psykoakademiet'),theories=read('psychology_theories'),phenomena=read('psychology_phenomena'),tools=read('cbt_tools');
- assert.equal(academy.modules.length,20);
- assert.equal(academy.modules.filter(m=>m.level==='advanced').length,14);
- assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),54);
+ assert.equal(academy.modules.length,35);
+ const expanded=academy.modules.filter(m=>m.lesson);
+ assert.deepEqual(expanded.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"].sort());
+ for(const m of expanded){
+  const theory=theories.theories.find(t=>t.id===m.theory);
+  assert.equal(m.lesson.editorial_state,'draft_not_independently_reviewed');
+  assert.equal(m.lesson.sections.length,3);
+  assert.equal(new Set(m.lesson.sections.map(s=>s.title)).size,3);
+  for(const s of m.lesson.sections){assert.ok(s.title.trim());assert.equal(s.paragraphs.length,2);assert.ok(s.paragraphs.every(p=>p.trim().length>80));}
+  assert.ok(m.lesson.source_urls.length>=1);
+  assert.equal(new Set(m.lesson.source_urls).size,m.lesson.source_urls.length);
+  assert.ok(m.lesson.source_urls.every(url=>theory.reference_links.some(r=>r.url===url)));
+ }
+ const compared=academy.modules.filter(m=>m.comparison);
+ assert.deepEqual(compared.map(m=>m.id).sort(),["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"].sort());
+ assert.equal(new Set(compared.map(m=>m.chapter)).size,theories.chapters.length);
+ for(const m of compared){
+  const c=m.comparison, theory=theories.theories.find(t=>t.id===m.theory);
+  assert.equal(c.editorial_state,'draft_not_independently_reviewed');
+  assert.equal(c.target_theory,theory.compare_with);
+  assert.notEqual(c.target_theory,m.theory);
+  assert.ok(academy.modules.some(n=>n.theory===c.target_theory&&n.lesson));
+  for(const key of ['shared','difference','synthesis','question','model_answer'])assert.ok(typeof c[key]==='string'&&c[key].trim().length>60);
+ }
+ const practiced=academy.modules.filter(m=>m.practice);
+ assert.equal(practiced.length,35);
+ assert.equal(new Set(practiced.map(m=>m.practice.title)).size,35);
+ assert.equal(practiced.reduce((n,m)=>n+m.practice.stages.length,0),70);
+ assert.equal(practiced.flatMap(m=>m.practice.stages).reduce((n,s)=>n+s.options.length,0),210);
+ const allFeedback=practiced.flatMap(m=>m.practice.stages.flatMap(s=>s.options.map(o=>o.feedback)));
+ assert.equal(new Set(allFeedback).size,210);
+ for(const m of practiced){
+  const p=m.practice;
+  assert.equal(p.editorial_state,'draft_not_independently_reviewed');
+  assert.ok(p.title.trim());
+  assert.equal(p.stages.length,2);
+  assert.notEqual(p.stages[0].evidence,p.stages[1].evidence);
+  for(const s of p.stages){
+   assert.ok(s.evidence.trim().length>30&&s.prompt.trim().length>10);
+   assert.equal(s.options.length,3);
+   assert.ok(Number.isInteger(s.best)&&s.best>=0&&s.best<3);
+   assert.equal(new Set(s.options.map(o=>o.label)).size,3);
+   assert.equal(new Set(s.options.map(o=>o.feedback)).size,3);
+   assert.ok(s.options.every(o=>o.label.trim().length>3&&o.feedback.trim().length>=30));
+  }
+ }
+ assert.equal(academy.modules.filter(m=>m.level==='advanced').length,29);
+ assert.equal(academy.modules.reduce((n,m)=>n+m.questions.length,0),99);
  const chapters=new Set(academy.modules.map(m=>m.chapter));
  assert.equal(chapters.size,theories.chapters.length);
- assert.equal(new Set(academy.modules.map(m=>m.id)).size,20);
- assert.equal(new Set(academy.modules.map(m=>m.theory)).size,20);
+ assert.equal(new Set(academy.modules.map(m=>m.id)).size,35);
+ assert.deepEqual([...new Set(academy.modules.map(m=>m.theory))].sort(),theories.theories.map(t=>t.id).sort());
+ assert.equal(academy.modules.reduce((n,m)=>n+m.questions.reduce((v,q)=>v+q.feedback.length,0),0),297);
  assert.equal(new Set(academy.modules.filter(m=>m.level==='advanced').map(m=>m.chapter)).size,theories.chapters.length);
  for(const m of academy.modules){
   assert.ok(theories.theories.some(t=>t.id===m.theory&&t.chapter_id===m.chapter));
@@ -130,4 +176,46 @@ test('academy modules have valid existing chapter and resource references',()=>{
   assert.equal(m.questions.length,m.level==='advanced'?3:2);
   for(const q of m.questions){assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);}
  }
+});
+
+
+test('chapter exams cover every module with independent questions and feedback',()=>{
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const exams=data.chapter_exams;
+ assert.equal(exams.length,6);
+ assert.equal(new Set(exams.map(e=>e.id)).size,6);
+ const questions=exams.flatMap(e=>e.questions);
+ assert.equal(questions.length,35);
+ assert.deepEqual(questions.map(q=>q.module_id).sort(),data.modules.map(m=>m.id).sort());
+ assert.equal(new Set(questions.map(q=>q.prompt)).size,35);
+ for(const e of exams){assert.equal(e.editorial_state,'draft_not_independently_reviewed');assert.equal(e.questions.length,data.modules.filter(m=>m.chapter===e.chapter).length);for(const q of e.questions){assert.ok(data.modules.some(m=>m.id===q.module_id&&m.chapter===e.chapter));assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);assert.equal(new Set(q.options).size,3);assert.equal(new Set(q.feedback).size,3);assert.ok(q.feedback.every(f=>f.length>=25));assert.ok(!data.modules.flatMap(m=>m.questions).some(x=>x.prompt===q.prompt));}}
+});
+
+
+test('study program orders all modules once and connects every chapter exam',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const p=d.study_program;
+ assert.equal(p.editorial_state,'draft_not_independently_reviewed');
+ assert.equal(p.chapters.length,6);
+ assert.deepEqual(p.chapters.map(c=>c.order),[1,2,3,4,5,6]);
+ assert.deepEqual(p.chapters.flatMap(c=>c.module_ids).sort(),d.modules.map(m=>m.id).sort());
+ for(const c of p.chapters){assert.equal(c.outcomes.length,3);assert.ok(c.outcomes.every(s=>s.length>25));assert.ok(c.introduction.length>50&&c.reflection.length>50);assert.ok(c.module_ids.every(id=>d.modules.some(m=>m.id===id&&m.chapter===c.chapter)));const exam=d.chapter_exams.find(e=>e.id===c.exam_id);assert.ok(exam&&exam.chapter===c.chapter);assert.deepEqual(exam.questions.map(q=>q.module_id).sort(),[...c.module_ids].sort());}
+});
+
+
+test('advanced studies cover every theory and include individual rubrics',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const ps=d.advanced_studies;
+ assert.equal(ps.length,12);assert.equal(new Set(ps.map(p=>p.id)).size,12);
+ assert.deepEqual([...new Set(ps.flatMap(p=>p.module_ids))].sort(),d.modules.map(m=>m.id).sort());
+ for(const c of d.study_program.chapters)assert.equal(ps.filter(p=>p.chapter===c.chapter).length,2);
+ for(const p of ps){assert.equal(p.editorial_state,'draft_not_independently_reviewed');assert.ok(p.scenario.length>80&&p.model.length>150);assert.equal(p.tasks.length,3);assert.ok(p.module_ids.length>=3);assert.equal(new Set(p.module_ids).size,p.module_ids.length);assert.ok(p.module_ids.every(id=>d.modules.some(m=>m.id===id)));for(const task of p.tasks)assert.ok(task.prompt.length>20&&task.criterion.length>40);}
+ assert.equal(new Set(ps.flatMap(p=>p.tasks.map(t=>t.criterion))).size,36);
+});
+
+
+test('all academy modules have the authored content needed by the local learning assistant',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ assert.equal(d.modules.length,35);
+ for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
 });

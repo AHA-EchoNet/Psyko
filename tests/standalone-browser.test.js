@@ -112,7 +112,43 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
    const beforeKnowledge=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-knowledge]').click();
-   assert.match(await page.locator('#knowledge-count').innerText(),/97 fagoppføringer/);
+   assert.match(await page.locator('#knowledge-count').innerText(),/112 fagoppføringer/);
+   await page.locator('[data-knowledge-tutor]').click();
+   assert.equal(await page.locator('#tutor-module option').count(),35);
+   assert.equal(await page.locator('[data-tutor-mode]').count(),5);
+   assert.equal(await page.locator('#tutor-module').inputValue(),'metode');
+   assert.match(await page.locator('[data-tutor-recommendation]').innerText(),/Psykologi som vitenskap/);
+   const tutorModules=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
+   for(const id of tutorModules){
+    await page.locator('#tutor-module').selectOption(id);
+    await page.locator('[data-tutor-mode="explain"]').click();
+    assert.match(await page.locator('#tutor-content').innerText(),/Kjerneidé/);
+    await page.locator('[data-tutor-mode="compare"]').click();
+    assert.match(await page.locator('#tutor-content').innerText(),/Forskjeller/);
+    assert.equal(await page.locator('[data-tutor-paired]').count(),1);
+    await page.locator('[data-tutor-mode="deepen"]').click();
+    assert.ok(await page.locator('[data-tutor-project]').count()>0);
+   }
+   await page.locator('#tutor-module').selectOption('metode');
+   await page.locator('[data-tutor-mode="explain"]').click();
+   await page.locator('[data-tutor-sources] summary').click();
+   assert.ok(await page.locator('[data-tutor-sources] a').count()>0);
+   await page.locator('[data-tutor-mode="recall"]').click();
+   assert.ok(await page.locator('[data-tutor-next-question]').isDisabled());
+   await page.locator('input[name="tutor_answer"][value="1"]').check();
+   assert.match(await page.locator('[data-tutor-feedback]').innerText(),/Vurder dette videre/);
+   await page.locator('[data-tutor-next-question]').click();
+   assert.match(await page.locator('[data-tutor-question-count]').innerText(),/2 av 2/);
+   await page.locator('[data-tutor-mode="practice"]').click();
+   assert.match(await page.locator('[data-practice-step]').innerText(),/1 av 2/);
+   await page.locator('[data-tutor-mode="compare"]').click();
+   await page.locator('[data-tutor-paired]').click();
+   assert.equal(await page.locator('#tutor-module').inputValue(),'fordypning_trekk');
+   await page.locator('[data-tutor-full-module]').click();
+   await page.locator('[data-psych-back="tutor"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-open-knowledge]').click();
    await page.locator('#knowledge-query').fill('Hva er tilknytning?');
    const result=page.locator('.research-source').filter({has:page.locator('[data-knowledge-open="theory:tilknytning"]')});
    await result.locator('summary').click();
@@ -159,7 +195,110 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-nav="academy"]').click();
-   assert.equal(await page.locator('[data-academy-module]').count(),20);
+   assert.equal(await page.locator('[data-academy-module]').count(),35);
+   const advancedBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-open-advanced]').click();
+   assert.equal(await page.locator('[data-advanced-project]').count(),12);
+   const projects=[{"id":"measurement","modules":["metode","fordypning_klassifikasjon","fordypning_trekk"]},{"id":"mind_models","modules":["fordypning_psykoanalyse","fordypning_atferd","fordypning_kognisjon","fordypning_humanisme","fordypning_bevissthet","fordypning_emosjoner"]},{"id":"decision_lab","modules":["kognisjon","fordypning_arbeidsminne","fordypning_persepsjon"]},{"id":"daily_explanations","modules":["fordypning_attribusjon","fordypning_stress","fordypning_emosjoner"]},{"id":"learning_design","modules":["laring","fordypning_sosial_laring","fordypning_motivasjon"]},{"id":"development_paths","modules":["fordypning_tilknytning","fordypning_identitet","fordypning_sosial_laring","fordypning_grupper"]},{"id":"group_dynamics","modules":["sosial","fordypning_grupper","fordypning_trekk"]},{"id":"access_belonging","modules":["fordypning_ensomhet","fordypning_stigma","fordypning_grupper","fordypning_medvirkning"]},{"id":"recovery_study","modules":["krise","fordypning_sorg","fordypning_kollektiv_krise","fordypning_krisetrygghet"]},{"id":"safety_evidence","modules":["fordypning_tvangskontroll","fordypning_krisetrygghet","fordypning_stress"]},{"id":"therapy_evidence","modules":["helse","fordypning_kognitiv_terapi","fordypning_allianse","fordypning_psykoanalyse"]},{"id":"services_history","modules":["fordypning_institusjoner","fordypning_omsorg","fordypning_medvirkning","fordypning_kriseintervensjon"]}];
+   for(const p of projects){
+    await page.locator('[data-advanced-project="'+p.id+'"]').click();
+    assert.equal(await page.locator('[data-advanced-task]').count(),3);
+    const criterion=page.locator('[data-advanced-criterion]').first();
+    assert.ok(!(await criterion.locator('p').isVisible()));
+    await criterion.locator('summary').click();
+    assert.ok(await criterion.locator('p').isVisible());
+    const model=page.locator('[data-advanced-model]');
+    await model.locator('summary').click();
+    assert.ok(await model.locator('p').isVisible());
+    assert.equal(await page.locator('[data-advanced-module]').count(),p.modules.length);
+    await page.locator('[data-advanced-module]').first().click();
+    assert.ok(await page.locator('[data-academy-reading]').isVisible());
+    await page.locator('[data-psych-back="project:'+p.id+'"]').click();
+    assert.equal(await page.locator('[data-advanced-task]').count(),3);
+    await page.locator('[data-psych-back="advanced"]').click();
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),advancedBefore);
+   await page.locator('[data-psych-back="academy"]').click();
+   const examBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-open-exams]').click();
+   assert.equal(await page.locator('[data-academy-exam]').count(),6);
+   const exams=[{"id":"exam_fagtradisjoner-teori-og-sinnet","correct":[1,1,1,2,0,0,1,2,0]},{"id":"exam_kognisjon-folelser-og-atferd","correct":[2,2,1,1,2]},{"id":"exam_utvikling-oppvekst-og-laring","correct":[0,0,2,0,1]},{"id":"exam_sosialpsykologi-normalitet-og-stigma","correct":[1,1,0,2]},{"id":"exam_traume-krise-resiliens-og-omsorg","correct":[2,2,1,0,1]},{"id":"exam_psykisk-helse-institusjoner-og-behandling","correct":[0,0,2,2,0,1,2]}];
+   for(const exam of exams){
+    await page.locator('[data-academy-exam="'+exam.id+'"]').click();
+    assert.equal(await page.locator('[data-exam-question]').count(),exam.correct.length);
+    for(let i=0;i<exam.correct.length;i++)await page.locator('input[name="exam_'+i+'"][value="'+(i===0?(exam.correct[i]+1)%3:exam.correct[i])+'"]').check();
+    await page.locator('#academy-exam-form button[type="submit"]').click();
+    assert.equal(await page.locator('[data-exam-score]').innerText(),(exam.correct.length-1)+' av '+exam.correct.length+' riktige');
+    assert.equal(await page.locator('[data-exam-review]').count(),exam.correct.length);
+    assert.equal(await page.locator('[data-exam-module]').count(),1);
+    await page.locator('[data-exam-retry]').click();
+    assert.equal(await page.locator('#academy-exam-form input:checked').count(),0);
+    await page.locator('[data-exam-list]').click();
+   }
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),examBefore);
+   await page.locator('[data-psych-back="academy"]').click();
+   for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"]){
+    await page.locator('[data-academy-module="'+id+'"]').click();
+    const reading=page.locator('[data-academy-reading]');
+    assert.ok(await reading.isVisible());
+    assert.equal(await reading.locator('h5').count(),3);
+    assert.equal(await reading.locator(':scope > section > p').count(),6);
+    await reading.locator('summary').click();
+    assert.ok(await reading.locator('a[href^="https://"]').count()>0);
+    assert.ok(await page.locator('#academy-quiz').isVisible());
+    const practice=page.locator('[data-academy-practice]');
+    assert.equal(await practice.count(),1);
+    await practice.locator('summary').click();
+    assert.match(await practice.locator('[data-practice-step]').innerText(),/1 av 2/);
+    const next=practice.locator('[data-practice-next]');
+    assert.ok(await next.isDisabled());
+    const before=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+    const feedback=practice.locator('[data-practice-feedback]');
+    await practice.locator('input[value="0"]').check();
+    assert.ok((await feedback.innerText()).length>30);
+    if(id==='metode'){
+     const previous=await feedback.innerText();
+     await practice.locator('input[value="1"]').check();
+     assert.match(await feedback.innerText(),/Godt begrunnet valg/);
+     assert.notEqual(await feedback.innerText(),previous);
+     await practice.locator('input[value="2"]').check();
+     assert.match(await feedback.innerText(),/Vurder dette videre/);
+    }
+    await next.click();
+    assert.match(await practice.locator('[data-practice-step]').innerText(),/2 av 2/);
+    assert.ok(await next.isDisabled());
+    await practice.locator('input[value="1"]').check();
+    assert.ok((await feedback.innerText()).length>30);
+    await next.click();
+    assert.match(await practice.locator('[data-practice-heading]').innerText(),/gjennomført/);
+    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),before);
+    if(id==='metode'){
+     await practice.locator('[data-practice-reset]').click();
+     assert.match(await practice.locator('[data-practice-step]').innerText(),/1 av 2/);
+     assert.ok(await next.isDisabled());
+    }
+    const targets={"metode":"fordypning_trekk","kognisjon":"fordypning_grupper","laring":"fordypning_motivasjon","sosial":"fordypning_grupper","krise":"fordypning_stress","helse":"fordypning_humanisme","fordypning_atferd":"fordypning_sosial_laring","fordypning_arbeidsminne":"laring","fordypning_motivasjon":"fordypning_sosial_laring","fordypning_grupper":"fordypning_trekk","fordypning_sorg":"krise","fordypning_allianse":"fordypning_kognitiv_terapi","fordypning_klassifikasjon":"metode","fordypning_psykoanalyse":"fordypning_kognisjon","fordypning_trekk":"fordypning_grupper","fordypning_persepsjon":"fordypning_arbeidsminne","fordypning_tilknytning":"fordypning_sosial_laring","fordypning_ensomhet":"fordypning_grupper","fordypning_krisetrygghet":"fordypning_kollektiv_krise","fordypning_medvirkning":"fordypning_omsorg","fordypning_bevissthet":"fordypning_kognisjon","fordypning_kognisjon":"fordypning_atferd","fordypning_humanisme":"fordypning_atferd","fordypning_emosjoner":"fordypning_stress","fordypning_attribusjon":"kognisjon","fordypning_stress":"krise","fordypning_sosial_laring":"fordypning_atferd","fordypning_identitet":"fordypning_grupper","fordypning_stigma":"fordypning_grupper","fordypning_kollektiv_krise":"krise","fordypning_tvangskontroll":"fordypning_stress","fordypning_kognitiv_terapi":"fordypning_psykoanalyse","fordypning_institusjoner":"helse","fordypning_omsorg":"fordypning_institusjoner","fordypning_kriseintervensjon":"fordypning_krisetrygghet"};
+    const comparison=page.locator('[data-academy-comparison]');
+    assert.equal(await comparison.count(),targets[id]?1:0);
+    if(targets[id]){
+     assert.ok(await comparison.isVisible());
+     assert.equal(await comparison.locator('h5').count(),4);
+     const answer=comparison.locator('[data-comparison-answer]');
+     assert.ok(!(await answer.locator('p').isVisible()));
+     await answer.locator('summary').click();
+     assert.ok(await answer.locator('p').isVisible());
+     const link=comparison.locator('[data-comparison-module]');
+     assert.equal(await link.getAttribute('data-comparison-module'),targets[id]);
+     await link.click();
+     assert.ok(await page.locator('[data-academy-reading]').isVisible());
+     assert.ok(await page.locator('#academy-quiz').isVisible());
+    }
+    await page.locator('[data-psych-back="academy"]').click();
+   }
+   await page.locator('[data-academy-module="fordypning_bevissthet"]').click();
+   assert.equal(await page.locator('.academy-question').count(),3);
+   assert.match(await page.locator('.academy-lesson h3').innerText(),/Bevissthet og globalt arbeidsrom/);
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-academy-module="fordypning_tilknytning"]').click();
    assert.equal(await page.locator('.academy-question').count(),3);
    assert.match(await page.locator('.academy-lesson h3').innerText(),/Tilknytning og trygg utforskning/);
@@ -183,6 +322,24 @@ for(const [name,engine,options] of [
    await page.reload();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
+   const studyBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-open-study]').click();
+   assert.match(await page.locator('[data-study-progress]').innerText(),/1 av 35/);
+   assert.equal(await page.locator('[data-study-chapter]').count(),6);
+   assert.equal(await page.locator('[data-study-next]').getAttribute('data-study-next'),'fordypning_klassifikasjon');
+   const first=page.locator('[data-study-chapter]').first();
+   assert.match(await first.locator('[data-study-chapter-progress]').innerText(),/1 av 9/);
+   await first.locator('summary').click();
+   assert.equal(await first.locator('[data-study-module]').count(),9);
+   await page.locator('[data-study-next]').click();
+   assert.match(await page.locator('.academy-lesson h3').innerText(),/Diagnosehistorie/);
+   await page.locator('[data-psych-back="study"]').click();
+   await page.locator('[data-study-chapter]').first().locator('summary').click();
+   await page.locator('[data-study-exam]').first().click();
+   assert.equal(await page.locator('[data-exam-question]').count(),9);
+   await page.locator('[data-psych-back="study"]').click();
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),studyBefore);
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-psych-nav="home"]').click();
 
    const beforeLab=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
@@ -250,7 +407,7 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="profile"]').click();
    const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-development]').click();
-   assert.match(await page.locator('#development-academy').innerText(),/1 av 20/);
+   assert.match(await page.locator('#development-academy').innerText(),/1 av 35/);
    assert.equal(await page.locator('.development-stats strong').first().innerText(),'1');
    assert.equal(await page.locator('.development-section table tbody tr').count(),1);
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeDevelopment);
