@@ -261,3 +261,8 @@ button { cursor: pointer; }
 [data-lens-synthesis]{margin:18px 0;}
 [data-lens-followup]{min-height:48px;}
 @media(max-width:720px){.lens-grid{grid-template-columns:minmax(0,1fr);}}
+
+.lens-saved-row{display:flex;gap:12px;align-items:center;justify-content:space-between;min-width:0;padding:8px 0;border-bottom:1px solid var(--psyche-border);}
+.lens-saved-row span{overflow-wrap:anywhere;min-width:0;}
+.lens-saved-row button,[data-lens-add]{min-height:44px;}
+[data-lens-add]:disabled{opacity:.7;}
