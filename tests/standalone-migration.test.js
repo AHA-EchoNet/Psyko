@@ -219,3 +219,11 @@ test('all academy modules have the authored content needed by the local learning
  assert.equal(d.modules.length,35);
  for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
 });
+
+
+test('reflection lenses contain two distinct questions for every academy theory',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ assert.equal(d.modules.length,35);
+ const questions=d.modules.flatMap(m=>{assert.equal(m.reflection_lens.editorial_state,'draft_not_independently_reviewed');assert.equal(m.reflection_lens.questions.length,2);return m.reflection_lens.questions;});
+ assert.equal(new Set(questions).size,70);assert.ok(questions.every(q=>q.length>25&&q.endsWith('?')));
+});
