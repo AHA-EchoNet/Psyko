@@ -71,6 +71,15 @@
           "https://psychclassics.yorku.ca/Cronbach/construct.htm",
           "https://www.testingstandards.net/about.html"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Begge perspektivene bruker systematiske målinger for å undersøke egenskaper som ikke observeres direkte. Et mønster i flere svar kan gi grunnlag for en teoretisk beskrivelse.",
+        "difference": "Femfaktormodellen foreslår fem brede trekkdimensjoner. Psykometri spør om et konkret instrument faktisk støtter en slik tolkning, for det aktuelle formålet og utvalget.",
+        "synthesis": "En trekkmodell kan gi hypoteser om hvilke spørsmål som bør samvariere. Validitetsarbeidet kan utfordre modellen dersom disse sammenhengene ikke gjenfinnes, eller instrumentet måler noe annet enn planlagt.",
+        "question": "Et nytt personlighetsskjema gir svært konsistente svar. Hvorfor er ikke det alene bevis for at det måler femfaktormodellens dimensjoner?",
+        "model_answer": "Konsistens gjelder reliabilitet. Man trenger også belegg for trekkstrukturen, sammenhenger med andre relevante mål, og at tolkningen er begrunnet for den aktuelle bruken."
       }
     },
     {
@@ -143,6 +152,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/7455683/",
           "https://doi.org/10.1146/annurev-psych-120709-145346"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Begge perspektivene undersøker hvordan vurderinger påvirkes av forhold ut over de objektive opplysningene i oppgaven. De åpner for at konteksten kan endre svar.",
+        "difference": "Heuristikkforskning undersøker forenklede vurderingsregler, eksempelvis ankring. Sosial identitetsteori undersøker hvilken betydning gruppeinndeling, identifikasjon og normer kan få.",
+        "synthesis": "I et konstruert forsøk kan en utgangsverdi påvirke en vurdering samtidig som gruppetilhørighet påvirker hvor troverdig informasjonen oppleves. Samspillet er en hypotese, ikke en ferdig dokumentert forklaring.",
+        "question": "Hvordan kan forskeren skille effekten av et tallanker fra effekten av at informasjonen sies å komme fra egen gruppe?",
+        "model_answer": "Varier tallankeret og avsenderens gruppetilhørighet uavhengig av hverandre. Sammenlign svarene under alle kombinasjoner; ikke anta at én forskjell forklares av begge teoriene."
       }
     },
     {
@@ -214,6 +232,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/16719566/",
           "https://pubmed.ncbi.nlm.nih.gov/18276894/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Begge perspektivene kan belyse læring, men undersøker forskjellige deler av prosessen. De kan brukes til å stille mer presise spørsmål om en undervisningssituasjon.",
+        "difference": "Gjenhentingsforskning undersøker hvordan en øvingsform påvirker senere hukommelse. Selvbestemmelsesteori undersøker hvorfor eleven engasjerer seg, og hvordan blant annet autonomi, kompetanse og tilhørighet oppleves.",
+        "synthesis": "Et undervisningsopplegg kan gi eleven valg mellom oppgaver og samtidig bruke gjenhenting. Det kan påvirke motivasjon og retensjon gjennom ulike prosesser; begge utfall må undersøkes særskilt.",
+        "question": "En klasse får selv velge øvingsoppgaver og bruker samtidig gjenhenting. Klassen presterer bedre senere. Hva mangler for å skille forklaringene?",
+        "model_answer": "Sammenlign øvingsform og valgfrihet uavhengig av hverandre, hold øvrige betingelser så like som mulig, og mål både motivasjon og senere gjenhenting."
       }
     },
     {
@@ -284,6 +311,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/32931718/",
           "https://doi.org/10.1037/0033-2909.119.1.111"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Begge perspektivene undersøker sosial påvirkning, særlig hvordan andre menneskers svar og gruppenormer kan endre en vurdering.",
+        "difference": "Konformitetsforskning måler blant annet svarendring under flertallspress. Sosial identitetsteori spør blant annet hvilken betydning det har om gruppen oppfattes som en del av egen selvforståelse.",
+        "synthesis": "En hypotese er at et flertall har ulik påvirkning avhengig av om deltakeren identifiserer seg med gruppen. Denne koblingen krever måling av gruppeidentifikasjon og en sammenlignbar påvirkningssituasjon.",
+        "question": "En deltaker følger et flertall. Hvordan kan vi undersøke om gruppetilhørighet eller bare flertallets størrelse bidro?",
+        "model_answer": "Varier gruppetilhørighet og flertallsstørrelse separat, og registrer svarendring. At deltakeren følger flertallet, viser ikke alene hvilken forklaring som passer."
       }
     },
     {
@@ -353,6 +389,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/11315249/",
           "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Begge perspektivene undersøker belastning i sammenheng med ressurser, relasjoner og omgivelser. Ingen av dem bør forstås som en moralsk rangering av mennesker.",
+        "difference": "Stressvurdering retter seg mot hvordan krav og handlingsmuligheter vurderes i en situasjon. Resiliensforskning undersøker tilpasningsforløp under betydelig belastning, ofte over lengre tid.",
+        "synthesis": "Gjentatte vurderinger av krav og ressurser kan inngå som én mulig forklaring på forskjeller i utviklingsforløp. Forskeren må samtidig undersøke reelle betingelser og unngå å legge ansvaret for belastning på individet.",
+        "question": "En person rapporterer større mestringsmuligheter etter én uke. Er det tilstrekkelig til å konkludere om resiliens?",
+        "model_answer": "Nei. Dette kan belyse en aktuell stressvurdering, men resiliens krever avgrensede kriterier for belastning og tilpasning, og informasjon om forløpet over relevant tid."
       }
     },
     {
@@ -421,6 +466,15 @@
         "source_urls": [
           "https://pubmed.ncbi.nlm.nih.gov/847460/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Begge perspektivene åpner for å undersøke mennesket utover en snever beskrivelse av symptomer. Erfaring og relasjoner kan være relevante for forståelsen.",
+        "difference": "Den biopsykososiale modellen organiserer spørsmål på biologiske, psykologiske og sosiale nivåer. Humanistisk psykologi retter særlig oppmerksomheten mot subjektiv erfaring, mening og utviklingsmuligheter.",
+        "synthesis": "Et prosjekt kan undersøke søvnmønster, arbeidsvilkår og opplevd mening i samme situasjon. Humanistiske begreper kan bidra med presise spørsmål om erfaring, mens det biopsykososiale rammeverket kan ordne flere forklaringsnivåer.",
+        "question": "En fiktiv tjeneste registrerer bedre søvn og mer opplevd respekt etter en endring. Beviser det én felles årsak?",
+        "model_answer": "Nei. De to målene beskriver ulike utfall. Undersøk tidsrekkefølge, andre endringer og sammenligningsbetingelser før du trekker slutninger om årsaker."
       }
     },
     {
@@ -506,6 +560,15 @@
           "https://psychology.fas.harvard.edu/people/b-f-skinner",
           "https://www.bfskinner.org/publications/books/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Begge perspektivene undersøker hvordan handlinger kan endres gjennom læring og betingelser i omgivelsene.",
+        "difference": "Operant læring undersøker hvordan konsekvenser etter egen handling påvirker senere handlingsfrekvens. Sosial læring undersøker også hvordan observasjon av andre kan påvirke hva en person lærer eller utfører.",
+        "synthesis": "En fiktiv elev kan først observere en løsning og deretter gjenta den fordi den fungerer. Observasjon og konsekvenser kan da bidra på ulike stadier uten at én av forklaringene må utelukkes.",
+        "question": "Hvordan kan vi skille læring ved observasjon fra virkningen av egne konsekvenser i et undervisningsforsøk?",
+        "model_answer": "Gi noen deltakere en modell å observere og andre ikke, og varier egne konsekvenser etterpå uavhengig av dette. Registrer første utførelse og senere endring separat."
       }
     },
     {
@@ -591,6 +654,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/11058819/",
           "https://pubmed.ncbi.nlm.nih.gov/21961947/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Begge perspektivene undersøker hvordan informasjon holdes tilgjengelig og brukes. Prestasjon i en oppgave kan påvirkes av flere hukommelsesprosesser samtidig.",
+        "difference": "Arbeidsminnemodeller undersøker aktiv bearbeiding under pågående oppgaver. Gjenhentingsforskning undersøker blant annet hvordan øving påvirker det som kan hentes fram senere.",
+        "synthesis": "Et forsøk kan variere samtidig minnebelastning under innlæring og senere gjenhenting. Slik kan forskeren undersøke om betingelser under bearbeidingen henger sammen med senere retensjon, uten å likestille målene.",
+        "question": "En elev løser færre språkoppgaver når hun samtidig må huske tall. Viser det at hun vil huske mindre neste uke?",
+        "model_answer": "Ikke nødvendigvis. Forsøket måler prestasjon under samtidige krav. En egen utsatt test av det lærte stoffet er nødvendig for å undersøke senere retensjon."
       }
     },
     {
@@ -675,6 +747,15 @@
           "https://doi.org/10.1207/S15327965PLI1104_01",
           "https://doi.org/10.1016/j.cedpsych.2020.101860"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Begge perspektivene undersøker hvorfor mennesker kan engasjere seg i en oppgave, og hvordan erfaring og læringsmiljø kan ha betydning.",
+        "difference": "Mestringstro beskriver forventningen om å kunne utføre en konkret handling. Selvbestemmelsesteori undersøker kvaliteten på motivasjonen og blant annet opplevelsen av autonomi, kompetanse og tilhørighet.",
+        "synthesis": "En elev kan tro at hun klarer en oppgave, men oppleve at hun gjør den under press. En annen kan oppleve at oppgaven er selvvalgt, men være usikker på egne ferdigheter. Perspektivene kan skille disse situasjonene.",
+        "question": "Hvilke to spørsmål kan hjelpe en forsker med å skille mestringstro fra opplevd autonomi?",
+        "model_answer": "Spør separat om deltakeren forventer å mestre den konkrete oppgaven, og om deltakeren opplever eierskap til beslutningen om å gjøre den. Ingen av svarene er alene et mål på den andre dimensjonen."
       }
     },
     {
@@ -760,6 +841,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/32931718/",
           "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Begge perspektivene kan bidra til å beskrive forskjeller i handlinger og vurderinger mellom mennesker, men organiserer forklaringsspørsmålene ulikt.",
+        "difference": "Femfaktormodellen beskriver relativt stabile trekkdimensjoner. Sosial identitetsteori undersøker hvordan gruppekategorier og identifikasjon kan påvirke handlinger i bestemte sammenhenger.",
+        "synthesis": "En forsker kan undersøke om en gruppeinndeling endrer vurderinger også blant deltakere med lignende trekkprofiler. Slik skilles mulige situasjonsbidrag fra mønstre i individuelle forskjeller.",
+        "question": "To personer med lignende trekkprofiler vurderer en påstand ulikt når de plasseres i ulike grupper. Hva kan undersøkes videre?",
+        "model_answer": "Undersøk om gruppetilhørighet faktisk endres ved tilfeldig tildeling og om vurderingen følger endringen. Trekkprofilene alene forklarer ikke situasjonseffekten, og én observasjon avgjør ikke mekanismen."
       }
     },
     {
@@ -844,6 +934,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/10848151/",
           "https://pubmed.ncbi.nlm.nih.gov/21058610/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Begge perspektivene undersøker hvordan mennesker forholder seg til betydelige belastninger over tid. Begge krever varsomhet med å generalisere ett forløp til alle.",
+        "difference": "Dobbelprosessmodellen beskriver veksling mellom tapsorienterte og gjenoppbyggingsorienterte aktiviteter. Resiliensforskning undersøker tilpasning i forhold til definerte risikoer, tidsrom og beskyttelsesfaktorer.",
+        "synthesis": "Forskerne kan undersøke hvordan praktiske ressurser og sosial støtte henger sammen med muligheten for ulike aktiviteter etter et tap. God fungering på ett område utelukker ikke savn eller vanskeligheter på et annet.",
+        "question": "En fiktiv person går tilbake til arbeid og opplever samtidig sterkt savn. Er disse observasjonene uforenlige med modellene?",
+        "model_answer": "Nei. Dobbelprosessmodellen åpner for at taps- og gjenoppbyggingsorientering kan veksle, og resiliensforskning skiller mellom ulike tilpasningsområder. Én observasjon gir ikke en komplett vurdering."
       }
     },
     {
@@ -928,6 +1027,15 @@
           "https://doi.org/10.1037/h0085885",
           "https://pubmed.ncbi.nlm.nih.gov/29792475/"
         ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Begge perspektivene er relevante for forskning på psykoterapi og kan undersøkes gjennom pasienters erfaringer, samarbeid og behandlingsutfall.",
+        "difference": "Kognitiv terapi beskriver bestemte modeller og behandlingsmetoder. Terapeutisk allianse beskriver samarbeid om mål, oppgaver og relasjon, også på tvers av ulike terapiretninger.",
+        "synthesis": "En studie kan undersøke om samarbeidet om oppgaver henger sammen med deltakelse i et bestemt behandlingsopplegg. Det er en hypotese om samspill, ikke bevis for at allianse eller metode alene forklarer utfallet.",
+        "question": "Allianseskåren og behandlingsutfallet forbedres samtidig. Hvordan kan forskeren undersøke mulige årsaksretninger?",
+        "model_answer": "Mål allianse og utfall flere ganger, undersøk om endring i det ene kommer før det andre, og vurder tidlig bedring og andre forklaringer. Tidsrekkefølge alene er heller ikke tilstrekkelig til å bevise årsak."
       }
     },
     {

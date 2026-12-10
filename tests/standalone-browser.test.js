@@ -169,6 +169,22 @@ for(const [name,engine,options] of [
     await reading.locator('summary').click();
     assert.ok(await reading.locator('a[href^="https://"]').count()>0);
     assert.ok(await page.locator('#academy-quiz').isVisible());
+    const targets={"metode":"fordypning_trekk","kognisjon":"fordypning_grupper","laring":"fordypning_motivasjon","sosial":"fordypning_grupper","krise":"fordypning_stress","helse":"fordypning_humanisme","fordypning_atferd":"fordypning_sosial_laring","fordypning_arbeidsminne":"laring","fordypning_motivasjon":"fordypning_sosial_laring","fordypning_grupper":"fordypning_trekk","fordypning_sorg":"krise","fordypning_allianse":"fordypning_kognitiv_terapi"};
+    const comparison=page.locator('[data-academy-comparison]');
+    assert.equal(await comparison.count(),targets[id]?1:0);
+    if(targets[id]){
+     assert.ok(await comparison.isVisible());
+     assert.equal(await comparison.locator('h5').count(),4);
+     const answer=comparison.locator('[data-comparison-answer]');
+     assert.ok(!(await answer.locator('p').isVisible()));
+     await answer.locator('summary').click();
+     assert.ok(await answer.locator('p').isVisible());
+     const link=comparison.locator('[data-comparison-module]');
+     assert.equal(await link.getAttribute('data-comparison-module'),targets[id]);
+     await link.click();
+     assert.ok(await page.locator('[data-academy-reading]').isVisible());
+     assert.ok(await page.locator('#academy-quiz').isVisible());
+    }
     await page.locator('[data-psych-back="academy"]').click();
    }
    await page.locator('[data-academy-module="fordypning_bevissthet"]').click();
