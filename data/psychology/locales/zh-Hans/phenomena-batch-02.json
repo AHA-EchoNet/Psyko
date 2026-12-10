@@ -1,0 +1,376 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 11,
+    "total": 26
+  },
+  "description": "Psyko 的心理现象、认知模式和自助概念。",
+  "safety_note": "本内容用于自助、心理教育和反思，不能替代医疗或心理健康服务。",
+  "phenomena": [
+    {
+      "id": "trygghetssokende_atferd",
+      "title": "安全寻求行为",
+      "category": "mestring",
+      "short": "通过重复性的仪式行为减少当下的不确定感。",
+      "description": "这些行为短期内可能有所帮助，但也可能阻碍你学习如何应对实际上安全的情境。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "laert_hjelpeloshet",
+      "title": "习得性无助",
+      "category": "mestring",
+      "short": "反复失败后不再尝试。",
+      "description": "这种状态可能类似于认为努力没有意义的模式。可以探索小幅且可衡量的行动。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "sosial_sammenligning",
+      "title": "社会比较",
+      "category": "relasjon",
+      "short": "根据他人生活的外在表现衡量自己的价值。",
+      "description": "社会比较可能与羞耻感和自我不足感有关，尤其是在压力较大的时期。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "spotlight_effekten",
+      "title": "聚光灯效应",
+      "category": "relasjon",
+      "short": "高估他人对自己的关注程度。",
+      "description": "这种效应可能增加社交压力。可以考虑他人实际上有多忙于自己的事情。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "fundamental_attribusjonsfeil",
+      "title": "基本归因错误",
+      "category": "relasjon",
+      "short": "用他人的性格而不是所处情境解释其行为。",
+      "description": "这可能使冲突持续。得出结论之前，考虑情境方面的解释可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "stressrespons",
+      "title": "应激反应",
+      "category": "stress",
+      "short": "身体面对感知到的要求或危险时的动员系统。",
+      "description": "应激反应可能使心率加快、身体紧张并缩小注意范围。睡眠、负荷和恢复可能密切相关。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "toleransevindu",
+      "title": "耐受窗口",
+      "category": "stress",
+      "short": "能够正常发挥功能而不过度唤醒或唤醒不足的范围。",
+      "description": "过度唤醒可能表现为不安、急躁或警觉。唤醒不足可能表现为麻木、空虚或疏离感。识别这两种状态都可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "affektregulering",
+      "title": "情感调节",
+      "category": "affekt",
+      "short": "觉察、承受并调节强烈情绪的能力。",
+      "description": "情感调节并非消除情绪，而是在面对情绪时不让冲动主导一切。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "oppmerksomhetsbias",
+      "title": "注意偏向",
+      "category": "oppmerksomhet",
+      "short": "注意力被威胁、错误或干扰吸引。",
+      "description": "这可能反映出大脑优先处理危险而非保持专注。探索有计划的休息可能有所帮助。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "arbeidsminne",
+      "title": "工作记忆",
+      "category": "oppmerksomhet",
+      "short": "在当下保持和使用信息的能力。",
+      "description": "工作记忆负荷过高时，你可能失去思路并在任务之间跳转。外部辅助工具可以减轻负荷。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    },
+    {
+      "id": "eksekutiv_funksjon",
+      "title": "执行功能",
+      "category": "oppmerksomhet",
+      "short": "启动任务、制定计划、确定优先顺序和自我调节的能力。",
+      "description": "执行功能涉及行动的组织方式，包括在压力下的组织方式。困难可能表现为反复开始和停止、拖延或冲动地切换任务。",
+      "appears_when": [
+        "不确定性",
+        "较高的心理压力",
+        "缺乏对整体情况的了解"
+      ],
+      "common_signs": [
+        "这种模式会在日常生活中自动出现。",
+        "区分信号本身与对信号的解读可能变得困难。"
+      ],
+      "helpful_questions": [
+        "哪些是观察到的事实，哪些是自己的解读？",
+        "本周有哪些事情值得进行小范围探索？"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "把这种模式视为可以从中学习的信息。随着时间推移，小练习可能改变你的体验。"
+    }
+  ]
+}
