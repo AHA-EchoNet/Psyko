@@ -190,3 +190,14 @@ test('chapter exams cover every module with independent questions and feedback',
  assert.equal(new Set(questions.map(q=>q.prompt)).size,35);
  for(const e of exams){assert.equal(e.editorial_state,'draft_not_independently_reviewed');assert.equal(e.questions.length,data.modules.filter(m=>m.chapter===e.chapter).length);for(const q of e.questions){assert.ok(data.modules.some(m=>m.id===q.module_id&&m.chapter===e.chapter));assert.equal(q.options.length,3);assert.equal(q.feedback.length,3);assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);assert.equal(new Set(q.options).size,3);assert.equal(new Set(q.feedback).size,3);assert.ok(q.feedback.every(f=>f.length>=25));assert.ok(!data.modules.flatMap(m=>m.questions).some(x=>x.prompt===q.prompt));}}
 });
+
+
+test('study program orders all modules once and connects every chapter exam',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const p=d.study_program;
+ assert.equal(p.editorial_state,'draft_not_independently_reviewed');
+ assert.equal(p.chapters.length,6);
+ assert.deepEqual(p.chapters.map(c=>c.order),[1,2,3,4,5,6]);
+ assert.deepEqual(p.chapters.flatMap(c=>c.module_ids).sort(),d.modules.map(m=>m.id).sort());
+ for(const c of p.chapters){assert.equal(c.outcomes.length,3);assert.ok(c.outcomes.every(s=>s.length>25));assert.ok(c.introduction.length>50&&c.reflection.length>50);assert.ok(c.module_ids.every(id=>d.modules.some(m=>m.id===id&&m.chapter===c.chapter)));const exam=d.chapter_exams.find(e=>e.id===c.exam_id);assert.ok(exam&&exam.chapter===c.chapter);assert.deepEqual(exam.questions.map(q=>q.module_id).sort(),[...c.module_ids].sort());}
+});
