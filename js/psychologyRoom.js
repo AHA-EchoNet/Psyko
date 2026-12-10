@@ -1056,6 +1056,7 @@
             </label>
             <div class="psychology-room-hero-actions">
               <button type="button" class="psychology-room-back" data-psych-copy-aha="1">Kopier valgt tekst</button>
+              <a class="psychology-room-back" data-psych-open-aha-manually="1" href="https://echonetaha.github.io/AHA-EchoNet/psykologi.html" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Åpne AHA separat</a>
             </div>
             <p class="psychology-room-muted" id="psychologyRoomAhaShareStatus" role="status" aria-live="polite">Ingen overføring til AHA. Teksten kopieres bare når du trykker på knappen.</p>
           </form>
@@ -1073,8 +1074,8 @@
     const ahaShareForm = /** @type {HTMLFormElement | null} */ (document.getElementById("psychologyRoomAhaShareForm"));
     const ahaShareStatus = document.getElementById("psychologyRoomAhaShareStatus");
     const ahaShareText = /** @type {HTMLTextAreaElement | null} */ (ahaShareForm?.querySelector('textarea[name="selected_insight"]') || null);
-    // No verified AHA private origin is available. Disable all window.open
-    // and postMessage for private selected reflections. Clipboard is opt-in.
+    // Keep manual clipboard-only handoff even on the verified separate AHA origin.
+    // The fixed link carries no reflection, query parameter or opener.
     function selectedAhaText() {
       const text = String(ahaShareText?.value || "").trim();
       return text.length > 0 && text.length <= 1500 ? text : null;
@@ -1087,7 +1088,7 @@
       }
       try {
         await navigator.clipboard.writeText(selected);
-        ahaShareStatus.textContent = "Valgt tekst er kopiert lokalt. Oppbevar den selv til en verifisert AHA-adresse er tilgjengelig.";
+        ahaShareStatus.textContent = "Valgt tekst er kopiert lokalt. Åpne AHA separat, lim inn selv og bekreft før du lagrer.";
       } catch {
         ahaShareText.focus();
         ahaShareText.select();
