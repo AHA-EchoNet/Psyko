@@ -82,3 +82,31 @@ test('45 items have unique, answer-sensitive follow-ups without scoring',()=>{
  }
  assert.equal(prompts.length,135);assert.equal(new Set(prompts).size,135);
 });
+
+const dialogue=vm.runInNewContext(extract('  function testAnswerDialogue(', '  function renderTestAnswerDialogues(')+'\n testAnswerDialogue');
+test('all two-answer dialogues select contextual questions without clinical inference',()=>{
+ const allPrompts=[],allIds=[];
+ for(const t of bank.tests){
+  assert.equal(t.dialogue_pairs.length,3);
+  for(const p of t.dialogue_pairs){
+   allIds.push(p.id);allPrompts.push(...Object.values(p.prompts));
+   const qs=p.question_ids.map(id=>t.questions.find(q=>q.id===id));
+   assert.equal(qs.length,2);assert.ok(qs.every(Boolean));assert.notEqual(qs[0].id,qs[1].id);
+   for(let a=1;a<=5;a++)for(let b=1;b<=5;b++){
+    const result={test_revision:t.revision,response_items:qs.map((q,i)=>({id:q.id,text:q.text,value:i===0?a:b,label:t.scale.labels[i===0?a:b]}))};
+    const expected=a>=4&&b<=2?'first':b>=4&&a<=2?'second':'equal';
+    const selected=dialogue(t,result,p.id);
+    assert.equal(selected.prompt,p.prompts[expected]);
+    assert.equal(selected.items[0].value,a);assert.equal(selected.items[1].value,b);
+    assert.equal(dialogue(t,result,'unknown'),null);
+    assert.equal(dialogue(t,{...result,test_revision:1},p.id),null);
+    assert.equal(dialogue(t,{...result,response_items:result.response_items.slice(0,1)},p.id),null);
+    assert.equal(dialogue(t,{...result,response_items:[...result.response_items,result.response_items[0]]},p.id),null);
+    assert.equal(dialogue(t,{...result,response_items:[{...result.response_items[0],text:'old wording'},result.response_items[1]]},p.id),null);
+    assert.equal(dialogue(t,{...result,response_items:[{...result.response_items[0],label:'wrong'},result.response_items[1]]},p.id),null);
+   }
+  }
+ }
+ assert.equal(new Set(allIds).size,27);
+ assert.equal(allPrompts.length,81);assert.equal(new Set(allPrompts).size,81);
+});
