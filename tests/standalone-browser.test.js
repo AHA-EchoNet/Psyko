@@ -388,7 +388,9 @@ for(const [name,engine,options] of [
    assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="workbench"]').first().click();
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="situation"]')}).locator('summary').click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="thoughts"]')}).locator('summary').click();
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
    await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
@@ -515,9 +517,13 @@ for(const [name,engine,options] of [
    assert.equal(external.length,threadNetwork);
    await page.locator('[data-followup-open]').click();
    const followForm=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="tried"]')}).locator('summary').click();
    await followForm.locator('[name="tried"]').fill('Synthetic changed plan');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="outcome"]')}).locator('summary').click();
    await followForm.locator('[name="outcome"]').fill('Synthetic outcome');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="new_view"]')}).locator('summary').click();
    await followForm.locator('[name="new_view"]').fill('Synthetic revised understanding');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="next_step"]')}).locator('summary').click();
    await followForm.locator('[name="next_step"]').fill('Synthetic new intention');
    await followForm.locator('button[type="submit"]').click();
    await page.locator('[data-psych-back="followups"]').click();
@@ -695,5 +701,106 @@ for(const [name,engine,options] of [
    } finally {await target.close();}
    assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
   }finally{await browser.close();}
+ });
+}
+
+for (const [name, engine, options] of [
+ ['Chromium', chromium, {viewport:{width:390,height:844}}],
+ ['iPad WebKit', webkit, devices['iPad Pro 11']]
+]) {
+ test(name+' all practice forms complete without writing', async()=>{
+  const browser=await engine.launch({headless:true});
+  try {
+   const page=await browser.newPage(options);
+   await page.goto(origin+'/');
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   const exerciseData=require('../data/psychology/psychology_exercises.json').exercises;
+   const toolData=require('../data/psychology/cbt_tools.json').tools;
+   for(const [workspace, itemAttr, formId, items] of [
+    ['exercises','exercise','#psychologyRoomExerciseForm',exerciseData],
+    ['tools','tool','#psychologyRoomToolForm',toolData]
+   ]) {
+    for(const item of items) {
+     await page.locator('[data-workspace-id="'+workspace+'"]').click();
+     await page.locator('[data-'+itemAttr+'-id="'+item.id+'"]').click();
+     const form=page.locator(formId);
+     await form.waitFor();
+     assert.equal(await form.locator('textarea[required],input[type="text"][required]').count(),0);
+     assert.equal(await form.locator('textarea').count(),1);
+     assert.equal(await form.locator('textarea').inputValue(),'');
+     const groups=form.locator('fieldset');
+     assert.equal(await groups.count(),item.steps.length+(item.reflection_questions||[]).length);
+     for(const group of await groups.all()) {
+      assert.ok(await group.locator('input[type="radio"]').count()>=3);
+      await group.locator('input[type="radio"]').first().check();
+     }
+     assert.equal(await form.evaluate(el=>el.checkValidity()),true);
+     await form.locator('button[type="submit"]').click();
+     await page.locator('[data-workspace-id="exercises"]').waitFor();
+    }
+   }
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="workbench"]').first().click();
+   const workbench=page.locator('#psychologyRoomWorkbenchForm');
+   assert.equal(await workbench.locator('textarea[required]').count(),0);
+   for(const field of ['situation','thoughts','feelings','body','actions','next_step']){
+    await workbench.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await workbench.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await workbench.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'En samtale eller melding');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   const follow=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   assert.equal(await follow.locator('textarea[required]').count(),0);
+   for(const field of ['tried','outcome','new_view','next_step']){
+    await follow.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await follow.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await follow.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].follow_ups[0].outcome),'Situasjonen ble lettere');
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="journal"]').first().click();
+   const journal=page.locator('#psychologyRoomJournalForm');
+   assert.equal(await journal.locator('textarea[required]').count(),0);
+   await journal.locator('input[name="reflection_choice"]').first().check();
+   assert.equal(await journal.locator('textarea').inputValue(),'');
+   await journal.locator('button[type="submit"]').click();
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   const paths=require('../data/psychology/psychology_paths.json').paths;
+   assert.equal(paths.length,6);
+   assert.equal(paths.reduce((total,path)=>total+path.days.length,0),42);
+   for(const path of paths){
+    await page.locator('[data-psych-nav="home"]').click();
+    await page.locator('[data-workspace-id="paths"]').click();
+    await page.locator('[data-path-id="'+path.id+'"]').click();
+    await page.locator('[data-start-path]').click();
+    for(const day of path.days){
+     assert.match(await page.locator('.psychology-room-active-day h4').innerText(),new RegExp('Dag '+day.day+':'));
+     const choice=page.locator('#psychologyRoomDayChoice');
+     const note=page.locator('#psychologyRoomDayReflection');
+     assert.deepEqual(await choice.locator('option').evaluateAll(els=>els.map(el=>el.value)),['',...day.choices]);
+     assert.equal(await note.inputValue(),'');
+     assert.equal(await note.getAttribute('required'),null);
+     // Empty answers cannot advance. Declining to answer is a valid selection.
+     await page.locator('[data-complete-path-day]').click();
+     assert.equal(await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id).current_day,path.id),day.day);
+     const selected=day.day%2===0?'Ønsker ikke å svare':day.choices[0];
+     await choice.selectOption(selected);
+     if(day.day===1){
+      await page.locator('[data-save-day-reflection]').click();
+      assert.equal(await choice.inputValue(),selected);
+      assert.equal(await note.inputValue(),'');
+     }
+     await page.locator('[data-complete-path-day]').click();
+     const progress=await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id),path.id);
+     assert.deepEqual(progress.completed_days,path.days.slice(0,day.day).map(item=>item.day));
+    }
+    const progress=await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id),path.id);
+    assert.ok(progress.completed_at);
+    assert.ok(progress.reward_claimed_at);
+    assert.equal(await page.locator('[data-complete-path-day]').count(),0);
+   }
+  } finally { await browser.close(); }
  });
 }

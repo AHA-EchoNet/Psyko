@@ -926,7 +926,7 @@
       '</section>' +
       '<section class="psychology-room-note-section"><h4>Legg til en refleksjon</h4>' +
       (picker || '<p class="psychology-room-muted">Ingen flere lagrede situasjoner å legge til.</p>') +
-      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Skriv en ny refleksjon</button></section>' +
+      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Start en ny refleksjon</button></section>' +
       '<p class="psychology-room-privacy">Kartet lagrer bare ID-er til notater i denne nettleseren. Ingen AI, AHA-overføring eller database. GitHub Pages deler nettleserlagring med andre apper på samme domene, og den er ikke kryptert. Ikke lagre sensitive opplysninger her.</p>' +
       '</section>'));
     bindBack();
@@ -1048,19 +1048,9 @@
         </section>
         <form id="psychologyRoomWorkbenchFollowUpForm" class="psychology-room-form">
           <h4 tabindex="-1" data-followup-heading>Legg til en oppfølging</h4>
-          ${continuation.step?`<aside class="reflection-continuation"><h5>Dette skrev du sist at du ville undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
-          <label class="psychology-room-textarea-label"><span>1. Hva prøvde du, eller valgte du å ikke gjøre?</span>
-            <textarea name="tried" rows="3" maxlength="2400" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>2. Hva skjedde etterpå?</span>
-            <textarea name="outcome" rows="3" maxlength="2400" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>3. Ser du annerledes på situasjonen nå? (valgfritt)</span>
-            <textarea name="new_view" rows="3" maxlength="2400"></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>4. Hva vil du eventuelt prøve videre? (valgfritt)</span>
-            <textarea name="next_step" rows="3" maxlength="2400"></textarea>
-          </label>
+          ${continuation.step?`<aside class="reflection-continuation"><h5>Dette valgte du sist å undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
+          <p class="psychology-room-muted">Velg svar. Du kan utdype frivillig, men trenger ikke skrive noe.</p>
+          ${["tried", "outcome", "new_view", "next_step"].map(field => renderReflectionChoice(field, field === "next_step" ? "Hva vil du eventuelt prøve videre?" : "")).join("")}
           <p class="psychology-room-privacy">Oppfølgingen lagres sammen med dette notatet bare i denne nettleseren. Den gir ingen skår, diagnose eller Civication-kompetanse.</p>
           <button class="psychology-room-primary" type="submit">Lagre oppfølging</button>
         </form>
@@ -1130,10 +1120,10 @@
       event.preventDefault();
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const values = Object.fromEntries(["tried", "outcome", "new_view", "next_step"]
-        .map((field) => [field, form.elements[field]?.value || ""]));
+        .map((field) => [field, readReflectionChoice(form, field)]));
       const result = saveWorkbenchFollowUp(entry.id, values);
       if (!result.saved) {
-        window.showToast?.(result.reason === "required_fields" ? "Fyll ut hva du prøvde og hva som skjedde"
+        window.showToast?.(result.reason === "required_fields" ? "Velg svar på hva du prøvde og hva som skjedde"
           : "Oppfølgingen ble IKKE lagret. Kontroller ledig plass og nettleserlagring.");
         return;
       }
@@ -1229,7 +1219,7 @@
         return sort.value==="old"?a.timestamp-b.timestamp:b.timestamp-a.timestamp;
       });
       document.querySelector("[data-followup-count]").textContent=list.length+" av "+entries.length+" refleksjoner";
-      host.innerHTML=list.map(e=>`<article class="archive-item reflection-thread"><p class="psychology-room-note-meta">${escapeHtml(e.date||"Ukjent dato")} · ${e.count} oppfølginger</p><h4>${escapeHtml(e.entry.situation.slice(0,180))}</h4>${e.newView?`<h5>Sist skrevet om ny forståelse</h5><p>${escapeHtml(e.newView)}</p>`:""}${e.step?`<aside class="reflection-continuation"><h5>Mitt sist skrevne neste steg</h5><p>${escapeHtml(e.step)}</p></aside>`:"<p>Ingen ny intensjon skrevet i siste notat.</p>"}<button type="button" class="psychology-room-primary" data-followup-open="${escapeHtml(e.entry.id)}">Skriv en oppfølging →</button><button type="button" class="psychology-room-back" data-followup-read="${escapeHtml(e.entry.id)}">Les hele refleksjonen</button></article>`).join("")||"<p>Ingen refleksjoner samsvarer med filteret.</p>";
+      host.innerHTML=list.map(e=>`<article class="archive-item reflection-thread"><p class="psychology-room-note-meta">${escapeHtml(e.date||"Ukjent dato")} · ${e.count} oppfølginger</p><h4>${escapeHtml(e.entry.situation.slice(0,180))}</h4>${e.newView?`<h5>Siste refleksjon om ny forståelse</h5><p>${escapeHtml(e.newView)}</p>`:""}${e.step?`<aside class="reflection-continuation"><h5>Mitt siste valgte neste steg</h5><p>${escapeHtml(e.step)}</p></aside>`:"<p>Ingen ny intensjon i siste notat.</p>"}<button type="button" class="psychology-room-primary" data-followup-open="${escapeHtml(e.entry.id)}">Legg til en oppfølging →</button><button type="button" class="psychology-room-back" data-followup-read="${escapeHtml(e.entry.id)}">Les hele refleksjonen</button></article>`).join("")||"<p>Ingen refleksjoner samsvarer med filteret.</p>";
       host.querySelectorAll("[data-followup-open]").forEach(button=>button.addEventListener("click",()=>renderWorkbenchEntry(button.dataset.followupOpen,"followups",true)));
       host.querySelectorAll("[data-followup-read]").forEach(button=>button.addEventListener("click",()=>renderWorkbenchEntry(button.dataset.followupRead,"followups")));
     };
@@ -1289,7 +1279,7 @@
       content=noteSelect+`<p>Disse fagperspektivene er dine egne koblinger, ikke en automatisk vurdering av situasjonen.</p><div class="theme-theory-list">${ids.map(id=>{const m=modules.find(m=>m.theory===id);return m?`<button type="button" class="theme-choice" data-theme-module="${escapeHtml(m.id)}"><strong>${escapeHtml(m.title)}</strong><span>Les fagstoff og kilder →</span></button>`:`<p>Tidligere fagkobling: ${escapeHtml(id)} (fagstoff ikke tilgjengelig)</p>`;}).join("")||"<p>Du har ikke valgt fagperspektiver for denne refleksjonen ennå.</p>"}</div><button type="button" class="psychology-room-primary" data-theme-lenses>Utforsk eller endre fagkoblinger →</button>`;
     }else if(current[0]==="continuation"){
       const c=reflectionContinuation(entry);
-      content=noteSelect+paragraph("Sist skrevne forståelse",c.newView)+paragraph("Sist skrevne neste steg",c.step)+`<p>${c.count} tidligere oppfølginger. Et tomt neste steg betyr ikke at temaet er ferdig.</p><button type="button" class="psychology-room-primary" data-theme-followup>Skriv en oppfølging →</button>`;
+      content=noteSelect+paragraph("Siste refleksjon om forståelse",c.newView)+paragraph("Siste valgte neste steg",c.step)+`<p>${c.count} tidligere oppfølginger. Et tomt neste steg betyr ikke at temaet er ferdig.</p><button type="button" class="psychology-room-primary" data-theme-followup>Legg til en oppfølging →</button>`;
     }else{
       const c=reflectionContinuation(entry);
       content=noteSelect+paragraph("Første forståelse",entry.thoughts)+paragraph("Sist skrevne nye forståelse",c.newView)+`<h4>Undersøk din egen forståelse</h4><p>Hva har endret seg? Hva taler imot den første forståelsen? Hva mangler du opplysninger om? Du kan la en motsetning stå åpen.</p><button type="button" class="psychology-room-primary" data-theme-followup>Skriv dine egne tanker i en oppfølging →</button><button type="button" class="psychology-room-back" data-theme-open>Les alle tidligere oppfølginger</button>`;
@@ -1370,6 +1360,129 @@
     draw();
   }
 
+  // Selections and optional notes use the established local string fields.
+  const reflectionChoices = {
+  "situation": [
+    "Hva skjedde konkret?",
+    [
+      "En samtale eller melding",
+      "En uenighet eller konflikt",
+      "En oppgave eller et krav",
+      "En sosial situasjon",
+      "En hendelse da jeg var alene",
+      "Ingen bestemt hendelse"
+    ]
+  ],
+  "thoughts": [
+    "Hva tenkte eller antok du?",
+    [
+      "Jeg var usikker på hva andre mente",
+      "Jeg tenkte på hva som kunne gå galt",
+      "Jeg vurderte meg selv kritisk",
+      "Jeg prøvde å forstå situasjonen",
+      "Jeg hadde ingen tydelig tanke"
+    ]
+  ],
+  "feelings": [
+    "Hvilke følelser la du merke til?",
+    [
+      "Glede eller interesse",
+      "Uro eller frykt",
+      "Tristhet eller skuffelse",
+      "Sinne eller frustrasjon",
+      "Ro eller lettelse",
+      "Flere følelser samtidig",
+      "Ingen tydelig følelse"
+    ]
+  ],
+  "body": [
+    "Hva merket du i kroppen?",
+    [
+      "Spenning eller rastløshet",
+      "Endret pust eller puls",
+      "Tretthet eller lite energi",
+      "Ro eller avslapning",
+      "Ingen tydelig endring"
+    ]
+  ],
+  "actions": [
+    "Hva gjorde du?",
+    [
+      "Jeg tok kontakt eller snakket",
+      "Jeg trakk meg unna",
+      "Jeg ventet eller tok en pause",
+      "Jeg fortsatte med det jeg gjorde",
+      "Jeg forsøkte å løse problemet"
+    ]
+  ],
+  "next_step": [
+    "Hva vil du eventuelt prøve neste gang?",
+    [
+      "Undersøke hva jeg faktisk vet",
+      "Ta en pause før jeg reagerer",
+      "Snakke med noen",
+      "Prøve en liten konkret handling",
+      "Jeg har ikke bestemt meg"
+    ]
+  ],
+  "tried": [
+    "Hva prøvde du, eller valgte du å ikke gjøre?",
+    [
+      "Jeg prøvde det jeg planla",
+      "Jeg prøvde noe annet",
+      "Jeg utsatte handlingen",
+      "Jeg valgte å la situasjonen ligge",
+      "Jeg har ikke hatt anledning"
+    ]
+  ],
+  "outcome": [
+    "Hva skjedde etterpå?",
+    [
+      "Situasjonen ble lettere",
+      "Situasjonen ble vanskeligere",
+      "Det ble ingen tydelig endring",
+      "Jeg fikk ny informasjon",
+      "Det er for tidlig å vite"
+    ]
+  ],
+  "new_view": [
+    "Ser du annerledes på situasjonen nå?",
+    [
+      "Jeg ser flere mulige forklaringer",
+      "Jeg har fått mer klarhet",
+      "Jeg er fortsatt usikker",
+      "Jeg ser omtrent likt på situasjonen"
+    ]
+  ],
+  "journal": [
+    "Hva legger du merke til i deg selv akkurat nå?",
+    [
+      "Jeg føler meg rolig eller tilfreds",
+      "Jeg kjenner uro eller stress",
+      "Jeg er trøtt eller trenger hvile",
+      "Jeg kjenner glede eller interesse",
+      "Jeg kjenner tristhet eller frustrasjon",
+      "Jeg har blandede følelser",
+      "Jeg merker ikke noe bestemt"
+    ]
+  ]
+};
+  function renderReflectionChoice(field, labelOverride = "") {
+    const [question, options] = reflectionChoices[field];
+    const name = field === "journal" ? "reflection" : field;
+    const choices = [...options, "Annet", "Ønsker ikke å svare"];
+    return `<fieldset class="psychology-room-question"><legend>${escapeHtml(labelOverride || question)}</legend><div style="display:grid;gap:.6rem">${choices.map(choice => `<label style="display:flex;align-items:center;gap:.65rem;padding:.65rem;border:1px solid var(--psych-border, #405063);border-radius:.5rem"><input type="radio" name="${escapeHtml(name)}_choice" value="${escapeHtml(choice)}"><span>${escapeHtml(choice)}</span></label>`).join("")}</div>${renderOptionalPracticeNote(name)}</fieldset>`;
+  }
+  function readReflectionChoice(form, field) {
+    const name = field === "journal" ? "reflection" : field;
+    const choice = String(form.elements[name + "_choice"]?.value || "");
+    const note = String(form.elements[name]?.value || "").trim();
+    const valid = [...reflectionChoices[field][1], "Annet", "Ønsker ikke å svare"].includes(choice);
+    if (!valid) return note;
+    if (choice === "Ønsker ikke å svare" && !["situation", "tried", "outcome", "journal"].includes(field)) return note;
+    return [choice, note].filter(Boolean).join(" – ");
+  }
+
   function renderWorkbench() {
     setActiveSection("home");
     const recent = getWorkbenchEntries().slice(-1)[0] || null;
@@ -1380,26 +1493,8 @@
         <p class="psychology-room-lead">Utforsk én situasjon uten å sette merkelapp på deg selv.</p>
         <p class="psychology-room-muted">Skill det som skjedde fra tolkningen din. Du velger selv hvilket fenomen du vil lese om etterpå.</p>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
-          <label class="psychology-room-textarea-label"><span>1. Hva skjedde konkret?</span>
-            <textarea name="situation" rows="3" maxlength="2400" placeholder="Beskriv en bestemt hendelse …" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>2. Hva tenkte eller antok du?</span>
-            <textarea name="thoughts" rows="3" maxlength="2400" placeholder="Hva var tolkningen din?"></textarea>
-          </label>
-          <div class="psychology-room-workbench-grid">
-            <label class="psychology-room-textarea-label"><span>3. Hvilke følelser la du merke til?</span>
-              <textarea name="feelings" rows="3" maxlength="2400"></textarea>
-            </label>
-            <label class="psychology-room-textarea-label"><span>4. Hva merket du i kroppen?</span>
-              <textarea name="body" rows="3" maxlength="2400"></textarea>
-            </label>
-          </div>
-          <label class="psychology-room-textarea-label"><span>5. Hva gjorde du?</span>
-            <textarea name="actions" rows="3" maxlength="2400" placeholder="Hva var handlingen eller reaksjonen?"></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>6. Hva vil du undersøke eller prøve neste gang? (valgfritt)</span>
-            <textarea name="next_step" rows="2" maxlength="2400"></textarea>
-          </label>
+          <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
+          ${["situation", "thoughts", "feelings", "body", "actions", "next_step"].map(field => renderReflectionChoice(field)).join("")}
           <p class="psychology-room-privacy">Lagring skjer bare lokalt i nettleseren på denne enheten. Ingen svar sendes til Civication, brukes til diagnostikk eller gir kompetansepoeng.</p>
           <button class="psychology-room-primary" type="submit">Lagre og utforsk fenomener →</button>
         </form>
@@ -1412,11 +1507,11 @@
       event.preventDefault();
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const values = Object.fromEntries(["situation", "thoughts", "feelings", "body", "actions", "next_step"]
-        .map((field) => [field, form.elements[field]?.value || ""]));
+        .map((field) => [field, readReflectionChoice(form, field)]));
       const result = saveWorkbench(values);
       if (!result.saved) {
         window.showToast?.(result.reason === "situation_required"
-          ? "Beskriv først en konkret hendelse."
+          ? "Velg først hva slags situasjon du vil reflektere over."
           : "Refleksjonen ble IKKE lagret. Kontroller ledig plass og nettleserlagring før du prøver igjen.");
         return;
       }
@@ -1559,7 +1654,7 @@
     const savedReflection = getDayReflection(path.id, dayNo).reflection || "";
     const finalReflection = String(reflectionText || savedReflection || "").trim();
     if (!finalReflection) {
-      window.showToast?.("Skriv en kort refleksjon før du fullfører dagen");
+      window.showToast?.("Velg et svar før du fullfører dagen");
       return;
     }
 
@@ -2468,7 +2563,7 @@
         {id:"tools",title:"Refleksjonsverktøy",text:"Strukturerte, frivillige verktøy.",icon:"practice"},
         {id:"exercises",title:"Øvelser",text:"Finn korte øvelser i fagrommet.",icon:"practice"},
         {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"paths"},
-        {id:"journal",title:"Fri refleksjon",text:"Skriv med egne ord.",icon:"journal"}
+        {id:"journal",title:"Fri refleksjon",text:"Velg svar og utdyp med egne ord hvis du vil.",icon:"journal"}
       ]},
       {title:"Mitt Psyko",subtitle:"Din private arbeidsflate",items:[
         {id:"profile",title:"Min oversikt",text:"Dine refleksjoner og sikkerhetskopier.",icon:"profile"},
@@ -2542,17 +2637,31 @@
     });
   }
 
+  // Choice-based self-reflection: answers are not graded or interpreted as a diagnosis.
+  function renderPracticeChoice(step, name) {
+    const choices = Array.isArray(step.choices) && step.choices.length ? step.choices : ["Gjennomført", "Delvis gjennomført", "Ønsker ikke å svare"];
+    return `<fieldset class="psychology-room-question"><legend>${escapeHtml(step.text || step)}</legend><div style="display:grid;gap:.6rem">${choices.map(choice => `<label style="display:flex;align-items:center;gap:.65rem;padding:.65rem;border:1px solid var(--psych-border, #405063);border-radius:.5rem"><input type="radio" name="${escapeHtml(name)}" value="${escapeHtml(choice)}" required><span>${escapeHtml(choice)}</span></label>`).join("")}</div></fieldset>`;
+  }
+
+  function renderOptionalPracticeNote(name = "reflection") {
+    return `<details><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Din utdyping (valgfritt)<textarea name="${escapeHtml(name)}" rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label></details>`;
+  }
+
   function renderExercise(exercise, context = null) {
     setActiveSection("practice");
     const isPathContext = context?.type === "path";
     const path = isPathContext ? findById(dataCache?.paths || [], context.pathId) : null;
     const contextText = path ? `Denne øvelsen hører til: ${path.title} – dag ${Number(context.dayNumber || 1)}` : "";
     const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton();
-    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form"><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p><ol class="psychology-room-steps">${(exercise.steps || []).map(step => `<li>${escapeHtml(step.text)}</li>`).join("")}</ol><label class="psychology-room-textarea-label">Kort refleksjon<textarea name="reflection" rows="5" required></textarea></label><button class="psychology-room-primary" type="submit">Lagre øvelse</button></form>`));
+    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form"><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p><p class="psychology-room-muted">Velg det som passer best. Du kan også velge å ikke svare. Du trenger ikke skrive noe.</p>${(exercise.steps || []).map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}${renderOptionalPracticeNote()}<button class="psychology-room-primary" type="submit">Fullfør øvelse</button></form>`));
     bindBack();
     document.getElementById("psychologyRoomExerciseForm")?.addEventListener("submit", event => {
       event.preventDefault();
-      const reflection = String(/** @type {any} */ (event.currentTarget).elements.reflection?.value || "").trim();
+      const elements = /** @type {any} */ (event.currentTarget).elements;
+      const answers = (exercise.steps || []).map((step, index) => String(elements[`step_${index}`]?.value || ""));
+      if (answers.some((answer, index) => !answer || (Array.isArray(exercise.steps[index].choices) && !exercise.steps[index].choices.includes(answer)))) return;
+      const note = String(elements.reflection?.value || "").trim();
+      const reflection = [...answers.map((answer, index) => `${exercise.steps[index].text} → ${answer}`), ...(note ? [`Frivillig utdyping: ${note}`] : [])].join("\n");
       completeSession("exercise", exercise.id, exercise.title, Number(exercise.reward?.insight_points || 5), reflection, null, { returnPathId: path?.id || null, returnPhenomenonId: context?.type === "phenomenon" ? context.phenomenonId : null });
     });
   }
@@ -2691,18 +2800,18 @@
     const questions = Array.isArray(tool.reflection_questions) ? tool.reflection_questions : [];
     const priorCompletions = getToolCompletions(tool.id).length;
 
-    setContent(shell(`${back}<form id="psychologyRoomToolForm" class="psychology-room-form"><div class="psychology-room-kicker">${escapeHtml(label(tool.type || "verktøy"))}</div><h3>${escapeHtml(tool.title)}</h3><p>${escapeHtml(tool.short || "")}</p>${renderTags([`${Number(tool.duration_minutes || 0)} min`, ...(priorCompletions ? [`Utfylt ${priorCompletions}×`] : [])])}${renderLinkedList("Når brukes det", tool.when_to_use, [])}<section class="psychology-room-section"><h4>Fyll ut verktøyet</h4>${steps.map((step, index) => `<label class="psychology-room-textarea-label"><span class="psychology-room-step-number">${index + 1}.</span> ${escapeHtml(step.text || step)}<textarea name="step_${index}" rows="2" placeholder="Ditt svar"></textarea></label>`).join("")}</section>${questions.length ? `<section class="psychology-room-section"><h4>Refleksjonsspørsmål</h4>${questions.map((question, index) => `<label class="psychology-room-textarea-label">${escapeHtml(question)}<textarea name="reflection_${index}" rows="2"></textarea></label>`).join("")}</section>` : ""}${renderLinkedList("Relaterte fenomener", tool.related_phenomena, dataCache?.phenomena || [])}${renderLinkedList("Relaterte øvelser", tool.related_exercises, dataCache?.exercises || [])}<button class="psychology-room-primary" type="submit">Fullfør verktøy${points ? ` (+${escapeHtml(points)} innsikt)` : ""}</button>${dataCache?.toolsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.toolsSafetyNote)}</p>` : ""}</form>`));
+    setContent(shell(`${back}<form id="psychologyRoomToolForm" class="psychology-room-form"><div class="psychology-room-kicker">${escapeHtml(label(tool.type || "verktøy"))}</div><h3>${escapeHtml(tool.title)}</h3><p>${escapeHtml(tool.short || "")}</p>${renderTags([`${Number(tool.duration_minutes || 0)} min`, ...(priorCompletions ? [`Utfylt ${priorCompletions}×`] : [])])}${renderLinkedList("Når brukes det", tool.when_to_use, [])}<section class="psychology-room-section"><h4>Velg svar</h4><p class="psychology-room-muted">Ingen fritekst er nødvendig.</p>${steps.map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}</section>${questions.length ? `<section class="psychology-room-section"><h4>Refleksjonsspørsmål</h4>${questions.map((question, index) => renderPracticeChoice({text: question, choices: tool.reflection_choices?.[index]}, `reflection_${index}`)).join("")}</section>` : ""}${renderOptionalPracticeNote("practice_note")}${renderLinkedList("Relaterte fenomener", tool.related_phenomena, dataCache?.phenomena || [])}${renderLinkedList("Relaterte øvelser", tool.related_exercises, dataCache?.exercises || [])}<button class="psychology-room-primary" type="submit">Fullfør verktøy${points ? ` (+${escapeHtml(points)} innsikt)` : ""}</button>${dataCache?.toolsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.toolsSafetyNote)}</p>` : ""}</form>`));
     bindBack();
     document.getElementById("psychologyRoomToolForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
       const elements = /** @type {any} */ (event.currentTarget).elements;
       const stepValues = steps.map((step, index) => String(elements[`step_${index}`]?.value || ""));
       const reflectionValues = questions.map((question, index) => String(elements[`reflection_${index}`]?.value || ""));
-      const combined = buildToolReflection(tool, stepValues, reflectionValues);
-      if (!combined) {
-        window.showToast?.("Fyll ut minst ett felt før du fullfører verktøyet");
-        return;
-      }
+      if ([...stepValues, ...reflectionValues].some(answer => !answer)) return;
+      if (stepValues.some((answer, index) => Array.isArray(steps[index].choices) && !steps[index].choices.includes(answer))) return;
+      if (reflectionValues.some((answer, index) => Array.isArray(tool.reflection_choices?.[index]) && !tool.reflection_choices[index].includes(answer))) return;
+      const note = String(elements.practice_note?.value || "").trim();
+      const combined = [buildToolReflection(tool, stepValues, reflectionValues), ...(note ? [`Frivillig utdyping: ${note}`] : [])].filter(Boolean).join("\n");
       runToolCompletion(tool, combined, context);
     });
   }
@@ -2716,7 +2825,7 @@
         escapeHtml(selectedEntry.situation.slice(0, 220)) +
         '</strong><p>Velg selv hvilket av de seks løpene du ønsker å knytte til denne situasjonen.</p>' +
         '<button type="button" class="psychology-room-back" data-psych-return-workbench="1">Tilbake til situasjonen</button></section>' : "";
-    setContent(shell(`${backButton()}${contextHtml}<section class="psychology-room-section"><h3>7-dagersløp</h3><p class="psychology-room-muted">Velg et løp som passer temaet du vil arbeide med. Du bestemmer selv om du vil lese fagstoffet og prøve øvelsene. Skriv en kort refleksjon for å fullføre hver dag.</p></section><section class="psychology-room-list">${paths.map((path) => {
+    setContent(shell(`${backButton()}${contextHtml}<section class="psychology-room-section"><h3>7-dagersløp</h3><p class="psychology-room-muted">Velg et løp som passer temaet du vil arbeide med. Du bestemmer selv om du vil lese fagstoffet og prøve øvelsene. Velg et svar for å fullføre hver dag. Du kan utdype frivillig.</p></section><section class="psychology-room-list">${paths.map((path) => {
       const progress = getPathProgress(path.id);
       const completed = progress?.completed_days?.length || 0;
       const total = Array.isArray(path.days) ? path.days.length : Number(path.duration_days || 7);
@@ -2747,8 +2856,12 @@
     const tool = findById(dataCache?.tools || [], day.tool_id);
     const exercise = findById(dataCache?.exercises || [], day.exercise_id);
     const saved = getDayReflection(path.id, currentDay).reflection || "";
+    const choices = Array.isArray(day.choices) && day.choices.length ? day.choices : ["Jeg fikk mer oversikt", "Jeg vil undersøke temaet videre", "Jeg merket ingen tydelig endring", "Ønsker ikke å svare"];
+    const [firstLine, ...rest] = saved.split("\n");
+    const savedChoice = choices.includes(firstLine) ? firstLine : "";
+    const savedNote = savedChoice ? rest.join("\n") : saved;
 
-    return `<section class="psychology-room-active-day"><div class="psychology-room-kicker">Dagens steg</div><h4>Dag ${escapeHtml(currentDay)}: ${escapeHtml(day.title || "")}</h4>${day.reflection_prompt ? `<p class="psychology-room-guidance">${escapeHtml(day.reflection_prompt)}</p>` : ""}<ul class="psychology-room-link-list"><li>Fenomen: ${escapeHtml(phenomenon?.title || day.phenomenon_id || "Ikke satt")}</li><li>Verktøy: ${escapeHtml(tool?.title || day.tool_id || "Ikke satt")}</li><li>Øvelse: ${escapeHtml(exercise?.title || day.exercise_id || "Ikke satt")}</li></ul><div class="psychology-room-day-actions">${renderPathDayAction("phenomenon", phenomenon?.title || day.phenomenon_id || "", "Les fenomen", "path-phenomenon-id", phenomenon?.id || "")}${renderPathDayAction("tool", tool?.title || day.tool_id || "", "Bruk verktøy", "path-tool-id", tool?.id || "")}${renderPathDayAction("exercise", exercise?.title || day.exercise_id || "", "Gjør øvelse", "path-exercise-id", exercise?.id || "")}</div><p class="psychology-room-muted">Fenomen, verktøy og øvelse er frivillige. Refleksjonen er det som fullfører dagen.</p><div class="psychology-room-day-reflection"><label class="psychology-room-textarea-label">Dagens refleksjon<textarea id="psychologyRoomDayReflection" rows="4" placeholder="Hva la du merke til i dag?">${escapeHtml(saved)}</textarea></label><button class="psychology-room-primary" type="button" data-save-day-reflection="${escapeHtml(currentDay)}">Lagre refleksjon</button></div><button class="psychology-room-primary" type="button" data-complete-path-day="${escapeHtml(currentDay)}">Fullfør dag</button></section>`;
+    return `<section class="psychology-room-active-day"><div class="psychology-room-kicker">Dagens steg</div><h4>Dag ${escapeHtml(currentDay)}: ${escapeHtml(day.title || "")}</h4><ul class="psychology-room-link-list"><li>Fenomen: ${escapeHtml(phenomenon?.title || day.phenomenon_id || "Ikke satt")}</li><li>Verktøy: ${escapeHtml(tool?.title || day.tool_id || "Ikke satt")}</li><li>Øvelse: ${escapeHtml(exercise?.title || day.exercise_id || "Ikke satt")}</li></ul><div class="psychology-room-day-actions">${renderPathDayAction("phenomenon", phenomenon?.title || day.phenomenon_id || "", "Les fenomen", "path-phenomenon-id", phenomenon?.id || "")}${renderPathDayAction("tool", tool?.title || day.tool_id || "", "Bruk verktøy", "path-tool-id", tool?.id || "")}${renderPathDayAction("exercise", exercise?.title || day.exercise_id || "", "Gjør øvelse", "path-exercise-id", exercise?.id || "")}</div><p class="psychology-room-muted">Fenomen, verktøy og øvelse er frivillige. Velg et svar for å fullføre dagen uten å skrive.</p><div class="psychology-room-day-reflection"><label for="psychologyRoomDayChoice">${escapeHtml(day.choice_question || "Hva sitter du igjen med etter dagens tema?")}</label><select id="psychologyRoomDayChoice"><option value="">Velg svar</option>${choices.map(choice => `<option value="${escapeHtml(choice)}"${choice === savedChoice ? " selected" : ""}>${escapeHtml(choice)}</option>`).join("")}</select><details${savedNote ? " open" : ""}><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Dagens utdyping (valgfritt)<textarea id="psychologyRoomDayReflection" rows="4" placeholder="Du trenger ikke skrive noe">${escapeHtml(savedNote)}</textarea></label></details><button class="psychology-room-primary" type="button" data-save-day-reflection="${escapeHtml(currentDay)}">Lagre refleksjon</button></div><button class="psychology-room-primary" type="button" data-complete-path-day="${escapeHtml(currentDay)}">Fullfør dag</button></section>`;
   }
 
   function renderPathDetail(path, workbenchEntryId = null) {
@@ -2794,7 +2907,7 @@
       const dayNo = Number(day.day || 0);
       const done = completedDays.has(dayNo);
       const isToday = dayNo === Number(currentDay) && isStarted && !isCompleted;
-      return `<article class="psychology-room-day${done ? " is-done" : ""}${isToday ? " is-active" : ""}"><div class="psychology-room-day-head"><strong>Dag ${escapeHtml(dayNo)}: ${escapeHtml(day.title || "")}</strong><span>${done ? "Fullført" : isToday ? "Dagens steg" : ""}</span></div><p>${escapeHtml(day.reflection_prompt || "")}</p><ul class="psychology-room-link-list"><li>Fenomen: ${escapeHtml(titleFor(dataCache?.phenomena || [], day.phenomenon_id) || "Ikke satt")}</li><li>Verktøy: ${escapeHtml(titleFor(dataCache?.tools || [], day.tool_id) || "Ikke satt")}</li><li>Øvelse: ${escapeHtml(titleFor(dataCache?.exercises || [], day.exercise_id) || "Ikke satt")}</li></ul></article>`;
+      return `<article class="psychology-room-day${done ? " is-done" : ""}${isToday ? " is-active" : ""}"><div class="psychology-room-day-head"><strong>Dag ${escapeHtml(dayNo)}: ${escapeHtml(day.title || "")}</strong><span>${done ? "Fullført" : isToday ? "Dagens steg" : ""}</span></div><p>${escapeHtml(day.choice_question || day.reflection_prompt || "")}</p><ul class="psychology-room-link-list"><li>Fenomen: ${escapeHtml(titleFor(dataCache?.phenomena || [], day.phenomenon_id) || "Ikke satt")}</li><li>Verktøy: ${escapeHtml(titleFor(dataCache?.tools || [], day.tool_id) || "Ikke satt")}</li><li>Øvelse: ${escapeHtml(titleFor(dataCache?.exercises || [], day.exercise_id) || "Ikke satt")}</li></ul></article>`;
     }).join("") : `<p class="psychology-room-muted">Ingen dager er satt opp for dette løpet.</p>`}</details></section>${dataCache?.pathsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.pathsSafetyNote)}</p>` : ""}</article>`));
 
     bindBack();
@@ -2817,9 +2930,14 @@
       window.showToast?.("Løpet er knyttet til situasjonen");
       renderPathDetail(path);
     });
+    function readDayChoiceReflection() {
+      const choice = String(/** @type {HTMLSelectElement|null} */ (document.getElementById("psychologyRoomDayChoice"))?.value || "");
+      const note = String(/** @type {HTMLTextAreaElement|null} */ (document.getElementById("psychologyRoomDayReflection"))?.value || "").trim();
+      return { choice, reflection: [choice, note].filter(Boolean).join("\n") };
+    }
     document.querySelector("[data-save-day-reflection]")?.addEventListener("click", () => {
       const dayNo = Number(/** @type {HTMLElement|null} */ (document.querySelector("[data-save-day-reflection]"))?.dataset.saveDayReflection || currentDay);
-      const reflection = String(/** @type {HTMLTextAreaElement|null} */ (document.getElementById("psychologyRoomDayReflection"))?.value || "").trim();
+      const {reflection} = readDayChoiceReflection();
       if (!saveDayReflection(path.id, dayNo, reflection)) {
         window.showToast?.("Refleksjonen kunne ikke lagres på denne enheten");
         return;
@@ -2829,7 +2947,8 @@
     });
     document.querySelectorAll("[data-complete-path-day]").forEach((/** @type {HTMLElement} */ button) => {
       button.addEventListener("click", () => {
-        const reflection = String(/** @type {HTMLTextAreaElement|null} */ (document.getElementById("psychologyRoomDayReflection"))?.value || "").trim();
+        const {choice, reflection} = readDayChoiceReflection();
+        if (!choice) { window.showToast?.("Velg et svar før du fullfører dagen"); return; }
         completePathDay(path, Number(button.dataset.completePathDay), reflection);
       });
     });
@@ -2849,11 +2968,12 @@
 
   function renderJournal() {
     setActiveSection("home");
-    setContent(shell(`${backButton()}<form id="psychologyRoomJournalForm" class="psychology-room-form"><h3>Refleksjonsrom</h3><label class="psychology-room-textarea-label">Hva legger du merke til i deg selv akkurat nå?<textarea name="reflection" rows="6" required></textarea></label><button class="psychology-room-primary" type="submit">Lagre refleksjon</button></form>`));
+    setContent(shell(`${backButton()}<form id="psychologyRoomJournalForm" class="psychology-room-form"><h3>Refleksjonsrom</h3>${renderReflectionChoice("journal")}<button class="psychology-room-primary" type="submit">Lagre refleksjon</button></form>`));
     bindBack();
     document.getElementById("psychologyRoomJournalForm")?.addEventListener("submit", event => {
       event.preventDefault();
-      const reflection = String(/** @type {any} */ (event.currentTarget).elements.reflection?.value || "").trim();
+      const reflection = readReflectionChoice(event.currentTarget, "journal");
+      if (!reflection) { window.showToast?.("Velg et svar eller velg å avstå."); return; }
       completeSession("journal", "reflection_room", "Refleksjonsrom", 4, reflection);
     });
   }
