@@ -1048,19 +1048,9 @@
         </section>
         <form id="psychologyRoomWorkbenchFollowUpForm" class="psychology-room-form">
           <h4 tabindex="-1" data-followup-heading>Legg til en oppfølging</h4>
-          ${continuation.step?`<aside class="reflection-continuation"><h5>Dette skrev du sist at du ville undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
-          <label class="psychology-room-textarea-label"><span>1. Hva prøvde du, eller valgte du å ikke gjøre?</span>
-            <textarea name="tried" rows="3" maxlength="2400" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>2. Hva skjedde etterpå?</span>
-            <textarea name="outcome" rows="3" maxlength="2400" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>3. Ser du annerledes på situasjonen nå? (valgfritt)</span>
-            <textarea name="new_view" rows="3" maxlength="2400"></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>4. Hva vil du eventuelt prøve videre? (valgfritt)</span>
-            <textarea name="next_step" rows="3" maxlength="2400"></textarea>
-          </label>
+          ${continuation.step?`<aside class="reflection-continuation"><h5>Dette valgte du sist å undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
+          <p class="psychology-room-muted">Velg svar. Du kan utdype frivillig, men trenger ikke skrive noe.</p>
+          ${["tried", "outcome", "new_view", "next_step"].map(field => renderReflectionChoice(field, field === "next_step" ? "Hva vil du eventuelt prøve videre?" : "")).join("")}
           <p class="psychology-room-privacy">Oppfølgingen lagres sammen med dette notatet bare i denne nettleseren. Den gir ingen skår, diagnose eller Civication-kompetanse.</p>
           <button class="psychology-room-primary" type="submit">Lagre oppfølging</button>
         </form>
@@ -1130,10 +1120,10 @@
       event.preventDefault();
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const values = Object.fromEntries(["tried", "outcome", "new_view", "next_step"]
-        .map((field) => [field, form.elements[field]?.value || ""]));
+        .map((field) => [field, readReflectionChoice(form, field)]));
       const result = saveWorkbenchFollowUp(entry.id, values);
       if (!result.saved) {
-        window.showToast?.(result.reason === "required_fields" ? "Fyll ut hva du prøvde og hva som skjedde"
+        window.showToast?.(result.reason === "required_fields" ? "Velg svar på hva du prøvde og hva som skjedde"
           : "Oppfølgingen ble IKKE lagret. Kontroller ledig plass og nettleserlagring.");
         return;
       }
@@ -1370,6 +1360,129 @@
     draw();
   }
 
+  // Selections and optional notes use the established local string fields.
+  const reflectionChoices = {
+  "situation": [
+    "Hva skjedde konkret?",
+    [
+      "En samtale eller melding",
+      "En uenighet eller konflikt",
+      "En oppgave eller et krav",
+      "En sosial situasjon",
+      "En hendelse da jeg var alene",
+      "Ingen bestemt hendelse"
+    ]
+  ],
+  "thoughts": [
+    "Hva tenkte eller antok du?",
+    [
+      "Jeg var usikker på hva andre mente",
+      "Jeg tenkte på hva som kunne gå galt",
+      "Jeg vurderte meg selv kritisk",
+      "Jeg prøvde å forstå situasjonen",
+      "Jeg hadde ingen tydelig tanke"
+    ]
+  ],
+  "feelings": [
+    "Hvilke følelser la du merke til?",
+    [
+      "Glede eller interesse",
+      "Uro eller frykt",
+      "Tristhet eller skuffelse",
+      "Sinne eller frustrasjon",
+      "Ro eller lettelse",
+      "Flere følelser samtidig",
+      "Ingen tydelig følelse"
+    ]
+  ],
+  "body": [
+    "Hva merket du i kroppen?",
+    [
+      "Spenning eller rastløshet",
+      "Endret pust eller puls",
+      "Tretthet eller lite energi",
+      "Ro eller avslapning",
+      "Ingen tydelig endring"
+    ]
+  ],
+  "actions": [
+    "Hva gjorde du?",
+    [
+      "Jeg tok kontakt eller snakket",
+      "Jeg trakk meg unna",
+      "Jeg ventet eller tok en pause",
+      "Jeg fortsatte med det jeg gjorde",
+      "Jeg forsøkte å løse problemet"
+    ]
+  ],
+  "next_step": [
+    "Hva vil du eventuelt prøve neste gang?",
+    [
+      "Undersøke hva jeg faktisk vet",
+      "Ta en pause før jeg reagerer",
+      "Snakke med noen",
+      "Prøve en liten konkret handling",
+      "Jeg har ikke bestemt meg"
+    ]
+  ],
+  "tried": [
+    "Hva prøvde du, eller valgte du å ikke gjøre?",
+    [
+      "Jeg prøvde det jeg planla",
+      "Jeg prøvde noe annet",
+      "Jeg utsatte handlingen",
+      "Jeg valgte å la situasjonen ligge",
+      "Jeg har ikke hatt anledning"
+    ]
+  ],
+  "outcome": [
+    "Hva skjedde etterpå?",
+    [
+      "Situasjonen ble lettere",
+      "Situasjonen ble vanskeligere",
+      "Det ble ingen tydelig endring",
+      "Jeg fikk ny informasjon",
+      "Det er for tidlig å vite"
+    ]
+  ],
+  "new_view": [
+    "Ser du annerledes på situasjonen nå?",
+    [
+      "Jeg ser flere mulige forklaringer",
+      "Jeg har fått mer klarhet",
+      "Jeg er fortsatt usikker",
+      "Jeg ser omtrent likt på situasjonen"
+    ]
+  ],
+  "journal": [
+    "Hva legger du merke til i deg selv akkurat nå?",
+    [
+      "Jeg føler meg rolig eller tilfreds",
+      "Jeg kjenner uro eller stress",
+      "Jeg er trøtt eller trenger hvile",
+      "Jeg kjenner glede eller interesse",
+      "Jeg kjenner tristhet eller frustrasjon",
+      "Jeg har blandede følelser",
+      "Jeg merker ikke noe bestemt"
+    ]
+  ]
+};
+  function renderReflectionChoice(field, labelOverride = "") {
+    const [question, options] = reflectionChoices[field];
+    const name = field === "journal" ? "reflection" : field;
+    const choices = [...options, "Annet", "Ønsker ikke å svare"];
+    return `<fieldset class="psychology-room-question"><legend>${escapeHtml(labelOverride || question)}</legend><div style="display:grid;gap:.6rem">${choices.map(choice => `<label style="display:flex;align-items:center;gap:.65rem;padding:.65rem;border:1px solid var(--psych-border, #405063);border-radius:.5rem"><input type="radio" name="${escapeHtml(name)}_choice" value="${escapeHtml(choice)}"><span>${escapeHtml(choice)}</span></label>`).join("")}</div>${renderOptionalPracticeNote(name)}</fieldset>`;
+  }
+  function readReflectionChoice(form, field) {
+    const name = field === "journal" ? "reflection" : field;
+    const choice = String(form.elements[name + "_choice"]?.value || "");
+    const note = String(form.elements[name]?.value || "").trim();
+    const valid = [...reflectionChoices[field][1], "Annet", "Ønsker ikke å svare"].includes(choice);
+    if (!valid) return note;
+    if (choice === "Ønsker ikke å svare" && !["situation", "tried", "outcome", "journal"].includes(field)) return note;
+    return [choice, note].filter(Boolean).join(" – ");
+  }
+
   function renderWorkbench() {
     setActiveSection("home");
     const recent = getWorkbenchEntries().slice(-1)[0] || null;
@@ -1380,26 +1493,8 @@
         <p class="psychology-room-lead">Utforsk én situasjon uten å sette merkelapp på deg selv.</p>
         <p class="psychology-room-muted">Skill det som skjedde fra tolkningen din. Du velger selv hvilket fenomen du vil lese om etterpå.</p>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
-          <label class="psychology-room-textarea-label"><span>1. Hva skjedde konkret?</span>
-            <textarea name="situation" rows="3" maxlength="2400" placeholder="Beskriv en bestemt hendelse …" required></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>2. Hva tenkte eller antok du?</span>
-            <textarea name="thoughts" rows="3" maxlength="2400" placeholder="Hva var tolkningen din?"></textarea>
-          </label>
-          <div class="psychology-room-workbench-grid">
-            <label class="psychology-room-textarea-label"><span>3. Hvilke følelser la du merke til?</span>
-              <textarea name="feelings" rows="3" maxlength="2400"></textarea>
-            </label>
-            <label class="psychology-room-textarea-label"><span>4. Hva merket du i kroppen?</span>
-              <textarea name="body" rows="3" maxlength="2400"></textarea>
-            </label>
-          </div>
-          <label class="psychology-room-textarea-label"><span>5. Hva gjorde du?</span>
-            <textarea name="actions" rows="3" maxlength="2400" placeholder="Hva var handlingen eller reaksjonen?"></textarea>
-          </label>
-          <label class="psychology-room-textarea-label"><span>6. Hva vil du undersøke eller prøve neste gang? (valgfritt)</span>
-            <textarea name="next_step" rows="2" maxlength="2400"></textarea>
-          </label>
+          <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
+          ${["situation", "thoughts", "feelings", "body", "actions", "next_step"].map(field => renderReflectionChoice(field)).join("")}
           <p class="psychology-room-privacy">Lagring skjer bare lokalt i nettleseren på denne enheten. Ingen svar sendes til Civication, brukes til diagnostikk eller gir kompetansepoeng.</p>
           <button class="psychology-room-primary" type="submit">Lagre og utforsk fenomener →</button>
         </form>
@@ -1412,11 +1507,11 @@
       event.preventDefault();
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const values = Object.fromEntries(["situation", "thoughts", "feelings", "body", "actions", "next_step"]
-        .map((field) => [field, form.elements[field]?.value || ""]));
+        .map((field) => [field, readReflectionChoice(form, field)]));
       const result = saveWorkbench(values);
       if (!result.saved) {
         window.showToast?.(result.reason === "situation_required"
-          ? "Beskriv først en konkret hendelse."
+          ? "Velg først hva slags situasjon du vil reflektere over."
           : "Refleksjonen ble IKKE lagret. Kontroller ledig plass og nettleserlagring før du prøver igjen.");
         return;
       }
@@ -2873,11 +2968,12 @@
 
   function renderJournal() {
     setActiveSection("home");
-    setContent(shell(`${backButton()}<form id="psychologyRoomJournalForm" class="psychology-room-form"><h3>Refleksjonsrom</h3><label class="psychology-room-textarea-label">Hva legger du merke til i deg selv akkurat nå?<textarea name="reflection" rows="6" required></textarea></label><button class="psychology-room-primary" type="submit">Lagre refleksjon</button></form>`));
+    setContent(shell(`${backButton()}<form id="psychologyRoomJournalForm" class="psychology-room-form"><h3>Refleksjonsrom</h3>${renderReflectionChoice("journal")}<button class="psychology-room-primary" type="submit">Lagre refleksjon</button></form>`));
     bindBack();
     document.getElementById("psychologyRoomJournalForm")?.addEventListener("submit", event => {
       event.preventDefault();
-      const reflection = String(/** @type {any} */ (event.currentTarget).elements.reflection?.value || "").trim();
+      const reflection = readReflectionChoice(event.currentTarget, "journal");
+      if (!reflection) { window.showToast?.("Velg et svar eller velg å avstå."); return; }
       completeSession("journal", "reflection_room", "Refleksjonsrom", 4, reflection);
     });
   }
