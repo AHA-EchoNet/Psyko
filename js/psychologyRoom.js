@@ -144,7 +144,7 @@
     overlay.innerHTML = `
       <div class="psychology-room-panel">
         <header class="psychology-room-header">
-          <div class="psychology-room-header-logo" aria-hidden="true">Ψ</div>
+          <div class="psychology-room-header-logo" aria-hidden="true"><img src="psyko-mark.svg" alt="" width="40" height="40"></div>
           <div class="psychology-room-header-copy">
             <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
             <h1 id="psychologyRoomTitle">Psyko</h1>
