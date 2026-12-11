@@ -2549,7 +2549,7 @@
   function renderHome() {
     setActiveSection("home");
     const groups=[
-      {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
+      {title:"Fag og læring",items:[
         {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
         {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:(dataCache?.theories||[]).length+" teorier"},
         {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
@@ -2557,15 +2557,16 @@
         {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"knowledge",meta:knowledgeIndex().length+" fagoppføringer"},
         {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"lab",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
       ]},
-      {title:"Utforsk og reflekter",subtitle:"Praktisk arbeid på dine egne premisser",items:[
+      {title:"Verksteder",items:[
         {id:"workbench",title:"Tankeverkstedet",text:"Skill observasjoner fra tanker og tolkninger.",icon:"workbench"},
         {id:"relationships",title:"Relasjonsrommet",text:"Utforsk fiktive situasjoner og mulige perspektiver.",icon:"relationships",meta:RELATIONSHIP_SCENARIOS.length+" verksteder"},
         {id:"tools",title:"Refleksjonsverktøy",text:"Strukturerte, frivillige verktøy.",icon:"practice"},
         {id:"exercises",title:"Øvelser",text:"Finn korte øvelser i fagrommet.",icon:"practice"},
         {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"paths"},
-        {id:"journal",title:"Fri refleksjon",text:"Velg svar og utdyp med egne ord hvis du vil.",icon:"journal"}
+        {id:"journal",title:"Fri refleksjon",text:"Velg svar og utdyp med egne ord hvis du vil.",icon:"journal"},
+        {id:"tests",title:"Frivillig innsjekk",icon:"practice"}
       ]},
-      {title:"Mitt Psyko",subtitle:"Din private arbeidsflate",items:[
+      {title:"Mitt Psyko",items:[
         {id:"profile",title:"Min oversikt",text:"Dine refleksjoner og sikkerhetskopier.",icon:"profile"},
         {id:"inner-map",title:"Mitt indre kart",text:"Lag dine egne forbindelser mellom refleksjoner.",icon:"map"},
         {id:"life",title:"Min livshistorie",text:"Bygg en tidslinje med selvvalgte hendelser.",icon:"life"},
@@ -2573,19 +2574,13 @@
       ]}
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
-    const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
-    setContent(shell(`<section class="psychology-room-hero psyko-workspace-hero">
-      <div class="psychology-room-eyebrow">PSYKO · DIN ARBEIDSFLATE</div><h3>Forstå mer.<br><em>Utforsk på dine premisser.</em></h3>
-      <p>Et sted for psykologi, faglig læring og egne refleksjoner. Velg hvor du ønsker å begynne.</p>
-      <div class="psychology-room-hero-actions"><button type="button" class="psychology-room-hero-primary" data-psych-action="workbench">Åpne Tankeverkstedet <span aria-hidden="true">→</span></button><button type="button" class="psychology-room-hero-secondary" data-psych-action="tests">Frivillig innsjekk <span aria-hidden="true">→</span></button></div>
-      </section><div class="psyko-workspace-groups">${groups.map((group,i)=>`<section class="psyko-workspace-group" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3><p>${group.subtitle}</p></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
+    const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
+    setContent(shell(`<div class="psyko-workspace-groups psyko-home-directory">${groups.map((group,i)=>`<section class="psyko-workspace-group" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
       <p class="psychology-room-safety-inline">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>`));
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
     document.querySelectorAll("[data-workspace-id]").forEach(button=>{
       const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
     });
-    document.querySelector(".psychology-room-hero-primary")?.addEventListener("click",renderWorkbench);
-    document.querySelector(".psychology-room-hero-secondary")?.addEventListener("click",renderTestList);
   }
 
   function renderTestList() {
