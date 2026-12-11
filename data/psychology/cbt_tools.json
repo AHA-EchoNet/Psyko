@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "kind": "history_go_cbt_tools",
   "description": "Kognitive og atferdsbaserte selvhjelpsverktøy for Psykologrommet.",
   "safety_note": "Dette innholdet er ment for selvhjelp, psykoedukasjon og refleksjon. Det erstatter ikke helsehjelp.",
@@ -19,19 +19,46 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv den automatiske tanken ordrett."
+          "text": "Hva slags automatisk tanke er det?",
+          "choices": [
+            "Selvkritikk",
+            "Bekymring om fremtiden",
+            "Tolkning av andre",
+            "Annen tanke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "List kun observerbare fakta (hva ble sagt/gjort)."
+          "text": "Hva har du observert?",
+          "choices": [
+            "Ord som ble sagt",
+            "En konkret handling",
+            "En hendelse",
+            "Ingen sikker observasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Marker hva som er antakelser."
+          "text": "Hva er foreløpig en antakelse?",
+          "choices": [
+            "Andres hensikt",
+            "Fremtidig utfall",
+            "Betydningen av en hendelse",
+            "Usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Lag en mer presis arbeidstanke basert på fakta."
+          "text": "Hvilken arbeidstanke passer?",
+          "choices": [
+            "Jeg kjenner ikke hele forklaringen",
+            "Jeg kan undersøke mer",
+            "Jeg kan skille hendelse fra tolkning",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -49,7 +76,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "bevis_for_mot_v1",
@@ -66,19 +118,47 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv påstanden du tror på akkurat nå."
+          "text": "Hva slags påstand undersøker du?",
+          "choices": [
+            "Om meg selv",
+            "Om andre",
+            "Om fremtiden",
+            "Om en situasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Skriv bevis som støtter påstanden."
+          "text": "Hva støtter påstanden?",
+          "choices": [
+            "Konkret observasjon",
+            "Tidligere erfaring",
+            "Ingen tydelig støtte",
+            "Usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Skriv bevis som taler imot påstanden."
+          "text": "Hva kan tale imot?",
+          "choices": [
+            "En annen forklaring",
+            "Et moteksempel",
+            "Manglende informasjon",
+            "Ingen tydelige motbevis",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Vurder hvilken konklusjon som er mest balansert."
+          "text": "Hvilken konklusjon passer?",
+          "choices": [
+            "Påstanden er usikker",
+            "Den kan stemme delvis",
+            "Den trenger mer informasjon",
+            "Den har konkret støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -96,7 +176,32 @@
       "reward": {
         "insight_points": 7,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "abcde_skjema_v1",
@@ -113,23 +218,58 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "A: Aktiverende hendelse – hva skjedde?"
+          "text": "A: Hva slags hendelse skjedde?",
+          "choices": [
+            "Samtale",
+            "Oppgave",
+            "Uventet hendelse",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "B: Belief/tanke – hva sa du til deg selv?"
+          "text": "B: Hva var tolkningen?",
+          "choices": [
+            "Selvkritikk",
+            "Bekymring",
+            "Tolkning av andre",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "C: Consequence – hva følte/gjorde du?"
+          "text": "C: Hva fulgte?",
+          "choices": [
+            "Uro",
+            "Tristhet",
+            "Sinne",
+            "Tilbaketrekning",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "D: Disputér – hva utfordrer tanken?"
+          "text": "D: Hva utfordrer tolkningen?",
+          "choices": [
+            "Alternative forklaringer",
+            "Moteksempel",
+            "Usikker informasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_05",
-          "text": "E: Effekt – hva blir ny tanke og neste handling?"
+          "text": "E: Hva vil du prøve?",
+          "choices": [
+            "Undersøke fakta",
+            "Velge en mer nyansert tanke",
+            "Ta et lite steg",
+            "Avvente",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -147,7 +287,32 @@
       "reward": {
         "insight_points": 8,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "alternativ_tanke_v1",
@@ -164,15 +329,35 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv den harde første tolkningen."
+          "text": "Hva preger den første tolkningen?",
+          "choices": [
+            "Alt-eller-ingenting",
+            "Selvkritikk",
+            "Tankelesing",
+            "Katastrofetanke",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Finn én nyanse du overså."
+          "text": "Hvilken nyanse kan være relevant?",
+          "choices": [
+            "Flere årsaker er mulige",
+            "Jeg mangler informasjon",
+            "Én hendelse er ikke et mønster",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Formuler en alternativ tanke som er både ærlig og nyttig."
+          "text": "Hvilken alternativ tanke passer?",
+          "choices": [
+            "Jeg vet ikke alt ennå",
+            "Jeg kan gjøre feil og lære",
+            "Det finnes flere mulige utfall",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -190,7 +375,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "sannsynlighetsskala_v1",
@@ -207,19 +417,48 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv verst tenkelig utfall."
+          "text": "Hva gjelder det fryktede utfallet?",
+          "choices": [
+            "Relasjon",
+            "Arbeid eller studier",
+            "Praktiske forhold",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Gi utfallet en prosent (0–100)."
+          "text": "Hvor sannsynlig virker utfallet?",
+          "choices": [
+            "0–20 %",
+            "21–40 %",
+            "41–60 %",
+            "61–80 %",
+            "81–100 %",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Skriv mest sannsynlig utfall."
+          "text": "Hva virker mest sannsynlig?",
+          "choices": [
+            "Et håndterbart utfall",
+            "En mindre utfordring",
+            "Det fryktede utfallet",
+            "Uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Velg en plan for begge utfall."
+          "text": "Hva kan du gjøre hvis situasjonen oppstår?",
+          "choices": [
+            "Be om hjelp",
+            "Forberede ett tiltak",
+            "Undersøke fakta",
+            "Avvente mer informasjon",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -237,7 +476,32 @@
       "reward": {
         "insight_points": 7,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "hva_ville_du_sagt_til_en_venn_v1",
@@ -254,15 +518,35 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv selvkritisk setning."
+          "text": "Hva gjelder selvkritikken?",
+          "choices": [
+            "Prestasjon",
+            "Relasjon",
+            "Utseende eller identitet",
+            "En feil",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Skriv hva du ville sagt til en venn i samme situasjon."
+          "text": "Hva ville du svart en venn?",
+          "choices": [
+            "Jeg vil høre hva som skjedde",
+            "Én feil definerer deg ikke",
+            "Hva kan hjelpe akkurat nå?",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Bruk den formuleringen på deg selv i dag."
+          "text": "Hvordan kan du møte deg selv?",
+          "choices": [
+            "Med samme respekt",
+            "Med en pause",
+            "Med et konkret neste steg",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -280,7 +564,32 @@
       "reward": {
         "insight_points": 8,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "eksponeringsstige_v1",
@@ -297,19 +606,46 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Definer situasjonen du unngår."
+          "text": "Hvilken trygg hverdagssituasjon unngår du?",
+          "choices": [
+            "En samtale",
+            "En praktisk oppgave",
+            "Et offentlig sted",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Lag 5 trinn fra lett til vanskelig."
+          "text": "Hva kan være et frivillig, overkommelig første trinn?",
+          "choices": [
+            "Tenke gjennom situasjonen",
+            "Observere på avstand",
+            "Prøve en liten del",
+            "Søke faglig støtte først",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Start på trinn 1 til ubehag faller noe."
+          "text": "Hva vil du gjøre nå?",
+          "choices": [
+            "Prøve et trygt trinn",
+            "Planlegge senere",
+            "Avstå nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Gjenta før du går til neste trinn."
+          "text": "Hvordan vil du vurdere fortsettelsen?",
+          "choices": [
+            "Gjenta bare hvis det kjennes håndterbart",
+            "Justere trinnet",
+            "Be om støtte",
+            "Avslutte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -327,7 +663,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "atferdsaktivering_v1",
@@ -344,19 +705,47 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Velg én liten meningsfull aktivitet."
+          "text": "Hvilken meningsfull aktivitet passer?",
+          "choices": [
+            "Kort tur",
+            "Kontakt med noen",
+            "Kreativ aktivitet",
+            "Praktisk gjøremål",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Legg den i kalender med klokkeslett."
+          "text": "Når passer det?",
+          "choices": [
+            "Nå",
+            "Senere i dag",
+            "I morgen",
+            "Et annet tidspunkt",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Gjør aktiviteten selv om motivasjon er lav."
+          "text": "Hva er et passende omfang?",
+          "choices": [
+            "Fem minutter",
+            "Ti minutter",
+            "En liten del",
+            "Hvile først",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Evaluer effekt på energi etterpå."
+          "text": "Hvordan opplevde du energien etterpå?",
+          "choices": [
+            "Mer energi",
+            "Uendret",
+            "Mindre energi",
+            "Ikke prøvd",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -374,7 +763,32 @@
       "reward": {
         "insight_points": 7,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "unngaelseskart_v1",
@@ -391,19 +805,47 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv situasjonen du unngår."
+          "text": "Hva har du unngått?",
+          "choices": [
+            "Samtale",
+            "Oppgave",
+            "Et sted",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Skriv kortsiktig lettelse unngåelsen gir."
+          "text": "Hva gir unngåelsen på kort sikt?",
+          "choices": [
+            "Mindre uro",
+            "Mer tid",
+            "Mindre konflikt",
+            "Ingen tydelig lettelse",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Skriv langsiktig kostnad."
+          "text": "Hva kan være kostnaden over tid?",
+          "choices": [
+            "Utsatt oppgave",
+            "Mindre kontakt",
+            "Mer bekymring",
+            "Ingen tydelig kostnad",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Velg én liten tilnærming i stedet."
+          "text": "Hva kan være et alternativ?",
+          "choices": [
+            "Et lite trygt steg",
+            "Be om støtte",
+            "Planlegge et tidspunkt",
+            "Avvente bevisst",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -421,7 +863,32 @@
       "reward": {
         "insight_points": 8,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "bekymringstid_v1",
@@ -438,19 +905,47 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Noter bekymringen når den dukker opp."
+          "text": "Hva gjelder bekymringen?",
+          "choices": [
+            "Fremtiden",
+            "Relasjoner",
+            "Praktiske oppgaver",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Utsett den til avtalt bekymringstid (f.eks. 18:30)."
+          "text": "Når vil du eventuelt se på bekymringen?",
+          "choices": [
+            "Senere i dag",
+            "I morgen",
+            "Et annet tidspunkt",
+            "Ikke nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "I bekymringstiden: sorter påvirkbar/ikke påvirkbar."
+          "text": "Kan du påvirke noe ved den?",
+          "choices": [
+            "Ja, direkte",
+            "Delvis",
+            "Ikke nå",
+            "Usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Avslutt med én konkret handling eller bevisst slipp."
+          "text": "Hva vil du gjøre videre?",
+          "choices": [
+            "Ett konkret tiltak",
+            "Innhente informasjon",
+            "Legge den til side",
+            "Be om støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -468,7 +963,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "problemlosningstrapp_v1",
@@ -485,19 +1005,47 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Definer problemet i én setning."
+          "text": "Hvilket problem vil du arbeide med?",
+          "choices": [
+            "Praktisk",
+            "Sosialt",
+            "Arbeid eller studier",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Lag tre mulige løsninger."
+          "text": "Hvilke løsninger virker aktuelle?",
+          "choices": [
+            "Endre egen handling",
+            "Be om hjelp",
+            "Samle informasjon",
+            "Utsette bevisst",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Velg minste nyttige steg."
+          "text": "Hva kan være minste steg?",
+          "choices": [
+            "Undersøke ett faktum",
+            "Gjøre én liten oppgave",
+            "Ta kontakt",
+            "Lage en plan",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Bestem når og hvordan steget testes."
+          "text": "Når vil du prøve?",
+          "choices": [
+            "Nå",
+            "Senere i dag",
+            "I morgen",
+            "Ikke bestemt",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -515,7 +1063,32 @@
       "reward": {
         "insight_points": 7,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "verdikompass_v1",
@@ -532,15 +1105,37 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Navngi verdien du vil stå i (f.eks. respekt)."
+          "text": "Hvilken verdi vil du prioritere?",
+          "choices": [
+            "Respekt",
+            "Omsorg",
+            "Ærlighet",
+            "Selvstendighet",
+            "Annen verdi",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Skriv hva verdien ser ut som i praksis i dag."
+          "text": "Hva kan verdien bety i praksis?",
+          "choices": [
+            "Lytte",
+            "Holde en avtale",
+            "Sette en grense",
+            "Gjøre noe nyttig",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Velg én konkret handling i tråd med verdien."
+          "text": "Hva vil du velge?",
+          "choices": [
+            "En liten handling nå",
+            "En handling senere",
+            "En samtale",
+            "Avvente",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -558,7 +1153,32 @@
       "reward": {
         "insight_points": 8,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "kroppskart_v1",
@@ -575,19 +1195,49 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Marker hvor i kroppen aktivering merkes."
+          "text": "Hvor merker du aktivering?",
+          "choices": [
+            "Bryst",
+            "Mage",
+            "Muskler",
+            "Flere steder",
+            "Ingen tydelig aktivering",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Navngi følelsen med ett ord."
+          "text": "Hva ligger nærmest følelsen?",
+          "choices": [
+            "Uro",
+            "Sinne",
+            "Tristhet",
+            "Ro",
+            "Uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Velg regulering: pust, bevegelse eller pause."
+          "text": "Hva vil du eventuelt prøve?",
+          "choices": [
+            "Rolig pust",
+            "Lett bevegelse",
+            "Pause",
+            "Ingen endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Sjekk aktiveringsnivå etter 3 minutter."
+          "text": "Hvordan oppleves aktiveringen nå?",
+          "choices": [
+            "Lavere",
+            "Uendret",
+            "Høyere",
+            "Ikke prøvd",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -605,7 +1255,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "toleransevindu_sjekk_v1",
@@ -622,19 +1297,51 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skår aktivering 0–10."
+          "text": "Hvordan oppleves aktiveringen nå?",
+          "choices": [
+            "0–2",
+            "3–4",
+            "5–6",
+            "7–8",
+            "9–10",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Beskriv tegn på over/underaktivering."
+          "text": "Hvilke tegn merker du?",
+          "choices": [
+            "Rastløshet",
+            "Høy spenning",
+            "Tretthet eller frakobling",
+            "Balanse",
+            "Uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Velg tiltak for å komme nærmere vinduet."
+          "text": "Hva kan passe akkurat nå?",
+          "choices": [
+            "Rolig pause",
+            "Lett bevegelse",
+            "Kontakt med noen",
+            "Ingen endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Re-skår etter tiltak."
+          "text": "Hvordan oppleves aktiveringen etterpå?",
+          "choices": [
+            "0–2",
+            "3–4",
+            "5–6",
+            "7–8",
+            "9–10",
+            "Ikke prøvd",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -652,7 +1359,32 @@
       "reward": {
         "insight_points": 7,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "sovnhygiene_sjekk_v1",
@@ -669,19 +1401,49 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Skriv fast oppståtid for neste 7 dager."
+          "text": "Når passer det vanligvis å stå opp?",
+          "choices": [
+            "Før kl. 07",
+            "Kl. 07–09",
+            "Kl. 09–11",
+            "Et annet tidspunkt",
+            "Varierer",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Vurder kveldens stimuli (koffein, lys, aktivitet)."
+          "text": "Hva preger kvelden?",
+          "choices": [
+            "Skjerm eller lys",
+            "Koffein",
+            "Aktivitet",
+            "Rolig kveld",
+            "Annet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Sett skjermstopp 30–60 min før leggetid."
+          "text": "Hva kan du prøve før leggetid?",
+          "choices": [
+            "Mindre skjerm",
+            "Dempet lys",
+            "Roligere aktivitet",
+            "Ingen endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Lag rolig nedtrapping siste halvtime."
+          "text": "Hva passer som nedtrapping?",
+          "choices": [
+            "Lese",
+            "Rolig musikk",
+            "En enkel rutine",
+            "Hvile",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -699,7 +1461,32 @@
       "reward": {
         "insight_points": 8,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     },
     {
       "id": "fem_minutters_start_v1",
@@ -716,19 +1503,46 @@
       "steps": [
         {
           "id": "step_01",
-          "text": "Definer første handling som tar under 5 minutter."
+          "text": "Hva er en liten start på oppgaven?",
+          "choices": [
+            "Åpne dokument",
+            "Finne fram utstyr",
+            "Lese første del",
+            "Gjøre én enkel handling",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_02",
-          "text": "Fjern én avbrytelse (varsel/fane/rom)."
+          "text": "Hva kan du skjerme deg fra?",
+          "choices": [
+            "Varsler",
+            "Åpne faner",
+            "Støy",
+            "Ingen tydelig avbrytelse",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_03",
-          "text": "Start timer og gjør kun første handling."
+          "text": "Hvordan gikk femminuttersforsøket?",
+          "choices": [
+            "Gjennomført",
+            "Delvis gjennomført",
+            "Ikke startet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "step_04",
-          "text": "Bestem neste mikrosteg før du stopper."
+          "text": "Hva vil du gjøre videre?",
+          "choices": [
+            "Fortsette litt",
+            "Velge neste lille steg",
+            "Ta pause",
+            "Planlegge senere",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reflection_questions": [
@@ -746,7 +1560,32 @@
       "reward": {
         "insight_points": 6,
         "badge_hint": "Mønsterbygger"
-      }
+      },
+      "reflection_choices": [
+        [
+          "Mer oversikt",
+          "Ingen tydelig endring",
+          "Mer uro",
+          "Ikke prøvd",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Søvn",
+          "Stress",
+          "Oppmerksomhet",
+          "Flere forhold",
+          "Usikker",
+          "Ønsker ikke å svare"
+        ],
+        [
+          "Prøve et lite steg",
+          "Ta pause",
+          "Undersøke mer",
+          "Be om støtte",
+          "Avvente",
+          "Ønsker ikke å svare"
+        ]
+      ]
     }
   ]
 }
