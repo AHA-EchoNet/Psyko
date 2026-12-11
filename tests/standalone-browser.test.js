@@ -697,3 +697,49 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+for (const [name, engine, options] of [
+ ['Chromium', chromium, {viewport:{width:390,height:844}}],
+ ['iPad WebKit', webkit, devices['iPad Pro 11']]
+]) {
+ test(name+' all practice forms complete without writing', async()=>{
+  const browser=await engine.launch({headless:true});
+  try {
+   const page=await browser.newPage(options);
+   await page.goto(origin+'/');
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   const exerciseData=require('../data/psychology/psychology_exercises.json').exercises;
+   const toolData=require('../data/psychology/cbt_tools.json').tools;
+   for(const [workspace, itemAttr, formId, items] of [
+    ['exercises','exercise','#psychologyRoomExerciseForm',exerciseData],
+    ['tools','tool','#psychologyRoomToolForm',toolData]
+   ]) {
+    for(const item of items) {
+     await page.locator('[data-workspace-id="'+workspace+'"]').click();
+     await page.locator('[data-'+itemAttr+'-id="'+item.id+'"]').click();
+     const form=page.locator(formId);
+     await form.waitFor();
+     assert.equal(await form.locator('textarea[required],input[type="text"][required]').count(),0);
+     assert.equal(await form.locator('textarea').count(),1);
+     assert.equal(await form.locator('textarea').inputValue(),'');
+     const groups=form.locator('fieldset');
+     assert.equal(await groups.count(),item.steps.length+(item.reflection_questions||[]).length);
+     for(const group of await groups.all()) {
+      assert.ok(await group.locator('input[type="radio"]').count()>=3);
+      await group.locator('input[type="radio"]').first().check();
+     }
+     assert.equal(await form.evaluate(el=>el.checkValidity()),true);
+     await form.locator('button[type="submit"]').click();
+     await page.locator('[data-workspace-id="exercises"]').waitFor();
+    }
+   }
+   await page.locator('[data-workspace-id="paths"]').click();
+   await page.locator('[data-path-id="sju_dager_med_uro_v1"]').click();
+   await page.locator('[data-start-path]').click();
+   await page.locator('#psychologyRoomDayChoice').selectOption({index:1});
+   assert.equal(await page.locator('#psychologyRoomDayReflection').inputValue(),'');
+   await page.locator('[data-complete-path-day]').click();
+   assert.match(await page.locator('.psychology-room-active-day h4').innerText(),/Dag 2/);
+  } finally { await browser.close(); }
+ });
+}
