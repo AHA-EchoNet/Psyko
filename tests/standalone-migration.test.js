@@ -219,3 +219,63 @@ test('all academy modules have the authored content needed by the local learning
  assert.equal(d.modules.length,35);
  for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
 });
+
+
+test('reflection lenses contain two distinct questions for every academy theory',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ assert.equal(d.modules.length,35);
+ const questions=d.modules.flatMap(m=>{assert.equal(m.reflection_lens.editorial_state,'draft_not_independently_reviewed');assert.equal(m.reflection_lens.questions.length,2);return m.reflection_lens.questions;});
+ assert.equal(new Set(questions).size,70);assert.ok(questions.every(q=>q.length>25&&q.endsWith('?')));
+});
+
+
+// The cloud vault only accepts the original outer envelope. Verify the encrypted
+// payload version separately so older clients reject rather than drop new links.
+async function readSyntheticPayload(file){
+ const env=JSON.parse(file.text);
+ const base=await webcrypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
+ const key=await webcrypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:Buffer.from(env.salt,'base64'),iterations:env.iterations},base,{name:'AES-GCM',length:256},false,['decrypt']);
+ const bytes=await webcrypto.subtle.decrypt({name:'AES-GCM',iv:Buffer.from(env.iv,'base64'),additionalData:new TextEncoder().encode(env.format)},key,Buffer.from(env.data,'base64'));
+ return JSON.parse(new TextDecoder().decode(bytes));
+}
+test('theory links survive both encrypted formats, with unchanged vault envelope and versioned payload',async()=>{
+ const notes=[{...fixtures[5][0],theory_ids:['stressvurdering','future_theory'],follow_ups:[{id:'f',tried:'Synthetic follow-up'}]}];
+ const source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+ const file=await api.exportEncrypted(source,password);
+ const envelope=JSON.parse(file.text);
+ assert.equal(envelope.format,api.format);assert.equal(envelope.version,1);
+ assert.deepEqual(Object.keys(envelope).sort(),['cipher','data','format','iterations','iv','kdf','salt','version']);
+ assert.ok(!file.text.includes('stressvurdering'));
+ assert.equal((await readSyntheticPayload(file)).format,'history-go-psychology-content-v2');
+ const dest=storage();await api.restoreEncrypted(dest,file.text,password);
+ assert.deepEqual(JSON.parse(dest.getItem(NOTE)),notes);
+ const full=await api.exportFullEncrypted(source,password);
+ assert.equal(JSON.parse(full.text).format,api.fullFormat);
+ assert.equal((await readSyntheticPayload(full)).format,'psykorom-full-content-v2');
+ const fullDest=storage();await api.restoreFullEncrypted(fullDest,full.text,password);
+ assert.deepEqual(JSON.parse(fullDest.getItem(NOTE)),notes);
+ for(const key of keys.filter(k=>k!==NOTE))assert.deepEqual(JSON.parse(fullDest.getItem(key)),JSON.parse(raw[key]));
+ assert.equal(source.getItem(NOTE),JSON.stringify(notes));
+ const old=await api.exportEncrypted(storage(raw),password);
+ assert.equal((await readSyntheticPayload(old)).format,'history-go-psychology-content-v1');
+ const oldFull=await api.exportFullEncrypted(storage(raw),password);
+ assert.equal((await readSyntheticPayload(oldFull)).format,api.fullFormat);
+});
+test('malformed theory links fail closed for both exports',async()=>{
+ for(const ids of [null,[],['stressvurdering','stressvurdering'],['<script>'],['constructor','x y'],Array(65).fill('x')]){
+  const notes=[{...fixtures[5][0],theory_ids:ids}],source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+  await assert.rejects(api.exportEncrypted(source,password),e=>e.code==='invalid_backup');
+  await assert.rejects(api.exportFullEncrypted(source,password),e=>e.code==='invalid_backup');
+  assert.equal(source.getItem(NOTE),JSON.stringify(notes));
+ }
+});
+test('linked archive restoration rolls back quota failure and never overwrites',async()=>{
+ const notes=[{...fixtures[5][0],theory_ids:['stressvurdering']}],source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+ const file=await api.exportEncrypted(source,password),dest=storage();
+ const set=dest.setItem;dest.setItem=(k,v)=>{if(k===MAP)throw Error('synthetic quota');set(k,v);};
+ await assert.rejects(api.restoreEncrypted(dest,file.text,password),e=>e.code==='storage_failed');
+ assert.equal(dest.getItem(NOTE),null);assert.equal(dest.getItem(MAP),null);
+ const occupied=storage({[NOTE]:raw[NOTE]});
+ await assert.rejects(api.restoreEncrypted(occupied,file.text,password),e=>e.code==='archive_not_empty');
+ assert.equal(occupied.getItem(NOTE),raw[NOTE]);
+});
