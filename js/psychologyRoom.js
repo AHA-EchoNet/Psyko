@@ -2076,21 +2076,50 @@
     const questions=module.questions || [];
     const phenomenon=findById(dataCache?.phenomena || [],module.phenomenon);
     const tool=findById(dataCache?.tools || [],module.tool);
+    const scenes=[["read","Forstå"],...(comparison&&comparisonTheory&&comparisonModule?[["compare","Sammenlign"]]:[]),["practice","Prøv"],["quiz","Kunnskapskontroll"],["further","Les videre"]];
     setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail">
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
-      <p>${escapeHtml(module.goal)}</p>
+      <p class="academy-scene-goal">${escapeHtml(module.goal)}</p>
+      <nav class="academy-scene-nav" aria-label="Læringsaktiviteter">${scenes.map(([id,label],i)=>`<button type="button" data-lesson-scene="${id}" aria-current="${i===0?"step":"false"}"><span aria-hidden="true">${i+1}</span>${label}</button>`).join("")}</nav>
+      <p class="academy-scene-counter" data-lesson-counter role="status"></p>
+      <div class="academy-scene" data-lesson-panel="read">
+      <h4 tabindex="-1" data-lesson-heading>Forstå teorien</h4>
       ${reading ? [["Kjerneidé",reading.idea],["Hvordan undersøkes dette?",reading.method],["Begrensninger",reading.limit]].map(([title,value])=>`<section><h4>${title}</h4><p>${escapeHtml(value)}</p></section>`).join("") : "<p>Fagstoffet kunne ikke lastes.</p>"}
       ${module.lesson?.sections?.length?`<section class="academy-teaching-text" data-academy-reading><h4>Undervisningstekst</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${module.lesson.sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>Kildegrunnlag for undervisningsteksten</summary><p>Referanser fra tilknyttet Psykoteori, ikke kontrollert på nytt for denne teksten.</p><ul>${(theory?.reference_links||[]).filter(r=>module.lesson.source_urls.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details></section>`:""}
-      ${comparison&&comparisonTheory&&comparisonModule?`<section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section>`:""}
+      </div>
+      ${comparison&&comparisonTheory&&comparisonModule?`<div class="academy-scene" data-lesson-panel="compare" hidden><h4 tabindex="-1" data-lesson-heading>Undersøk to perspektiver</h4><section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section></div>`:""}
+      <div class="academy-scene" data-lesson-panel="practice" hidden><h4 tabindex="-1" data-lesson-heading>Prøv teorien i praksis</h4>
       <section><h4>Fiktivt undervisningseksempel</h4><p>${escapeHtml(module.case)}</p></section>
       ${module.practice?`<section class="academy-practice" data-academy-practice><h4>Praktisk kasusverksted</h4><p>Fiktiv fagøvelse med to beslutninger. Valgene påvirker ikke quizresultatet eller lagret progresjon. Ikke uavhengig fagvurdert.</p><details data-practice-workshop><summary>${escapeHtml(module.practice.title)} – start kasus</summary><div data-practice-content></div></details></section>`:""}
-      <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>
+      </div>
+      <div class="academy-scene" data-lesson-panel="quiz" hidden><h4 tabindex="-1" data-lesson-heading>Kunnskapskontroll</h4>
+      <p>Undersøk hva du har forstått. Du kan gå tilbake til fagstoffet uten å miste svarene i denne økten. Bare fullføring av modulen lagres.</p>
+      <form id="academy-quiz" class="psychology-room-form">
       ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
-      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p></form>
+      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p></form></div>
+      <div class="academy-scene" data-lesson-panel="further" hidden><h4 tabindex="-1" data-lesson-heading>Utforsk videre</h4>
       <section><h4>Les videre i fagkapittelet</h4><div class="psychology-room-list">${related.map(t=>`<button type="button" class="psychology-room-list-item" data-academy-theory="${escapeHtml(t.id)}">${escapeHtml(t.title)} →</button>`).join("")}</div></section>
       ${phenomenon||tool?`<section><h4>Fra teori til anvendelse</h4><p>Frivillige fordypninger, ikke en del av kunnskapskontrollen.</p>${phenomenon?'<button type="button" class="psychology-room-back" data-academy-phenomenon="1">'+escapeHtml(phenomenon.title)+' →</button>':""} ${tool?'<button type="button" class="psychology-room-back" data-academy-tool="1">'+escapeHtml(tool.title)+' →</button>':""}</section>`:""}
+      </div>
+      <div class="academy-scene-controls"><button type="button" class="psychology-room-back" data-lesson-previous hidden>← Forrige aktivitet</button><button type="button" class="psychology-room-primary" data-lesson-next>Neste aktivitet →</button></div>
+      <p class="psychology-room-muted academy-scene-note">Du velger rekkefølgen selv. Aktivitetene er ikke nye progresjonskrav; kun den eksisterende kunnskapskontrollen registrerer modulfullføring.</p>
       </article>`));
     bindBack();
+    let currentScene=0;
+    const lesson=document.querySelector(".academy-lesson"),previous=lesson.querySelector("[data-lesson-previous]"),next=lesson.querySelector("[data-lesson-next]");
+    const showScene=(index,focus=false)=>{
+      if(index<0||index>=scenes.length)return;
+      currentScene=index;
+      const [id,label]=scenes[index];
+      lesson.querySelectorAll("[data-lesson-panel]").forEach(panel=>{panel.hidden=panel.dataset.lessonPanel!==id;});
+      lesson.querySelectorAll("[data-lesson-scene]").forEach(button=>button.setAttribute("aria-current",button.dataset.lessonScene===id?"step":"false"));
+      lesson.querySelector("[data-lesson-counter]").textContent="Aktivitet "+(index+1)+" av "+scenes.length+" · "+label;
+      previous.hidden=index===0;next.hidden=index===scenes.length-1;
+      if(focus)lesson.querySelector('[data-lesson-panel="'+id+'"] [data-lesson-heading]')?.focus();
+    };
+    lesson.querySelectorAll("[data-lesson-scene]").forEach(button=>button.addEventListener("click",()=>showScene(scenes.findIndex(([id])=>id===button.dataset.lessonScene),true)));
+    previous.addEventListener("click",()=>showScene(currentScene-1,true));next.addEventListener("click",()=>showScene(currentScene+1,true));showScene(0);
+
     document.querySelectorAll("[data-academy-theory]").forEach(button=>button.addEventListener("click",()=>{
       const item=findById(related,button.dataset.academyTheory);if(item)renderTheoryDetail(item);
     }));
