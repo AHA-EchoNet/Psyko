@@ -221,6 +221,23 @@ for(const [name,engine,options] of [
    for(const p of projects){
     await page.locator('[data-advanced-project="'+p.id+'"]').click();
     assert.equal(await page.locator('[data-advanced-task]').count(),3);
+    const tasks=require('../data/psychology/psykoakademiet.json').advanced_studies.find(item=>item.id===p.id).tasks;
+    const choiceForm=page.locator('#advanced-choice-form');
+    assert.equal(await choiceForm.locator('textarea[required]').count(),0);
+    assert.equal(await choiceForm.locator('textarea').inputValue(),'');
+    for(let i=0;i<tasks.length;i++){
+     assert.equal(await choiceForm.locator('input[name="advanced_'+i+'"]').count(),3);
+     await choiceForm.locator('input[name="advanced_'+i+'"][value="'+((tasks[i].correct+1)%3)+'"]').check();
+    }
+    await choiceForm.locator('button[type="submit"]').click();
+    assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/0 av 3 riktige/);
+    for(let i=0;i<tasks.length;i++){
+     assert.match(await choiceForm.locator('[data-advanced-feedback="'+i+'"]').innerText(),/Best begrunnede svar/);
+     await choiceForm.locator('input[name="advanced_'+i+'"][value="'+tasks[i].correct+'"]').check();
+    }
+    await choiceForm.locator('button[type="submit"]').click();
+    assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/3 av 3 riktige/);
+    assert.equal(await choiceForm.locator('textarea').inputValue(),'');
     const criterion=page.locator('[data-advanced-criterion]').first();
     assert.ok(!(await criterion.locator('p').isVisible()));
     await criterion.locator('summary').click();
