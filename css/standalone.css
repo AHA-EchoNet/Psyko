@@ -328,3 +328,25 @@ button { cursor: pointer; }
 .psyko-activity-mark { flex:0 0 42px; width:42px; height:42px; }
 .psyko-activity-mark svg { display:block; width:100%; height:100%; }
 @media(max-width:480px) { .academy-entry-actions { grid-template-columns:minmax(0,1fr); } }
+
+/* Focused activity surfaces, preserving all original reflection and experiment content. */
+.psykorom-app .psychology-room-workbench { max-width:720px; margin-inline:auto; }
+.psyko-workbench-progress { display:grid; gap:8px; margin:12px 0 22px; color:var(--psyche-muted); font-weight:650; font-size:14px; }
+.psyko-workbench-progress progress { width:100%; height:8px; accent-color:#83e0d6; }
+.psykorom-app [data-workbench-stage][hidden],.psykorom-app .psyko-workbench-navigation [hidden],.psykorom-app [data-relationship-reveal][hidden] { display:none !important; }
+.psykorom-app [data-workbench-stage] fieldset { border:0; background:transparent; padding:0; margin:0; min-width:0; }
+.psykorom-app [data-workbench-stage] legend { font-size:clamp(21px,3vw,29px); font-weight:650; line-height:1.3; margin:0 0 18px; max-width:100%; overflow-wrap:anywhere; }
+.psykorom-app [data-workbench-stage] label { min-height:48px; line-height:1.4; }
+.psykorom-app [data-workbench-stage] label:has(input:checked) { background:#20374a; border-color:#83e0d6 !important; }
+.psyko-workbench-navigation { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin:16px 0; }
+.psyko-workbench-navigation button { min-height:48px; margin:0; }
+.psyko-workbench-navigation button:disabled { opacity:.45; }
+.psykorom-app .relationship-lesson .psyko-scenario-choice { border:0; background:transparent; padding:0; }
+.psykorom-app .relationship-lesson .relationship-options button { min-height:58px; font-size:16px; }
+.psykorom-app .relationship-lesson #relationship-feedback { font-size:16px; border-left-color:#f2bfd2; }
+.psykorom-app .lab-lesson { max-width:980px; }
+.psyko-lab-workspace { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:20px; align-items:start; }
+.psyko-lab-workspace > section { min-width:0; }
+.psyko-lab-workspace .lab-controls { grid-template-columns:minmax(0,1fr); }
+.psyko-lab-workspace .lab-bar meter { height:28px; }
+@media(max-width:700px) { .psyko-lab-workspace { grid-template-columns:minmax(0,1fr); gap:12px; } }
