@@ -804,3 +804,53 @@ for (const [name, engine, options] of [
   } finally { await browser.close(); }
  });
 }
+
+for (const [name,engine,options] of [
+ ['desktop Chromium',chromium,{viewport:{width:1440,height:900}}],
+ ['mobile Chromium',chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]) {
+ test(name+' reflection journey saves only after review',async()=>{
+  const browser=await engine.launch({headless:true});
+  try {
+   const context=await browser.newContext(options),page=await context.newPage();
+   const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+   await page.goto(origin+'/');
+   await page.locator('[data-workspace-id="tests"]').click();
+   const before=await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1'));
+   await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
+   assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
+   assert.ok(await page.locator('[data-journey-next]').isDisabled());
+   for(let i=0;i<5;i++){
+    assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    await page.locator('input[name="journey-answer"][value="3"]').check();
+    await page.locator('[data-journey-next]').click();
+   }
+   assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),before);
+   assert.equal(await page.locator('[data-journey-edit]').count(),5);
+   await page.locator('[data-journey-edit="4"]').click();
+   assert.ok(await page.locator('input[name="journey-answer"][value="3"]').isChecked());
+   await page.locator('input[name="journey-answer"][value="5"]').check();
+   await page.locator('[data-journey-next]').click();
+   assert.match(await page.locator('[data-journey-edit="4"]').innerText(),/Stemmer svært godt/);
+   await page.locator('[data-journey-save]').click();
+   const result=await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).at(-1));
+   assert.equal(result.test_revision,2);
+   assert.equal(result.response_items[4].value,5);
+   assert.equal(result.dimensions,undefined);
+   assert.equal(await page.locator('[data-journey-phenomenon]').count(),1);
+   assert.equal(await page.locator('[data-journey-theory]').count(),1);
+   await page.locator('[data-journey-workbench]').click();
+   assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-workspace-id="tests"]').click();
+   await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
+   await page.locator('input[name="journey-answer"][value="1"]').check();
+   await page.locator('[data-journey-exit]').click();
+   assert.equal(await page.locator('[data-test-id]').count(),9);
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).length),1);
+   assert.deepEqual(errors,[]);
+  } finally {await browser.close();}
+ });
+}
