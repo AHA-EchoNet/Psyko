@@ -12,7 +12,7 @@ before(async()=>{
   const file=path.resolve(root,'.'+(url.pathname==='/'?'/index.html':url.pathname));
   if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
   try{
-   const types={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json'};
+   const types={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json','.svg':'image/svg+xml'};
    res.setHeader('content-type',(types[path.extname(file)]||'application/octet-stream')+'; charset=utf-8');
    res.end(await fs.readFile(file));
   }catch{res.writeHead(404).end();}
@@ -98,6 +98,24 @@ for(const [name,engine,options] of [
     await nav.click();
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
+   for (const [section,selector] of [['phenomena','[data-phenomenon-id]'],['theories','[data-theory-id]']]) {
+     await page.locator('[data-psych-nav="'+section+'"]').click();
+     const count=await page.locator(selector).count();
+     assert.ok(count>0);
+     const query=page.locator('#psyko-directory-query');
+     const title=await page.locator(selector).first().locator('strong').innerText();
+     await query.fill(title);
+     assert.ok(await page.locator(selector+':visible').count()>0);
+     assert.ok(await page.locator(selector).first().isVisible());
+     await query.fill('zzzzunmatchedsynthetic');
+     assert.equal(await page.locator(selector+':visible').count(),0);
+     assert.match(await page.locator('#psyko-directory-count').innerText(),/^0 av /);
+     await query.clear();
+     assert.equal(await page.locator(selector+':visible').count(),count);
+   }
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.equal(await page.locator('.academy-entry-actions .psyko-activity-mark svg').count(),5);
+   await page.locator('[data-psych-nav="home"]').click();
    const beforeRelationships=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-relationships]').click();
    assert.equal(await page.locator('[data-relationship-id]').count(),6);
