@@ -266,3 +266,17 @@ button { cursor: pointer; }
 .lens-saved-row span{overflow-wrap:anywhere;min-width:0;}
 .lens-saved-row button,[data-lens-add]{min-height:44px;}
 [data-lens-add]:disabled{opacity:.7;}
+
+/* Theme journey: one selected reflection and one learning perspective at a time. */
+.theme-journey{max-width:780px;margin-inline:auto;padding:12px 0;overflow-wrap:anywhere;}
+.theme-journey h3{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:12px 0;}
+.theme-journey p{font-size:16px;line-height:1.65;}
+.theme-directory,.theme-theory-list{display:grid;gap:12px;margin:20px 0;}
+.theme-choice{display:grid;gap:6px;text-align:left;width:100%;padding:16px;min-height:64px;background:var(--psyche-surface,#152033);color:var(--psyche-text,#fff);border:1px solid var(--psyche-border,#52647e);border-radius:12px;font:inherit;overflow-wrap:anywhere;}
+.theme-choice strong{font-size:19px;}.theme-choice span{font-size:14px;}
+.theme-stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:24px 0;}
+.theme-stages button{display:grid;justify-items:center;gap:7px;min-height:62px;padding:8px 3px;border:0;border-bottom:2px solid transparent;background:transparent;color:inherit;font:inherit;font-size:14px;overflow-wrap:anywhere;}
+.theme-stages button span{display:grid;place-items:center;width:30px;height:30px;border:1px solid #8592a6;border-radius:50%;}
+.theme-stages button[aria-current=step]{border-bottom-color:#5484ec;font-weight:700;}.theme-stages button[aria-current=step] span{background:#3468be;color:white;border-color:#3468be;}
+.theme-focus{padding:clamp(14px,3vw,28px) 0;border-top:1px solid var(--psyche-border,#52647e);}.theme-focus h4{font-size:clamp(21px,3vw,28px);margin:10px 0 20px;}.theme-focus h5{font-size:16px;margin:0 0 8px;}.theme-field{margin:20px 0;}.theme-field p{white-space:pre-wrap;}.theme-focus select{display:block;width:100%;min-height:48px;box-sizing:border-box;background:var(--psyche-surface,#152033);color:var(--psyche-text,#fff);border:1px solid var(--psyche-border,#52647e);border-radius:8px;padding:8px;font:inherit;margin:8px 0 20px;}.theme-navigation{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:20px;}.theme-journey button{min-height:44px;}.theme-journey :focus-visible{outline:2px solid #5484ec;outline-offset:3px;}
+@media(max-width:380px){.theme-stages{grid-template-columns:repeat(2,minmax(0,1fr));}}
