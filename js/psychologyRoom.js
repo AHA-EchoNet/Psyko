@@ -153,23 +153,21 @@
         <main class="psychology-room-content" id="psykorom-content"></main>
         <nav class="psychology-room-footer" aria-label="Navigasjon i Psyko">
           <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
-          <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
-          <button type="button" data-psych-nav="practice" aria-label="Øvelser og verktøy">${navigationIcon("practice")}<span>Øvelser</span></button>
-          <button type="button" data-psych-nav="theories" aria-label="Psykoteori">${navigationIcon("theories")}<span>Teori</span></button>
+          <button type="button" data-psych-nav="practice" aria-label="Utforsk">${navigationIcon("practice")}<span>Utforsk</span></button>
           <button type="button" data-psych-nav="academy" aria-label="PsykoAkademiet">${navigationIcon("academy")}<span>Akademi</span></button>
-          <button type="button" data-psych-nav="profile" aria-label="Min oversikt">${navigationIcon("profile")}<span>Oversikt</span></button>
+          <button type="button" data-psych-nav="profile" aria-label="Mitt Psyko">${navigationIcon("profile")}<span>Mitt Psyko</span></button>
         </nav>
       </div>
     `;
     document.body.appendChild(overlay);
     document.getElementById("start")?.remove();
     const navigation = {
-      home: renderHome,
+      home: () => renderHome(),
       phenomena: renderPhenomenaList,
-      practice: renderToolsList,
+      practice: () => renderHome(1),
       theories: renderTheoryList,
       academy: renderAcademy,
-      profile: renderProfile
+      profile: () => renderHome(2)
     };
     Object.entries(navigation).forEach(([section, action]) => {
       overlay.querySelector('[data-psych-nav="' + section + '"]')?.addEventListener("click", () => action());
@@ -186,12 +184,13 @@
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
       content.innerHTML = html;
+      content.scrollTop = 0;
       window.scrollTo?.(0, 0);
     }
     overlay.dataset.activeSection = activeSection;
     for (const section of ["home", "phenomena", "practice", "theories", "academy", "profile"]) {
       const button = overlay.querySelector('[data-psych-nav="' + section + '"]');
-      if (activeSection === section) button?.setAttribute("aria-current", "page");
+      if ((["phenomena","theories"].includes(activeSection) ? "home" : activeSection) === section) button?.setAttribute("aria-current", "page");
       else button?.removeAttribute?.("aria-current");
     }
     overlay.classList.add("is-open");
@@ -2575,8 +2574,8 @@
 
   // The start page is a directory of actual destinations, not a collection
   // of disconnected promotional panels. Keep the six established footer tabs.
-  function renderHome() {
-    setActiveSection("home");
+  function renderHome(room = -1) {
+    setActiveSection(room === 1 ? "practice" : room === 2 ? "profile" : "home");
     const groups=[
       {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
         {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
@@ -2603,18 +2602,14 @@
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
     const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
-    setContent(shell(`<section class="psychology-room-hero psyko-workspace-hero">
-      <div class="psychology-room-eyebrow">PSYKO · DIN ARBEIDSFLATE</div><h3>Forstå mer.<br><em>Utforsk på dine premisser.</em></h3>
-      <p>Et sted for psykologi, faglig læring og egne refleksjoner. Velg hvor du ønsker å begynne.</p>
-      <div class="psychology-room-hero-actions"><button type="button" class="psychology-room-hero-primary" data-psych-action="workbench">Åpne Tankeverkstedet <span aria-hidden="true">→</span></button><button type="button" class="psychology-room-hero-secondary" data-psych-action="tests">Frivillig innsjekk <span aria-hidden="true">→</span></button></div>
-      </section><div class="psyko-workspace-groups">${groups.map((group,i)=>`<section class="psyko-workspace-group" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3><p>${group.subtitle}</p></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
-      <p class="psychology-room-safety-inline">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>`));
+    const names=["Forstå","Utforsk","Mitt Psyko"];
+    const safety='<p class="psyko-disclaimer">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>';
+    setContent(shell(room<0?`<div class="psyko-home-v2"><section class="psyko-stage"><div class="psyko-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="psyko-stage-copy"><p>PSYKO / DITT UNIVERS</p><h2>Forstå<br>mennesket.</h2><p>Utforsk psykologi, tanker og sammenhenger.</p><button type="button" data-psyko-room="0">Oppdag kunnskapsuniverset →</button></div></section><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${navigationIcon(["knowledge","relationships","map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${navigationIcon("academy")}</span><strong>PsykoAkademiet</strong><small>${academyCompleted().size} av ${(dataCache?.academyModules||[]).length} fullført</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:`<div class="psyko-room-directory">${groups[room].items.map(renderTile).join("")}</div>`}${safety}</div>`));
+    document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>renderHome(Number(button.dataset.psykoRoom))));
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
     document.querySelectorAll("[data-workspace-id]").forEach(button=>{
       const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
     });
-    document.querySelector(".psychology-room-hero-primary")?.addEventListener("click",renderWorkbench);
-    document.querySelector(".psychology-room-hero-secondary")?.addEventListener("click",renderTestList);
   }
 
   function renderTestList() {
