@@ -1594,31 +1594,42 @@
 
   function renderWorkbench() {
     setActiveSection("home", "workbench");
-    const recent = getWorkbenchEntries().slice(-1)[0] || null;
+    const fields = ["situation", "thoughts", "feelings", "body", "actions", "next_step"];
     setContent(shell(`${backButton()}
       <section class="psychology-room-workbench">
-        <div class="psychology-room-eyebrow">TRINN 01 / OBSERVER</div>
-        <h3>Tankeverksted</h3>
-        <p class="psychology-room-lead">Utforsk én situasjon uten å sette merkelapp på deg selv.</p>
-        <p class="psychology-room-muted">Skill det som skjedde fra tolkningen din. Du velger selv hvilket fenomen du vil lese om etterpå.</p>
+        <h3>Tankeverkstedet</h3>
+        <div class="psyko-workbench-progress"><span data-workbench-step role="status">1 av 6</span><progress aria-label="Trinn i Tankeverkstedet" max="6" value="1"></progress></div>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
           <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
-          ${["situation", "thoughts", "feelings", "body", "actions", "next_step"].map(field => renderReflectionChoice(field)).join("")}
+          ${fields.map((field,i) => `<div data-workbench-stage="${i}" ${i?"hidden":""}>${renderReflectionChoice(field)}</div>`).join("")}
           <p class="psychology-room-privacy">Lagring skjer bare lokalt i nettleseren på denne enheten. Ingen svar sendes til Civication, brukes til diagnostikk eller gir kompetansepoeng.</p>
-          <button class="psychology-room-primary" type="submit">Lagre og utforsk fenomener →</button>
+          <div class="psyko-workbench-navigation"><button class="psychology-room-back" type="button" data-workbench-prev disabled>Tilbake</button><button class="psychology-room-primary" type="button" data-workbench-next>Videre →</button><button class="psychology-room-primary" type="submit" hidden>Lagre og utforsk fenomener →</button></div>
         </form>
-        ${recent ? '<div class="psychology-room-workbench-recent"><span>Sist lagret refleksjon</span><strong>' +
-          escapeHtml(recent.situation.slice(0, 180)) + '</strong></div>' : ""}
       </section>
     `));
     bindBack();
-    document.getElementById("psychologyRoomWorkbenchForm")?.addEventListener("submit", (event) => {
+    const workbenchForm = document.getElementById("psychologyRoomWorkbenchForm");
+    let stage = 0;
+    const showStage = next => {
+      stage = Math.max(0, Math.min(fields.length - 1, next));
+      workbenchForm.querySelectorAll("[data-workbench-stage]").forEach((el,i) => { el.hidden = i !== stage; });
+      document.querySelector("[data-workbench-step]").textContent = (stage + 1) + " av " + fields.length;
+      document.querySelector(".psyko-workbench-progress progress").value = stage + 1;
+      workbenchForm.querySelector("[data-workbench-prev]").disabled = stage === 0;
+      workbenchForm.querySelector("[data-workbench-next]").hidden = stage === fields.length - 1;
+      workbenchForm.querySelector("button[type=submit]").hidden = stage !== fields.length - 1;
+    };
+    workbenchForm.querySelector("[data-workbench-prev]").addEventListener("click", () => showStage(stage-1));
+    workbenchForm.querySelector("[data-workbench-next]").addEventListener("click", () => showStage(stage+1));
+    workbenchForm.addEventListener("submit", (event) => {
       event.preventDefault();
+      if (stage !== fields.length - 1) return;
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const values = Object.fromEntries(["situation", "thoughts", "feelings", "body", "actions", "next_step"]
         .map((field) => [field, readReflectionChoice(form, field)]));
       const result = saveWorkbench(values);
       if (!result.saved) {
+        if (result.reason === "situation_required") showStage(0);
         window.showToast?.(result.reason === "situation_required"
           ? "Velg først hva slags situasjon du vil reflektere over."
           : "Refleksjonen ble IKKE lagret. Kontroller ledig plass og nettleserlagring før du prøver igjen.");
@@ -2167,8 +2178,8 @@
       '<label>Fordeling av forkunnskaper<select id="lab-balance"><option value="unequal">Ulik fordeling</option><option value="equal">Lik fordeling</option></select></label>';
     setContent(shell(backButton("lab")+`<article class="academy-lesson psychology-room-detail lab-lesson"><div class="psychology-room-eyebrow">SIMULERT EKSPERIMENT</div><h3>${lab.title}</h3><p>${lab.question}</p>
       <p class="psychology-room-safety-note">Illustrasjon med oppdiktede tall. Ikke en måling av deg, og ikke empiriske effektstørrelser.</p>
-      <section><h4>Endre forsøksoppsettet</h4><div class="lab-controls">${controls}</div></section>
-      <section><h4>Resultater i modellen</h4><div id="lab-result" class="lab-results" aria-live="polite"></div></section>
+      <div class="psyko-lab-workspace"><section><h4>Endre forsøksoppsettet</h4><div class="lab-controls">${controls}</div></section>
+      <section><h4>Resultater i modellen</h4><div id="lab-result" class="lab-results" aria-live="polite"></div></section></div>
       <section><h4>Hva kan vi lære?</h4><p id="lab-explanation"></p><h4>Hva kan vi ikke konkludere med?</h4><p id="lab-limit"></p></section>
       ${theory?`<button type="button" class="psychology-room-primary" data-lab-theory="1">Les teorien: ${escapeHtml(theory.title)} →</button>`:""}
       </article>`));
@@ -2693,9 +2704,9 @@
     const theory=findById(dataCache?.theories||[],r.theory);
     const reading=theory?.teaching_view||theory;
     setContent(shell(backButton("relationships")+`<article class="academy-lesson psychology-room-detail relationship-lesson"><div class="psychology-room-eyebrow">RELASJONSROMMET · FIKTIV SITUASJON</div><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(r.scene)}</p>
-      <section><h4>${escapeHtml(r.question)}</h4><div class="relationship-options">${r.options.map(([choice],i)=>`<button type="button" aria-pressed="false" class="psychology-room-list-item" data-relationship-choice="${i}">${escapeHtml(choice)}</button>`).join("")}</div><p id="relationship-feedback" role="status">Velg en tilnærming for å utforske hva den kan innebære.</p></section>
-      <section><h4>Refleksjon</h4><p>${escapeHtml(r.reflection)}</p></section>
-      ${reading?`<section><h4>Faglig perspektiv: ${escapeHtml(theory.title)}</h4><p>${escapeHtml(reading.idea)}</p><h4>Begrensninger</h4><p>${escapeHtml(reading.limit)}</p><button type="button" class="psychology-room-back" data-relationship-theory>Les teorien og kildene →</button></section>`:""}
+      <section class="psyko-scenario-choice"><h4>${escapeHtml(r.question)}</h4><div class="relationship-options">${r.options.map(([choice],i)=>`<button type="button" aria-pressed="false" class="psychology-room-list-item" data-relationship-choice="${i}">${escapeHtml(choice)}</button>`).join("")}</div><p id="relationship-feedback" role="status">Velg en tilnærming for å utforske hva den kan innebære.</p></section>
+      <section data-relationship-reveal hidden><h4>Refleksjon</h4><p>${escapeHtml(r.reflection)}</p></section>
+      ${reading?`<section data-relationship-reveal hidden><h4>Faglig perspektiv: ${escapeHtml(theory.title)}</h4><p>${escapeHtml(reading.idea)}</p><h4>Begrensninger</h4><p>${escapeHtml(reading.limit)}</p><button type="button" class="psychology-room-back" data-relationship-theory>Les teorien og kildene →</button></section>`:""}
       <section><p>Du kan utforske alle alternativene. Valgene blir ikke lagret eller brukt til å analysere deg.</p><button type="button" class="psychology-room-primary" data-relationship-workbench>Reflekter frivillig i Tankeverkstedet →</button></section></article>`));
     bindBack();
     const buttons=document.querySelectorAll("[data-relationship-choice]");
@@ -2703,6 +2714,7 @@
       const option=r.options[Number(button.dataset.relationshipChoice)];if(!option)return;
       buttons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
       const feedback=document.getElementById("relationship-feedback");if(feedback)feedback.textContent=option[1];
+      document.querySelectorAll("[data-relationship-reveal]").forEach(el=>{el.hidden=false;});
     }));
     document.querySelector("[data-relationship-theory]")?.addEventListener("click",()=>{if(theory)renderTheoryDetail(theory);});
     document.querySelector("[data-relationship-workbench]")?.addEventListener("click",renderWorkbench);
