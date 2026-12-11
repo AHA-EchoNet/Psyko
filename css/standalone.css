@@ -287,10 +287,10 @@ button { cursor: pointer; }
 .psyko-home-directory .psyko-workspace-group header { margin:0 0 8px; }
 .psyko-home-directory .psyko-workspace-group h3 { font-size:clamp(17px,2.3vw,21px); letter-spacing:-.025em; margin:0; }
 .psyko-home-directory .psyko-workspace-grid { grid-template-columns:minmax(0,1fr); gap:0; border-top:1px solid var(--psyche-border); }
-.psykorom-app .psyko-home-directory .psyko-workspace-tile { grid-template-columns:34px minmax(0,1fr) 12px; align-items:center; gap:10px; min-height:66px; padding:10px 4px; border:0; border-bottom:1px solid var(--psyche-border); border-radius:0; background:transparent; width:100%; }
+.psykorom-app .psyko-home-directory .psyko-workspace-tile { grid-template-columns:44px minmax(0,1fr) 12px; align-items:center; gap:10px; min-height:66px; padding:10px 4px; border:0; border-bottom:1px solid var(--psyche-border); border-radius:0; background:transparent; width:100%; }
 .psykorom-app .psyko-home-directory .psyko-workspace-tile:hover { background:#19283c; }
-.psyko-home-directory .psyko-workspace-icon { background:transparent; color:var(--psyche-accent); width:34px; height:34px; }
-.psyko-home-directory .psyko-workspace-icon svg { width:23px; height:23px; }
+.psyko-home-directory .psyko-workspace-icon { background:transparent; color:var(--psyche-accent); width:44px; height:44px; }
+.psyko-home-directory .psyko-workspace-icon svg { display:block; width:44px; height:44px; }
 .psyko-home-directory .psyko-workspace-copy { gap:3px; }
 .psyko-home-directory .psyko-workspace-copy strong { font-size:15px; font-weight:650; }
 .psyko-home-directory .psyko-workspace-copy small { color:var(--psyche-muted); font-size:12px; }
