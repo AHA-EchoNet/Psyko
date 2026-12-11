@@ -669,7 +669,7 @@
       const groupLabel = groups.get(groupId) || "";
       return '<button type="button" class="psychology-room-map-node" data-psych-map-drag="' +
         escapeHtml(point.id) + '" data-psych-group="' + escapeHtml(groupId) +
-        '" aria-label="Flytt refleksjon: ' + escapeHtml(title) +
+        '" aria-pressed="false" aria-label="Velg eller flytt refleksjon: ' + escapeHtml(title) +
         (groupLabel ? ', gruppe ' + escapeHtml(groupLabel) : "") +
         '" aria-describedby="psychologyMapCanvasHelp" style="left:' + point.x * 100 +
         '%;top:' + point.y * 100 + '%"><span class="psychology-room-map-node-grip" aria-hidden="true">⠿</span>' +
@@ -678,8 +678,7 @@
           escapeHtml(groupLabel) + '</small>' : '') + '</span></button>';
     }).join("");
     return '<section class="psychology-room-map-section" aria-label="Visuelt indre kart">' +
-      '<h4>Mitt kart – flytt refleksjonene</h4>' +
-      '<p class="psychology-room-muted" id="psychologyMapCanvasHelp">Dra med finger eller mus. ' +
+      '<p class="psychology-room-muted" id="psychologyMapCanvasHelp">Trykk for å velge en refleksjon, eller dra for å flytte den. ' +
       'Bruk piltastene på en valgt refleksjon, og Shift for større steg. ' +
       'På smale skjermer kan kartet rulles sidelengs.</p>' +
       '<div class="psychology-room-map-viewport" tabindex="0" aria-label="Rullbar kartflate">' +
@@ -690,7 +689,7 @@
   }
 
 
-  function bindInnerMapCanvas() {
+  function bindInnerMapCanvas(onSelect=()=>{},onRefresh=()=>renderInnerMap()) {
     /** @type {NodeListOf<HTMLButtonElement>} */ (document.querySelectorAll("[data-psych-map-drag]")).forEach((button) => {
       const id = button.dataset.psychMapDrag;
       const stage = button.closest(".psychology-room-map-stage");
@@ -717,13 +716,15 @@
         const current = getInnerMapPositions().find((p) => p.id === id);
         if (!current) return;
         event.preventDefault();
-        drag = { pointerId: event.pointerId, x: current.x, y: current.y, moved: false,
+        button.focus({preventScroll:true});
+        drag = { pointerId: event.pointerId, x: current.x, y: current.y, moved: false, startX:event.clientX,startY:event.clientY,
           ox: event.clientX - rect.left - current.x * rect.width,
           oy: event.clientY - rect.top - current.y * rect.height };
         button.setPointerCapture(event.pointerId);
       });
       button.addEventListener("pointermove", (event) => {
         if (!drag || event.pointerId !== drag.pointerId) return;
+        if(!drag.moved&&Math.hypot(event.clientX-drag.startX,event.clientY-drag.startY)<6)return;
         const rect = stage.getBoundingClientRect();
         drag.x = Math.min(0.89, Math.max(0.11, (event.clientX - rect.left - drag.ox) / rect.width));
         drag.y = Math.min(0.9, Math.max(0.1, (event.clientY - rect.top - drag.oy) / rect.height));
@@ -736,9 +737,10 @@
         drag = null;
         if (current.moved && !setInnerMapPosition(id, current.x, current.y).ok) {
           window.showToast?.("Kunne ikke lagre plasseringen.");
-          renderInnerMap();
-        }
+          onRefresh();
+        }else if(!current.moved)onSelect(id);
       });
+      button.addEventListener("click",event=>{if(event.detail===0)onSelect(id);});
       button.addEventListener("pointercancel", () => {
         if (!drag) return;
         drag = null;
@@ -821,13 +823,13 @@
       '</section>';
   }
 
-  function bindInnerMapGroups() {
+  function bindInnerMapGroups(refresh=()=>renderInnerMap()) {
     document.getElementById("psychologyMapGroupCreate")?.addEventListener("submit", (event) => {
       event.preventDefault();
       const form = /** @type {HTMLFormElement} */ (event.currentTarget);
       const name = /** @type {HTMLInputElement | null} */ (form.querySelector('input[name="name"]'))?.value;
       const result = createInnerMapGroup(name);
-      if (result.ok) renderInnerMap();
+      if (result.ok) refresh();
       else window.showToast?.(result.reason === "group_limit" ? "Maksimalt seks grupper." :
         result.reason === "duplicate_group" ? "Gruppen finnes allerede." :
         result.reason === "storage_failed" ? "Kunne ikke lagre gruppen." : "Oppgi et gruppenavn på maks 40 tegn.");
@@ -838,28 +840,33 @@
       const entry = /** @type {HTMLSelectElement | null} */ (form.querySelector('select[name="entry"]'))?.value;
       const group = /** @type {HTMLSelectElement | null} */ (form.querySelector('select[name="group"]'))?.value;
       const result = setInnerMapGroup(entry, group);
-      if (result.ok) renderInnerMap();
+      if (result.ok) refresh();
       else window.showToast?.("Kunne ikke lagre gruppetilhørigheten.");
     });
     document.querySelectorAll("[data-psych-map-group-delete]").forEach((button) => {
       button.addEventListener("click", () => {
         const result = deleteInnerMapGroup(button.getAttribute("data-psych-map-group-delete"));
-        if (result.ok) renderInnerMap();
+        if (result.ok) refresh();
         else window.showToast?.("Kunne ikke fjerne gruppen.");
       });
     });
     document.querySelectorAll("[data-psych-map-timeline-open]").forEach((button) => {
       button.addEventListener("click", () =>
-        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open")));
+        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open"),"inner-map"));
     });
   }
 
-  function renderInnerMap() {
+  function renderInnerMap(initial={}) {
     setActiveSection("profile");
     const selected = getInnerMapModel();
     const selectedIds = new Set(selected.map((entry) => entry.id));
     const available = getWorkbenchEntries().filter((entry) => !selectedIds.has(entry.id));
     const links = getInnerMapLinks();
+    const tabs=[["canvas","Kart"],["notes","Refleksjoner"],["groups","Temagrupper"],["links","Forbindelser"],["timeline","Tidslinje"],["add","Legg til"]];
+    let view=tabs.some(([id])=>id===initial.view)?initial.view:"canvas";
+    let picked=selectedIds.has(initial.picked)?initial.picked:"",linkStart="",linkEnd="";
+    const groupList=getInnerMapGroups();
+    const refresh=()=>renderInnerMap({view,picked});
     const caseTitle = new Map(selected.map((entry) => [
       entry.id, (entry.fields.find((field) => field.key === "situation")?.text || "Min refleksjon").slice(0, 80)
     ]));
@@ -907,11 +914,15 @@
       '<p class="psychology-room-muted">Du velger hvilke refleksjoner som skal vises. Kartet følger bare det du selv skrev: hendelse, tanke, følelse, kropp, handling og neste steg. Det tolker deg ikke.</p>' +
       '<div class="psychology-room-inner-overview"><strong>' + selected.length +
       '</strong><span>av 16 mulige refleksjoner i kartet</span></div>' +
-      renderInnerMapCanvas(selected, links, caseTitle) +
-      renderInnerMapGroups(selected, caseTitle) +
-      renderInnerMapTimeline() +
-      (cards || '<div class="psychology-room-inner-empty"><strong>Et tomt kart er også et godt utgangspunkt.</strong><p>Ingen refleksjoner legges inn automatisk. Velg en lagret situasjon eller opprett en ny.</p></div>') +
-      '<section class="psychology-room-note-section psychology-room-inner-links" aria-labelledby="psychologyMapLinksHeading">' +
+      '<nav class="psyko-map-tabs" aria-label="Kartvisninger">'+tabs.map(([id,label])=>'<button type="button" data-map-view="'+id+'" aria-pressed="'+(id===view)+'">'+label+'</button>').join("")+'</nav>'+
+      '<div data-map-panel="canvas">'+
+      (renderInnerMapCanvas(selected, links, caseTitle)||'<p>Velg Legg til for å sette den første refleksjonen på kartet.</p>')+
+      '<div class="psyko-map-inspector" data-map-inspector aria-label="Valgt refleksjon"></div>'+
+      '<p class="psyko-map-status" data-map-selection-status role="status"></p></div>'+
+      '<div data-map-panel="groups">'+renderInnerMapGroups(selected, caseTitle)+'</div>'+
+      '<div data-map-panel="timeline">'+renderInnerMapTimeline()+'</div>'+
+      '<div data-map-panel="notes">'+(cards || '<div class="psychology-room-inner-empty"><strong>Et tomt kart er også et godt utgangspunkt.</strong><p>Ingen refleksjoner legges inn automatisk. Velg en lagret situasjon eller opprett en ny.</p></div>') + '</div>'+
+      '<div data-map-panel="links"><section class="psychology-room-note-section psychology-room-inner-links" aria-labelledby="psychologyMapLinksHeading">' +
       '<h4 id="psychologyMapLinksHeading">Mine forbindelser (' + links.length + ')</h4>' +
       '<p class="psychology-room-muted">Du lager forbindelser selv. Ingen sammenhenger foreslås eller analyseres automatisk.</p>' +
       (links.length ? '<ul class="psychology-room-inner-link-list">' + linkCards + '</ul>' :
@@ -923,26 +934,77 @@
         '<label>Hvordan vil du beskrive forbindelsen?<select name="kind" required>' + kinds + '</select></label>' +
         '<button type="submit" class="psychology-room-primary">Koble sammen</button></form>' :
         '<p class="psychology-room-muted">Legg minst to refleksjoner i kartet for å lage en forbindelse.</p>') +
-      '</section>' +
-      '<section class="psychology-room-note-section"><h4>Legg til en refleksjon</h4>' +
+      '</section></div>' +
+      '<div data-map-panel="add"><section class="psychology-room-note-section"><h4>Legg til en refleksjon</h4>' +
       (picker || '<p class="psychology-room-muted">Ingen flere lagrede situasjoner å legge til.</p>') +
-      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Start en ny refleksjon</button></section>' +
+      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Start en ny refleksjon</button></section></div>' +
       '<p class="psychology-room-privacy">Kartet lagrer bare ID-er til notater i denne nettleseren. Ingen AI, AHA-overføring eller database. GitHub Pages deler nettleserlagring med andre apper på samme domene, og den er ikke kryptert. Ikke lagre sensitive opplysninger her.</p>' +
       '</section>'));
     bindBack();
-    bindInnerMapCanvas();
-    bindInnerMapGroups();
+    const root=document.querySelector(".psychology-room-inner-map");
+    const inspector=root.querySelector("[data-map-inspector]"),status=root.querySelector("[data-map-selection-status]");
+    const showView=(id,focus=false)=>{
+      view=id;
+      root.querySelectorAll("[data-map-panel]").forEach(panel=>{panel.hidden=panel.dataset.mapPanel!==id;});
+      root.querySelectorAll("[data-map-view]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.mapView===id)));
+      if(focus)root.querySelector('[data-map-view="'+id+'"]')?.focus();
+    };
+    function drawInspector(){
+      root.querySelectorAll("[data-psych-map-drag]").forEach(button=>{
+        const id=button.dataset.psychMapDrag;
+        button.setAttribute("aria-pressed",String(id===picked||id===linkStart||id===linkEnd));
+      });
+      status.textContent=linkStart&&!linkEnd?"Velg den andre refleksjonen direkte på kartet. Ingen forbindelse er lagret.":"";
+      if(!picked){inspector.innerHTML='<p>Velg en refleksjon på kartet for å åpne, gruppere eller koble den.</p>';return;}
+      const title=caseTitle.get(picked)||"Min refleksjon",assignment=getInnerMapAssignments()[picked]||"";
+      const groupOptions=groupList.map(g=>'<option value="'+escapeHtml(g.id)+'" '+(g.id===assignment?'selected':'')+'>'+escapeHtml(g.label)+'</option>').join("");
+      const relationEditor=linkStart&&linkEnd?'<form data-map-direct-link class="psychology-room-form"><p><strong>'+escapeHtml(caseTitle.get(linkStart))+'</strong> → <strong>'+escapeHtml(caseTitle.get(linkEnd))+'</strong></p><label>Velg sammenheng<select name="kind">'+kinds+'</select></label><button type="submit" class="psychology-room-primary">Lagre forbindelse</button></form>':"";
+      inspector.innerHTML='<div class="psyko-map-selection"><div><small>VALGT REFLEKSJON</small><h4>'+escapeHtml(title)+'</h4></div><button type="button" data-map-clear class="psychology-room-back">Lukk valg</button></div>'+
+        '<div class="psyko-map-actions"><button type="button" class="psychology-room-primary" data-map-open>Åpne notatet</button>'+
+        (selected.length>1?'<button type="button" class="psychology-room-back" data-map-connect>'+(linkStart?"Avbryt kobling":"Koble til en annen")+'</button>':"")+
+        '<button type="button" class="psychology-room-back" data-map-remove>Ta ut av kartet</button></div>'+
+        (groupList.length?'<form class="psychology-room-form" data-map-direct-group><label>Temagruppe<select name="group"><option value="">Uten gruppe</option>'+groupOptions+'</select></label><button type="submit" class="psychology-room-back">Lagre gruppevalg</button></form>':'<button type="button" class="psychology-room-back" data-map-new-group>Opprett temagruppe</button>')+relationEditor;
+      inspector.querySelector("[data-map-clear]").addEventListener("click",()=>{picked="";linkStart="";linkEnd="";drawInspector();});
+      inspector.querySelector("[data-map-open]").addEventListener("click",()=>renderWorkbenchEntry(picked,"inner-map"));
+      inspector.querySelector("[data-map-remove]").addEventListener("click",()=>{
+        if(!window.confirm("Ta refleksjonen ut av kartet? Notatet beholdes, men kartforbindelsene til det fjernes."))return;
+        if(toggleInnerMap(picked).ok){picked="";refresh();}else window.showToast?.("Kunne ikke oppdatere kartet.");
+      });
+      inspector.querySelector("[data-map-connect]")?.addEventListener("click",()=>{
+        if(linkStart){linkStart="";linkEnd="";}else{linkStart=picked;linkEnd="";}
+        drawInspector();
+        if(linkStart)root.querySelectorAll("[data-psych-map-drag]").forEach(node=>{if(node.dataset.psychMapDrag===linkStart)node.focus();});
+      });
+      inspector.querySelector("[data-map-new-group]")?.addEventListener("click",()=>showView("groups",true));
+      inspector.querySelector("[data-map-direct-group]")?.addEventListener("submit",event=>{
+        event.preventDefault();const group=event.currentTarget.elements.group.value;
+        if(setInnerMapGroup(picked,group).ok)refresh();else window.showToast?.("Kunne ikke lagre gruppetilhørigheten.");
+      });
+      inspector.querySelector("[data-map-direct-link]")?.addEventListener("submit",event=>{
+        event.preventDefault();const result=connectInnerMapEntries(linkStart,linkEnd,event.currentTarget.elements.kind.value);
+        if(result.ok)refresh();else status.textContent=result.reason==="already_connected"?"Disse refleksjonene er allerede koblet sammen.":"Forbindelsen kunne ikke lagres.";
+      });
+    }
+    function selectNode(id){
+      if(!selectedIds.has(id))return;
+      if(linkStart){if(id===linkStart){status.textContent="Velg en annen refleksjon.";return;}linkEnd=id;}else picked=id;
+      drawInspector();
+    }
+    root.querySelectorAll("[data-map-view]").forEach(button=>button.addEventListener("click",()=>showView(button.dataset.mapView,true)));
+    bindInnerMapCanvas(selectNode,refresh);
+    bindInnerMapGroups(refresh);
+    showView(view);drawInspector();
     document.querySelectorAll("[data-psych-map-add], [data-psych-map-remove]").forEach((button) => {
       button.addEventListener("click", () => {
         const id = button.dataset.psychMapAdd || button.dataset.psychMapRemove;
         const result = toggleInnerMap(id);
         if (!result.ok) window.showToast?.(result.reason === "map_limit"
           ? "Kartet har plass til 16 refleksjoner." : "Kunne ikke oppdatere kartet.");
-        renderInnerMap();
+        refresh();
       });
     });
     document.querySelectorAll("[data-psych-map-open]").forEach((button) =>
-      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen)));
+      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen,"inner-map")));
     document.querySelector("[data-psych-map-new]")?.addEventListener("click", renderWorkbench);
     document.getElementById("psychologyRoomLinkForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -961,14 +1023,14 @@
         window.showToast?.(errors[result.reason] || "Velg en gyldig forbindelse.");
         return;
       }
-      renderInnerMap();
+      refresh();
     });
     document.querySelectorAll("[data-psych-map-unlink]").forEach((button) => {
       button.addEventListener("click", () => {
         const result = disconnectInnerMapEntries(button.dataset.psychMapUnlink,
           button.dataset.psychMapUnlinkTo);
         if (!result.ok) window.showToast?.("Kunne ikke fjerne forbindelsen.");
-        else renderInnerMap();
+        else refresh();
       });
     });
   }
