@@ -1740,7 +1740,36 @@
     return merged;
   }
 
+  // Version 2 records answers, not a clinical or cross-test score.
+  function recordReflectionTest(test, form) {
+    const min = Number(test.scale.min), max = Number(test.scale.max);
+    const answers = {};
+    const response_items = (test.questions || []).map(question => {
+      const raw = Number(form.elements[question.id]?.value);
+      if (!Number.isInteger(raw) || raw < min || raw > max) return null;
+      answers[question.id] = raw;
+      return { id: question.id, text: question.text, value: raw, label: test.scale.labels[String(raw)] };
+    });
+    if (!response_items.length || response_items.some(item => item === null)) return null;
+    return {
+      test_revision: test.revision,
+      reference_period: test.reference_period,
+      answers,
+      response_items,
+      reflection_prompts: (test.reflection_prompts || []).slice(),
+      result_title: "Dine svar",
+      result_text: "Dette er dine egne beskrivelser fra de siste 14 dagene, ikke en psykologisk vurdering."
+    };
+  }
+
+  function renderReflectionAnswers(result) {
+    return (result.response_items || []).map(item =>
+      `<article class="psychology-room-insight"><p>${escapeHtml(item.text)}</p><strong>${escapeHtml(item.label)} (${escapeHtml(item.value)}/5)</strong></article>`
+    ).join("");
+  }
+
   function scoreTest(test, form) {
+    if (Number(test.revision) >= 2) return recordReflectionTest(test, form);
     const min = Number(test?.scale?.min ?? 1);
     const max = Number(test?.scale?.max ?? 5);
     const denom = Math.max(1, max - min);
@@ -2603,11 +2632,12 @@
 
   function renderTest(test) {
     setActiveSection("home");
-    setContent(shell(`${backButton()}<form id="psychologyRoomTestForm" class="psychology-room-form"><h3>${escapeHtml(test.title)}</h3><p class="psychology-room-muted">${escapeHtml(test.description)}</p>${(test.questions || []).map(question => `<fieldset class="psychology-room-question"><legend>${escapeHtml(question.text)}</legend><div class="psychology-room-scale">${[1,2,3,4,5].map(value => `<label><input type="radio" name="${escapeHtml(question.id)}" value="${value}" required><span>${value}</span></label>`).join("")}</div></fieldset>`).join("")}<button class="psychology-room-primary" type="submit">Lagre test</button></form>`));
+    setContent(shell(`${backButton()}<form id="psychologyRoomTestForm" class="psychology-room-form"><h3>${escapeHtml(test.title)}</h3><p class="psychology-room-muted">${escapeHtml(test.description)}</p>${test.reference_period ? `<p>${escapeHtml(test.reference_period)}</p>` : ""}<p class="psychology-room-muted">Svarskala: ${Object.entries(test.scale?.labels || {}).map(([value,label]) => `${escapeHtml(value)} – ${escapeHtml(label)}`).join(" · ")}</p>${(test.questions || []).map(question => `<fieldset class="psychology-room-question"><legend>${escapeHtml(question.text)}</legend><div class="psychology-room-scale">${[1,2,3,4,5].map(value => `<label><input type="radio" name="${escapeHtml(question.id)}" value="${value}" required><span>${value}</span><span>${escapeHtml(test.scale?.labels?.[String(value)] || "")}</span></label>`).join("")}</div></fieldset>`).join("")}<button class="psychology-room-primary" type="submit">Lagre test</button></form>`));
     bindBack();
     document.getElementById("psychologyRoomTestForm")?.addEventListener("submit", event => {
       event.preventDefault();
       const results = scoreTest(test, event.currentTarget);
+      if (!results) return;
       completeSession("screening", test.id, test.title, 10, "", results);
       renderScreeningResult(test, results);
     });
@@ -2615,6 +2645,11 @@
 
   function renderScreeningResult(test, result) {
     setActiveSection("home");
+    if (Number(result.test_revision) >= 2) {
+      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
+      bindBack();
+      return;
+    }
     const exercise = (dataCache?.exercises || []).find((item) => item.id === result.recommended_exercise_id);
     const highGuidance = Number(result.top_score) >= 70;
     const followUpText = getFollowUpText();
@@ -3391,7 +3426,7 @@
       '</section>';
 
     const backupHtml = renderPrivateBackupSection();
-    setContent(shell(`${backButton()}${overviewHtml}${workbenchHtml}${backupHtml}<section class="psychology-room-profile-card"><div><span>Innsiktspoeng</span><strong>${profile.insight_points}</strong></div><div><span>Økter</span><strong>${profile.completed_sessions}</strong></div><div><span>Lagrede situasjoner</span><strong>${getWorkbenchEntries().length}</strong></div></section><section class="psychology-room-section"><h3>Screeningprofil</h3>${Object.keys(profile.screening || {}).length ? Object.entries(profile.screening).map(([dimension, score]) => `<div class="psychology-room-score"><span>${escapeHtml(dimension)}</span><strong>${escapeHtml(score)}</strong></div>`).join("") : `<p class="psychology-room-muted">Ingen screeningdata lagret ennå.</p>`}</section><section class="psychology-room-section"><h3>7-dagersløp</h3>${pathEntries.length ? pathEntries.map((item) => { const path = findById(dataCache?.paths || [], item.path_id); const total = path?.days?.length || path?.duration_days || 7; const completed = Array.isArray(item.completed_days) ? item.completed_days.map(Number).filter(Boolean) : []; const done = completed.length; const currentDay = Number(item.current_day || 1); const today = (path?.days || []).find((day) => Number(day.day || 0) === currentDay); const latestReflection = getLatestPathReflection(item.path_id, completed); return `<article class="psychology-room-insight"><strong>${escapeHtml(path?.title || item.path_id)} — ${item.completed_at ? "Fullført" : `Pågår: ${done}/${total} dager`}</strong>${!item.completed_at ? `<p>Dagens steg: dag ${escapeHtml(currentDay)}${today?.title ? ` – ${escapeHtml(today.title)}` : ""}</p>` : `<p>Fullført: ${escapeHtml(done)}/${escapeHtml(total)} dager</p>`}<p>Fullførte dager: ${escapeHtml(done)}/${escapeHtml(total)}</p>${latestReflection ? `<p>Siste refleksjon: ${escapeHtml(latestReflection)}</p>` : ""}</article>`; }).join("") : `<p class="psychology-room-muted">Ingen løp startet ennå.</p>`}</section><section class="psychology-room-section"><h3>Siste refleksjoner / screeningresultater</h3>${Array.isArray(insights) && insights.length ? insights.slice(-7).reverse().map(item => `<article class="psychology-room-insight"><strong>${escapeHtml(item.title)}</strong><p>${escapeHtml(item.reflection || item.result_text || "")}</p></article>`).join("") : `<p class="psychology-room-muted">Ingen refleksjoner lagret ennå.</p>`}</section><section class="psychology-room-section"><h3>Siste screening</h3>${screenings.length ? screenings.slice(-3).reverse().map(item => `<article class="psychology-room-insight"><strong>${escapeHtml(item.result_title || item.title)}</strong><p>${escapeHtml(item.result_text || "")}</p></article>`).join("") : `<p class="psychology-room-muted">Ingen screeningresultater lagret ennå.</p>`}</section>`));
+    setContent(shell(`${backButton()}${overviewHtml}${workbenchHtml}${backupHtml}<section class="psychology-room-profile-card"><div><span>Innsiktspoeng</span><strong>${profile.insight_points}</strong></div><div><span>Økter</span><strong>${profile.completed_sessions}</strong></div><div><span>Lagrede situasjoner</span><strong>${getWorkbenchEntries().length}</strong></div></section><section class="psychology-room-section"><h3>Tidligere poengprofil (versjon 1)</h3><p class="psychology-room-muted">Historiske poeng fra eldre tester. Ikke direkte sammenlignbare med de nye refleksjonstestene.</p>${Object.keys(profile.screening || {}).length ? Object.entries(profile.screening).map(([dimension, score]) => `<div class="psychology-room-score"><span>${escapeHtml(dimension)}</span><strong>${escapeHtml(score)}</strong></div>`).join("") : `<p class="psychology-room-muted">Ingen screeningdata lagret ennå.</p>`}</section><section class="psychology-room-section"><h3>7-dagersløp</h3>${pathEntries.length ? pathEntries.map((item) => { const path = findById(dataCache?.paths || [], item.path_id); const total = path?.days?.length || path?.duration_days || 7; const completed = Array.isArray(item.completed_days) ? item.completed_days.map(Number).filter(Boolean) : []; const done = completed.length; const currentDay = Number(item.current_day || 1); const today = (path?.days || []).find((day) => Number(day.day || 0) === currentDay); const latestReflection = getLatestPathReflection(item.path_id, completed); return `<article class="psychology-room-insight"><strong>${escapeHtml(path?.title || item.path_id)} — ${item.completed_at ? "Fullført" : `Pågår: ${done}/${total} dager`}</strong>${!item.completed_at ? `<p>Dagens steg: dag ${escapeHtml(currentDay)}${today?.title ? ` – ${escapeHtml(today.title)}` : ""}</p>` : `<p>Fullført: ${escapeHtml(done)}/${escapeHtml(total)} dager</p>`}<p>Fullførte dager: ${escapeHtml(done)}/${escapeHtml(total)}</p>${latestReflection ? `<p>Siste refleksjon: ${escapeHtml(latestReflection)}</p>` : ""}</article>`; }).join("") : `<p class="psychology-room-muted">Ingen løp startet ennå.</p>`}</section><section class="psychology-room-section"><h3>Siste refleksjoner / screeningresultater</h3>${Array.isArray(insights) && insights.length ? insights.slice(-7).reverse().map(item => `<article class="psychology-room-insight"><strong>${escapeHtml(item.title)}</strong><p>${escapeHtml(item.reflection || item.result_text || "")}</p></article>`).join("") : `<p class="psychology-room-muted">Ingen refleksjoner lagret ennå.</p>`}</section><section class="psychology-room-section"><h3>Siste refleksjonstester</h3>${screenings.length ? screenings.slice(-3).reverse().map(item => `<article class="psychology-room-insight"><strong>${escapeHtml(item.title)} · versjon ${Number(item.test_revision) >= 2 ? "2" : "1"}</strong><p>${escapeHtml(item.created_at?.slice(0,10) || "")}</p><p>${escapeHtml(item.result_text || "")}</p>${Number(item.test_revision) >= 2 ? `<details><summary>Se egne svar</summary>${renderReflectionAnswers(item)}</details>` : `<p class="psychology-room-muted">Historisk resultat</p>`}</article>`).join("") : `<p class="psychology-room-muted">Ingen refleksjonstester lagret ennå.</p>`}</section>`));
     bindBack();
     bindPrivateBackup();
     document.querySelector("[data-psych-overview-map]")?.addEventListener("click", renderInnerMap);
