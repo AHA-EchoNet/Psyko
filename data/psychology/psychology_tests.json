@@ -65,8 +65,12 @@
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "Hvilke krav eller oppgaver tar mest plass akkurat nå?",
-        "Hva gir deg faktisk en pause fra kravene?"
-      ]
+        "Hvilke pauser gjør det lettere for deg å legge kravene til side?"
+      ],
+      "learning_links": {
+        "phenomenon_id": "stressrespons",
+        "theory_id": "stressvurdering"
+      }
     },
     {
       "id": "grublingsprofil_kort_v1",
@@ -131,7 +135,11 @@
       "reflection_prompts": [
         "Hvilke tanker vender du tilbake til, og hva forsøker du å finne ut?",
         "Hva kan du gjøre nå, selv om ikke alle spørsmål er avklart?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "ruminasjon",
+        "theory_id": "kognitiv_terapi"
+      }
     },
     {
       "id": "sosial_energi_kort_v1",
@@ -196,7 +204,11 @@
       "reflection_prompts": [
         "Hvilke former for sosial kontakt gir deg energi, og hvilke tar energi?",
         "Hva trenger du for å kunne velge både kontakt og alenetid?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "sosial_sammenligning",
+        "theory_id": "ensomhet_sosial_tilhorighet"
+      }
     },
     {
       "id": "angstpreg_kort_v1",
@@ -265,7 +277,11 @@
       "reflection_prompts": [
         "I hvilke situasjoner oppstår uroen, og hva gjør du da?",
         "Hva ønsker du å kunne gjøre selv når du kjenner uro?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "unngaelsesforsterkning",
+        "theory_id": "behaviorisme"
+      }
     },
     {
       "id": "depressivt_preg_kort_v1",
@@ -334,7 +350,11 @@
       "reflection_prompts": [
         "Når merker du endringer i energi, interesse eller mening?",
         "Hva gjør hverdagen litt lettere, og hvilken støtte kunne vært nyttig?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "negativt_filter",
+        "theory_id": "biopsykososial_modell"
+      }
     },
     {
       "id": "sovnrytme_kort_v1",
@@ -403,7 +423,11 @@
       "reflection_prompts": [
         "Hva legger du merke til ved innsovning, oppvåkninger og dagsform?",
         "Hvilke forhold ser ut til å påvirke søvnen din?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "stressrespons",
+        "theory_id": "biopsykososial_modell"
+      }
     },
     {
       "id": "oppmerksomhetsvansker_kort_v1",
@@ -472,7 +496,11 @@
       "reflection_prompts": [
         "I hvilke situasjoner er det lettest og vanskeligst å holde oppmerksomheten?",
         "Hva hjelper deg å komme i gang eller vende tilbake til en oppgave?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "arbeidsminne",
+        "theory_id": "arbeidsminne_flerkomponent"
+      }
     },
     {
       "id": "affektregulering_kort_v1",
@@ -541,7 +569,11 @@
       "reflection_prompts": [
         "Hva skjer før, under og etter en sterk følelsesreaksjon?",
         "Hva gir deg tid til å velge hvordan du vil reagere?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "affektregulering",
+        "theory_id": "emosjonsregulering"
+      }
     },
     {
       "id": "relasjonsmonster_kort_v1",
@@ -610,7 +642,11 @@
       "reflection_prompts": [
         "I hvilke relasjoner opplever du trygghet til å uttrykke egne behov?",
         "Hva ønsker du å gjøre annerledes i en konkret vanskelig samtale?"
-      ]
+      ],
+      "learning_links": {
+        "phenomenon_id": "tankelesing",
+        "theory_id": "tilknytning"
+      }
     }
   ]
 }

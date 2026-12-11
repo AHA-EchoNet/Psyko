@@ -2736,7 +2736,69 @@
     });
   }
 
+  function createReflectionJourney(test) {
+    const questions = test.questions || [];
+    const answers = Object.create(null);
+    let index = 0, saved = false;
+    const valid = value => Number.isInteger(value) && value >= Number(test.scale.min) && value <= Number(test.scale.max);
+    return {
+      get index() { return index; },
+      get count() { return questions.length; },
+      get question() { return questions[index] || null; },
+      get answered() { return questions.filter(q => valid(answers[q.id])).length; },
+      get value() { return answers[questions[index]?.id]; },
+      answerFor(id) { return answers[id]; },
+      select(value) { if (!saved && questions[index] && valid(value)) { answers[questions[index].id] = value; return true; } return false; },
+      next() { if (!saved && questions[index] && valid(answers[questions[index].id])) { index++; return true; } return false; },
+      previous() { if (!saved && index > 0) index--; },
+      edit(i) { if (!saved && Number.isInteger(i) && i >= 0 && i < questions.length) index = i; },
+      finish() {
+        if (saved || index !== questions.length || !questions.length) return null;
+        const result = recordReflectionTest(test,{elements:Object.fromEntries(questions.map(q => [q.id,{value:answers[q.id]}]))});
+        if (result) saved = true;
+        return result;
+      }
+    };
+  }
+
+  function renderReflectionJourney(test) {
+    const journey = createReflectionJourney(test);
+    const draw = () => {
+      setActiveSection("home", "tests");
+      const q = journey.question;
+      const values = Object.entries(test.scale.labels);
+      const content = q
+        ? `<form id="psychologyRoomTestForm" class="psychology-room-journey-form"><fieldset class="psychology-room-journey-question"><legend tabindex="-1" data-journey-focus>${escapeHtml(q.text)}</legend><div class="psychology-room-journey-options">${values.map(([value,label]) => `<label><input type="radio" name="journey-answer" value="${escapeHtml(value)}" ${journey.value === Number(value) ? "checked" : ""} required><span>${escapeHtml(label)}</span></label>`).join("")}</div></fieldset><div class="psychology-room-journey-actions"><button type="button" class="psychology-room-back" data-journey-prev ${journey.index === 0 ? "disabled" : ""}>Forrige</button><button type="submit" class="psychology-room-primary" data-journey-next ${journey.value === undefined ? "disabled" : ""}>${journey.index + 1 === journey.count ? "Se over svarene" : "Neste →"}</button></div></form>`
+        : `<section class="psychology-room-journey-review"><h4 tabindex="-1" data-journey-focus>Se over svarene dine</h4><p>Ingenting er lagret ennå. Du kan endre hvert svar før du lagrer.</p>${test.questions.map((item,i) => `<button type="button" class="psychology-room-list-item" data-journey-edit="${i}"><strong>${escapeHtml(item.text)}</strong><span>${escapeHtml(test.scale.labels[String(journey.answerFor(item.id))])} · Endre svar →</span></button>`).join("")}<div class="psychology-room-journey-actions"><button type="button" class="psychology-room-back" data-journey-prev>Forrige</button><button type="button" class="psychology-room-primary" data-journey-save>Lagre refleksjon</button></div></section>`;
+      setContent(shell(`<section class="psychology-room-journey"><div class="psychology-room-journey-top"><span class="psychology-room-eyebrow">${escapeHtml(test.title)} · ${q ? journey.index + 1 + " / " + journey.count : "Oppsummering"}</span><button type="button" class="psychology-room-back" data-journey-exit>Avslutt uten å lagre</button></div><progress aria-label="Besvarte spørsmål" value="${journey.answered}" max="${journey.count}"></progress><p class="psychology-room-muted">${escapeHtml(test.reference_period)}</p>${content}<p class="psychology-room-muted">Svarene lagres lokalt på denne enheten først når du velger å lagre.</p></section>`));
+      const form = document.getElementById("psychologyRoomTestForm");
+      form?.addEventListener("change", event => {
+        if (event.target?.name !== "journey-answer") return;
+        if (journey.select(Number(event.target.value))) {
+          const next = form.querySelector("[data-journey-next]");
+          if (next) next.disabled = false;
+        }
+      });
+      form?.addEventListener("submit", event => {
+        event.preventDefault();
+        if (journey.next()) draw();
+      });
+      document.querySelector("[data-journey-prev]")?.addEventListener("click", () => { journey.previous(); draw(); });
+      document.querySelectorAll("[data-journey-edit]").forEach(button => button.addEventListener("click", () => { journey.edit(Number(button.dataset.journeyEdit)); draw(); }));
+      document.querySelector("[data-journey-exit]")?.addEventListener("click", () => renderTestList());
+      document.querySelector("[data-journey-save]")?.addEventListener("click", () => {
+        const result = journey.finish();
+        if (!result) return;
+        completeSession("screening", test.id, test.title, 10, "", result);
+        renderScreeningResult(test,result);
+      });
+      document.querySelector("[data-journey-focus]")?.focus();
+    };
+    draw();
+  }
+
   function renderTest(test) {
+    if (Number(test.revision) >= 2) return renderReflectionJourney(test);
     setActiveSection("home", "tests");
     setContent(shell(`${backButton()}<form id="psychologyRoomTestForm" class="psychology-room-form"><h3>${escapeHtml(test.title)}</h3><p class="psychology-room-muted">${escapeHtml(test.description)}</p>${test.reference_period ? `<p>${escapeHtml(test.reference_period)}</p>` : ""}<p class="psychology-room-muted">Svarskala: ${Object.entries(test.scale?.labels || {}).map(([value,label]) => `${escapeHtml(value)} – ${escapeHtml(label)}`).join(" · ")}</p>${(test.questions || []).map(question => `<fieldset class="psychology-room-question"><legend>${escapeHtml(question.text)}</legend><div class="psychology-room-scale">${[1,2,3,4,5].map(value => `<label><input type="radio" name="${escapeHtml(question.id)}" value="${value}" required><span>${value}</span><span>${escapeHtml(test.scale?.labels?.[String(value)] || "")}</span></label>`).join("")}</div></fieldset>`).join("")}<button class="psychology-room-primary" type="submit">Lagre test</button></form>`));
     bindBack();
@@ -2752,8 +2814,13 @@
   function renderScreeningResult(test, result) {
     setActiveSection("home", "tests");
     if (Number(result.test_revision) >= 2) {
-      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
+      const phenomenon = findById(dataCache?.phenomena || [], test.learning_links?.phenomenon_id);
+      const theory = findById(dataCache?.theories || [], test.learning_links?.theory_id);
+      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><section class="psychology-room-section"><h4>Utforsk temaet videre</h4><p>Disse fagressursene hører til temaet, uavhengig av svarene dine. Du velger selv hva som er relevant.</p>${phenomenon ? `<button type="button" class="psychology-room-list-item" data-journey-phenomenon>Fenomen: ${escapeHtml(phenomenon.title)} →</button>` : ""}${theory ? `<button type="button" class="psychology-room-list-item" data-journey-theory>Teori: ${escapeHtml(theory.title)} →</button>` : ""}<button type="button" class="psychology-room-primary" data-journey-workbench>Åpne Tankeverksted →</button></section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
       bindBack();
+      document.querySelector("[data-journey-phenomenon]")?.addEventListener("click", () => { if (phenomenon) renderPhenomenonDetail(phenomenon); });
+      document.querySelector("[data-journey-theory]")?.addEventListener("click", () => { if (theory) renderTheoryDetail(theory); });
+      document.querySelector("[data-journey-workbench]")?.addEventListener("click", renderWorkbench);
       return;
     }
     const exercise = (dataCache?.exercises || []).find((item) => item.id === result.recommended_exercise_id);
