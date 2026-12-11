@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "kind": "history_go_psychology_tests",
   "safety_note": "Dette er selvrefleksjon og psykoedukasjon. Det er ikke behandling, helsehjelp eller diagnose.",
   "tests": [
@@ -36,13 +36,13 @@
       ],
       "questions": [
         {
-          "id": "stress_01",
-          "text": "Jeg kjenner ofte at kroppen er i beredskap selv når ingenting akutt skjer.",
+          "id": "stress_01_v2",
+          "text": "Jeg kjenner meg anspent også når det ikke stilles krav til meg.",
           "dimension": "stress"
         },
         {
-          "id": "stress_02",
-          "text": "Jeg har mange åpne oppgaver i hodet samtidig.",
+          "id": "stress_02_v2",
+          "text": "Tanker om uferdige oppgaver forstyrrer det jeg holder på med.",
           "dimension": "stress"
         },
         {
@@ -51,15 +51,14 @@
           "dimension": "ansvarstrykk"
         },
         {
-          "id": "stress_04",
-          "text": "Det er vanskelig å legge bort kravene fra dagen når jeg skal hvile.",
+          "id": "stress_04_v2",
+          "text": "Jeg fortsetter å tenke på dagens krav når jeg forsøker å hvile.",
           "dimension": "restitusjon"
         },
         {
-          "id": "stress_05",
-          "text": "Når jeg får en pause, klarer jeg faktisk å lande litt.",
-          "dimension": "restitusjon",
-          "reverse": true
+          "id": "stress_05_v2",
+          "text": "Jeg kjenner meg fortsatt anspent etter en pause.",
+          "dimension": "restitusjon"
         }
       ],
       "result_rules": [
@@ -119,13 +118,13 @@
       ],
       "questions": [
         {
-          "id": "grubling_01",
-          "text": "Jeg blir ofte sittende fast i samme tanke flere ganger.",
+          "id": "grubling_01_v2",
+          "text": "Jeg vender tilbake til samme bekymring uten å komme nærmere en løsning.",
           "dimension": "grubling"
         },
         {
-          "id": "grubling_02",
-          "text": "Jeg prøver å tenke meg frem til full kontroll før jeg handler.",
+          "id": "grubling_02_v2",
+          "text": "Jeg fortsetter å analysere en situasjon selv når jeg har nok informasjon til å ta en beslutning.",
           "dimension": "grubling"
         },
         {
@@ -134,16 +133,14 @@
           "dimension": "selvkritikk"
         },
         {
-          "id": "grubling_04",
-          "text": "Jeg klarer ofte å se en vanskelig tanke fra mer enn én vinkel.",
-          "dimension": "perspektivskifte",
-          "reverse": true
+          "id": "grubling_04_v2",
+          "text": "Jeg har vanskelig for å finne alternative forklaringer når noe bekymrer meg.",
+          "dimension": "perspektivskifte"
         },
         {
-          "id": "grubling_05",
-          "text": "Jeg merker forskjell på en tanke og et faktum.",
-          "dimension": "perspektivskifte",
-          "reverse": true
+          "id": "grubling_05_v2",
+          "text": "Jeg behandler negative antakelser som fakta selv når jeg mangler bevis.",
+          "dimension": "perspektivskifte"
         }
       ],
       "result_rules": [
@@ -208,8 +205,8 @@
           "dimension": "sosial_energi"
         },
         {
-          "id": "sosial_02",
-          "text": "Etter mye sosial kontakt trenger jeg tydelig tid alene.",
+          "id": "sosial_02_v2",
+          "text": "Jeg har vanskelig for å avslutte sosialt samvær når jeg trenger en pause.",
           "dimension": "grenser"
         },
         {
@@ -218,10 +215,9 @@
           "dimension": "grenser"
         },
         {
-          "id": "sosial_04",
-          "text": "Jeg opplever at jeg har mennesker jeg kan være meg selv med.",
-          "dimension": "tilhorighet",
-          "reverse": true
+          "id": "sosial_04_v2",
+          "text": "Jeg holder tilbake sider ved meg selv av frykt for ikke å bli akseptert.",
+          "dimension": "tilhorighet"
         },
         {
           "id": "sosial_05",
@@ -258,7 +254,7 @@
       "title": "Angstpreg",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om uro, kroppslig aktivering, unngåelse og bekymring.",
+      "description": "En kort refleksjonstest om uro, kroppslig aktivering, unngåelse og bekymring.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -310,10 +306,9 @@
           "dimension": "bekymring"
         },
         {
-          "id": "angstpreg_05",
-          "text": "Når uro kommer, klarer jeg ofte å roe meg uten å trekke meg unna.",
-          "dimension": "unngaelse",
-          "reverse": true
+          "id": "angstpreg_05_v2",
+          "text": "Jeg avbryter aktiviteter jeg ønsker å gjennomføre når jeg blir urolig.",
+          "dimension": "unngaelse"
         }
       ],
       "result_rules": [
@@ -352,7 +347,7 @@
       "title": "Depressivt preg",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om energi, mening, initiativ og selvkritiske tankemønstre.",
+      "description": "En kort refleksjonstest om energi, mening, initiativ og selvkritiske tankemønstre.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -399,15 +394,14 @@
           "dimension": "mening"
         },
         {
-          "id": "depressiv_04",
-          "text": "Jeg møter meg selv med en hard og kritisk indre stemme.",
+          "id": "depressiv_04_v2",
+          "text": "Jeg klandrer meg selv hardt for små feil.",
           "dimension": "selvkritikk"
         },
         {
-          "id": "depressiv_05",
-          "text": "Jeg kjenner fortsatt glimt av interesse og engasjement i løpet av dagen.",
-          "dimension": "energi",
-          "reverse": true
+          "id": "depressiv_05_v2",
+          "text": "Jeg blir raskt sliten av aktiviteter jeg vanligvis har overskudd til.",
+          "dimension": "energi"
         }
       ],
       "result_rules": [
@@ -446,7 +440,7 @@
       "title": "Søvnrytme",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om søvn, uro før leggetid, døgnrytme og restitusjon.",
+      "description": "En kort refleksjonstest om søvn, uro før leggetid, døgnrytme og restitusjon.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -483,25 +477,24 @@
           "dimension": "innsovning"
         },
         {
-          "id": "sovn_02",
-          "text": "Jeg våkner flere ganger eller sover urolig gjennom natten.",
+          "id": "sovn_02_v2",
+          "text": "Jeg har vanskelig for å sovne igjen etter at jeg har våknet om natten.",
           "dimension": "nattlig_uro"
         },
         {
-          "id": "sovn_03",
-          "text": "Legge- og stå-opp-tid varierer mye fra dag til dag.",
+          "id": "sovn_03_v2",
+          "text": "Tidspunktet jeg legger meg varierer så mye at det er vanskelig å få en søvnrytme som fungerer for meg.",
           "dimension": "dognrytme"
         },
         {
-          "id": "sovn_04",
-          "text": "Jeg føler meg lite restituert når dagen starter.",
+          "id": "sovn_04_v2",
+          "text": "Jeg føler meg trøtt når jeg våkner, selv etter en natt med nok tid til søvn.",
           "dimension": "restitusjon"
         },
         {
-          "id": "sovn_05",
-          "text": "Jeg finner ro i kroppen før leggetid uten større vansker.",
-          "dimension": "innsovning",
-          "reverse": true
+          "id": "sovn_05_v2",
+          "text": "Jeg ligger våken fordi tankene fortsetter etter at jeg har lagt meg.",
+          "dimension": "innsovning"
         }
       ],
       "result_rules": [
@@ -540,7 +533,7 @@
       "title": "Oppmerksomhetsvansker",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om konsentrasjon, avbrytelser, indre uro og oppgavestart.",
+      "description": "En kort refleksjonstest om konsentrasjon, avbrytelser, indre uro og oppgavestart.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -592,10 +585,9 @@
           "dimension": "indre_uro"
         },
         {
-          "id": "oppmerksomhet_05",
-          "text": "Jeg klarer ofte å fullføre en oppgave før jeg hopper til neste.",
-          "dimension": "konsentrasjon",
-          "reverse": true
+          "id": "oppmerksomhet_05_v2",
+          "text": "Jeg bytter til en annen oppgave før jeg har fullført den jeg holder på med, selv når jeg ønsker å fullføre.",
+          "dimension": "konsentrasjon"
         }
       ],
       "result_rules": [
@@ -634,7 +626,7 @@
       "title": "Affektregulering",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om følelsesstyrke, reaksjonstid, impulser og evnen til å lande igjen.",
+      "description": "En kort refleksjonstest om følelsesstyrke, reaksjonstid, impulser og tiden det tar før følelsene roer seg.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -671,25 +663,24 @@
           "dimension": "folelsesstyrke"
         },
         {
-          "id": "affekt_02",
-          "text": "Jeg handler eller sier ting raskt når jeg blir følelsesmessig aktivert.",
+          "id": "affekt_02_v2",
+          "text": "Når følelsene blir sterke, sier jeg ting før jeg har vurdert konsekvensene.",
           "dimension": "impuls"
         },
         {
-          "id": "affekt_03",
-          "text": "Det tar lang tid før kroppen og tankene roer seg etter en reaksjon.",
+          "id": "affekt_03_v2",
+          "text": "Det tar lang tid før den kroppslige spenningen avtar etter en sterk følelsesreaksjon.",
           "dimension": "nedregulering"
         },
         {
-          "id": "affekt_04",
-          "text": "Jeg blir gående lenge med etterreaksjoner etter konflikter eller belastning.",
+          "id": "affekt_04_v2",
+          "text": "En konflikt fortsetter å påvirke humøret mitt lenge etter at den er over.",
           "dimension": "etterreaksjon"
         },
         {
-          "id": "affekt_05",
-          "text": "Jeg merker tidlige signaler og klarer ofte å bremse før reaksjonen blir sterk.",
-          "dimension": "impuls",
-          "reverse": true
+          "id": "affekt_05_v2",
+          "text": "Når jeg er opprørt, tar jeg beslutninger jeg senere skulle ønske jeg hadde ventet med.",
+          "dimension": "impuls"
         }
       ],
       "result_rules": [
@@ -728,7 +719,7 @@
       "title": "Relasjonsmønster",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort screening om grenser, trygghet, tilhørighet og konfliktmønstre.",
+      "description": "En kort refleksjonstest om grenser, trygghet, tilhørighet og konfliktmønstre.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -780,10 +771,9 @@
           "dimension": "tilhorighet"
         },
         {
-          "id": "relasjon_05",
-          "text": "Jeg klarer å uttrykke behov rolig uten å trekke meg unna eller gå i angrep.",
-          "dimension": "grenser",
-          "reverse": true
+          "id": "relasjon_05_v2",
+          "text": "Jeg lar være å si fra om egne behov fordi jeg frykter hvordan den andre vil reagere.",
+          "dimension": "grenser"
         }
       ],
       "result_rules": [
