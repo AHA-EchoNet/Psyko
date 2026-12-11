@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "kind": "history_go_psychology_paths",
   "description": "Korte selvhjelpsløp for Psykologrommet.",
   "safety_note": "Dette innholdet er ment for selvhjelp, psykoedukasjon og refleksjon. Det erstatter ikke helsehjelp.",
@@ -27,7 +27,15 @@
           "phenomenon_id": "stressrespons",
           "tool_id": "unngaelseskart_v1",
           "exercise_id": "uro_kart_v1",
-          "reflection_prompt": "Når på dagen var uroen høyest, og hva trigget den?"
+          "reflection_prompt": "Når på dagen var uroen høyest, og hva trigget den?",
+          "choice_question": "Hva var den tydeligste urotriggeren?",
+          "choices": [
+            "En krevende oppgave",
+            "En sosial situasjon",
+            "En uventet hendelse",
+            "Ingen tydelig trigger",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -35,7 +43,15 @@
           "phenomenon_id": "katastrofetanke",
           "tool_id": "sannsynlighetsskala_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hvilken katastrofetanke fikk mest plass i dag?"
+          "reflection_prompt": "Hvilken katastrofetanke fikk mest plass i dag?",
+          "choice_question": "Hvilken alarmtanke tok plass?",
+          "choices": [
+            "Noe går galt",
+            "Jeg mister kontroll",
+            "Andre vurderer meg",
+            "Ingen tydelig alarmtanke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -43,7 +59,15 @@
           "phenomenon_id": "tankelesing",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hva var fakta i situasjonen, og hva var antakelser?"
+          "reflection_prompt": "Hva var fakta i situasjonen, og hva var antakelser?",
+          "choice_question": "Hva hadde du mest grunnlag for?",
+          "choices": [
+            "En konkret hendelse",
+            "En uttalelse",
+            "En tolkning eller antakelse",
+            "Usikkert",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -51,7 +75,15 @@
           "phenomenon_id": "toleransevindu",
           "tool_id": "toleransevindu_sjekk_v1",
           "exercise_id": "tre_minutters_pust_v1",
-          "reflection_prompt": "Hvilke kroppssignaler merket du i dag, og hvordan svarte du på dem?"
+          "reflection_prompt": "Hvilke kroppssignaler merket du i dag, og hvordan svarte du på dem?",
+          "choice_question": "Hva merket du tydeligst i kroppen?",
+          "choices": [
+            "Endret pust",
+            "Muskelspenning",
+            "Rastløshet",
+            "Ingen tydelig endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -59,7 +91,15 @@
           "phenomenon_id": "unngaelsesforsterkning",
           "tool_id": "eksponeringsstige_v1",
           "exercise_id": "oppgavestart_v1",
-          "reflection_prompt": "Var det et lite, trygt steg du ønsket å prøve? Hva skjedde, eller hva hindret deg?"
+          "reflection_prompt": "Var det et lite, trygt steg du ønsket å prøve? Hva skjedde, eller hva hindret deg?",
+          "choice_question": "Hvordan gikk et lite, trygt steg?",
+          "choices": [
+            "Jeg prøvde",
+            "Jeg planla",
+            "Jeg valgte å vente",
+            "Jeg ønsket støtte først",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -67,7 +107,15 @@
           "phenomenon_id": "spotlight_effekten",
           "tool_id": "verdikompass_v1",
           "exercise_id": "grense_setning_v1",
-          "reflection_prompt": "Hvordan påvirket andres blikk valgene dine i dag?"
+          "reflection_prompt": "Hvordan påvirket andres blikk valgene dine i dag?",
+          "choice_question": "Hvordan påvirket andres mulige vurdering deg?",
+          "choices": [
+            "Jeg tilpasset meg",
+            "Jeg trakk meg unna",
+            "Jeg fortsatte som planlagt",
+            "Lite eller ikke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -75,7 +123,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "problemlosningstrapp_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hvilke to grep vil du gjenta neste uke?"
+          "reflection_prompt": "Hvilke to grep vil du gjenta neste uke?",
+          "choice_question": "Hva vil du ta med videre?",
+          "choices": [
+            "Skille tanke fra fakta",
+            "Legge merke til kroppssignaler",
+            "Prøve små trygge steg",
+            "Be om støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
@@ -106,7 +162,15 @@
           "phenomenon_id": "stressrespons",
           "tool_id": "sovnhygiene_sjekk_v1",
           "exercise_id": "sovnlogg_kort_v1",
-          "reflection_prompt": "Hva var faktisk leggetid, innsovningstid og oppvåkning?"
+          "reflection_prompt": "Hva var faktisk leggetid, innsovningstid og oppvåkning?",
+          "choice_question": "Hvordan var innsovningen?",
+          "choices": [
+            "Rask",
+            "Omtrent en halvtime",
+            "Lengre tid",
+            "Husker ikke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -114,7 +178,15 @@
           "phenomenon_id": "oppmerksomhetsbias",
           "tool_id": "bekymringstid_v1",
           "exercise_id": "sovnlogg_kort_v1",
-          "reflection_prompt": "Hva holdt hjernen aktiv i timen før leggetid?"
+          "reflection_prompt": "Hva holdt hjernen aktiv i timen før leggetid?",
+          "choice_question": "Hva preget timen før leggetid?",
+          "choices": [
+            "Bekymringer",
+            "Skjermbruk",
+            "Praktisk aktivitet",
+            "Rolig overgang",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -122,7 +194,15 @@
           "phenomenon_id": "katastrofetanke",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hvilken søvntanke var mest dramatisk, og hva var observasjon?"
+          "reflection_prompt": "Hvilken søvntanke var mest dramatisk, og hva var observasjon?",
+          "choice_question": "Hvilken søvntanke la du merke til?",
+          "choices": [
+            "Jeg kommer ikke til å sove",
+            "Dagen blir ødelagt",
+            "Jeg må sove nå",
+            "Ingen tydelig tanke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -130,7 +210,15 @@
           "phenomenon_id": "toleransevindu",
           "tool_id": "kroppskart_v1",
           "exercise_id": "tre_minutters_pust_v1",
-          "reflection_prompt": "Hva prøvde du for å finne ro om kvelden, og hvordan opplevdes det?"
+          "reflection_prompt": "Hva prøvde du for å finne ro om kvelden, og hvordan opplevdes det?",
+          "choice_question": "Hva prøvde du for å finne ro?",
+          "choices": [
+            "Rolig aktivitet",
+            "Mindre lys",
+            "Pause",
+            "Ingenting ennå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -138,7 +226,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "fem_minutters_start_v1",
           "exercise_id": "oppgavestart_v1",
-          "reflection_prompt": "Hvilket lite steg i kveldsrutinen prøvde du, eller vil du prøve?"
+          "reflection_prompt": "Hvilket lite steg i kveldsrutinen prøvde du, eller vil du prøve?",
+          "choice_question": "Hvilket kveldsgrep passer?",
+          "choices": [
+            "Skjermpause",
+            "En fast rutine",
+            "Roligere aktivitet",
+            "Ingen endring nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -146,7 +242,15 @@
           "phenomenon_id": "sosial_sammenligning",
           "tool_id": "verdikompass_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hvilken grense trengte du for å beskytte søvnrytmen?"
+          "reflection_prompt": "Hvilken grense trengte du for å beskytte søvnrytmen?",
+          "choice_question": "Hva kan beskytte søvnrytmen?",
+          "choices": [
+            "Avslutte arbeid tidligere",
+            "Begrense kveldsskjerm",
+            "Avtale roligere kveld",
+            "Beholde eksisterende rytme",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -154,7 +258,15 @@
           "phenomenon_id": "arbeidsminne",
           "tool_id": "problemlosningstrapp_v1",
           "exercise_id": "sovnlogg_kort_v1",
-          "reflection_prompt": "Hvilke to søvngrep skal være faste neste uke?"
+          "reflection_prompt": "Hvilke to søvngrep skal være faste neste uke?",
+          "choice_question": "Hvilket søvngrep vil du prioritere?",
+          "choices": [
+            "Regelmessig oppståtid",
+            "Roligere kveldsrutine",
+            "Mindre lys eller skjerm",
+            "Observere først",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
@@ -185,7 +297,15 @@
           "phenomenon_id": "negativt_filter",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "venneblikk_v1",
-          "reflection_prompt": "Hvilken selvkritisk setning gjentok seg i dag?"
+          "reflection_prompt": "Hvilken selvkritisk setning gjentok seg i dag?",
+          "choice_question": "Hvilken selvkritisk tanke kjenner du igjen?",
+          "choices": [
+            "Jeg burde gjort mer",
+            "Jeg er ikke god nok",
+            "Jeg skuffer andre",
+            "Ingen tydelig selvkritikk",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -193,7 +313,15 @@
           "phenomenon_id": "ruminasjon",
           "tool_id": "bevis_for_mot_v1",
           "exercise_id": "ansvarskart_v1",
-          "reflection_prompt": "Hvordan påvirket grubling energi og initiativ?"
+          "reflection_prompt": "Hvordan påvirket grubling energi og initiativ?",
+          "choice_question": "Hvordan påvirket grublingen deg?",
+          "choices": [
+            "Mindre energi",
+            "Utsatt oppstart",
+            "Mer uro",
+            "Lite eller ingen endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -201,7 +329,15 @@
           "phenomenon_id": "alt_eller_ingenting_tenkning",
           "tool_id": "abcde_skjema_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hvilken nyanse manglet i vurderingen din?"
+          "reflection_prompt": "Hvilken nyanse manglet i vurderingen din?",
+          "choice_question": "Hvilken nyanse kan ha manglet?",
+          "choices": [
+            "Jeg manglet informasjon",
+            "Jeg gjorde også noe riktig",
+            "Situasjonen hadde flere årsaker",
+            "Usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -209,7 +345,15 @@
           "phenomenon_id": "affektregulering",
           "tool_id": "kroppskart_v1",
           "exercise_id": "folelsesnavn_v1",
-          "reflection_prompt": "Hvilke kroppssignaler merket du i en selvkritisk situasjon, og hva trengte du?"
+          "reflection_prompt": "Hvilke kroppssignaler merket du i en selvkritisk situasjon, og hva trengte du?",
+          "choice_question": "Hva merket du i kroppen?",
+          "choices": [
+            "Spenning",
+            "Varme eller rødming",
+            "Tunghet",
+            "Ingen tydelige signaler",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -217,7 +361,15 @@
           "phenomenon_id": "laert_hjelpeloshet",
           "tool_id": "atferdsaktivering_v1",
           "exercise_id": "oppgavestart_v1",
-          "reflection_prompt": "Hvilken liten handling prøvde du, også om motivasjonen uteble?"
+          "reflection_prompt": "Hvilken liten handling prøvde du, også om motivasjonen uteble?",
+          "choice_question": "Hvilket lite steg passet?",
+          "choices": [
+            "En praktisk oppgave",
+            "En samtale",
+            "En pause",
+            "Ikke prøvd",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -225,7 +377,15 @@
           "phenomenon_id": "sosial_sammenligning",
           "tool_id": "hva_ville_du_sagt_til_en_venn_v1",
           "exercise_id": "grense_setning_v1",
-          "reflection_prompt": "Hvordan ville du snakket til en venn i samme situasjon?"
+          "reflection_prompt": "Hvordan ville du snakket til en venn i samme situasjon?",
+          "choice_question": "Hvordan ville du svart en venn?",
+          "choices": [
+            "Lyttet uten å dømme",
+            "Spurt hva som skjedde",
+            "Sett situasjonen i perspektiv",
+            "Tilbudt hjelp",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -233,7 +393,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "problemlosningstrapp_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hva blir et realistisk neste steg du faktisk kan gjenta?"
+          "reflection_prompt": "Hva blir et realistisk neste steg du faktisk kan gjenta?",
+          "choice_question": "Hva kan du gjenta?",
+          "choices": [
+            "En mer nyansert tanke",
+            "En avgrenset oppgave",
+            "En vennlig pause",
+            "Be om støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
@@ -264,7 +432,15 @@
           "phenomenon_id": "oppmerksomhetsbias",
           "tool_id": "unngaelseskart_v1",
           "exercise_id": "oppgavestart_v1",
-          "reflection_prompt": "Hvilke avbrytelser eller måter å utsette oppstart på la du merke til?"
+          "reflection_prompt": "Hvilke avbrytelser eller måter å utsette oppstart på la du merke til?",
+          "choice_question": "Hva avbrøt oppmerksomheten?",
+          "choices": [
+            "Varsler",
+            "Egne tanker",
+            "Andre mennesker",
+            "Utydelig oppgave",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -272,7 +448,15 @@
           "phenomenon_id": "arbeidsminne",
           "tool_id": "bevis_for_mot_v1",
           "exercise_id": "ansvarskart_v1",
-          "reflection_prompt": "Hva tenkte du da du mistet fokus, og hvilke fakta støttet eller motsa tanken?"
+          "reflection_prompt": "Hva tenkte du da du mistet fokus, og hvilke fakta støttet eller motsa tanken?",
+          "choice_question": "Hva preget fokusfallet?",
+          "choices": [
+            "Tretthet",
+            "En selvkritisk tanke",
+            "En ytre avbrytelse",
+            "Uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -280,7 +464,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hvilken tanke stoppet oppgavestart, og hva var fakta?"
+          "reflection_prompt": "Hvilken tanke stoppet oppgavestart, og hva var fakta?",
+          "choice_question": "Hva hindret oppstart?",
+          "choices": [
+            "Utydelig første steg",
+            "Frykt for feil",
+            "Oppgaven virket stor",
+            "Ingen tydelig hindring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -288,7 +480,15 @@
           "phenomenon_id": "stressrespons",
           "tool_id": "toleransevindu_sjekk_v1",
           "exercise_id": "tre_minutters_pust_v1",
-          "reflection_prompt": "Hvordan påvirket aktiveringsnivået konsentrasjonen?"
+          "reflection_prompt": "Hvordan påvirket aktiveringsnivået konsentrasjonen?",
+          "choice_question": "Hvordan påvirket aktivering konsentrasjonen?",
+          "choices": [
+            "Rastløshet gjorde det vanskelig",
+            "Lav energi gjorde det vanskelig",
+            "Passe aktivering hjalp",
+            "Ingen tydelig sammenheng",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -296,7 +496,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "fem_minutters_start_v1",
           "exercise_id": "oppgavestart_v1",
-          "reflection_prompt": "Hva fikk du faktisk gjort på første fem minutter?"
+          "reflection_prompt": "Hva fikk du faktisk gjort på første fem minutter?",
+          "choice_question": "Hva fikk du gjort på fem minutter?",
+          "choices": [
+            "Startet én del",
+            "Forberedte utstyr",
+            "Fullførte et lite steg",
+            "Ikke startet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -304,7 +512,15 @@
           "phenomenon_id": "kognitiv_dissonans",
           "tool_id": "verdikompass_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hvilken oppgave var viktigst i tråd med verdiene dine?"
+          "reflection_prompt": "Hvilken oppgave var viktigst i tråd med verdiene dine?",
+          "choice_question": "Hva vil du prioritere?",
+          "choices": [
+            "En viktig arbeidsoppgave",
+            "En praktisk oppgave",
+            "En relasjon",
+            "Hvile",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -312,7 +528,15 @@
           "phenomenon_id": "arbeidsminne",
           "tool_id": "problemlosningstrapp_v1",
           "exercise_id": "ansvarskart_v1",
-          "reflection_prompt": "Hvilken enkel struktur vil du bruke for fokus neste uke?"
+          "reflection_prompt": "Hvilken enkel struktur vil du bruke for fokus neste uke?",
+          "choice_question": "Hvilken struktur passer?",
+          "choices": [
+            "Én prioritet om gangen",
+            "Avgrenset arbeidstid",
+            "Færre varsler",
+            "Planlagte pauser",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
@@ -343,7 +567,15 @@
           "phenomenon_id": "fundamental_attribusjonsfeil",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hvilken situasjon tolket du raskt, og hvilke andre forklaringer kan passe?"
+          "reflection_prompt": "Hvilken situasjon tolket du raskt, og hvilke andre forklaringer kan passe?",
+          "choice_question": "Hvilken situasjon vil du undersøke?",
+          "choices": [
+            "En misforståelse",
+            "En uenighet",
+            "Et uteblitt svar",
+            "En annen situasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -351,7 +583,15 @@
           "phenomenon_id": "tankelesing",
           "tool_id": "bevis_for_mot_v1",
           "exercise_id": "folelsesnavn_v1",
-          "reflection_prompt": "Når antok du hva andre tenkte uten å spørre?"
+          "reflection_prompt": "Når antok du hva andre tenkte uten å spørre?",
+          "choice_question": "Når antok du hva andre mente?",
+          "choices": [
+            "I en samtale",
+            "Ved en melding",
+            "Ved kroppsspråk",
+            "Ingen tydelig situasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -359,7 +599,15 @@
           "phenomenon_id": "personalisering",
           "tool_id": "abcde_skjema_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hva var konkret sagt/gjort i konflikten, uten tolkning?"
+          "reflection_prompt": "Hva var konkret sagt/gjort i konflikten, uten tolkning?",
+          "choice_question": "Hva var konkret observert?",
+          "choices": [
+            "Noe ble sagt",
+            "Noe ble gjort",
+            "Et svar uteble",
+            "Jeg er usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -367,7 +615,15 @@
           "phenomenon_id": "affektregulering",
           "tool_id": "kroppskart_v1",
           "exercise_id": "tre_minutters_pust_v1",
-          "reflection_prompt": "Hvordan merket du aktivering før du svarte?"
+          "reflection_prompt": "Hvordan merket du aktivering før du svarte?",
+          "choice_question": "Hvordan merket du eventuell aktivering?",
+          "choices": [
+            "Raskere pust",
+            "Muskelspenning",
+            "Rastløshet",
+            "Ingen tydelig endring",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -375,7 +631,15 @@
           "phenomenon_id": "trygghetssokende_atferd",
           "tool_id": "verdikompass_v1",
           "exercise_id": "grense_setning_v1",
-          "reflection_prompt": "Hvilken grense ønsket du å uttrykke, og hvordan gikk det eventuelt?"
+          "reflection_prompt": "Hvilken grense ønsket du å uttrykke, og hvordan gikk det eventuelt?",
+          "choice_question": "Hvilken grense var relevant?",
+          "choices": [
+            "Tid",
+            "Kapasitet",
+            "Måten jeg ble møtt på",
+            "Ingen grense akkurat nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -383,7 +647,15 @@
           "phenomenon_id": "sosial_sammenligning",
           "tool_id": "verdikompass_v1",
           "exercise_id": "venneblikk_v1",
-          "reflection_prompt": "Hva vil du ta vare på hos deg selv i en viktig relasjon?"
+          "reflection_prompt": "Hva vil du ta vare på hos deg selv i en viktig relasjon?",
+          "choice_question": "Hva vil du ta vare på i relasjonen?",
+          "choices": [
+            "Gjensidig respekt",
+            "Egne grenser",
+            "Åpenhet",
+            "Trygghet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -391,7 +663,15 @@
           "phenomenon_id": "eksekutiv_funksjon",
           "tool_id": "problemlosningstrapp_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hva vil du gjøre annerledes i neste krevende samtale?"
+          "reflection_prompt": "Hva vil du gjøre annerledes i neste krevende samtale?",
+          "choice_question": "Hva vil du prøve i neste samtale?",
+          "choices": [
+            "Spørre før jeg tolker",
+            "Lytte ferdig",
+            "Uttrykke en rolig grense",
+            "Ta en pause",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
@@ -422,7 +702,16 @@
           "phenomenon_id": "affektregulering",
           "tool_id": "kroppskart_v1",
           "exercise_id": "folelsesnavn_v1",
-          "reflection_prompt": "Hvilken følelse ble sterkest i dag, og når?"
+          "reflection_prompt": "Hvilken følelse ble sterkest i dag, og når?",
+          "choice_question": "Hvilken følelse var mest fremtredende?",
+          "choices": [
+            "Glede",
+            "Tristhet",
+            "Uro eller frykt",
+            "Sinne",
+            "Blandet eller uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 2,
@@ -430,7 +719,15 @@
           "phenomenon_id": "toleransevindu",
           "tool_id": "abcde_skjema_v1",
           "exercise_id": "folelsesnavn_v1",
-          "reflection_prompt": "Hva skjedde før følelsen steg, hvilken tolkning kom, og hvilken impuls fulgte?"
+          "reflection_prompt": "Hva skjedde før følelsen steg, hvilken tolkning kom, og hvilken impuls fulgte?",
+          "choice_question": "Hva fulgte følelsen?",
+          "choices": [
+            "Ønske om kontakt",
+            "Ønske om å trekke meg",
+            "Impuls til å handle",
+            "Ingen tydelig impuls",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 3,
@@ -438,7 +735,15 @@
           "phenomenon_id": "folelsesbevis",
           "tool_id": "tanke_fakta_v1",
           "exercise_id": "skill_tanke_fra_fakta_v1",
-          "reflection_prompt": "Hva fortalte følelsen, og hva visste du sikkert?"
+          "reflection_prompt": "Hva fortalte følelsen, og hva visste du sikkert?",
+          "choice_question": "Hva visste du sikkert?",
+          "choices": [
+            "En konkret hendelse",
+            "En uttalelse",
+            "Min egen følelse",
+            "Jeg er usikker",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 4,
@@ -446,7 +751,15 @@
           "phenomenon_id": "stressrespons",
           "tool_id": "toleransevindu_sjekk_v1",
           "exercise_id": "tre_minutters_pust_v1",
-          "reflection_prompt": "Prøvde du en reguleringsøvelse? Hva la du merke til før og etter?"
+          "reflection_prompt": "Prøvde du en reguleringsøvelse? Hva la du merke til før og etter?",
+          "choice_question": "Hvordan gikk eventuell regulering?",
+          "choices": [
+            "Mer ro",
+            "Omtrent som før",
+            "Mer uro",
+            "Ikke prøvd",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 5,
@@ -454,7 +767,15 @@
           "phenomenon_id": "unngaelsesforsterkning",
           "tool_id": "verdikompass_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Var det et øyeblikk du kunne stoppe opp før du handlet? Hva skjedde?"
+          "reflection_prompt": "Var det et øyeblikk du kunne stoppe opp før du handlet? Hva skjedde?",
+          "choice_question": "Hvordan gikk det å stoppe opp før handling?",
+          "choices": [
+            "Jeg tok en pause",
+            "Jeg rakk delvis å stoppe",
+            "Jeg handlet med en gang",
+            "Ingen slik situasjon",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 6,
@@ -462,7 +783,15 @@
           "phenomenon_id": "spotlight_effekten",
           "tool_id": "hva_ville_du_sagt_til_en_venn_v1",
           "exercise_id": "grense_setning_v1",
-          "reflection_prompt": "Hva ønsket du å formidle til den andre, og hvordan kunne du gjøre det tydelig?"
+          "reflection_prompt": "Hva ønsket du å formidle til den andre, og hvordan kunne du gjøre det tydelig?",
+          "choice_question": "Hva ville du formidle?",
+          "choices": [
+            "Et behov",
+            "En følelse",
+            "En grense",
+            "Et ønske om forståelse",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "day": 7,
@@ -470,7 +799,15 @@
           "phenomenon_id": "ruminasjon",
           "tool_id": "bekymringstid_v1",
           "exercise_id": "dagens_behov_v1",
-          "reflection_prompt": "Hva tar du med deg for å håndtere neste etterreaksjon?"
+          "reflection_prompt": "Hva tar du med deg for å håndtere neste etterreaksjon?",
+          "choice_question": "Hva vil du ta med videre?",
+          "choices": [
+            "Legge merke til tidlige signaler",
+            "Ta en kort pause",
+            "Skille følelse fra fakta",
+            "Søke støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "completion_reward": {
