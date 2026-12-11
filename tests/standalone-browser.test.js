@@ -816,7 +816,7 @@ for (const [name,engine,options] of [
    const context=await browser.newContext(options),page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(String(e)));
    await page.goto(origin+'/');
-   await page.locator('[data-workspace-id="tests"]').click();
+   await page.locator('.psychology-room-hero-secondary').click();
    const before=await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1'));
    await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
    assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
@@ -844,7 +844,7 @@ for (const [name,engine,options] of [
    await page.locator('[data-journey-workbench]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-workspace-id="tests"]').click();
+   await page.locator('.psychology-room-hero-secondary').click();
    await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
    await page.locator('input[name="journey-answer"][value="1"]').check();
    await page.locator('[data-journey-exit]').click();
