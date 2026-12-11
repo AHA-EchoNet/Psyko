@@ -296,3 +296,15 @@ button { cursor: pointer; }
 .psyko-home-directory .psyko-workspace-copy small { color:var(--psyche-muted); font-size:12px; }
 .psyko-home-directory .psyko-workspace-arrow { color:var(--psyche-muted); font-size:13px; }
 @media(max-width:700px) { .psykorom-app .psyko-home-directory { grid-template-columns:minmax(0,1fr); gap:22px; } }
+
+/* Workspace identity: the same brand follows every list, lesson and detail. */
+.psykorom-app .psyko-current-workspace { margin-left:auto; display:flex; align-items:center; justify-content:flex-end; gap:9px; min-width:0; padding-left:12px; border-left:1px solid var(--psyche-border); }
+.psykorom-app .psyko-current-workspace[hidden] { display:none; }
+.psykorom-app .psyko-current-mark { display:block; flex:0 0 36px; width:36px; height:36px; }
+.psykorom-app .psyko-current-mark svg { display:block; width:100%; height:100%; }
+.psykorom-app .psyko-current-title { min-width:0; color:var(--psyche-text); font-size:clamp(12px,1.8vw,16px); font-weight:650; line-height:1.25; overflow-wrap:anywhere; }
+@media(max-width:480px) {
+  .psykorom-app .psyko-current-workspace { gap:6px; padding-left:8px; }
+  .psykorom-app .psyko-current-mark { flex-basis:30px; width:30px; height:30px; }
+  .psykorom-app .psychology-room-header-copy { flex-shrink:0; }
+}
