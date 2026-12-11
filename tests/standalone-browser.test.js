@@ -854,6 +854,16 @@ for (const [name,engine,options] of [
    await page.locator('[data-followup-close]').click();
    assert.equal(await page.locator('[data-followup-panel]').isVisible(),false);
    assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),stored);
+   await page.locator('.psychology-room-dialogue summary').click();
+   assert.equal(await page.locator('[data-dialogue-pair]').count(),3);
+   await page.locator('[data-dialogue-pair]').first().click();
+   assert.ok((await page.locator('[data-dialogue-panel]').innerText()).includes(test.dialogue_pairs[0].prompts.equal));
+   assert.equal(await page.locator('.psychology-room-dialogue-answers > div').count(),2);
+   await page.locator('[data-dialogue-pair]').nth(1).click();
+   assert.equal(await page.locator('[data-dialogue-pair][aria-pressed="true"]').count(),1);
+   await page.locator('[data-dialogue-close]').click();
+   assert.equal(await page.locator('[data-dialogue-panel]').isVisible(),false);
+   assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),stored);
    await page.locator('[data-journey-workbench]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
