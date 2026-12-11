@@ -21,6 +21,8 @@ before(async()=>{
  origin='http://127.0.0.1:'+server.address().port;
 });
 after(async()=>{if(server)await new Promise(resolve=>server.close(resolve));});
+const workspaces={learn:['phenomena','theories','academy','library','knowledge','lab'],reflect:['workbench','relationships','tools','exercises','paths','journal'],personal:['profile','inner-map','life','development']};
+async function openWorkspace(page,id){const room=Object.keys(workspaces).find(k=>workspaces[k].includes(id));if(!room)throw Error('unknown workspace '+id);await page.locator('[data-psych-nav="home"]').click();await page.locator('[data-psyko-room="'+room+'"]').click();await page.locator('[data-workspace-id="'+id+'"]').click();}
 for(const [name,engine,options] of [
  ['desktop Chromium',chromium,{viewport:{width:1440,height:900}}],
  ['mobile Chromium',chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
@@ -39,30 +41,44 @@ for(const [name,engine,options] of [
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
-   assert.equal(await page.locator('.psyko-workspace-group').count(),3);
-   assert.equal(await page.locator('[data-workspace-id]').count(),16);
-   assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),16);
+   assert.equal(await page.locator('.psyko-room-door').count(),3);
+   assert.equal(await page.locator('[data-workspace-id]').count(),0);
+   const startStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const originalViewport=page.viewportSize();
+   const seen=new Set();
    for(const width of [320,390,768,1024,1440]){
      await page.setViewportSize({width,height:originalViewport.height});
-     const layout=await page.locator('.psyko-workspace-tile').evaluateAll(tiles=>{
-       const boxes=tiles.map(t=>t.getBoundingClientRect());
-       const contained=tiles.every(t=>{
-         const outer=t.getBoundingClientRect(),copy=t.querySelector('.psyko-workspace-copy'),text=copy.getBoundingClientRect();
-         return outer.width>0&&outer.height>=44&&text.left>=outer.left&&text.right<=outer.right+1&&text.bottom<=outer.bottom+1&&copy.scrollWidth<=copy.clientWidth+1;
+     assert.equal(await page.locator('.psyko-room-door').evaluateAll(els=>els.every(el=>el.getBoundingClientRect().height>=44)),true);
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+     for(const room of ['learn','reflect','personal']){
+       await page.locator('[data-psyko-room="'+room+'"]').click();
+       assert.equal(await page.locator('[data-psyko-scene]').getAttribute('data-psyko-scene'),room);
+       assert.equal(await page.locator('.psyko-workspace-group').count(),1);
+       assert.equal(await page.locator('[data-workspace-id]').count(),room==='personal'?4:6);
+       assert.equal(await page.evaluate(()=>document.activeElement.id),'psyko-room-heading');
+       const layout=await page.locator('.psyko-workspace-tile').evaluateAll(tiles=>{
+         const boxes=tiles.map(t=>t.getBoundingClientRect());
+         const contained=tiles.every(t=>{
+           const outer=t.getBoundingClientRect(),copy=t.querySelector('.psyko-workspace-copy'),text=copy.getBoundingClientRect();
+           return outer.width>0&&outer.height>=44&&text.left>=outer.left&&text.right<=outer.right+1&&text.bottom<=outer.bottom+1&&copy.scrollWidth<=copy.clientWidth+1;
+         });
+         const disjoint=boxes.every((a,i)=>boxes.slice(i+1).every(b=>a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1));
+         return {contained,disjoint,overflow:document.documentElement.scrollWidth>innerWidth+2};
        });
-       const disjoint=boxes.every((a,i)=>boxes.slice(i+1).every(b=>a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1));
-       return {contained,disjoint,overflow:document.documentElement.scrollWidth>innerWidth+2};
-     });
-     assert.deepEqual(layout,{contained:true,disjoint:true,overflow:false},'workspace layout at '+width+'px');
+       assert.deepEqual(layout,{contained:true,disjoint:true,overflow:false},'room layout at '+width+'px');
+       for(const id of await page.locator('[data-workspace-id]').evaluateAll(els=>els.map(e=>e.dataset.workspaceId)))seen.add(id);
+       await page.locator('[data-psyko-room-home]').click();
+     }
    }
+   assert.equal(seen.size,16);
    await page.setViewportSize(originalViewport);
    for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']){
-     await page.locator('[data-workspace-id="'+id+'"]').click();
+     await openWorkspace(page,id);
      assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no overflow in '+id);
      await page.locator('[data-psych-nav="home"]').click();
    }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),startStorage);
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
      const primary=el.querySelector('.psychology-room-hero-primary');
      const style=getComputedStyle(primary);
@@ -78,6 +94,7 @@ for(const [name,engine,options] of [
    await page.keyboard.press('Escape');
    assert.ok(await page.locator('#psychologyRoomTitle').isVisible(),'Escape cannot close the app');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no horizontal page overflow');
+   await page.locator('[data-psych-nav="profile"]').click();
    await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
    await page.waitForFunction(()=>window.scrollY>0);
    assert.ok(await page.locator('.psychology-room-footer').isVisible(),'persistent navigation while scrolling');
@@ -91,7 +108,7 @@ for(const [name,engine,options] of [
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
    const beforeRelationships=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   await page.locator('[data-open-relationships]').click();
+   await openWorkspace(page,'relationships');
    assert.equal(await page.locator('[data-relationship-id]').count(),6);
    for(const id of ['naerhet','kommunikasjon','grenser','konflikt','tilhorighet','trygghet']){
      await page.locator('[data-relationship-id="'+id+'"]').click();
@@ -111,7 +128,7 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    await page.locator('[data-psych-nav="home"]').click();
    const beforeKnowledge=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   await page.locator('[data-open-knowledge]').click();
+   await openWorkspace(page,'knowledge');
    assert.match(await page.locator('#knowledge-count').innerText(),/112 fagoppføringer/);
    await page.locator('[data-knowledge-tutor]').click();
    assert.equal(await page.locator('#tutor-module option').count(),35);
@@ -157,7 +174,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-tutor-mode="deepen"]').getAttribute('aria-pressed'),'true');
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-open-knowledge]').click();
+   await openWorkspace(page,'knowledge');
    await page.locator('#knowledge-query').fill('Hva er tilknytning?');
    const result=page.locator('.research-source').filter({has:page.locator('[data-knowledge-open="theory:tilknytning"]')});
    await result.locator('summary').click();
@@ -169,14 +186,14 @@ for(const [name,engine,options] of [
    await page.locator('[data-knowledge-open="academy:laring"]').click();
    assert.ok(await page.locator('#academy-quiz').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-open-knowledge]').click();
+   await openWorkspace(page,'knowledge');
    await page.locator('[data-knowledge-topic="tilknytning"]').click();
    assert.ok(await page.locator('#knowledge-results .research-source').count()>0);
    await page.locator('#knowledge-kind').selectOption('theory');
    await page.locator('[data-knowledge-open="theory:tilknytning"]').click();
    assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-open-knowledge]').click();
+   await openWorkspace(page,'knowledge');
    await page.locator('#knowledge-query').fill('zzzzunmatchedsynthetic');
    assert.match(await page.locator('#knowledge-count').innerText(),/^0 faglige treff/);
    assert.equal(await page.locator('[data-knowledge-open]').count(),0);
@@ -185,7 +202,7 @@ for(const [name,engine,options] of [
    assert.ok(await page.locator('[data-knowledge-open="tool:tanke_fakta_v1"]').isVisible());
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-psych-action="library"]').click();
+   await openWorkspace(page,'library');
    assert.match(await page.locator('#research-count').innerText(),/160 av 160/);
    assert.equal(await page.locator('.research-source').count(),20);
    await page.locator('#research-more').click();
@@ -367,7 +384,7 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="home"]').click();
 
    const beforeLab=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
-   await page.locator('[data-open-lab]').click();
+   await openWorkspace(page,'lab');
    assert.equal(await page.locator('[data-lab-id]').count(),3);
    await page.locator('[data-lab-id="anchor"]').click();
    assert.match(await page.locator('.lab-difference').innerText(),/15 poeng/);
@@ -713,7 +730,7 @@ for (const [name, engine, options] of [
   try {
    const page=await browser.newPage(options);
    await page.goto(origin+'/');
-   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   await page.locator('[data-psyko-scene="entrance"]').waitFor();
    const exerciseData=require('../data/psychology/psychology_exercises.json').exercises;
    const toolData=require('../data/psychology/cbt_tools.json').tools;
    for(const [workspace, itemAttr, formId, items] of [
@@ -721,7 +738,7 @@ for (const [name, engine, options] of [
     ['tools','tool','#psychologyRoomToolForm',toolData]
    ]) {
     for(const item of items) {
-     await page.locator('[data-workspace-id="'+workspace+'"]').click();
+     await openWorkspace(page,workspace);
      await page.locator('[data-'+itemAttr+'-id="'+item.id+'"]').click();
      const form=page.locator(formId);
      await form.waitFor();
@@ -736,7 +753,7 @@ for (const [name, engine, options] of [
      }
      assert.equal(await form.evaluate(el=>el.checkValidity()),true);
      await form.locator('button[type="submit"]').click();
-     await page.locator('[data-workspace-id="exercises"]').waitFor();
+     await page.locator('[data-psyko-scene="entrance"]').waitFor();
     }
    }
    await page.locator('[data-psych-nav="home"]').click();
@@ -760,19 +777,19 @@ for (const [name, engine, options] of [
    await follow.locator('button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].follow_ups[0].outcome),'Situasjonen ble lettere');
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('[data-psych-action="journal"]').first().click();
+   await openWorkspace(page,'journal');
    const journal=page.locator('#psychologyRoomJournalForm');
    assert.equal(await journal.locator('textarea[required]').count(),0);
    await journal.locator('input[name="reflection_choice"]').first().check();
    assert.equal(await journal.locator('textarea').inputValue(),'');
    await journal.locator('button[type="submit"]').click();
-   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   await page.locator('[data-psyko-scene="entrance"]').waitFor();
    const paths=require('../data/psychology/psychology_paths.json').paths;
    assert.equal(paths.length,6);
    assert.equal(paths.reduce((total,path)=>total+path.days.length,0),42);
    for(const path of paths){
     await page.locator('[data-psych-nav="home"]').click();
-    await page.locator('[data-workspace-id="paths"]').click();
+    await openWorkspace(page,'paths');
     await page.locator('[data-path-id="'+path.id+'"]').click();
     await page.locator('[data-start-path]').click();
     for(const day of path.days){
