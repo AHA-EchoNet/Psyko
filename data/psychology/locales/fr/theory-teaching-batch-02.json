@@ -1,0 +1,72 @@
+{
+  "locale": "fr",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psychologie cognitive",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "À partir des années 1950, les processus mentaux redeviennent centraux en psychologie expérimentale. Cognitive Psychology d’Ulric Neisser (1967) contribue à fédérer cette tradition.",
+        "idea": "La psychologie cognitive étudie la perception, la mémoire, le langage et la résolution de problèmes. Les représentations mentales et le traitement de l’information sont des modèles, non des objets directement visibles.",
+        "method": "Les chercheurs confrontent les temps de réaction, les tâches de mémoire et les épreuves d’attention à des modèles précis de traitement. Plusieurs modèles peuvent rendre compte des mêmes données.",
+        "limit": "Les résultats d’une tâche particulière ne prouvent pas qu’un modèle soit la seule explication possible de la pensée. Leur portée doit être vérifiée dans d’autres situations et échantillons.",
+        "featured_reference_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psychologie humaniste",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Maslow publie sa théorie de la motivation en 1943. Rogers développe la thérapie centrée sur la personne et décrit en 1957 six conditions relationnelles proposées pour le changement thérapeutique.",
+        "idea": "La tradition humaniste étudie l’expérience subjective, le sens personnel, la motivation et les relations. La théorie des besoins de Maslow et l’approche thérapeutique de Rogers sont des contributions apparentées mais distinctes.",
+        "method": "L’analyse conceptuelle et les études qualitatives sont associées à des recherches sur la motivation et les relations thérapeutiques. Les conditions de Rogers se distinguent des études ultérieures sur les résultats des traitements.",
+        "limit": "La hiérarchie des besoins n’est pas une séquence universelle établie empiriquement. Il n’est pas démontré que les six conditions suffisent dans toute thérapie. La croissance personnelle et le sens doivent être définis avant d’être mesurés.",
+        "featured_reference_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346",
+          "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+        ]
+      }
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modèle des cinq facteurs (Big Five)",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Au XXe siècle, Goldberg, Costa et McCrae développent des descriptions statistiques de la personnalité à partir des traits. McCrae et John présentent une synthèse du modèle en 1992.",
+        "idea": "Ce modèle décrit cinq dimensions continues de traits. Il ne répartit pas les personnes en cinq types fixes et un score ne prédit pas tous leurs comportements.",
+        "method": "Les chercheurs étudient les structures de réponses aux questionnaires et aux descriptions de personnalité par analyse factorielle. Ils examinent la fidélité, les sources d’évaluation, la langue et la réplication dans différents échantillons.",
+        "limit": "Un modèle statistique de traits n’est ni un diagnostic clinique ni une explication causale complète. HEXACO illustre la pertinence scientifique possible d’autres répartitions en dimensions.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psychométrie – de la mesure de l’intelligence à la validité de construit",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Spearman étudie les relations entre performances en 1904. Cronbach approfondit les méthodes de mesure en 1951 et explique avec Meehl en 1955 comment étayer la validité.",
+        "idea": "Un test peut donner des réponses stables sans mesurer ce qu’il prétend mesurer. La psychométrie étudie le calcul des scores et leurs usages justifiés.",
+        "method": "Les chercheurs examinent la covariation entre tâches, la cohérence des items et les relations avec d’autres mesures. Ils vérifient aussi l’équité du fonctionnement du test entre groupes.",
+        "limit": "Une forte cohérence interne ne garantit pas une bonne validité. Un seul score ne détermine ni qui est une personne ni son éventuel diagnostic.",
+        "featured_reference_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
+    }
+  ]
+}
