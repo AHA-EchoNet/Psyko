@@ -1553,3 +1553,13 @@
   min-height: 20px;
   overflow-wrap: anywhere;
 }
+
+/* Reflection response labels must stay readable on narrow touch screens. */
+#psychologyRoomTestForm .psychology-room-scale label { text-align: center; gap: 4px; cursor: pointer; }
+#psychologyRoomTestForm .psychology-room-scale label span:last-child { font-size: .85rem; line-height: 1.3; overflow-wrap: anywhere; }
+#psychologyRoomTestForm .psychology-room-scale label:has(input:checked) { outline: 2px solid #709efa; outline-offset: -2px; }
+@media (max-width: 560px) {
+  #psychologyRoomTestForm .psychology-room-scale { grid-template-columns: 1fr; gap: 6px; }
+  #psychologyRoomTestForm .psychology-room-scale label { grid-template-columns: auto auto 1fr; justify-items: start; text-align: left; min-height: 44px; padding: 8px 12px; }
+  #psychologyRoomTestForm .psychology-room-scale label span:last-child { font-size: 1rem; }
+}
