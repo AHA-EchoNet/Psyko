@@ -2546,10 +2546,10 @@
 
   // The start page is a directory of actual destinations, not a collection
   // of disconnected promotional panels. Keep the six established footer tabs.
-  function renderHome() {
+  function renderHome(roomId="") {
     setActiveSection("home");
     const groups=[
-      {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
+      {id:"learn",title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",icon:"academy",items:[
         {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
         {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:(dataCache?.theories||[]).length+" teorier"},
         {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
@@ -2557,7 +2557,7 @@
         {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"knowledge",meta:knowledgeIndex().length+" fagoppføringer"},
         {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"lab",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
       ]},
-      {title:"Utforsk og reflekter",subtitle:"Praktisk arbeid på dine egne premisser",items:[
+      {id:"reflect",title:"Utforsk og reflekter",subtitle:"Praktisk arbeid på dine egne premisser",icon:"workbench",items:[
         {id:"workbench",title:"Tankeverkstedet",text:"Skill observasjoner fra tanker og tolkninger.",icon:"workbench"},
         {id:"relationships",title:"Relasjonsrommet",text:"Utforsk fiktive situasjoner og mulige perspektiver.",icon:"relationships",meta:RELATIONSHIP_SCENARIOS.length+" verksteder"},
         {id:"tools",title:"Refleksjonsverktøy",text:"Strukturerte, frivillige verktøy.",icon:"practice"},
@@ -2565,7 +2565,7 @@
         {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"paths"},
         {id:"journal",title:"Fri refleksjon",text:"Velg svar og utdyp med egne ord hvis du vil.",icon:"journal"}
       ]},
-      {title:"Mitt Psyko",subtitle:"Din private arbeidsflate",items:[
+      {id:"personal",title:"Mitt Psyko",subtitle:"Din private arbeidsflate",icon:"map",items:[
         {id:"profile",title:"Min oversikt",text:"Dine refleksjoner og sikkerhetskopier.",icon:"profile"},
         {id:"inner-map",title:"Mitt indre kart",text:"Lag dine egne forbindelser mellom refleksjoner.",icon:"map"},
         {id:"life",title:"Min livshistorie",text:"Bygg en tidslinje med selvvalgte hendelser.",icon:"life"},
@@ -2574,12 +2574,23 @@
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
     const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
-    setContent(shell(`<section class="psychology-room-hero psyko-workspace-hero">
-      <div class="psychology-room-eyebrow">PSYKO · DIN ARBEIDSFLATE</div><h3>Forstå mer.<br><em>Utforsk på dine premisser.</em></h3>
-      <p>Et sted for psykologi, faglig læring og egne refleksjoner. Velg hvor du ønsker å begynne.</p>
-      <div class="psychology-room-hero-actions"><button type="button" class="psychology-room-hero-primary" data-psych-action="workbench">Åpne Tankeverkstedet <span aria-hidden="true">→</span></button><button type="button" class="psychology-room-hero-secondary" data-psych-action="tests">Frivillig innsjekk <span aria-hidden="true">→</span></button></div>
-      </section><div class="psyko-workspace-groups">${groups.map((group,i)=>`<section class="psyko-workspace-group" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3><p>${group.subtitle}</p></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
-      <p class="psychology-room-safety-inline">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>`));
+    const room=groups.find(g=>g.id===roomId);
+    const doors=groups.map((g,i)=>`<button type="button" class="psyko-room-door" data-psyko-room="${g.id}"><span class="psyko-room-door-art" aria-hidden="true">${navigationIcon(g.icon)}</span><span class="psyko-room-door-copy"><small>ROM 0${i+1}</small><strong>${g.title}</strong><span>${g.subtitle}</span></span><span class="psyko-room-door-arrow" aria-hidden="true">↗</span></button>`).join("");
+    const roomTabs=groups.map(g=>`<button type="button" data-psyko-room="${g.id}" aria-pressed="${g.id===room?.id}">${g.title}</button>`).join("");
+    setContent(shell(room?`<section class="psyko-room-scene" data-psyko-scene="${room.id}" aria-labelledby="psyko-room-heading">
+      <div class="psyko-room-topline"><button type="button" class="psychology-room-back" data-psyko-room-home>← Alle rom</button><span class="psychology-room-eyebrow">PSYKO / ROM 0${groups.indexOf(room)+1}</span></div>
+      <h3 id="psyko-room-heading" tabindex="-1">${room.title}</h3><p class="psyko-room-subtitle">${room.subtitle}</p>
+      <nav class="psyko-room-tabs" aria-label="Bytt rom">${roomTabs}</nav>
+      <section class="psyko-workspace-group" aria-label="${room.title}"><div class="psyko-workspace-grid">${room.items.map(renderTile).join("")}</div></section>
+      </section>`:`<section class="psyko-room-entrance" data-psyko-scene="entrance" aria-labelledby="psyko-room-heading">
+      <div class="psyko-room-intro"><p class="psychology-room-eyebrow">PSYKO / FAGROM</p><h3 id="psyko-room-heading" tabindex="-1">Hva vil du<br>utforske i dag?</h3><p>Velg et rom. Du bestemmer veien videre.</p></div>
+      <div class="psyko-room-doors">${doors}</div>
+      <div class="psyko-room-shortcuts"><button type="button" class="psychology-room-hero-primary" data-psych-action="workbench">Ny refleksjon <span aria-hidden="true">→</span></button><button type="button" class="psychology-room-hero-secondary" data-psych-action="tests">Frivillig innsjekk</button></div>
+      <details class="psyko-room-privacy"><summary>Om personvern og faglig bruk</summary><p>Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p></details>
+      </section>`));
+    const openRoom=id=>{renderHome(id);document.getElementById("psyko-room-heading")?.focus();};
+    document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>openRoom(button.dataset.psykoRoom)));
+    document.querySelector("[data-psyko-room-home]")?.addEventListener("click",()=>openRoom(""));
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
     document.querySelectorAll("[data-workspace-id]").forEach(button=>{
       const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
