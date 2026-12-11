@@ -1762,6 +1762,45 @@
     };
   }
 
+  // Adapt wording to the selected response, not to an inferred mental state.
+  function reflectionFollowUp(test, result, questionId) {
+    const item = (result.response_items || []).find(q => q.id === questionId);
+    const question = (test.questions || []).find(q => q.id === questionId);
+    if (!item || !question || item.text !== question.text ||
+        !Number.isInteger(item.value) || item.value < 1 || item.value > 5 ||
+        result.test_revision !== test.revision) return null;
+    const band = item.value <= 2 ? "low" : item.value === 3 ? "mixed" : "high";
+    const prompt = question.follow_up?.[band];
+    if (typeof prompt !== "string" || !prompt.trim()) return null;
+    return { id: item.id, text: item.text, label: item.label, prompt };
+  }
+
+  function renderReflectionFollowUps(test, result) {
+    const choices = (result.response_items || []).filter(item => reflectionFollowUp(test,result,item.id));
+    if (!choices.length) return "";
+    return `<section class="psychology-room-section psychology-room-followup"><h4>Hva vil du undersøke nærmere?</h4><p>Velg selv et av svarene dine. Oppfølgingsspørsmålet tar utgangspunkt i svaret, ikke en vurdering av deg. Du trenger ikke velge noe.</p><div class="psychology-room-followup-choices">${choices.map(item => `<button class="psychology-room-list-item" type="button" data-followup-item="${escapeHtml(item.id)}" aria-pressed="false"><strong>${escapeHtml(item.text)}</strong><span>${escapeHtml(item.label)}</span></button>`).join("")}</div><section data-followup-panel hidden aria-live="polite"></section></section>`;
+  }
+
+  function bindReflectionFollowUps(test, result) {
+    const panel = document.querySelector("[data-followup-panel]");
+    if (!panel) return;
+    const buttons = Array.from(document.querySelectorAll("[data-followup-item]"));
+    buttons.forEach(button => button.addEventListener("click", () => {
+      const selected = reflectionFollowUp(test,result,button.dataset.followupItem);
+      if (!selected) return;
+      buttons.forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+      panel.innerHTML = `<h4>Et spørsmål å tenke videre på</h4><p class="psychology-room-lead">${escapeHtml(selected.prompt)}</p><p class="psychology-room-muted">Du kan tenke gjennom dette uten å skrive noe, eller åpne Tankeverksted hvis du vil utforske en konkret situasjon. Ingen nye svar lagres her.</p><button type="button" class="psychology-room-back" data-followup-close>Lukk spørsmålet</button><button type="button" class="psychology-room-primary" data-followup-workbench>Åpne Tankeverksted →</button>`;
+      panel.hidden = false;
+      panel.querySelector("[data-followup-close]")?.addEventListener("click", () => {
+        panel.hidden = true;
+        panel.innerHTML = "";
+        buttons.forEach(other => other.setAttribute("aria-pressed", "false"));
+        button.focus();
+      });
+      panel.querySelector("[data-followup-workbench]")?.addEventListener("click", renderWorkbench);
+    }));
+  }
+
   function renderReflectionAnswers(result) {
     return (result.response_items || []).map(item =>
       `<article class="psychology-room-insight"><p>${escapeHtml(item.text)}</p><strong>${escapeHtml(item.label)} (${escapeHtml(item.value)}/5)</strong></article>`
@@ -2710,8 +2749,9 @@
     if (Number(result.test_revision) >= 2) {
       const phenomenon = findById(dataCache?.phenomena || [], test.learning_links?.phenomenon_id);
       const theory = findById(dataCache?.theories || [], test.learning_links?.theory_id);
-      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><section class="psychology-room-section"><h4>Utforsk temaet videre</h4><p>Disse fagressursene hører til temaet, uavhengig av svarene dine. Du velger selv hva som er relevant.</p>${phenomenon ? `<button type="button" class="psychology-room-list-item" data-journey-phenomenon>Fenomen: ${escapeHtml(phenomenon.title)} →</button>` : ""}${theory ? `<button type="button" class="psychology-room-list-item" data-journey-theory>Teori: ${escapeHtml(theory.title)} →</button>` : ""}<button type="button" class="psychology-room-primary" data-journey-workbench>Åpne Tankeverksted →</button></section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
+      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}${renderReflectionFollowUps(test,result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><section class="psychology-room-section"><h4>Utforsk temaet videre</h4><p>Disse fagressursene hører til temaet, uavhengig av svarene dine. Du velger selv hva som er relevant.</p>${phenomenon ? `<button type="button" class="psychology-room-list-item" data-journey-phenomenon>Fenomen: ${escapeHtml(phenomenon.title)} →</button>` : ""}${theory ? `<button type="button" class="psychology-room-list-item" data-journey-theory>Teori: ${escapeHtml(theory.title)} →</button>` : ""}<button type="button" class="psychology-room-primary" data-journey-workbench>Åpne Tankeverksted →</button></section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
       bindBack();
+      bindReflectionFollowUps(test,result);
       document.querySelector("[data-journey-phenomenon]")?.addEventListener("click", () => { if (phenomenon) renderPhenomenonDetail(phenomenon); });
       document.querySelector("[data-journey-theory]")?.addEventListener("click", () => { if (theory) renderTheoryDetail(theory); });
       document.querySelector("[data-journey-workbench]")?.addEventListener("click", renderWorkbench);
