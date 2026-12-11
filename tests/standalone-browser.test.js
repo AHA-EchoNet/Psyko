@@ -388,7 +388,9 @@ for(const [name,engine,options] of [
    assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="workbench"]').first().click();
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="situation"]')}).locator('summary').click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="thoughts"]')}).locator('summary').click();
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
    await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
@@ -515,9 +517,13 @@ for(const [name,engine,options] of [
    assert.equal(external.length,threadNetwork);
    await page.locator('[data-followup-open]').click();
    const followForm=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="tried"]')}).locator('summary').click();
    await followForm.locator('[name="tried"]').fill('Synthetic changed plan');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="outcome"]')}).locator('summary').click();
    await followForm.locator('[name="outcome"]').fill('Synthetic outcome');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="new_view"]')}).locator('summary').click();
    await followForm.locator('[name="new_view"]').fill('Synthetic revised understanding');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="next_step"]')}).locator('summary').click();
    await followForm.locator('[name="next_step"]').fill('Synthetic new intention');
    await followForm.locator('button[type="submit"]').click();
    await page.locator('[data-psych-back="followups"]').click();
@@ -733,6 +739,34 @@ for (const [name, engine, options] of [
      await page.locator('[data-workspace-id="exercises"]').waitFor();
     }
    }
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="workbench"]').first().click();
+   const workbench=page.locator('#psychologyRoomWorkbenchForm');
+   assert.equal(await workbench.locator('textarea[required]').count(),0);
+   for(const field of ['situation','thoughts','feelings','body','actions','next_step']){
+    await workbench.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await workbench.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await workbench.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'En samtale eller melding');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   const follow=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   assert.equal(await follow.locator('textarea[required]').count(),0);
+   for(const field of ['tried','outcome','new_view','next_step']){
+    await follow.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await follow.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await follow.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].follow_ups[0].outcome),'Situasjonen ble lettere');
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="journal"]').first().click();
+   const journal=page.locator('#psychologyRoomJournalForm');
+   assert.equal(await journal.locator('textarea[required]').count(),0);
+   await journal.locator('input[name="reflection_choice"]').first().check();
+   assert.equal(await journal.locator('textarea').inputValue(),'');
+   await journal.locator('button[type="submit"]').click();
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
    await page.locator('[data-workspace-id="paths"]').click();
    await page.locator('[data-path-id="sju_dager_med_uro_v1"]').click();
    await page.locator('[data-start-path]').click();
