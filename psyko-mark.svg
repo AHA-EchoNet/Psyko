@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Psyko</title>
+  <rect width="64" height="64" rx="15" fill="#17283d"/>
+  <path d="M20 48V28a14 14 0 1 1 14 14h-4" fill="none" stroke="#83e0d6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="28" r="4.5" fill="#c5caff"/>
+</svg>
