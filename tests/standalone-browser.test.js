@@ -122,6 +122,7 @@ for(const [name,engine,options] of [
    for(const id of ['naerhet','kommunikasjon','grenser','konflikt','tilhorighet','trygghet']){
      await page.locator('[data-relationship-id="'+id+'"]').click();
      assert.equal(await page.locator('[data-relationship-choice]').count(),3);
+     assert.equal(await page.locator('[data-relationship-reveal]:visible').count(),0);
      const feedback=new Set();
      for(let i=0;i<3;i++){
        await page.locator('[data-relationship-choice="'+i+'"]').click();
@@ -129,6 +130,7 @@ for(const [name,engine,options] of [
        feedback.add(await page.locator('#relationship-feedback').innerText());
      }
      assert.equal(feedback.size,3);
+     assert.equal(await page.locator('[data-relationship-reveal]:visible').count(),2);
      assert.ok(await page.locator('[data-relationship-theory]').isVisible());
      await page.locator('[data-psych-back="relationships"]').click();
    }
@@ -416,8 +418,17 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-action="workbench"]').first().click();
    await page.locator('fieldset').filter({has:page.locator('textarea[name="situation"]')}).locator('summary').click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   assert.equal(await page.locator('[data-workbench-stage]:visible').count(),1);
+   await page.locator('[data-workbench-next]').click();
    await page.locator('fieldset').filter({has:page.locator('textarea[name="thoughts"]')}).locator('summary').click();
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
+   await page.locator('[data-workbench-prev]').click();
+   assert.equal(await page.locator('textarea[name="situation"]').inputValue(),'Synthetic paper boat test');
+   await page.locator('[data-workbench-next]').click();
+   assert.equal(await page.locator('textarea[name="thoughts"]').inputValue(),'Synthetic reflection');
+   for(let i=0;i<4;i++) await page.locator('[data-workbench-next]').click();
+   assert.equal(await page.locator('[data-workbench-stage]:visible').count(),1);
+   assert.equal(await page.locator('[data-workbench-step]').innerText(),'6 av 6');
    await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
    await page.reload();
@@ -770,8 +781,10 @@ for (const [name, engine, options] of [
    const workbench=page.locator('#psychologyRoomWorkbenchForm');
    assert.equal(await workbench.locator('textarea[required]').count(),0);
    for(const field of ['situation','thoughts','feelings','body','actions','next_step']){
+    assert.equal(await workbench.locator('[data-workbench-stage]:visible').count(),1);
     await workbench.locator('input[name="'+field+'_choice"]').first().check();
     assert.equal(await workbench.locator('textarea[name="'+field+'"]').inputValue(),'');
+    if(field!=='next_step') await workbench.locator('[data-workbench-next]').click();
    }
    await workbench.locator('button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'En samtale eller melding');
