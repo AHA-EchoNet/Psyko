@@ -2542,17 +2542,31 @@
     });
   }
 
+  // Choice-based self-reflection: answers are not graded or interpreted as a diagnosis.
+  function renderPracticeChoice(step, name) {
+    const choices = Array.isArray(step.choices) && step.choices.length ? step.choices : ["Gjennomført", "Delvis gjennomført", "Ønsker ikke å svare"];
+    return `<fieldset class="psychology-room-question"><legend>${escapeHtml(step.text || step)}</legend><div style="display:grid;gap:.6rem">${choices.map(choice => `<label style="display:flex;align-items:center;gap:.65rem;padding:.65rem;border:1px solid var(--psych-border, #405063);border-radius:.5rem"><input type="radio" name="${escapeHtml(name)}" value="${escapeHtml(choice)}" required><span>${escapeHtml(choice)}</span></label>`).join("")}</div></fieldset>`;
+  }
+
+  function renderOptionalPracticeNote(name = "reflection") {
+    return `<details><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Din utdyping (valgfritt)<textarea name="${escapeHtml(name)}" rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label></details>`;
+  }
+
   function renderExercise(exercise, context = null) {
     setActiveSection("practice");
     const isPathContext = context?.type === "path";
     const path = isPathContext ? findById(dataCache?.paths || [], context.pathId) : null;
     const contextText = path ? `Denne øvelsen hører til: ${path.title} – dag ${Number(context.dayNumber || 1)}` : "";
     const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton();
-    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form"><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p><ol class="psychology-room-steps">${(exercise.steps || []).map(step => `<li>${escapeHtml(step.text)}</li>`).join("")}</ol><label class="psychology-room-textarea-label">Kort refleksjon<textarea name="reflection" rows="5" required></textarea></label><button class="psychology-room-primary" type="submit">Lagre øvelse</button></form>`));
+    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form"><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p><p class="psychology-room-muted">Velg det som passer best. Du kan også velge å ikke svare. Du trenger ikke skrive noe.</p>${(exercise.steps || []).map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}${renderOptionalPracticeNote()}<button class="psychology-room-primary" type="submit">Fullfør øvelse</button></form>`));
     bindBack();
     document.getElementById("psychologyRoomExerciseForm")?.addEventListener("submit", event => {
       event.preventDefault();
-      const reflection = String(/** @type {any} */ (event.currentTarget).elements.reflection?.value || "").trim();
+      const elements = /** @type {any} */ (event.currentTarget).elements;
+      const answers = (exercise.steps || []).map((step, index) => String(elements[`step_${index}`]?.value || ""));
+      if (answers.some((answer, index) => !answer || (Array.isArray(exercise.steps[index].choices) && !exercise.steps[index].choices.includes(answer)))) return;
+      const note = String(elements.reflection?.value || "").trim();
+      const reflection = [...answers.map((answer, index) => `${exercise.steps[index].text} → ${answer}`), ...(note ? [`Frivillig utdyping: ${note}`] : [])].join("\n");
       completeSession("exercise", exercise.id, exercise.title, Number(exercise.reward?.insight_points || 5), reflection, null, { returnPathId: path?.id || null, returnPhenomenonId: context?.type === "phenomenon" ? context.phenomenonId : null });
     });
   }
