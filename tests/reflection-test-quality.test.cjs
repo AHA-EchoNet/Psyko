@@ -35,3 +35,25 @@ test('v2 session preserves historical profile instead of combining scores',()=>{
  vm.runInNewContext(extract('  function completeSession(', '  function getLatestPathReflection(')+'\ncompleteSession("screening","test","Test",10,"",{test_revision:2,answers:{q:3},response_items:[{id:"q",text:"Question",value:3,label:"Stemmer delvis"}]});',ctx);
  assert.equal(profile.screening.restitusjon,75);assert.equal(stored.length,2);assert.equal(stored[0][1].test_revision,2);assert.equal(stored[0][1].response_items[0].text,'Question');
 });
+
+const journeyFactory=vm.runInNewContext(extract('  function createReflectionJourney(', '  function renderReflectionJourney(')+'\ncreateReflectionJourney',{recordReflectionTest:record});
+test('every journey requires answers, preserves edits and saves at most once',()=>{
+ for(const t of bank.tests){
+  const j=journeyFactory(t);
+  assert.equal(j.next(),false); assert.equal(j.finish(),null); assert.equal(j.select(6),false);
+  for(let i=0;i<5;i++){assert.equal(j.index,i);assert.equal(j.select(i+1),true);assert.equal(j.next(),true);}
+  assert.equal(j.answered,5);assert.equal(j.question,null);
+  j.edit(0);assert.equal(j.value,1);assert.equal(j.select(5),true);j.next();
+  for(let i=1;i<5;i++){assert.equal(j.value,i+1);assert.equal(j.next(),true);}
+  const result=j.finish();assert.equal(result.response_items[0].value,5);
+  assert.equal(j.finish(),null);assert.equal(j.select(1),false);
+ }
+});
+test('all educational links point to actual existing content',()=>{
+ const p=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8')).phenomena;
+ const t=JSON.parse(fs.readFileSync('data/psychology/psychology_theories.json','utf8')).theories;
+ for(const item of bank.tests){
+  assert.ok(p.some(x=>x.id===item.learning_links.phenomenon_id));
+  assert.ok(t.some(x=>x.id===item.learning_links.theory_id));
+ }
+});
