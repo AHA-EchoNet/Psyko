@@ -61,7 +61,8 @@ button { cursor: pointer; }
 .psykorom-app .psychology-room-panel { background: var(--psyche-bg); }
 .psykorom-app .psychology-room-header,
 .psykorom-app .psychology-room-footer { background: #111b29; border-color: var(--psyche-border); backdrop-filter: none; -webkit-backdrop-filter: none; }
-.psykorom-app .psychology-room-header-logo { background: #1e3f80; border-color: #4065a9; color: #fff; border-radius: 10px; }
+.psykorom-app .psychology-room-header-logo { background: transparent; border: 0; border-radius: 10px; overflow: hidden; box-shadow: none; }
+.psykorom-app .psychology-room-header-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .psykorom-app .psychology-room-header .psychology-room-kicker { color: #a9b8d0; }
 .psykorom-app .psychology-room-hero { background: #16243b; border-color: #334663; border-radius: 14px; }
 .psykorom-app .psychology-room-hero::after { color: rgba(175, 197, 237, .06); }
