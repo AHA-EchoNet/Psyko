@@ -58,7 +58,7 @@ test('all educational links point to actual existing content',()=>{
  }
 });
 
-const followUp=vm.runInNewContext(extract('  function reflectionFollowUp(', '  function renderReflectionFollowUps(')+'\nreflectionFollowUp');
+const followUp=vm.runInNewContext(extract('  function reflectionFollowUp(', '  function renderTestAnswerFollowUps(')+'\nreflectionFollowUp');
 test('45 items have unique, answer-sensitive follow-ups without scoring',()=>{
  const prompts=[];
  for(const t of bank.tests){
