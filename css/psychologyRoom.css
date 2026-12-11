@@ -1581,3 +1581,11 @@
 .psychology-room-journey-review button[data-journey-edit] { text-align: left; min-width: 0; overflow-wrap: anywhere; }
 .psychology-room-journey-review button[data-journey-edit] span { display: block; }
 @media (max-width: 420px) { .psychology-room-journey { gap: 12px; } .psychology-room-journey-question legend { margin-bottom: 16px; } }
+
+/* Optional follow-up: the user chooses the topic, not an automatic ranking. */
+.psychology-room-followup-choices { display: grid; gap: 8px; }
+.psychology-room-followup-choices button { text-align: left; min-height: 44px; overflow-wrap: anywhere; }
+.psychology-room-followup-choices button span { display: block; margin-top: 4px; }
+.psychology-room-followup-choices button[aria-pressed="true"] { outline: 2px solid #709efa; outline-offset: -2px; }
+.psychology-room-followup [data-followup-panel]:not([hidden]) { display: grid; gap: 12px; padding: 18px; background: #182536; border-radius: 12px; }
+.psychology-room-followup [data-followup-panel][hidden] { display: none; }
