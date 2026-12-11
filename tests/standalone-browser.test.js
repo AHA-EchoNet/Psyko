@@ -388,7 +388,9 @@ for(const [name,engine,options] of [
    assert.ok(await page.locator('.psychology-room-theory-detail').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="workbench"]').first().click();
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="situation"]')}).locator('summary').click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   await page.locator('fieldset').filter({has:page.locator('textarea[name="thoughts"]')}).locator('summary').click();
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
    await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
@@ -404,6 +406,199 @@ for(const [name,engine,options] of [
    assert.equal(await handoff.getAttribute('referrerpolicy'),'no-referrer');
    const selected=page.locator('#psychologyRoomAhaShareForm [name="selected_insight"]');
    assert.equal(await selected.inputValue(),'','private note must not be prefilled');
+   // Exercise the private archive using temporary synthetic data only.
+   await page.locator('[data-psych-nav="profile"]').click();
+   const archiveSnapshot=await page.evaluate(()=>{
+    const key=window.PsychologyRoom.storageKeys.workbench;
+    const mapKey=window.PsychologyRoom.storageKeys.innerMap;
+    const snapshot=[localStorage.getItem(key),localStorage.getItem(mapKey)];
+    const existing=JSON.parse(snapshot[0]);
+    existing[0].created_at="2026-01-01T10:00:00Z";
+    existing[0].follow_ups=[{id:"synthetic-follow",created_at:"2026-01-03T10:00:00Z",tried:"Synthetic rehearsal",outcome:"Synthetic unusual outcome"}];
+    existing.push({id:"synthetic-archive-second",created_at:"2026-02-02T10:00:00Z",situation:"Synthetic second note <script>unsafe</script>",thoughts:"A different view"});
+    localStorage.setItem(key,JSON.stringify(existing));
+    window.PsychologyRoom.toggleInnerMap(existing[0].id);
+    const group=window.PsychologyRoom.createInnerMapGroup("Synthetic group");
+    const groups=window.PsychologyRoom.getInnerMapGroups();
+    window.PsychologyRoom.setInnerMapGroup(existing[0].id,groups[0].id);
+    return snapshot;
+   });
+   // Read-only theme journey projects only explicitly assigned map groups.
+   const themeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const themeNetwork=external.length;
+   await page.locator('[data-open-theme-journeys]').click();
+   assert.equal(await page.locator('[data-theme-group]').count(),1);
+   await page.locator('[data-theme-group]').click();
+   assert.match(await page.locator('[data-theme-summary]').innerText(),/1 refleksjoner/);
+   assert.equal(await page.locator('#theme-note option').count(),1);
+   assert.match(await page.locator('.theme-focus').innerText(),/Synthetic paper boat/);
+   assert.ok(!(await page.locator('.theme-focus').innerText()).includes('Synthetic second note'));
+   await page.locator('.theme-stages [data-theme-stage="perspectives"]').click();
+   assert.match(await page.locator('.theme-focus').innerText(),/ikke valgt fagperspektiver/);
+   await page.locator('[data-theme-lenses]').click();
+   await page.locator('[data-psych-back^="note:"]').click();
+   await page.locator('[data-psych-back^="theme:"]').click();
+   assert.equal(await page.locator('.theme-stages [aria-current="step"]').getAttribute('data-theme-stage'),'perspectives');
+   await page.locator('.theme-stages [data-theme-stage="continuation"]').click();
+   assert.match(await page.locator('.theme-focus').innerText(),/1 tidligere oppfølginger/);
+   await page.locator('[data-theme-followup]').click();
+   assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
+   await page.locator('[data-psych-back^="theme:"]').click();
+   assert.equal(await page.locator('.theme-stages [aria-current="step"]').getAttribute('data-theme-stage'),'continuation');
+   await page.locator('.theme-stages [data-theme-stage="synthesis"]').click();
+   assert.match(await page.locator('.theme-focus').innerText(),/Hva har endret seg/);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),themeBefore);
+   assert.equal(external.length,themeNetwork);
+   await page.locator('[data-theme-list]').click();
+   await page.locator('[data-psych-back="profile"]').click();
+   await page.locator('[data-psych-overview-archive]').click();
+   const archiveBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const archiveNetwork=external.length;
+   assert.equal(await page.locator('[data-archive-open]').count(),2);
+   await page.locator('#archive-query').fill('UNUSUAL outcome');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('[data-archive-clear]').click();
+   await page.locator('#archive-group').selectOption('group-1');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('[data-archive-clear]').click();
+   await page.locator('#archive-from').fill('2026-02-01');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('#archive-to').fill('2026-01-01');
+   assert.equal(await page.locator('[data-archive-open]').count(),0);
+   assert.match(await page.locator('[data-archive-count]').innerText(),/Fra-dato/);
+   await page.locator('[data-archive-clear]').click();
+   await page.locator('#archive-follow').selectOption('yes');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('[data-archive-clear]').click();
+   await page.locator('#archive-map').selectOption('yes');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('[data-archive-clear]').click();
+   assert.ok(await page.locator('[data-archive-compare]').isDisabled());
+   await page.locator('[data-archive-select]').first().check();
+   await page.locator('[data-archive-select]').last().check();
+   await page.locator('[data-archive-compare]').click();
+   assert.equal(await page.locator('.archive-compare-grid article').count(),2);
+   assert.match(await page.locator('[data-archive-comparison]').innerText(),/Synthetic unusual outcome/);
+   assert.equal(await page.locator('[data-archive-comparison] script').count(),0);
+   await page.locator('[data-archive-unselect]').click();
+   assert.ok(!(await page.locator('[data-archive-comparison]').isVisible()));
+   await page.locator('[data-archive-open]').first().click();
+   await page.locator('[data-psych-back="archive"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),archiveBefore);
+   assert.equal(external.length,archiveNetwork);
+   // Follow-up queue: the last explicit note supersedes earlier intentions.
+   await page.evaluate(()=>{
+    const key=window.PsychologyRoom.storageKeys.workbench;
+    const notes=JSON.parse(localStorage.getItem(key));
+    notes[0].next_step="Synthetic obsolete intention";
+    notes[1].next_step="Synthetic current intention";
+    localStorage.setItem(key,JSON.stringify(notes));
+   });
+   await page.locator('[data-psych-nav="profile"]').click();
+   const threadBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const threadNetwork=external.length;
+   await page.locator('[data-psych-overview-followups]').click();
+   assert.equal(await page.locator('[data-followup-open]').count(),1);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic current intention/);
+   assert.ok(!(await page.locator('[data-followup-results]').innerText()).includes('Synthetic obsolete intention'));
+   await page.locator('#followup-filter').selectOption('none');
+   assert.equal(await page.locator('[data-followup-open]').count(),1);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Ingen ny intensjon/);
+   await page.locator('#followup-filter').selectOption('all');
+   await page.locator('#followup-sort').selectOption('old');
+   assert.match(await page.locator('.reflection-thread').first().innerText(),/Synthetic paper boat/);
+   await page.locator('#followup-filter').selectOption('planned');
+   await page.locator('[data-followup-open]').click();
+   assert.match(await page.locator('.reflection-continuation').innerText(),/Synthetic current intention/);
+   assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
+   assert.equal(await page.locator('#psychologyRoomWorkbenchFollowUpForm textarea[name="tried"]').inputValue(),'');
+   await page.locator('[data-psych-back="followups"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),threadBefore);
+   assert.equal(external.length,threadNetwork);
+   await page.locator('[data-followup-open]').click();
+   const followForm=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="tried"]')}).locator('summary').click();
+   await followForm.locator('[name="tried"]').fill('Synthetic changed plan');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="outcome"]')}).locator('summary').click();
+   await followForm.locator('[name="outcome"]').fill('Synthetic outcome');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="new_view"]')}).locator('summary').click();
+   await followForm.locator('[name="new_view"]').fill('Synthetic revised understanding');
+   await followForm.locator('fieldset').filter({has:page.locator('textarea[name="next_step"]')}).locator('summary').click();
+   await followForm.locator('[name="next_step"]').fill('Synthetic new intention');
+   await followForm.locator('button[type="submit"]').click();
+   await page.locator('[data-psych-back="followups"]').click();
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic new intention/);
+   assert.match(await page.locator('[data-followup-results]').innerText(),/Synthetic revised understanding/);
+   assert.ok(!(await page.locator('[data-followup-results]').innerText()).includes('Synthetic current intention'));
+   assert.equal(external.length,threadNetwork);
+   await page.evaluate(snapshot=>{
+    const keys=[window.PsychologyRoom.storageKeys.workbench,window.PsychologyRoom.storageKeys.innerMap];
+    keys.forEach((k,i)=>snapshot[i]===null?localStorage.removeItem(k):localStorage.setItem(k,snapshot[i]));
+   },archiveSnapshot);
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   const lensBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const lensNetwork=external.length;
+   await page.locator('[data-reflection-lenses]').click();
+   assert.equal(await page.locator('#lens-first option').count(),36);
+   assert.equal(await page.locator('[data-lens-card]').count(),0);
+   const lensIds=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
+   for(const id of lensIds){
+    await page.locator('#lens-first').selectOption(id);
+    assert.equal(await page.locator('[data-lens-card]').count(),1);
+    assert.equal(await page.locator('[data-lens-card] li').count(),2);
+   }
+   await page.locator('#lens-first').selectOption('fordypning_attribusjon');
+   await page.locator('#lens-second').selectOption('fordypning_stress');
+   assert.equal(await page.locator('[data-lens-card]').count(),2);
+   assert.ok(await page.locator('[data-lens-synthesis]').isVisible());
+   await page.locator('[data-lens-module]').first().click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back^="lens:"]').click();
+   assert.equal(await page.locator('#lens-first').inputValue(),'fordypning_attribusjon');
+   assert.equal(await page.locator('#lens-second').inputValue(),'fordypning_stress');
+   await page.locator('#lens-second').selectOption('fordypning_attribusjon');
+   assert.equal(await page.locator('[data-lens-card]').count(),1);
+   await page.locator('[data-lens-followup]').click();
+   assert.equal(await page.evaluate(()=>document.activeElement?.hasAttribute('data-followup-heading')),true);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),lensBefore);
+   assert.equal(external.length,lensNetwork);
+   // Explicit linking changes only the original note, never the selected perspective itself.
+   await page.locator('[data-reflection-lenses]').click();
+   await page.locator('#lens-first').selectOption('fordypning_stress');
+   await page.locator('[data-lens-add="stressvurdering"]').click();
+   assert.equal(await page.locator('[data-lens-remove="stressvurdering"]').count(),1);
+   assert.ok(await page.locator('[data-lens-add="stressvurdering"]').isDisabled());
+   assert.deepEqual(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].theory_ids),['stressvurdering']);
+   await page.locator('[data-psych-back^="note:"]').click();
+   assert.match(await page.locator('[data-reflection-link-count]').innerText(),/1 selvvalgte/);
+   await page.locator('[data-reflection-lenses]').click();
+   assert.equal(await page.locator('#lens-first').inputValue(),'fordypning_stress');
+   await page.locator('#lens-second').selectOption('fordypning_attribusjon');
+   await page.locator('[data-lens-add="hverdagsattribusjon_og_vaner"]').click();
+   assert.deepEqual(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].theory_ids),['stressvurdering','hverdagsattribusjon_og_vaner']);
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-overview-archive]').click();
+   await page.locator('#archive-theory').selectOption('stressvurdering');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('#archive-theory').selectOption('unlinked');
+   assert.equal(await page.locator('[data-archive-open]').count(),0);
+   await page.locator('[data-archive-clear]').click();
+   await page.locator('#archive-query').fill('mestringsressurser');
+   assert.equal(await page.locator('[data-archive-open]').count(),1);
+   await page.locator('[data-archive-open]').click();
+   await page.locator('[data-reflection-lenses]').click();
+   await page.locator('[data-lens-view="fordypning_attribusjon"]').click();
+   assert.equal(await page.locator('#lens-first').inputValue(),'fordypning_attribusjon');
+   await page.locator('[data-lens-remove="stressvurdering"]').click();
+   await page.locator('[data-lens-remove="hverdagsattribusjon_og_vaner"]').click();
+   assert.equal(await page.evaluate(()=>Object.hasOwn(window.PsychologyRoom.getWorkbenchEntries()[0],'theory_ids')),false);
+   await page.locator('[data-psych-back^="note:"]').click();
+   await page.locator('[data-psych-back="archive"]').click();
+   await page.locator('[data-psych-back="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),lensBefore);
+   assert.equal(external.length,lensNetwork);
    const beforeHandoff=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const externalBefore=external.length;
    await page.evaluate(()=>{
@@ -506,5 +701,156 @@ for(const [name,engine,options] of [
    } finally {await target.close();}
    assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
   }finally{await browser.close();}
+ });
+}
+
+for (const [name, engine, options] of [
+ ['Chromium', chromium, {viewport:{width:390,height:844}}],
+ ['iPad WebKit', webkit, devices['iPad Pro 11']]
+]) {
+ test(name+' all practice forms complete without writing', async()=>{
+  const browser=await engine.launch({headless:true});
+  try {
+   const page=await browser.newPage(options);
+   await page.goto(origin+'/');
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   const exerciseData=require('../data/psychology/psychology_exercises.json').exercises;
+   const toolData=require('../data/psychology/cbt_tools.json').tools;
+   for(const [workspace, itemAttr, formId, items] of [
+    ['exercises','exercise','#psychologyRoomExerciseForm',exerciseData],
+    ['tools','tool','#psychologyRoomToolForm',toolData]
+   ]) {
+    for(const item of items) {
+     await page.locator('[data-workspace-id="'+workspace+'"]').click();
+     await page.locator('[data-'+itemAttr+'-id="'+item.id+'"]').click();
+     const form=page.locator(formId);
+     await form.waitFor();
+     assert.equal(await form.locator('textarea[required],input[type="text"][required]').count(),0);
+     assert.equal(await form.locator('textarea').count(),1);
+     assert.equal(await form.locator('textarea').inputValue(),'');
+     const groups=form.locator('fieldset');
+     assert.equal(await groups.count(),item.steps.length+(item.reflection_questions||[]).length);
+     for(const group of await groups.all()) {
+      assert.ok(await group.locator('input[type="radio"]').count()>=3);
+      await group.locator('input[type="radio"]').first().check();
+     }
+     assert.equal(await form.evaluate(el=>el.checkValidity()),true);
+     await form.locator('button[type="submit"]').click();
+     await page.locator('[data-workspace-id="exercises"]').waitFor();
+    }
+   }
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="workbench"]').first().click();
+   const workbench=page.locator('#psychologyRoomWorkbenchForm');
+   assert.equal(await workbench.locator('textarea[required]').count(),0);
+   for(const field of ['situation','thoughts','feelings','body','actions','next_step']){
+    await workbench.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await workbench.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await workbench.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'En samtale eller melding');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-open-workbench]').first().click();
+   const follow=page.locator('#psychologyRoomWorkbenchFollowUpForm');
+   assert.equal(await follow.locator('textarea[required]').count(),0);
+   for(const field of ['tried','outcome','new_view','next_step']){
+    await follow.locator('input[name="'+field+'_choice"]').first().check();
+    assert.equal(await follow.locator('textarea[name="'+field+'"]').inputValue(),'');
+   }
+   await follow.locator('button[type="submit"]').click();
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].follow_ups[0].outcome),'Situasjonen ble lettere');
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-psych-action="journal"]').first().click();
+   const journal=page.locator('#psychologyRoomJournalForm');
+   assert.equal(await journal.locator('textarea[required]').count(),0);
+   await journal.locator('input[name="reflection_choice"]').first().check();
+   assert.equal(await journal.locator('textarea').inputValue(),'');
+   await journal.locator('button[type="submit"]').click();
+   await page.locator('[data-workspace-id="exercises"]').waitFor();
+   const paths=require('../data/psychology/psychology_paths.json').paths;
+   assert.equal(paths.length,6);
+   assert.equal(paths.reduce((total,path)=>total+path.days.length,0),42);
+   for(const path of paths){
+    await page.locator('[data-psych-nav="home"]').click();
+    await page.locator('[data-workspace-id="paths"]').click();
+    await page.locator('[data-path-id="'+path.id+'"]').click();
+    await page.locator('[data-start-path]').click();
+    for(const day of path.days){
+     assert.match(await page.locator('.psychology-room-active-day h4').innerText(),new RegExp('Dag '+day.day+':'));
+     const choice=page.locator('#psychologyRoomDayChoice');
+     const note=page.locator('#psychologyRoomDayReflection');
+     assert.deepEqual(await choice.locator('option').evaluateAll(els=>els.map(el=>el.value)),['',...day.choices]);
+     assert.equal(await note.inputValue(),'');
+     assert.equal(await note.getAttribute('required'),null);
+     // Empty answers cannot advance. Declining to answer is a valid selection.
+     await page.locator('[data-complete-path-day]').click();
+     assert.equal(await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id).current_day,path.id),day.day);
+     const selected=day.day%2===0?'Ønsker ikke å svare':day.choices[0];
+     await choice.selectOption(selected);
+     if(day.day===1){
+      await page.locator('[data-save-day-reflection]').click();
+      assert.equal(await choice.inputValue(),selected);
+      assert.equal(await note.inputValue(),'');
+     }
+     await page.locator('[data-complete-path-day]').click();
+     const progress=await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id),path.id);
+     assert.deepEqual(progress.completed_days,path.days.slice(0,day.day).map(item=>item.day));
+    }
+    const progress=await page.evaluate(id=>window.PsychologyRoom.getPathProgress(id),path.id);
+    assert.ok(progress.completed_at);
+    assert.ok(progress.reward_claimed_at);
+    assert.equal(await page.locator('[data-complete-path-day]').count(),0);
+   }
+  } finally { await browser.close(); }
+ });
+}
+
+for (const [name,engine,options] of [
+ ['desktop Chromium',chromium,{viewport:{width:1440,height:900}}],
+ ['mobile Chromium',chromium,{viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]) {
+ test(name+' reflection journey saves only after review',async()=>{
+  const browser=await engine.launch({headless:true});
+  try {
+   const context=await browser.newContext(options),page=await context.newPage();
+   const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+   await page.goto(origin+'/');
+   await page.locator('.psychology-room-hero-secondary').click();
+   const before=await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1'));
+   await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
+   assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
+   assert.ok(await page.locator('[data-journey-next]').isDisabled());
+   for(let i=0;i<5;i++){
+    assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    await page.locator('input[name="journey-answer"][value="3"]').check();
+    await page.locator('[data-journey-next]').click();
+   }
+   assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),before);
+   assert.equal(await page.locator('[data-journey-edit]').count(),5);
+   await page.locator('[data-journey-edit="4"]').click();
+   assert.ok(await page.locator('input[name="journey-answer"][value="3"]').isChecked());
+   await page.locator('input[name="journey-answer"][value="5"]').check();
+   await page.locator('[data-journey-next]').click();
+   assert.match(await page.locator('[data-journey-edit="4"]').innerText(),/Stemmer svært godt/);
+   await page.locator('[data-journey-save]').click();
+   const result=await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).at(-1));
+   assert.equal(result.test_revision,2);
+   assert.equal(result.response_items[4].value,5);
+   assert.equal(result.dimensions,undefined);
+   assert.equal(await page.locator('[data-journey-phenomenon]').count(),1);
+   assert.equal(await page.locator('[data-journey-theory]').count(),1);
+   await page.locator('[data-journey-workbench]').click();
+   assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('.psychology-room-hero-secondary').click();
+   await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
+   await page.locator('input[name="journey-answer"][value="1"]').check();
+   await page.locator('[data-journey-exit]').click();
+   assert.equal(await page.locator('[data-test-id]').count(),9);
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).length),1);
+   assert.deepEqual(errors,[]);
+  } finally {await browser.close();}
  });
 }

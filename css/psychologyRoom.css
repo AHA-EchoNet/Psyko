@@ -1553,3 +1553,31 @@
   min-height: 20px;
   overflow-wrap: anywhere;
 }
+
+/* Reflection response labels must stay readable on narrow touch screens. */
+#psychologyRoomTestForm .psychology-room-scale label { text-align: center; gap: 4px; cursor: pointer; }
+#psychologyRoomTestForm .psychology-room-scale label span:last-child { font-size: .85rem; line-height: 1.3; overflow-wrap: anywhere; }
+#psychologyRoomTestForm .psychology-room-scale label:has(input:checked) { outline: 2px solid #709efa; outline-offset: -2px; }
+@media (max-width: 560px) {
+  #psychologyRoomTestForm .psychology-room-scale { grid-template-columns: 1fr; gap: 6px; }
+  #psychologyRoomTestForm .psychology-room-scale label { grid-template-columns: auto auto 1fr; justify-items: start; text-align: left; min-height: 44px; padding: 8px 12px; }
+  #psychologyRoomTestForm .psychology-room-scale label span:last-child { font-size: 1rem; }
+}
+
+/* A focused reflection journey, not a wall of form fields. */
+.psychology-room-journey { max-width: 680px; margin: 0 auto; display: grid; gap: 18px; padding: clamp(8px, 3vw, 32px) 0; }
+.psychology-room-journey-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.psychology-room-journey progress { width: 100%; height: 8px; accent-color: #709efa; }
+.psychology-room-journey-question { min-width: 0; margin: 0; padding: 0; border: 0; }
+.psychology-room-journey-question legend { max-width: 100%; font-size: clamp(1.35rem, 3vw, 2rem); line-height: 1.35; font-weight: 650; padding: 0; margin-bottom: 24px; overflow-wrap: anywhere; }
+.psychology-room-journey-options { display: grid; gap: 9px; }
+.psychology-room-journey-options label { display: flex; gap: 14px; align-items: center; min-height: 48px; padding: 10px 16px; box-sizing: border-box; border: 1px solid #43536b; border-radius: 12px; background: #182536; color: #eef2fa; cursor: pointer; }
+.psychology-room-journey-options input { accent-color: #709efa; width: 20px; height: 20px; flex-shrink: 0; }
+.psychology-room-journey-options label:has(input:checked) { border-color: #8cb4ff; background: #213c68; }
+.psychology-room-journey-actions { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+.psychology-room-journey-actions button { min-height: 44px; }
+.psychology-room-journey-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.psychology-room-journey-review { display: grid; gap: 10px; }
+.psychology-room-journey-review button[data-journey-edit] { text-align: left; min-width: 0; overflow-wrap: anywhere; }
+.psychology-room-journey-review button[data-journey-edit] span { display: block; }
+@media (max-width: 420px) { .psychology-room-journey { gap: 12px; } .psychology-room-journey-question legend { margin-bottom: 16px; } }
