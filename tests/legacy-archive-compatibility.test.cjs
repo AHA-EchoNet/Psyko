@@ -90,3 +90,24 @@ test('actual old complete archive import rolls back a simulated partial-write fa
   assert.ok(keys.every(k=>dest.getItem(k)===null));
   assert.equal(dest.getItem('unrelated'),'keep');
 });
+
+// Both versions are executed using actual encryption with synthetic fixtures.
+test('legacy readers reject linked v2 payloads without overwriting any stores',async()=>{
+ const linked=[{...notes[0],theory_ids:['stressvurdering','future_theory']},notes[1]],source=storage({...raw,[NOTE]:JSON.stringify(linked)});
+ for(const [exportName,restoreName] of [['exportEncrypted','restoreEncrypted'],['exportFullEncrypted','restoreFullEncrypted']]){
+  const file=await current[exportName](source,password),dest=storage({unrelated:'keep'});
+  await assert.rejects(legacy[restoreName](dest,file.text,password),e=>e.code==='invalid_backup');
+  assert.ok(keys.every(k=>dest.getItem(k)===null));assert.equal(dest.getItem('unrelated'),'keep');
+  await current[restoreName](dest,file.text,password);assert.deepEqual(JSON.parse(dest.getItem(NOTE)),linked);
+ }
+});
+test('document the older-tab standard export limitation; it never mutates the source',async()=>{
+ const linked=[{...notes[0],theory_ids:['stressvurdering']},notes[1]],source=storage({...raw,[NOTE]:JSON.stringify(linked)});
+ const old=await legacy.exportEncrypted(source,password),dest=storage();
+ await current.restoreEncrypted(dest,old.text,password);
+ assert.deepEqual(JSON.parse(dest.getItem(NOTE)),notes);
+ assert.deepEqual(JSON.parse(source.getItem(NOTE)),linked);
+ const safe=await current.exportEncrypted(source,password),safeDest=storage();
+ await current.restoreEncrypted(safeDest,safe.text,password);
+ assert.deepEqual(JSON.parse(safeDest.getItem(NOTE)),linked);
+});
