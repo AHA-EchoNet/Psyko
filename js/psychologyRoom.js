@@ -134,6 +134,100 @@
       (paths[kind] || paths.home) + '</svg>';
   }
 
+  function workspaceMark(id) {
+    const marks = {
+      "phenomena": [
+        "#183747",
+        "#8fe2dc",
+        "<circle cx=\"16\" cy=\"16\" r=\"3\" fill=\"currentColor\"/><ellipse cx=\"16\" cy=\"16\" rx=\"11\" ry=\"6\" transform=\"rotate(-45 16 16)\"/><ellipse cx=\"16\" cy=\"16\" rx=\"11\" ry=\"6\" transform=\"rotate(45 16 16)\"/>"
+      ],
+      "theories": [
+        "#263651",
+        "#afc6ff",
+        "<path d=\"M16 8c-4-3-8-3-11-1v16c4-2 8-1 11 2 3-3 7-4 11-2V7c-3-2-7-2-11 1zM16 8v17M8 12l5 1M19 13l5-1\"/>"
+      ],
+      "academy": [
+        "#34304d",
+        "#d2c3ff",
+        "<path d=\"m3 12 13-7 13 7-13 7zM8 15v8c5 4 11 4 16 0v-8M28 13v9\"/><circle cx=\"28\" cy=\"24\" r=\"1.5\" fill=\"currentColor\"/>"
+      ],
+      "library": [
+        "#243951",
+        "#b1d0f7",
+        "<path d=\"M6 6h5v20H6zM14 6h5v20h-5zM22 7l4-1 3 19-4 1zM8 10h1M16 10h1\"/>"
+      ],
+      "knowledge": [
+        "#193b43",
+        "#8fe2dc",
+        "<path d=\"M16 4v5m0 14v5M4 16h5m14 0h5M7.5 7.5l4 4m9 9 4 4m0-17-4 4m-9 9-4 4\"/><path d=\"m16 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2z\" fill=\"currentColor\" stroke=\"none\"/>"
+      ],
+      "lab": [
+        "#253d48",
+        "#a0e1c8",
+        "<path d=\"M12 5h8M13 5v9L6 25q-1 2 2 2h16q3 0 2-2l-7-11V5M10 20h12\"/><circle cx=\"17\" cy=\"23\" r=\"1.5\" fill=\"currentColor\"/>"
+      ],
+      "workbench": [
+        "#3d3346",
+        "#f0c4df",
+        "<path d=\"M6 7h16v14H12l-6 5zM12 11h6m-6 5h5M23 12h3v10l-4-3\"/>"
+      ],
+      "relationships": [
+        "#403342",
+        "#f2bfd2",
+        "<path d=\"M16 10a7 7 0 1 0 0 12 7 7 0 1 0 0-12z\"/><circle cx=\"11\" cy=\"16\" r=\"2\" fill=\"currentColor\"/><circle cx=\"21\" cy=\"16\" r=\"2\" fill=\"currentColor\"/>"
+      ],
+      "tools": [
+        "#39414b",
+        "#c8d8f0",
+        "<path d=\"M6 7h20v18H6zM10 12h12M10 16h12M10 20h12\"/><circle cx=\"13\" cy=\"12\" r=\"2\" fill=\"currentColor\"/><circle cx=\"20\" cy=\"16\" r=\"2\" fill=\"currentColor\"/><circle cx=\"15\" cy=\"20\" r=\"2\" fill=\"currentColor\"/>"
+      ],
+      "exercises": [
+        "#394737",
+        "#c2e6a8",
+        "<path d=\"M3 17h6l4-8 6 14 4-6h6\"/><circle cx=\"16\" cy=\"16\" r=\"12\" stroke-opacity=\".35\"/>"
+      ],
+      "paths": [
+        "#463b2f",
+        "#f4d09b",
+        "<path d=\"M7 24c0-12 18 4 18-10 0-5-4-7-9-7\" stroke-dasharray=\"2.5 3\"/><circle cx=\"7\" cy=\"24\" r=\"3\"/><path d=\"M16 5v8m0-8h9l-3 3 3 3h-9\"/>"
+      ],
+      "journal": [
+        "#46364b",
+        "#e8c4f5",
+        "<path d=\"M6 5h15v22H6zM10 10h7m-7 5h6m-6 5h3M16 23l1-5 9-9 3 3-9 9z\"/>"
+      ],
+      "tests": [
+        "#304641",
+        "#a9e6ce",
+        "<circle cx=\"16\" cy=\"16\" r=\"11\"/><path d=\"M10 17l4 4 8-10\"/>"
+      ],
+      "profile": [
+        "#2a3c52",
+        "#b9d4ff",
+        "<circle cx=\"16\" cy=\"11\" r=\"5\"/><path d=\"M6 26v-2a10 10 0 0 1 20 0v2z\"/>"
+      ],
+      "inner-map": [
+        "#303653",
+        "#c3caff",
+        "<path d=\"m16 7-9 17h18zM16 7v12M7 24l9-5 9 5\"/><circle cx=\"16\" cy=\"7\" r=\"3\" fill=\"currentColor\"/><circle cx=\"7\" cy=\"24\" r=\"3\" fill=\"currentColor\"/><circle cx=\"25\" cy=\"24\" r=\"3\" fill=\"currentColor\"/><circle cx=\"16\" cy=\"19\" r=\"2.5\" fill=\"currentColor\"/>"
+      ],
+      "life": [
+        "#453b32",
+        "#f2cfa4",
+        "<path d=\"M10 5v22M10 9h14M10 16h9M10 23h14\"/><circle cx=\"10\" cy=\"9\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"16\" r=\"2.5\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"23\" r=\"2.5\" fill=\"currentColor\"/>"
+      ],
+      "development": [
+        "#2c4340",
+        "#a5e3c7",
+        "<path d=\"M5 26h22M7 23l7-8 5 3 8-12M20 6h7v7\"/><path d=\"M7 26v-3m7 3V15m5 11v-8\" stroke-opacity=\".4\"/>"
+      ]
+    };
+    const mark = Object.hasOwn(marks,id) ? marks[id] : null;
+    if (!mark) return navigationIcon('home');
+    const [background,foreground,shape] = mark;
+    return `<svg aria-hidden="true" viewBox="0 0 32 32" fill="none" color="${foreground}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="32" height="32" rx="8" fill="${background}" stroke="none"/>${shape}</svg>`;
+  }
+
   function mountApp() {
     let overlay = document.getElementById("psychologyRoomOverlay");
     if (overlay) return overlay;
@@ -2574,7 +2668,7 @@
       ]}
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
-    const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
+    const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${workspaceMark(item.id)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
     setContent(shell(`<div class="psyko-workspace-groups psyko-home-directory">${groups.map((group,i)=>`<section class="psyko-workspace-group" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
       <p class="psychology-room-safety-inline">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>`));
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
