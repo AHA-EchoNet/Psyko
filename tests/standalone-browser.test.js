@@ -184,7 +184,7 @@ for(const [name,engine,options] of [
    await page.locator('#knowledge-kind').selectOption('academy');
    assert.ok(await page.locator('[data-knowledge-open="academy:laring"]').isVisible());
    await page.locator('[data-knowledge-open="academy:laring"]').click();
-   assert.ok(await page.locator('#academy-quiz').isVisible());
+   assert.equal(await page.locator('#academy-quiz').count(),1);assert.equal(await page.locator('#academy-quiz').isVisible(),false);
    await page.locator('[data-psych-nav="home"]').click();
    await openWorkspace(page,'knowledge');
    await page.locator('[data-knowledge-topic="tilknytning"]').click();
@@ -280,7 +280,10 @@ for(const [name,engine,options] of [
     assert.equal(await reading.locator(':scope > section > p').count(),6);
     await reading.locator('summary').click();
     assert.ok(await reading.locator('a[href^="https://"]').count()>0);
-    assert.ok(await page.locator('#academy-quiz').isVisible());
+    assert.equal(await page.locator('#academy-quiz').count(),1);assert.equal(await page.locator('#academy-quiz').isVisible(),false);
+    await page.locator('[data-lesson-scene="practice"]').click();
+    assert.equal(await page.locator('[data-lesson-panel]:visible').count(),1);
+    assert.equal(await reading.isVisible(),false);
     const practice=page.locator('[data-academy-practice]');
     assert.equal(await practice.count(),1);
     await practice.locator('summary').click();
@@ -316,7 +319,9 @@ for(const [name,engine,options] of [
     const comparison=page.locator('[data-academy-comparison]');
     assert.equal(await comparison.count(),targets[id]?1:0);
     if(targets[id]){
+     await page.locator('[data-lesson-scene="compare"]').click();
      assert.ok(await comparison.isVisible());
+     assert.equal(await practice.isVisible(),false);
      assert.equal(await comparison.locator('h5').count(),4);
      const answer=comparison.locator('[data-comparison-answer]');
      assert.ok(!(await answer.locator('p').isVisible()));
@@ -326,7 +331,7 @@ for(const [name,engine,options] of [
      assert.equal(await link.getAttribute('data-comparison-module'),targets[id]);
      await link.click();
      assert.ok(await page.locator('[data-academy-reading]').isVisible());
-     assert.ok(await page.locator('#academy-quiz').isVisible());
+     assert.equal(await page.locator('#academy-quiz').count(),1);assert.equal(await page.locator('#academy-quiz').isVisible(),false);
     }
     await page.locator('[data-psych-back="academy"]').click();
    }
@@ -344,7 +349,15 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-academy-module="metode"]').click();
    assert.equal(await page.locator('[data-academy-theory]').count(),9);
+   await page.locator('[data-lesson-scene="quiz"]').click();
+   assert.equal(await page.locator('[data-lesson-panel]:visible').count(),1);
+   assert.equal(await page.evaluate(()=>document.activeElement.hasAttribute('data-lesson-heading')),true);
+   const beforeQuiz=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('input[name="academy_0"][value="1"]').check();
+   await page.locator('[data-lesson-scene="read"]').click();
+   await page.locator('[data-lesson-scene="quiz"]').click();
+   assert.equal(await page.locator('input[name="academy_0"][value="1"]').isChecked(),true);
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),beforeQuiz);
    await page.locator('input[name="academy_1"][value="1"]').check();
    await page.locator('#academy-quiz button[type="submit"]').click();
    assert.match(await page.locator('#academy-result').innerText(),/1 av 2/);
