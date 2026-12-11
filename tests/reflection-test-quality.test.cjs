@@ -57,3 +57,28 @@ test('all educational links point to actual existing content',()=>{
   assert.ok(t.some(x=>x.id===item.learning_links.theory_id));
  }
 });
+
+const followUp=vm.runInNewContext(extract('  function reflectionFollowUp(', '  function renderReflectionFollowUps(')+'\nreflectionFollowUp');
+test('45 items have unique, answer-sensitive follow-ups without scoring',()=>{
+ const prompts=[];
+ for(const t of bank.tests){
+  for(const q of t.questions){
+   const expected=q.follow_up;
+   assert.ok(expected.low && expected.mixed && expected.high);
+   prompts.push(expected.low,expected.mixed,expected.high);
+   for(let value=1;value<=5;value++){
+    const result={test_revision:t.revision,response_items:[{id:q.id,text:q.text,value,label:t.scale.labels[value]}]};
+    const f=followUp(t,result,q.id);
+    assert.equal(f.prompt,expected[value<=2?'low':value===3?'mixed':'high']);
+    assert.equal(f.label,t.scale.labels[value]);
+    assert.equal(followUp(t,result,'unknown'),null);
+    assert.equal(followUp(t,{...result,test_revision:1},q.id),null);
+    assert.equal(followUp(t,{...result,response_items:[{...result.response_items[0],text:'old wording'}]},q.id),null);
+   }
+   for(const value of [0,6,NaN,3.5,'4',null]){
+    assert.equal(followUp(t,{test_revision:t.revision,response_items:[{id:q.id,text:q.text,value}]},q.id),null);
+   }
+  }
+ }
+ assert.equal(prompts.length,135);assert.equal(new Set(prompts).size,135);
+});
