@@ -1050,9 +1050,9 @@
           <h4 tabindex="-1" data-followup-heading>Legg til en oppfølging</h4>
           ${continuation.step?`<aside class="reflection-continuation"><h5>Dette valgte du sist å undersøke eller prøve</h5><p>${escapeHtml(continuation.step)}</p><p class="psychology-room-muted">Du kan ha prøvd det, ombestemt deg eller latt spørsmålet ligge. Notatet er en påminnelse, ikke en oppgave du må fullføre.</p></aside>`:"<p class=\"psychology-room-muted\">Det siste notatet inneholder ikke et nytt neste steg. Du kan fortsatt følge opp hvis du ønsker.</p>"}
           <p class="psychology-room-muted">Velg svar. Du kan utdype frivillig, men trenger ikke skrive noe.</p>
-          ${["tried", "outcome", "new_view", "next_step"].map(field => renderReflectionChoice(field, field === "next_step" ? "Hva vil du eventuelt prøve videre?" : "")).join("")}
+          ${renderReflectionSteps(FOLLOWUP_FIELDS,true)}
           <p class="psychology-room-privacy">Oppfølgingen lagres sammen med dette notatet bare i denne nettleseren. Den gir ingen skår, diagnose eller Civication-kompetanse.</p>
-          <button class="psychology-room-primary" type="submit">Lagre oppfølging</button>
+          <button class="psychology-room-primary" type="submit" hidden>Lagre oppfølging</button>
         </form>
         <section class="psychology-room-note-section" aria-labelledby="psychologyRoomAhaShareHeading">
           <h4 id="psychologyRoomAhaShareHeading">Kopier en selvvalgt innsikt</h4>
@@ -1116,11 +1116,12 @@
         if (path) renderPathDetail(path);
       });
     });
-    document.getElementById("psychologyRoomWorkbenchFollowUpForm")?.addEventListener("submit", (event) => {
+    const followupForm=document.getElementById("psychologyRoomWorkbenchFollowUpForm");
+    const followupSteps=bindReflectionSteps(followupForm,FOLLOWUP_FIELDS,["tried","outcome"]);
+    followupForm?.addEventListener("submit", (event) => {
       event.preventDefault();
-      const form = /** @type {HTMLFormElement} */ (event.currentTarget);
-      const values = Object.fromEntries(["tried", "outcome", "new_view", "next_step"]
-        .map((field) => [field, readReflectionChoice(form, field)]));
+      const values=followupSteps?.prepareSave();
+      if(!values)return;
       const result = saveWorkbenchFollowUp(entry.id, values);
       if (!result.saved) {
         window.showToast?.(result.reason === "required_fields" ? "Velg svar på hva du prøvde og hva som skjedde"
@@ -1483,6 +1484,58 @@
     return [choice, note].filter(Boolean).join(" – ");
   }
 
+  // One question at a time. Keep draft state in the mounted form only.
+  const WORKBENCH_FIELDS=Object.freeze(["situation","thoughts","feelings","body","actions","next_step"]);
+  const FOLLOWUP_FIELDS=Object.freeze(["tried","outcome","new_view","next_step"]);
+  const REFLECTION_STAGE_LABELS=Object.freeze({situation:"Situasjon",thoughts:"Tanker",feelings:"Følelser",body:"Kropp",actions:"Handling",next_step:"Neste steg",tried:"Hva jeg prøvde",outcome:"Hva skjedde",new_view:"Ny forståelse"});
+  function renderReflectionSteps(fields,followup=false){
+    const labels=fields.map(field=>REFLECTION_STAGE_LABELS[field]);
+    const total=fields.length+1;
+    return `<nav class="reflection-step-nav" aria-label="Refleksjonens deler">${[...labels,"Gjennomgå"].map((label,i)=>`<button type="button" data-reflection-jump="${i}" aria-current="${i===0?"step":"false"}"><span aria-hidden="true">${i+1}</span>${escapeHtml(label)}</button>`).join("")}</nav>
+      <p data-reflection-counter class="reflection-step-counter" role="status"></p>
+      ${fields.map((field,i)=>`<div class="reflection-step-panel" data-reflection-panel="${i}" ${i?"hidden":""}><h4 data-reflection-step-heading tabindex="-1">${escapeHtml(labels[i])}</h4>${renderReflectionChoice(field,followup&&field==="next_step"?"Hva vil du eventuelt prøve videre?":"")}</div>`).join("")}
+      <div class="reflection-step-panel" data-reflection-panel="${fields.length}" hidden><h4 data-reflection-step-heading tabindex="-1">Gjennomgå før du lagrer</h4><p>Dette er teksten som vil lagres i refleksjonen. Du kan endre hvert svar, eller la frivillige felt stå tomme.</p><dl data-reflection-review class="reflection-review"></dl></div>
+      <p data-reflection-validation role="status" aria-live="polite"></p>
+      <div class="reflection-step-controls"><button type="button" class="psychology-room-back" data-reflection-prev hidden>← Forrige</button><button type="button" class="psychology-room-primary" data-reflection-next>Neste →</button></div>
+      <p class="psychology-room-muted reflection-draft-notice">Trinnene er valgfrie. Utkastet finnes bare mens dette skjemaet er åpent; hvis du forlater verkstedet før lagring, forsvinner det. Trinn ${total} er gjennomgangen.</p>`;
+  }
+  function bindReflectionSteps(form,fields,required){
+    if(!form)return null;
+    let current=0;
+    const review=form.querySelector("[data-reflection-review]");
+    const validation=form.querySelector("[data-reflection-validation]");
+    const previous=form.querySelector("[data-reflection-prev]");
+    const next=form.querySelector("[data-reflection-next]");
+    const submit=form.querySelector('button[type="submit"]');
+    const values=()=>Object.fromEntries(fields.map(field=>[field,readReflectionChoice(form,field).trim().slice(0,2400)]));
+    function drawReview(){
+      const snapshot=values();
+      review.innerHTML=fields.map((field,i)=>`<div class="reflection-review-row"><dt>${escapeHtml(REFLECTION_STAGE_LABELS[field])}</dt><dd><p>${escapeHtml(snapshot[field]||"Ikke fylt ut")}</p><button type="button" class="psychology-room-back" data-reflection-edit="${i}">Endre</button></dd></div>`).join("");
+      review.querySelectorAll("[data-reflection-edit]").forEach(button=>button.addEventListener("click",()=>show(Number(button.dataset.reflectionEdit),true)));
+    }
+    function show(index,focus=false){
+      if(!Number.isInteger(index)||index<0||index>fields.length)return;
+      current=index;
+      form.querySelectorAll("[data-reflection-panel]").forEach(panel=>{panel.hidden=Number(panel.dataset.reflectionPanel)!==index;});
+      form.querySelectorAll("[data-reflection-jump]").forEach(button=>button.setAttribute("aria-current",Number(button.dataset.reflectionJump)===index?"step":"false"));
+      form.querySelector("[data-reflection-counter]").textContent="Trinn "+(index+1)+" av "+(fields.length+1);
+      validation.textContent="";
+      previous.hidden=index===0;next.hidden=index===fields.length;submit.hidden=index!==fields.length;
+      if(index===fields.length)drawReview();
+      if(focus)form.querySelector('[data-reflection-panel="'+index+'"] [data-reflection-step-heading]')?.focus();
+    }
+    form.querySelectorAll("[data-reflection-jump]").forEach(button=>button.addEventListener("click",()=>show(Number(button.dataset.reflectionJump),true)));
+    previous.addEventListener("click",()=>show(current-1,true));
+    next.addEventListener("click",()=>show(current+1,true));
+    show(0);
+    return {prepareSave(){
+      if(current!==fields.length){show(fields.length,true);validation.textContent="Kontroller utkastet før du trykker Lagre.";return null;}
+      const snapshot=values(),missing=required.find(field=>!snapshot[field]);
+      if(missing){show(fields.indexOf(missing),true);validation.textContent="Velg et svar, avstå eller skriv med egne ord før du lagrer.";return null;}
+      return snapshot;
+    }};
+  }
+
   function renderWorkbench() {
     setActiveSection("home");
     const recent = getWorkbenchEntries().slice(-1)[0] || null;
@@ -1494,20 +1547,21 @@
         <p class="psychology-room-muted">Skill det som skjedde fra tolkningen din. Du velger selv hvilket fenomen du vil lese om etterpå.</p>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
           <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
-          ${["situation", "thoughts", "feelings", "body", "actions", "next_step"].map(field => renderReflectionChoice(field)).join("")}
+          ${renderReflectionSteps(WORKBENCH_FIELDS)}
           <p class="psychology-room-privacy">Lagring skjer bare lokalt i nettleseren på denne enheten. Ingen svar sendes til Civication, brukes til diagnostikk eller gir kompetansepoeng.</p>
-          <button class="psychology-room-primary" type="submit">Lagre og utforsk fenomener →</button>
+          <button class="psychology-room-primary" type="submit" hidden>Lagre og utforsk fenomener →</button>
         </form>
         ${recent ? '<div class="psychology-room-workbench-recent"><span>Sist lagret refleksjon</span><strong>' +
           escapeHtml(recent.situation.slice(0, 180)) + '</strong></div>' : ""}
       </section>
     `));
     bindBack();
-    document.getElementById("psychologyRoomWorkbenchForm")?.addEventListener("submit", (event) => {
+    const workbenchForm=document.getElementById("psychologyRoomWorkbenchForm");
+    const workbenchSteps=bindReflectionSteps(workbenchForm,WORKBENCH_FIELDS,["situation"]);
+    workbenchForm?.addEventListener("submit", (event) => {
       event.preventDefault();
-      const form = /** @type {HTMLFormElement} */ (event.currentTarget);
-      const values = Object.fromEntries(["situation", "thoughts", "feelings", "body", "actions", "next_step"]
-        .map((field) => [field, readReflectionChoice(form, field)]));
+      const values=workbenchSteps?.prepareSave();
+      if(!values)return;
       const result = saveWorkbench(values);
       if (!result.saved) {
         window.showToast?.(result.reason === "situation_required"
