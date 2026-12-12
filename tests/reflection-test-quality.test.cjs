@@ -120,3 +120,30 @@ test('insight transfer uses only explicitly written fields and refuses blank or 
  assert.deepEqual(JSON.parse(JSON.stringify(calls)),[{situation:'own situation',thoughts:'own insight',next_step:'next'}]);
  assert.equal(saveInsight({situation:'x',thoughts:'y'},()=>({saved:false,reason:'storage_failed'})).reason,'storage_failed');
 });
+
+const historyFns=vm.runInNewContext(extract('  function reflectionHistoryEntries(', '  function renderTestHistory(')+'\n({reflectionHistoryEntries,comparableReflectionItems})');
+test('history accepts unique sessions and does not merge duplicate IDs or mutate storage',()=>{
+ const a={type:'screening',id:'one',source_id:'test',title:'Test'};
+ const b={...a,id:'two'},c={...a,id:'three'};
+ const raw=[a,b,c,{...c},{type:'journal',id:'four'},null];
+ const original=JSON.stringify(raw);
+ assert.equal(JSON.stringify(historyFns.reflectionHistoryEntries(raw).map(x=>x.id)),JSON.stringify(['two','one']));
+ assert.equal(JSON.stringify(raw),original);
+ assert.equal(historyFns.reflectionHistoryEntries(null).length,0);
+});
+test('historical comparison uses only identical wording and compatible revision, scale, and period',()=>{
+ for(const t of bank.tests){
+  const build=(id,v)=>({id,source_id:t.id,...record(t,{elements:Object.fromEntries(t.questions.map(q=>[q.id,{value:v}]))})});
+  for(let x=1;x<=5;x++)for(let y=1;y<=5;y++){
+   const a=build('one',x),b=build('two',y);
+   const before=JSON.stringify([a,b]);
+   const out=historyFns.comparableReflectionItems(a,b);
+   assert.equal(out.length,5);
+   assert.equal(out[0].first,t.scale.labels[x]);assert.equal(out[0].second,t.scale.labels[y]);
+   assert.equal(JSON.stringify([a,b]),before);
+   for(const bad of [{...b,id:'one'},{...b,source_id:'different'},{...b,test_revision:1},{...b,reference_period:'other'},{...b,response_items:[...b.response_items,b.response_items[0]]},{...b,response_items:[null,...b.response_items.slice(1)]},{...b,response_items:[{...b.response_items[0],label:'wrong'},...b.response_items.slice(1)]}])assert.equal(historyFns.comparableReflectionItems(a,bad).length,0);
+   const changed={...b,response_items:[{...b.response_items[0],text:'changed wording'},...b.response_items.slice(1)]};
+   assert.equal(historyFns.comparableReflectionItems(a,changed).length,4);
+  }
+ }
+});
