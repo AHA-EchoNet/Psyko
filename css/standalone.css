@@ -464,3 +464,10 @@ button { cursor: pointer; }
 @media(max-width:360px) {
   .psykorom-app .psychology-room-footer button { font-size: 10.5px; }
 }
+
+/* Psyko 5.8: theme navigation and read-only comparison. */
+.theme-context-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}.theme-note-switch{margin:16px 0 22px;}.theme-note-controls{display:flex;align-items:center;gap:8px;}.theme-note-controls select{flex:1;min-width:0;width:auto;margin:8px 0;}.theme-note-controls button{min-width:44px;min-height:48px;}.theme-note-controls button:disabled{opacity:.45;cursor:default;}.theme-compare{border-top:1px solid var(--psyche-border);padding:22px 0;margin-top:24px;}.theme-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}.theme-compare-grid article{min-width:0;border-left:2px solid #637eac;padding-left:14px;overflow-wrap:anywhere;}.theme-compare-grid h5{color:var(--psyche-muted);}.theme-compare-grid .theme-field h5{color:var(--psyche-text);}.theme-compare-grid .theme-field p{font-size:15px;}
+@media(max-width:540px){.theme-compare-grid{grid-template-columns:minmax(0,1fr);gap:16px;}.theme-note-controls{gap:5px;}}
+
+/* Psyko 5.9: selected map node, retains the existing six tools. */
+.psyko-map-inspector{margin:12px 0;padding:16px;border-left:3px solid #89b1ff;background:var(--psyche-surface,transparent);overflow-wrap:anywhere;}.psyko-map-inspector[hidden]{display:none!important;}.psyko-map-inspector h4{margin:6px 0 12px;}.psyko-map-inspector small{color:var(--psyche-muted);font-size:12px;}.psyko-map-inspector-actions{display:flex;flex-wrap:wrap;gap:8px;}.psyko-map-inspector-actions button{min-height:44px;}.psychology-room-map-node[aria-pressed=true]{outline:3px solid #89b1ff;outline-offset:3px;}
