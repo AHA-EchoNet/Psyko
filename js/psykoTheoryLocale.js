@@ -361,7 +361,7 @@ function createApi(labels){
  // Academy content is versioned public data. The original catalog remains canonical.
  const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id","module_ids","module_id","exam_id","order"]);
  function academyPaths(code){
-   return code==="en"?["data/psychology/locales/en/academy-modules.json"]:[];
+   return ["en","fr"].includes(code)?["data/psychology/locales/"+code+"/academy-modules.json"]:[];
  }
  function validateAcademyNode(a,b,keys=[]){
    if(Array.isArray(a)){
