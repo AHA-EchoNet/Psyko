@@ -2472,6 +2472,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Rasgos de personalidad y modelos de medición",
+      "goal": "Comprender las dimensiones continuas de los rasgos y las limitaciones de las mediciones individuales.",
+      "case": "En un proyecto ficticio de investigación se analizan respuestas a cuestionarios de distintas muestras. Los investigadores comparan patrones de rasgos.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué describe el modelo de los cinco grandes factores?",
+          "options": [
+            "Cinco tipos de personas mutuamente excluyentes.",
+            "Cinco diagnósticos clínicos.",
+            "Cinco dimensiones continuas de rasgos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los rasgos son dimensiones, no tipos fijos.",
+            "El modelo no es un manual diagnóstico.",
+            "Una persona puede ocupar distintas posiciones en varias dimensiones."
+          ]
+        },
+        {
+          "prompt": "¿Cuál es una pregunta metodológica pertinente?",
+          "options": [
+            "Si los patrones se repiten en distintos idiomas y muestras.",
+            "Si todas las personas reciben la misma puntuación.",
+            "Si una sola puntuación puede sustituir toda la demás información."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La replicación y la calidad de la medición son pertinentes para determinar el alcance del modelo.",
+            "Las diferencias individuales forman parte de lo que se investiga.",
+            "Una puntuación no abarca todos los aspectos de una persona."
+          ]
+        },
+        {
+          "prompt": "¿Qué no implica necesariamente una puntuación elevada en un rasgo?",
+          "options": [
+            "Que pertenece a una dimensión.",
+            "Que sabemos qué hará la persona en todas las situaciones.",
+            "Que la medición debe interpretarse a la luz del método."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La puntuación del rasgo se describe a lo largo de una dimensión.",
+            "Los factores situacionales y otros factores son relevantes para las acciones concretas.",
+            "El método de medición siempre debe orientar la interpretación."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La personalidad en dimensiones",
+            "paragraphs": [
+              "El modelo de los cinco grandes factores organiza las descripciones de la personalidad en cinco dimensiones amplias: extraversión, amabilidad, responsabilidad, neuroticismo y apertura a la experiencia. Estas dimensiones describen variaciones entre personas, no cinco tipos separados. Una persona puede, por ejemplo, ser descrita como sociable en algunos contextos y reservada en otros.",
+              "Un rasgo es un resumen estadístico de patrones entre observaciones. No es una medición directa de un órgano interno ni una explicación exhaustiva de quién es una persona."
+            ]
+          },
+          {
+            "title": "Cómo se investiga la estructura de los rasgos",
+            "paragraphs": [
+              "El análisis factorial examina la covariación entre numerosas descripciones o respuestas a cuestionarios. Los investigadores evalúan si un número menor de dimensiones puede reproducir el patrón de respuestas. También deben investigar la fiabilidad y la validez de la medición y si la estructura se repite en otras muestras.",
+              "Los autoinformes y los informes de otras personas pueden proporcionar información diferente. Por ello, un estudio debe aclarar quién describió la conducta, a qué situaciones se refieren las preguntas y cómo se calcularon los resultados."
+            ]
+          },
+          {
+            "title": "La descripción no es el destino",
+            "paragraphs": [
+              "HEXACO representa una organización alternativa de los rasgos de personalidad. El hecho de que distintos modelos puedan describir patrones parcialmente coincidentes ilustra por qué los investigadores deben evaluar los modelos a partir de los datos en lugar de tratar una clasificación como un conjunto de categorías dadas por la naturaleza.",
+              "En un caso ficticio, el estudiante debe distinguir la descripción de una conducta recurrente de la explicación de una acción concreta. Las puntuaciones de personalidad no son diagnósticos ni proporcionan una base para jerarquizar a las personas."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas perspectivas pueden esclarecer la variación en las acciones y los juicios. No tienen por qué ser incompatibles, aunque prioricen diferentes niveles de explicación.",
+        "difference": "El modelo de los cinco grandes factores describe diferencias individuales en dimensiones relativamente estables. La teoría de la identidad social investiga cómo la identificación con grupos puede influir en los juicios en contextos concretos.",
+        "synthesis": "Una persona puede mostrar un patrón relativamente estable de actividad social mientras las normas grupales influyen en su conducta en una situación concreta. La interacción entre los rasgos y la pertenencia grupal puede investigarse empíricamente.",
+        "question": "¿Cómo podría un estudio investigar si los cambios en la pertenencia grupal afectan a la cooperación con independencia de los perfiles de rasgos de las personas participantes?",
+        "model_answer": "Mide los rasgos con un instrumento bien fundamentado, varía la condición grupal y compara las medidas de cooperación. También es necesario investigar si las personas se identifican realmente con el grupo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Rasgos en diferentes muestras",
+        "stages": [
+          {
+            "evidence": "Un cuestionario revela cinco factores en un idioma, pero una estructura diferente en otro.",
+            "prompt": "¿Cómo debería investigarse la diferencia?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Forzar ambos conjuntos de datos a encajar en cinco categorías.",
+                "feedback": "Esto podría ocultar diferencias reales de medición."
+              },
+              {
+                "label": "Jerarquizar los grupos según la calidad de su personalidad.",
+                "feedback": "Las dimensiones de los rasgos no constituyen una escala de valor humano."
+              },
+              {
+                "label": "Investigar la traducción, la invariancia de medida y las estructuras alternativas.",
+                "feedback": "Esto ayuda a establecer si las puntuaciones tienen significados comparables."
+              }
+            ]
+          },
+          {
+            "evidence": "Una persona obtiene una puntuación elevada en extraversión, pero participa poco en una reunión.",
+            "prompt": "¿Qué puede afirmarse razonablemente?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Los rasgos y la conducta en situaciones concretas no son idénticos.",
+                "feedback": "Un patrón estadístico no predice necesariamente cada acción."
+              },
+              {
+                "label": "El modelo de rasgos ha sido refutado.",
+                "feedback": "Una sola observación no determina la validez del modelo."
+              },
+              {
+                "label": "La persona está ocultando su verdadera personalidad.",
+                "feedback": "No hay base para esa interpretación de sus motivos."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Se trata de un acontecimiento aislado o de un patrón recurrente en distintas situaciones?",
+          "¿Qué factores situacionales podrían explicar la variación sin utilizar una etiqueta de personalidad?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "Una persona obtiene una puntuación elevada en una dimensión de rasgo de un cuestionario. ¿Qué interpretación es defendible?",
+          "options": [
+            "La puntuación muestra a qué tipo fijo de personalidad pertenece siempre la persona.",
+            "La puntuación determina cómo reaccionará la persona en todas las situaciones.",
+            "La puntuación describe un rasgo medido, no una predicción segura de cada acción."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. La puntuación describe un rasgo medido, no una predicción segura de cada acción.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. La puntuación describe un rasgo medido, no una predicción segura de cada acción.",
+            "Correcto. La puntuación describe un rasgo medido, no una predicción segura de cada acción. Esto aplica el principio del objetivo de aprendizaje del módulo."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_trekk_critical_01",
+          "prompt": "Una medida de rasgo predice una acción en una muestra, pero no en otra. ¿Qué seguimiento es científicamente pertinente?",
+          "options": [
+            "Investigar la comparabilidad de la medida, el contexto y la incertidumbre en ambas muestras.",
+            "Combinar las muestras y suponer que la media se aplica a cada individuo.",
+            "Rechazar todos los modelos de rasgos porque varía un resultado."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las diferencias pueden reflejar tanto las condiciones de medición como la situación; los hallazgos limitados requieren más comprobaciones.",
+            "Reconsidera los límites de la investigación. Las diferencias pueden reflejar tanto las condiciones de medición como la situación; los hallazgos limitados requieren más comprobaciones.",
+            "Reconsidera los límites de la investigación. Las diferencias pueden reflejar tanto las condiciones de medición como la situación; los hallazgos limitados requieren más comprobaciones."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Percepción, expectativa y contexto",
+      "goal": "Comparar posibles explicaciones de cómo el contexto influye en las impresiones sensoriales.",
+      "case": "En un experimento ficticio, se presenta la misma figura ambigua en dos contextos visuales diferentes.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué pueden investigar los investigadores?",
+          "options": [
+            "Si el contexto visual influye en cómo se percibe la figura.",
+            "Si las personas participantes tienen un trastorno mental determinado.",
+            "Si todas las impresiones sensoriales son poco fiables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El contexto puede variarse sistemáticamente manteniendo constante la figura.",
+            "Una tarea perceptiva no proporciona una base para una evaluación clínica.",
+            "Un experimento limitado no justifica una afirmación tan general."
+          ]
+        },
+        {
+          "prompt": "Si la expectativa influye en la respuesta, ¿qué pregunta queda abierta?",
+          "options": [
+            "Si alguien respondió a la tarea.",
+            "Si otras teorías también pueden explicar el resultado.",
+            "Si el experimento incluía una figura."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las respuestas pueden registrarse directamente.",
+            "Varias teorías pueden ser compatibles con el mismo resultado.",
+            "La figura forma parte del diseño experimental."
+          ]
+        },
+        {
+          "prompt": "¿Qué no nos dice por sí sola una ilusión óptica?",
+          "options": [
+            "Cómo se percibió una figura concreta.",
+            "Que la percepción puede investigarse.",
+            "Cómo comprende una persona la realidad en general."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La impresión específica puede describirse.",
+            "La tarea puede utilizarse para una investigación delimitada.",
+            "Una única ilusión no proporciona una base para una evaluación general de una persona."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sensación, información e interpretación",
+            "paragraphs": [
+              "La percepción se refiere a cómo el entorno se hace accesible mediante los sentidos y la acción. Una figura ambigua puede percibirse de distintas maneras aunque sus líneas visibles permanezcan inalteradas. Esto ilustra la diferencia entre un estímulo físico y una experiencia perceptiva.",
+              "Helmholtz destacó la importancia de la interpretación en condiciones de incertidumbre. Gibson, por el contrario, investigó cómo la información del entorno puede ser directamente accesible mediante la exploración activa. Estas perspectivas ofrecen diferentes explicaciones de cómo se orientan las personas."
+            ]
+          },
+          {
+            "title": "Expectativas y modelos predictivos",
+            "paragraphs": [
+              "Los modelos predictivos proponen que las expectativas desempeñan un papel en el procesamiento de la información sensorial. Cuando la información difiere de una expectativa, el modelo puede describir una señal pertinente para el procesamiento posterior. Sin embargo, esta explicación debe traducirse en hipótesis concretas.",
+              "En un experimento en el aula, dos grupos pueden ver la misma figura ambigua después de recibir diferentes claves contextuales. Una diferencia en las respuestas puede demostrar la importancia del contexto, pero no establece por sí sola qué mecanismo del sistema nervioso explica el resultado."
+            ]
+          },
+          {
+            "title": "¿Cómo pueden distinguirse las explicaciones contrapuestas?",
+            "paragraphs": [
+              "El enfoque de Gibson destaca la información en la interacción entre la persona y el entorno. Por tanto, los diseños de investigación pueden variar tanto la información sensorial disponible como las oportunidades de exploración activa. Otros experimentos varían las expectativas y miden las respuestas a estímulos concretos.",
+              "La revisión de Walsh y colaboradores analiza si los hallazgos neurofisiológicos permiten distinguir los modelos predictivos de otras explicaciones. Formula dos posibles explicaciones para una misma observación y describe qué información adicional podría ayudar a distinguirlas."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Ambas perspectivas investigan cómo se utiliza la información durante las actividades en curso. La atención y las condiciones de la tarea pueden ser pertinentes para ambos tipos de procesos.",
+        "difference": "Las teorías de la percepción examinan cómo la información sensorial da lugar a percepciones del entorno o permite acceder a ellas. Los modelos de memoria de trabajo examinan la información temporalmente disponible que se mantiene y procesa durante las tareas.",
+        "synthesis": "Un experimento puede investigar si una impresión visual se percibe de manera diferente cuando la persona debe mantener simultáneamente disponible otra información. La diferencia puede esclarecer una interacción sin equiparar la percepción con la memoria de trabajo.",
+        "question": "Una persona reconoce inmediatamente una figura, pero no puede describirla después de una breve distracción. ¿Qué procesos podrían haber contribuido?",
+        "model_answer": "La primera respuesta puede esclarecer la percepción, mientras que la tarea posterior también requiere retención y recuperación. Controla la distracción, la exposición y las exigencias de respuesta antes de atribuir la diferencia a un mecanismo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La figura ambigua",
+        "stages": [
+          {
+            "evidence": "La misma figura se muestra después de dos imágenes contextuales y provoca descripciones diferentes.",
+            "prompt": "¿Cómo se aísla la condición contextual?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Cambiar también el tamaño de la figura.",
+                "feedback": "El estímulo físico y el contexto se convierten en factores confundidos."
+              },
+              {
+                "label": "Mantener idéntica la figura y variar sistemáticamente el contexto.",
+                "feedback": "Esto hace que la diferencia de respuestas aporte más información sobre el contexto."
+              },
+              {
+                "label": "Permitir que las personas lean las respuestas de las demás.",
+                "feedback": "La influencia social se convierte entonces en otra posible explicación."
+              }
+            ]
+          },
+          {
+            "evidence": "Una medición cerebral muestra una respuesta más intensa ante una imagen inesperada.",
+            "prompt": "¿Qué investigación posterior resulta más informativa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Declarar demostrado todo el procesamiento predictivo.",
+                "feedback": "Una diferencia en la respuesta admite varias explicaciones posibles."
+              },
+              {
+                "label": "Rechazar todas las mediciones neuronales.",
+                "feedback": "Pueden ser pertinentes cuando se evalúan frente a alternativas."
+              },
+              {
+                "label": "Derivar predicciones diferentes para la expectativa, la adaptación y la atención.",
+                "feedback": "Esto permite comparar empíricamente explicaciones contrapuestas del mecanismo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué estaba disponible para los sentidos y qué constituía una interpretación de la impresión?",
+          "¿Cómo podría un contexto diferente producir una percepción distinta?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "Una figura idéntica se percibe de manera diferente cuando cambia el fondo. ¿Qué permite investigar esto?",
+          "options": [
+            "Cómo influye el contexto visual en la interpretación de la figura.",
+            "Si las personas participantes perciben generalmente la realidad de forma incorrecta.",
+            "Si una teoría de la percepción ha sido confirmada definitivamente sin controles adicionales."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Se trata de cómo influye el contexto visual en la interpretación de la figura. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de cómo influye el contexto visual en la interpretación de la figura.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de cómo influye el contexto visual en la interpretación de la figura."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_persepsjon_critical_01",
+          "prompt": "Dos modelos de percepción explican la misma ilusión. ¿Qué experimento ofrece la mejor oportunidad de distinguirlos?",
+          "options": [
+            "Repetir la ilusión en condiciones en las que ambos modelos hacen la misma predicción.",
+            "Introducir una nueva condición contextual en la que los modelos predicen patrones de percepción diferentes.",
+            "Pedir a las personas participantes que elijan el modelo que prefieren."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera los límites de la investigación. Los modelos pueden distinguirse empíricamente cuando generan predicciones comprobables diferentes.",
+            "Los modelos pueden distinguirse empíricamente cuando generan predicciones comprobables diferentes.",
+            "Reconsidera los límites de la investigación. Los modelos pueden distinguirse empíricamente cuando generan predicciones comprobables diferentes."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
