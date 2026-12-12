@@ -5758,6 +5758,556 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "psykiatri_institusjonshistorie",
+      "title": "Histoire institutionnelle de la psychiatrie norvégienne",
+      "goal": "Examiner conjointement l’architecture, la législation, les expériences des patients et les pratiques dans leur contexte historique.",
+      "case": "Un groupe fictif de musée compare des plans historiques, des archives hospitalières et des témoignages de patients de différentes époques.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut documenter un plan historique ?",
+          "options": [
+            "La manière dont les espaces étaient conçus, mais pas à lui seul le vécu des patients.",
+            "Que tous les patients recevaient le même traitement.",
+            "Que les pratiques correspondaient aux normes actuelles."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’architecture est une source permettant de comprendre l’histoire institutionnelle.",
+            "Un plan ne révèle pas chaque parcours de soins.",
+            "La conception historique ne définit pas les normes professionnelles actuelles."
+          ]
+        },
+        {
+          "prompt": "Que faut-il étudier pour comprendre comment la législation était appliquée ?",
+          "options": [
+            "Uniquement la date d’adoption de la loi.",
+            "La manière dont les règles étaient suivies dans les pratiques documentées.",
+            "Uniquement la façade du bâtiment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La date d’adoption est pertinente, mais ne rend pas compte des pratiques.",
+            "Les textes juridiques et leur respect constituent des questions distinctes.",
+            "La façade fournit trop peu d’informations sur les droits."
+          ]
+        },
+        {
+          "prompt": "Comment éclairer de manière plus nuancée la vie des patients ?",
+          "options": [
+            "Remplacer les témoignages personnels par des plans.",
+            "Supposer qu’une source couvre toutes les périodes.",
+            "Comparer plusieurs sources et leurs contextes historiques."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Différents types de sources éclairent différents aspects de l’histoire.",
+            "Il faut évaluer la portée des sources.",
+            "Le vécu des patients, les archives et les pratiques replacées dans leur contexte historique peuvent se compléter."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’institution comme cadre historique",
+            "paragraphs": [
+              "L’histoire de la psychiatrie concerne non seulement les théories thérapeutiques, mais aussi l’accès à l’aide, l’organisation des services et la répartition du pouvoir décisionnel. Les asiles et les hôpitaux ont été façonnés par les idéaux médicaux, l’administration publique et les conditions sociales de leur époque.",
+              "Gaustad, Dikemark et Vinderen représentent différents chapitres de l’histoire institutionnelle norvégienne. Les bâtiments, les archives et les objets peuvent éclairer l’évolution des responsabilités et de l’organisation de ces institutions."
+            ]
+          },
+          {
+            "title": "Que nous apprennent les sources historiques ?",
+            "paragraphs": [
+              "Un plan peut montrer comment les pièces et les unités étaient conçues, tandis qu’un règlement décrit l’organisation prévue du fonctionnement. Aucune de ces sources ne documente à elle seule la manière dont les patients et le personnel vivaient réellement leur quotidien.",
+              "En comparant les documents d’archives, les descriptions historiques et les points de vue documentés des patients, les chercheurs peuvent étudier à la fois la mission déclarée d’une institution et ses pratiques. Les sources doivent être datées et les informations contradictoires ne doivent pas être dissimulées."
+            ]
+          },
+          {
+            "title": "Des institutions à la continuité des services",
+            "paragraphs": [
+              "Les modèles contemporains de services de proximité fondés sur les droits représentent des idéaux organisationnels différents. Les recommandations de l’OMS décrivent des cadres souhaitables, mais ne démontrent pas que chaque réforme a produit les mêmes conséquences dans tous les contextes.",
+              "Comparez deux descriptions fictives de services en examinant la continuité, le pouvoir décisionnel et le point de vue des patients. Il ne faut ni évaluer les conditions historiques en supposant que toutes les institutions étaient semblables, ni les présenter comme des normes thérapeutiques actuelles."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "biopsykososial_modell",
+        "shared": "Les deux perspectives permettent d’étudier la santé mentale en relation avec des circonstances qui dépassent l’individu. Elles peuvent susciter des questions différentes sur les cadres historiques et sociaux des soins.",
+        "difference": "L’histoire institutionnelle étudie comment les professions, les bâtiments, les règlements et les autorités organisent les soins. Le modèle d’Engel constitue un cadre d’analyse des facteurs biologiques, psychologiques et sociaux.",
+        "synthesis": "Les sources historiques peuvent éclairer la manière dont une institution favorisait ou restreignait les relations sociales. Une question de recherche biopsychosociale peut examiner l’importance de ces conditions, mais nécessite des données distinctes sur les résultats.",
+        "question": "Un ancien plan montre de grandes salles communes. Quelles conclusions pouvons-nous tirer sur la santé mentale des patients ?",
+        "model_answer": "Le plan documente l’organisation spatiale prévue, et non le vécu ou les résultats de santé. Comparez les usages effectifs, les témoignages de l’époque et d’autres sources pertinentes avant d’étudier les associations possibles."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Le plan et la vie quotidienne",
+        "stages": [
+          {
+            "evidence": "Un groupe fictif de musée découvre un plan historique comportant de grandes salles communes.",
+            "prompt": "À quoi cette source peut-elle servir ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Établir que tous les patients recevaient de bons soins.",
+                "feedback": "Le plan ne documente pas les pratiques vécues."
+              },
+              {
+                "label": "Établir quels diagnostics avaient été posés chez les patients.",
+                "feedback": "L’architecture ne peut fournir de telles informations cliniques."
+              },
+              {
+                "label": "Étudier l’organisation prévue et la comparer à d’autres sources.",
+                "feedback": "Cela considère le bâtiment comme une source historique de portée limitée."
+              }
+            ]
+          },
+          {
+            "evidence": "Un journal de l’époque décrit une salle commune rarement accessible.",
+            "prompt": "Que devrait faire le groupe du musée ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Présenter l’écart entre le plan et les pratiques documentées, en précisant les limites des sources.",
+                "feedback": "Cela rend visibles les informations historiques contradictoires au lieu de les dissimuler."
+              },
+              {
+                "label": "Rejeter automatiquement le plan.",
+                "feedback": "Il reste pertinent pour comprendre la planification et les idéaux."
+              },
+              {
+                "label": "Généraliser le journal à toutes les institutions.",
+                "feedback": "Une seule source issue d’un seul contexte ne permet pas une telle comparaison."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles informations décrivent un système formel et lesquelles décrivent les pratiques effectives ?",
+          "Quelles autres sources seraient nécessaires avant de tirer une conclusion historique ou institutionnelle ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_institusjoner_transfer_01",
+          "prompt": "Des archives contiennent le plan d’une ancienne institution. Quel usage de cette source est défendable ?",
+          "options": [
+            "Déduire directement du plan le vécu subjectif des patients.",
+            "Supposer que toutes les institutions avaient des pratiques identiques.",
+            "Comparer l’organisation spatiale aux sources de l’époque sur les pratiques et le vécu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut comparer l’organisation spatiale aux sources de l’époque sur les pratiques et le vécu.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut comparer l’organisation spatiale aux sources de l’époque sur les pratiques et le vécu.",
+            "Exact. Il faut comparer l’organisation spatiale aux sources de l’époque sur les pratiques et le vécu. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_institusjoner_critical_01",
+          "prompt": "Le règlement d’une institution décrit une nouvelle pratique à une année donnée. Comment les chercheurs peuvent-ils déterminer si elle a effectivement été mise en œuvre ?",
+          "options": [
+            "Comparer le règlement aux dossiers datés, aux rapports et aux témoignages disponibles.",
+            "Considérer la formulation du règlement comme une documentation complète des pratiques effectives.",
+            "Utiliser sans contexte des règlements d’une autre période comme confirmation directe."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les sources normatives décrivent ce qui devait se produire, et non nécessairement ce qui s’est réellement produit.",
+            "Reconsidérez les limites de l’étude. Les sources normatives décrivent ce qui devait se produire, et non nécessairement ce qui s’est réellement produit.",
+            "Reconsidérez les limites de l’étude. Les sources normatives décrivent ce qui devait se produire, et non nécessairement ce qui s’est réellement produit."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_omsorg",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "behandling_omsorg_relationshistorie",
+      "title": "Traitement, soins et continuité des services",
+      "goal": "Distinguer les interventions professionnelles du soutien pratique, de la dignité et de la continuité.",
+      "case": "Une évaluation fictive compare les recommandations d’un service aux parcours de soins, au soutien ressenti et aux ruptures de collaboration.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Quel rapport existe-t-il entre traitement et soins dans ce matériel pédagogique ?",
+          "options": [
+            "Ils sont toujours identiques.",
+            "Ils sont liés, mais éclairent différentes dimensions de l’aide.",
+            "Les soins n’ont aucune importance pour les parcours des patients."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les concepts sont liés, mais non identiques.",
+            "Le traitement concerne des interventions professionnelles ; les soins englobent aussi le soutien et la continuité.",
+            "Le soutien pratique et la dignité sont des dimensions pertinentes des soins."
+          ]
+        },
+        {
+          "prompt": "Que montre avant tout une recommandation ?",
+          "options": [
+            "Que tout le monde a reçu l’aide décrite.",
+            "Que l’efficacité de chaque intervention est documentée.",
+            "Quels objectifs ou procédures sont recommandés."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les pratiques effectives doivent être étudiées séparément.",
+            "Les recommandations ne constituent pas automatiquement des preuves d’efficacité.",
+            "Les recommandations décrivent des objectifs et des pratiques préconisées."
+          ]
+        },
+        {
+          "prompt": "Quelles sources faut-il pour étudier un service ?",
+          "options": [
+            "Des sources éclairant les résultats, les droits et le vécu des patients.",
+            "Uniquement une théorie historique.",
+            "Uniquement le nombre de conversations enregistrées."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Différentes questions nécessitent différents types de documentation.",
+            "Les contributions historiques seules ne démontrent pas la qualité d’un parcours de soins particulier.",
+            "Le nombre de contacts ne renseigne pas sur tout le contenu de l’aide."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Traitement et soins : des responsabilités qui se recoupent",
+            "paragraphs": [
+              "Un traitement peut avoir un objectif professionnel précis et une méthode définie. Les soins comprennent aussi le respect, le soutien pratique, la sécurité et la continuité. La théorie des soins infirmiers de Peplau met l’accent sur la relation professionnelle, tandis que le modèle biopsychosocial d’Engel attire l’attention sur plusieurs niveaux d’explication.",
+              "Ces perspectives suscitent différentes questions sur la manière dont l’aide est organisée et vécue. Une théorie des soins relationnels n’équivaut pas à une étude d’efficacité d’une méthode psychothérapeutique précise."
+            ]
+          },
+          {
+            "title": "Transitions et responsabilités",
+            "paragraphs": [
+              "Lorsqu’une personne recourt à plusieurs services, la qualité de leur collaboration peut influencer la continuité du suivi. Un plan peut préciser les responsabilités, les tâches attendues et les moments de contact, mais il ne démontre pas à lui seul que la transition a effectivement fonctionné.",
+              "Dans un parcours de soins fictif, les chercheurs peuvent examiner les accords documentés et ce qui s’est produit après le transfert. Cela fournit différentes mesures de l’organisation, de la mise en œuvre et du vécu."
+            ]
+          },
+          {
+            "title": "Évaluer la qualité des services",
+            "paragraphs": [
+              "Les témoignages des patients peuvent éclairer la dignité, la communication et la continuité ressentie. Les données enregistrées peuvent servir à étudier les délais d’attente ou les interruptions du suivi. Pour évaluer un service, les mesures doivent être reliées à des questions claires et aux sources potentielles d’erreur.",
+              "Analysez un parcours de soins fictif dans lequel un suivi avait été prévu, mais n’a pas été mis en œuvre comme attendu. Distinguez les objectifs professionnels, les pratiques effectives et les soins vécus sans procéder à une évaluation clinique ou juridique individuelle."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykiatri_institusjonshistorie",
+        "shared": "Les deux domaines étudient comment les soins en santé mentale sont façonnés par l’organisation, les idéaux professionnels, les rôles professionnels et les interactions.",
+        "difference": "L’histoire institutionnelle étudie les changements historiques de l’organisation et de l’autorité. La recherche sur les soins et le traitement examine également comment l’aide est effectivement apportée, vécue et poursuivie.",
+        "synthesis": "La comparaison des plans historiques et des parcours documentés peut éclairer l’écart entre les idéaux organisationnels et les pratiques effectives. Le point de vue des patients peut compléter la documentation propre à l’institution.",
+        "question": "Une réforme introduit un nouveau plan de collaboration entre services. Que manque-t-il pour établir si les soins sont effectivement devenus plus continus ?",
+        "model_answer": "Étudier la mise en œuvre réelle, les transitions, les interruptions du suivi et le vécu des participants, de préférence avant et après la réforme. Un plan organisationnel ne documente à lui seul ni la qualité ni l’efficacité."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La transition entre les services",
+        "stages": [
+          {
+            "evidence": "Une réforme fictive fournit des plans plus clairs pour les transferts entre deux services.",
+            "prompt": "Comment évaluer la mise en œuvre ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Compter uniquement le nombre de plans rédigés.",
+                "feedback": "La planification n’équivaut pas à la continuité effective."
+              },
+              {
+                "label": "Suivre les transitions, les accords, les interruptions et le vécu des usagers.",
+                "feedback": "Cela fournit des informations sur les pratiques organisationnelles et les soins vécus."
+              },
+              {
+                "label": "Mesurer uniquement la satisfaction concernant l’apparence des documents.",
+                "feedback": "Cela ne mesure pas la qualité du parcours de soins."
+              }
+            ]
+          },
+          {
+            "evidence": "Les plans sont complets, mais plusieurs personnes connaissent de longues interruptions du suivi.",
+            "prompt": "Quelle conclusion faut-il tirer ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "La réforme fonctionne parfaitement puisque chaque plan est complet.",
+                "feedback": "Une planification documentée n’équivaut pas à une mise en œuvre documentée."
+              },
+              {
+                "label": "Tous les membres du personnel sont incapables de fournir de bons soins.",
+                "feedback": "Les données ne permettent pas une telle caractérisation individuelle."
+              },
+              {
+                "label": "Distinguer l’amélioration de la documentation de l’insuffisance de la continuité et étudier les causes des interruptions.",
+                "feedback": "Cela permet de déterminer où, dans le parcours de soins, l’évaluation nécessite des données supplémentaires."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle aide était prévue et quelle aide a effectivement été apportée ?",
+          "Comment décrire séparément les soins vécus et la continuité documentée ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_omsorg_transfer_01",
+          "prompt": "Une nouvelle recommandation préconise un suivi continu. Que faut-il étudier pour déterminer si la continuité s’est réellement améliorée ?",
+          "options": [
+            "Les pratiques documentées, les résultats pertinents et le vécu des patients.",
+            "Uniquement si le document contient une recommandation.",
+            "Uniquement si le nombre de consultations prévues est plus élevé."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Il faut étudier les pratiques documentées, les résultats pertinents et le vécu des patients. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier les pratiques documentées, les résultats pertinents et le vécu des patients.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier les pratiques documentées, les résultats pertinents et le vécu des patients."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_omsorg_critical_01",
+          "prompt": "Un service signale une hausse des consultations après une réforme. Qu’est-ce qui permettrait une évaluation plus complète des soins et de la continuité ?",
+          "options": [
+            "Utiliser le nombre de consultations comme mesure directe de la dignité et de la continuité.",
+            "Étudier les suivis effectués, les transitions entre services, les résultats et les expériences.",
+            "Comparer uniquement les ressources prévues et supposer que les pratiques ont suivi le plan."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. L’activité du service, la qualité, le vécu et les résultats constituent des mesures distinctes.",
+            "L’activité du service, la qualité, le vécu et les résultats constituent des mesures distinctes.",
+            "Reconsidérez les limites de l’étude. L’activité du service, la qualité, le vécu et les résultats constituent des mesures distinctes."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kriseintervensjon_historie",
+      "title": "Intervention de crise et développement des services",
+      "goal": "Distinguer les modèles historiques de crise, les recommandations et les études d’efficacité des services.",
+      "case": "Un groupe de recherche fictif lit des écrits historiques sur les crises, des recommandations contemporaines concernant les services et des évaluations du suivi.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que comprend l’aide en situation de crise selon ce matériel ?",
+          "options": [
+            "Uniquement une méthode d’entretien particulière.",
+            "Uniquement l’enregistrement des contacts.",
+            "Le soutien pratique, l’évaluation professionnelle et le suivi ultérieur."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L’aide en situation de crise peut comporter plusieurs composantes.",
+            "Les relevés de contacts ne constituent qu’une source d’information possible.",
+            "Ces trois dimensions peuvent être pertinentes et doivent être comprises dans leur contexte."
+          ]
+        },
+        {
+          "prompt": "Que faut-il étudier pour se prononcer sur l’efficacité d’un service ?",
+          "options": [
+            "Les pratiques et résultats pertinents au moyen d’études spécifiques.",
+            "Uniquement l’ancienneté du modèle historique.",
+            "Uniquement si des recommandations ont été publiées."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’efficacité d’un service nécessite des données probantes appropriées.",
+            "Les origines historiques n’établissent pas l’efficacité.",
+            "Les recommandations décrivent des pratiques préconisées, mais pas automatiquement les résultats."
+          ]
+        },
+        {
+          "prompt": "Quelle est une limite importante ?",
+          "options": [
+            "Toutes les crises suivent la même trajectoire.",
+            "Une crise n’est pas en elle-même un diagnostic, et un contact ne prouve pas que les besoins sont satisfaits.",
+            "Une demande enregistrée montre que toute l’aide a été apportée."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Aucun modèle unique ne décrit toutes les crises.",
+            "Le concept professionnel et les contacts enregistrés ont une portée limitée.",
+            "Il faut étudier les besoins ultérieurs et le suivi effectif."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’aide en situation de crise : histoire des pratiques professionnelles et des services",
+            "paragraphs": [
+              "L’intervention en situation de crise désigne différentes formes d’aide adaptées aux circonstances, et non un diagnostic ou un traitement particulier. Les observations cliniques de Lindemann sur le deuil et la perspective préventive de Caplan ont suscité différentes questions sur l’adversité et les systèmes de soutien disponibles.",
+              "Les recommandations et les synthèses de recherche ultérieures mettent notamment l’accent sur le soutien pratique, la sécurité et la coordination. Il faut distinguer les programmes professionnels historiques des données sur l’efficacité de services contemporains précis."
+            ]
+          },
+          {
+            "title": "Différents fondements de la connaissance",
+            "paragraphs": [
+              "Une observation clinique peut engendrer des hypothèses sur les expériences et les besoins, tandis qu’une synthèse de recherche compare les résultats de plusieurs études. Les recommandations normatives décrivent des cadres préconisés et peuvent s’appuyer sur des recherches et un consensus professionnel, mais ne constituent pas en elles-mêmes un essai contrôlé d’efficacité.",
+              "Dans une communauté fictive, les chercheurs peuvent étudier si l’aide était accessible, si les participants pouvaient prendre part aux décisions et si un suivi ultérieur a effectivement eu lieu. Les contacts enregistrés et l’efficacité durable doivent être mesurés séparément."
+            ]
+          },
+          {
+            "title": "Du contact à court terme à la continuité de l’aide",
+            "paragraphs": [
+              "L’aide en situation de crise peut comprendre des tâches pratiques, sociales et sanitaires ayant des finalités et des exigences de compétence différentes. Le fait qu’un service ait rapidement atteint de nombreuses personnes ne démontre pas automatiquement qu’il répond à tous les besoins ni qu’il est efficace sur une période plus longue.",
+              "Proposez un protocole d’évaluation d’un service fictif d’aide en situation de crise à deux moments. Décrivez les sources potentielles d’erreur et les résultats pertinents. L’exercice concerne la recherche sur les services et ne doit pas servir au triage individuel ni à la recommandation d’un traitement."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "trygghet_tillit_krisehjelp",
+        "shared": "Les deux perspectives étudient comment l’aide après une épreuve peut être organisée autour de la sécurité, des besoins pratiques, du respect et d’un soutien accessible.",
+        "difference": "La perspective de la sécurité distingue la sécurité effective de la sécurité ressentie. L’histoire des services d’intervention en situation de crise examine aussi l’organisation, les compétences, le suivi ultérieur et la répartition des responsabilités.",
+        "synthesis": "Une évaluation peut étudier si le contact initial conduit à un soutien pertinent et si les responsabilités et le suivi sont maintenus. La sécurité à court terme et la continuité des services à long terme constituent des résultats différents.",
+        "question": "Un dispositif d’aide en situation de crise signale une couverture élevée des contacts pendant la première semaine. Quelles données faut-il pour évaluer la sécurité et le suivi ultérieur ?",
+        "model_answer": "Étudier à plusieurs moments l’accessibilité effective, la sécurité ressentie, les besoins pertinents, les contacts ultérieurs et l’attrition. La couverture des contacts seule ne documente ni la sécurité ni l’efficacité."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Du contact au suivi",
+        "stages": [
+          {
+            "evidence": "Un service fictif d’aide en situation de crise signale une couverture élevée des contacts durant la première semaine.",
+            "prompt": "Que devrait étudier la prochaine évaluation ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "L’accessibilité, les besoins pertinents, le suivi ultérieur et l’attrition.",
+                "feedback": "Cela distingue le contact à court terme du parcours d’aide effectif."
+              },
+              {
+                "label": "Uniquement si chaque contact a duré aussi longtemps.",
+                "feedback": "La durée d’un entretien ne documente pas la satisfaction des besoins."
+              },
+              {
+                "label": "Supposer qu’une couverture élevée signifie une efficacité durable.",
+                "feedback": "Une information sur le processus à court terme ne constitue pas un résultat à long terme."
+              }
+            ]
+          },
+          {
+            "evidence": "Lors du suivi, il apparaît que certains groupes n’ont pas eu accès à une aide supplémentaire.",
+            "prompt": "Comment utiliser ce constat ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Rejeter tous les relevés de contacts antérieurs.",
+                "feedback": "Ils restent pertinents en tant que données sur le processus."
+              },
+              {
+                "label": "Étudier les obstacles, la répartition des responsabilités et les différences entre groupes.",
+                "feedback": "Cela oriente l’évaluation vers des insuffisances précises de l’organisation des services."
+              },
+              {
+                "label": "Attribuer la différence à un manque de résilience personnelle.",
+                "feedback": "Cela néglige les conditions d’accès effectives et attribue une responsabilité sans preuve."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle différence y a-t-il entre le contact enregistré, l’accès et le suivi ultérieur ?",
+          "Quels résultats manquent si nous voulons évaluer le fonctionnement d’un service ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_transfer_01",
+          "prompt": "Un dispositif d’aide en situation de crise enregistre de nombreux contacts initiaux. Que faut-il étudier avant de tirer des conclusions sur l’efficacité ?",
+          "options": [
+            "Que le nombre de contacts seul montre que tous les besoins sont satisfaits.",
+            "L’aide effective, le suivi et les résultats pertinents.",
+            "Que toutes les personnes ayant pris contact ont éprouvé le même effet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier l’aide effective, le suivi et les résultats pertinents.",
+            "Exact. Il faut étudier l’aide effective, le suivi et les résultats pertinents. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier l’aide effective, le suivi et les résultats pertinents."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_critical_01",
+          "prompt": "Un nouveau modèle d’intervention en situation de crise est préconisé dans des recommandations professionnelles. Que faut-il étudier avant d’affirmer qu’il améliore l’aide ?",
+          "options": [
+            "Si les recommandations sont plus récentes que les précédentes, comme preuve d’efficacité.",
+            "Si davantage de membres du personnel les ont lues, comme unique mesure d’efficacité.",
+            "La mise en œuvre du modèle dans les pratiques, les résultats pertinents et les explications alternatives du changement."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Les recommandations et l’efficacité documentée des services doivent rester distinctes.",
+            "Reconsidérez les limites de l’étude. Les recommandations et l’efficacité documentée des services doivent rester distinctes.",
+            "Les recommandations et l’efficacité documentée des services doivent rester distinctes."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
