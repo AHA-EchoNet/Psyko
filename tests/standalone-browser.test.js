@@ -907,6 +907,24 @@ for (const [name,engine,options] of [
    await page.locator('[data-journey-exit]').click();
    assert.equal(await page.locator('[data-test-id]').count(),9);
    assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).length),1);
+   // Add a synthetic earlier completed reflection to test history without private user data.
+   await page.evaluate(()=>{const key='hg_psychology_sessions_v1';const rows=JSON.parse(localStorage.getItem(key));const old={...rows[0],id:'synthetic-earlier',created_at:'2025-01-01T12:00:00.000Z',response_items:rows[0].response_items.map(q=>({...q,value:1,label:'Stemmer ikke'}))};localStorage.setItem(key,JSON.stringify([old,...rows]));});
+   const snapshot=await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1'));
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-open-test-history]').click();
+   assert.equal(await page.locator('[data-test-history-select]').count(),2);
+   await page.locator('[data-test-history-select]').first().check();
+   await page.locator('[data-test-history-select]').last().check();
+   await page.locator('[data-test-history-compare]').click();
+   assert.equal(await page.locator('[data-test-history-result] .psychology-room-dialogue-answers').count(),5);
+   assert.ok((await page.locator('[data-test-history-message]').innerText()).includes('Ingen utviklingsscore'));
+   await page.locator('[data-test-history-reset]').click();
+   assert.equal(await page.locator('[data-test-history-result]').isVisible(),false);
+   await page.locator('[data-test-history-reopen]').first().click();
+   assert.equal(await page.locator('[data-followup-item]').count(),5);
+   assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),snapshot);
+   await page.locator('[data-psych-back="test-history"]').click();
+   assert.equal(await page.locator('[data-test-history-select]').count(),2);
    assert.deepEqual(errors,[]);
   } finally {await browser.close();}
  });
