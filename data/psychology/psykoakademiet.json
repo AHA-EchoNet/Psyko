@@ -3191,6 +3191,26 @@
           "source_module_id": "fordypning_klassifikasjon",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_klassifikasjon_comparison_01",
+          "prompt": "En forsker bruker et kontinuerlig symptomskjema som grunnlag for å undersøke en klinisk kategori. Hvordan skiller klassifikasjon og psykometri seg?",
+          "options": [
+            "Klassifikasjonen angir kategorier og beslutningskriterier, mens psykometri undersøker målingens egenskaper og tolkning.",
+            "En stabil skåre etablerer automatisk at kategorien er vitenskapelig gyldig.",
+            "Klassifikasjon og psykometri må alltid bruke identiske måleskalaer."
+          ],
+          "correct": 0,
+          "feedback": [
+            "En målt dimensjon og en klinisk kategori har forskjellige funksjoner; begge trenger begrunnet evidens.",
+            "Reliabilitet er ikke alene bevis på kategoriens validitet.",
+            "Kategoriske beslutninger og kontinuerlige skårer er ikke identiske måleformer."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -3425,6 +3445,26 @@
           "source_module_id": "fordypning_psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_psykoanalyse_comparison_01",
+          "prompt": "En fiktiv deltaker overser informasjon som både kan være følelsesmessig betydningsfull og vanskelig å oppfatte under tidspress. Hva skiller de to fagtradisjonenes forklaringsspørsmål?",
+          "options": [
+            "Manglende oppmerksomhet dokumenterer nødvendigvis en ubevisst konflikt.",
+            "En psykoanalytisk konfliktfortolkning og en kognitiv hypotese om oppmerksomhet trenger egne etterprøvbare forventninger.",
+            "Kognitiv psykologi forutsetter at alle mentale prosesser er bevisst tilgjengelige."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Et kognitivt funn beviser ikke en bestemt konfliktmekanisme.",
+            "Samme observasjon kan være forenlig med ulike mekanismer, uten å dokumentere noen av dem alene.",
+            "Kognitiv forskning omfatter også prosesser som ikke rapporteres bevisst."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -3656,6 +3696,26 @@
             "Trekkdimensjoner er teoretiske beskrivelser av observerte mønstre."
           ],
           "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_trekk_comparison_01",
+          "prompt": "En studie av samarbeid finner både individuelle forskjeller på tvers av situasjoner og en effekt av tilfeldig gruppeinndeling. Hvilken syntese er mest presis?",
+          "options": [
+            "En effekt av gruppetilhørighet gjør trekkmåling meningsløs.",
+            "Individuelle forskjeller beviser at den eksperimentelle gruppeeffekten skyldes personlighet.",
+            "Femfaktormodellen kan beskrive relativt stabile individuelle forskjeller, mens sosial identitetsteori kan belyse betydningen av gruppebetingelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Situasjonseffekter utelukker ikke stabile individuelle forskjeller.",
+            "En sammenheng med trekk forklarer ikke automatisk virkningen av tilfeldig gruppeinndeling.",
+            "Individuelle og situasjonelle forklaringsnivåer kan utfylle hverandre."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3892,6 +3952,26 @@
           "source_module_id": "fordypning_persepsjon",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_persepsjon_comparison_01",
+          "prompt": "Et visuelt signal gjenkjennes korrekt, men informasjonen går tapt under en påfølgende regneoppgave. Hvilke prosesser bør undersøkes separat?",
+          "options": [
+            "Persepsjon av signalet og arbeidsminnets midlertidige bevaring og bearbeiding.",
+            "Bare persepsjon, siden begge oppgavene begynte med et visuelt signal.",
+            "Bare langtidsminne, siden enhver forsinkelse utelukker arbeidsminne."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Gjenkjenning og midlertidig bevaring stiller ulike krav til informasjonsbearbeidingen.",
+            "Opprinnelig persepsjon avgjør ikke alene senere tilgjengelighet.",
+            "Kortvarig bevaring under en oppgave er relevant for arbeidsminne."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -4124,6 +4204,26 @@
             "Gruppesammenhenger gir ikke sikre individuelle prognoser."
           ],
           "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tilknytning_comparison_01",
+          "prompt": "I en etisk forsvarlig lekesituasjon er en kjent voksen både tilgjengelig for barnet og demonstrerer en ny aktivitet. Hva kan teoriene belyse?",
+          "options": [
+            "Gjengivelse av en demonstrasjon er tilstrekkelig til å klassifisere barnets tilknytning.",
+            "Tilknytningsteori kan belyse trygg utforskning, mens sosial læring kan belyse tilegnelse av handlinger ved observasjon.",
+            "Tilknytningsteori og sosial læring undersøker nødvendigvis samme relasjonelle mekanisme."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Imitasjon er ikke en tilknytningsklassifikasjon.",
+            "Tilgjengelighet og demonstrasjon kan ha forskjellige funksjoner som må undersøkes separat.",
+            "Begge undersøker utvikling i samspill, men med ulike begreper."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4360,6 +4460,26 @@
           "source_module_id": "fordypning_ensomhet",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_ensomhet_comparison_01",
+          "prompt": "Et medlem av en forening beskriver sterk fellesskapsidentitet, men savner en fortrolig relasjon. Hva viser teorisammenligningen?",
+          "options": [
+            "Sterk gruppeidentitet utelukker emosjonell ensomhet.",
+            "Ensomhet kan alltid måles uttømmende ved å telle gruppemedlemskap.",
+            "Gruppeidentifikasjon og opplevd ensomhet er forskjellige dimensjoner som kan eksistere samtidig."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Gruppetilhørighet garanterer ikke fortrolighet.",
+            "Antall medlemskap er ikke et direkte mål på opplevd mangel på nærhet.",
+            "Sosial identitet og ønsket relasjonell nærhet besvarer ulike spørsmål."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -4593,6 +4713,26 @@
           "source_module_id": "fordypning_krisetrygghet",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_krisetrygghet_comparison_01",
+          "prompt": "Etter en fiktiv naturhendelse åpner kommunen flere hjelpesentre. Hvilke ulike spørsmål kan kollektiv kriseforskning og trygghetsperspektivet belyse?",
+          "options": [
+            "Kollektiv kriseforskning kan undersøke institusjonelle og individuelle forløp, mens trygghetsperspektivet kan undersøke beskyttelse og opplevd sikkerhet.",
+            "Antall åpne sentre måler uttømmende både samfunnets utvikling og individuell trygghet.",
+            "Trygghetsperspektivet gjør institusjonell tilgang irrelevant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Nivåene kan belyses sammen uten å likestille formell dekning, faktisk beskyttelse og erfaring.",
+            "Åpning av sentre er ikke alene dokumentasjon på sikkerhet eller individuelle utfall.",
+            "Tilgang til hjelp er også relevant for faktisk trygghet."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -4824,6 +4964,26 @@
             "Opplevd uklarhet motsier ikke nødvendigvis observasjonen av presentasjon."
           ],
           "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_medvirkning_comparison_01",
+          "prompt": "En pasient har regelmessig oppfølging av samme tjeneste, men opplever lite innflytelse over valgene. Hvilket skille er sentralt?",
+          "options": [
+            "Kontinuitet dokumenterer nødvendigvis at pasientens preferanser bestemmer alle valg.",
+            "Kontinuitet i omsorgen og reell medvirkning er egne kvalitetsdimensjoner.",
+            "Lav opplevd medvirkning viser at ingen oppfølging har funnet sted."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Regelmessig oppfølging etablerer ikke beslutningsinnflytelse.",
+            "Omsorgsperspektivet og medvirkningsperspektivet undersøker ulike sider av tjenesten.",
+            "Manglende innflytelse og faktisk oppfølging kan eksistere samtidig."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5061,6 +5221,26 @@
           "source_module_id": "fordypning_bevissthet",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_bevissthet_comparison_01",
+          "prompt": "En oppgave viser at informasjon påvirker en enkel respons uten sikker rapportering. Hva vil en sammenligning av kognitiv psykologi og globalt arbeidsrom særlig undersøke videre?",
+          "options": [
+            "Anta at enhver informasjonsbearbeiding innebærer global bevisst tilgang.",
+            "Anta at fravær av rapportering utelukker all kognitiv bearbeiding.",
+            "Skille avgrenset informasjonsbearbeiding fra bred tilgang til informasjon for fleksibel bruk."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En enkel respons dokumenterer ikke bred tilgjengelighet.",
+            "Bearbeiding kan undersøkes også uten sikker eksplisitt rapportering.",
+            "Modellene har delvis overlappende, men ulike forklaringsspørsmål."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -5291,6 +5471,26 @@
             "Oppgaveinstruksjon og forståelse kan påvirke observerte skårer."
           ],
           "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognisjon_comparison_01",
+          "prompt": "En handling gjentas oftere etter en endret konsekvens. En forsker vil også undersøke hvilke forventninger deltakeren har dannet. Hvordan utfyller teoriene hverandre?",
+          "options": [
+            "Operant analyse kan undersøke konsekvensbetingelser og handlingsfrekvens, mens kognitiv psykologi kan teste hypoteser om forventninger.",
+            "En endret handlingsfrekvens dokumenterer entydig hvilke mentale representasjoner deltakeren har.",
+            "En kognitiv modell gjør registrering av observerbar atferd overflødig."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observerbar handling og hypotetiske mellomliggende prosesser krever relevante indikatorer.",
+            "Samme handlingsmønster kan passe flere forventningsmodeller.",
+            "Kognitive modeller må også vurderes mot observerbare resultater."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5526,6 +5726,26 @@
           "source_module_id": "fordypning_humanisme",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_humanisme_comparison_01",
+          "prompt": "Et undervisningstiltak fører til hyppigere deltakelse. Elevene beskriver samtidig ulik opplevelse av mening. Hvilken sammenligning er faglig relevant?",
+          "options": [
+            "Økt deltakelse er et fullstendig mål på opplevd mening.",
+            "Behavioristisk analyse kan undersøke endrede handlingsbetingelser, mens humanistisk psykologi kan belyse elevenes erfaring og mening.",
+            "Subjektiv erfaring gjør observerbar deltakelse irrelevant for forskning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Deltakelse kan ha flere begrunnelser.",
+            "Handling og subjektiv erfaring er forskjellige datatyper som kan utfylle hverandre.",
+            "Begge datatypene kan belyse ulike sider ved undervisningen."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -5757,6 +5977,26 @@
             "Uttrykk alene avgjør ikke hvor hensiktsmessig en strategi er."
           ],
           "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_emosjoner_comparison_01",
+          "prompt": "En fiktiv arbeidstaker får mer tid til en oppgave og rapporterer mindre uro, uten å ha brukt en bevisst reguleringsteknikk. Hvilken forskjell mellom modellene er viktig?",
+          "options": [
+            "Redusert uro beviser at personen har brukt bevisst kognitiv revurdering.",
+            "Endrede ytre krav er uten relevans for begge teoriene.",
+            "Stressvurdering kan belyse endrede krav og ressurser, mens emosjonsregulering undersøker prosesser som påvirker følelsesforløpet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Et utfall alene dokumenterer ikke en bestemt reguleringsprosess.",
+            "Begge perspektiver kan undersøke betydningen av situasjonen.",
+            "Følelsesendring kan følge endrede situasjonsbetingelser uten at en bestemt aktiv strategi er påvist."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]

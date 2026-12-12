@@ -139,7 +139,7 @@ test('competency profile separates unique voluntary practice from recorded achie
  const key=JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct]),success=new Set([key,key,'unrelated']);
  const initial=profile(modules,areas,[],[],new Set());
  assert.equal(initial.areas.length,6);
- assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),286);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),298);
  assert.equal(initial.levels.reduce((n,l)=>n+l.practiced,0),0);
  const result=profile(modules,areas,[{mastered:true},{mastered:false}],[{id:m.id,stage:2,total:5}],success);
  assert.equal(result.levels.find(l=>l.mode==='recall').practiced,1);
@@ -297,7 +297,7 @@ test('topic profile resolves only canonical curriculum links and separates pract
  assert.equal(rows.filter(r=>r.theory).length,35);
  assert.equal(rows.filter(r=>r.phenomenon).length,9);
  assert.equal(rows.filter(r=>r.completed).length,1);
- assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),286);
+ assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),298);
  assert.equal(rows[0].levels[0].practiced,1);
  assert.equal(rows[0].reviewStage,2);
  assert.equal(rows[0].reviewTotal,5);
@@ -320,6 +320,6 @@ test('topic profile resolves only canonical curriculum links and separates pract
    assert.equal(q.editorial_state,'draft_not_independently_reviewed');positions[q.correct]++;
   }
  }
- assert.equal(ids.size,12);assert.deepEqual(positions,[4,4,4]);
- assert.equal(a.modules.filter(m=>m.comparison_questions?.length===1).length,12);
+ assert.equal(ids.size,24);assert.deepEqual(positions,[8,8,8]);
+ assert.equal(a.modules.filter(m=>m.comparison_questions?.length===1).length,24);
 });
