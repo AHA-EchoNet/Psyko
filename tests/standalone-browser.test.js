@@ -299,10 +299,13 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
    const moduleList=page.locator('.psyko-academy-module-list');
-   assert.equal(await moduleList.getAttribute('tabindex'),'0');
-   assert.ok(await moduleList.evaluate(el=>el.scrollHeight>el.clientHeight));
-   await moduleList.locator('[data-academy-module]').last().scrollIntoViewIfNeeded();
-   assert.ok(await moduleList.evaluate(el=>el.scrollTop>0));
+   assert.equal(await moduleList.locator('[data-academy-module]:visible').count(),35);
+   assert.ok(await page.locator('.psyko-academy-privacy').isVisible());
+   assert.match(await page.locator('.psyko-academy-privacy').innerText(),/Bare fullførte moduler lagres lokalt/);
+   assert.equal(await moduleList.evaluate(el=>getComputedStyle(el).overflowY),'visible');
+   assert.ok(await moduleList.evaluate(el=>el.scrollHeight<=el.clientHeight+2));
+   for(const selector of ['[data-open-study]','[data-open-advanced]','[data-open-tutor]','[data-open-lab]','[data-open-exams]'])assert.ok(await page.locator(selector).isVisible());
+   assert.equal(await page.locator('[data-academy-chapter]').count(),6);
    const advancedBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('#academy-chapter-filter').selectOption('sosialpsykologi-normalitet-og-stigma');
    assert.equal(await page.locator('[data-academy-module]:visible').count(),4);
