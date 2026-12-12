@@ -23,3 +23,13 @@ PsykoTest er et frivillig refleksjonsverktøy, ikke et diagnostisk instrument. A
 ## Begrensninger
 
 Automatiske regler oppdager bestemte feil, ikke all vaghet, faglig svakhet eller semantisk overlapp. Likhetsvarsler må vurderes redaksjonelt. Fingeravtrykkene er en endringsdetektor, ikke en sikkerhetssignatur eller bevis på uavhengig godkjenning. Grunnlinjen fra 8.0 er en redaksjonell vurdering, ikke klinisk validering. En separat faglig vurdering anbefales før bruk som standardisert måleinstrument; testene skal inntil da forbli refleksjonsverktøy.
+
+## Begrepsbasert kontroll (10.0)
+
+`data/psychology/reflection_constructs.json` gir hvert hovedspørsmål en redaksjonelt valgt begrepsfamilie, avgrenset fasett og begrunnelse for hva spørsmålet undersøker. Kartleggingen er bundet til ordlyden med et innholdsfingeravtrykk. Ved endring må både ordlyd, versjon og begrepskartlegging vurderes.
+
+Kjør `npm run check:reflection:semantic`. Samme fasett innen én familie gir feil; beslektede, ulike fasetter vises for redaksjonell vurdering. Synonymordlisten og ordlikhet gir kandidater på tvers av hele banken, men kan overse meningslikhet eller gi falske treff. Kandidater er ikke automatiske slettevedtak. Samme tema kan være legitimt i et hovedspørsmål og en utdyping dersom de tilfører forskjellig informasjon.
+
+Ved revisjon 10.0 ble gjentatt selvkritikk beholdt i grublingsprofilen og erstattet med forventet glede i fremtidsperspektivet i testen om depressivt preg. To ytterligere kandidater i søvn- og relasjonsoppfølgingen ble presisert. Antallet spørsmål er uendret.
+
+Dette er en regel- og begrepsbasert redaksjonell kontroll, ikke en språkmodell, en full semantisk analyse eller klinisk validering. En redaktør må vurdere betydning i kontekst; ingen automatisk klassifisering av brukere gjøres.
