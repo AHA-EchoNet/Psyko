@@ -188,10 +188,43 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('#knowledge-count').innerText(),/112 fagoppføringer/);
    await page.locator('[data-knowledge-tutor]').click();
    assert.equal(await page.locator('#tutor-module option').count(),35);
-   assert.equal(await page.locator('[data-tutor-mode]').count(),5);
+   assert.equal(await page.locator('[data-tutor-mode]').count(),7);
    assert.equal(await page.locator('#tutor-module').inputValue(),'metode');
    assert.match(await page.locator('[data-tutor-recommendation]').innerText(),/Psykologi som vitenskap/);
    const tutorModules=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
+   const transferModules=require('../data/psychology/psykoakademiet.json').modules;
+   const transferBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   for(const m of transferModules){
+    await page.locator('#tutor-module').selectOption(m.id);
+    await page.locator('[data-tutor-mode="transfer"]').click();
+    const q=m.transfer_questions[0];
+    assert.match(await page.locator('[data-tutor-question-count]').innerText(),/1 av 1/);
+    assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),q.prompt);
+    assert.ok(await page.locator('[data-tutor-next-question]').isDisabled());
+    await page.locator('input[name="tutor_answer"][value="'+((q.correct+1)%3)+'"]').check();
+    assert.match(await page.locator('[data-tutor-feedback]').innerText(),/Vurder dette videre/);
+    await page.locator('input[name="tutor_answer"][value="'+q.correct+'"]').check();
+    assert.match(await page.locator('[data-tutor-feedback]').innerText(),/^Riktig/);
+    await page.locator('[data-tutor-next-question]').click();
+    assert.equal(await page.locator('input[name="tutor_answer"]:checked').count(),0);
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
+   for(const m of transferModules){
+    await page.locator('#tutor-module').selectOption(m.id);
+    await page.locator('[data-tutor-mode="critical"]').click();
+    const q=m.critical_questions[0];
+    assert.match(await page.locator('[data-tutor-question-count]').innerText(),/1 av 1/);
+    assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),q.prompt);
+    assert.ok(await page.locator('[data-tutor-next-question]').isDisabled());
+    await page.locator('input[name="tutor_answer"][value="'+((q.correct+1)%3)+'"]').check();
+    assert.match(await page.locator('[data-tutor-feedback]').innerText(),/Vurder dette videre/);
+    await page.locator('input[name="tutor_answer"][value="'+q.correct+'"]').check();
+    assert.match(await page.locator('[data-tutor-feedback]').innerText(),/^Riktig/);
+    await page.locator('[data-tutor-next-question]').click();
+    assert.equal(await page.locator('input[name="tutor_answer"]:checked').count(),0);
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
+
    for(const id of tutorModules){
     await page.locator('#tutor-module').selectOption(id);
     await page.locator('[data-tutor-mode="explain"]').click();
@@ -408,6 +441,18 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();
    }
    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),examBefore);
+   const targetedPlan=await page.evaluate(()=>window.PsychologyRoom.getAcademyLearningPlan());
+   assert.equal(targetedPlan[0].kind,'review');
+   assert.equal(targetedPlan.length,4);
+   assert.equal(new Set(targetedPlan.map(x=>x.id)).size,4);
+   await page.locator('[data-psych-back="academy"]').click();
+   const nextReview=page.locator('[data-learning-kind="review"]').first();
+   assert.equal(await nextReview.getAttribute('data-learning-id'),targetedPlan[0].id);
+   await nextReview.click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-open-exams]').click();
+
    // Preserve the guided flow above; verify successful submissions separately in all-question mode.
    for(const exam of exams){
     await page.locator('[data-academy-exam="'+exam.id+'"]').click();
@@ -423,6 +468,7 @@ for(const [name,engine,options] of [
    }
    const mastery=await page.evaluate(()=>window.PsychologyRoom.getAcademyMastery());
    assert.equal(mastery.filter(x=>x.passed).length,6);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyLearningPlan().some(x=>x.kind==='review')),false);
    assert.equal(mastery.filter(x=>x.mastered).length,0);
    const savedPasses=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_exam_pass'));
    assert.equal(savedPasses.length,6);
