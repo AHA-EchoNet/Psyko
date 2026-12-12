@@ -30,6 +30,7 @@
   let dataCache = null;
   let activeSection = "home";
   let activeWorkspace = "home";
+  let activeMapPanel = null;
   const WORKSPACE_TITLES = Object.freeze({"phenomena":"Fenomenleksikon","theories":"Psykoteori","academy":"PsykoAkademiet","library":"Forskningsbiblioteket","knowledge":"PsykoAI","lab":"Psykologilaboratoriet","workbench":"Tankeverkstedet","relationships":"Relasjonsrommet","tools":"Refleksjonsverktøy","exercises":"Øvelser","paths":"7-dagersløp","journal":"Fri refleksjon","tests":"Frivillig innsjekk","profile":"Min oversikt","inner-map":"Mitt indre kart","life":"Min livshistorie","development":"Min utvikling"});
 
   function readJson(key, fallback) {
@@ -277,6 +278,7 @@
   function setActiveSection(section, workspace = section) {
     activeSection = section;
     activeWorkspace = workspace;
+    if (workspace !== "inner-map") activeMapPanel = null;
   }
 
   function updateWorkspaceIdentity(overlay) {
@@ -1016,11 +1018,12 @@
       '<p class="psychology-room-muted">Du velger hvilke refleksjoner som skal vises. Kartet følger bare det du selv skrev: hendelse, tanke, følelse, kropp, handling og neste steg. Det tolker deg ikke.</p>' +
       '<div class="psychology-room-inner-overview"><strong>' + selected.length +
       '</strong><span>av 16 mulige refleksjoner i kartet</span></div>' +
-      renderInnerMapCanvas(selected, links, caseTitle) +
-      renderInnerMapGroups(selected, caseTitle) +
-      renderInnerMapTimeline() +
-      (cards || '<div class="psychology-room-inner-empty"><strong>Et tomt kart er også et godt utgangspunkt.</strong><p>Ingen refleksjoner legges inn automatisk. Velg en lagret situasjon eller opprett en ny.</p></div>') +
-      '<section class="psychology-room-note-section psychology-room-inner-links" aria-labelledby="psychologyMapLinksHeading">' +
+      '<nav class="psyko-map-toolbar" aria-label="Kartverktøy">' + [["map","Kart","inner-map"],["notes","Legg til","workbench"],["links","Forbindelser","relationships"],["groups","Temagrupper","tools"],["timeline","Tidslinje","life"],["details","Refleksjoner","journal"]].map(([id,title,mark])=>'<button type="button" data-map-panel="' + id + '" aria-pressed="false"><span class="psyko-map-toolbar-mark" aria-hidden="true">' + workspaceMark(mark) + '</span><span>' + title + '</span></button>').join("") + '</nav>' +
+      (renderInnerMapCanvas(selected, links, caseTitle) || '<div class="psyko-map-empty"><span aria-hidden="true">' + workspaceMark("inner-map") + '</span><strong>Kartet er tomt</strong><p>Legg til en refleksjon for å begynne.</p></div>') +
+      '<div class="psyko-map-panel" data-map-content="groups" hidden>' + renderInnerMapGroups(selected, caseTitle) + '</div>' +
+      '<div class="psyko-map-panel" data-map-content="timeline" hidden>' + renderInnerMapTimeline() + '</div>' +
+      '<div class="psyko-map-panel" data-map-content="details" hidden>' + (cards || '<div class="psychology-room-inner-empty"><strong>Et tomt kart er også et godt utgangspunkt.</strong><p>Ingen refleksjoner legges inn automatisk. Velg en lagret situasjon eller opprett en ny.</p></div>') + '</div>' +
+      '<div class="psyko-map-panel" data-map-content="links" hidden><section class="psychology-room-note-section psychology-room-inner-links" aria-labelledby="psychologyMapLinksHeading">' +
       '<h4 id="psychologyMapLinksHeading">Mine forbindelser (' + links.length + ')</h4>' +
       '<p class="psychology-room-muted">Du lager forbindelser selv. Ingen sammenhenger foreslås eller analyseres automatisk.</p>' +
       (links.length ? '<ul class="psychology-room-inner-link-list">' + linkCards + '</ul>' :
@@ -1032,13 +1035,22 @@
         '<label>Hvordan vil du beskrive forbindelsen?<select name="kind" required>' + kinds + '</select></label>' +
         '<button type="submit" class="psychology-room-primary">Koble sammen</button></form>' :
         '<p class="psychology-room-muted">Legg minst to refleksjoner i kartet for å lage en forbindelse.</p>') +
-      '</section>' +
-      '<section class="psychology-room-note-section"><h4>Legg til en refleksjon</h4>' +
+      '</section></div>' +
+      '<div class="psyko-map-panel" data-map-content="notes" hidden><section class="psychology-room-note-section"><h4>Legg til en refleksjon</h4>' +
       (picker || '<p class="psychology-room-muted">Ingen flere lagrede situasjoner å legge til.</p>') +
-      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Start en ny refleksjon</button></section>' +
+      '<button type="button" class="psychology-room-primary" data-psych-map-new="1">Start en ny refleksjon</button></section></div>' +
       '<p class="psychology-room-privacy">Kartet lagrer bare ID-er til notater i denne nettleseren. Ingen AI, AHA-overføring eller database. GitHub Pages deler nettleserlagring med andre apper på samme domene, og den er ikke kryptert. Ikke lagre sensitive opplysninger her.</p>' +
       '</section>'));
     bindBack();
+    const panels = Array.from(document.querySelectorAll("[data-map-content]"));
+    const tools = Array.from(document.querySelectorAll("[data-map-panel]"));
+    const selectPanel = id => {
+      activeMapPanel = id;
+      panels.forEach(panel => { panel.hidden = panel.dataset.mapContent !== id; });
+      tools.forEach(tool => tool.setAttribute("aria-pressed", String(tool.dataset.mapPanel === id)));
+    };
+    tools.forEach(tool => tool.addEventListener("click", () => selectPanel(tool.dataset.mapPanel)));
+    selectPanel(activeMapPanel || (selected.length ? "map" : "notes"));
     bindInnerMapCanvas();
     bindInnerMapGroups();
     document.querySelectorAll("[data-psych-map-add], [data-psych-map-remove]").forEach((button) => {
@@ -3628,13 +3640,13 @@
       pathEntries.filter((item) => !item.completed_at).length +
       '</strong><span>aktive løp</span></div></div>' +
       '<div class="psychology-room-inner-actions">' +
-      '<button type="button" class="psychology-room-primary" data-psych-overview-map="1">Åpne Mitt indre kart →</button>' +
-      '<button type="button" class="psychology-room-back" data-psych-overview-new="1">Ny refleksjon</button>' +
-      '<button type="button" class="psychology-room-primary" data-open-theme-journeys="1">Mine temaløp →</button>' +
-      '<button type="button" class="psychology-room-back" data-psych-overview-followups="1">Ta opp igjen en tråd →</button>' +
-      '<button type="button" class="psychology-room-back" data-psych-overview-archive="1">Refleksjonsarkiv →</button>' +
-      '<button type="button" class="psychology-room-back" data-open-life-history="1">Min livshistorie →</button>' +
-      '<button type="button" class="psychology-room-back" data-open-development="1">Min utvikling →</button>' +
+      '<button type="button" class="psychology-room-primary" data-psych-overview-map="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("inner-map") + '</span><span>Åpne Mitt indre kart →</span></button>' +
+      '<button type="button" class="psychology-room-back" data-psych-overview-new="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("workbench") + '</span><span>Ny refleksjon</span></button>' +
+      '<button type="button" class="psychology-room-primary" data-open-theme-journeys="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("paths") + '</span><span>Mine temaløp →</span></button>' +
+      '<button type="button" class="psychology-room-back" data-psych-overview-followups="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("journal") + '</span><span>Ta opp igjen en tråd →</span></button>' +
+      '<button type="button" class="psychology-room-back" data-psych-overview-archive="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("library") + '</span><span>Refleksjonsarkiv →</span></button>' +
+      '<button type="button" class="psychology-room-back" data-open-life-history="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("life") + '</span><span>Min livshistorie →</span></button>' +
+      '<button type="button" class="psychology-room-back" data-open-development="1"><span class="psyko-activity-mark" aria-hidden="true">' + workspaceMark("development") + '</span><span>Min utvikling →</span></button>' +
       '</div></section>';
     const workbenchHtml = '<section class="psychology-room-section"><div class="psychology-room-section-heading"><h3>Tankeverkstedet mitt</h3></div>' +
       (workbenchEntries.length ? '<p class="psychology-room-muted">Åpne en tidligere situasjon for å se hele refleksjonen og legge til hva som skjedde etterpå.</p>' +
