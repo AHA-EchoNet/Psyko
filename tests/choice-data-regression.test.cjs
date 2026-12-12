@@ -182,7 +182,7 @@ test('all 35 Academy modules have unique applied practice questions',()=>{
  const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
  assert.equal(a.modules.length,35);
  for(const m of a.modules){
-  assert.ok(m.transfer_questions.length>=1);
+  assert.equal(m.transfer_questions.length,2);
   for(const q of m.transfer_questions){
   assert.equal(q.source_module_id,m.id);
   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
@@ -197,7 +197,7 @@ test('all 35 Academy modules have unique applied practice questions',()=>{
   positions[q.correct]++;
   }
  }
- assert.equal(ids.size,47);
+ assert.equal(ids.size,70);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 

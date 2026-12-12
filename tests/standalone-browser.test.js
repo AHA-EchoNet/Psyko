@@ -249,13 +249,13 @@ for(const [name,engine,options] of [
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
 
    const practiceProfile=await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile());
-   assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,47);
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,70);
    assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,35);
    assert.equal(practiceProfile.areas.filter(a=>a.mastered).length,0);
    assert.equal(practiceProfile.advanced.earned,0);
    await page.locator('[data-psych-back="academy"]').click();
    assert.equal(await page.locator('[data-profile-level]').count(),3);
-   assert.match(await page.locator('[data-profile-level="transfer"] [data-profile-level-count]').innerText(),/^47 av 47/);
+   assert.match(await page.locator('[data-profile-level="transfer"] [data-profile-level-count]').innerText(),/^70 av 70/);
    await page.locator('[data-profile-areas] summary').click();
    assert.equal(await page.locator('[data-profile-area]:visible').count(),6);
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
