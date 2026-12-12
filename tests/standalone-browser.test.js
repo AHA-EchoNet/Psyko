@@ -563,6 +563,43 @@ for(const [name,engine,options] of [
    await cert.locator('summary').click();
    assert.equal(await cert.locator('li').count(),6);
    assert.match(await cert.innerText(),/ikke identitetsverifisert/);
+   // Level exams are additive: old six chapter passes must remain valid.
+   const legacyBefore=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)));
+   await page.locator('[data-open-level-exams]').click();
+   const levelButtons=page.locator('[data-level-exam]');
+   assert.equal(await levelButtons.count(),24);
+   assert.equal(await page.locator('[data-level-exam]:enabled').count(),6);
+   assert.ok(await levelButtons.nth(1).isDisabled());
+   const levelState=await page.evaluate(()=>window.PsychologyRoom.getAcademyLevelStatus());
+   const firstChapter=academyData.study_program.chapters[0];
+   const firstQuestions=firstChapter.module_ids.flatMap(id=>academyData.modules.find(m=>m.id===id).questions);
+   assert.equal(levelState[0].total,firstQuestions.length);
+   for(let attempt=0;attempt<3;attempt++){
+    if(attempt===0)await levelButtons.first().click();
+    else await page.locator('[data-exam-retry]').click();
+    const form=page.locator('#academy-exam-form');
+    await form.locator('[data-question-all]').click();
+    for(let i=0;i<firstQuestions.length;i++){
+     const q=firstQuestions[i],answer=attempt===0&&i===0?(q.correct+1)%3:q.correct;
+     await form.locator('input[name="exam_'+i+'"][value="'+answer+'"]').check();
+    }
+    await form.locator('button[type="submit"]').click();
+    if(attempt===0){
+     assert.match(await page.locator('[data-exam-pass]').innerText(),/Ikke bestått/);
+     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions))),legacyBefore);
+    }else assert.match(await page.locator('[data-exam-pass]').innerText(),/Nivåprøven er bestått og lagret/);
+   }
+   await page.locator('[data-exam-list]').click();
+   assert.ok(await levelButtons.nth(1).isEnabled());
+   assert.ok(await levelButtons.nth(2).isDisabled());
+   const afterLevel=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)));
+   assert.equal(afterLevel.length,legacyBefore.length+1);
+   assert.deepEqual(afterLevel.slice(0,legacyBefore.length),legacyBefore);
+   assert.equal(afterLevel.at(-1).source_id,levelState[0].id);
+   assert.ok(!afterLevel.at(-1).answers&&afterLevel.at(-1).reflection===''&&afterLevel.at(-1).insight_points===0);
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.match(await page.locator('[data-level-count]').innerText(),/^1 av 24/);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
    await page.locator('[data-open-exams]').click();
 
    await page.evaluate(before=>{const key=window.PsychologyRoom.storageKeys.sessions;if(before===null)localStorage.removeItem(key);else localStorage.setItem(key,before);},examBefore);

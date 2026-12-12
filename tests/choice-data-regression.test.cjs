@@ -325,3 +325,24 @@ test('topic profile resolves only canonical curriculum links and separates pract
  assert.equal(ids.size,105);assert.deepEqual(positions,[35,35,35]);
  assert.equal(a.modules.filter(m=>m.comparison_questions?.length===3).length,35);
 });
+
+ test('level exams cover all four banks by chapter, unlock sequentially and preserve legacy credentials',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyLevelExams('),end=source.indexOf('  function getAcademyLevelStatus(',start);
+ const {build,status}=vm.runInNewContext(source.slice(start,end)+'\n({build:academyLevelExams,status:academyLevelStatus})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ assert.equal(exams.length,24);assert.equal(new Set(exams.map(e=>e.id)).size,24);assert.equal(exams.reduce((n,e)=>n+e.questions.length,0),379);
+ assert.equal(exams.filter(e=>e.level==='recall').reduce((n,e)=>n+e.questions.length,0),99);
+ assert.equal(exams.filter(e=>e.level==='transfer').reduce((n,e)=>n+e.questions.length,0),70);
+ for(const field of ['critical','comparison'])assert.equal(exams.filter(e=>e.level===field).reduce((n,e)=>n+e.questions.length,0),105);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ const legacy={...pass(exams[0]),source_id:a.study_program.chapters[0].exam_id};
+ let rows=status(exams,[legacy]);assert.equal(rows.filter(r=>r.unlocked).length,6);assert.equal(rows.filter(r=>r.passed).length,0);
+ rows=status(exams,[pass(exams[1])]);assert.equal(rows[1].recorded,true);assert.equal(rows[1].unlocked,false);assert.equal(rows[1].passed,false);
+ rows=status(exams,[pass(exams[0]),{...pass(exams[1]),score:0}]);assert.equal(rows[0].passed,true);assert.equal(rows[1].unlocked,true);assert.equal(rows[1].passed,false);assert.equal(rows[2].unlocked,false);
+ rows=status(exams,exams.map(pass));assert.equal(rows.filter(r=>r.passed).length,24);
+ const changed=exams.map((e,i)=>i?e:{...e,questions:[{...e.questions[0],prompt:'Revised question'},...e.questions.slice(1)]});
+ rows=status(changed,exams.map(pass));assert.equal(rows[0].passed,false);assert.equal(rows[1].unlocked,false);assert.equal(rows.filter(r=>r.passed).length,20);
+ assert.equal(status(exams,[{...pass(exams[0]),exam_signature:'bad'}])[0].passed,false);
+ const incomplete=build(a.study_program,a.modules.map((m,i)=>i?m:{...m,questions:[]}));assert.equal(status(incomplete,[])[0].available,false);
+ });
