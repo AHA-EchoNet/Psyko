@@ -1656,6 +1656,29 @@ for(const [name,engine,options] of [
    await page.locator("#psyko-language-select").selectOption("en");
    await page.locator('[data-academy-locale="en"] .academy-lesson h3').waitFor();
    assert.equal(await page.locator(".academy-lesson h3").innerText(),module.title);
+   await page.locator("#psyko-language-select").selectOption("fr");
+   await page.locator('[data-academy-locale="fr"] .academy-lesson h3').waitFor();
+   const french=require("../data/psychology/locales/fr/academy-modules.json").modules.find(m=>m.id==="metode");
+   assert.equal(await page.locator(".academy-lesson h3").innerText(),french.title);
+   assert.equal(await page.locator('[data-academy-locale="fr"]').getAttribute("lang"),"fr");
+   assert.match(await page.locator('#academy-quiz button[type="submit"]').innerText(),/Vérifier les réponses/);
+   const frenchSession=await session();
+   await page.locator("[data-practice-workshop] summary").click();
+   for(const step of french.practice.stages){
+     await page.locator('[name="academy_practice_choice"][value="'+step.best+'"]').check();
+     await page.locator("[data-practice-next]").click();
+   }
+   assert.match(await page.locator("[data-practice-heading]").innerText(),/Cas terminé/);
+   assert.equal(await session(),frenchSession);
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-academy-locale="fr"] [data-academy-module="metode"]').waitFor();
+   assert.equal(await page.locator("[data-academy-module]").count(),35);
+   assert.equal(await page.locator("[data-academy-mastery]").count(),1);
+   await page.locator("#academy-status-filter").selectOption("completed");
+   assert.equal(await page.locator("[data-academy-module]:visible").count(),1);
+   await page.locator("#psyko-language-select").selectOption("en");
+   await page.locator('[data-academy-locale="en"] [data-academy-module="metode"]').waitFor();
+   await page.locator('[data-academy-module="metode"]').click();
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-academy-locale="en"] [data-academy-module="metode"]').waitFor();
    await page.locator("#academy-status-filter").selectOption("completed");
