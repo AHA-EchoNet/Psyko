@@ -164,11 +164,11 @@
       "intent": "Redusert opplevelse av mening"
     },
     {
-      "id": "depressiv_04_v2",
-      "text_fingerprint": "a8f51f57a59e5b3a",
-      "family": "selvkritikk",
-      "facet": "selvkritikk_ved_feil",
-      "intent": "Sterk selvbebreidelse etter små feil"
+      "id": "depressiv_04_v4",
+      "text_fingerprint": "327b948c5af62597",
+      "family": "fremtidsperspektiv",
+      "facet": "forventet_glede",
+      "intent": "Opplevelse av å ha noe å glede seg til i fremtiden"
     },
     {
       "id": "depressiv_05_v3",
