@@ -447,6 +447,16 @@ for(const [name,engine,options] of [
    await page.reload();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
+   assert.equal(await page.locator('[data-study-percent]').innerText(),'3 %');
+   assert.equal(await page.locator('[data-study-remaining]').innerText(),'34');
+   assert.equal(await page.locator('[data-study-areas]').innerText(),'0 / 6');
+   assert.equal(await page.locator('[data-study-review]').count(),1);
+   assert.equal(await page.locator('[data-study-review]').getAttribute('data-study-review'),'metode');
+   const summaryStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-study-review]').click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),summaryStorage);
    const studyBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('#academy-status-filter').selectOption('completed');
    assert.equal(await page.locator('[data-academy-module]:visible').count(),1);
