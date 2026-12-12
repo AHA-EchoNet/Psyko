@@ -7164,6 +7164,44 @@
           "source_module_id": "fordypning_attribusjon",
           "target_theory": "heuristikker",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_02",
+          "prompt": "Deltakere leser identiske beskrivelser av en forsinkelse. Før lesingen får én tilfeldig valgt gruppe se flere eksempler på tekniske feil. Denne gruppen tilskriver oftere forsinkelsen tekniske forhold. Hva støtter resultatet mest direkte?",
+          "options": [
+            "Tekniske feil er dokumentert som den faktiske årsaken til den beskrevne forsinkelsen.",
+            "Forskjellen beviser at deltakerne har varig forskjellige personlighetstrekk.",
+            "Tilgjengeliggjøring av en forklaring kan påvirke den senere attribusjonen, uten at forsøket fastslår forsinkelsens faktiske årsak."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En tilskrevet årsak må skilles fra den faktiske årsaken.",
+            "Tilfeldig variasjon i informasjonen gir ikke grunnlag for en slik trekkfortolkning.",
+            "Resultatet belyser hvordan tilgjengelig informasjon kan påvirke årsaksfortolkningen."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_03",
+          "prompt": "Hvordan kan en studie undersøke om lett tilgjengelige personforklaringer mister innflytelse når observatøren får presis situasjonsinformasjon?",
+          "options": [
+            "Variere hvilke forklaringer som gjøres tilgjengelige og mengden relevant situasjonsinformasjon uavhengig, og registrere attribusjoner.",
+            "Gi bare gruppen som møter personforklaringer utfyllende situasjonsinformasjon.",
+            "Måle hvor raskt deltakerne leser teksten og behandle lesehastigheten som årsaksfortolkning."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Opplegget kan teste et samspill mellom tilgjengelighet og evidens om situasjonen.",
+            "Sammenblandede betingelser gjør bidragene vanskelige å skille.",
+            "Lesehastighet identifiserer ikke hvilken årsak deltakeren tilskriver handlingen."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -7416,6 +7454,44 @@
           "source_module_id": "fordypning_stress",
           "target_theory": "resiliens",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_02",
+          "prompt": "Et prosjekt finner at ansatte rapporterer større handlingsrom kort tid etter en bemanningsøkning, mens sykefravær og arbeidsfungering ennå ikke er endret. Hva er mest forsvarlig?",
+          "options": [
+            "De ansatte har dokumentert et varig resilient tilpasningsforløp.",
+            "Den målte stressvurderingen kan ha endret seg, men de valgte tilpasningsutfallene viser ennå ingen tilsvarende endring.",
+            "Uendret fravær viser at opplevd handlingsrom ikke kan ha økt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resiliens kan ikke fastslås på grunnlag av én tidlig endring.",
+            "En kortsiktig vurdering og et lengre tilpasningsforløp krever forskjellige mål og tidsperspektiver.",
+            "De to indikatorene kan utvikle seg ulikt."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_03",
+          "prompt": "En arbeidsplass vil undersøke om stabil tilgang til kollegastøtte bidrar til langsiktig fungering gjennom endrede stressvurderinger. Hvilket opplegg belyser hypotesen best?",
+          "options": [
+            "Måle kollegastøtte én gang og bruke svaret som direkte mål på senere resiliens.",
+            "Registrere bare fravær og anta at alle forskjeller skyldes opplevd mestring.",
+            "Følge faktiske støtteressurser, vurderinger av krav og handlingsmuligheter og avgrensede mål på fungering over tid, med relevante sammenligninger."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tilgjengelig støtte er ikke identisk med senere tilpasning.",
+            "Fravær kan påvirkes av mange forhold og identifiserer ikke mekanismen.",
+            "Syntesen skiller ressurser, mulige mellomliggende vurderinger og tilpasningsutfall."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -7667,6 +7743,44 @@
           ],
           "source_module_id": "fordypning_sosial_laring",
           "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_02",
+          "prompt": "Et forsøk viser at personer som har sett en demonstrasjon, kan gjengi en ny handling ved en senere prøve selv om de ikke utførte den da den først ble vist. Hva belyser funnet?",
+          "options": [
+            "Tilegnelse ved observasjon kan skilles fra umiddelbar utførelse; egne konsekvenser kan fortsatt påvirke senere handlingsfrekvens.",
+            "Manglende umiddelbar utførelse dokumenterer at ingen læring fant sted.",
+            "Senere gjengivelse viser at egne konsekvenser aldri påvirker handlinger."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Resultatet støtter skillet mellom læring og utførelse i sosial læring.",
+            "Den senere prøven gir evidens for at en handling kan ha blitt tilegnet tidligere.",
+            "Funnet utelukker ikke operante prosesser i senere situasjoner."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_03",
+          "prompt": "Hvordan kan en studie undersøke om oppgavespesifikk mestringstro bidrar til at en observert ferdighet faktisk tas i bruk under ulike konsekvensbetingelser?",
+          "options": [
+            "Bruke handlingsfrekvens som eneste mål på mestringstro og tilegnet ferdighet.",
+            "Variere demonstrasjon og konsekvensbetingelser uavhengig, måle forventet mestring og skille ferdighetsprøve fra frivillig utførelse.",
+            "Måle forventet mestring etter forsøket og anta at den forårsaket alle tidligere handlinger."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Samme frekvens kan skyldes forskjellig læring, forventning og situasjon.",
+            "Opplegget skiller tilegnelse, forventning og utførelse og gjør samspill etterprøvbart.",
+            "En sluttmåling etablerer ikke tidsrekkefølgen som mekanismehypotesen krever."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7922,6 +8036,44 @@
           "source_module_id": "fordypning_identitet",
           "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_02",
+          "prompt": "I en longitudinell studie øker studentenes identifikasjon med et fagmiljø, mens målene på utdanningsmessig utforskning varierer uavhengig. Hva er en avgrenset konklusjon?",
+          "options": [
+            "Sterkere gruppeidentifikasjon dokumenterer nødvendigvis at utdanningsvalget er endelig avklart.",
+            "Variasjon i utforskning betyr at gruppemedlemskap ikke kan ha psykologisk betydning.",
+            "Gruppeidentifikasjon og personlig identitetsutforskning viser forskjellige utviklingsmønstre i dette utvalget."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Identifikasjon med et miljø er ikke identisk med en utdanningsmessig forpliktelse.",
+            "Uavhengig variasjon i ett mål avviser ikke gruppens betydning generelt.",
+            "De to tradisjonene måler ulike dimensjoner av selvforståelse."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_03",
+          "prompt": "En forsker vil undersøke om deltakelse i nye fellesskap åpner for utforskning av verdier og om etablerte forpliktelser igjen påvirker gruppetilhørighet. Hvilket design passer?",
+          "options": [
+            "Måle gruppeidentifikasjon, verdimessig utforskning og forpliktelse gjentatte ganger og undersøke mulige forbindelser i begge retninger.",
+            "Bruke antall gruppemedlemskap som fullstendig mål på personlig identitetsutvikling.",
+            "Fastsette én identitetsstatus ved studiestart og behandle den som uforanderlig."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Gjentatte separate mål gir grunnlag for å undersøke den foreslåtte gjensidige utviklingsprosessen.",
+            "Medlemskap sier ikke alene hvordan en person utforsker eller forplikter seg.",
+            "Identitetsstatus på et livsområde kan endres over tid."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -8175,6 +8327,44 @@
           ],
           "source_module_id": "fordypning_stigma",
           "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_02",
+          "prompt": "Et tiltak reduserer målte negative gruppeholdninger blant ansatte, men data om adgang til en tjeneste viser ingen endring. Hvilken tolkning er faglig presis?",
+          "options": [
+            "Reduserte negative holdninger beviser at strukturelt stigma er fjernet.",
+            "Den målte holdningsdimensjonen har endret seg, mens det ikke er påvist endring i den undersøkte institusjonelle adgangspraksisen.",
+            "Uendret adgangspraksis beviser at holdningsendringen ikke fant sted."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Strukturelle begrensninger må undersøkes gjennom relevante regler og beslutningsdata.",
+            "Gruppevurderinger og institusjonelle konsekvenser kan utvikle seg ulikt.",
+            "Ulike indikatorer behøver ikke gi samme endringsmønster."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_03",
+          "prompt": "En forsker vil undersøke om en sosial kategorisering får konsekvenser for tilgangen til en offentlig tjeneste gjennom både holdninger og institusjonelle beslutningsregler. Hvilke data bør kombineres?",
+          "options": [
+            "Bare en spørreundersøkelse om gruppesympati, som direkte mål på alle adgangsbeslutninger.",
+            "Bare tjenestens formelle regelverk, som bevis på hvilke holdninger hver ansatt har.",
+            "Mål på gruppekategorisering og holdninger, analyse av adgangsregler, faktiske beslutninger og relevante alternative forklaringer."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Holdningsmål dokumenterer ikke alene institusjonell praksis.",
+            "Regelverket identifiserer ikke individuelle holdninger.",
+            "Syntesen knytter gruppeprosesser til mulige institusjonelle konsekvenser uten å likestille dem."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8431,6 +8621,44 @@
           "source_module_id": "fordypning_kollektiv_krise",
           "target_theory": "resiliens",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_02",
+          "prompt": "Etter en naturhendelse gjenåpnes tjenester tidligere i ett område enn i et annet. Gjennomsnittlig individuell fungering ved oppfølging er likevel lik i områdene. Hva kan forskeren si?",
+          "options": [
+            "Det er observert forskjellig institusjonell gjenoppretting uten en tilsvarende påvist forskjell i det valgte individuelle gjennomsnittsutfallet.",
+            "Individuell fungering viser at tjenestene må ha gjenåpnet samtidig.",
+            "Lik gjennomsnittlig fungering viser at alle enkeltpersoner har hatt samme tilpasningsforløp."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Samfunnsutfall og individuelle utfall må holdes analytisk atskilt.",
+            "Individdata kan ikke erstatte dokumenterte åpningstidspunkter.",
+            "Gjennomsnitt kan skjule betydelig individuell variasjon."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_03",
+          "prompt": "Hvordan kan en flernivåstudie undersøke om gjenoppretting av skole og transport bidrar til barns tilpasning etter en naturhendelse?",
+          "options": [
+            "Bruke antall gjenåpnede skoler som direkte mål på alle barns fungering.",
+            "Knytte tidsfestede områdedata om tjenester til gjentatte, avgrensede mål på individuell fungering og støtte, og vurdere andre forskjeller mellom områdene.",
+            "Måle bare individuell fungering uten opplysninger om tjenestetilgang eller belastning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Et samfunnsmål kan ikke erstatte individuell utfallsmåling.",
+            "Syntesen kan undersøke forbindelser mellom institusjonelle betingelser og individuelle tilpasningsforløp.",
+            "Uten kontekstdata kan den foreslåtte tjenestemekanismen vanskelig undersøkes."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -8684,6 +8912,44 @@
           ],
           "source_module_id": "fordypning_tvangskontroll",
           "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_02",
+          "prompt": "I en fiktiv tjenesteevaluering rapporterer deltakerne mindre stress, men uavhengig dokumentasjon viser ingen tydelig endring i de undersøkte begrensningene av handlingsrommet. Hva er forsvarlig?",
+          "options": [
+            "Mindre stress viser at de kontrollerende handlingene har opphørt.",
+            "Manglende endring i begrensningene viser at den rapporterte stressendringen må være feil.",
+            "Den målte belastningsopplevelsen har endret seg uten påvist tilsvarende endring i de dokumenterte begrensningene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En psykologisk endring kan ikke erstatte en vurdering av faktiske handlinger eller sikkerhet.",
+            "Opplevelse og ytre betingelser behøver ikke utvikle seg parallelt.",
+            "Stressvurdering og dokumentasjon av skadelige handlinger belyser forskjellige spørsmål."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_03",
+          "prompt": "En forsker undersøker en fiktiv støttetjeneste som søker å øke deltakernes reelle handlingsrom. Hvordan kan stressvurdering og tvangskontrollperspektivet kombineres uten å forskyve ansvar?",
+          "options": [
+            "Undersøke dokumenterte begrensninger, faktisk ressurstilgang og deltakernes opplevde handlingsmuligheter særskilt, med etisk forsvarlige metoder.",
+            "Bruke deltakernes opplevde mestring som mål på ansvaret for skadelige handlinger.",
+            "Tolke redusert stress som tilstrekkelig dokumentasjon på sikkerhet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Perspektivene kan belyse sammenheng mellom ytre betingelser og erfaring uten å gjøre den utsatte ansvarlig for andres handlinger.",
+            "Ansvar for skadelige handlinger kan ikke avgjøres av den utsattes mestringsvurdering.",
+            "Opplevd belastning er ikke et fullstendig sikkerhetsmål."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8940,6 +9206,44 @@
           "source_module_id": "fordypning_kognitiv_terapi",
           "target_theory": "psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_02",
+          "prompt": "I et hypotetisk behandlingsforsøk viser gruppene lignende symptomendring, men den kognitivt orienterte gruppen endrer et bestemt tankemål mer enn den psykodynamisk orienterte gruppen. Hva viser mønsteret?",
+          "options": [
+            "Tankemålet dokumenterer at bare den kognitivt orienterte behandlingen virker.",
+            "Det er en forskjell i det målte tankeutfallet uten en tilsvarende påvist forskjell i symptomutfall; årsaksmekanismene er ikke dermed fastslått.",
+            "Like symptomutfall viser at alle målte prosesser må være identiske."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Symptomdataene gir ikke grunnlag for denne forskjellen i samlet virkning.",
+            "Prosessemål og behandlingsutfall kan skille lag og må analyseres særskilt.",
+            "Like utfall kan være forenlige med ulike prosesser."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_03",
+          "prompt": "Hvordan kan en mekanismestudie undersøke om endring i fortolkning og relasjonelle mønstre begge kan bidra til bedring på tvers av behandlingstilnærminger?",
+          "options": [
+            "Måle bare sluttutfallet og tilordne mekanisme etter behandlingens navn.",
+            "Anta på forhånd at hver prosess bare forekommer i én behandlingsretning.",
+            "Måle de klart definerte prosessene og utfall gjentatte ganger i begge behandlingsgrupper, og teste tidsrekkefølge og alternative mekanismer."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Et sluttutfall identifiserer ikke alene virkningsmekanismen.",
+            "En prosess kan forekomme på tvers av behandlingsretninger.",
+            "Syntesen gjør mulige felles og særskilte prosesser empirisk undersøkbare."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -9193,6 +9497,44 @@
           ],
           "source_module_id": "fordypning_institusjoner",
           "target_theory": "biopsykososial_modell",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_02",
+          "prompt": "Historiske journaler og reglementer dokumenterer endret adgang til sosial kontakt etter en omorganisering, men arkivet mangler sammenlignbare helseutfall. Hvilken slutning er begrunnet?",
+          "options": [
+            "Kildene belyser endrede organisatoriske og sosiale betingelser, men fastslår ikke hvordan pasientenes helse ble påvirket.",
+            "Den biopsykososiale modellen dokumenterer at helseutfallene nødvendigvis ble bedre.",
+            "Manglende helseutfall gjør opplysningene om organisering historisk verdiløse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Historisk dokumentasjon kan gi grunnlag for hypoteser om sosiale helsebetingelser uten å bevise utfall.",
+            "Et rammeverk kan ikke erstatte manglende utfallsdata.",
+            "Kildene kan besvare institusjonshistoriske spørsmål selv uten helseutfall."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_03",
+          "prompt": "Et forskningsprosjekt vil undersøke hvordan historiske endringer i institusjonenes organisering kan ha påvirket hverdagsliv og helse. Hvilken kombinasjon er best begrunnet?",
+          "options": [
+            "Bruke moderne biopsykososiale kategorier som erstatning for historisk kontekst.",
+            "Sammenholde daterte regler, dokumentert praksis og pasientberetninger med tilgjengelige helseindikatorer, og vurdere samtidige endringer og kildebegrensninger.",
+            "Velge én plantegning og bruke romfordelingen til å beregne individuelle helseutfall."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Et moderne rammeverk fritar ikke forskeren fra historisk kildekritikk.",
+            "Historisk kontekst og biopsykososiale hypoteser kan kombineres når hvert slutningsnivå har eget kildebelegg.",
+            "Plantegningen gir ikke tilstrekkelige data om individuelle utfall."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9448,6 +9790,44 @@
           "source_module_id": "fordypning_omsorg",
           "target_theory": "psykiatri_institusjonshistorie",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_02",
+          "prompt": "Et arkiv viser at en reform innførte felles oppfølgingsplaner. Samtidige registreringer viser like mange dokumenterte oppfølgingsbrudd som før. Hva er en presis tolkning?",
+          "options": [
+            "Reformen dokumenterer forbedret omsorg uavhengig av gjennomføringsdata.",
+            "Uendret antall brudd beviser at ingen organisatorisk reform fant sted.",
+            "Det er dokumentert en organisatorisk endring, men ikke en forbedring i den undersøkte indikatoren på kontinuitet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En formell plan er ikke tilstrekkelig evidens for gjennomføring.",
+            "Et uendret praksisutfall utelukker ikke endringer i formell organisering.",
+            "Institusjonshistoriske endringer og faktisk tjenestekontinuitet er ulike empiriske spørsmål."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_03",
+          "prompt": "Hvordan kan en historisk tjenestestudie undersøke om endret ansvarsfordeling mellom avdelinger førte til mer sammenhengende omsorg?",
+          "options": [
+            "Koble tidsfestede organisatoriske dokumenter til faktiske overganger, oppfølgingsbrudd og samtidige pasienterfaringer, og vurdere endringer i registreringspraksis.",
+            "Bruke antall nye administrative instrukser som direkte mål på pasientenes erfaringer.",
+            "Sammenligne dagens tilfredshet med historiske reformmål uten data om tidligere praksis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Opplegget forbinder institusjonell endring med dokumentert gjennomføring og erfart omsorg.",
+            "Administrative instrukser måler ikke alene kvalitet eller opplevd kontinuitet.",
+            "Ulike tidsperioder krever relevante og sammenlignbare kilder."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -9702,6 +10082,44 @@
           ],
           "source_module_id": "fordypning_kriseintervensjon",
           "target_theory": "trygghet_tillit_krisehjelp",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_02",
+          "prompt": "En evaluering finner at flere brukere når et hjelpesenter raskt, men at andelen som faktisk får avtalt videre oppfølging er uendret. Hvilket skille er sentralt?",
+          "options": [
+            "Raskere første kontakt dokumenterer at alle brukerne er trygge og fulgt opp.",
+            "Den målte innledende tilgjengeligheten har bedret seg uten påvist endring i den undersøkte oppfølgingsindikatoren.",
+            "Uendret oppfølging beviser at tilgjengeligheten ikke kan ha bedret seg."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kontaktdekning dokumenterer ikke alene sikkerhet eller videre hjelp.",
+            "Krisehjelpens tilgjengelighet, trygghet og kontinuitet må undersøkes med egne indikatorer.",
+            "Første kontakt og senere oppfølging kan ha forskjellige utviklingsmønstre."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_03",
+          "prompt": "Et fiktivt hjelpetilbud vil undersøke om tydeligere ansvarsfordeling mellom tjenester gir bedre trygghet og kontinuitet. Hvordan kan perspektivene kombineres?",
+          "options": [
+            "Bruke en ny organisasjonsplan som bevis for at alle sikkerhetsbehov er dekket.",
+            "Registrere bare hvor mange som møter første dag og tolke dette som langvarig tjenestekvalitet.",
+            "Følge organisering, faktisk tilgang, relevante sikkerhetsbetingelser, brukeropplevelser og gjennomførte overganger over tid, med relevante sammenligninger."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Formell ansvarsfordeling dokumenterer ikke alene faktiske sikkerhetsforhold.",
+            "Tidlig fremmøte måler ikke alene senere tjenestekontinuitet.",
+            "Syntesen knytter organisatoriske betingelser til separate mål på sikkerhet, erfaring og oppfølging."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
