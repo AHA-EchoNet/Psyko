@@ -71,6 +71,16 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('.psyko-workspace-icon svg').count(),17);
    assert.equal(await page.locator('.psychology-room-hero').count(),0);
    assert.equal(await page.locator('.psychology-room-header-logo img').evaluate(img=>img.complete&&img.naturalWidth>0),true);
+   assert.equal(await page.locator('.psychology-room-header .psychology-room-kicker').count(),0);
+   assert.equal(await page.locator('.psychology-room-footer .psyko-nav-mark').count(),6);
+   assert.equal(await page.locator('[data-psych-nav="home"] img').getAttribute('src'),'psyko-mark.svg');
+   for(const [section,id] of [['phenomena','phenomena'],['practice','tools'],['theories','theories'],['academy','academy'],['profile','profile']]){
+     const mark=await page.locator('[data-workspace-id="'+id+'"] .psyko-workspace-icon').innerHTML();
+     assert.equal(await page.locator('[data-psych-nav="'+section+'"] .psyko-nav-mark').innerHTML(),mark);
+   }
+   const navTargets=await page.locator('.psychology-room-footer button').evaluateAll(buttons=>buttons.map(b=>({width:b.getBoundingClientRect().width,height:b.getBoundingClientRect().height})));
+   assert.ok(navTargets.every(b=>b.width>=44&&b.height>=44),'persistent navigation touch targets');
+
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
      const tile=el.querySelector('.psyko-workspace-tile');
      const style=getComputedStyle(tile);
