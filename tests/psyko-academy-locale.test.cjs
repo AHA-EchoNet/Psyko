@@ -75,7 +75,7 @@ test("academy locale loading is local, cached, and retryable",async()=>{
  assert.equal(first,second);
  assert.equal(first.byId.size,35);
  assert.deepEqual(seen,[root+"data/psychology/locales/en/academy-modules.json"]);
- assert.equal(await api.loadAcademy("fr",source,fetcher,root),null);
+ assert.equal(await api.loadAcademy("pt",source,fetcher,root),null);
  assert.equal(seen.length,1);
 });
 
@@ -178,4 +178,15 @@ test("French academy draft preserves all catalog identities and complete transla
   const listing=catalog.modules.find(x=>x.id===m.id);
   assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);
  }
+});
+
+test("French academy runtime loads all 35 modules with independent cache and canonical answers",async()=>{
+ const data=read("locales/fr/academy-modules.json"),seen=[],root="https://example.test/Psyko/";
+ const fetcher=async url=>{seen.push(url);return {ok:true,json:async()=>data};};
+ const first=await api.loadAcademy("fr",source,fetcher,root);
+ assert.equal(first.code,"fr");assert.equal(first.byId.size,35);
+ assert.deepEqual(first.modules.map(m=>m.id),source.map(m=>m.id));
+ assert.equal(await api.loadAcademy("fr",source,fetcher,root),first);
+ assert.deepEqual(seen,[root+"data/psychology/locales/fr/academy-modules.json"]);
+ assert.throws(()=>api.combineAcademy("fr",source,{...data,modules:data.modules.slice(1)}));
 });
