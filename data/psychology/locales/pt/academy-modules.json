@@ -170,6 +170,345 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Pensamento e tomada de decisão",
+      "goal": "Compreender as heurísticas sem classificar as pessoas como irracionais.",
+      "case": "Dois grupos avaliam a mesma oferta, mas recebem valores de referência iniciais diferentes. Suas avaliações médias diferem.",
+      "questions": [
+        {
+          "prompt": "Qual é uma hipótese pertinente?",
+          "options": [
+            "Todos os participantes carecem de lógica.",
+            "O valor inicial pode influenciar a avaliação.",
+            "A oferta deve ser objetivamente diferente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Um efeito observado no grupo não permite estabelecer isso sobre indivíduos.",
+            "Um possível efeito de ancoragem pode ser investigado experimentalmente.",
+            "A oferta é idêntica; o valor de referência varia."
+          ]
+        },
+        {
+          "prompt": "Como uma heurística deve ser avaliada cientificamente?",
+          "options": [
+            "Sempre como um erro.",
+            "Apenas com base no resultado de uma pessoa.",
+            "À luz da tarefa, das informações e do ambiente de decisão."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Uma regra simples também pode ser útil.",
+            "Um resultado isolado oferece evidências limitadas.",
+            "O contexto é decisivo para determinar se a regra funciona."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Julgamento sob incerteza",
+            "paragraphs": [
+              "Uma heurística é um procedimento simplificado que permite fazer julgamentos sem dispor de informações completas. A disponibilidade significa que informações facilmente recordadas podem receber grande peso. A representatividade diz respeito à semelhança com uma categoria mental, enquanto a ancoragem descreve como um valor inicial pode influenciar estimativas posteriores.",
+              "Esses procedimentos não são necessariamente inadequados. Uma regra simples pode ser apropriada quando as informações são limitadas e o ambiente fornece pistas pertinentes."
+            ]
+          },
+          {
+            "title": "Do exemplo ao experimento",
+            "paragraphs": [
+              "Neste módulo, dois grupos recebem valores iniciais diferentes. Se a tarefa e as demais condições forem idênticas, uma diferença sistemática pode sustentar uma hipótese de ancoragem. A distribuição aleatória dos participantes pode reduzir o risco de que os grupos já fossem diferentes antes do experimento.",
+              "Um único experimento não estabelece quanto tempo dura um efeito nem se ele se manifesta em outras decisões. Os pesquisadores devem especificar a base de comparação e o modelo normativo."
+            ]
+          },
+          {
+            "title": "Avalie o ambiente de decisão",
+            "paragraphs": [
+              "O trabalho de Tversky e Kahneman esclarece desvios sistemáticos em tarefas específicas. A pesquisa sobre heurísticas adaptativas também investiga quando uma regra simples funciona bem em seu ambiente. Assim, essas perspectivas podem estudar aspectos diferentes da mesma decisão.",
+              "Descreva uma situação em que um julgamento rápido pode ser útil e outra em que seria necessário examinar mais informações. Evite inferir a capacidade de julgamento de uma pessoa específica com base em dados de grupo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas as perspectivas investigam como os julgamentos são influenciados por fatores que vão além das informações objetivas da tarefa. Elas admitem mudanças nas respostas dependentes do contexto.",
+        "difference": "A pesquisa sobre heurísticas examina regras simplificadas de julgamento, como a ancoragem. A teoria da identidade social investiga a importância da categorização em grupos, da identificação e das normas.",
+        "synthesis": "Em um experimento planejado, um valor inicial pode afetar uma estimativa, enquanto o pertencimento a um grupo influencia a credibilidade percebida das informações. A interação entre esses fatores é uma hipótese, não uma explicação estabelecida.",
+        "question": "Como um pesquisador poderia distinguir o efeito de uma âncora numérica do efeito de informações apresentadas como provenientes do próprio grupo?",
+        "model_answer": "Varie de forma independente a âncora numérica e o pertencimento do emissor a um grupo. Compare as respostas em todas as combinações; não suponha que uma única diferença seja explicada por ambas as teorias."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A âncora na oferta",
+        "stages": [
+          {
+            "evidence": "Dois grupos recebem informações idênticas sobre um produto, mas preços iniciais sugeridos diferentes.",
+            "prompt": "Como isolar o efeito de ancoragem?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Atribuir aleatoriamente os preços iniciais e manter as demais informações constantes.",
+                "feedback": "As diferenças passam a fornecer mais informações sobre o efeito do preço inicial."
+              },
+              {
+                "label": "Permitir que os participantes escolham o preço inicial.",
+                "feedback": "Crenças anteriores sobre preços poderiam influenciar a composição dos grupos."
+              },
+              {
+                "label": "Atribuir aos especialistas o preço inicial mais alto.",
+                "feedback": "A experiência dos participantes e a condição de ancoragem ficariam confundidas."
+              }
+            ]
+          },
+          {
+            "evidence": "Os especialistas apresentam uma diferença de preços menor entre as condições de ancoragem do que os iniciantes.",
+            "prompt": "O que deve ser investigado em seguida?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Classificar os iniciantes como irracionais.",
+                "feedback": "Um padrão de grupo em uma tarefa não estabelece um traço individual."
+              },
+              {
+                "label": "Investigar conhecimentos prévios e o ambiente de decisão.",
+                "feedback": "Isso pode esclarecer quando as heurísticas são mais ou menos úteis."
+              },
+              {
+                "label": "Concluir que especialistas nunca são influenciados.",
+                "feedback": "O resultado não pode ser generalizado para todas as tarefas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais informações iniciais podem ter influenciado meu julgamento?",
+          "Como eu avaliaria a mesma situação a partir de outro ponto de partida?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Dois grupos estimam o preço da mesma bicicleta usada após verem números aleatórios diferentes. O que a diferença entre as estimativas permite investigar?",
+          "options": [
+            "Se um grupo possui uma dificuldade de raciocínio duradoura.",
+            "Se os valores iniciais influenciam os julgamentos nessa tarefa.",
+            "Se os participantes devem sempre ignorar todas as informações anteriores."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A questão é se os valores iniciais influenciam os julgamentos nessa tarefa.",
+            "Correto. A questão é se os valores iniciais influenciam os julgamentos nessa tarefa. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A questão é se os valores iniciais influenciam os julgamentos nessa tarefa."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "Um experimento de ancoragem encontra estimativas de preço diferentes entre dois grupos. Os grupos também receberam informações diferentes sobre a qualidade do produto. Como investigar melhor o efeito de ancoragem?",
+          "options": [
+            "Manter ambas as diferenças e interpretar a média como um efeito puro de ancoragem.",
+            "Excluir os participantes que relatam após o experimento terem sido influenciados pelas informações sobre qualidade.",
+            "Variar o número inicial, mantendo idênticas as informações sobre qualidade e distribuindo aleatoriamente os participantes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. Quando os valores iniciais e as informações sobre qualidade variam juntos, não é fácil distingui-los como explicações.",
+            "Reconsidere os limites da investigação. Quando os valores iniciais e as informações sobre qualidade variam juntos, não é fácil distingui-los como explicações.",
+            "Quando os valores iniciais e as informações sobre qualidade variam juntos, não é fácil distingui-los como explicações."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Desenvolvimento e aprendizagem",
+      "goal": "Distinguir a sensação de domínio do conhecimento que pode ser utilizado posteriormente.",
+      "case": "Dois estudantes praticam durante o mesmo tempo. Um relê o texto; o outro tenta explicá-lo sem consultar o material e distribui a prática por vários dias.",
+      "questions": [
+        {
+          "prompt": "Qual é a maneira mais informativa de comparar a aprendizagem?",
+          "options": [
+            "Perguntar a quem o texto parece familiar.",
+            "Testar a recuperação do conhecimento após um intervalo.",
+            "Contar as páginas do texto."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O reconhecimento não equivale à aprendizagem duradoura.",
+            "Um teste posterior pode mostrar o que foi efetivamente lembrado.",
+            "A quantidade de páginas não mede os resultados da aprendizagem."
+          ]
+        },
+        {
+          "prompt": "Que conclusão devemos evitar?",
+          "options": [
+            "Um método sempre funciona melhor para todos.",
+            "A dificuldade da tarefa pode influenciar o resultado.",
+            "O conhecimento prévio pode desempenhar um papel."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Nenhum método é universalmente superior.",
+            "A dificuldade é uma condição pertinente.",
+            "O conhecimento prévio também influencia a situação de aprendizagem."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Reconhecer não é o mesmo que saber",
+            "paragraphs": [
+              "Ao reler um texto, você pode sentir que ele está mais familiar. A recuperação da memória exige algo diferente: é preciso tentar reconstruir o conhecimento sem ver a resposta. Codificação, retenção e recuperação são aspectos distintos da memória.",
+              "Um planejamento pedagógico pode, portanto, distinguir a fluência imediata durante a aprendizagem daquilo que um estudante consegue explicar após um intervalo."
+            ]
+          },
+          {
+            "title": "Duas formas de organizar a prática",
+            "paragraphs": [
+              "A prática de recuperação pode envolver recordar os pontos principais e depois conferi-los no texto. A prática distribuída consiste em organizar sessões ao longo do tempo, em vez de concentrá-las em uma única sessão.",
+              "O experimento fictício compara leitura e recuperação. Para interpretar os resultados, os grupos devem ter tempos de prática, materiais e condições de avaliação comparáveis. Um teste posterior investiga um resultado diferente de um teste realizado imediatamente após a prática."
+            ]
+          },
+          {
+            "title": "Dos resultados experimentais às situações de aprendizagem",
+            "paragraphs": [
+              "Roediger e Karpicke estudaram a recuperação após diferentes intervalos, enquanto Cepeda e seus colegas sintetizaram pesquisas sobre prática distribuída. Os resultados devem ser interpretados considerando o conteúdo aprendido e o momento da avaliação.",
+              "Uma tarefa acadêmica consiste em explicar por que um bom desempenho imediatamente após a leitura não implica necessariamente melhor retenção a longo prazo. Não existe um único intervalo ideal de prática para todos os tipos de conhecimento."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Ambas as perspectivas podem esclarecer a aprendizagem, mas investigam partes diferentes do processo. Elas podem ajudar a formular perguntas mais precisas sobre uma situação de ensino.",
+        "difference": "A pesquisa sobre recuperação da memória investiga como uma forma de prática afeta a memória posterior. A teoria da autodeterminação examina, entre outros fatores, por que os estudantes se envolvem e como vivenciam autonomia, competência e pertencimento.",
+        "synthesis": "Um planejamento pedagógico pode permitir que os estudantes escolham tarefas e, ao mesmo tempo, utilizar a prática de recuperação. Isso pode afetar a motivação e a retenção por processos diferentes; ambos os resultados exigem investigação separada.",
+        "question": "Uma turma escolhe suas próprias tarefas de prática e também utiliza a recuperação da memória. Seu desempenho posterior melhora. O que falta para distinguir as explicações?",
+        "model_answer": "Comparar de forma independente o método de prática e a liberdade de escolha, manter as demais condições tão semelhantes quanto possível e medir tanto a motivação quanto a recuperação posterior."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "O que permanece após a prática?",
+        "stages": [
+          {
+            "evidence": "Duas turmas experimentam métodos de prática diferentes, mas possuem níveis distintos de conhecimento prévio.",
+            "prompt": "Como melhorar a comparação?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Medir apenas quanto os estudantes gostam do método.",
+                "feedback": "A fluência percebida não deve ser confundida com a memória posterior."
+              },
+              {
+                "label": "Dar ao grupo de recuperação o dobro do tempo.",
+                "feedback": "Nesse caso, o tempo de prática poderia explicar uma diferença no resultado."
+              },
+              {
+                "label": "Equilibrar o conhecimento prévio, o tempo de prática e o material.",
+                "feedback": "Isso torna a comparação dos métodos de prática mais significativa."
+              }
+            ]
+          },
+          {
+            "evidence": "O grupo de leitura tem melhor desempenho imediatamente após a prática; o grupo de recuperação tem melhor desempenho após uma semana.",
+            "prompt": "Qual é a conclusão mais precisa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguir o desempenho imediato da retenção após um intervalo.",
+                "feedback": "Os momentos de avaliação investigam resultados diferentes da aprendizagem."
+              },
+              {
+                "label": "Utilizar apenas o primeiro teste.",
+                "feedback": "Isso desconsidera o objetivo de uma aprendizagem duradoura."
+              },
+              {
+                "label": "Transformar uma semana em um intervalo universal.",
+                "feedback": "O estudo não comparou todos os intervalos nem todos os tipos de conhecimento."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "O que consigo reproduzir sem consultar o que acabei de ler?",
+          "O que distinguiria a sensação de compreensão daquilo que realmente consigo lembrar mais tarde?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Dois estudantes respondem igualmente bem imediatamente após uma aula. Como investigar uma aprendizagem mais duradoura?",
+          "options": [
+            "Medir apenas o grau de satisfação com a aula.",
+            "Supor que respostas imediatas iguais significam aprendizagem equivalente a longo prazo.",
+            "Utilizar outra tarefa de recuperação após um intervalo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso utilizar outra tarefa de recuperação após um intervalo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso utilizar outra tarefa de recuperação após um intervalo.",
+            "Correto. É preciso utilizar outra tarefa de recuperação após um intervalo. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "Uma turma tem melhor desempenho do que outra uma semana após o ensino. As turmas tinham conhecimentos prévios diferentes. Qual delineamento fortalece a comparação?",
+          "options": [
+            "Avaliar o conhecimento prévio e comparar os métodos de aprendizagem em condições tão semelhantes quanto possível, utilizando recuperação após um intervalo.",
+            "Comparar apenas o resultado final porque foi medido após uma semana.",
+            "Permitir que a turma com maior conhecimento prévio escolha o método e utilizar a satisfação como medida de controle."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A avaliação após um intervalo é pertinente, mas pontos de partida diferentes ainda podem explicar a diferença.",
+            "Reconsidere os limites da investigação. A avaliação após um intervalo é pertinente, mas pontos de partida diferentes ainda podem explicar a diferença.",
+            "Reconsidere os limites da investigação. A avaliação após um intervalo é pertinente, mas pontos de partida diferentes ainda podem explicar a diferença."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
