@@ -301,7 +301,7 @@ for(const [name,engine,options] of [
    const moduleList=page.locator('.psyko-academy-module-list');
    assert.equal(await moduleList.locator('[data-academy-module]:visible').count(),35);
    assert.ok(await page.locator('.psyko-academy-privacy').isVisible());
-   assert.match(await page.locator('.psyko-academy-privacy').innerText(),/Bare fullførte moduler lagres lokalt/);
+   assert.match(await page.locator('.psyko-academy-privacy').innerText(),/Fullførte moduler og beståtte kapittelprøver lagres lokalt/);
    assert.equal(await moduleList.evaluate(el=>getComputedStyle(el).overflowY),'visible');
    assert.ok(await moduleList.evaluate(el=>el.scrollHeight<=el.clientHeight+2));
    for(const selector of ['[data-open-study]','[data-open-advanced]','[data-open-tutor]','[data-open-lab]','[data-open-exams]'])assert.ok(await page.locator(selector).isVisible());
@@ -389,6 +389,27 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();
    }
    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),examBefore);
+   // Preserve the guided flow above; verify successful submissions separately in all-question mode.
+   for(const exam of exams){
+    await page.locator('[data-academy-exam="'+exam.id+'"]').click();
+    for(let attempt=0;attempt<2;attempt++){
+     const form=page.locator('#academy-exam-form');
+     await form.locator('[data-question-all]').click();
+     for(let i=0;i<exam.correct.length;i++)await form.locator('input[name="exam_'+i+'"][value="'+exam.correct[i]+'"]').check();
+     await form.locator('button[type="submit"]').click();
+     assert.match(await page.locator('[data-exam-pass]').innerText(),/bestått og lagret/);
+     if(attempt===0)await page.locator('[data-exam-retry]').click();
+    }
+    await page.locator('[data-exam-list]').click();
+   }
+   const mastery=await page.evaluate(()=>window.PsychologyRoom.getAcademyMastery());
+   assert.equal(mastery.filter(x=>x.passed).length,6);
+   assert.equal(mastery.filter(x=>x.mastered).length,0);
+   const savedPasses=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_exam_pass'));
+   assert.equal(savedPasses.length,6);
+   assert.ok(savedPasses.every(e=>!e.answers && e.reflection==='' && e.insight_points===0));
+   await page.evaluate(before=>{const key=window.PsychologyRoom.storageKeys.sessions;if(before===null)localStorage.removeItem(key);else localStorage.setItem(key,before);},examBefore);
+
    await page.locator('[data-psych-back="academy"]').click();
    for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"]){
     await page.locator('[data-academy-module="'+id+'"]').click();
