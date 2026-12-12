@@ -37,6 +37,8 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
     assert.equal(await page.locator('.psychology-room-header-logo img').evaluate(img=>img.complete&&img.naturalWidth>0),true);
+    assert.equal(await page.locator('.psyko-portals button').count(),4);
+    await page.locator('[data-room-directory]').click();
     assert.equal(await page.locator('[data-workspace-id]').count(),17);
     assert.equal(await page.locator('.psyko-workspace-group').count(),4);
     // A mounted shell is not enough: verify the actual public catalog content.
@@ -55,6 +57,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       ['paths','[data-path-id]',6]
     ]){
       await page.locator('[data-psych-nav="home"]').click();
+      await page.locator('[data-room-directory]').click();
       await page.locator('[data-workspace-id="'+id+'"]').click();
       assert.equal(await page.locator(selector).count(),count);
     }
