@@ -1600,3 +1600,8 @@
 .psychology-room-dialogue-answers { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
 .psychology-room-dialogue-answers > div { min-width: 0; border-left: 2px solid #709efa; padding-left: 12px; overflow-wrap: anywhere; }
 @media (max-width: 560px) { .psychology-room-dialogue-answers { grid-template-columns: 1fr; } }
+
+.psychology-room-test-insight summary { cursor: pointer; font-size: 1.12rem; font-weight: 650; min-height: 44px; align-content: center; }
+.psychology-room-test-insight form[hidden] { display: none; }
+.psychology-room-test-insight [data-test-insight-status] { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.psychology-room-test-insight [data-test-insight-status] p { width: 100%; }
