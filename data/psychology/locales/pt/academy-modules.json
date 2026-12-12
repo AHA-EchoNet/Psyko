@@ -1741,6 +1741,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Luto e adaptação ao longo do tempo",
+      "goal": "Compreender o modelo do processo dual sem tratar o luto como uma sequência obrigatória de etapas.",
+      "case": "Uma pessoa fictícia alterna entre recordar um amigo falecido e cuidar das rotinas diárias. Em alguns dias, predomina a saudade; em outros, as tarefas práticas.",
+      "questions": [
+        {
+          "prompt": "Qual perspectiva corresponde ao modelo do processo dual?",
+          "options": [
+            "O luto deve sempre seguir cinco etapas específicas.",
+            "A atenção pode alternar entre a perda e a vida cotidiana.",
+            "As tarefas práticas mostram que o luto terminou."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O modelo não exige uma sequência fixa de etapas.",
+            "A oscilação entre a orientação para a perda e a orientação para a restauração é central.",
+            "O funcionamento prático não estabelece que a saudade tenha desaparecido."
+          ]
+        },
+        {
+          "prompt": "O que podemos inferir ao observar a pessoa rindo em determinado dia?",
+          "options": [
+            "A pessoa não está de luto.",
+            "A pessoa está certamente ocultando seu luto.",
+            "Uma observação não revela toda a experiência da pessoa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A alegria e o luto podem coexistir no mesmo período da vida.",
+            "Uma expressão externa não permite estabelecer sentimentos ocultos.",
+            "Uma única observação oferece informações limitadas."
+          ]
+        },
+        {
+          "prompt": "Como o modelo deve ser aplicado no ensino?",
+          "options": [
+            "Como uma perspectiva sobre a variação, não como um prazo.",
+            "Como uma exigência de que todos reajam da mesma maneira.",
+            "Como um teste para determinar a etapa do luto de alguém."
+          ],
+          "correct": 0,
+          "feedback": [
+            "O modelo descreve um processo possível, não uma obrigação.",
+            "As reações ao luto variam.",
+            "O modelo não constitui esse tipo de teste diagnóstico."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "O luto como mudança, não como calendário fixo",
+            "paragraphs": [
+              "O luto pode envolver saudade, lembranças, mudanças práticas e respostas emocionais variáveis. Os modelos históricos de etapas influenciaram a maneira de abordar o luto, mas não devem ser entendidos como uma sequência obrigatória para todas as pessoas enlutadas.",
+              "O trabalho de Kübler-Ross começou com conversas relacionadas à morte e à perda. Reconhecer algumas reações em muitos relatos não estabelece que todas as pessoas atravessem as mesmas etapas da mesma maneira."
+            ]
+          },
+          {
+            "title": "As duas orientações do modelo do processo dual",
+            "paragraphs": [
+              "Stroebe e Schut descrevem a orientação para a perda, na qual a atenção pode concentrar-se nas lembranças e na saudade, e a orientação para a restauração, na qual as mudanças de papéis e as tarefas cotidianas ganham destaque.",
+              "O modelo admite que a atenção oscile entre essas orientações. Uma pessoa fictícia pode concentrar-se nas lembranças em um dia e nas atividades práticas em outro. Isso não representa necessariamente uma passagem de uma etapa anterior para outra posterior do luto."
+            ]
+          },
+          {
+            "title": "Como investigar o modelo?",
+            "paragraphs": [
+              "Um pesquisador pode acompanhar os participantes ao longo do tempo e examinar mudanças na atenção, nas atividades e nas experiências relatadas. A interpretação também precisa considerar a relação, as circunstâncias da perda e o contexto cultural.",
+              "O modelo é um quadro teórico, não uma regra sobre como alguém deve vivenciar o luto. Em um exemplo pedagógico, podemos discutir explicações alternativas sem hierarquizar o luto, atribuir um diagnóstico ou prescrever tratamento individual."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Ambas as perspectivas investigam como as pessoas lidam com adversidades significativas ao longo do tempo. Ambas exigem cautela ao generalizar uma trajetória para todas as pessoas.",
+        "difference": "O modelo do processo dual descreve a oscilação entre atividades orientadas para a perda e para a restauração. A pesquisa sobre resiliência examina a adaptação em relação a riscos definidos, períodos de tempo e fatores de proteção.",
+        "synthesis": "Os pesquisadores podem investigar como os recursos práticos e o apoio social se relacionam com as oportunidades de realizar diferentes atividades após uma perda. O bom funcionamento em um domínio não exclui a saudade ou as dificuldades em outro.",
+        "question": "Uma pessoa fictícia retorna ao trabalho e, ao mesmo tempo, sente intensa saudade. Essas observações são incompatíveis com os modelos?",
+        "model_answer": "Não. O modelo do processo dual admite a oscilação entre a orientação para a perda e para a restauração, e a pesquisa sobre resiliência distingue diferentes domínios da adaptação. Uma observação não permite uma avaliação completa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Dois aspectos da vida cotidiana",
+        "stages": [
+          {
+            "evidence": "Um diário fictício descreve a alternância entre lembranças e tarefas práticas após uma perda.",
+            "prompt": "Como analisar esse material?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigar a orientação para a perda e para a restauração.",
+                "feedback": "Isso aplica o modelo do processo dual sem impor um calendário ao luto."
+              },
+              {
+                "label": "Situar cada dia em uma etapa obrigatória.",
+                "feedback": "O modelo não descreve uma sequência obrigatória."
+              },
+              {
+                "label": "Utilizar o emprego como medida da ausência de luto.",
+                "feedback": "O funcionamento cotidiano e a saudade podem coexistir."
+              }
+            ]
+          },
+          {
+            "evidence": "Outro participante fictício apresenta um padrão de atividades diferente, mas também relata saudade.",
+            "prompt": "O que o estudante deve fazer?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Concluir que a pessoa vivencia o luto de maneira incorreta.",
+                "feedback": "Não existe uma trajetória universal que todos precisem seguir."
+              },
+              {
+                "label": "Investigar a relação, as circunstâncias e a variação sem estabelecer hierarquias.",
+                "feedback": "Isso respeita os limites do modelo e as diferentes condições."
+              },
+              {
+                "label": "Atribuir o mesmo diagnóstico a ambos.",
+                "feedback": "Registros de diário não oferecem base para classificação clínica."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais aspectos distintos da vida cotidiana estou descrevendo, sem hierarquizá-los?",
+          "Quais condições práticas e relacionais podem ser relevantes para essa variação?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "Em uma história fictícia, uma pessoa enlutada alterna entre recordar quem faleceu e realizar tarefas práticas. Qual compreensão é adequada?",
+          "options": [
+            "As tarefas práticas mostram que o luto terminou.",
+            "A oscilação entre a orientação para a perda e para a restauração pode fazer parte da adaptação.",
+            "A adaptação deve seguir uma sequência fixa e universal de etapas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A oscilação entre perda e restauração pode fazer parte da adaptação.",
+            "Correto. A oscilação entre perda e restauração pode fazer parte da adaptação. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A oscilação entre perda e restauração pode fazer parte da adaptação."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sorg_critical_01",
+          "prompt": "Um estudo mede o luto em apenas um momento e descreve todos como seguindo uma única sequência de etapas. Qual objeção é mais pertinente?",
+          "options": [
+            "Um grupo maior avaliado no mesmo momento permitiria, por si só, estabelecer trajetórias individuais.",
+            "Uma sequência fixa é necessária para comparar cientificamente os participantes.",
+            "Uma única medida não permite mapear oscilações ou desenvolvimento; são necessárias observações repetidas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. A perspectiva do processo dual admite variações ao longo do tempo que um estudo transversal não pode revelar.",
+            "Reconsidere os limites da investigação. A perspectiva do processo dual admite variações ao longo do tempo que um estudo transversal não pode revelar.",
+            "A perspectiva do processo dual admite variações ao longo do tempo que um estudo transversal não pode revelar."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Aliança terapêutica e colaboração",
+      "goal": "Distinguir relações, objetivos e tarefas de afirmações sobre a eficácia demonstrada de um tratamento.",
+      "case": "Em dados fictícios de pesquisa, clientes relatam a colaboração com seus terapeutas e mudanças durante o tratamento.",
+      "questions": [
+        {
+          "prompt": "Quais aspectos são centrais para o conceito de aliança?",
+          "options": [
+            "Apenas a decoração da sala.",
+            "Apenas o número de sessões.",
+            "Colaboração em relação aos objetivos, às tarefas e ao vínculo relacional."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A sala, por si só, não descreve a aliança.",
+            "O número de contatos não mostra como a colaboração é vivenciada.",
+            "Objetivos, tarefas e vínculo são componentes do modelo de Bordin."
+          ]
+        },
+        {
+          "prompt": "O que uma associação entre aliança e resultado não comprova?",
+          "options": [
+            "Que a aliança, sozinha, causou a mudança.",
+            "Que os pesquisadores podem descrever a covariação.",
+            "Que a associação pode ser investigada mais detalhadamente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A covariação, por si só, não estabelece causalidade.",
+            "A covariação pode ser descrita nos dados.",
+            "Explicações alternativas podem ser investigadas."
+          ]
+        },
+        {
+          "prompt": "Do que precisamos para compreender a experiência de determinado cliente?",
+          "options": [
+            "Apenas de uma fotografia da sala de terapia.",
+            "De informações pertinentes sobre a colaboração e a própria experiência do cliente.",
+            "Da suposição de que todos os clientes vivenciam a mesma coisa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uma fotografia da sala não esclarece a experiência relacional.",
+            "A perspectiva do cliente é relevante para compreender aquela colaboração específica.",
+            "As experiências variam e não podem ser presumidas como idênticas."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Colaboração em uma relação profissional",
+            "paragraphs": [
+              "A aliança terapêutica descreve a qualidade da colaboração no tratamento. A ênfase de Rogers na empatia e na aceitação e a descrição da aliança de trabalho por Bordin são perspectivas relacionadas, mas seus conceitos não devem ser tratados como idênticos.",
+              "Bordin distingue o acordo sobre os objetivos, o acordo sobre as tarefas e o vínculo relacional. Uma conversa cordial, portanto, não equivale necessariamente a uma colaboração efetiva em relação ao que o tratamento pretende alcançar."
+            ]
+          },
+          {
+            "title": "Diferentes perspectivas sobre a aliança",
+            "paragraphs": [
+              "O cliente, o terapeuta e um observador independente podem descrever uma sessão de maneiras diferentes. A pesquisa sobre aliança deve especificar quem a avalia, quando ocorre a avaliação e quais aspectos da colaboração o instrumento pretende medir.",
+              "Em um caso fictício, ambas as partes podem concordar sobre um objetivo, mas discordar quanto ao método de trabalho. Isso ilustra por que objetivos e tarefas são analiticamente distintos e por que observar a sala não permite estabelecer como a colaboração é vivenciada."
+            ]
+          },
+          {
+            "title": "Uma associação não constitui uma explicação causal completa",
+            "paragraphs": [
+              "A síntese de pesquisas de Flückiger e colaboradores investigou a associação entre aliança e resultados do tratamento. Uma covariação positiva pode ser compatível com a importância da colaboração, mas também com a possibilidade de uma melhora inicial influenciar avaliações posteriores da aliança.",
+              "Uma tarefa acadêmica consiste em propor medidas em vários momentos e discutir explicações alternativas. O material pedagógico não deve ser utilizado para avaliar um terapeuta ou cliente real com base em uma observação breve nem para escolher um tratamento pessoal."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Ambas as perspectivas são relevantes para a pesquisa em psicoterapia e podem ser investigadas por meio das experiências dos pacientes, da colaboração e dos resultados do tratamento.",
+        "difference": "A terapia cognitiva descreve modelos e métodos específicos de tratamento. A aliança terapêutica descreve a colaboração em relação aos objetivos, às tarefas e ao vínculo em diferentes abordagens terapêuticas.",
+        "synthesis": "Um estudo pode investigar se a colaboração nas tarefas se relaciona com a participação em determinado programa de tratamento. Essa é uma hipótese de interação, não uma prova de que a aliança ou o método, isoladamente, explica o resultado.",
+        "question": "Os escores de aliança e os resultados do tratamento melhoram simultaneamente. Como o pesquisador pode investigar possíveis direções causais?",
+        "model_answer": "Meça repetidamente a aliança e os resultados, examine se a mudança em um precede a mudança no outro e considere a melhora inicial e outras explicações. A ordem temporal, por si só, também é insuficiente para comprovar causalidade."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Colaboração no tratamento",
+        "stages": [
+          {
+            "evidence": "Em dados fictícios, clientes e terapeutas concordam sobre os objetivos, mas discordam sobre as tarefas.",
+            "prompt": "O que deve ser medido?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Apenas o quanto a conversa foi agradável.",
+                "feedback": "Vínculo, objetivos e tarefas são dimensões diferentes da aliança."
+              },
+              {
+                "label": "Apenas a avaliação do terapeuta.",
+                "feedback": "A perspectiva do cliente pode fornecer informações pertinentes diferentes."
+              },
+              {
+                "label": "Objetivos, tarefas e vínculo a partir de várias perspectivas.",
+                "feedback": "Isso oferece uma base diferenciada para estudar a colaboração."
+              }
+            ]
+          },
+          {
+            "evidence": "Os escores de aliança aumentam após uma melhora inicial no estudo.",
+            "prompt": "O que não pode ser estabelecido?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Que a aliança, sozinha, causou a melhora.",
+                "feedback": "A melhora inicial pode influenciar a aliança; o mecanismo exige investigação própria."
+              },
+              {
+                "label": "Que as medidas foram realizadas em determinada ordem.",
+                "feedback": "A ordem temporal foi especificada, mas não comprova causalidade."
+              },
+              {
+                "label": "Que os participantes relataram mudanças.",
+                "feedback": "Isso está informado nos dados fictícios."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Como posso distinguir o acordo sobre objetivos, as tarefas e o vínculo relacional?",
+          "Quais informações faltam quando conheço apenas a avaliação da colaboração feita por uma das partes?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "Um estudo constata que a boa colaboração em relação aos objetivos e às tarefas está associada a uma melhora posterior. Qual conclusão é justificada?",
+          "options": [
+            "Está comprovado que a colaboração é o único fator eficaz.",
+            "A melhora mostra que todos os participantes vivenciaram a mesma qualidade de vínculo.",
+            "A associação é pertinente, mas não estabelece, por si só, a direção causal."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A associação é pertinente, mas não estabelece, por si só, a direção causal.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A associação é pertinente, mas não estabelece, por si só, a direção causal.",
+            "Correto. A associação é pertinente, mas não estabelece, por si só, a direção causal. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_allianse_critical_01",
+          "prompt": "Clientes que vivenciam boa colaboração também relatam melhora inicial. Qual análise questiona a afirmação de que apenas a aliança produziu a melhora?",
+          "options": [
+            "Investigar se a melhora inicial pode influenciar a aliança e controlar fatores explicativos comuns pertinentes.",
+            "Medir a aliança ao final e considerar a ordem temporal estabelecida.",
+            "Manter apenas os clientes que melhoraram e comparar seus escores de aliança."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tanto a causalidade reversa quanto causas comuns podem explicar a associação.",
+            "Reconsidere os limites da investigação. Tanto a causalidade reversa quanto causas comuns podem explicar a associação.",
+            "Reconsidere os limites da investigação. Tanto a causalidade reversa quanto causas comuns podem explicar a associação."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
