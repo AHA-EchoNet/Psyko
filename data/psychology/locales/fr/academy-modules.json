@@ -4660,6 +4660,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "sosial_laring",
+      "title": "Apprentissage par observation et sentiment d’efficacité personnelle",
+      "goal": "Distinguer l’observation des actions d’autrui des attentes concernant sa propre capacité à accomplir une tâche.",
+      "case": "Dans un atelier d’apprentissage fictif, les étudiants regardent une démonstration d’une tâche de construction. Leurs actions ultérieures et leurs attentes quant à ce qu’ils peuvent accomplir sont relevées.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qu’étudie l’apprentissage par observation ?",
+          "options": [
+            "Comment l’apprentissage peut se produire en observant autrui.",
+            "Si les étudiants reproduisent automatiquement tout ce qu’ils voient.",
+            "Si l’apprentissage exige toujours un renforcement direct préalable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’observation peut contribuer à l’apprentissage avant tout renforcement direct.",
+            "L’imitation n’est pas automatique et dépend des conditions.",
+            "Le renforcement direct n’est pas nécessaire à toutes les formes d’apprentissage."
+          ]
+        },
+        {
+          "prompt": "Sur quoi porte le sentiment d’efficacité personnelle ?",
+          "options": [
+            "Une mesure définitive de l’ensemble de la personnalité.",
+            "L’attente de pouvoir accomplir une tâche précise.",
+            "La preuve que la tâche est déjà maîtrisée."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le sentiment d’efficacité personnelle est lié à une tâche particulière.",
+            "Les attentes de réussite peuvent être étudiées séparément.",
+            "Il faut distinguer les attentes et les performances effectives."
+          ]
+        },
+        {
+          "prompt": "Comment les chercheurs peuvent-ils évaluer si le résultat s’applique dans une autre école ?",
+          "options": [
+            "Supposer des comportements identiques.",
+            "Utiliser uniquement la durée de la démonstration.",
+            "Tester les hypothèses dans le nouvel environnement d’apprentissage."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les résultats dépendent notamment de la tâche et du contexte.",
+            "La durée seule n’apporte aucune preuve de transfert.",
+            "Les nouveaux environnements nécessitent des recherches distinctes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Apprendre en observant autrui",
+            "paragraphs": [
+              "Les recherches de Bandura ont remis en question l’idée que l’apprentissage exige toujours que l’individu ait d’abord éprouvé une conséquence particulière d’une action. Par l’observation, une personne peut acquérir des informations sur la manière dont autrui accomplit une tâche, puis essayer elle-même cette action.",
+              "Toutefois, apprendre une procédure et l’exécuter sont deux choses différentes. Un étudiant peut comprendre comment un camarade résout une tâche sans reproduire la même procédure dans la situation présente."
+            ]
+          },
+          {
+            "title": "Que montrent les expériences de modelage ?",
+            "paragraphs": [
+              "En 1961, Bandura, Ross et Ross ont étudié comment des enfants imitaient les actions de modèles adultes dans des conditions expérimentales précises. La comparaison des groupes peut renseigner sur l’influence du modèle lorsque les autres conditions sont suffisamment similaires.",
+              "L’expérience n’établit pas que tous les comportements observés sont imités ni qu’une brève rencontre avec un modèle détermine les actions futures d’un enfant. Le transfert à d’autres environnements, tâches et moments nécessite des recherches distinctes."
+            ]
+          },
+          {
+            "title": "Le sentiment d’efficacité personnelle comme concept distinct",
+            "paragraphs": [
+              "Bandura a ensuite élaboré le concept de sentiment d’efficacité personnelle pour décrire les attentes relatives à sa capacité d’accomplir des actions précises. Il ne correspond ni à une évaluation générale de sa propre valeur ni à une prédiction certaine de réussite.",
+              "Dans une situation d’apprentissage hypothétique, les chercheurs peuvent mesurer séparément les attentes de maîtrise d’une tâche précise et la performance effective. Examinez pourquoi l’expérience antérieure, la difficulté de la tâche et le soutien disponible doivent guider l’interprétation."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Les deux théories étudient comment l’expérience et les conditions environnementales peuvent influencer l’apprentissage et l’exécution d’une action.",
+        "difference": "L’apprentissage social comprend l’observation d’autrui et le sentiment d’efficacité personnelle propre à la tâche. L’apprentissage opérant étudie comment les conséquences de ses propres actions influencent leur fréquence ultérieure.",
+        "synthesis": "Un participant peut apprendre une procédure par démonstration, mais choisir de l’exécuter seulement lorsque les circonstances en offrent la possibilité. Les compétences observées et la fréquence ultérieure de l’action constituent des résultats différents.",
+        "question": "Deux étudiants ont observé la même démonstration. L’un accomplit la tâche et l’autre ne le fait pas. Cela prouve-t-il que seul le premier a appris ?",
+        "model_answer": "Non. Il faut étudier séparément l’apprentissage et la performance, par exemple au moyen d’une tâche ultérieure dans des conditions équivalentes. Mesurez également les attentes de réussite et envisagez les effets possibles des conséquences."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La démonstration",
+        "stages": [
+          {
+            "evidence": "Dans un atelier fictif, des étudiants regardent un modèle accomplir une tâche de construction ; d’autres reçoivent uniquement des consignes.",
+            "prompt": "Que doit relever le chercheur ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Uniquement si les étudiants apprécient le modèle.",
+                "feedback": "Cela ne suffit pas pour étudier l’apprentissage ou la performance."
+              },
+              {
+                "label": "Uniquement les notes scolaires antérieures.",
+                "feedback": "Ces données contextuelles peuvent être pertinentes, mais ne mesurent pas l’apprentissage dans cette tâche."
+              },
+              {
+                "label": "La performance autonome initiale et le sentiment d’efficacité personnelle ultérieur dans des conditions équivalentes.",
+                "feedback": "Cela distingue l’apprentissage observé des attentes de maîtrise de la tâche."
+              }
+            ]
+          },
+          {
+            "evidence": "Un étudiant accomplit correctement la tâche après la démonstration, mais s’attend encore à échouer la prochaine fois.",
+            "prompt": "Qu’est-ce que cela signifie ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "La compétence et le sentiment d’efficacité personnelle sont distincts, même s’ils peuvent s’influencer mutuellement.",
+                "feedback": "Cela montre pourquoi les performances et les attentes doivent être relevées séparément."
+              },
+              {
+                "label": "L’étudiant n’a en réalité rien appris.",
+                "feedback": "La performance enregistrée témoigne d’une compétence dans les conditions présentes."
+              },
+              {
+                "label": "Le sentiment d’efficacité personnelle est un trait de personnalité immuable.",
+                "feedback": "Le concept concerne les attentes de maîtrise d’actions précises dans un contexte donné."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qu’a-t-on observé chez autrui et qu’a-t-on essayé de façon autonome ?",
+          "Comment distinguer la performance de l’attente de maîtriser la tâche ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sosial_laring_transfer_01",
+          "prompt": "Un étudiant regarde un camarade démontrer une tâche mais doute de sa propre capacité à l’accomplir. Quelle distinction est centrale ?",
+          "options": [
+            "L’observation équivaut à la confiance en sa capacité de réussir.",
+            "Un faible sentiment d’efficacité personnelle prouve que rien n’a été appris.",
+            "L’apprentissage par observation et les attentes relatives à sa propre capacité de réussir sont distincts."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. L’apprentissage par observation et les attentes relatives à sa propre capacité de réussir sont distincts.",
+            "Cette option tire une conclusion insuffisamment étayée. L’apprentissage par observation et les attentes relatives à sa propre capacité de réussir sont distincts.",
+            "Exact. L’apprentissage par observation et les attentes relatives à sa propre capacité de réussir sont distincts. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sosial_laring_critical_01",
+          "prompt": "Des étudiants acquièrent davantage de confiance en leurs capacités après une démonstration. Que manque-t-il pour déterminer si la compétence a également été acquise ?",
+          "options": [
+            "Une tâche de performance autonome, éventuellement répétée plus tard.",
+            "Une autre mesure portant uniquement sur la confiance en leurs capacités.",
+            "Une évaluation de l’engagement apparent des étudiants pendant la démonstration."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le sentiment d’efficacité personnelle et la performance effective constituent des résultats différents.",
+            "Reconsidérez les limites de l’étude. Le sentiment d’efficacité personnelle et la performance effective constituent des résultats différents.",
+            "Reconsidérez les limites de l’étude. Le sentiment d’efficacité personnelle et la performance effective constituent des résultats différents."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_identitet",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "identitetsutvikling_erikson_marcia",
+      "title": "Identité, exploration et engagement",
+      "goal": "Comprendre les concepts d’identité comme des outils de recherche plutôt que comme des étiquettes individuelles.",
+      "case": "Une étude longitudinale fictive suit, au moyen de plusieurs entretiens, les témoignages de jeunes adultes sur leurs choix de formation et leurs visions du monde.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Quelles questions conviennent à la recherche sur l’identité ?",
+          "options": [
+            "À quel type fixe appartient chaque participant.",
+            "Quelles possibilités sont explorées et quelles convictions les participants choisissent d’assumer.",
+            "Quel diagnostic découle d’un choix isolé."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les concepts de recherche ne doivent pas servir d’étiquettes fixes pour les individus.",
+            "L’exploration et l’engagement sont des concepts pertinents.",
+            "Les choix identitaires ne sont pas des critères diagnostiques."
+          ]
+        },
+        {
+          "prompt": "Pourquoi mener plusieurs séries d’entretiens ?",
+          "options": [
+            "Pour garantir que personne ne change d’avis.",
+            "Pour imposer à tous le même programme de développement.",
+            "Pour étudier le changement et la stabilité au fil du temps."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le changement est précisément un objet que l’étude peut examiner.",
+            "Le développement ne suit pas un programme unique et fixe.",
+            "Des entretiens répétés peuvent éclairer à la fois le changement et la continuité."
+          ]
+        },
+        {
+          "prompt": "Quelle interprétation d’un entretien isolé est défendable ?",
+          "options": [
+            "Un éclairage limité sur le récit que la personne fait de sa situation.",
+            "Un statut identitaire définitif pour toute la vie.",
+            "Une règle universelle pour toutes les personnes du même âge."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’entretien fournit des données propres à un contexte.",
+            "Une brève conversation n’établit pas un statut permanent.",
+            "Le développement et les expériences peuvent varier."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "L’identité comme question de développement",
+            "paragraphs": [
+              "Erikson a décrit le développement identitaire comme une question psychosociale dans laquelle les personnes se confrontent à des rôles, à des valeurs et à des avenirs possibles. Marcia a élaboré une manière plus précise d’étudier ces processus à travers les dimensions de l’exploration et de l’engagement.",
+              "L’exploration décrit la manière dont les alternatives sont examinées, tandis que l’engagement concerne l’adoption d’un choix ou l’investissement dans celui-ci. Ces concepts doivent être reliés à des domaines précis de la vie plutôt que servir à décrire la personne dans son ensemble."
+            ]
+          },
+          {
+            "title": "De la théorie à l’opérationnalisation de la recherche",
+            "paragraphs": [
+              "L’étude de Marcia de 1966 a utilisé des entretiens et des critères pour décrire des configurations d’exploration et d’engagement. Les quatre statuts identitaires représentent différentes combinaisons de ces dimensions, et non quatre types immuables de personnes.",
+              "L’échantillon d’origine était composé d’étudiants de sexe masculin. Les chercheurs souhaitant appliquer le modèle à d’autres groupes ou étapes de vie doivent étudier si les critères fonctionnent dans les contextes culturels et sociaux concernés."
+            ]
+          },
+          {
+            "title": "Continuité et nouvelles possibilités",
+            "paragraphs": [
+              "Une personne peut s’être engagée dans une voie de formation tout en continuant à explorer d’autres aspects de son identité. De nouvelles relations, expériences et circonstances de vie peuvent rouvrir des questions antérieures. Les recherches plus récentes sur l’identité étudient ces trajectoires au fil du temps.",
+              "Décrivez deux trajectoires fictives de développement comportant des choix différents selon les domaines de vie. Utilisez le modèle pour analyser les processus sans étiqueter définitivement des personnes réelles ni supposer que chacun suit le même calendrier de développement."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Les deux traditions théoriques étudient comment la compréhension de soi se développe dans les relations avec autrui et comment les contextes sociaux peuvent influencer l’identité.",
+        "difference": "Erikson et Marcia étudient notamment l’exploration personnelle et les engagements au cours du développement. La théorie de l’identité sociale examine comment l’appartenance à des groupes et la catégorisation façonnent la compréhension de soi et les jugements.",
+        "synthesis": "Une nouvelle appartenance à un groupe peut offrir des possibilités d’explorer ses intérêts et ses valeurs, tandis que les engagements antérieurs peuvent influencer le choix des communautés jugées pertinentes. Ces liens possibles peuvent être étudiés au fil du temps.",
+        "question": "Une étudiante change de cursus tout en rejoignant une nouvelle communauté. Quelles informations permettent de distinguer les perspectives ?",
+        "model_answer": "Étudier l’exploration et l’engagement concernant la formation, puis mesurer séparément l’appartenance au groupe et l’identification à celui-ci. Des changements simultanés n’établissent pas que le groupe a causé le choix de formation."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Les choix au cours de la vie",
+        "stages": [
+          {
+            "evidence": "Une étude fictive par entretiens suit des étudiants qui explorent différentes possibilités de formation.",
+            "prompt": "Comment appliquer le modèle de Marcia ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Attribuer à chaque étudiant une catégorie identitaire permanente.",
+                "feedback": "Le modèle décrit des configurations dans des domaines précis, et non la personne dans son ensemble."
+              },
+              {
+                "label": "Étudier l’exploration et l’engagement à plusieurs moments.",
+                "feedback": "Cela envisage le développement identitaire comme un processus susceptible d’évoluer."
+              },
+              {
+                "label": "Mesurer uniquement l’âge.",
+                "feedback": "L’âge seul n’établit ni l’exploration ni l’engagement."
+              }
+            ]
+          },
+          {
+            "evidence": "Un étudiant a choisi sa formation, mais continue à explorer ses valeurs politiques.",
+            "prompt": "Quelle interprétation est la plus précise sur le plan scientifique ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "La personne doit avoir le même statut dans tous les domaines.",
+                "feedback": "Les processus identitaires peuvent varier selon les domaines de vie."
+              },
+              {
+                "label": "Le choix de formation prouve que le développement est achevé.",
+                "feedback": "De nouvelles expériences peuvent modifier les engagements antérieurs."
+              },
+              {
+                "label": "Distinguer les deux domaines de vie et suivre les processus au fil du temps.",
+                "feedback": "Cela évite de réduire un développement identitaire complexe à une étiquette fixe."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quel domaine de vie précis est concerné par l’exploration ou le choix ?",
+          "Quelles questions peuvent rester ouvertes sans que j’aie besoin de définir toute mon identité ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_identitet_transfer_01",
+          "prompt": "Une étude longitudinale examine l’évolution des choix de formation et des valeurs. Pourquoi plusieurs moments de mesure sont-ils utiles ?",
+          "options": [
+            "Ils peuvent éclairer l’exploration, l’engagement et le changement au fil du temps.",
+            "Ils permettent d’attribuer à chaque participant un type identitaire fixe.",
+            "Ils rendent inutiles les explications alternatives."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Ils peuvent éclairer l’exploration, l’engagement et le changement au fil du temps. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Les mesures répétées peuvent éclairer l’exploration, l’engagement et le changement au fil du temps.",
+            "Cette option tire une conclusion insuffisamment étayée. Les mesures répétées peuvent éclairer l’exploration, l’engagement et le changement au fil du temps."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_identitet_critical_01",
+          "prompt": "Un entretien suggère des engagements forts dans un domaine de vie. Comment les chercheurs peuvent-ils étudier leur stabilité et leur portée dans d’autres domaines ?",
+          "options": [
+            "Classer une fois le participant et utiliser cette catégorie comme caractéristique fixe.",
+            "Mener d’autres entretiens au fil du temps avec des questions distinctes sur différents domaines de vie.",
+            "Demander davantage de détails dans le même entretien et supposer que la trajectoire est établie."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. L’identité peut varier selon les domaines de vie et au fil du temps ; une observation isolée est limitée.",
+            "L’identité peut varier selon les domaines de vie et au fil du temps ; une observation isolée est limitée.",
+            "Reconsidérez les limites de l’étude. L’identité peut varier selon les domaines de vie et au fil du temps ; une observation isolée est limitée."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
