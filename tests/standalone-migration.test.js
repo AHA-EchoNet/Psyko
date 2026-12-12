@@ -296,7 +296,13 @@ test('workspace identity covers every destination and clears on returning home',
    assert.equal(node.hidden,true);assert.equal(title.textContent,'');assert.equal(icon.innerHTML,'');
  }
  assert.equal(seen.size,17);
- const home=source.slice(source.indexOf('  function renderHome('),source.indexOf('  function renderTestList('));
+ const home=source.slice(source.indexOf('  function renderHome('),source.indexOf('  function renderRoomPreview('));
+ const preview=source.slice(source.indexOf('  function renderRoomPreview('),source.indexOf('  function renderTestList('));
+ const previewIds=[...preview.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(previewIds.length,16);
+ assert.equal(new Set(previewIds).size,16);
+ assert.deepEqual([...previewIds,'tests'].sort(),Object.keys(api.WORKSPACE_TITLES).sort());
+ assert.ok(preview.includes('data-workspace-id="tests"'));
  const ids=[...home.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
  assert.deepEqual(ids.sort(),Object.keys(api.WORKSPACE_TITLES).sort());
  const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
