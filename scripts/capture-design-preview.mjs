@@ -36,8 +36,9 @@ try{
    await page.goto(origin);
    await page.locator('.psyko-portals').waitFor({state:'visible'});
    const home=()=>page.locator('[data-psych-nav="home"]').click();
-   const capture=async(label)=>{
+   const capture=async(label,focusSelector=null)=>{
     await page.evaluate(async()=>{window.scrollTo(0,0);await document.fonts.ready;});
+    if(focusSelector) await page.locator(focusSelector).scrollIntoViewIfNeeded();
     const info=await page.evaluate(()=>{
      const box=el=>{const r=el.getBoundingClientRect();return {left:r.left,top:r.top,right:r.right,bottom:r.bottom,width:r.width,height:r.height};};
      const nav=document.querySelector('.psychology-room-footer');
@@ -76,11 +77,13 @@ try{
    await page.locator('[data-psych-map-drag="demo-a"]').focus();
    assert.ok(await page.locator('[data-map-inspector]').isVisible());
    await capture('10-inner-map');
+   await capture('12-map-selection','[data-map-inspector]');
    await page.locator('[data-map-theme]').click();
    await page.locator('.theme-stages [data-theme-stage="synthesis"]').click();
    await page.locator('#theme-compare-note').selectOption('demo-b');
    assert.equal(await page.locator('.theme-compare-grid article').count(),2);
    await capture('11-theme-comparison');
+   await capture('13-comparison-result','.theme-compare-grid');
    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
    manifest.devices.push({name,screens});
   }finally{await browser.close();}
