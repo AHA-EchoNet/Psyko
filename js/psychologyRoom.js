@@ -2349,7 +2349,8 @@
   }
   function renderAcademyLearningPlan(){
     const plan=getAcademyLearningPlan();
-    return `<section class="psychology-room-section" data-academy-learning-plan><h4>Din neste læringsaktivitet</h4><p>Forslag basert på faglig progresjon og eventuelle temaer fra siste kapittelprøve i denne økten. Ufullført betyr ikke manglende kunnskap. Private refleksjoner brukes ikke.</p>${plan.length?`<div class="academy-grid">${plan.map(p=>`<button type="button" class="psychology-room-list-item academy-module" data-learning-kind="${p.kind}" data-learning-id="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${escapeHtml(p.reason)}</span><span>${p.kind==="exam"?"Ta kapittelprøven":p.kind==="review"?"Repeter fagstoff":"Åpne fagmodul"} →</span></button>`).join("")}</div>`:"<p>Ingen utestående aktiviteter i det ordinære studieprogrammet. Velg frivillig repetisjon eller fordypning.</p>"}<p class="psychology-room-muted">Repetisjonstips fra prøvesvar lagres ikke og forsvinner når siden lastes på nytt.</p></section>`;
+    const modules=dataCache?.academyModules||[];
+    return `<section class="psychology-room-section" data-academy-learning-plan><h4>Din neste læringsaktivitet</h4><p>Forslag basert på faglig progresjon og eventuelle temaer fra siste kapittelprøve i denne økten. Ufullført betyr ikke manglende kunnskap. Private refleksjoner brukes ikke.</p>${plan.length?`<div class="academy-grid">${plan.map(p=>`<div class="psychology-room-section"><button type="button" class="psychology-room-list-item academy-module" data-learning-kind="${p.kind}" data-learning-id="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${escapeHtml(p.reason)}</span><span>${p.kind==="exam"?"Ta kapittelprøven":p.kind==="review"?"Repeter fagstoff":"Åpne fagmodul"} →</span></button>${p.kind==="review"&&findById(modules,p.id)?.transfer_questions?.length?`<button type="button" class="psychology-room-back" data-learning-application="${escapeHtml(p.id)}">Øv med ny anvendelsesoppgave →</button>`:""}</div>`).join("")}</div>`:"<p>Ingen utestående aktiviteter i det ordinære studieprogrammet. Velg frivillig repetisjon eller fordypning.</p>"}<p class="psychology-room-muted">Repetisjonstips fra prøvesvar lagres ikke og forsvinner når siden lastes på nytt.</p></section>`;
   }
   function renderAcademy() {
     setActiveSection("academy", "academy");
@@ -2395,6 +2396,10 @@
         const module=findById(modules,id);
         if(module)renderAcademyModule(module);
       }
+    }));
+    document.querySelectorAll("[data-learning-application]").forEach(button=>button.addEventListener("click",()=>{
+      const m=findById(modules,button.dataset.learningApplication);
+      if(m?.transfer_questions?.length)renderAcademyTutor(m.id,"transfer");
     }));
     document.querySelector("[data-academy-continue]")?.addEventListener("click",()=>{if(next)renderAcademyModule(next);});
     document.querySelectorAll("[data-study-review]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.studyReview);if(m)renderAcademyModule(m,"academy");}));
