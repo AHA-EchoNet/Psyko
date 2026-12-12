@@ -310,6 +310,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-academy-module]:visible').count(),35);
    await page.locator('[data-open-advanced]').click();
    assert.equal(await page.locator('[data-advanced-project]').count(),12);
+   assert.equal(await page.locator('[data-advanced-mastery-count]').innerText(),'0 av 12 fordypningsmerker oppnådd');
    const projects=[{"id":"measurement","modules":["metode","fordypning_klassifikasjon","fordypning_trekk"]},{"id":"mind_models","modules":["fordypning_psykoanalyse","fordypning_atferd","fordypning_kognisjon","fordypning_humanisme","fordypning_bevissthet","fordypning_emosjoner"]},{"id":"decision_lab","modules":["kognisjon","fordypning_arbeidsminne","fordypning_persepsjon"]},{"id":"daily_explanations","modules":["fordypning_attribusjon","fordypning_stress","fordypning_emosjoner"]},{"id":"learning_design","modules":["laring","fordypning_sosial_laring","fordypning_motivasjon"]},{"id":"development_paths","modules":["fordypning_tilknytning","fordypning_identitet","fordypning_sosial_laring","fordypning_grupper"]},{"id":"group_dynamics","modules":["sosial","fordypning_grupper","fordypning_trekk"]},{"id":"access_belonging","modules":["fordypning_ensomhet","fordypning_stigma","fordypning_grupper","fordypning_medvirkning"]},{"id":"recovery_study","modules":["krise","fordypning_sorg","fordypning_kollektiv_krise","fordypning_krisetrygghet"]},{"id":"safety_evidence","modules":["fordypning_tvangskontroll","fordypning_krisetrygghet","fordypning_stress"]},{"id":"therapy_evidence","modules":["helse","fordypning_kognitiv_terapi","fordypning_allianse","fordypning_psykoanalyse"]},{"id":"services_history","modules":["fordypning_institusjoner","fordypning_omsorg","fordypning_medvirkning","fordypning_kriseintervensjon"]}];
    for(const p of projects){
     await page.locator('[data-advanced-project="'+p.id+'"]').click();
@@ -328,6 +329,8 @@ for(const [name,engine,options] of [
     }
     await choiceForm.locator('button[type="submit"]').click();
     assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/0 av 3 riktige/);
+    assert.match(await choiceForm.locator('[data-advanced-pass]').innerText(),/Ikke bestått/);
+    assert.equal(await page.evaluate(id=>window.PsychologyRoom.getAcademyAdvancedMastery().find(x=>x.id===id).passed,p.id),false);
     assert.equal(await choiceForm.locator('[data-advanced-task]:visible').count(),3);
     for(let i=0;i<tasks.length;i++){
      assert.match(await choiceForm.locator('[data-advanced-feedback="'+i+'"]').innerText(),/Best begrunnede svar/);
@@ -335,6 +338,8 @@ for(const [name,engine,options] of [
     }
     await choiceForm.locator('button[type="submit"]').click();
     assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/3 av 3 riktige/);
+    assert.match(await choiceForm.locator('[data-advanced-pass]').innerText(),/Bestått og lagret/);
+    await choiceForm.locator('button[type="submit"]').click();
     assert.equal(await choiceForm.locator('textarea').inputValue(),'');
     const criterion=page.locator('[data-advanced-criterion]').first();
     assert.ok(!(await criterion.locator('p').isVisible()));
@@ -350,6 +355,28 @@ for(const [name,engine,options] of [
     assert.equal(await page.locator('[data-advanced-task]').count(),3);
     await page.locator('[data-psych-back="advanced"]').click();
    }
+   const advancedMastery=await page.evaluate(()=>window.PsychologyRoom.getAcademyAdvancedMastery());
+   assert.equal(advancedMastery.filter(x=>x.passed).length,12);
+   assert.equal(advancedMastery.filter(x=>x.mastered).length,0);
+   const advancedPasses=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_advanced_pass'));
+   assert.equal(advancedPasses.length,12);
+   assert.ok(advancedPasses.every(e=>!e.answers && e.reflection==='' && e.insight_points===0));
+   const advancedModules=require('../data/psychology/psykoakademiet.json').modules;
+   await page.evaluate(modules=>{
+     const key=window.PsychologyRoom.storageKeys.sessions;
+     const rows=JSON.parse(localStorage.getItem(key));
+     for(const m of modules)if(!rows.some(e=>e.type==='academy_lesson'&&e.source_id===m.id))rows.push({id:'advanced_test_'+m.id,type:'academy_lesson',source_id:m.id,title:m.title,reflection:'',insight_points:0,created_at:'2026-01-01T00:00:00.000Z'});
+     localStorage.setItem(key,JSON.stringify(rows));
+   },advancedModules);
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-open-advanced]').click();
+   assert.equal(await page.locator('[data-advanced-mastery-count]').innerText(),'12 av 12 fordypningsmerker oppnådd');
+   assert.equal(await page.locator('[data-advanced-badge]').filter({hasText:'Fordypningsmerke oppnådd'}).count(),12);
+   await page.evaluate(before=>{
+     const key=window.PsychologyRoom.storageKeys.sessions;
+     const prior=JSON.parse(before).find(([k])=>k===key);
+     if(prior)localStorage.setItem(key,prior[1]);else localStorage.removeItem(key);
+   },advancedBefore);
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),advancedBefore);
    await page.locator('[data-psych-back="academy"]').click();
    const examBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
