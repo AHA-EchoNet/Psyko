@@ -280,3 +280,102 @@ button { cursor: pointer; }
 .theme-stages button[aria-current=step]{border-bottom-color:#5484ec;font-weight:700;}.theme-stages button[aria-current=step] span{background:#3468be;color:white;border-color:#3468be;}
 .theme-focus{padding:clamp(14px,3vw,28px) 0;border-top:1px solid var(--psyche-border,#52647e);}.theme-focus h4{font-size:clamp(21px,3vw,28px);margin:10px 0 20px;}.theme-focus h5{font-size:16px;margin:0 0 8px;}.theme-field{margin:20px 0;}.theme-field p{white-space:pre-wrap;}.theme-focus select{display:block;width:100%;min-height:48px;box-sizing:border-box;background:var(--psyche-surface,#152033);color:var(--psyche-text,#fff);border:1px solid var(--psyche-border,#52647e);border-radius:8px;padding:8px;font:inherit;margin:8px 0 20px;}.theme-navigation{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:20px;}.theme-journey button{min-height:44px;}.theme-journey :focus-visible{outline:2px solid #5484ec;outline-offset:3px;}
 @media(max-width:380px){.theme-stages{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+/* Psyko 5: three entry scenes, with one destination group mounted at a time. */
+.psyko-room-entrance,.psyko-room-scene{max-width:1040px;margin-inline:auto;min-width:0;}
+.psyko-room-intro{margin:clamp(8px,2vh,28px) 0 clamp(16px,3vh,30px);}
+.psyko-room-intro h3,.psyko-room-scene h3{font-size:clamp(32px,5vw,62px);line-height:1.04;letter-spacing:-.045em;margin:12px 0;font-weight:650;}
+.psyko-room-intro>p:last-child,.psyko-room-subtitle{color:var(--psyche-muted);font-size:clamp(15px,2vw,19px);line-height:1.45;margin:8px 0;}
+.psyko-room-doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+.psyko-room-door{position:relative;display:flex;flex-direction:column;align-items:start;text-align:left;gap:20px;min-height:220px;min-width:0;padding:22px;border:1px solid #415573;border-radius:18px;color:#f1f5fb;background:radial-gradient(ellipse at 0 0,#263e61,#162234 80%);font:inherit;overflow-wrap:anywhere;}
+.psyko-room-door[data-psyko-room=reflect]{background:radial-gradient(ellipse at 0 0,#2b444c,#17282e 80%);border-color:#435f69;}
+.psyko-room-door[data-psyko-room=personal]{background:radial-gradient(ellipse at 0 0,#403852,#242032 80%);border-color:#5b506d;}
+.psyko-room-door:hover{border-color:#9bbcff;}
+.psyko-room-door-art{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:rgba(165,195,255,.09);color:#c8dbff;}
+.psyko-room-door-art svg{width:38px;height:38px;}
+.psyko-room-door-copy{display:grid;gap:6px;min-width:0;}
+.psyko-room-door-copy small{font-size:11px;letter-spacing:.12em;color:#bfcae0;}.psyko-room-door-copy strong{font-size:clamp(20px,2.6vw,28px);line-height:1.12;font-weight:650;}.psyko-room-door-copy>span{font-size:14px;line-height:1.35;color:#d0d8e5;}
+.psyko-room-door-arrow{position:absolute;top:20px;right:20px;font-size:23px;color:#c5d7f8;}
+.psyko-room-shortcuts{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 12px;}.psyko-room-shortcuts button{min-height:44px;}
+.psyko-room-privacy{color:var(--psyche-muted);font-size:13px;line-height:1.5;}.psyko-room-privacy summary{min-height:44px;padding:12px 0;cursor:pointer;}.psyko-room-privacy p{margin:0 0 12px;}
+.psyko-room-topline{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}.psyko-room-topline button{min-height:44px;}
+.psyko-room-tabs{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap;}.psyko-room-tabs button{min-height:44px;padding:8px 12px;background:transparent;color:var(--psyche-muted);border:1px solid var(--psyche-border);border-radius:24px;font:inherit;font-size:14px;}.psyko-room-tabs button[aria-pressed=true]{color:white;background:#244572;border-color:#597dac;}
+.psyko-room-scene .psyko-workspace-grid{gap:8px;}.psyko-room-scene .psyko-workspace-tile{min-height:92px;border-radius:12px;align-items:center;}.psyko-room-scene .psyko-workspace-copy strong{font-size:17px;}
+@media(max-width:620px){.psyko-room-doors{grid-template-columns:minmax(0,1fr);gap:9px;}.psyko-room-door{min-height:96px;flex-direction:row;align-items:center;gap:12px;padding:13px 38px 13px 13px;border-radius:14px;}.psyko-room-door-art{width:48px;height:48px;flex-shrink:0;}.psyko-room-door-art svg{width:28px;height:28px;}.psyko-room-door-arrow{right:12px;top:14px;font-size:18px;}.psyko-room-door-copy strong{font-size:21px;}.psyko-room-door-copy>span{font-size:13px;}.psyko-room-shortcuts{gap:8px;margin:14px 0 4px;}.psyko-room-intro h3{font-size:clamp(30px,8vw,42px);}.psyko-room-intro h3 br{display:none;}.psyko-room-scene .psyko-workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-room-scene .psyko-workspace-tile{grid-template-columns:minmax(0,1fr);gap:6px;min-height:105px;padding:12px;align-content:start;}.psyko-room-scene .psyko-workspace-arrow{display:none;}.psyko-room-scene .psyko-workspace-copy>span{display:none;}.psyko-room-scene .psyko-workspace-icon{width:28px;height:28px;}.psyko-room-scene .psyko-workspace-copy strong{font-size:15px;}}
+@media(max-width:360px){.psyko-room-door-copy strong{font-size:18px;}.psyko-room-door-copy>span{font-size:12px;}.psyko-room-door{min-height:88px;}.psyko-room-tabs button{font-size:12px;padding:8px;}}
+
+/* Psyko 5.1: one learning activity at a time, with in-memory answers retained. */
+.psykorom-app .academy-lesson{max-width:800px;margin-inline:auto;min-width:0;}
+.psykorom-app .academy-lesson h3{font-size:clamp(27px,4vw,42px);letter-spacing:-.035em;line-height:1.13;margin:12px 0;}
+.academy-scene-goal{font-size:16px;line-height:1.6;color:var(--psyche-muted);}
+.academy-scene-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:24px 0 12px;}
+.academy-scene-nav button{display:grid;justify-items:center;align-content:center;gap:8px;min-width:0;min-height:66px;padding:8px 3px;font:inherit;font-size:13px;line-height:1.25;overflow-wrap:anywhere;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--psyche-muted);}
+.academy-scene-nav button span{display:grid;place-items:center;width:30px;height:30px;border:1px solid #7188a7;border-radius:50%;font-weight:650;}
+.academy-scene-nav button[aria-current=step]{border-bottom-color:#8ab1ff;color:var(--psyche-text);font-weight:650;}.academy-scene-nav button[aria-current=step] span{background:#2459cc;color:#fff;border-color:#8ab1ff;}
+.academy-scene-counter{font-size:13px;color:var(--psyche-muted);margin:10px 0 16px;}
+.academy-scene{min-width:0;padding:clamp(16px,3vw,28px) 0;border-top:1px solid var(--psyche-border);overflow-wrap:anywhere;}
+.academy-scene>[data-lesson-heading]{font-size:clamp(22px,3vw,30px);line-height:1.25;margin:0 0 20px;scroll-margin-top:85px;}
+.academy-scene p{font-size:16px;line-height:1.7;}.academy-scene h5{font-size:17px;}.academy-scene :is(button,summary,label){min-height:44px;}.academy-scene label{align-items:center;}
+.academy-scene-controls{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0;}.academy-scene-controls button{min-height:48px;}.academy-scene-controls [data-lesson-next]{margin-left:auto;}
+.academy-scene[hidden],.academy-scene-controls button[hidden]{display:none!important;}.academy-scene-note{font-size:13px;line-height:1.5;}
+@media(max-width:540px){.academy-scene-nav{grid-template-columns:repeat(3,minmax(0,1fr));}.academy-scene-nav button{min-height:62px;}.academy-scene-controls button{flex:1;}}
+
+/* Psyko 5.2: a reflection is a sequence of choices, not a long form. */
+.reflection-step-nav{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0;}
+.reflection-step-nav button{display:flex;flex:1 1 82px;align-items:center;justify-content:center;flex-direction:column;gap:6px;min-height:66px;min-width:0;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--psyche-muted);padding:6px 4px;font:inherit;font-size:13px;overflow-wrap:anywhere;text-align:center;}
+.reflection-step-nav button span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #7188a7;}
+.reflection-step-nav button[aria-current=step]{border-bottom-color:#8ab1ff;color:var(--psyche-text);font-weight:650;}.reflection-step-nav button[aria-current=step] span{background:#2459cc;border-color:#8ab1ff;color:white;}
+.reflection-step-counter{color:var(--psyche-muted);font-size:13px;margin:4px 0;}.reflection-step-panel{border-top:1px solid var(--psyche-border);padding:20px 0 8px;min-width:0;overflow-wrap:anywhere;}.reflection-step-panel>[data-reflection-step-heading]{font-size:clamp(23px,3vw,32px);margin:0 0 14px;scroll-margin-top:90px;}.reflection-step-panel .psychology-room-question{border:0;padding:0;margin:0;min-width:0;}.reflection-step-panel legend{font-size:18px;line-height:1.4;margin-bottom:14px;}.reflection-step-panel label,.reflection-step-panel summary{min-height:48px;}.reflection-step-controls{display:flex;gap:12px;justify-content:space-between;}.reflection-step-controls button{min-height:48px;}.reflection-step-controls [data-reflection-next]{margin-left:auto;}.reflection-draft-notice{font-size:13px;line-height:1.5;}.reflection-review{display:grid;gap:0;margin:16px 0;}.reflection-review-row{padding:14px 0;border-bottom:1px solid var(--psyche-border);}.reflection-review-row dt{font-weight:650;color:var(--psyche-muted);font-size:14px;}.reflection-review-row dd{margin:8px 0 0;display:flex;align-items:start;justify-content:space-between;gap:12px;}.reflection-review-row dd p{white-space:pre-wrap;min-width:0;overflow-wrap:anywhere;margin:0;line-height:1.6;}.reflection-review-row button{min-height:44px;flex-shrink:0;}.reflection-step-panel[hidden],.reflection-step-controls button[hidden],#psychologyRoomWorkbenchForm button[type=submit][hidden],#psychologyRoomWorkbenchFollowUpForm button[type=submit][hidden]{display:none!important;}
+@media(max-width:540px){.reflection-step-nav button{flex-basis:70px;font-size:12px;min-height:58px;}.reflection-step-panel{padding-top:16px;}.reflection-step-controls button{flex:1;}.reflection-review-row dd{flex-wrap:wrap;}}
+
+/* Psyko 5.3: canvas first, explicit selection and separate map tools. */
+.psyko-map-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;}.psyko-map-tabs button{min-height:44px;border:1px solid var(--psyche-border);border-radius:22px;background:transparent;color:var(--psyche-muted);padding:8px 14px;font:inherit;font-size:14px;}.psyko-map-tabs button[aria-pressed=true]{background:#244572;border-color:#7e9ac2;color:#fff;font-weight:650;}
+.psykorom-app [data-map-panel][hidden]{display:none!important;}.psykorom-app .psychology-room-map-section{padding:0;background:transparent;border:0;}.psykorom-app .psychology-room-map-stage{min-width:700px;height:clamp(360px,52vh,560px);}.psykorom-app .psychology-room-map-node{border-radius:18px;}.psykorom-app .psychology-room-map-node[aria-pressed=true]{outline:3px solid #c9ddff;outline-offset:3px;z-index:3;}.psyko-map-inspector{padding:18px 0;border-top:1px solid var(--psyche-border);margin-top:16px;min-width:0;overflow-wrap:anywhere;}.psyko-map-selection{display:flex;align-items:start;justify-content:space-between;gap:12px;}.psyko-map-selection small{color:var(--psyche-muted);font-size:12px;letter-spacing:.08em;}.psyko-map-selection h4{font-size:20px;line-height:1.3;margin:6px 0 12px;}.psyko-map-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px;}.psyko-map-inspector button{min-height:44px;}.psyko-map-status{color:var(--psyche-accent);line-height:1.5;}.psyko-map-inspector form{margin:12px 0;}.psyko-map-inspector select{min-height:44px;width:100%;min-width:0;}
+@media(max-width:560px){.psyko-map-tabs button{flex:1 1 27%;padding:8px 6px;font-size:13px;}.psyko-map-selection{flex-wrap:wrap;}.psykorom-app .psychology-room-map-stage{height:430px;}}
+
+/* Psyko 5.4: connected thematic work without another stored archive. */
+.theme-context-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}.theme-note-switch{margin:16px 0 22px;}.theme-note-controls{display:flex;align-items:center;gap:8px;}.theme-note-controls select{flex:1;min-width:0;width:auto;margin:8px 0;}.theme-note-controls button{min-width:44px;min-height:48px;}.theme-note-controls button:disabled{opacity:.45;cursor:default;}.theme-compare{border-top:1px solid var(--psyche-border);padding:22px 0;margin-top:24px;}.theme-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}.theme-compare-grid article{min-width:0;border-left:2px solid #637eac;padding-left:14px;overflow-wrap:anywhere;}.theme-compare-grid h5{color:var(--psyche-muted);}.theme-compare-grid .theme-field h5{color:var(--psyche-text);}.theme-compare-grid .theme-field p{font-size:15px;}
+@media(max-width:540px){.theme-compare-grid{grid-template-columns:minmax(0,1fr);gap:16px;}.theme-note-controls{gap:5px;}}
+
+/* Psyko 5.5 — consistent navigation, reading rhythm and responsive workspace.
+   Keep ordinary document scroll for reading and keyboard accessibility. */
+.psykorom-app{--psyko-radius:14px;--psyko-space:16px;--psyko-rail:112px;--psyko-focus:#bad2ff;}
+.psykorom-app .psychology-room-panel{background-image:none;}
+.psykorom-app .psychology-room-header{background:#111b29;min-height:64px;}
+.psykorom-app .psychology-room-header-copy{min-width:0;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+.psykorom-app .psychology-room-header h1{margin:0;font-size:26px;font-weight:700;letter-spacing:-.05em;}
+.psykorom-app .psychology-room-header .psychology-room-kicker{font-size:11px;line-height:1.4;font-weight:600;letter-spacing:.06em;}
+.psykorom-app .psyko-brand-mark{border:0;background:#203962;border-radius:12px;width:40px;height:40px;flex:0 0 40px;}
+.psyko-brand-mark svg{width:30px;height:30px;}
+.psykorom-app .psychology-room-content{font-size:16px;line-height:1.55;}
+.psykorom-app .psychology-room-content :is(h3,h4){text-wrap:balance;}
+.psykorom-app .psychology-room-content :is(h3,h4,h5){color:var(--psyche-text);letter-spacing:-.025em;}
+.psykorom-app .psychology-room-content h4{line-height:1.28;}
+.psykorom-app .psychology-room-muted{color:var(--psyche-muted);}
+.psykorom-app .psychology-room-content :is(.psychology-room-primary,.psychology-room-hero-primary,.psychology-room-hero-secondary,.psychology-room-back,.psychology-room-list-item,.psychology-room-inner-open){min-height:44px;border-radius:var(--psyko-radius);}
+.psykorom-app .psychology-room-content :is(.psychology-room-primary,.psychology-room-hero-primary){font-weight:650;}
+.psykorom-app .psychology-room-content :is(input:not([type=radio]):not([type=checkbox]),textarea,select){font-size:16px;max-width:100%;}
+.psykorom-app .psychology-room-content :is(button,a,input,textarea,select,summary):focus-visible{outline:2px solid var(--psyko-focus);outline-offset:3px;}
+.psykorom-app .psychology-room-content [tabindex="-1"]:focus{outline:none;}
+.psykorom-app .psychology-room-footer button{font-size:11px;font-weight:600;gap:5px;padding:5px 2px;}
+.psykorom-app .psychology-room-footer button svg{width:22px;height:22px;}
+.psykorom-app .psychology-room-footer button[aria-current=page]{border-color:transparent;background:#213354;color:#d2e3ff;}
+.psykorom-app .psychology-room-content :is(.academy-lesson,.theme-journey,.psychology-room-workbench){max-width:800px;margin-inline:auto;}
+.psykorom-app .psychology-room-content :is(.academy-scene-nav,.reflection-step-nav,.theme-stages) button{color:var(--psyche-muted);border-radius:0;font-weight:550;}
+.psykorom-app .psychology-room-content :is(.academy-scene-nav,.reflection-step-nav,.theme-stages) button[aria-current=step]{color:var(--psyche-text);border-bottom-color:#8ab1ff;font-weight:650;}
+.psykorom-app .psychology-room-content :is(.academy-scene-nav,.reflection-step-nav,.theme-stages) button[aria-current=step] span{background:#2459cc;border-color:#8ab1ff;color:white;}
+.psykorom-app .psychology-room-content :is(.reflection-step-panel,.academy-scene,.theme-focus){border-top:1px solid var(--psyche-border);padding-top:24px;}
+.psykorom-app .reflection-step-panel .psychology-room-question{background:transparent;}
+.psykorom-app .reflection-step-panel .psychology-room-textarea-label{padding:0;border:0;background:transparent;}
+.psykorom-app .psychology-room-privacy{background:transparent;border:0;border-left:2px solid #526782;border-radius:0;padding:8px 12px;font-size:13px;}
+.psykorom-app .psychology-room-content :is(.psyko-room-entrance,.psyko-room-scene,.academy-scene,.reflection-step-panel,.theme-focus,[data-map-panel]):not([hidden]){animation:psyko-scene-in 150ms ease-out both;}
+@keyframes psyko-scene-in{from{opacity:.7;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.psykorom-app .psychology-room-content *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+@media(min-width:1024px) and (min-height:650px){
+ .psykorom-app .psychology-room-panel{padding-left:var(--psyko-rail);}
+ .psykorom-app .psychology-room-header{margin-left:calc(-1 * var(--psyko-rail));padding-inline:24px;}
+ .psykorom-app .psychology-room-footer{position:fixed;top:max(76px,calc(env(safe-area-inset-top,0px) + 70px));left:0;right:auto;bottom:0;width:var(--psyko-rail);height:auto;padding:12px 10px max(12px,env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:flex-start;gap:8px;border:0;border-right:1px solid var(--psyche-border);background:#111b29;overflow-y:auto;}
+ .psykorom-app .psychology-room-footer button{flex:0 0 66px;min-height:66px;font-size:12px;border-radius:12px;}
+ .psykorom-app .psychology-room-content{padding-bottom:40px;}
+}
+@media(max-width:560px){.psykorom-app .psychology-room-header-copy{gap:2px;align-items:start;flex-direction:column;}.psykorom-app .psychology-room-header h1{font-size:23px;}.psykorom-app .psychology-room-footer button{font-size:10px;}.psykorom-app .psychology-room-content :is(.reflection-step-panel,.academy-scene,.theme-focus){padding-top:18px;}}
