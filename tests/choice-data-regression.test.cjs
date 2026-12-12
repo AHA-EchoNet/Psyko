@@ -1,0 +1,38 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const read = name => JSON.parse(fs.readFileSync('data/psychology/' + name + '.json', 'utf8'));
+function checkChoices(choices) {
+  assert.ok(Array.isArray(choices) && choices.length >= 3);
+  assert.equal(new Set(choices).size, choices.length);
+  assert.ok(choices.every(v => typeof v === 'string' && v.trim()));
+  assert.ok(choices.includes('Ønsker ikke å svare'));
+}
+test('all practice steps and path days provide valid selectable answers', () => {
+  const exercises = read('psychology_exercises').exercises;
+  const tools = read('cbt_tools').tools;
+  const paths = read('psychology_paths').paths;
+  for (const item of exercises) for (const step of item.steps) checkChoices(step.choices);
+  for (const item of tools) for (const step of item.steps) checkChoices(step.choices);
+  for (const path of paths) for (const day of path.days) {
+    assert.ok(day.choice_question.trim());
+    checkChoices(day.choices);
+  }
+  assert.ok(exercises.length >= 10 && tools.length >= 16);
+  assert.ok(paths.reduce((n, p) => n + p.days.length, 0) >= 42);
+});
+test('advanced study questions have distinct choices, valid keys and explanations', () => {
+  const projects = read('psykoakademiet').advanced_studies;
+  const tasks = projects.flatMap(p => p.tasks);
+  assert.ok(projects.length >= 12 && tasks.length >= 36);
+  for (const item of tasks) {
+    assert.ok(item.choice_prompt.trim().endsWith('?'));
+    assert.equal(item.options.length, 3);
+    assert.equal(new Set(item.options).size, 3);
+    assert.ok(item.options.every(v => typeof v === 'string' && v.trim()));
+    assert.ok(Number.isInteger(item.correct) && item.correct >= 0 && item.correct < item.options.length);
+    assert.ok(item.feedback.trim() && item.criterion.trim());
+  }
+  const counts = [0, 1, 2].map(i => tasks.filter(t => t.correct === i).length);
+  assert.ok(Math.max(...counts) - Math.min(...counts) <= 1);
+});
