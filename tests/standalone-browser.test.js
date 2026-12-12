@@ -298,6 +298,11 @@ for(const [name,engine,options] of [
    await openDirectory(page);
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('[data-academy-module]').count(),35);
+   const moduleList=page.locator('.psyko-academy-module-list');
+   assert.equal(await moduleList.getAttribute('tabindex'),'0');
+   assert.ok(await moduleList.evaluate(el=>el.scrollHeight>el.clientHeight));
+   await moduleList.locator('[data-academy-module]').last().scrollIntoViewIfNeeded();
+   assert.ok(await moduleList.evaluate(el=>el.scrollTop>0));
    const advancedBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('#academy-chapter-filter').selectOption('sosialpsykologi-normalitet-og-stigma');
    assert.equal(await page.locator('[data-academy-module]:visible').count(),4);
@@ -320,10 +325,15 @@ for(const [name,engine,options] of [
     assert.equal(await choiceForm.locator('textarea').inputValue(),'');
     for(let i=0;i<tasks.length;i++){
      assert.equal(await choiceForm.locator('input[name="advanced_'+i+'"]').count(),3);
+     assert.equal(await choiceForm.locator('[data-advanced-task]:visible').count(),1);
+     assert.ok(await choiceForm.locator('[data-advanced-task]').nth(i).isVisible());
+     if(i<tasks.length-1)assert.ok(await choiceForm.locator('[data-question-next]').isDisabled());
      await choiceForm.locator('input[name="advanced_'+i+'"][value="'+((tasks[i].correct+1)%3)+'"]').check();
+     if(i<tasks.length-1)await choiceForm.locator('[data-question-next]').click();
     }
     await choiceForm.locator('button[type="submit"]').click();
     assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/0 av 3 riktige/);
+    assert.equal(await choiceForm.locator('[data-advanced-task]:visible').count(),3);
     for(let i=0;i<tasks.length;i++){
      assert.match(await choiceForm.locator('[data-advanced-feedback="'+i+'"]').innerText(),/Best begrunnede svar/);
      await choiceForm.locator('input[name="advanced_'+i+'"][value="'+tasks[i].correct+'"]').check();
@@ -354,7 +364,19 @@ for(const [name,engine,options] of [
    for(const exam of exams){
     await page.locator('[data-academy-exam="'+exam.id+'"]').click();
     assert.equal(await page.locator('[data-exam-question]').count(),exam.correct.length);
-    for(let i=0;i<exam.correct.length;i++)await page.locator('input[name="exam_'+i+'"][value="'+(i===0?(exam.correct[i]+1)%3:exam.correct[i])+'"]').check();
+    const examForm=page.locator('#academy-exam-form');
+    for(let i=0;i<exam.correct.length;i++){
+     assert.equal(await examForm.locator('[data-exam-question]:visible').count(),1);
+     assert.ok(await examForm.locator('[data-exam-question]').nth(i).isVisible());
+     await examForm.locator('input[name="exam_'+i+'"][value="'+(i===0?(exam.correct[i]+1)%3:exam.correct[i])+'"]').check();
+     if(i===0){
+      await examForm.locator('[data-question-all]').click();
+      assert.equal(await examForm.locator('[data-exam-question]:visible').count(),exam.correct.length);
+      await examForm.locator('[data-question-all]').click();
+      assert.ok(await examForm.locator('input[name="exam_0"][value="'+((exam.correct[0]+1)%3)+'"]').isChecked());
+     }
+     if(i<exam.correct.length-1)await examForm.locator('[data-question-next]').click();
+    }
     await page.locator('#academy-exam-form button[type="submit"]').click();
     assert.equal(await page.locator('[data-exam-score]').innerText(),(exam.correct.length-1)+' av '+exam.correct.length+' riktige');
     assert.equal(await page.locator('[data-exam-review]').count(),exam.correct.length);
@@ -450,6 +472,16 @@ for(const [name,engine,options] of [
    await page.reload();
    await page.locator('[data-psych-nav="academy"]').click();
    assert.match(await page.locator('[data-academy-module="metode"]').innerText(),/Fullført/);
+   assert.equal(await page.locator('[data-study-percent]').innerText(),'3 %');
+   assert.equal(await page.locator('[data-study-remaining]').innerText(),'34');
+   assert.equal(await page.locator('[data-study-areas]').innerText(),'0 / 6');
+   assert.equal(await page.locator('[data-study-review]').count(),1);
+   assert.equal(await page.locator('[data-study-review]').getAttribute('data-study-review'),'metode');
+   const summaryStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-study-review]').click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),summaryStorage);
    const studyBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('#academy-status-filter').selectOption('completed');
    assert.equal(await page.locator('[data-academy-module]:visible').count(),1);
@@ -480,12 +512,36 @@ for(const [name,engine,options] of [
    }
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),chapterStorage);
    assert.equal(await page.locator('[data-study-next]').getAttribute('data-study-next'),'fordypning_klassifikasjon');
+   assert.equal(await page.locator('[data-study-jump]').count(),6);
+   assert.equal(await page.locator('[data-study-jump][aria-current="step"]').count(),1);
+   await page.locator('[data-study-jump]').last().click();
+   assert.equal(await page.locator('[data-study-chapter] details[open]').count(),1);
+   assert.ok(await page.locator('[data-study-chapter]').last().locator(':scope > details').evaluate(el=>el.open));
+
    const first=page.locator('[data-study-chapter]').first();
    assert.match(await first.locator('[data-study-chapter-progress]').innerText(),/1 av 9/);
    await first.locator('summary').first().click();
    assert.equal(await first.locator('[data-study-module]').count(),9);
    await page.locator('[data-study-next]').click();
    assert.match(await page.locator('.academy-lesson h3').innerText(),/Diagnosehistorie/);
+   assert.ok(await page.locator('[data-study-completion]').isHidden());
+   assert.equal(await page.locator('[data-lesson-phase]').count(),5);
+   assert.equal(await page.locator('[data-lesson-section]:visible').count(),1);
+   assert.match(await page.locator('[data-lesson-progress]').innerText(),/1 av 5/);
+   for(let i=1;i<5;i++){
+     await page.locator('[data-lesson-next]').click();
+     assert.equal(await page.locator('[data-lesson-section]:visible').count(),1);
+     assert.ok(await page.locator('[data-lesson-section="'+i+'"]').isVisible());
+   }
+   const answers=chapterData.length&&require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id==='fordypning_klassifikasjon').questions;
+   await page.locator('input[name="academy_0"][value="'+answers[0].correct+'"]').check();
+   await page.locator('[data-lesson-prev]').click();
+   await page.locator('[data-lesson-next]').click();
+   assert.ok(await page.locator('input[name="academy_0"][value="'+answers[0].correct+'"]').isChecked());
+   await page.locator('[data-lesson-all]').click();
+   assert.equal(await page.locator('[data-lesson-section]:visible').count(),5);
+   await page.locator('[data-lesson-phase="0"]').click();
+   assert.equal(await page.locator('[data-lesson-section]:visible').count(),1);
    await page.locator('[data-psych-back="study"]').click();
    await page.locator('[data-study-chapter]').first().locator('summary').first().click();
    await page.locator('[data-study-exam]').first().click();
@@ -1266,6 +1322,50 @@ for(const [name,engine,options] of [
    await page.locator('[data-academy-continue]').click();
    assert.ok(await page.locator('[data-lesson-root]').isVisible());
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
+
+for(const [name,engine,options] of [
+ ['Chromium',chromium,{viewport:{width:390,height:844},hasTouch:true}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]){
+ test(name+' guided Academy quiz repeats only missed questions and saves once',async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on('pageerror',e=>errors.push(String(e)));
+   await page.goto(origin+'/');
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-open-study]').click();
+   const id=await page.locator('[data-study-next]').getAttribute('data-study-next');
+   const module=require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id===id);
+   const before=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-study-next]').click();
+   await page.locator('[data-lesson-phase="4"]').click();
+   const form=page.locator('#academy-quiz'),submit=form.locator('button[type="submit"]');
+   for(let i=0;i<module.questions.length;i++){
+    const q=module.questions[i],field=form.locator('[data-quiz-question="'+i+'"]');
+    assert.equal(await form.locator('[data-quiz-question]:visible').count(),1);
+    assert.ok(await field.isVisible());assert.ok(await submit.isDisabled());
+    await field.locator('input[value="'+(i===0?(q.correct+1)%q.options.length:q.correct)+'"]').check();
+    await submit.click();
+    assert.match(await field.locator('[data-academy-feedback]').innerText(),i===0?/Undersøk videre/:/^Riktig/);
+    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),before);
+    await form.locator('[data-quiz-next]').click();
+   }
+   assert.match(await form.locator('[data-quiz-round]').innerText(),/Repetisjon 1 · Spørsmål 1 av 1/);
+   assert.match(await form.locator('[data-quiz-progress]').innerText(),new RegExp((module.questions.length-1)+' av '+module.questions.length));
+   const missed=form.locator('[data-quiz-question="0"]');
+   assert.ok(await missed.isVisible());
+   await missed.locator('input[value="'+module.questions[0].correct+'"]').check();
+   await submit.click();
+   assert.match(await form.locator('#academy-result').innerText(),/Modulen er fullført/);
+   assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_lesson'&&e.source_id===id).length,id),1);
+   assert.ok(await form.locator('[data-study-completion]').isVisible());
+   await form.locator('[data-study-continue]').click();
+   assert.match(await page.locator('[data-lesson-progress]').innerText(),/1 av 5/);
    assert.deepEqual(errors,[]);
   }finally{await browser.close();}
  });

@@ -70,6 +70,7 @@ try{
    assert.equal(await page.locator('.psyko-personal-graph circle').count(),3);
    await capture('07-personal-demo');
    await page.locator('[data-psych-nav="academy"]').click();await capture('08-academy');
+   await page.locator('[data-academy-chapter]').first().click();await capture('14-academy-module-list','.psyko-academy-module-list');
    await page.locator('[data-academy-continue]').click();await page.locator('[data-lesson-mode]').click();await capture('09-guided-lesson');
    await page.locator('[data-psych-nav="profile"]').click();
    await page.locator('[data-psych-overview-map]').click();
