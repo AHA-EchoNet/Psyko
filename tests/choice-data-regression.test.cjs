@@ -101,3 +101,24 @@ test('program competency unlocks only for all six distinct mastered areas', () =
   assert.equal(calculate(all.map((a,i)=>i===0?{...a,passed:false}:a)).eligible,false);
   assert.equal(calculate(null).eligible,false);
 });
+
+test('all 35 Academy modules have unique applied practice questions',()=>{
+ const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
+ assert.equal(a.modules.length,35);
+ for(const m of a.modules){
+  assert.equal(m.transfer_questions.length,1);
+  const q=m.transfer_questions[0];
+  assert.equal(q.source_module_id,m.id);
+  assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
+  assert.ok(!m.questions.some(old=>old.prompt===q.prompt));
+  ids.add(q.id);prompts.add(q.prompt);
+  assert.equal(q.options.length,3);
+  assert.equal(new Set(q.options).size,3);
+  assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+  assert.equal(q.feedback.length,3);
+  assert.ok(q.feedback.every(x=>typeof x==='string'&&x.trim()));
+  assert.equal(q.editorial_state,'draft_not_independently_reviewed');
+  positions[q.correct]++;
+ }
+ assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
+});
