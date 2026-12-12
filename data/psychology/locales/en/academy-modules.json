@@ -1010,6 +1010,1101 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Behavior, learning and consequences",
+      "goal": "Distinguish reinforcement from punishment and assess the scope of a learning experiment.",
+      "case": "In a designed learning experiment, an action increases when it causes an unpleasant sound to stop. Researchers record how often the action occurs.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Which term describes an increase in an action when the sound is removed?",
+          "options": [
+            "Negative reinforcement.",
+            "Punishment, because the sound is unpleasant.",
+            "Extinction, because all learning stops."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Removing an unpleasant stimulus after an action, when the action increases, is negative reinforcement.",
+            "Punishment describes a consequence that reduces an action. Here the action increases.",
+            "The action increases; the experiment does not demonstrate extinction."
+          ]
+        },
+        {
+          "prompt": "What can the experiment not explain on its own?",
+          "options": [
+            "Whether the action was recorded.",
+            "The participant's overall subjective experience and social circumstances.",
+            "Whether the action occurs more often in the experiment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Recording is part of the design.",
+            "Behavioral records alone do not cover all other explanatory levels.",
+            "Changes in frequency can be measured directly in this design."
+          ]
+        },
+        {
+          "prompt": "What would be a scientifically cautious conclusion?",
+          "options": [
+            "The same consequence always affects everyone equally.",
+            "All human motivation has been explained.",
+            "Behavior changed under the observed conditions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Transfer to new situations requires investigation.",
+            "The experiment investigates a limited relationship.",
+            "The conclusion is restricted to what the experiment actually investigated."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Behavior as an object of research",
+            "paragraphs": [
+              "Behaviorism shifted attention toward actions that could be systematically observed and measured. Watson's methodological program and Skinner's operant analysis are related but not identical. Operant learning particularly examines how consequences relate to changes in the probability of an action.",
+              "A consequence is named according to its function in a particular situation. It is the observed change in the action, not the researcher's intention, that determines whether a consequence functions as reinforcement or punishment."
+            ]
+          },
+          {
+            "title": "Reinforcement is not the same as reward",
+            "paragraphs": [
+              "Positive reinforcement means that something is added after an action and the action becomes more frequent. In negative reinforcement, something is removed or stops, and the action increases. Punishment, by contrast, describes consequences that reduce the occurrence of an action.",
+              "In the module's constructed experiment, a sound stops after a particular action. If the action becomes more frequent under these conditions, negative reinforcement is a relevant description. The unpleasant character of the sound does not make the consequence punishment."
+            ]
+          },
+          {
+            "title": "From recording to explanation",
+            "paragraphs": [
+              "A study may record behavioral frequency before and after conditions change. It is useful to keep other circumstances as constant as possible and investigate whether the change recurs when the consequence condition is varied.",
+              "A measured behavioral change does not necessarily reveal how the person experiences the situation. Distinguish what the experiment investigates from questions about experience, expectations, bodily conditions and social context that require other data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Both perspectives investigate how actions can change through learning and environmental conditions.",
+        "difference": "Operant learning investigates how consequences following one's own action affect later action frequency. Social learning also investigates how observing others can affect what a person learns or performs.",
+        "synthesis": "A fictional student may first observe a solution and then repeat it because it works. Observation and consequences may contribute at different stages without excluding either explanation.",
+        "question": "How can we distinguish learning by observation from the effect of one's own consequences in a teaching experiment?",
+        "model_answer": "Give some participants a model to observe and others none, then vary the consequences of their own actions independently. Record initial performance and subsequent change separately."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The learning experiment",
+        "stages": [
+          {
+            "evidence": "In a simulation, a visual distraction disappears after a button press; presses increase.",
+            "prompt": "Which term fits the pattern?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Punishment.",
+                "feedback": "Punishment reduces the occurrence of the action."
+              },
+              {
+                "label": "Negative reinforcement.",
+                "feedback": "A stimulus is removed after the action and the action becomes more frequent."
+              },
+              {
+                "label": "Positive reinforcement.",
+                "feedback": "Here a stimulus is removed rather than added."
+              }
+            ]
+          },
+          {
+            "evidence": "A new group presses less often under the same consequence condition.",
+            "prompt": "What should the researcher investigate?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Reject all learning principles.",
+                "feedback": "The function of a consequence may vary across conditions."
+              },
+              {
+                "label": "Give participants a personality label.",
+                "feedback": "Action frequency alone does not describe personality."
+              },
+              {
+                "label": "Investigate baseline frequency, task understanding and the function of the consequence.",
+                "feedback": "This makes alternative explanations concrete and testable."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which observable events came before and after an action?",
+          "Has the frequency actually changed, or am I assuming it?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "A machine emits an unpleasant sound that stops when a button is pressed. Button presses become more frequent. Which concept fits?",
+          "options": [
+            "Negative reinforcement.",
+            "Positive punishment.",
+            "Extinction of button pressing."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Negative reinforcement. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Negative reinforcement.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Negative reinforcement."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_atferd_critical_01",
+          "prompt": "An action increases after an unpleasant sound stops, but the researcher also introduced a points reward. What should be investigated?",
+          "options": [
+            "Classify the change as negative reinforcement without distinguishing conditions.",
+            "Vary sound removal and points separately to distinguish their possible reinforcing effects.",
+            "Classify the increase as punishment because the sound was unpleasant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Changing two consequences simultaneously makes it difficult to identify which affected the action.",
+            "Changing two consequences simultaneously makes it difficult to identify which affected the action.",
+            "Reconsider the limitation of the investigation. Changing two consequences simultaneously makes it difficult to identify which affected the action."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Working memory and concurrent tasks",
+      "goal": "Understand the working memory model and distinguish performance patterns from causal explanations.",
+      "case": "Two fictional groups solve the same language task. One group must simultaneously remember a sequence of numbers. Researchers compare performance.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Which hypothesis can the design investigate?",
+          "options": [
+            "Whether participants have a particular personality.",
+            "Whether simultaneous tasks compete for working-memory resources.",
+            "Whether all students have the same capacity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The task does not measure personality.",
+            "The design can investigate how simultaneous demands affect performance.",
+            "Equal capacity cannot be assumed from the group comparison."
+          ]
+        },
+        {
+          "prompt": "What do the parts of the working-memory model represent?",
+          "options": [
+            "Physical boxes that can be seen directly.",
+            "Diagnostic categories.",
+            "Models that attempt to explain patterns of performance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "They are theoretical explanations, not anatomical boxes.",
+            "The model is not a diagnostic manual.",
+            "The model is evaluated, among other things, against patterns in experimental data."
+          ]
+        },
+        {
+          "prompt": "How should poor performance on this task be interpreted?",
+          "options": [
+            "As a limited result in this task.",
+            "As proof of low general intelligence.",
+            "As a definite clinical diagnosis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Task conditions and alternative explanations must be considered.",
+            "One performance does not establish general intelligence.",
+            "Such a teaching example provides no diagnostic basis."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Keeping information available while working",
+            "paragraphs": [
+              "Working memory concerns information that is temporarily available while we understand, reason or solve a task. When reading a sentence, earlier words may need to remain available as the rest of its meaning is constructed.",
+              "Baddeley and Hitch proposed several interacting functions rather than one passive store. The model describes verbal and visuospatial processing and a control function, among other elements. An episodic buffer was later proposed to explain integration of information."
+            ]
+          },
+          {
+            "title": "Why use simultaneous tasks?",
+            "paragraphs": [
+              "If two tasks demand similar processes, performance on one may be affected when both are performed simultaneously. By varying the type and load of the second task, researchers can investigate which patterns a model must explain.",
+              "In the fictional experiment, both groups perform a language task, but one also remembers numbers. It is important to examine both language and number performance. Otherwise apparently unchanged language performance may conceal that participants deprioritize the numbers."
+            ]
+          },
+          {
+            "title": "Model, measurement and alternative explanations",
+            "paragraphs": [
+              "Working-memory components are theoretical descriptions of functions, not boxes directly observable in the brain. Competing models may explain some of the same findings in different ways.",
+              "A poor result on one task may be influenced by language, task understanding, prior knowledge or the situation. Propose an additional comparison condition that would make two competing explanations more testable."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Both perspectives investigate how information is kept available and used. Task performance may be influenced by several memory processes simultaneously.",
+        "difference": "Working-memory models investigate active processing during ongoing tasks. Retrieval research investigates, among other questions, how practice affects what can be recalled later.",
+        "synthesis": "An experiment may vary simultaneous memory load during learning and test later retrieval. This can examine whether processing conditions relate to later retention without treating the measures as equivalent.",
+        "question": "A student solves fewer language problems while simultaneously remembering numbers. Does this show that she will remember less next week?",
+        "model_answer": "Not necessarily. The experiment measures performance under simultaneous demands. A separate delayed test of the learned material is needed to investigate later retention."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Two tasks at once",
+        "stages": [
+          {
+            "evidence": "Participants read sentences and remember numbers simultaneously at their own pace.",
+            "prompt": "Which data does the researcher need?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Measure accuracy and speed in both tasks.",
+                "feedback": "Good reading performance may conceal neglect of the number task."
+              },
+              {
+                "label": "Record only the number of words read.",
+                "feedback": "This overlooks quality and performance on the second task."
+              },
+              {
+                "label": "Measure only perceived load.",
+                "feedback": "Subjective load does not replace performance measures."
+              }
+            ]
+          },
+          {
+            "evidence": "Reading is equally accurate, but fewer numbers are recalled during simultaneous performance.",
+            "prompt": "What is the best interpretation?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Working memory is unlimited.",
+                "feedback": "Number performance suggests a possible cost of simultaneous demands."
+              },
+              {
+                "label": "The result may show a trade-off between the tasks.",
+                "feedback": "Compare with single-task conditions before establishing a mechanism."
+              },
+              {
+                "label": "Participants have poor long-term memory.",
+                "feedback": "The experiment concerns active processing, not general long-term retention."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which simultaneous tasks required attention?",
+          "How can I distinguish immediate difficulty from later memory?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "A participant remembers fewer words while simultaneously performing another memory task. What can the researcher investigate?",
+          "options": [
+            "Whether the participant has low general intelligence.",
+            "Whether the tasks compete for limited working-memory resources.",
+            "Whether the observed pattern alone proves a particular model."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the tasks compete for limited working-memory resources.",
+            "Correct. Whether the tasks compete for limited working-memory resources. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the tasks compete for limited working-memory resources."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_arbeidsminne_critical_01",
+          "prompt": "Two simultaneous tasks yield poorer performance than one task. How could a researcher distinguish competition for working memory from differences in overall task load?",
+          "options": [
+            "Repeat the same dual task several times without single-task conditions.",
+            "Use the dual-task total score as a direct measure of each working-memory component.",
+            "Compare several task combinations with controlled difficulty and different memory demands."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Controlling alternative explanations and comparing across task types strengthens the test of the model.",
+            "Reconsider the limitation of the investigation. Controlling alternative explanations and comparing across task types strengthens the test of the model.",
+            "Controlling alternative explanations and comparing across task types strengthens the test of the model."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motivation and self-determination",
+      "goal": "Distinguish different reasons for acting and examine the role of the learning environment.",
+      "case": "Three fictional students do the same task: one for a prize, one because the topic matters to her, and one because he fears criticism.",
+      "questions": [
+        {
+          "prompt": "What does the difference between the students' reasons illustrate?",
+          "options": [
+            "They all have exactly the same motivation.",
+            "Only external rewards can motivate.",
+            "The same action can have different motivational bases."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Identical actions do not imply identical reasons.",
+            "Motivation may also relate to personal interest or perceived importance.",
+            "Self-determination theory investigates, among other things, why actions are performed."
+          ]
+        },
+        {
+          "prompt": "What is autonomy not the same as?",
+          "options": [
+            "The absence of all rules.",
+            "The opportunity to experience a choice as one's own.",
+            "A relevant aspect of motivation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Autonomy can exist within clear structures.",
+            "Experiencing self-determination is relevant.",
+            "Autonomy is a central concept in the theory."
+          ]
+        },
+        {
+          "prompt": "What must be investigated before drawing conclusions about the effect of a prize?",
+          "options": [
+            "Only whether the prize is expensive.",
+            "The task, learning environment and how the prize is used.",
+            "Whether students are in the same age group, and nothing else."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Price alone reveals little about motivation.",
+            "The effect of rewards must be understood in context.",
+            "Age alone does not cover the relevant conditions."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Why do we do what we do?",
+            "paragraphs": [
+              "Self-determination theory distinguishes the strength of motivation from its quality. A person may work intensely out of interest, because the task seems meaningful, or because a reward or negative reaction is expected if the work is not done.",
+              "Extrinsic motivation is therefore not one uniform category. An activity that is not enjoyable in itself may still feel self-chosen if the person recognizes its importance."
+            ]
+          },
+          {
+            "title": "Three needs in the theory",
+            "paragraphs": [
+              "Autonomy refers to experienced ownership of actions, competence to feeling able to master relevant challenges, and relatedness to experiencing connection with others. Self-determination theory investigates how environmental conditions may support or thwart these needs.",
+              "Clear structure can coexist with autonomy. In education, teachers can explain the reasons for requirements and create room for choice within constraints. The theory does not provide an automatic recipe that works equally for all students."
+            ]
+          },
+          {
+            "title": "Investigate differences between students",
+            "paragraphs": [
+              "The three fictional students complete the same task for different reasons. Motivation quality cannot be determined just by recording that everyone submitted their work. Studies must also clarify how students experience the task and environment.",
+              "Research on rewards and need support encompasses different tasks, measures and designs. Distinguish what a controlled study can reveal about a particular condition from what a survey can reveal about associations in school."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Both perspectives investigate why people may engage in a task and how experience and learning environment may matter.",
+        "difference": "Self-efficacy describes expectations of being able to perform a specific action. Self-determination theory investigates motivation quality, including experiences of autonomy, competence and relatedness.",
+        "synthesis": "A student may believe she can accomplish a task but feel pressured to do it. Another may experience it as self-chosen but be uncertain about personal skills. The perspectives help distinguish these situations.",
+        "question": "Which two questions could help a researcher distinguish self-efficacy from perceived autonomy?",
+        "model_answer": "Ask separately whether the participant expects to master the specific task and whether they feel ownership of the decision to do it. Neither answer alone measures the other dimension."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Choice or prize?",
+        "stages": [
+          {
+            "evidence": "A course introduces topic choice alongside a prize for participation.",
+            "prompt": "How would you investigate motivation quality?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Count submitted assignments only.",
+                "feedback": "The same performance may have different underlying reasons."
+              },
+              {
+                "label": "Ask only whether students like the prize.",
+                "feedback": "This does not measure perceived self-determination or competence."
+              },
+              {
+                "label": "Vary prizes and choice separately; measure reasons.",
+                "feedback": "This can distinguish motivational conditions from observable participation."
+              }
+            ]
+          },
+          {
+            "evidence": "Participation is high in both groups, but reasons differ.",
+            "prompt": "How should this be interpreted?",
+            "best": 0,
+            "options": [
+              {
+                "label": "The same action may have different motivational bases.",
+                "feedback": "Motivation quality must be studied alongside the quantity of activity."
+              },
+              {
+                "label": "Everyone is intrinsically motivated.",
+                "feedback": "High participation does not reveal the form of motivation."
+              },
+              {
+                "label": "Prizes are always harmful.",
+                "feedback": "The experiment does not establish a universal effect of rewards."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What mattered about the task, regardless of whether it was interesting?",
+          "What role might choice, support and perceived competence have played?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "Two students practise equally much; one finds the task interesting and the other wants to earn a prize. What does this illustrate?",
+          "options": [
+            "Equal practice shows identical motivation.",
+            "A prize always excludes interest in the task.",
+            "Identical behavior may have different motivational bases."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Identical behavior may have different motivational bases.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Identical behavior may have different motivational bases.",
+            "Correct. Identical behavior may have different motivational bases. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_motivasjon_critical_01",
+          "prompt": "A school introduces prizes and greater student participation in decisions simultaneously. Interest increases. How could the researcher distinguish explanations?",
+          "options": [
+            "Vary prizes and participation in decisions separately, measuring both interest and actual participation.",
+            "Attribute the change to prizes because they are easier to record.",
+            "Measure participation only and treat it as a certain measure of intrinsic motivation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Identical actions may have different reasons; conditions and measures must be kept distinct.",
+            "Reconsider the limitation of the investigation. Identical actions may have different reasons; conditions and measures must be kept distinct.",
+            "Reconsider the limitation of the investigation. Identical actions may have different reasons; conditions and measures must be kept distinct."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Group membership and social categorization",
+      "goal": "Investigate categorization without drawing sweeping conclusions about individuals.",
+      "case": "In a fictional experiment participants are randomly assigned to two groups. They then distribute points among anonymous group members.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "What can such a design investigate?",
+          "options": [
+            "Whether categorization affects the distribution of points.",
+            "Whether all group members have the same personality.",
+            "Whether a longstanding conflict necessarily exists."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The design can illuminate the relationship between categorization and choices.",
+            "Group membership does not imply identical personality.",
+            "The groups were just created; longstanding conflict is not assumed."
+          ]
+        },
+        {
+          "prompt": "What does an average group pattern not establish?",
+          "options": [
+            "That the pattern can be investigated further.",
+            "That we know for certain how a particular participant will act.",
+            "That experimental conditions are relevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Further investigations may be informative.",
+            "A group pattern does not determine an individual's action.",
+            "Experimental conditions must inform interpretation."
+          ]
+        },
+        {
+          "prompt": "How can transfer to real conflicts be evaluated?",
+          "options": [
+            "Assume the laboratory explains everything.",
+            "Ignore historical conditions.",
+            "Investigate real contexts and other explanations separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Constructed experiments have limited scope.",
+            "Historical and social conditions may matter.",
+            "Transfer requires its own investigations."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From individual to social identity",
+            "paragraphs": [
+              "Social identity refers to how group membership may become part of understanding who we are. Social categorization means that people in a situation may be perceived as group members rather than solely as individuals.",
+              "Which group becomes important depends on the situation. The same person may identify with a school class in one context and a sports club in another. Membership alone does not determine how that person will act."
+            ]
+          },
+          {
+            "title": "What do minimal-group experiments investigate?",
+            "paragraphs": [
+              "In minimal-group research, participants are categorized using a limited or arbitrary criterion. Researchers can then examine whether categorization influences the allocation of benefits to members of one's own and other groups.",
+              "Such experiments make it possible to investigate categorization without assuming longstanding conflict. They do not show that every group develops hostility or that every difference between groups is due to social identity."
+            ]
+          },
+          {
+            "title": "From experimental groups to everyday life",
+            "paragraphs": [
+              "In real communities, several factors interact, such as group norms, history, power relations and practical interests. Field studies can examine these factors but must distinguish self-selected group membership from effects of the situation.",
+              "Analyze a fictional collaboration in which two groups receive a shared goal. Describe what researchers could record to investigate changing group identification and why a single choice cannot characterize an individual's attitudes."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Both perspectives can help describe differences in actions and judgments among people, but organize explanatory questions differently.",
+        "difference": "The Five-Factor Model describes relatively stable trait dimensions. Social identity theory examines how group categories and identification may influence actions in particular contexts.",
+        "synthesis": "A researcher can examine whether group assignment changes judgments even among participants with similar trait profiles. This distinguishes possible situational contributions from patterns of individual differences.",
+        "question": "Two people with similar trait profiles evaluate a statement differently when placed in different groups. What could be investigated next?",
+        "model_answer": "Investigate whether group membership actually changes through random assignment and whether judgments follow the change. Trait profiles alone do not explain the situational effect, and one observation cannot determine the mechanism."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Random teams",
+        "stages": [
+          {
+            "evidence": "Participants are assigned to two fictional teams before an anonymous points task.",
+            "prompt": "What provides the best basis for comparison?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Let friends choose teams.",
+                "feedback": "Prior relationships may influence allocation."
+              },
+              {
+                "label": "Use random assignment and a control condition.",
+                "feedback": "The role of categorization can then be studied more systematically."
+              },
+              {
+                "label": "Give one team more points in advance.",
+                "feedback": "Resource differences become an alternative explanation."
+              }
+            ]
+          },
+          {
+            "evidence": "Several participants give their own group slightly more points.",
+            "prompt": "What is a justified interpretation?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Everyone is hostile toward the other group.",
+                "feedback": "An allocation difference does not establish individual hostility."
+              },
+              {
+                "label": "Personality is the entire explanation.",
+                "feedback": "The group condition may also matter."
+              },
+              {
+                "label": "The pattern may support a context-dependent categorization effect.",
+                "feedback": "The finding must be bounded to the task and tested against alternatives."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which communities and norms mattered in the situation?",
+          "What might have been different if group membership had not been made salient?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Researchers randomly assign participants to two teams and study how they allocate points. What can the result illuminate?",
+          "options": [
+            "Whether the particular group categorization influences allocation.",
+            "Whether all members of each team have the same personality.",
+            "Whether every real conflict is caused by this one mechanism."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Whether the particular group categorization influences allocation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the particular group categorization influences allocation.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the particular group categorization influences allocation."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_grupper_critical_01",
+          "prompt": "A group difference in point allocation is clear in a laboratory experiment. What should be investigated before using it to explain a societal conflict?",
+          "options": [
+            "Whether laboratory participants liked their own group on average, as sufficient proof.",
+            "The role of historical, institutional and situational conditions in the particular conflict.",
+            "Whether the same group pattern can be assigned to every individual in the conflict."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Transfer from a limited experiment to a complex conflict requires separate documentation.",
+            "Transfer from a limited experiment to a complex conflict requires separate documentation.",
+            "Reconsider the limitation of the investigation. Transfer from a limited experiment to a complex conflict requires separate documentation."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Grief and adaptation over time",
+      "goal": "Understand the dual process model without treating grief as a mandatory sequence of stages.",
+      "case": "A fictional person alternates between remembering a deceased friend and attending to daily routines. Some days longing is central, other days practical tasks.",
+      "questions": [
+        {
+          "prompt": "Which perspective fits the dual process model?",
+          "options": [
+            "Grief must always follow five specific stages.",
+            "Attention may alternate between loss and everyday life.",
+            "Practical tasks show grief is over."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The model does not require a fixed sequence of stages.",
+            "Oscillation between loss and restoration orientation is central.",
+            "Practical functioning does not establish that longing has disappeared."
+          ]
+        },
+        {
+          "prompt": "What can we infer from the person laughing one day?",
+          "options": [
+            "The person is not grieving.",
+            "The person is definitely concealing grief.",
+            "One observation does not reveal the person's entire experience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Joy and grief may occur during the same period of life.",
+            "An outward expression does not establish hidden feelings.",
+            "A single observation offers limited information."
+          ]
+        },
+        {
+          "prompt": "How should the model be applied in teaching?",
+          "options": [
+            "As a perspective on variation, not a deadline.",
+            "As a requirement that everyone respond identically.",
+            "As a test determining someone's grief stage."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The model describes a possible process, not an obligation.",
+            "Grief responses vary.",
+            "The model is not such a diagnostic test."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Grief as change, not a fixed calendar",
+            "paragraphs": [
+              "Grief can involve longing, memories, practical changes and shifting emotional responses. Historical stage models have influenced how grief is discussed but should not be understood as a mandatory sequence for everyone who is bereaved.",
+              "Kübler-Ross's work began with conversations connected to death and loss. Recognizing some reactions in many accounts does not establish that everyone goes through the same stages in the same way."
+            ]
+          },
+          {
+            "title": "The two orientations of the dual process model",
+            "paragraphs": [
+              "Stroebe and Schut describe loss orientation, in which attention may focus on memories and longing, and restoration orientation, in which changed roles and everyday tasks take center stage.",
+              "The model allows attention to oscillate between orientations. A fictional person may focus on memories one day and practical activities another. This is not necessarily movement from an earlier to a later stage of grief."
+            ]
+          },
+          {
+            "title": "How can the model be investigated?",
+            "paragraphs": [
+              "A researcher can follow participants over time and examine changes in attention, activities and reported experiences. Interpretation must also consider the relationship, circumstances of the loss and cultural context.",
+              "The model is a theoretical framework, not a rule for how someone should grieve. In a teaching example, we can discuss alternative explanations without ranking grief, assigning a diagnosis or prescribing individual treatment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Both perspectives investigate how people relate to significant adversity over time. Both require caution about generalizing one trajectory to everyone.",
+        "difference": "The dual process model describes oscillation between loss-oriented and restoration-oriented activities. Resilience research examines adaptation in relation to defined risks, time periods and protective factors.",
+        "synthesis": "Researchers can investigate how practical resources and social support relate to opportunities for different activities after a loss. Good functioning in one domain does not rule out longing or difficulties in another.",
+        "question": "A fictional person returns to work and simultaneously experiences intense longing. Are these observations incompatible with the models?",
+        "model_answer": "No. The dual process model allows oscillation between loss and restoration orientation, and resilience research distinguishes different adaptation domains. One observation does not provide a complete assessment."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Two sides of everyday life",
+        "stages": [
+          {
+            "evidence": "An invented diary describes alternating memories and practical tasks after a loss.",
+            "prompt": "How should the material be analyzed?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigate loss and restoration orientation.",
+                "feedback": "This applies the dual process model without imposing a grief calendar."
+              },
+              {
+                "label": "Place each day in a mandatory stage.",
+                "feedback": "The model does not describe a required sequence."
+              },
+              {
+                "label": "Use employment as a measure of absence of grief.",
+                "feedback": "Functioning and longing can coexist."
+              }
+            ]
+          },
+          {
+            "evidence": "Another fictional participant has a different activity pattern but also describes longing.",
+            "prompt": "What should the student do?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Conclude that the person grieves incorrectly.",
+                "feedback": "There is no universal trajectory everyone must follow."
+              },
+              {
+                "label": "Investigate relationship, circumstances and variation without ranking.",
+                "feedback": "This respects the model's limitations and differing conditions."
+              },
+              {
+                "label": "Give both the same diagnosis.",
+                "feedback": "Diary entries provide no basis for clinical classification."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which different aspects of everyday life am I describing, without ranking them?",
+          "Which practical and relational conditions might matter for the variation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "In a fictional story, a bereaved person alternates between remembering the deceased and managing practical tasks. Which understanding fits?",
+          "options": [
+            "Practical tasks show grief is finished.",
+            "Oscillation between loss orientation and restoration may be part of adaptation.",
+            "Adaptation must follow a fixed, universal sequence of stages."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Oscillation between loss orientation and restoration may be part of adaptation.",
+            "Correct. Oscillation between loss orientation and restoration may be part of adaptation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Oscillation between loss orientation and restoration may be part of adaptation."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sorg_critical_01",
+          "prompt": "A study measures grief at only one time point and describes everyone as following one sequence of stages. Which objection is most relevant?",
+          "options": [
+            "A larger group at the same time point would alone establish individual trajectories.",
+            "A fixed sequence is necessary to compare participants scientifically.",
+            "One measurement cannot map oscillation or development; repeated observations are needed."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. The dual process perspective allows variation over time that a cross-sectional study cannot reveal.",
+            "Reconsider the limitation of the investigation. The dual process perspective allows variation over time that a cross-sectional study cannot reveal.",
+            "The dual process perspective allows variation over time that a cross-sectional study cannot reveal."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Therapeutic alliance and collaboration",
+      "goal": "Distinguish relationships, goals and tasks from claims about demonstrated treatment effectiveness.",
+      "case": "In fictional research data, clients report on cooperation with their therapists and changes during treatment.",
+      "questions": [
+        {
+          "prompt": "Which aspects are central to the concept of alliance?",
+          "options": [
+            "Only the furnishing of the room.",
+            "Only the number of sessions.",
+            "Collaboration on goals, tasks and relational bond."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The room alone does not describe the alliance.",
+            "The number of contacts does not show how collaboration is experienced.",
+            "Goals, tasks and relationship are components of Bordin's model."
+          ]
+        },
+        {
+          "prompt": "What does an association between alliance and outcome not prove?",
+          "options": [
+            "That the alliance alone caused the change.",
+            "That researchers can describe covariation.",
+            "That the association can be investigated further."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Covariation alone does not establish causality.",
+            "Covariation can be described in the data.",
+            "Alternative explanations can be investigated."
+          ]
+        },
+        {
+          "prompt": "What do we need to understand a particular client's experience?",
+          "options": [
+            "Only a picture of the therapy room.",
+            "Relevant information about collaboration and the client's own experience.",
+            "An assumption that all clients experience the same thing."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A room photograph provides no insight into relational experience.",
+            "The client's perspective is relevant to understanding the particular collaboration.",
+            "Experiences vary and cannot be assumed identical."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Collaboration in a professional relationship",
+            "paragraphs": [
+              "Therapeutic alliance describes the quality of collaboration in treatment. Rogers's emphasis on empathy and acceptance and Bordin's description of the working alliance are related perspectives, but the concepts should not be treated as identical.",
+              "Bordin distinguishes agreement on goals, agreement on tasks and the relational bond. A friendly conversation alone is therefore not necessarily the same as effective collaboration on what treatment aims to achieve."
+            ]
+          },
+          {
+            "title": "Different perspectives on alliance",
+            "paragraphs": [
+              "Client, therapist and independent observer may describe a session differently. Alliance research must specify who assesses it, when the assessment occurs and which aspects of collaboration the instrument attempts to measure.",
+              "In a fictional case both parties may agree on a goal but disagree on the working method. This illustrates why goals and tasks are analytically distinct and why observing the room itself cannot establish how collaboration is experienced."
+            ]
+          },
+          {
+            "title": "Association is not a complete causal explanation",
+            "paragraphs": [
+              "Flückiger and colleagues' research synthesis investigated the association between alliance and treatment outcomes. Positive covariation may be consistent with collaboration mattering, but also with early improvement influencing later alliance ratings.",
+              "An academic task is to propose measurements at several time points and discuss alternative explanations. The teaching material should not be used to assess a real therapist or client from a brief observation or to choose personal treatment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Both perspectives are relevant to psychotherapy research and can be investigated through patient experiences, collaboration and treatment outcomes.",
+        "difference": "Cognitive therapy describes particular models and treatment methods. Therapeutic alliance describes collaboration on goals, tasks and relationship across therapeutic approaches.",
+        "synthesis": "A study may investigate whether collaboration on tasks relates to participation in a particular treatment program. This is an interaction hypothesis, not proof that alliance or method alone explains the outcome.",
+        "question": "Alliance scores and treatment outcomes improve simultaneously. How can the researcher investigate possible causal directions?",
+        "model_answer": "Measure alliance and outcomes repeatedly, examine whether change in one precedes the other, and consider early improvement and other explanations. Temporal order alone is also insufficient to prove causality."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Collaborating in treatment",
+        "stages": [
+          {
+            "evidence": "In fictional data, clients and therapists agree on goals but disagree about tasks.",
+            "prompt": "What should be measured?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only how pleasant the conversation was.",
+                "feedback": "Bond, goals and tasks are different alliance dimensions."
+              },
+              {
+                "label": "Only the therapist's assessment.",
+                "feedback": "The client's perspective may provide different relevant information."
+              },
+              {
+                "label": "Goals, tasks and relationship from several perspectives.",
+                "feedback": "This provides a differentiated basis for studying collaboration."
+              }
+            ]
+          },
+          {
+            "evidence": "Alliance scores rise after early improvement in the study.",
+            "prompt": "What cannot be established?",
+            "best": 0,
+            "options": [
+              {
+                "label": "That the alliance alone caused the improvement.",
+                "feedback": "Early improvement can influence alliance; the mechanism requires separate investigation."
+              },
+              {
+                "label": "That measurements were taken in a particular order.",
+                "feedback": "The temporal order is specified, but does not prove causality."
+              },
+              {
+                "label": "That participants reported changes.",
+                "feedback": "This is stated in the fictional data."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "How can I distinguish agreement on goals, tasks and relationship?",
+          "What information is missing if I know only one party's assessment of collaboration?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "A study finds that good collaboration on goals and tasks is associated with later improvement. What is a justified conclusion?",
+          "options": [
+            "Collaboration is proven to be the only effective factor.",
+            "Improvement shows that all participants experienced the same relationship quality.",
+            "The association is relevant but does not establish causal direction on its own."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. The association is relevant but does not establish causal direction on its own.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The association is relevant but does not establish causal direction on its own.",
+            "Correct. The association is relevant but does not establish causal direction on its own. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_allianse_critical_01",
+          "prompt": "Clients experiencing good collaboration also report early improvement. Which analysis challenges the claim that alliance alone produced improvement?",
+          "options": [
+            "Investigate whether early improvement may influence alliance, and control relevant common explanatory factors.",
+            "Measure alliance at the end and treat temporal order as settled.",
+            "Retain only clients who improved and compare their alliance scores."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Both reverse causality and common causes may explain the association.",
+            "Reconsider the limitation of the investigation. Both reverse causality and common causes may explain the association.",
+            "Reconsider the limitation of the investigation. Both reverse causality and common causes may explain the association."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
