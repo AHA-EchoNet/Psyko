@@ -1,0 +1,740 @@
+{
+  "locale": "ar",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "التصنيف التشخيصي – كريبلين وDSM وICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إميل كريبلين؛ الجمعية الأمريكية للطب النفسي؛ منظمة الصحة العالمية",
+      "example": "مثال تعليمي: يقارن الطلاب فهرسي دليلين تشخيصيين افتراضيين من حقبتين مختلفتين. يدرسون تغير التسميات والمعايير دون تشخيص الأشخاص المذكورين في الأمثلة.",
+      "example_secondary": "مثال تعليمي: تصف حالة افتراضية بعض الأعراض دون تحديد مدتها أو شدتها أو أثرها في أداء الأنشطة اليومية. يحدد الطلاب المعلومات الناقصة ويشرحون لماذا لا يمكن اعتماد فئة تشخيصية حتى لو بدت محتملة.",
+      "contrast": "يدرس القياس النفسي صدق القياسات وإمكان تفسيرها بإنصاف، بينما التصنيف السريري نظام للفئات ومعايير اتخاذ القرار. لذلك لا تمثل درجات الاختبارات والفئات التشخيصية الموضوع العلمي نفسه.",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "التحليل النفسي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جوزيف بروير وسيغموند فرويد؛ مدارس التحليل النفسي والعلاج الدينامي النفسي اللاحقة",
+      "example": "مثال تعليمي: يشعر طالب بالتوتر قبل امتحان شفهي. يسأل المنظور الدينامي النفسي عما يذكّره به الموقف وعن التوقعات المتعلقة بالعلاقات التي يستثيرها.",
+      "example_secondary": "مثال تعليمي: يقرأ باحث وصفاً تاريخياً لحالة من بدايات التحليل النفسي حُجبت هوية صاحبها، ويميز بين أقوال المريض وتفسيرات المحلل اللاحقة. تناقش المجموعة الادعاءات القابلة للتحقق المستقل.",
+      "contrast": "يدرس التحليل النفسي، ضمن موضوعات أخرى، الصراعات اللاواعية عبر الحوار السريري والتفسير. أما علم النفس المعرفي فيختبر نماذج أكثر تحديداً للذاكرة والانتباه في مهام قابلة للقياس. يقدم تفسير الحالة والتنبؤ التجريبي نوعين مختلفين من الأدلة، ولا يكفي أي منهما لإثبات تفسير شامل.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "السلوكية والتعلم الإجرائي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جون ب. واتسون وب. ف. سكينر",
+      "example": "مثال تعليمي: يقطع إشعار هاتفي القراءة. يدرس التحليل السلوكي ما يحدث مباشرة قبل النظر إلى الهاتف وبعده.",
+      "example_secondary": "مثال تعليمي: في مهمة تعلم مضبوطة يتوقف صوت مزعج عندما يؤدي المشارك فعلاً محدداً. يبحث الطلاب ما إذا كانت زيادة تكرار الفعل تمثل تعزيزاً سلبياً ولماذا لا تعد عقاباً.",
+      "contrast": "تدرس السلوكية الإجرائية كيف تغير نتائج الأفعال احتمال تكرارها. ويدرس التعلم الاجتماعي أيضاً التعلم بملاحظة الآخرين قبل أن يختبر الملاحظ النتائج بنفسه. تختبر تجارب التعزيز والتقليد آليات مختلفة يمكن أن تتكامل.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "الوعي – من جيمس إلى مساحة العمل العالمية",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ويليام جيمس؛ برنارد ج. بارس؛ ستانيسلاس ديهان وجان بيير شانجو",
+      "example": "مثال تعليمي: يعرض باحث كلمة لفترة وجيزة جداً بحيث يتمكن بعض المشاركين من قراءتها دون غيرهم. يميز الطلاب المثير والأداء المقاس وتقارير المشاركين والاستنتاجات الممكنة عن إتاحة المعلومات.",
+      "example_secondary": "مثال تعليمي: يسجل مختبران افتراضيان ضغطات الأزرار وتخطيط كهربائية الدماغ على التوالي أثناء المهمة نفسها. تدرس المجموعة فائدة كل قياس ومصادر الخطأ ولماذا لا يحسم أي منهما وحده مسألة الخبرة الذاتية.",
+      "contrast": "يدرس علم النفس المعرفي التمثيل والذاكرة ومعالجة المعلومات حتى عندما لا يكون بالإمكان الإبلاغ الواعي عن العمليات. وتطرح نظرية مساحة العمل العالمية سؤالاً أدق: متى تصبح المعلومات متاحة للاستخدام المنسق والإبلاغ الواعي؟ قد تفسر النظريات المتنافسة النتائج العصبية نفسها بطرق مختلفة.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "علم النفس المعرفي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "أولريك نايسر وباحثو التحول المعرفي",
+      "example": "مثال تعليمي: يتذكر شخصان تفاصيل مختلفة من المحاضرة نفسها. تتغير متطلبات الانتباه وشروط الاسترجاع في مهمة مضبوطة.",
+      "example_secondary": "مثال تعليمي: تسترجع مجموعتان تجريبيتان كلمات من قائمة واحدة، لكن مجموعة واحدة فقط تؤدي مهمة مشتتة بين التعلم والاختبار. يميز الطلاب النتيجة الملحوظة عن نظريات الذاكرة المتنافسة.",
+      "contrast": "تدرس السلوكية العلاقات بين الشروط الملحوظة والأفعال. ويختبر علم النفس المعرفي أيضاً نماذج المعالجة العقلية بمقاييس مثل زمن الاستجابة وأخطاء الذاكرة. قد يتفق النمط نفسه في القياسات غير المباشرة مع عدة نماذج، ولا يتيح قراءة الأفكار مباشرة.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "علم النفس الإنساني",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "كارل روجرز وأبراهام ماسلو",
+      "example": "مثال تعليمي: يختار طالب بين مسار دراسي يوفر الأمان وتخصص يثير شغفه. يدرس الطلاب كيف يعيش هذا الاختيار ويبرره.",
+      "example_secondary": "مثال تعليمي: يقارن طالبان الشروط الستة التي اقترحها روجرز للتغير العلاجي بنظرية ماسلو للحاجات، ويضعان فرضيات قابلة للاختبار ويحددان ما لا تثبته النصوص التاريخية.",
+      "contrast": "تدرس السلوكية أثر شروط التعلم والنتائج في الأفعال. وتهتم النماذج الإنسانية أيضاً بالمعنى الذاتي والاختيار المدرك والعلاقات. لذلك تجيب شروط روجرز العلاجية ومبادئ سكينر للتعلم عن أسئلة مختلفة تتطلب اختبارات تجريبية مناسبة.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "نموذج العوامل الخمسة الكبرى",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "لويس غولدبرغ وبول كوستا وروبرت مكراي",
+      "example": "مثال تعليمي: يقارن باحث تقارير ذاتية عبر الزمن ويراعي خطأ القياس بدلاً من تقسيم الناس إلى أنماط ثابتة.",
+      "example_secondary": "مثال تعليمي: يحصل طالب على درجتين مختلفتين في يقظة الضمير من تقييمه الذاتي وتقييم معلمه. تناقش المجموعة أخطاء القياس واختلاف المواقف ولماذا لا يعد ملف السمات تشخيصاً.",
+      "contrast": "يصف نموذج العوامل الخمسة اختلافات مستقرة نسبياً على أبعاد السمات. وتدرس نظرية الهوية الاجتماعية كيف تؤثر العضوية والتصنيف الجماعي في الأحكام حتى عندما تتشابه السمات الفردية. وHEXACO بنية بديلة للسمات لا صيغة من نظرية الهوية الاجتماعية.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "القياس النفسي – من قياس الذكاء إلى صدق البناء",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "تشارلز سبيرمان؛ لي ج. كرونباخ؛ بول إي. ميهل",
+      "example": "مثال تعليمي: تريد مدرسة استخدام استبيان جديد للتركيز في القبول. يدرس الطلاب أولاً ثبات الدرجات ثم صلتها بالمهمة المعنية ثم أثر اللغة والتيسيرات في عدالة الاستخدام.",
+      "example_secondary": "مثال تعليمي: لاستبيانين افتراضيين اتساق داخلي مرتفع بالقدر نفسه، لكن أحدهما فقط يرتبط بأدلة موثقة بالبناء الذي يدعي قياسه. تشرح المجموعة ضرورة تقييم الثبات والصدق على نحو مستقل.",
+      "contrast": "يصف نموذج العوامل الخمسة بنية أبعاد الشخصية، بينما يسأل بحث صدق القياس ما إذا كانت الأدوات المحددة تبرر التفسيرات التي يفترضها نموذج السمات. لا يعادل النموذج الإحصائي للفروق الفردية اختباراً ثبت صدقه.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظيم الانفعالات – نموذج غروس العملي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جيمس ج. غروس؛ أبحاث لاحقة منها أعمال أوليفر ب. جون",
+      "example": "مثال تعليمي: يتلقى طالبان ملاحظات صعبة. يحاول أحدهما إخفاء تعبير وجهه، ويحاول الآخر فهم النقد بوصفه نصيحة عملية. يميز الطلاب السلوك الظاهر والانفعال المعيش والتغير المحتمل في التفسير.",
+      "example_secondary": "مثال تعليمي: يريد باحث مقارنة استراتيجيتين بعد مقطع فيلم غير متوقع. يصمم الطلاب تجربة افتراضية بتعليمات مختلفة وتقارير ذاتية مجهولة الهوية وملاحظات لتعابير الوجه، ويشرحون لماذا لا يكشف مقياس واحد العملية الانفعالية كاملة.",
+      "contrast": "تدرس نظرية لازاروس للتقييم المعرفي تفسير المطالب وإمكانات المواجهة في ظروف الضغط. ويركز نموذج غروس على توقيت تدخل استراتيجية التنظيم في مسار الانفعال. وقد يتفاعل التقييم والتنظيم دون أن يكونا مفهومين متطابقين.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "القواعد الاستدلالية والتحيزات المعرفية",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "عاموس تفيرسكي ودانيال كانيمان",
+      "example": "مثال تعليمي: تتلقى مجموعتان عشوائيتان صياغتين للقرار نفسه: تبرز إحداهما المكاسب المحتملة والأخرى الخسائر. يقارن الباحثون توزيعات الإجابات دون تشخيص قدرة الأفراد على الحكم.",
+      "example_secondary": "مثال تعليمي: تغير تجربة أخرى قيمة عددية عشوائية قبل تقدير المشاركين لكمية مجهولة. يدرس الباحثون أثر الارتساء مستقلاً عن أثر التأطير ويقارنون المهام بنظريات القواعد الاستدلالية التكيفية.",
+      "contrast": "تدرس أبحاث القواعد الاستدلالية وسائل تبسيط الأحكام الفردية، وتسأل العقلانية البيئية عن البيئات التي تنجح فيها تلك الوسائل. وتدرس نظرية الهوية الاجتماعية أثر العضوية ومعايير الجماعة في الأحكام نفسها. ولا يثبت أثر الارتساء وحده التماهي مع جماعة.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "الذاكرة العاملة – بادلي وهيتش",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آلان بادلي وغراهام هيتش؛ ثم أعمال آلان بادلي اللاحقة",
+      "example": "مثال تعليمي: يحاول طالب متابعة شرح شفهي مع حفظ سلسلة أرقام. تقارن المجموعة ذلك برسم خريطة بسيطة أثناء الشرح وتناقش تنافس متطلبات المعلومات المختلفة على الموارد المتاحة.",
+      "example_secondary": "مثال تعليمي: يحل الطلاب في تجربة افتراضية مهمة استدلال مع مهمة ذاكرة متزامنة أو دونها. يحددون التعليمات وترتيب المهام وأثر التدريب والاستنتاجات التي تسمح بها البيانات قبل تفسير الأوقات والأخطاء.",
+      "contrast": "يدرس بحث الذاكرة والاسترجاع حفظ المعرفة واسترجاعها في اختبارات لاحقة. أما نموذج الذاكرة العاملة فيدرس محدودية المعالجة النشطة في اللحظة الراهنة. ولا يمثل ضعف الأداء مع انقسام الانتباه بالضرورة نتيجة عن الذاكرة طويلة الأمد.",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "الإدراك الحسي – غيبسون والتوقعات والمعالجة التنبؤية",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هيرمان فون هلمهولتز؛ جيمس ج. غيبسون؛ باحثو المعالجة التنبؤية المعاصرون ومنهم آندي كلارك",
+      "example": "مثال تعليمي: تعرض صورة جسماً تحت إضاءة غير معتادة. يقارن الطلاب أثر السياق والخبرة السابقة والإضاءة المحتمل في الأشكال التي يبلغون عن رؤيتها، ويميزون أداء المهمة عن افتراضات السمات الشخصية.",
+      "example_secondary": "مثال تعليمي: يصمم الطلاب تجربة بأنماط صوتية أو ضوئية متوقعة وغير متوقعة. يحددون مسبقاً تنبؤات النموذج التنبئي، وما قد يفسره نموذج تكيف أبسط، والمقاييس التي تميز الفرضيات.",
+      "contrast": "يدرس نموذج الذاكرة العاملة ما يمكن الاحتفاظ به ومعالجته أثناء التفكير. وتدرس نظريات الإدراك الحسي كيف تستخدم المعلومات الحسية لبناء فهم البيئة أو استخلاصه، دون أن يلزم الاحتفاظ بذلك الانطباع بوعي في الذاكرة العاملة.",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "علم النفس اليومي – هايدر والقواعد الاستدلالية والعادات",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "فريتز هايدر؛ عاموس تفيرسكي ودانيال كانيمان؛ غيرد غيغرينتسر؛ باحثو العادات والسياق",
+      "example": "مثال تعليمي: يتأخر شخص عن حدث افتراضي. يقارن الطلاب ادعاء عدم اكتراثه بفرضيات تتعلق بالطريق وتغير ساعات العمل والمعلومات التي تلقاها، ويقترحون ملاحظات تميز التفسيرات.",
+      "example_secondary": "مثال تعليمي: تتبنى مجموعتان مدرسيتان عادات مختلفة لفرز النفايات. تبحث المجموعة ما إذا كان توفر الحاويات أو التكرار أو المعلومات عن الخيارات يفسر السلوك بصورة أفضل بدلاً من إسناد سمات شخصية ثابتة للمجموعتين.",
+      "contrast": "تدرس القواعد الاستدلالية تبسيط الحكم والقرار، ويدرس تقليد هايدر في الإسناد كيفية تفسيرنا لأسباب الأفعال، فيما تدرس أبحاث العادات التكرار مع وجود إشارات سياقية ثابتة. وتتطلب الاستدلالات عن الدوافع والعادات التلقائية أدلة وتصاميم مختلفة.",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "الضغط النفسي والتقييم المعرفي",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ريتشارد لازاروس وسوزان فولكمان",
+      "example": "مثال تعليمي: يتلقى مشاركان المهمة الصعبة نفسها لكن بمعلومات مختلفة عن الدعم المتاح.",
+      "example_secondary": "مثال تعليمي: تتابع دراسة يوميات تقييم الشخص نفسه للمطالب والدعم وإمكانات التصرف في مواقف دراسية مختلفة. تفسر الارتباطات بين التقييم والضغط المبلغ عنه دون استنتاج السببية تلقائياً.",
+      "contrast": "يدرس نموذج لازاروس وفولكمان تفسير المطالب وإمكانات المواجهة في موقف معين. وتتبع أبحاث المرونة النفسية تغير الدعم والتكيف عبر الحياة. ويجب مراعاة الشدائد الفعلية في المنظورين؛ فالتقييم ليس مقياساً للوم أو القوة الشخصية.",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظرية التعلق",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جون بولبي (التعلق كنظرية نمائية) وماري أينسورث (الملاحظات الميدانية والموقف الغريب)",
+      "example": "مثال تعليمي: يحلل باحثون ملاحظات انفصال قصير ولقاء جديد في موقف موحد دون استنتاج تاريخ رعاية طفل معين من جلسة واحدة.",
+      "example_secondary": "مثال تعليمي: يقارن طلاب المنهجية تصنيفاً من الموقف الغريب بمقياس مستقل في مرحلة لاحقة من الطفولة. يناقشون الثبات على مستوى المجموعة وتحيز النشر ولماذا لا تحدد البيانات وحدها مستقبل الطفل الفردي.",
+      "contrast": "تدرس نظرية التعلق بحث الأطفال عن القرب والأمان وقت الضيق وتكوين توقعات عن العلاقات. وتدرس نظرية التعلم الاجتماعي كيف يتعلمون أيضاً بملاحظة البالغين. وردود فعل الانفصال والتقليد الملحوظ نوعان مختلفان من البيانات، لا يكفي أي منهما للتشخيص.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "التعلم الاجتماعي والكفاءة الذاتية",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ألبرت باندورا",
+      "example": "مثال تعليمي: يراقب طالب جديد زميلاً يحل مسألة صعبة قبل أن يحاول حلها بنفسه.",
+      "example_secondary": "مثال تعليمي: يعرض زميل طريقة الحل نفسها في مجموعتين للتعلم، لكن المشاركين يؤدون المهمة بأنفسهم في شرط واحد فقط. تميز المجموعة التعلم بالملاحظة عن الكفاءة الذاتية المبلغ عنها.",
+      "contrast": "تدرس السلوكية الإجرائية التغير بعد نتائج أفعال الشخص نفسه. ويدرس باندورا أيضاً التعلم من نموذج قبل التعزيز المباشر؛ أما الكفاءة الذاتية فهي توقع القدرة على أداء مهمة محددة. تجيب تجارب التقليد والتعزيز ومقاييس الكفاءة الذاتية عن أسئلة مختلفة.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظرية التحديد الذاتي",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إدوارد ل. ديسي وريتشارد م. رايان",
+      "example": "مثال تعليمي: يحل طالبان المسألة الرياضية نفسها. يريد الأول تجنب التوبيخ ويرى الثاني أن الرياضيات مهمة لهدف اختاره. يناقش الطلاب كيف يكون دافعهما خارجياً مع اختلاف درجة التحديد الذاتي.",
+      "example_secondary": "مثال تعليمي: يكلف معلم فصلين بالمهمة الصعبة نفسها. يقدم للأول تفسيراً لأهميتها وخيارات ودعماً عملياً للكفاءة، بينما لا يقدم للثاني سوى النقاط والعقوبات على الأخطاء. يناقش الطلاب العمليات التي تتنبأ بها النظرية والملاحظات اللازمة لدراستها.",
+      "contrast": "تركز نظرية الكفاءة الذاتية لدى باندورا على توقع النجاح في أفعال محددة وترتبط بالتعلم بالملاحظة. وتدرس نظرية التحديد الذاتي أيضاً نوعية الدافعية والاستقلالية المدركة والانتماء الاجتماعي. تتداخل المفاهيم دون أن تتطابق.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "الذاكرة والاسترجاع والممارسة المتباعدة",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هيرمان إبنغهاوس؛ هنري ل. روديغر الثالث وجيفري د. كاربيك؛ نيكولاس ج. سيبيدا وزملاؤه",
+      "example": "مثال تعليمي: تدرس مجموعتان المحتوى التاريخي نفسه. تقرأ الأولى النص ثلاث مرات وتقرأه الثانية مرة واحدة ثم تحاول استرجاع النقاط الأساسية دون الرجوع إليه. تقارن المجموعة الاسترجاع الفوري والمؤجل.",
+      "example_secondary": "مثال تعليمي: يتعلم الطلاب كلمات قليلة بلغة أجنبية. تتدرب مجموعة في يوم واحد وتوزع الأخرى الوقت نفسه على عدة أيام. تسجل المجموعتان ثقتهما قبل اختبار مؤجل. يميز التصميم الاحتفاظ الفعلي عن الشعور بالإتقان والأداء الفوري.",
+      "contrast": "تدرس نظرية التحديد الذاتي أسباب انخراط الطالب وشعوره بملكية تعلمه. وتدرس أبحاث الاسترجاع والممارسة المتباعدة كيفية الاحتفاظ بالمعلومات بعد التدريب. تتفاعل الدافعية والذاكرة لكنهما مستويان تفسيران مختلفان.",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "تطور الهوية – إريكسون ومارسيا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إريك ه. إريكسون؛ جيمس إ. مارسيا؛ أبحاث الهوية الطولية اللاحقة",
+      "example": "مثال تعليمي: يغير مراهق افتراضي مساره الدراسي بعد تعرفه إلى أوساط أكاديمية مختلفة. يميز الطلاب استكشاف الخيارات عن الالتزام باختيار دون وصفه بالنضج أو عدم النضج.",
+      "example_secondary": "مثال تعليمي: تعرض مقابلتان افتراضيتان الاختيار المهني نفسه لأسباب مختلفة. يدرس الطلاب ما يعرفونه فعلاً عن الاستكشاف والالتزام ولماذا لا تحدد محادثة واحدة حالة هوية دائمة.",
+      "contrast": "تدرس نظرية الهوية الاجتماعية أثر الانتماء الجماعي والعمليات بين الجماعات في فهم الذات. وتركز أعمال إريكسون ومارسيا على الاستكشاف الشخصي والالتزامات والتطور عبر الزمن. وقد تضيء الشخص نفسه على مستويات مختلفة دون تطابق.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظرية الهوية الاجتماعية",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هنري تاجفيل وجون تيرنر",
+      "example": "مثال تعليمي: تقيم مجموعتان من الطلاب شكلتا عشوائياً المقترحات نفسها تحت تسميات جماعية مختلفة.",
+      "example_secondary": "مثال تعليمي: تعطى المجموعة تسميتين عشوائيتين وتوزع نقاطاً على مستفيدين مجهولي الهوية. يدرس الطلاب ما إذا كان التوزيع يدعم أثر الجماعات الدنيا دون استنتاج أن للنزاعات الواقعية السبب نفسه دائماً.",
+      "contrast": "تدرس نظرية شريف للصراع الواقعي أثر التنافس والأهداف المشتركة في الجماعات، بينما تدرس الهوية الاجتماعية أيضاً التصنيف دون تنافس على الموارد. ويعنى نموذج العوامل الخمسة بالسمات الفردية ولا يتنبأ وحده بتغير الحكم بعد توزيع الأشخاص على الجماعات.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "المسايرة والتأثير الاجتماعي",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "سولومون آش وعلماء النفس الاجتماعي اللاحقون",
+      "example": "مثال تعليمي: يسمع مشارك عدة أشخاص يقدمون الإجابة الخاطئة الواضحة نفسها قبل حلول دوره.",
+      "example_secondary": "مثال تعليمي: تقارن إعادة تجربة افتراضية الإجابات في مهمة بسيطة لمقارنة الخطوط حين تجيب الأغلبية علناً أو بصورة مجهولة. يدرس الطلاب تكوين الجماعات وتصميم القياس بدلاً من حساب نسبة طاعة عالمية.",
+      "contrast": "تختبر تجارب المسايرة من نوع آش تغير إجابات محددة تحت ضغط الجماعة، مثلاً عندما تخطئ أغلبية مجمعة. وتدرس نظرية الهوية الاجتماعية كيف يجعل التماهي مع الجماعة معاييرها ذات أهمية. ولا يثبت اتباع الأغلبية تلقائياً هوية جماعية قوية.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "الوحدة والانتماء – فايس وباوميستر وليري",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "روبرت س. فايس؛ روي ف. باوميستر؛ مارك ر. ليري؛ لجنة منظمة الصحة العالمية للترابط الاجتماعي",
+      "example": "مثال تعليمي: لطالبين افتراضيين العدد نفسه من المعارف لكنهما يصفان مستويات مختلفة جداً من الدعم. يميز الطلاب عدد الاتصالات عن قرب العلاقات والرغبات الشخصية ويحددون الأسئلة اللازمة قبل وصف الوحدة.",
+      "example_secondary": "مثال تعليمي: تفتح بلدية افتراضية مكاناً للقاء وتعلن نجاحه لكثرة الزوار. يقترح الطلاب مقاييس منفصلة عبر الزمن للمشاركة الفعلية والطوعية والوحدة والشعور بالانتماء.",
+      "contrast": "تدرس الهوية الاجتماعية أثر العضوية والمقارنة الاجتماعية في فهم الذات والعلاقات بين الجماعات. وتهتم نظريات الوحدة أكثر بجودة الروابط والقرب والفرق بين التواصل والخبرة الذاتية. لا يعني الانتماء إلى جماعة بالضرورة انتفاء الوحدة.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "الوصمة – غوفمان ولينك وفيلان",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إرفينغ غوفمان؛ بروس ج. لينك وجو س. فيلان",
+      "example": "مثال تعليمي: يصف مقالان صحفيان برنامج الدعم نفسه بلغة مختلفة. يدرس الطلاب الفئات والافتراضات وعلاقات القوة في النص دون استنتاج الحالة الصحية للأشخاص المذكورين.",
+      "example_secondary": "مثال تعليمي: يستخدم مبنى عام استمارة إلكترونية لا يستطيع بعض الزوار الوصول إليها. تميز المجموعة الإقصاء البنيوي المحتمل وموقف الموظف والخبرة الفردية وتسأل عن الأدلة التي تدعم كل ادعاء.",
+      "contrast": "تدرس الهوية الاجتماعية أثر العضوية والمقارنة بين الجماعات في الأحكام. وتدرس الوصمة أيضاً الانتقاص الاجتماعي وفقدان المكانة والتمييز والسلطة المؤسسية. لا يمثل كل تمييز بين الجماعات وصماً.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "الأزمات الجماعية – من ليندمان إلى أبحاث 22 يوليو",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إريش ليندمان؛ ستيفان إ. هوبفول وزملاؤه؛ باحثو المركز النرويجي NKVTS الذين تابعوا الناجين من أوتويا",
+      "example": "مثال تعليمي: يدرس الطلاب عرض مركز 22 يوليو للأحداث الموثقة وأبحاث NKVTS عن ردود الفعل اللاحقة المختلفة. يعدون خطين زمنيين مستقلين للأحداث والبحث دون استنتاج صحة ناجين بعينهم.",
+      "example_secondary": "مثال تعليمي: تفقد بلدية افتراضية الوصول إلى المدارس والمواصلات العامة والخدمات الصحية بعد كارثة. يميز الطلاب المستويات المادية والاجتماعية والفردية للأسباب، ولماذا لا يكفي عدد المشاركين لتقييم برنامج الدعم.",
+      "contrast": "تدرس أبحاث المرونة عوامل الحماية والتكيف عبر الزمن. وتبحث الأزمات الجماعية أيضاً كيفية اضطراب الخدمات والحياة العامة وتأثر فئات سكانية مختلفة. المرونة النفسية ليست حكماً أخلاقياً على المتضررين.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "المرونة النفسية وعوامل الحماية",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إيمي إ. فيرنر وروث س. سميث (دراسات كاواي الطولية)؛ آن س. ماستن (النظم النمائية)",
+      "example": "مثال تعليمي: تتابع دراسة العلاقة بين بيئة المدرسة ودعم البالغين والنمو بعد حدث صعب.",
+      "example_secondary": "مثال تعليمي: تتابع دراسة مدرسية طولية افتراضية شدة الشدائد والوصول إلى دعم البالغين. يميز الطلاب نتائج النمو عن مقاييس أعراض اضطراب الكرب التالي للصدمة التي يبلغ عنها البالغون، ويناقشون العوامل المربكة المحتملة.",
+      "contrast": "يدرس نموذج تقييم الضغط المطالب وإمكانات التصرف في موقف محدد. وتتبع أبحاث المرونة التغير وعوامل الحماية على مدى سنوات. ولا تثبت الارتباطات الطولية تلقائياً أسباب نمو الفرد أو مآله.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "الأمان بعد الأزمات – هوبفول والإسعافات الأولية النفسية",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ستيفان إ. هوبفول وباتريشيا واتسون وزملاؤهما؛ منظمة الصحة العالمية ومؤسسة War Trauma Foundation ومنظمة World Vision International",
+      "example": "مثال تعليمي: في مركز إخلاء افتراضي حراس وأبواب مغلقة، لكن المعلومات عن وجهة الأسر غير واضحة. يميز الطلاب الحماية المادية وتدفق المعلومات الفعلي والثقة المدركة ويحددون البيانات المطلوبة.",
+      "example_secondary": "مثال تعليمي: تسجل بلدية أن معظم المستفيدين من برنامج طوارئ افتراضي تلقوا اتصالاً هاتفياً. تعد المجموعة أسئلة منفصلة عن التواصل والمساعدة العملية والإحالة والاحتياجات غير الملباة، دون مساواة ارتفاع الاتصال بنجاح المتابعة.",
+      "contrast": "تشرح أبحاث الأزمات الجماعية أثر الأحداث في مستويات مختلفة وأوقات مختلفة. ويركز منظور الأمان على شروط الحماية والدعم التي تجعل الوضع قابلاً للإدارة وما إذا كانت الخدمات تبدو موثوقة وقابلة للتنبؤ.",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "العنف والشدائد – السيطرة القسرية والتعرض المستمر",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إيفان ستارك؛ المركز النرويجي لدراسات العنف والكرب الصدمي (NKVTS)",
+      "example": "مثال تعليمي: يذكر ملخصان بحثيان افتراضيان عن حالة مختلقة واقعة جسدية واحدة وأفعال سيطرة مزعومة متكررة على التوالي. يميز الطلاب الوقائع الموثقة والنقاط المتنازع عليها والأسئلة المختلفة للأنظمة الصحية والقضائية.",
+      "example_secondary": "مثال تعليمي: تلاحظ خدمة دعم افتراضية انتقال شخص من مسكنه وتفترض انتهاء الشدائد. يبحث الطلاب ضرورة دراسة الوصول الفعلي للمعلومات والحماية والسكن والمساعدة اللاحقة دون استنتاج تشخيص.",
+      "contrast": "يدرس نموذج تقييم الضغط تفسير الشدائد ومواجهتها. ويدرس منظور العنف القائم على الأنماط كذلك الأفعال والمسؤوليات والتهديد والسيطرة على الموارد والظروف التي قد تديم الخطر. لا يغني تقييم المواجهة عن توثيق ما يحدث بالفعل.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "الحزن على الفقد – من نماذج المراحل إلى نموذج العملية المزدوجة",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إليزابيث كوبلر روس؛ مارغريت شتروبه وهينك شوت",
+      "example": "مثال تعليمي: بعد وفاة شخص، يرغب أحدهم في مشاهدة الصور لكنه يحتاج أيضاً إلى تسديد الفواتير وتنظيم عادات جديدة. يستخدم الطلاب النموذج لوصف نوعي النشاط وسبب انتقال الانتباه بينهما بصورة طبيعية.",
+      "example_secondary": "مثال تعليمي: يجد معلم ملصقاً يدعي أن كل مفجوع يمر بخمس مراحل بترتيب ثابت. يقارن الطلاب الادعاء بالكتاب التاريخي لعام 1969 وأبحاث الاختلافات ويقترحون نصاً تعليمياً أدق.",
+      "contrast": "تبحث المرونة النفسية اختلافات التكيف وظروف الحماية عبر الزمن في مواجهة الشدائد. ويصف نموذج العملية المزدوجة التناوب الممكن بين المطالب اليومية وردود فعل الفقد. ولا يثبت الأداء اليومي الجيد غياب الحزن.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "العلاج المعرفي والعلاج المعرفي السلوكي",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آرون ت. بيك (أبحاث الاكتئاب المعرفية) وألبرت إليس (مدرسة عقلانية انفعالية مستقلة)؛ بيك وراش وشو وإيمري (1979)",
+      "example": "مثال تعليمي: يختبر طالب تفسيرات بديلة لموقف دراسي محدد دون الوصول إلى تشخيص.",
+      "example_secondary": "مثال تعليمي: تقارن مهمة منهجية دراستين عشوائيتين منشورتين للاكتئاب تستخدمان مجموعتي ضبط مختلفتين. يدرس الطلاب تأثير خطر التحيز وعلاجات المقارنة في تقديرات الأثر بالتحليل التلوي دون تقديم إرشاد علاجي.",
+      "contrast": "تدرس العلاجات الدينامية النفسية أنماط العلاقات ومعالجة الانفعالات، بينما يستخدم العلاج المعرفي السلوكي غالباً طرائق معرفية وسلوكية منظمة. كلاهما موضوع لأبحاث النتائج السريرية، لكن الأثر العلاجي لا يثبت كل التفسيرات التحليلية ولا نموذج بيك السببي كاملاً.",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "التاريخ المؤسسي للطب النفسي – غاوستاد وديكيمارك وفيندرن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هيرمان فيدل مايور؛ هاينريش إرنست شيرمر؛ فيكتور نوردان؛ الأطباء والمرضى والسلطات الصحية اللاحقة",
+      "example": "مثال تعليمي: يقارن الطلاب مخطط مستشفى نفسي تاريخي بخدمة بلدية افتراضية، ويدرسون وظائف الموقع والوصول والمسؤولية ومشاركة المرضى، مع تمييز المثل القانونية عن الممارسة الموثقة.",
+      "example_secondary": "مثال تعليمي: يقدم وصفان متحفيان افتراضيان المستشفى التاريخي إما مكاناً للعلاج فقط أو للضبط فقط. يستخدم الطلاب التواريخ والمخططات ومصادر العمل والعلاج وروايات المرضى الممكنة لصياغة وصف أدق وأكثر توازناً.",
+      "contrast": "النموذج البيولوجي النفسي الاجتماعي إطار لتفسير تفاعل الظروف من الأنواع الثلاثة. ويسأل التاريخ المؤسسي بدلاً من ذلك عن السلطات والمهن والمباني والقواعد القانونية التي نظمت العلاج في مختلف العصور. ولا يقدم أحد الإطارين تلقائياً دليلاً للآخر.",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "النموذج البيولوجي النفسي الاجتماعي",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جورج ل. إنجل",
+      "example": "مثال تعليمي: يدرس باحث كيف يمكن أن تؤثر أنماط النوم وظروف العمل والدعم الاجتماعي في المشكلة المبلغ عنها نفسها.",
+      "example_secondary": "مثال تعليمي: يقارن الطلاب تصميمين بحثيين لصعوبة النوم نفسها: يسجل الأول المؤشرات الفسيولوجية فقط، ويقيس الآخر أيضاً ساعات العمل والضغوط الاجتماعية. يناقشون المتغيرات القابلة للاختبار ولماذا لا يثبت الإطار وحده السببية.",
+      "contrast": "يؤكد علم النفس الإنساني الخبرة الذاتية والاستقلالية والمعنى. ويطلب نموذج إنجل قياس الظروف البيولوجية والنفسية والاجتماعية المحددة في علاقتها ببعضها. يوسع كلاهما نظرة ضيقة للمرض دون إثبات آثار سببية في غياب دراسات محددة.",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "العلاج والرعاية – من علاقات التمريض إلى الخدمات المنسقة",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هيلديغارد إ. بيبلاو؛ جورج ل. إنجل؛ منظمة الصحة العالمية والسلطات الصحية النرويجية",
+      "example": "مثال تعليمي: تسجل الاستشارات المنجزة في مسار افتراضي للرعاية الخارجية، لكن المتابعة البلدية لا تتم بعد الخروج. يستخدم الطلاب بيانات افتراضية لتمييز طريقة العلاج والرعاية وتوزيع المسؤوليات والاستمرارية الفعلية.",
+      "example_secondary": "مثال تعليمي: تصف مذكرتان افتراضيتان من مستشفى في عقدين مختلفين مهمة التمريض نفسها بلغة مختلفة عن السلطة والتعاون. يميز الطلاب المثل المهنية التاريخية عن البيانات المتعلقة بخبرة المرضى.",
+      "contrast": "يحلل التاريخ المؤسسي المباني والقواعد والمهن والسلطة في خدمات الصحة النفسية. وتدرس أبحاث العلاج والرعاية أيضاً المساعدة الفعلية واستمراريتها وتجربة المرضى. ولا تثبت النصوص القانونية التاريخية والخطط التنظيمية نجاح مسار الرعاية.",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "التدخل في الأزمات – من ليندمان وكابلان إلى الخدمات الحديثة",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "إريش ليندمان؛ جيرالد كابلان؛ ستيفان إ. هوبفول وزملاؤه؛ منظمة الصحة العالمية",
+      "example": "مثال تعليمي: تفيد بلدية افتراضية بإتمام 90% من الاتصالات الاستباقية بعد حدث. يحدد الطلاب البيانات اللازمة عن المساعدة العملية والمتابعة اللاحقة والاحتياجات غير الملباة قبل تقييم الخدمة.",
+      "example_secondary": "مثال تعليمي: يتضمن أرشيفان افتراضيان للأزمة خطين زمنيين منفصلين للأحداث وخدمات الدعم. يقارن الطلاب بينهما لبيان أن توثيق الحدث تاريخياً لا يصف وحده ردود الأفراد.",
+      "contrast": "يدرس منظور الأمان الحماية الجسدية والأمان المدرك والمعلومات والدعم الفعلي بعد الأزمة. ويسأل تاريخ التدخل في الأزمات أيضاً عن المسؤولية واستمرار الخدمات بعد الاتصال الأول. لا يمثل مبدأ الأمان وحده بروتوكولاً سريرياً أو دليلاً على فعالية الخدمة.",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "دور المريض والمشاركة – من دور المريض التقليدي إلى اتخاذ القرار المشترك",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "تالكوت بارسونز؛ كاثي تشارلز وأميرام غافني وتيم ويلان؛ حركات المرضى ومستخدمي الخدمات",
+      "example": "مثال تعليمي: يذكر سجل سريري افتراضي إبلاغ المريض دون توثيق البدائل أو أهدافه الشخصية. يصوغ الطلاب أسئلة تميز تقديم المعلومات عن اتخاذ القرار المشترك دون اختيار العلاج عنه.",
+      "example_secondary": "مثال تعليمي: تتلقى المجموعة مقابلتين افتراضيتين لمريضين في النوع نفسه من الخدمات اختلفت تجربتهما في الاستماع إليهما. يناقش الطلاب اختيار العينة واللغة والسياق قبل الحكم على قابلية تعميم المقابلات.",
+      "contrast": "تدرس أبحاث الرعاية إجراءات الخدمات وتنظيمها واستمراريتها. ويسأل بحث دور المريض عمن يتلقى معلومات مفهومة ويمارس تأثيراً حقيقياً في القرار، بما في ذلك منظور المريض. لا يكفي توثيق خطة العلاج لإثبات المشاركة.",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "التحالف العلاجي – روجرز وبوردين والعلاقة العلاجية",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "كارل ر. روجرز؛ إدوارد س. بوردين؛ كريستوف فلوكيغر وزملاؤه",
+      "example": "مثال تعليمي: تعرض محادثة افتراضية عميلاً ومعالجاً يتفقان على الهدف ويختلفان على كيفية الوصول إليه. يستخدم الطلاب مكونات بوردين الثلاثة لوصف الفرق دون استنتاج النتيجة العلاجية.",
+      "example_secondary": "مثال تعليمي: لمسارين افتراضيين للعلاج الرقمي جلسات متساوية المدة لكنهما يختلفان في توفر مكان خاص والمتابعة بين الجلسات. تقترح المجموعة مقاييس منفصلة للخصوصية والإتاحة والتحالف والفعالية في دراسة افتراضية.",
+      "contrast": "يصف العلاج المعرفي طرائق علاج محددة ويدرس أثرها في بحوث النتائج. ويتعلق التحالف العلاجي بالتعاون على الأهداف والمهام والرابطة عبر المدارس العلاجية. لا يثبت الارتباط بين التحالف والنتيجة أن الرابطة سببت التحسن؛ وقد يسير التأثير في الاتجاه المعاكس.",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
