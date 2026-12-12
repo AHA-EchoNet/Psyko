@@ -1,0 +1,523 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "认知心理学",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "20世纪50年代起，心理过程重新成为实验心理学的核心研究对象。乌尔里克·奈瑟1967年出版的《认知心理学》促进了这一研究传统的整合。",
+        "idea": "认知心理学研究感知、记忆、语言和问题解决。心理表征和信息加工是解释模型，而非能够直接观察到的物体。",
+        "method": "研究者将反应时间、记忆任务和注意测验的结果与具体的加工过程模型进行比较。不同模型可能同样符合一组数据。",
+        "limit": "某项任务的结果不能证明某个模型是解释思维的唯一途径。研究发现的适用范围需要在其他情境和样本中检验。",
+        "featured_reference_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "人本主义心理学",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "亚伯拉罕·马斯洛于1943年发表动机理论。卡尔·罗杰斯发展了以人为中心的治疗方法，并于1957年提出促进治疗性改变的六项关系条件。",
+        "idea": "人本主义传统研究主观体验、个人意义、动机和人际关系。马斯洛的需要理论与罗杰斯的治疗理念相互关联，但属于不同的贡献。",
+        "method": "概念分析和质性研究与动机及治疗关系研究相结合。罗杰斯提出的条件应与后来关于治疗效果的研究区分开来。",
+        "limit": "需要层次并非已经得到实证支持的普遍固定顺序，也没有证据表明罗杰斯的六项条件在每一种治疗过程中都足够。个人成长与意义需要明确界定后才能测量。",
+        "featured_reference_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346",
+          "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+        ]
+      }
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "五因素人格模型（大五人格）",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "在20世纪的人格特质研究中，戈德堡、科斯塔和麦克雷发展了人格的统计描述。麦克雷与约翰于1992年总结了五因素模型。",
+        "idea": "该模型描述五个连续的人格特质维度。它不把人划分为五种固定类型，单项分数也无法预测一个人在所有情境中的行为。",
+        "method": "研究者通过因素分析考察问卷回答及人格描述的模式，并检验测量信度、不同信息提供者、语言因素以及结果在不同样本中的可重复性。",
+        "limit": "统计性人格特质模型既不是临床诊断，也不是完整的因果解释。HEXACO模型也表明，其他人格维度划分方式可能具有科学价值。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "心理测量学——从智力测量到构念效度",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "斯皮尔曼于1904年研究不同任务表现之间的关系。克朗巴赫于1951年进一步发展测量方法，并于1955年与米尔共同阐述如何为效度提供证据。",
+        "idea": "测验可能产生稳定的回答，却未必测量其声称测量的内容。心理测量学既研究如何计算分数，也研究分数可以合理用于什么目的。",
+        "method": "研究者考察任务之间的协变、测验题项之间的一致性以及测验与其他指标的关系，同时检验测验在不同群体中是否公平。",
+        "limit": "较高的内部一致性并不等于良好的效度。单一测验分数无法确定一个人的身份、特征全貌或临床诊断。",
+        "featured_reference_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "情绪调节——格罗斯的过程模型",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1998年，詹姆斯·格罗斯通过实验室研究考察认知重评和表达抑制，并提出情绪调节过程模型。后续研究进一步发展了该模型。",
+        "idea": "我们可以在情绪充分形成之前和出现之后对其施加影响。重新解释情境与试图隐藏感受并不相同。",
+        "method": "在一项实验中，120名参与者观看令人不适的电影片段。研究者比较他们在不同指示条件下的主观体验、外在表达和生理反应。",
+        "limit": "涉及厌恶情绪与电影片段的实验不能确定哪种策略适合所有生活情境。表面平静也不一定意味着情绪已经消失。",
+        "featured_reference_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+        ]
+      }
+    },
+    {
+      "id": "heuristikker",
+      "title": "启发法与认知偏差",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "特沃斯基与卡尼曼于1974年描述重要的判断启发法，并于1981年研究框架效应。吉仁泽与盖斯迈尔于2011年总结了关于适应性启发法的另一研究路径。",
+        "idea": "启发法简化判断和选择。某些任务会揭示系统性偏差；在其他环境中，简单规则也可能带来良好的决策。",
+        "method": "实验改变锚定信息、选择框架等因素，并将回答与明确的规范模型比较。任务要求和决策环境都会影响结果。",
+        "limit": "实验中的群体层面偏差不意味着某个个体的思考不理性。应结合具体任务要求及可获得的信息评价启发法。",
+        "featured_reference_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "工作记忆——巴德利与希奇",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1974年，巴德利与希奇展示了如何借助同时进行的任务研究短时信息储存与主动加工。该模型于2000年得到扩展。",
+        "idea": "工作记忆帮助我们在使用信息的同时暂时保持信息。一边理解句子一边记住数字可能需要动用这种能力的不同成分。",
+        "method": "研究者比较在有无额外记忆任务时，参与者完成推理和语言任务的表现。不同影响模式为包含多种功能的模型提供依据。",
+        "limit": "模型中的成分用于解释表现模式，而不是大脑中的实体隔间。一次测验也无法可靠描述个人的总体能力。",
+        "featured_reference_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+        ]
+      }
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "知觉——吉布森、预期与预测加工",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "赫尔姆霍茨在19世纪讨论了知觉中的解释过程。吉布森发展生态知觉取向，其1979年的著作是重要代表。较新的研究探讨预期如何影响感觉信息加工。",
+        "idea": "我们对世界的知觉取决于感觉信息和周围情境。研究者对于其中有多少需要内部推断和预测存在分歧。",
+        "method": "实验改变预期、情境及视觉刺激。研究者需要检验结果是否为预测加工模型所特有，或者也能由其他机制解释。",
+        "limit": "预期的影响并不能证明某个统一的知觉理论。一次视觉错觉也无法说明一个人理解现实的总体能力。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "日常心理学——海德、启发法与习惯",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1958年，海德研究人们如何解释他人的行为。1974年起，特沃斯基与卡尼曼研究快速判断规则；后续研究进一步探讨生态理性和习惯。",
+        "idea": "我们会迅速解释他人的行为原因。有时会忽视行为发生的情境，或者使用不适合当前任务的决策规则。",
+        "method": "研究者改变情境信息、决策任务及稳定的环境线索。良好的研究假设应能借助数据与其他解释区分开来。",
+        "limit": "单一行为无法揭示隐秘动机或人格。快速思考有时十分有效，习惯也受到其形成和反复出现的环境影响。",
+        "featured_reference_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/"
+        ]
+      }
+    },
+    {
+      "id": "stressvurdering",
+      "title": "压力与认知评价",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "理查德·拉扎勒斯与苏珊·福克曼主要在20世纪60至80年代发展了压力的交互作用观点。1986年，福克曼、拉扎勒斯及同事研究了认知评价与应对方式。",
+        "idea": "压力被理解为情境要求、对要求的评价以及可用应对资源之间的相互作用。这并不意味着困难只存在于思想中。",
+        "method": "日记、访谈和问卷记录具体情境中的评价、应对策略及结果。这些数据中的相关关系不能自动证明因果关系。",
+        "limit": "认知评价模型不能取代压力生理学研究或对外部环境的分析。它不是衡量个人坚强程度的工具，也不能用来归咎于长期遭遇困境的人。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      }
+    },
+    {
+      "id": "tilknytning",
+      "title": "依恋理论",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "约翰·鲍尔比于1958年提出作为发展理论的依恋观点。20世纪60至70年代，玛丽·安斯沃斯发展了包括陌生情境程序在内的观察方法。",
+        "idea": "儿童向照护者寻求安全感，并将亲密关系作为探索环境的基础。依恋涉及特定关系中的互动，而不是固定的人格类型，也不要求必须由一位亲生父母提供照护。",
+        "method": "鲍尔比综合临床观察和动物行为学观察。安斯沃斯在家庭环境及标准化的分离和重聚情境中观察儿童。后续研究考察依恋模式在发展过程中可能发生的变化。",
+        "limit": "陌生情境是一种研究方法，不是临床诊断，也不是对儿童及其家庭的全面评估。早期研究样本有限，解释结果时应考虑年龄、文化、情境和后续经历。",
+        "featured_reference_urls": [
+          "https://wellcomecollection.org/works/ebjjsja2",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_laring",
+      "title": "社会学习与自我效能感",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1961年，班杜拉、罗斯和罗斯研究儿童对成人行为榜样的模仿。1977年，班杜拉发表自我效能理论，作为一项独立的理论贡献。",
+        "idea": "我们可以通过观察他人学习，而无需自己先获得奖励。自我效能感指对完成特定任务的能力预期，而不是一般人格特质。",
+        "method": "榜样示范实验研究特定实验室条件下的模仿行为。自我效能需要针对具体任务单独测量，两项理论并非建立在同一个实验之上。",
+        "limit": "儿童不会自动模仿所有观察到的行为。研究发现需要在其他环境中检验，自我效能也可能随任务及经验而变化。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      }
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "自我决定理论",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "从德西1971年的奖励实验，到德西与瑞安关于自主、胜任和关系需要的理论，这一研究取向又通过21世纪初的教育研究得到发展。",
+        "idea": "动机不仅涉及愿望的强度，还涉及其原因。学生可能为了奖励、害怕惩罚、出于兴趣或认为学习重要而努力。外在动机也可以具有不同程度的自主性。",
+        "method": "研究者比较具体教学情境，考察学生产生学习动机的原因，并研究动机与学习、幸福感及坚持之间的关系。实验和元分析回答不同类型的问题。",
+        "limit": "自主并不意味着没有规则。奖励的效果取决于使用方式，研究不能证明某个学生始终会作出相同反应。应将动机与学习环境和任务一并考虑。",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "https://pubmed.ncbi.nlm.nih.gov/33593153/"
+        ]
+      }
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "记忆、提取练习与间隔练习",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1885年，赫尔曼·艾宾浩斯通过实验研究记忆。21世纪初以来，罗迪格、卡皮克和塞佩达等研究者探讨主动提取和间隔练习如何影响后续记忆。",
+        "idea": "反复阅读可能让内容显得熟悉，但持久学习需要在之后评估。不看答案主动提取知识，并把练习分散到不同时间，可以在许多学习情境中增强记忆。",
+        "method": "研究者比较练习方式，在练习结束后立即及延迟一段时间测量回忆表现。实验改变阅读次数、提取次数以及练习的时间分布。",
+        "limit": "没有任何一种方法对所有任务都必然最佳。后续测验时间、任务难度、反馈及学习者的既有知识会影响结果。练习时的良好表现并不保证长期保持。",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      }
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "身份认同发展——埃里克森与马西亚",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "埃里克森于1968年描述身份认同的发展。马西亚此前于1966年研究了如何通过访谈青年成人来考察探索与承诺。",
+        "idea": "身份认同涉及探索各种可能性、选择自己的立场，以及思考关系和经历如何影响这些选择。",
+        "method": "马西亚访谈了86名男性学生，涉及职业和世界观等问题。后续研究对青少年进行纵向追踪，考察变化与稳定性。",
+        "limit": "身份认同状态是研究概念，而非经过简短交谈即可给某人贴上的标签。发展并不遵循统一固定的年龄时间表。",
+        "featured_reference_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "社会认同理论",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1971年，塔杰费尔与同事发表最简群体实验。20世纪70年代，塔杰费尔与特纳发展社会认同理论，与其他群体冲突研究传统并行。",
+        "idea": "社会分类与认同可能影响人们如何评价自己的群体和其他群体。即使没有长期竞争，分类也可能产生影响。",
+        "method": "最简群体实验考察随机形成的群体之间的资源分配。实地研究需要检验相关模式在其他社会条件下是否仍然成立。",
+        "limit": "群体成员身份不能决定某个个体的行为。人为构建的群体情境中的结果也不能直接推广至现实冲突。",
+        "featured_reference_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      }
+    },
+    {
+      "id": "konformitet",
+      "title": "从众与社会影响",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "所罗门·阿希研究了实验室中的群体压力，并在1956年的重要出版物中总结相关实验。1996年，邦德与史密斯综合分析了来自17个国家的133组阿希式任务。",
+        "idea": "从众指个人的回答或选择受到群体中其他人的影响。影响程度可能因情境、规范与任务设计而异。",
+        "method": "经典实验比较存在群体压力与不存在同样压力时的回答。元分析考察不同年份、国家和研究设计之间的差异。",
+        "limit": "不存在适用于每个人和所有情境的固定从众比例。阿希研究回答压力的实验不能与所有形式的服从或胁迫混为一谈。",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      }
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "孤独感与归属感——魏斯、鲍迈斯特和利里",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1973年，罗伯特·魏斯区分了社会性与情感性孤立。1995年，鲍迈斯特与利里综述了人类归属需要的研究。世界卫生组织在公共卫生研究中进一步发展这一视角。",
+        "idea": "孤独感涉及主观体验到社会联系不足。这并不必然等同于独处或朋友较少。",
+        "method": "研究者比较个人自述的孤独感与社会网络规模、社会支持和关系质量。这些是不同的测量指标。",
+        "limit": "人群、朋友圈或看起来独处的时间都无法可靠揭示一个人的感受。人际关系与健康之间的相关性也不能证明某一种干预对所有人有效。",
+        "featured_reference_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://www.who.int/publications/b/79027"
+        ]
+      }
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "污名——戈夫曼、林克与费兰",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1963年，欧文·戈夫曼描述污名如何在社会互动中发挥作用。2001年，林克与费兰指出，贴标签、刻板印象、地位丧失、歧视和权力可能相互作用。",
+        "idea": "污名不仅指伤人的言语或个人偏见，也可能影响谁能获得机会、得到信任或遭遇制度性障碍。",
+        "method": "戈夫曼研究社会互动和社会身份。后续研究分别分析公众污名、自我污名和社会规则，以理解其中的作用机制。",
+        "limit": "标签不是临床诊断，遭遇偏见的人也不会作出完全相同的反应。关于歧视的判断应以有记录的事件或行为模式为依据。",
+        "featured_reference_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      }
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "集体危机——从林德曼到7月22日相关研究",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1944年，埃里希·林德曼描述急性哀伤。2007年，霍布福尔及同事总结灾后支持原则。2011年7月22日事件之后，挪威暴力与创伤应激研究中心（NKVTS）通过多轮访谈追踪幸存者。",
+        "idea": "同一事件可能影响许多人，但人们经历和应对事件的方式各不相同。危机研究考察个人反应、社会联系和服务体系。",
+        "method": "研究者考察事件本身的资料，并对不同群体进行长期追踪。应答率、失访情况、社会背景以及不同的反应测量方式都会影响结果。",
+        "limit": "共同经历某一事件并不意味着具有相同的诊断或未来。纪念中心传播历史事实，而非判断参观者的心理健康状况。",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat"
+        ]
+      }
+    },
+    {
+      "id": "resiliens",
+      "title": "心理韧性与保护性因素",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "始于1955年的考艾岛研究追踪儿童直至成年。埃米·沃纳和露丝·史密斯自20世纪80年代起发表重要成果，安·马斯滕进一步发展了这一研究视角。",
+        "idea": "心理韧性描述人们如何在重大困难后适应或恢复。适应在个人资源、稳定关系与环境条件的相互作用中发展，并非不可改变的特质。",
+        "method": "考艾岛的研究人员对儿童进行了多年的追踪，比较他们的经历、所获支持及后续生活条件。后续研究考察不同群体中与良好发展轨迹相关的保护性因素。",
+        "limit": "纵向观察可以发现相关关系，但不能确切判定个体结果的原因。保护性因素在不同环境中的作用不同，心理韧性不应用于给人排序或预测个人未来。",
+        "featured_reference_urls": [
+          "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/"
+        ]
+      }
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "危机后的安全——霍布福尔与心理急救",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "2007年，霍布福尔及同事提出灾后支持的五项原则。2011年，世界卫生组织发布心理急救实用指南。",
+        "idea": "安全包括人身保护、易懂的信息和可靠的帮助。感到安全与实际受到保护、不受危险威胁并不总是一回事。",
+        "method": "研究者比较主观安全感、可获得的服务以及实际获取支持的情况。良好实践指南应与干预有效性的研究区分开来。",
+        "limit": "心理急救不是心理治疗。一次电话联系或记录在案的支持提议，本身并不能证明某人已获得所需要的帮助。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      }
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "暴力与困境——强制控制与持续暴露",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "埃文·斯塔克在2007年出版的著作中将强制控制描述为一种持续的行为模式。此后，挪威NKVTS研究了分离后持续遭受暴力所带来的健康负担。",
+        "idea": "暴力可能包括反复威胁、隔离和限制自主权，而不仅是一次身体暴力事件。困境可能在正式分开后继续存在。",
+        "method": "研究者考察有记录的事件及其随时间的变化，同时分析安全、生活条件及获取帮助的情况。应区分证据来源与对个人动机和健康状况的推测。",
+        "limit": "心理反应不能证明某一具体虐待行为确实发生过。这些概念不能代替法律证据评估、个体临床诊断或安全保护措施。",
+        "featured_reference_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      }
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "哀伤——从阶段模型到双过程模型",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1969年，伊丽莎白·库伯勒-罗斯出版《论死亡与临终》。1999年，玛格丽特·斯特罗贝和亨克·斯许特提出双过程模型，描述哀伤体验的变化与往返。",
+        "idea": "失去亲人后，人们可能一边思念逝者，一边努力维持日常生活。该模型描述注意力如何在丧失的回忆与新的生活安排之间转换。",
+        "method": "库伯勒-罗斯的观点来自与临终患者的谈话。斯特罗贝与斯许特综述哀伤研究并提出模型，需要通过对不同人群的纵向研究进一步检验。",
+        "limit": "哀伤不存在必须依次经历的五个阶段或固定时间表。工作、快乐或没有流泪都不能单独揭示一个人的真实状态。",
+        "featured_reference_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "https://pubmed.ncbi.nlm.nih.gov/37854407/"
+        ]
+      }
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "认知治疗与认知行为治疗",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1963年，亚伦·贝克发表关于抑郁中认知模式的研究。1977年，拉什、贝克及同事比较认知治疗与药物治疗。1979年出版的《抑郁症的认知治疗》介绍了该方法，后续元分析考察其有效性。",
+        "idea": "认知治疗研究解读、思想、情绪和行为之间的相互影响。治疗中，人们学习探索无益的思维模式，并尝试以不同方式理解和应对情境。",
+        "method": "治疗通常包括围绕具体问题展开合作、反思、练习及会谈之间的行为实验。临床研究和研究综述考察疗效，其中包括抑郁症相关研究。",
+        "limit": "认知行为治疗对多种问题具有研究支持，但效果取决于具体问题、方法和对照组。良好的治疗结果不能证明思维改变是改善的唯一原因。早期研究也存在方法学局限。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "精神病学机构史——高斯塔德、迪克马克和温德伦",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "高斯塔德医院于1855年开业，迪克马克医院于1905年开业，温德伦大学精神科诊所于1926年开业。这些建筑反映了挪威精神病学的不同历史时期。",
+        "idea": "医院的历史不只是治疗史。建筑、法律、患者生活、专业人员及组织方式都影响了谁能获得帮助以及帮助的提供方式。",
+        "method": "历史研究者考察法律、建筑图纸、医院档案及博物馆资料。这些来源需要与患者相关记录和特定历史时期的治疗实践相互比较。",
+        "limit": "单凭一座建筑无法了解人们如何体验自己的生活。历史治疗方式不能视为当代医疗标准，法律条文本身也不能证明其实际执行方式。",
+        "featured_reference_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "生物—心理—社会模型",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1977年，乔治·L·恩格尔在《科学》杂志发表生物—心理—社会模型。2021年，世界卫生组织发布指导文件，倡导更加以人为中心、以权利为基础的心理健康服务。",
+        "idea": "恩格尔的模型要求研究者和临床人员综合考虑生物、心理和社会因素。它提出需要研究的问题，而不是预先确定原因的分配。",
+        "method": "具体研究需要在多个层面测量定义清晰的变量，并检验特定解释。模型提供的广阔视角本身并非一项有对照组的疗效研究。",
+        "limit": "该模型没有确定每种因素在特定情境中的贡献大小。世界卫生组织的服务指南也不是恩格尔理论模型获得实证验证的直接证据。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "治疗与照护——从护理关系到协调服务",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "佩普劳于1952年描述护理中的人际关系，恩格尔于1977年提出更广泛的医学模型。世界卫生组织于2021年倡导以权利为基础的服务。挪威的照护路径于2024年修订，并于2025年1月生效。",
+        "idea": "治疗涉及专业干预，照护还包含实际支持、尊严和连续性。两者相互关联，但并不相同。",
+        "method": "将研究和机构历史与照护路径、协作失误、服务体验及结果的研究相比较。指南体现目标，但不一定反映实际实践。",
+        "limit": "历史理论不能证明某个患者获得了良好的帮助。治疗效果、权利保障和患者体验需要不同类型的证据。",
+        "featured_reference_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      }
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "危机干预——从林德曼和卡普兰到现代危机服务",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "林德曼于1944年发表急性哀伤研究。卡普兰于1964年描述预防精神病学。霍布福尔于2007年总结危机支持原则，世界卫生组织于2021年发布危机服务指南。",
+        "idea": "危机援助包括实际支持、专业评估和后续跟进。没有一种方法可以描述所有危机。",
+        "method": "通过临床观察、理论模型、研究综述及指南考察这一领域的历史。服务是否有效需要独立的研究来检验。",
+        "limit": "危机不是临床诊断。指南不能替代医疗服务，有记录的服务接触也不能证明当事人的需求已经得到满足。",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721"
+        ]
+      }
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "患者角色与参与——从病人角色到共同决策",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "帕森斯于1951年描述病人角色。查尔斯、加夫尼与惠兰于1997年和1999年发展共同决策模型。世界卫生组织于2021年强调以权利为基础的服务。",
+        "idea": "患者既是权利主体，也是了解自身治疗过程的重要知识来源。参与不仅意味着获得信息。",
+        "method": "研究者比较医患谈话、治疗计划与患者访谈。文件记录中的选择与患者实际感受到的参与程度可能提供不同答案。",
+        "limit": "一个患者的叙述不能代表所有人。正式计划不能证明真正的参与，概念模型也不能证明治疗有效。",
+        "featured_reference_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/"
+        ]
+      }
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "治疗联盟——罗杰斯、博尔丁与治疗关系",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1957年，罗杰斯提出治疗关系的条件。1979年，博尔丁描述治疗目标、任务和关系纽带。2018年，弗吕基格及同事综合分析了治疗联盟研究。",
+        "idea": "治疗联盟涉及来访者与治疗师围绕目标和任务开展合作，以及两者之间的关系联结。",
+        "method": "研究者从患者、治疗师及观察者的角度测量治疗联盟。弗吕基格等人2018年的元分析发现，治疗联盟与面对面心理治疗结果呈正相关（r = 0.278）。相关性不能证明因果关系。",
+        "limit": "相关性不能证明因果关系。治疗空间、数字化形式及外部观察本身都无法确定某个人如何体验一段具体的治疗关系。",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    }
+  ]
+}
