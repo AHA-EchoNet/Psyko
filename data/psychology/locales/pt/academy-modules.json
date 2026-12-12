@@ -2472,6 +2472,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Traços de personalidade e modelos de mensuração",
+      "goal": "Compreender as dimensões contínuas dos traços e os limites das medidas individuais.",
+      "case": "Em um projeto fictício de pesquisa, são analisadas respostas a questionários de diferentes amostras. Os pesquisadores comparam padrões de traços.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que descreve o Modelo dos Cinco Grandes Fatores?",
+          "options": [
+            "Cinco tipos de pessoas mutuamente exclusivos.",
+            "Cinco diagnósticos clínicos.",
+            "Cinco dimensões contínuas de traços."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Traços são dimensões, não tipos fixos.",
+            "O modelo não é um manual diagnóstico.",
+            "Uma pessoa pode ocupar posições diferentes em várias dimensões."
+          ]
+        },
+        {
+          "prompt": "Qual questão metodológica é pertinente?",
+          "options": [
+            "Se os padrões se repetem em diferentes idiomas e amostras.",
+            "Se todos recebem o mesmo escore.",
+            "Se um único escore pode substituir todas as outras informações."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A replicação e a qualidade das medidas são pertinentes ao alcance do modelo.",
+            "As diferenças individuais fazem parte do objeto investigado.",
+            "Um escore não abrange todos os aspectos de uma pessoa."
+          ]
+        },
+        {
+          "prompt": "O que um escore elevado em um traço não implica necessariamente?",
+          "options": [
+            "Que ele pertence a uma dimensão.",
+            "Que sabemos o que a pessoa fará em todas as situações.",
+            "Que a medida precisa ser interpretada à luz do método."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O escore do traço é descrito ao longo de uma dimensão.",
+            "Fatores situacionais e outros fatores são relevantes para ações específicas.",
+            "O método de mensuração deve sempre orientar a interpretação."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "A personalidade em dimensões",
+            "paragraphs": [
+              "O Modelo dos Cinco Grandes Fatores organiza as descrições da personalidade em cinco dimensões amplas: extroversão, amabilidade, conscienciosidade, neuroticismo e abertura à experiência. Essas dimensões descrevem variações entre pessoas, não cinco tipos separados. Uma pessoa pode, por exemplo, ser descrita como sociável em alguns contextos e reservada em outros.",
+              "Um traço é uma síntese estatística de padrões entre observações. Não constitui uma medida direta de um órgão interno nem uma explicação completa de quem é uma pessoa."
+            ]
+          },
+          {
+            "title": "Como investigar a estrutura dos traços",
+            "paragraphs": [
+              "A análise fatorial examina a covariação entre muitas descrições ou respostas a questionários. Os pesquisadores avaliam se um número menor de dimensões consegue reproduzir o padrão das respostas. Também precisam investigar a fidedignidade, a validade das medidas e se a estrutura se repete em outras amostras.",
+              "Autorrelatos e relatos de outras pessoas podem fornecer informações diferentes. Um estudo deve esclarecer quem descreveu o comportamento, a quais situações as perguntas se referem e como os resultados foram calculados."
+            ]
+          },
+          {
+            "title": "Descrição não é destino",
+            "paragraphs": [
+              "O HEXACO representa uma organização alternativa dos traços de personalidade. O fato de diferentes modelos poderem descrever padrões parcialmente sobrepostos ilustra por que os pesquisadores devem avaliar os modelos à luz dos dados, em vez de tratar uma classificação como um conjunto de categorias naturalmente dadas.",
+              "Em um caso fictício, o estudante deve distinguir a descrição de um comportamento recorrente da explicação de uma ação específica. Escores de personalidade não são diagnósticos e não fornecem base para hierarquizar pessoas."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas as perspectivas podem esclarecer variações nas ações e nos julgamentos. Elas não precisam ser incompatíveis, embora priorizem níveis diferentes de explicação.",
+        "difference": "O Modelo dos Cinco Grandes Fatores descreve diferenças individuais em dimensões relativamente estáveis. A teoria da identidade social investiga como a identificação com grupos pode influenciar julgamentos em contextos específicos.",
+        "synthesis": "Uma pessoa pode apresentar um padrão relativamente estável de atividade social, enquanto normas grupais influenciam seu comportamento em uma situação específica. A interação entre traços e pertencimento grupal pode ser investigada empiricamente.",
+        "question": "Como um estudo poderia investigar se mudanças no pertencimento grupal afetam a cooperação independentemente dos perfis de traços dos participantes?",
+        "model_answer": "Meça os traços com um instrumento bem fundamentado, varie a condição grupal e compare medidas de cooperação. Também é necessário investigar se os participantes realmente se identificam com o grupo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Traços em diferentes amostras",
+        "stages": [
+          {
+            "evidence": "Um questionário revela cinco fatores em um idioma, mas uma estrutura diferente em outro.",
+            "prompt": "Como a diferença deve ser investigada?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Forçar ambos os conjuntos de dados a se encaixarem em cinco categorias.",
+                "feedback": "Isso poderia ocultar diferenças reais de mensuração."
+              },
+              {
+                "label": "Hierarquizar os grupos pela qualidade da personalidade.",
+                "feedback": "Dimensões de traços não constituem uma escala de valor humano."
+              },
+              {
+                "label": "Investigar a tradução, a invariância de medida e estruturas alternativas.",
+                "feedback": "Isso ajuda a estabelecer se os escores têm significados comparáveis."
+              }
+            ]
+          },
+          {
+            "evidence": "Uma pessoa obtém escore elevado em extroversão, mas participa pouco de uma reunião.",
+            "prompt": "O que se pode afirmar razoavelmente?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Traços e comportamentos em situações específicas não são idênticos.",
+                "feedback": "Um padrão estatístico não prevê necessariamente cada ação."
+              },
+              {
+                "label": "O modelo de traços foi refutado.",
+                "feedback": "Uma única observação não determina a validade do modelo."
+              },
+              {
+                "label": "A pessoa está ocultando sua verdadeira personalidade.",
+                "feedback": "Não há base para essa interpretação de seus motivos."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Trata-se de um evento isolado ou de um padrão recorrente em várias situações?",
+          "Quais fatores situacionais poderiam explicar a variação sem utilizar um rótulo de personalidade?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "Uma pessoa obtém um escore elevado em uma dimensão de traço em um questionário. Qual interpretação é defensável?",
+          "options": [
+            "O escore mostra a qual tipo fixo de personalidade a pessoa sempre pertence.",
+            "O escore determina como a pessoa reagirá em todas as situações.",
+            "O escore descreve um traço mensurado, não uma previsão certa de cada ação."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. O escore descreve um traço mensurado, não uma previsão certa de cada ação.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. O escore descreve um traço mensurado, não uma previsão certa de cada ação.",
+            "Correto. O escore descreve um traço mensurado, não uma previsão certa de cada ação. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_trekk_critical_01",
+          "prompt": "Uma medida de traço prevê uma ação em uma amostra, mas não em outra. Qual desdobramento é cientificamente pertinente?",
+          "options": [
+            "Investigar a comparabilidade da medida, o contexto e a incerteza em ambas as amostras.",
+            "Combinar as amostras e supor que a média se aplica a cada indivíduo.",
+            "Rejeitar todos os modelos de traços porque um resultado varia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "As diferenças podem refletir tanto as condições de mensuração quanto a situação; resultados limitados exigem testes adicionais.",
+            "Reconsidere os limites da investigação. As diferenças podem refletir tanto as condições de mensuração quanto a situação; resultados limitados exigem testes adicionais.",
+            "Reconsidere os limites da investigação. As diferenças podem refletir tanto as condições de mensuração quanto a situação; resultados limitados exigem testes adicionais."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Percepção, expectativa e contexto",
+      "goal": "Comparar possíveis explicações de como o contexto influencia as impressões sensoriais.",
+      "case": "Em um experimento fictício, a mesma figura ambígua é apresentada em dois contextos visuais diferentes.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que os pesquisadores podem investigar?",
+          "options": [
+            "Se o contexto visual influencia a percepção da figura.",
+            "Se os participantes têm determinado transtorno mental.",
+            "Se todas as impressões sensoriais são pouco confiáveis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "O contexto pode variar sistematicamente enquanto a figura permanece constante.",
+            "Uma tarefa perceptiva não oferece base para avaliação clínica.",
+            "Um experimento limitado não justifica uma afirmação tão geral."
+          ]
+        },
+        {
+          "prompt": "Se a expectativa influencia a resposta, qual questão permanece em aberto?",
+          "options": [
+            "Se alguém respondeu à tarefa.",
+            "Se teorias alternativas também podem explicar o resultado.",
+            "Se o experimento incluía uma figura."
+          ],
+          "correct": 1,
+          "feedback": [
+            "As respostas podem ser registradas diretamente.",
+            "Várias teorias podem ser compatíveis com o mesmo resultado.",
+            "A figura faz parte do delineamento experimental."
+          ]
+        },
+        {
+          "prompt": "O que uma ilusão de óptica não nos informa por si só?",
+          "options": [
+            "Como determinada figura foi percebida.",
+            "Que a percepção pode ser investigada.",
+            "Como uma pessoa compreende a realidade em geral."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A impressão específica pode ser descrita.",
+            "A tarefa pode ser utilizada em uma investigação delimitada.",
+            "Uma única ilusão não oferece base para uma avaliação geral de uma pessoa."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sensação, informação e interpretação",
+            "paragraphs": [
+              "A percepção diz respeito à maneira como o ambiente se torna acessível por meio dos sentidos e da ação. Uma figura ambígua pode ser percebida de maneiras diferentes mesmo quando suas linhas visíveis permanecem inalteradas. Isso ilustra a diferença entre um estímulo físico e uma experiência perceptiva.",
+              "Helmholtz enfatizou a importância da interpretação sob incerteza. Gibson, por sua vez, investigou como as informações do ambiente podem ser diretamente acessíveis por meio da exploração ativa. Essas perspectivas oferecem explicações diferentes de como as pessoas se orientam."
+            ]
+          },
+          {
+            "title": "Expectativas e modelos preditivos",
+            "paragraphs": [
+              "Os modelos preditivos propõem que as expectativas desempenham um papel no processamento das informações sensoriais. Quando a informação difere de uma expectativa, o modelo pode descrever um sinal pertinente ao processamento posterior. Contudo, essa explicação precisa ser traduzida em hipóteses concretas.",
+              "Em um experimento em sala de aula, dois grupos podem ver a mesma figura ambígua após pistas contextuais diferentes. Uma diferença nas respostas pode demonstrar a importância do contexto, mas não estabelece, por si só, qual mecanismo do sistema nervoso explica o resultado."
+            ]
+          },
+          {
+            "title": "Como distinguir explicações concorrentes?",
+            "paragraphs": [
+              "A abordagem de Gibson enfatiza as informações na interação entre pessoa e ambiente. Os delineamentos de pesquisa podem variar tanto as informações sensoriais disponíveis quanto as oportunidades de exploração ativa. Outros experimentos variam as expectativas e medem respostas a estímulos específicos.",
+              "A revisão de Walsh e colaboradores discute se os resultados neurofisiológicos distinguem os modelos preditivos de outras explicações. Formule duas explicações possíveis para a mesma observação e descreva quais informações adicionais poderiam ajudar a diferenciá-las."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Ambas as perspectivas investigam como as informações são utilizadas durante atividades em andamento. A atenção e as condições da tarefa podem ser relevantes para ambos os tipos de processo.",
+        "difference": "As teorias da percepção examinam como as informações sensoriais dão origem às percepções do ambiente ou proporcionam acesso a elas. Os modelos de memória de trabalho examinam informações temporariamente disponíveis, mantidas e processadas durante tarefas.",
+        "synthesis": "Um experimento pode investigar se uma impressão visual é percebida de maneira diferente quando o participante precisa manter simultaneamente outras informações disponíveis. A diferença pode esclarecer uma interação sem equiparar percepção e memória de trabalho.",
+        "question": "Um participante reconhece uma figura imediatamente, mas não consegue descrevê-la após uma breve distração. Quais processos podem ter contribuído?",
+        "model_answer": "A primeira resposta pode esclarecer a percepção, enquanto a tarefa posterior também exige retenção e recuperação. Controle a distração, a exposição e as exigências da resposta antes de atribuir a diferença a um mecanismo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A figura ambígua",
+        "stages": [
+          {
+            "evidence": "A mesma figura é exibida após duas imagens contextuais e provoca descrições diferentes.",
+            "prompt": "Como isolar a condição contextual?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Alterar também o tamanho da figura.",
+                "feedback": "O estímulo físico e o contexto tornam-se fatores confundidos."
+              },
+              {
+                "label": "Manter a figura idêntica e variar sistematicamente o contexto.",
+                "feedback": "Isso torna a diferença nas respostas mais informativa sobre o contexto."
+              },
+              {
+                "label": "Permitir que os participantes leiam as respostas uns dos outros.",
+                "feedback": "A influência social torna-se então outra explicação possível."
+              }
+            ]
+          },
+          {
+            "evidence": "Uma medida cerebral mostra uma resposta mais intensa a uma imagem inesperada.",
+            "prompt": "Qual investigação posterior é mais informativa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Declarar comprovada toda a teoria do processamento preditivo.",
+                "feedback": "Uma diferença na resposta admite várias explicações possíveis."
+              },
+              {
+                "label": "Rejeitar todas as medidas neurais.",
+                "feedback": "Elas podem ser pertinentes quando avaliadas diante de alternativas."
+              },
+              {
+                "label": "Derivar previsões distintas para expectativa, adaptação e atenção.",
+                "feedback": "Isso permite comparar empiricamente explicações concorrentes do mecanismo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "O que estava disponível aos sentidos e o que constituía uma interpretação da impressão?",
+          "Como um contexto diferente poderia produzir uma percepção diferente?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "Uma figura idêntica é percebida de maneira diferente quando o fundo muda. O que isso permite investigar?",
+          "options": [
+            "Como o contexto visual influencia a interpretação da figura.",
+            "Se os participantes geralmente percebem a realidade de maneira incorreta.",
+            "Se uma teoria da percepção foi definitivamente confirmada sem controles adicionais."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. Trata-se de como o contexto visual influencia a interpretação da figura. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Trata-se de como o contexto visual influencia a interpretação da figura.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Trata-se de como o contexto visual influencia a interpretação da figura."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_persepsjon_critical_01",
+          "prompt": "Dois modelos de percepção explicam a mesma ilusão. Qual experimento oferece a melhor oportunidade de distingui-los?",
+          "options": [
+            "Repetir a ilusão em condições nas quais ambos os modelos fazem a mesma previsão.",
+            "Introduzir uma nova condição contextual na qual os modelos preveem padrões diferentes de percepção.",
+            "Pedir aos participantes que escolham o modelo de sua preferência."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. Os modelos podem ser distinguidos empiricamente quando fazem previsões testáveis diferentes.",
+            "Os modelos podem ser distinguidos empiricamente quando fazem previsões testáveis diferentes.",
+            "Reconsidere os limites da investigação. Os modelos podem ser distinguidos empiricamente quando fazem previsões testáveis diferentes."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
