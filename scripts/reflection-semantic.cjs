@@ -66,12 +66,33 @@ function inspectSemantic(bank,catalog){
  candidates.sort((a,b)=>b.score-a.score||a.first.localeCompare(b.first)||a.second.localeCompare(b.second));
  return {errors,candidates,related,facetDuplicates,comparisons,mainComparisons:main.length*(main.length-1)/2,rows:rows.length};
 }
-module.exports={features,similarity,inspectSemantic};
+// An editorial review is tied to the exact current pair and wording.
+function inspectPairReview(result,audit){
+ const errors=[];
+ if(audit?.schema!==1||!Array.isArray(audit.current))return ['missing or invalid pair review'];
+ const key=(a,b)=>[a,b].sort().join('|');
+ const approved=new Map();
+ for(const p of audit.current){
+  if(!p||typeof p.first!=='string'||typeof p.second!=='string'||p.first===p.second||approved.has(key(p.first,p.second))){errors.push('invalid or duplicate pair review');continue;}
+  approved.set(key(p.first,p.second),p);
+ }
+ for(const p of result.related){
+  const k=key(p.first,p.second),entry=approved.get(k);
+  if(!entry){errors.push(k+': editorial pair review required');continue;}
+  const expected=p.texts.map(fingerprint);
+  if(entry.first!==p.first||entry.second!==p.second||JSON.stringify(entry.text_fingerprints)!==JSON.stringify(expected)||typeof entry.rationale!=='string'||!entry.rationale.trim())errors.push(k+': stale or incomplete pair review');
+  approved.delete(k);
+ }
+ for(const k of approved.keys())errors.push(k+': obsolete pair review');
+ return errors;
+}
+module.exports={features,similarity,inspectSemantic,inspectPairReview};
 if(require.main===module){
  const fs=require('node:fs'),path=require('node:path');
  const read=name=>JSON.parse(fs.readFileSync(path.join(__dirname,'../data/psychology',name),'utf8'));
  try{
   const result=inspectSemantic(read('psychology_tests.json'),read('reflection_constructs.json'));
+  result.errors.push(...inspectPairReview(result,read('reflection_pair_review.json')));
   console.log(JSON.stringify(result,null,2));
   if(result.errors.length)process.exitCode=1;
  }catch(err){console.error(err.message);process.exitCode=1;}
