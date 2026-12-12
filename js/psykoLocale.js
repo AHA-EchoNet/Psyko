@@ -191,6 +191,7 @@
     "notice": "Vista previa del idioma: la navegación está traducida. Los materiales educativos y el resto del contenido siguen en noruego."
   }
 };
+  let currentCode = "nb";
   const preferenceKey = "psyko_ui_language_v1";
   const sections = ["home","phenomena","practice","theories","academy","profile"];
   const normalize = code => Object.hasOwn(locales, code) ? code : "nb";
@@ -229,6 +230,7 @@
     main.before(notice);
     function apply(code) {
       const locale = locales[normalize(code)];
+      currentCode = locale.code;
       select.value = locale.code;
       doc.documentElement.lang = locale.code;
       doc.documentElement.dir = locale.dir;
@@ -243,22 +245,24 @@
       caption.textContent = locale.language;
       select.setAttribute("aria-label",locale.language);
       overlay.querySelector("#psychologyRoomTitle").textContent = locale.app;
-      header.querySelector(".psychology-room-kicker").textContent = "AHA / " + locale.space;
+      const kicker = header.querySelector(".psychology-room-kicker");
+      if (kicker) kicker.textContent = "AHA / " + locale.space;
       nav.setAttribute("aria-label",locale.navigation);
       for (const section of sections) {
         const button = nav.querySelector('[data-psych-nav="'+section+'"]');
         const short = section === "academy" ? locale.academyShort : locale[section];
-        button.querySelector("span").textContent = short;
+        button.querySelector("span:last-child").textContent = short;
         button.setAttribute("aria-label", section === "academy" ? locale.academy : short);
       }
-      notice.textContent = locale.notice;
+      notice.textContent = root.PsykoTheoryLocale?.strings(locale.code)?.notice || locale.notice;
       notice.hidden = !locale.notice;
       savePreference(storage, locale.code);
+      root.PsychologyRoom?.refreshTheoryLocale?.();
     }
     select.addEventListener("change",()=>apply(select.value));
     apply(readPreference(storage));
   }
-  const api = {locales, normalize, readPreference, savePreference, init, preferenceKey};
+  const api = {locales, normalize, readPreference, savePreference, init, preferenceKey, getCurrent:()=>currentCode};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.PsykoLocale = api;
 })(typeof window !== "undefined" ? window : globalThis);

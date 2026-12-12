@@ -102,7 +102,7 @@ export const publicFiles=Object.freeze([
  "data/psychology/locales/zh-Hans/theory-teaching-batch-01.json",
  "data/psychology/locales/zh-Hans/theory-teaching-batch-02.json",
  'index.html','psyko-mark.svg','css/psychologyRoom.css','css/standalone.css',
- 'js/psychologyRoom.js','js/psychologyPrivateBackup.js','js/psykoLocale.js','js/standalone.js',
+ 'js/psychologyRoom.js','js/psychologyPrivateBackup.js','js/psykoLocale.js','js/psykoTheoryLocale.js','js/standalone.js',
  ...['cbt_tools','module_text_config','psychology_exercises','psychology_paths','psychology_phenomena','psychology_tests','psychology_theories','psykoakademiet'].map(x=>'data/psychology/'+x+'.json')
 ]);
 export async function stagePages(){

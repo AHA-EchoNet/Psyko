@@ -324,6 +324,7 @@
   }
 
   function setContent(html) {
+    theoryLocaleView = null;
     const overlay = mountApp();
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
@@ -3066,7 +3067,139 @@
     filter();
   }
 
-  function renderTheoryList() {
+
+  // Localized public theory views only. All other workspaces retain Norwegian.
+  let theoryLocaleView = null;
+  function selectedTheoryLocale() {
+    return window.PsykoLocale?.getCurrent?.() || "nb";
+  }
+  function requestTheoryLocale(view) {
+    const code = selectedTheoryLocale(), api = window.PsykoTheoryLocale;
+    if (code === "nb" || !api || dataCache?.errors?.theories) return;
+    const language = api.strings(code);
+    if (!language) return;
+    api.load(code, dataCache.theories, fetch, dataRoot).then(bundle => {
+      if (theoryLocaleView !== view || selectedTheoryLocale() !== code) return;
+      if (view.id) renderTheoryDetail(findById(dataCache.theories, view.id), view.returnTo, bundle);
+      else renderTheoryList(bundle);
+    }).catch(() => {
+      if (theoryLocaleView !== view || selectedTheoryLocale() !== code) return;
+      const host = document.getElementById("psykorom-content");
+      if (!host || host.querySelector("[data-theory-locale-error]")) return;
+      const notice = document.createElement("p");
+      notice.dataset.theoryLocaleError = code;
+      notice.lang = code; notice.dir = language.dir;
+      notice.setAttribute("role", "status");
+      notice.textContent = language.error;
+      host.prepend(notice);
+    });
+  }
+  function refreshTheoryLocale() {
+    const view = theoryLocaleView;
+    if (!view) return; // Never redraw a private reflection or other workspace.
+    if (view.id) {
+      const theory = findById(dataCache?.theories || [], view.id);
+      if (theory) renderTheoryDetail(theory, view.returnTo);
+    } else renderTheoryList();
+  }
+  function localizedTheoryFrame(bundle, body) {
+    return '<div class="psyko-localized-theory" data-theory-locale="' + escapeHtml(bundle.code) +
+      '" lang="' + escapeHtml(bundle.code) + '" dir="' + bundle.labels.dir + '">' + body + '</div>';
+  }
+  function localizedBack(bundle, target = "home") {
+    return '<button type="button" class="psychology-room-back psychology-room-back-nav" data-psych-back="' +
+      escapeHtml(target) + '" aria-label="' + escapeHtml(bundle.labels.back) + '">' +
+      (bundle.labels.dir === "rtl" ? "→" : "←") + '</button>';
+  }
+  function renderLocalizedTheoryList(bundle) {
+    setActiveSection("theories", "theories");
+    const l = bundle.labels;
+    const sections = (dataCache?.theoryChapters || []).map(chapter => {
+      const items = bundle.theories.filter(t => t.chapter_id === chapter.id);
+      if (!items.length) return "";
+      return '<section class="psychology-room-theory-group"><div class="psychology-room-theory-head"><h4>' +
+        escapeHtml(l.chapters[chapter.id] || chapter.title) + '</h4></div><div class="psychology-room-list">' +
+        items.map(t => '<button type="button" class="psychology-room-list-item psychology-room-card" data-theory-id="' +
+          escapeHtml(t.id) + '"><strong>' + escapeHtml(t.title) + '</strong><span>' +
+          escapeHtml(t.teaching_view.idea) + '</span></button>').join("") + '</div></section>';
+    }).join("");
+    setContent(localizedTheoryFrame(bundle, localizedBack(bundle) +
+      '<section class="psychology-room-section"><h3>' + escapeHtml(l.title) + '</h3><p>' + escapeHtml(l.draft) +
+      '</p><button type="button" class="psychology-room-primary" data-open-library="1">' + escapeHtml(l.library) +
+      '</button></section><div class="psyko-directory-search"><label for="psyko-directory-query">' +
+      escapeHtml(l.search) + '</label><input id="psyko-directory-query" type="search" autocomplete="off"><p id="psyko-directory-count" role="status"></p></div>' +
+      '<div class="psyko-compact-directory">' + sections + '</div>'));
+    theoryLocaleView = {id:null};
+    bindBack();
+    const input = document.getElementById("psyko-directory-query"), count = document.getElementById("psyko-directory-count");
+    const items = Array.from(document.querySelectorAll("[data-theory-id]"));
+    const groups = Array.from(document.querySelectorAll(".psychology-room-theory-group"));
+    const filter = () => {
+      const query = input.value.trim().toLocaleLowerCase(bundle.code);
+      let visible = 0;
+      for (const item of items) { item.hidden = !item.textContent.toLocaleLowerCase(bundle.code).includes(query); if (!item.hidden) visible++; }
+      for (const group of groups) group.hidden = !Array.from(group.querySelectorAll("[data-theory-id]")).some(item => !item.hidden);
+      count.textContent = visible + " / " + items.length;
+    };
+    input.addEventListener("input", filter); filter();
+    document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
+    items.forEach(button => button.addEventListener("click", () => {
+      const theory = findById(dataCache.theories, button.dataset.theoryId);
+      if (theory) renderTheoryDetail(theory, "theories", bundle);
+    }));
+  }
+  function renderLocalizedTheoryDetail(original, returnTo, bundle) {
+    const theory = bundle.byId.get(original.id);
+    if (!theory) return;
+    setActiveSection("theories", "theories");
+    const l = bundle.labels, reading = theory.teaching_view;
+    const section = (heading, value, field) => '<section data-theory-field="' + field + '"><h4>' +
+      escapeHtml(heading) + '</h4><p>' + escapeHtml(value) + '</p></section>';
+    const overview = section(l.period,reading.period,"teaching-period") + section(l.idea,reading.idea,"teaching-idea") +
+      section(l.method,reading.method,"teaching-method") + section(l.limit,reading.limit,"teaching-limit");
+    const extended = section(l.period,theory.period,"period") + section(l.idea,theory.idea,"idea") +
+      section(l.method,theory.method,"method") + section(l.limit,theory.limit,"limit") +
+      section(l.example,theory.example,"example") + section(l.example2,theory.example_secondary,"example_secondary");
+    const comparison = bundle.byId.get(theory.compare_with);
+    const compare = section(l.compare,theory.contrast,"contrast") +
+      (comparison ? '<button type="button" class="psychology-room-mini-action" data-theory-compare="' +
+        escapeHtml(comparison.id) + '">' + escapeHtml(comparison.title) + '</button>' : "");
+    const related = (theory.related_phenomena || []).map(id=>findById(dataCache?.phenomena || [],id)).filter(Boolean);
+    const phenomena = related.length ? '<section><h4>' + escapeHtml(l.phenomena) + '</h4><div class="psychology-room-theory-links" lang="nb" dir="ltr">' +
+      related.map(item=>'<button type="button" class="psychology-room-mini-action" data-theory-phenomenon="' +
+        escapeHtml(item.id) + '">' + escapeHtml(item.title) + '</button>').join("") + '</div></section>' : "";
+    const references = theory.reference_links.filter(item => /^https:\/\/[^\s"'<>]+$/.test(item.url));
+    const sources = '<section class="psychology-room-theory-source"><h4>' + escapeHtml(l.sources) +
+      '</h4><ul class="psychology-room-theory-references">' + references.map(item=>'<li><a dir="auto" href="' +
+        escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.title) +
+        ' ↗</a><span data-theory-reference-support>' + escapeHtml(item.supports) + '</span></li>').join("") + '</ul></section>';
+    const extra = (theory.related_emne_links || []).filter(item=>item?.emne_id && item.title && item.why && item.emne_id !== theory.emne_id);
+    const further = '<section class="psychology-room-theory-source"><h4>' + escapeHtml(l.further) +
+      '</h4><div lang="nb" dir="ltr"><a class="psychology-room-fagverk-link" href="' + escapeHtml(theoryChapterLink(theory.chapter_id)) +
+      '">Les fagverkskapittelet ↗</a><p><a class="psychology-room-fagverk-link" href="' + escapeHtml(theoryEmneLink(theory.emne_id)) +
+      '">Åpne tilknyttet fagverksemne ↗</a></p>' + extra.map(item=>'<p><a href="' +
+        escapeHtml(theoryEmneLink(item.emne_id)) + '">' + escapeHtml(item.title) + ' ↗</a> ' + escapeHtml(item.why) + '</p>').join("") + '</div></section>';
+    setContent(localizedTheoryFrame(bundle, localizedBack(bundle,returnTo) +
+      '<article class="psychology-room-detail psychology-room-theory-detail" data-localized-theory-id="' + escapeHtml(theory.id) +
+      '"><div class="psychology-room-kicker">' + escapeHtml(l.chapters[theory.chapter_id] || l.title) +
+      '</div><h3>' + escapeHtml(theory.title) + '</h3><p class="psychology-room-muted" data-theory-field="founders">' +
+      escapeHtml(theory.founders) + '</p><p class="psychology-room-safety-note">' + escapeHtml(l.draft) +
+      '</p>' + renderChapterIllustration(theory.chapter_id) + '<details open><summary>' + escapeHtml(l.overview) +
+      '</summary>' + overview + '</details><details open><summary>' + escapeHtml(l.extended) +
+      '</summary>' + extended + compare + '</details>' + phenomena + sources + further + '</article>'));
+    theoryLocaleView = {id:theory.id, returnTo};
+    bindBack();
+    document.querySelector("[data-theory-compare]")?.addEventListener("click",()=>{
+      const item=findById(dataCache.theories,comparison?.id); if(item)renderTheoryDetail(item,returnTo,bundle);
+    });
+    document.querySelectorAll("[data-theory-phenomenon]").forEach(button=>button.addEventListener("click",()=>{
+      const item=findById(dataCache?.phenomena||[],button.dataset.theoryPhenomenon);
+      if(item)renderPhenomenonDetail(item,{type:"theory",theoryId:theory.id});
+    }));
+  }
+
+  function renderTheoryList(bundle = null) {
+    if (bundle && bundle.code === selectedTheoryLocale()) return renderLocalizedTheoryList(bundle);
     setActiveSection("theories", "theories");
     const chapters = dataCache?.theoryChapters || [];
     const theories = dataCache?.theories || [];
@@ -3087,6 +3220,8 @@
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '')));
     bindBack();
     bindDirectorySearch("[data-theory-id]", ".psychology-room-theory-group");
+    theoryLocaleView = {id:null};
+    requestTheoryLocale(theoryLocaleView);
     document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
     document.querySelectorAll("[data-theory-id]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -3096,7 +3231,8 @@
     });
   }
 
-  function renderTheoryDetail(theory, returnTo = "theories") {
+  function renderTheoryDetail(theory, returnTo = "theories", bundle = null) {
+    if (bundle && bundle.code === selectedTheoryLocale()) return renderLocalizedTheoryDetail(theory,returnTo,bundle);
     setActiveSection("theories", "theories");
     const theories = dataCache?.theories || [];
     const chapter = (dataCache?.theoryChapters || []).find((item) => item.id === theory.chapter_id);
@@ -3168,6 +3304,8 @@
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '') +
       '</article>'));
     bindBack();
+    theoryLocaleView = {id:theory.id, returnTo};
+    requestTheoryLocale(theoryLocaleView);
     document.querySelector("[data-theory-compare]")?.addEventListener("click", () => {
       if (comparison) renderTheoryDetail(comparison, returnTo);
     });
@@ -4529,6 +4667,7 @@
   }
 
   window.PsychologyRoom = {
+    refreshTheoryLocale,
     open,
     getProfile,
     getAcademyMastery,
