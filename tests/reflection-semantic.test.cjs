@@ -23,7 +23,7 @@ test('identical editorial facet with different wording is rejected',()=>{
 });
 test('related but distinct facets are not rejected',()=>{
  const r=inspectSemantic(bank,catalog);
- assert.ok(r.related.some(p=>p.family==='oppgavestart'&&p.facets[0]!==p.facets[1]));
+ assert.ok(r.related.some(p=>p.family==='sosial_kontakt'&&p.facets[0]!==p.facets[1]));
  assert.equal(r.errors.length,0);
 });
 test('missing, stale, duplicate and obsolete construct mapping fails',()=>{
