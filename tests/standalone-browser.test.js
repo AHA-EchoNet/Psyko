@@ -194,6 +194,28 @@ for(const [name,engine,options] of [
    const tutorModules=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
    const transferModules=require('../data/psychology/psykoakademiet.json').modules;
    const transferBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   // Every practice level supports optional text, but no text is needed to proceed.
+   for(const mode of ['recall','transfer','critical']){
+    await page.locator('#tutor-module').selectOption('metode');
+    await page.locator('[data-tutor-mode="'+mode+'"]').click();
+    const details=page.locator('[data-tutor-elaboration]');
+    await details.locator('summary').click();
+    const field=details.locator('textarea');
+    assert.equal(await field.getAttribute('required'),null);
+    assert.equal(await field.inputValue(),'');
+    await page.locator('input[name="tutor_answer"]').first().check();
+    assert.ok(await page.locator('[data-tutor-next-question]').isEnabled());
+    await page.locator('[data-tutor-next-question]').click();
+    await details.locator('summary').click();
+    assert.equal(await field.inputValue(),'');
+    await field.fill('Fiktiv faglig utdyping – nettlesertest');
+    await page.locator('input[name="tutor_answer"]').first().check();
+    await page.locator('[data-tutor-next-question]').click();
+    await details.locator('summary').click();
+    assert.equal(await field.inputValue(),'');
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
+
    for(const m of transferModules){
     await page.locator('#tutor-module').selectOption(m.id);
     await page.locator('[data-tutor-mode="transfer"]').click();
