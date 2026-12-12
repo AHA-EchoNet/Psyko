@@ -54,6 +54,8 @@ export const publicFiles=Object.freeze([
  "data/psychology/locales/fr/theory-teaching-batch-01.json",
  "data/psychology/locales/fr/theory-teaching-batch-02.json",
  "data/psychology/locales/fr/theory-teaching-batch-03.json",
+ "data/psychology/locales/pt/academy-catalog.json",
+ "data/psychology/locales/pt/academy-modules.json",
  "data/psychology/locales/pt/phenomena-batch-01.json",
  "data/psychology/locales/pt/phenomena-batch-02.json",
  "data/psychology/locales/pt/theory-core-batch-02.json",
