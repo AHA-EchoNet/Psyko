@@ -144,13 +144,13 @@
     overlay.innerHTML = `
       <div class="psychology-room-panel">
         <header class="psychology-room-header">
-          <div class="psychology-room-header-logo" aria-hidden="true">Ψ</div>
+          <div class="psychology-room-header-logo psyko-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M24 9v30M9 13v8a15 15 0 0 0 30 0v-8M9 13l4 3M39 13l-4 3M18 39h12"/><circle cx="24" cy="8" r="2.5" fill="currentColor" stroke="none"/></svg></div>
           <div class="psychology-room-header-copy">
-            <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
             <h1 id="psychologyRoomTitle">Psyko</h1>
+            <div class="psychology-room-kicker">AHA / <span data-psyko-location>Hjem</span></div>
           </div>
         </header>
-        <main class="psychology-room-content" id="psykorom-content"></main>
+        <main class="psychology-room-content" id="psykorom-content" tabindex="-1"></main>
         <nav class="psychology-room-footer" aria-label="Navigasjon i Psyko">
           <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
           <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
@@ -172,7 +172,13 @@
       profile: renderProfile
     };
     Object.entries(navigation).forEach(([section, action]) => {
-      overlay.querySelector('[data-psych-nav="' + section + '"]')?.addEventListener("click", () => action());
+      overlay.querySelector('[data-psych-nav="' + section + '"]')?.addEventListener("click", () => {
+        action();
+        const main=overlay.querySelector("#psykorom-content");
+        const heading=main?.querySelector("h2,h3");
+        if(heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true});}
+        else main?.focus({preventScroll:true});
+      });
     });
     return overlay;
   }
@@ -189,6 +195,11 @@
       window.scrollTo?.(0, 0);
     }
     overlay.dataset.activeSection = activeSection;
+    const location=overlay.querySelector("[data-psyko-location]");
+    const scene=content?.querySelector("[data-psyko-scene]")?.getAttribute("data-psyko-scene");
+    const locations={home:"Hjem",phenomena:"Fenomener",practice:"Øvelser",theories:"Psykoteori",academy:"Akademiet",profile:"Mitt Psyko"};
+    const rooms={learn:"Forstå",reflect:"Utforsk",personal:"Mitt Psyko",entrance:"Hjem"};
+    if(location)location.textContent=(scene&&rooms[scene])||locations[activeSection]||"Fagrom";
     for (const section of ["home", "phenomena", "practice", "theories", "academy", "profile"]) {
       const button = overlay.querySelector('[data-psych-nav="' + section + '"]');
       if (activeSection === section) button?.setAttribute("aria-current", "page");

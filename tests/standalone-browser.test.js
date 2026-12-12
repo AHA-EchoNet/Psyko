@@ -42,6 +42,9 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
    assert.equal(await page.locator('.psyko-room-door').count(),3);
+   assert.equal(await page.locator('.psyko-brand-mark svg').count(),1);
+   assert.equal(await page.locator('[data-psyko-location]').innerText(),'Hjem');
+   assert.equal(await page.locator('.psychology-room-footer button svg').count(),6);
    assert.equal(await page.locator('[data-workspace-id]').count(),0);
    const startStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const originalViewport=page.viewportSize();
@@ -50,9 +53,13 @@ for(const [name,engine,options] of [
      await page.setViewportSize({width,height:originalViewport.height});
      assert.equal(await page.locator('.psyko-room-door').evaluateAll(els=>els.every(el=>el.getBoundingClientRect().height>=44)),true);
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+     const navLayout=await page.locator('.psychology-room-footer').evaluate(el=>({display:getComputedStyle(el).display,position:getComputedStyle(el).position,all:[...el.querySelectorAll('button')].every(b=>b.getBoundingClientRect().height>=44)}));
+     assert.equal(navLayout.display,width>=1024&&originalViewport.height>=650?'flex':'grid');
+     assert.equal(navLayout.position,'fixed');assert.equal(navLayout.all,true);
      for(const room of ['learn','reflect','personal']){
        await page.locator('[data-psyko-room="'+room+'"]').click();
        assert.equal(await page.locator('[data-psyko-scene]').getAttribute('data-psyko-scene'),room);
+       assert.equal(await page.locator('[data-psyko-location]').innerText(),{learn:'Forstå',reflect:'Utforsk',personal:'Mitt Psyko'}[room]);
        assert.equal(await page.locator('.psyko-workspace-group').count(),1);
        assert.equal(await page.locator('[data-workspace-id]').count(),room==='personal'?4:6);
        assert.equal(await page.evaluate(()=>document.activeElement.id),'psyko-room-heading');
@@ -72,6 +79,9 @@ for(const [name,engine,options] of [
    }
    assert.equal(seen.size,16);
    await page.setViewportSize(originalViewport);
+   await page.emulateMedia({reducedMotion:'reduce'});
+   assert.equal(await page.locator('.psyko-room-entrance').evaluate(el=>getComputedStyle(el).animationName),'none');
+   await page.emulateMedia({reducedMotion:'no-preference'});
    for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']){
      await openWorkspace(page,id);
      assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
