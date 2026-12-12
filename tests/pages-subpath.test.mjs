@@ -5,6 +5,22 @@ import {readdir,readFile} from 'node:fs/promises';
 import {resolve,extname,relative,sep} from 'node:path';
 import {chromium,webkit,devices} from 'playwright';
 import {stagePages,publicFiles} from '../scripts/stage-pages.mjs';
+async function openCatalog(page,nav){
+ if(nav==="academy"){await page.locator('[data-psych-nav="academy"]').click();return;}
+ await page.locator('[data-psych-nav="home"]').click();
+ if(nav==="profile"){
+   await page.locator('.psyko-portals [data-psyko-room="2"]').click();
+   await page.locator('[data-workspace-id="profile"]').click();return;
+ }
+ if(["practice","exercises","paths"].includes(nav)){
+   await page.locator('.psyko-portals [data-psyko-room="1"]').click();
+   const id=nav==="practice"?"tools":nav;
+   await page.locator('[data-activity-id="'+id+'"]').click();
+   await page.locator('[data-workspace-id="'+id+'"]').click();return;
+ }
+ await page.locator('.psyko-portals [data-psyko-room="0"]').click();
+ await page.locator('[data-workspace-id="'+nav+'"]').click();
+}
 test('staged public files load under GitHub Pages repository subpath',async()=>{
  const root=await stagePages();
  const actual=(await readdir(root,{recursive:true,withFileTypes:true}))
@@ -44,21 +60,20 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       ['academy','[data-academy-module]',35]
     ];
     for(const [nav,selector,count] of sections){
-      await page.locator('[data-psych-nav="'+nav+'"]').click();
+      await openCatalog(page,nav);
       assert.equal(await page.locator(selector).count(),count,nav+' must display its catalog');
     }
     for(const [id,selector,count] of [
       ['exercises','[data-exercise-id]',10],
       ['paths','[data-path-id]',6]
     ]){
-      await page.locator('[data-psych-nav="home"]').click();
-      await page.locator('[data-workspace-id="'+id+'"]').click();
+      await openCatalog(page,id);
       assert.equal(await page.locator(selector).count(),count);
     }
     await page.locator('[data-psych-nav="home"]').click();
-    await page.locator('.psychology-room-hero-secondary').click();
+    await page.locator('[data-workspace-id="tests"]').click();
     assert.equal(await page.locator('[data-test-id]').count(),9);
-    await page.locator('[data-psych-nav="profile"]').click();
+    await openCatalog(page,"profile");
     const form=page.locator('#psychologyPrivateBackupExport');
     await form.locator('[name=password]').fill('synthetic-release-password');
     await form.locator('[name=confirm_password]').fill('synthetic-release-password');
@@ -101,7 +116,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       await broken.locator('#psychologyRoomTitle').waitFor({state:'visible'});
       const storage=await broken.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
       for(const [nav,selector] of sections){
-        await broken.locator('[data-psych-nav="'+nav+'"]').click();
+        await openCatalog(broken,nav);
         assert.equal(await broken.locator(selector).count(),0);
         assert.ok(await broken.locator('[data-catalog-retry]').isVisible());
         assert.match(await broken.locator('[role="alert"]').innerText(),/kunne ikke lastes/);
@@ -111,7 +126,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       await broken.locator('[data-catalog-retry]').click();
       await broken.locator('[data-academy-module]').first().waitFor();
       for(const [nav,selector,count] of sections){
-        await broken.locator('[data-psych-nav="'+nav+'"]').click();
+        await openCatalog(broken,nav);
         assert.equal(await broken.locator(selector).count(),count);
         assert.equal(await broken.locator('[data-catalog-retry]').count(),0);
       }
