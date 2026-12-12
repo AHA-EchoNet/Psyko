@@ -382,3 +382,37 @@ body:has(.psykorom-app.is-open){overflow:hidden;}
 .psyko-activity button:focus-visible{outline:2px solid #c8eddb;outline-offset:3px;}
 @media(max-width:650px){.psyko-activity-select{grid-template-columns:repeat(3,minmax(0,1fr));}.psyko-activity-select button{min-height:54px;gap:4px;}.psyko-activity-stage{grid-template-columns:1fr;gap:8px;padding:18px;min-height:0;}.psyko-activity-art{width:90px;margin:auto;}.psyko-activity-art svg{width:44px;height:44px;}.psyko-activity-copy h3{font-size:27px;}.psyko-activity-copy p{margin:8px 0;}}
 @media(max-height:720px) and (orientation:landscape){.psyko-activity-stage{min-height:180px;padding:18px;}.psyko-activity-art{max-height:150px;}.psyko-activity{gap:8px;margin-block:8px;}}
+
+/* Design 2.4: learning hub, one clear next step and meaningful subject navigation. */
+.psyko-academy-hub{max-width:1100px;margin:auto;display:grid;gap:clamp(14px,2vw,28px);min-width:0;}
+.psyko-academy-stage{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.4fr);gap:clamp(16px,4vw,48px);align-items:center;overflow:hidden;isolation:isolate;padding:clamp(20px,4vw,48px);border-radius:28px;background:radial-gradient(ellipse at 15% 40%,#745c43,#352d2d 58%,#1c1c26);color:#fff3e0;}
+.psyko-academy-art{position:relative;isolation:isolate;display:grid;place-items:center;aspect-ratio:1;max-height:245px;color:#f3d8a8;}
+.psyko-academy-art svg{width:clamp(60px,11vw,125px);height:clamp(60px,11vw,125px);}
+.psyko-academy-art i{position:absolute;inset:8%;border:1px solid #f3d8a84a;border-radius:50%;transform:rotate(28deg) scaleY(.65);z-index:-1;}
+.psyko-academy-art i:nth-child(2){transform:rotate(88deg) scaleY(.65);}
+.psyko-academy-art i:nth-child(3){transform:rotate(148deg) scaleY(.65);}
+.psyko-academy-copy{min-width:0;}
+.psyko-academy-copy h3{font-size:clamp(30px,5vw,56px);letter-spacing:-.045em;line-height:1.08;margin:10px 0;}
+.psyko-academy-copy p{color:#e1d7c8;line-height:1.5;}
+.psyko-academy-copy label{display:grid;gap:8px;font-size:14px;color:#f3e3c9;}
+.psyko-academy-hub progress{width:100%;height:8px;accent-color:#e5bf84;}
+.psyko-academy-next{display:grid;gap:6px;margin-top:18px;justify-items:start;}
+.psyko-academy-next small{color:#dfc6a5;}
+.psyko-academy-next strong{font-size:19px;overflow-wrap:anywhere;}
+.psyko-academy-next .psyko-activity-start{background:#f3d8a8;color:#362616;margin-top:6px;}
+.psyko-academy-hub .psyko-academy-actions{display:flex;flex-wrap:wrap;gap:4px;margin:0;justify-content:space-between;}
+.psyko-academy-actions button{flex:1 1 100px;min-width:0;min-height:64px;display:grid;place-items:center;align-content:center;gap:6px;padding:8px;background:transparent;border:0;color:#e3cba6;font:inherit;font-size:13px;border-radius:12px;}
+.psyko-academy-actions button svg{width:24px;height:24px;}
+.psyko-academy-actions button:hover{background:#322b2b;}
+.psyko-academy-note{font-size:12px;margin:0;}
+.psyko-academy-chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.psyko-academy-chapters button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;min-width:0;min-height:78px;padding:12px 8px;border:0;border-bottom:1px solid #e5bf8430;background:transparent;color:var(--psyche-text);font:inherit;}
+.psyko-academy-chapters strong{font-size:14px;overflow-wrap:anywhere;}
+.psyko-academy-chapters progress{grid-column:2/4;}
+.psyko-academy-chapters small,.psyko-chapter-number{color:#e5bf84;font-size:12px;}
+.psyko-academy-chapters button[aria-pressed="true"]{background:#40332b;border-radius:12px;border-bottom-color:#e5bf84;}
+.psyko-academy-hub .academy-directory .academy-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;}
+.psyko-academy-hub .academy-directory .academy-module{background:transparent;border:0;border-bottom:1px solid #ffffff18;border-radius:0;min-height:100px;padding:14px 10px;}
+.psyko-academy-hub .academy-directory .academy-module:hover{background:#28242a;}
+.psyko-academy-hub button:focus-visible{outline:2px solid #e5bf84;outline-offset:3px;}
+@media(max-width:650px){.psyko-academy-stage{grid-template-columns:1fr;gap:8px;}.psyko-academy-art{width:90px;margin:auto;}.psyko-academy-art svg{width:50px;height:50px;}.psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-academy-hub .academy-directory .academy-grid{grid-template-columns:1fr;}}
