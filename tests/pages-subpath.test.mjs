@@ -93,11 +93,14 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         'psykoakademiet.json':{status:200,body:'{"modules":[]}'}
       };
       let fail=true;
+      let persistentFailure=false;
+      const requests=[];
       const runtimeErrors=[];
       broken.on('pageerror',e=>runtimeErrors.push(String(e)));
       await broken.route('**/data/psychology/*.json',route=>{
         const name=new URL(route.request().url()).pathname.split('/').pop();
-        const failure=fail&&failures[name];
+        requests.push(name);
+        const failure=(fail&&failures[name]) || (persistentFailure&&name==='psykoakademiet.json'&&failures[name]);
         return failure?route.fulfill({...failure,contentType:'application/json'}):route.continue();
       });
       await broken.goto(url);
@@ -111,9 +114,26 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         assert.doesNotMatch(await broken.locator('#psykorom-content').innerText(),/0 av 0/);
         assert.equal(await broken.locator('#psyko-directory-query').count(),0,'no search controls for unavailable catalog');
       }
+      // First retry: recover three catalogs while the academy still fails.
       fail=false;
+      persistentFailure=true;
+      requests.length=0;
+      await broken.locator('[data-catalog-retry]').click();
+      await broken.locator('[data-catalog-retry]').waitFor();
+      await broken.waitForFunction(()=>document.querySelector('[data-catalog-retry]')?.disabled===false);
+      assert.deepEqual(requests.slice().sort(),Object.keys(failures).sort(),'retry only unavailable catalogs');
+      for(const [nav,selector,count] of sections.slice(0,3)){
+        await broken.locator('[data-psych-nav="'+nav+'"]').click();
+        assert.equal(await broken.locator(selector).count(),count);
+      }
+      await broken.locator('[data-psych-nav="academy"]').click();
+      assert.ok(await broken.locator('[data-catalog-retry]').isVisible());
+      // Second retry must not request or disturb already recovered catalogs.
+      persistentFailure=false;
+      requests.length=0;
       await broken.locator('[data-catalog-retry]').click();
       await broken.locator('[data-academy-module]').first().waitFor();
+      assert.deepEqual(requests,['psykoakademiet.json']);
       for(const [nav,selector,count] of sections){
         await broken.locator('[data-psych-nav="'+nav+'"]').click();
         assert.equal(await broken.locator(selector).count(),count);

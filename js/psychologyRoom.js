@@ -32,6 +32,8 @@
     ? new URL("../", document.currentScript.src).href : null;
   const catalogFields = { tests: "tests", exercises: "exercises", textConfig: "terms",
     phenomena: "phenomena", tools: "tools", paths: "paths", theories: "theories", academy: "modules" };
+  // Valid public catalogs remain available during retries, in memory only.
+  const loadedCatalogs = new Map();
   let dataCache = null;
   let pendingLoad = null;
   let activeSection = "home";
@@ -58,6 +60,7 @@
   }
 
   async function fetchJsonSoft(key, url, fallback, errors) {
+    if (loadedCatalogs.has(key)) return loadedCatalogs.get(key);
     try {
       const res = await fetch(dataRoot ? new URL(url, dataRoot).href : url, { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -66,6 +69,7 @@
           (key === "theories" && (!Array.isArray(value.chapters) || !value.chapters.length))) {
         throw new Error("Invalid or empty catalog");
       }
+      loadedCatalogs.set(key, value);
       return value;
     } catch (err) {
       errors[key] = true;
