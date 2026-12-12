@@ -293,10 +293,15 @@ for(const [name,engine,options] of [
     assert.equal(await choiceForm.locator('textarea').inputValue(),'');
     for(let i=0;i<tasks.length;i++){
      assert.equal(await choiceForm.locator('input[name="advanced_'+i+'"]').count(),3);
+     assert.equal(await choiceForm.locator('[data-advanced-task]:visible').count(),1);
+     assert.ok(await choiceForm.locator('[data-advanced-task]').nth(i).isVisible());
+     if(i<tasks.length-1)assert.ok(await choiceForm.locator('[data-question-next]').isDisabled());
      await choiceForm.locator('input[name="advanced_'+i+'"][value="'+((tasks[i].correct+1)%3)+'"]').check();
+     if(i<tasks.length-1)await choiceForm.locator('[data-question-next]').click();
     }
     await choiceForm.locator('button[type="submit"]').click();
     assert.match(await choiceForm.locator('[data-advanced-score]').innerText(),/0 av 3 riktige/);
+    assert.equal(await choiceForm.locator('[data-advanced-task]:visible').count(),3);
     for(let i=0;i<tasks.length;i++){
      assert.match(await choiceForm.locator('[data-advanced-feedback="'+i+'"]').innerText(),/Best begrunnede svar/);
      await choiceForm.locator('input[name="advanced_'+i+'"][value="'+tasks[i].correct+'"]').check();
@@ -327,7 +332,19 @@ for(const [name,engine,options] of [
    for(const exam of exams){
     await page.locator('[data-academy-exam="'+exam.id+'"]').click();
     assert.equal(await page.locator('[data-exam-question]').count(),exam.correct.length);
-    for(let i=0;i<exam.correct.length;i++)await page.locator('input[name="exam_'+i+'"][value="'+(i===0?(exam.correct[i]+1)%3:exam.correct[i])+'"]').check();
+    const examForm=page.locator('#academy-exam-form');
+    for(let i=0;i<exam.correct.length;i++){
+     assert.equal(await examForm.locator('[data-exam-question]:visible').count(),1);
+     assert.ok(await examForm.locator('[data-exam-question]').nth(i).isVisible());
+     await examForm.locator('input[name="exam_'+i+'"][value="'+(i===0?(exam.correct[i]+1)%3:exam.correct[i])+'"]').check();
+     if(i===0){
+      await examForm.locator('[data-question-all]').click();
+      assert.equal(await examForm.locator('[data-exam-question]:visible').count(),exam.correct.length);
+      await examForm.locator('[data-question-all]').click();
+      assert.ok(await examForm.locator('input[name="exam_0"][value="'+((exam.correct[0]+1)%3)+'"]').isChecked());
+     }
+     if(i<exam.correct.length-1)await examForm.locator('[data-question-next]').click();
+    }
     await page.locator('#academy-exam-form button[type="submit"]').click();
     assert.equal(await page.locator('[data-exam-score]').innerText(),(exam.correct.length-1)+' av '+exam.correct.length+' riktige');
     assert.equal(await page.locator('[data-exam-review]').count(),exam.correct.length);
