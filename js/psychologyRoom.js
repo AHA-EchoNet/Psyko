@@ -2329,21 +2329,31 @@
     const questions=module.questions || [];
     const phenomenon=findById(dataCache?.phenomena || [],module.phenomenon);
     const tool=findById(dataCache?.tools || [],module.tool);
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail">
+    const guided=returnTo==="study";
+    const phases=["Forstå","Fordyp","Sammenlign","Anvend","Mestre"];
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail${guided?" psyko-guided-lesson":""}">
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
       <p>${escapeHtml(module.goal)}</p>
+      ${guided?`<nav class="psyko-lesson-phases" aria-label="Leksjonsfaser">${phases.map((name,index)=>`<button type="button" data-lesson-phase="${index}" ${index===0?'aria-current="step"':""}><span>${index+1}</span>${name}</button>`).join("")}</nav><p data-lesson-progress role="status">1 av 5 · Forstå</p><button type="button" class="psychology-room-back" data-lesson-all aria-pressed="false">Vis hele leksjonen</button>`:""}
+      <div data-lesson-section="0">
       ${reading ? [["Kjerneidé",reading.idea],["Hvordan undersøkes dette?",reading.method],["Begrensninger",reading.limit]].map(([title,value])=>`<section><h4>${title}</h4><p>${escapeHtml(value)}</p></section>`).join("") : "<p>Fagstoffet kunne ikke lastes.</p>"}
+      </div><div data-lesson-section="1">
       ${module.lesson?.sections?.length?`<section class="academy-teaching-text" data-academy-reading><h4>Undervisningstekst</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${module.lesson.sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>Kildegrunnlag for undervisningsteksten</summary><p>Referanser fra tilknyttet Psykoteori, ikke kontrollert på nytt for denne teksten.</p><ul>${(theory?.reference_links||[]).filter(r=>module.lesson.source_urls.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details></section>`:""}
+      </div><div data-lesson-section="2">
       ${comparison&&comparisonTheory&&comparisonModule?`<section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section>`:""}
+      </div><div data-lesson-section="3">
       <section><h4>Fiktivt undervisningseksempel</h4><p>${escapeHtml(module.case)}</p></section>
       ${module.practice?`<section class="academy-practice" data-academy-practice><h4>Praktisk kasusverksted</h4><p>Fiktiv fagøvelse med to beslutninger. Valgene påvirker ikke quizresultatet eller lagret progresjon. Ikke uavhengig fagvurdert.</p><details data-practice-workshop><summary>${escapeHtml(module.practice.title)} – start kasus</summary><div data-practice-content></div></details></section>`:""}
+      </div><div data-lesson-section="4">
       <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>
       ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
       <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p>${returnTo==="study"?`<div data-study-completion hidden><button type="button" class="psychology-room-primary" data-study-continue>Fortsett studieprogrammet →</button><button type="button" class="psychology-room-back" data-study-overview>Studiekart</button></div>`:""}</form>
       <section><h4>Les videre i fagkapittelet</h4><div class="psychology-room-list">${related.map(t=>`<button type="button" class="psychology-room-list-item" data-academy-theory="${escapeHtml(t.id)}">${escapeHtml(t.title)} →</button>`).join("")}</div></section>
       ${phenomenon||tool?`<section><h4>Fra teori til anvendelse</h4><p>Frivillige fordypninger, ikke en del av kunnskapskontrollen.</p>${phenomenon?'<button type="button" class="psychology-room-back" data-academy-phenomenon="1">'+escapeHtml(phenomenon.title)+' →</button>':""} ${tool?'<button type="button" class="psychology-room-back" data-academy-tool="1">'+escapeHtml(tool.title)+' →</button>':""}</section>`:""}
+      </div>${guided?`<div class="psyko-lesson-nav"><button type="button" class="psychology-room-back" data-lesson-prev>← Forrige</button><button type="button" class="psychology-room-primary" data-lesson-next>Neste fase →</button></div>`:""}
       </article>`));
     bindBack();
+    if(guided)bindGuidedAcademyLesson(phases);
     document.querySelectorAll("[data-academy-theory]").forEach(button=>button.addEventListener("click",()=>{
       const item=findById(related,button.dataset.academyTheory);if(item)renderTheoryDetail(item);
     }));
@@ -2377,6 +2387,31 @@
         if(completion){completion.hidden=!saved;if(saved){const route=academyStudyRoute(dataCache?.academyStudy,dataCache?.academyModules||[],academyCompleted());completion.querySelector("[data-study-continue]").textContent=route.next?"Fortsett: "+route.next.title+" →":"Tilbake til studiekartet →";}}
       }else {if(completion)completion.hidden=true;result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";}
     });
+  }
+
+
+  function bindGuidedAcademyLesson(phases) {
+    const lesson=document.querySelector(".psyko-guided-lesson");
+    if(!lesson)return;
+    let active=0,all=false;
+    const sections=Array.from(lesson.querySelectorAll("[data-lesson-section]"));
+    const buttons=Array.from(lesson.querySelectorAll("[data-lesson-phase]"));
+    const previous=lesson.querySelector("[data-lesson-prev]"),next=lesson.querySelector("[data-lesson-next]");
+    const toggle=lesson.querySelector("[data-lesson-all]"),status=lesson.querySelector("[data-lesson-progress]");
+    const show=(index,focus=false)=>{
+      active=Math.max(0,Math.min(phases.length-1,index));
+      sections.forEach(section=>{section.hidden=!all&&Number(section.dataset.lessonSection)!==active;});
+      buttons.forEach(button=>{if(!all&&Number(button.dataset.lessonPhase)===active)button.setAttribute("aria-current","step");else button.removeAttribute("aria-current");});
+      previous.hidden=all;next.hidden=all||active===phases.length-1;previous.disabled=active===0;
+      status.textContent=all?"Hele leksjonen":(active+1)+" av "+phases.length+" · "+phases[active];
+      toggle.setAttribute("aria-pressed",String(all));toggle.textContent=all?"Vis én fase om gangen":"Vis hele leksjonen";
+      if(focus){const heading=sections[active]?.querySelector("h4");if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:"start"});}}
+    };
+    buttons.forEach(button=>button.addEventListener("click",()=>{all=false;show(Number(button.dataset.lessonPhase),true);}));
+    previous.addEventListener("click",()=>show(active-1,true));
+    next.addEventListener("click",()=>show(active+1,true));
+    toggle.addEventListener("click",()=>{all=!all;show(active);});
+    show(0);
   }
 
   function bindAcademyPractice(practice) {
