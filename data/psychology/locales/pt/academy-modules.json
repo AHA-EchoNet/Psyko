@@ -509,6 +509,507 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "O indivíduo no grupo",
+      "goal": "Investigar a influência social como um fenômeno dependente do contexto.",
+      "case": "Um grupo responde em voz alta a uma tarefa simples. Um participante muda sua resposta depois de ouvir a maioria.",
+      "questions": [
+        {
+          "prompt": "O que isso pode ilustrar?",
+          "options": [
+            "Um tipo fixo de personalidade.",
+            "Um diagnóstico definitivo.",
+            "A influência social sobre uma resposta."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Uma situação isolada não permite estabelecer características de personalidade.",
+            "Essa informação não tem valor diagnóstico.",
+            "O comportamento pode ser investigado como possível conformidade social."
+          ]
+        },
+        {
+          "prompt": "O que torna uma comparação mais informativa?",
+          "options": [
+            "Utilizar a mesma tarefa com e sem pressão do grupo.",
+            "Supor que o efeito seja igual em todas as culturas.",
+            "Registrar apenas a opinião da maioria."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uma comparação controlada pode esclarecer a importância da situação.",
+            "Os efeitos variam entre contextos.",
+            "A resposta da maioria, por si só, revela pouco sobre sua influência no participante."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Influência social em contexto",
+            "paragraphs": [
+              "A conformidade descreve como uma resposta ou ação pode mudar na presença de normas grupais. Uma pessoa pode ter dúvidas sobre a resposta correta ou desejar não se destacar. Uma resposta observável não revela necessariamente suas crenças privadas.",
+              "A distinção entre influência informacional e normativa oferece duas explicações possíveis. Elas podem ocorrer simultaneamente, e o pesquisador não pode determinar qual se aplica apenas observando uma mudança de resposta."
+            ]
+          },
+          {
+            "title": "Como estudar a pressão do grupo?",
+            "paragraphs": [
+              "Experimentos inspirados em Asch comparam respostas quando um participante se depara com uma maioria unânime. Uma condição de controle sem a mesma pressão oferece uma base para avaliar a importância da situação.",
+              "Esse experimento deve ser distinguido de questões mais amplas sobre obediência e pertencimento a grupos. A síntese de pesquisas de Bond e Smith examinou variações entre países e períodos em tarefas definidas, não todas as situações em que as pessoas influenciam umas às outras."
+            ]
+          },
+          {
+            "title": "Interpretar uma ação sem rotular a pessoa",
+            "paragraphs": [
+              "Se um participante fictício muda sua resposta, há várias explicações possíveis: dúvida sobre o próprio julgamento, desejo de se integrar ao grupo ou uma reação à maneira como a tarefa foi organizada.",
+              "Proponha uma alteração no experimento que possa tornar uma explicação mais ou menos provável. Podem-se comparar, por exemplo, respostas públicas e privadas, mas nem mesmo essa diferença explica plenamente a motivação de um indivíduo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas as perspectivas investigam a influência social, especialmente como as respostas de outras pessoas e as normas do grupo podem modificar um julgamento.",
+        "difference": "A pesquisa sobre conformidade mede, entre outros aspectos, mudanças nas respostas sob pressão da maioria. A teoria da identidade social pergunta que diferença faz quando o grupo é percebido como parte da própria compreensão de si.",
+        "synthesis": "Uma hipótese é que a maioria exerça influência diferente conforme o participante se identifique ou não com o grupo. Essa relação exige uma medida de identificação e condições comparáveis de influência.",
+        "question": "Um participante segue a maioria. Como investigar se o pertencimento ao grupo ou simplesmente o tamanho da maioria contribuiu para isso?",
+        "model_answer": "Varie separadamente o pertencimento ao grupo e o tamanho da maioria e registre as mudanças nas respostas. Seguir a maioria, por si só, não estabelece qual explicação é adequada."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Vozes na sala de aula",
+        "stages": [
+          {
+            "evidence": "Um grupo responde publicamente e outro anonimamente após a mesma resposta da maioria.",
+            "prompt": "Quais dados fornecem a base mais sólida para a interpretação?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Registrar apenas a resposta da maioria.",
+                "feedback": "Isso não revela se os participantes alteraram suas próprias respostas."
+              },
+              {
+                "label": "Registrar as respostas individuais e incluir uma condição de controle sem maioria.",
+                "feedback": "Isso esclarece a influência e as diferenças entre as condições de resposta."
+              },
+              {
+                "label": "Classificar a obediência dos estudantes como um traço de personalidade.",
+                "feedback": "Uma tarefa breve não sustenta essa avaliação."
+              }
+            ]
+          },
+          {
+            "evidence": "As respostas públicas seguem a maioria com maior frequência do que as respostas anônimas.",
+            "prompt": "Como interpretar esse resultado?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Todos acreditam intimamente que a maioria está correta.",
+                "feedback": "A crença privada não foi medida diretamente."
+              },
+              {
+                "label": "O anonimato elimina toda influência.",
+                "feedback": "O estudo mostra uma diferença, não necessariamente ausência de influência."
+              },
+              {
+                "label": "A condição de resposta pode influenciar a conformidade; as motivações precisam ser investigadas.",
+                "feedback": "Essa é uma conclusão delimitada que admite mecanismos alternativos."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qual era meu próprio julgamento antes de saber o que os outros pensavam?",
+          "Quais circunstâncias podem ter influenciado minha resposta sem alterar minha opinião privada?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "Um estudante escolhe outra resposta quando a turma pode ver a escolha da maioria. Qual comparação é mais informativa?",
+          "options": [
+            "A mesma tarefa com e sem uma resposta visível da maioria.",
+            "Tarefas diferentes em turmas diferentes, sem controle das condições.",
+            "Uma avaliação da personalidade do estudante baseada nessa única resposta."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. A mesma tarefa com e sem uma resposta visível da maioria. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso comparar a mesma tarefa com e sem uma resposta visível da maioria.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso comparar a mesma tarefa com e sem uma resposta visível da maioria."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Os participantes mudam suas respostas com maior frequência quando a maioria está visível, mas esse grupo recebeu perguntas mais difíceis. O que deve ser alterado no experimento?",
+          "options": [
+            "Comparar todas as mudanças sem controlar a dificuldade da tarefa.",
+            "Manter as perguntas e a dificuldade idênticas e variar a exibição da resposta da maioria.",
+            "Utilizar apenas o grupo com maioria visível e medir o grau de confiança dos participantes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. A variação controlada facilita distinguir a influência social da dificuldade da tarefa.",
+            "A variação controlada facilita distinguir a influência social da dificuldade da tarefa.",
+            "Reconsidere os limites da investigação. A variação controlada facilita distinguir a influência social da dificuldade da tarefa."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Adversidade, apoio e resiliência",
+      "goal": "Compreender a adaptação em sua interação com as relações e o ambiente.",
+      "case": "Duas pessoas fictícias vivenciam adversidades semelhantes, mas dispõem de redes de apoio e recursos práticos muito diferentes.",
+      "questions": [
+        {
+          "prompt": "Qual perspectiva é mais adequada?",
+          "options": [
+            "A resiliência é uma característica imutável.",
+            "A adaptação pode depender de recursos, relações e condições do ambiente.",
+            "As duas pessoas necessariamente responderão da mesma maneira."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A resiliência não constitui uma classificação fixa das pessoas.",
+            "A resiliência é compreendida em interação com as circunstâncias da pessoa.",
+            "Adversidades semelhantes não implicam adaptação idêntica."
+          ]
+        },
+        {
+          "prompt": "O que um estudo observacional, por si só, não permite estabelecer com certeza?",
+          "options": [
+            "Se os pesquisadores registraram o apoio.",
+            "Se os participantes tiveram experiências diferentes.",
+            "Se um fator específico causou um resultado individual."
+          ],
+          "correct": 2,
+          "feedback": [
+            "O apoio pode ser registrado.",
+            "Experiências diferentes podem ser observadas.",
+            "Uma associação, por si só, não estabelece causalidade."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Adaptação em determinado contexto",
+            "paragraphs": [
+              "A resiliência diz respeito a processos de adaptação diante de adversidades significativas. O conceito exige definir a adversidade investigada, o período pertinente e o que será considerado adaptação.",
+              "Uma criança pode apresentar bom funcionamento em um domínio e dificuldades em outro. Os recursos da família, da escola e da comunidade fazem parte das condições de desenvolvimento. O conceito não deve servir como julgamento moral da força pessoal."
+            ]
+          },
+          {
+            "title": "Por que acompanhar o desenvolvimento ao longo do tempo?",
+            "paragraphs": [
+              "Estudos longitudinais, como as pesquisas de Kauai, podem examinar como as trajetórias de desenvolvimento se modificam. Também podem revelar padrões que relacionam condições da infância, apoio e resultados posteriores. Os pesquisadores devem esclarecer os critérios de risco e de resultados.",
+              "A ocorrência conjunta de apoio e determinado resultado não estabelece que o apoio tenha causado esse resultado. Outras condições podem influenciar ambos, e as perdas de participantes podem alterar quem está representado na amostra."
+            ]
+          },
+          {
+            "title": "Da pesquisa à análise acadêmica",
+            "paragraphs": [
+              "Na situação fictícia, duas pessoas enfrentam adversidades semelhantes, mas têm redes e recursos práticos diferentes. Uma análise acadêmica pode examinar as diferenças entre suas circunstâncias sem classificar as pessoas.",
+              "Pergunte quais informações faltam para compreender o desenvolvimento ao longo do tempo. Não utilize uma descrição breve para prever a trajetória de um indivíduo ou decidir de que ajuda ele necessita."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Ambas as perspectivas examinam a adversidade em relação aos recursos, às relações e ao ambiente. Nenhuma deve ser entendida como uma classificação moral das pessoas.",
+        "difference": "A avaliação cognitiva do estresse diz respeito à maneira como as demandas e possibilidades de ação são avaliadas em uma situação. A pesquisa sobre resiliência investiga a adaptação diante de adversidades significativas, frequentemente durante períodos mais longos.",
+        "synthesis": "Avaliações repetidas das demandas e dos recursos podem constituir uma possível explicação para diferenças nas trajetórias de desenvolvimento. Os pesquisadores também precisam examinar as condições efetivas e evitar atribuir ao indivíduo a responsabilidade pela adversidade.",
+        "question": "Uma pessoa relata maiores possibilidades de enfrentamento após uma semana. Isso basta para concluir algo definitivo sobre a resiliência?",
+        "model_answer": "Não. Isso pode esclarecer a avaliação atual do estresse, mas a resiliência exige critérios definidos de adversidade e adaptação e informações sobre a trajetória durante um período pertinente."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Adaptação em dois bairros",
+        "stages": [
+          {
+            "evidence": "Um projeto fictício acompanha famílias após uma inundação; o acesso ao transporte e à escola varia.",
+            "prompt": "Como você investigaria a resiliência?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Definir a adversidade, os recursos e os resultados em vários momentos.",
+                "feedback": "Isso investiga as trajetórias de adaptação em seu contexto."
+              },
+              {
+                "label": "Utilizar um único escore de força pessoal.",
+                "feedback": "Isso pode desconsiderar os recursos e as diferentes formas de adaptação."
+              },
+              {
+                "label": "Registrar apenas o retorno ao trabalho.",
+                "feedback": "O emprego é um resultado possível, não o quadro completo."
+              }
+            ]
+          },
+          {
+            "evidence": "As famílias com apoio apresentam melhor funcionamento, mas já dispunham de mais recursos financeiros antes da inundação.",
+            "prompt": "Qual conclusão é justificada?",
+            "best": 1,
+            "options": [
+              {
+                "label": "O apoio explica toda a diferença.",
+                "feedback": "Os recursos anteriores podem influenciar tanto o apoio quanto o funcionamento."
+              },
+              {
+                "label": "Relatar a associação e investigar as diferenças anteriores e as perdas de participantes.",
+                "feedback": "Isso torna visíveis as explicações alternativas nos dados observacionais."
+              },
+              {
+                "label": "O apoio é, portanto, irrelevante.",
+                "feedback": "A confusão entre fatores limita a interpretação causal, não a relevância da associação."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais recursos e condições efetivas mudaram?",
+          "Quais aspectos distintos da vida cotidiana eu diferenciaria ao descrever mudanças?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Dois bairros sofrem a mesma inundação, mas têm diferentes condições de acesso ao transporte e ao apoio. Qual hipótese é justificada?",
+          "options": [
+            "O mesmo evento produz necessariamente a mesma trajetória.",
+            "Recursos e relações podem contribuir para diferentes trajetórias de adaptação.",
+            "A adaptação diferente revela, por si só, diferenças de força pessoal."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Recursos e relações podem contribuir para diferentes trajetórias de adaptação.",
+            "Correto. Recursos e relações podem contribuir para diferentes trajetórias de adaptação. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Recursos e relações podem contribuir para diferentes trajetórias de adaptação."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "Após um evento natural, pessoas com bom apoio social apresentam, em média, melhores resultados. O que fortaleceria um estudo sobre o papel do apoio?",
+          "options": [
+            "Comparar os resultados em um único momento e atribuir toda a diferença ao apoio.",
+            "Utilizar o número de conhecidos como única medida de apoio e adaptação.",
+            "Avaliar apoio e resultados ao longo do tempo, incluindo recursos anteriores e adversidades, e considerar explicações alternativas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. Uma associação pode resultar de várias condições; a ordem temporal e os fatores de contexto pertinentes são importantes.",
+            "Reconsidere os limites da investigação. Uma associação pode resultar de várias condições; a ordem temporal e os fatores de contexto pertinentes são importantes.",
+            "Uma associação pode resultar de várias condições; a ordem temporal e os fatores de contexto pertinentes são importantes."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Saúde mental e modelos psicológicos",
+      "goal": "Compreender diferentes níveis de explicação sem realizar avaliações individuais.",
+      "case": "Uma pessoa fictícia dorme mal durante um período de elevada carga de trabalho, rotinas irregulares e pouco apoio social.",
+      "questions": [
+        {
+          "prompt": "Qual pergunta corresponde ao modelo biopsicossocial?",
+          "options": [
+            "Quais condições biológicas, psicológicas e sociais podem ser investigadas?",
+            "Qual fator isolado deve ser a causa?",
+            "Qual diagnóstico decorre automaticamente disso?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "O modelo abre vários níveis que precisam ser investigados.",
+            "O modelo não especifica uma causa única e pronta.",
+            "Uma descrição tão breve não permite estabelecer um diagnóstico."
+          ]
+        },
+        {
+          "prompt": "Qual é uma limitação do modelo?",
+          "options": [
+            "Ele não pode ser utilizado para formular perguntas de pesquisa.",
+            "Ele não especifica quanto cada fator contribui em determinada situação.",
+            "Ele exclui as condições sociais."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O modelo pode ajudar a formular perguntas.",
+            "Explicações específicas exigem investigações próprias.",
+            "As condições sociais fazem parte do modelo."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Três níveis na mesma pergunta",
+            "paragraphs": [
+              "O modelo biopsicossocial de Engel propõe investigar conjuntamente condições biológicas, psicológicas e sociais. Processos corporais, experiências e expectativas, relações e condições materiais oferecem diferentes maneiras de estudar um fenômeno.",
+              "O modelo é um quadro de referência para formular perguntas. Ele não fornece automaticamente uma explicação causal nem implica que cada nível contribua igualmente em todas as situações."
+            ]
+          },
+          {
+            "title": "De uma perspectiva ampla a uma hipótese testável",
+            "paragraphs": [
+              "Para investigar uma questão específica, os pesquisadores precisam definir o que observar. Em um exemplo fictício sobre sono, isso pode incluir padrões de sono, preocupações relatadas e horários de trabalho. As variáveis devem ser medidas de maneira adequada à pergunta.",
+              "Um estudo pode examinar associações entre essas condições. Estabelecer a direção causal exige fundamentação adicional e um delineamento adequado. A relevância de vários níveis não significa que todos sejam causas confirmadas."
+            ]
+          },
+          {
+            "title": "Distinguir análise de avaliação pessoal",
+            "paragraphs": [
+              "A pessoa fictícia do módulo dorme mal durante condições de trabalho exigentes. Podem-se formular perguntas em vários níveis, mas as informações não sustentam um diagnóstico.",
+              "Proponha uma hipótese de pesquisa delimitada e descreva o que precisa ser medido para investigá-la. Trata-se de um exercício de aplicação de um modelo, não de avaliação da saúde ou das necessidades de tratamento de uma pessoa real."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Ambas as perspectivas permitem investigar aspectos que vão além de uma descrição restrita dos sintomas. Experiências e relações podem ser pertinentes à compreensão de uma pessoa.",
+        "difference": "O modelo biopsicossocial organiza perguntas nos níveis biológico, psicológico e social. A psicologia humanista enfatiza especialmente a experiência subjetiva, o sentido e as oportunidades de desenvolvimento.",
+        "synthesis": "Um projeto pode examinar padrões de sono, condições de trabalho e sentido vivenciado na mesma situação. Conceitos humanistas podem contribuir com perguntas precisas sobre a experiência, enquanto o modelo biopsicossocial pode organizar vários níveis de explicação.",
+        "question": "Um serviço fictício registra melhora do sono e maior percepção de respeito após uma mudança. Isso prova uma única causa comum?",
+        "model_answer": "Não. As medidas descrevem resultados diferentes. Investigue a sequência temporal, outras mudanças e as condições de comparação antes de tirar conclusões causais."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Uma reunião de pesquisa multidisciplinar",
+        "stages": [
+          {
+            "evidence": "Um grupo fictício estuda o sono em um local de trabalho com turnos.",
+            "prompt": "Qual delineamento melhor corresponde ao modelo?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Medir apenas os horários de trabalho.",
+                "feedback": "Isso aborda uma condição, mas não vários níveis explicativos."
+              },
+              {
+                "label": "Supor que a preocupação seja toda a causa.",
+                "feedback": "O modelo não fornece uma explicação causal pronta."
+              },
+              {
+                "label": "Registrar separadamente padrões de sono, preocupações e condições de trabalho.",
+                "feedback": "Isso transforma vários níveis em variáveis concretas de pesquisa."
+              }
+            ]
+          },
+          {
+            "evidence": "Os horários de trabalho e as preocupações covariam com o sono; todas as medidas foram realizadas ao mesmo tempo.",
+            "prompt": "Como o pesquisador deve prosseguir?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigar sequências temporais alternativas mediante medidas repetidas.",
+                "feedback": "Isso oferece uma base melhor para estudar a interação e a direção das relações."
+              },
+              {
+                "label": "Dividir a causalidade igualmente entre os três níveis.",
+                "feedback": "O modelo não especifica uma distribuição percentual fixa."
+              },
+              {
+                "label": "Diagnosticar o grupo.",
+                "feedback": "Medidas de grupo não sustentam diagnósticos individuais."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais condições corporais, psicológicas e sociais é pertinente distinguir?",
+          "O que não sei sobre a interação entre essas condições?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "Um projeto de pesquisa sobre dificuldades de sono identifica tanto demandas profissionais quanto diferenças fisiológicas. Como utilizar o modelo biopsicossocial?",
+          "options": [
+            "Atribuir exatamente o mesmo peso causal a todos os níveis.",
+            "Escolher um nível e ignorar os demais.",
+            "Investigar vários níveis de explicação sem determinar antecipadamente as causas individuais."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar vários níveis de explicação sem determinar antecipadamente as causas individuais.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar vários níveis de explicação sem determinar antecipadamente as causas individuais.",
+            "Correto. É preciso investigar vários níveis de explicação sem determinar antecipadamente as causas individuais. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "Um estudo encontra associações entre ambiente de trabalho, sono e sintomas. Como investigar uma explicação biopsicossocial da maneira mais precisa?",
+          "options": [
+            "Formular hipóteses testáveis sobre interações e distinguir associação do estabelecimento de causas individuais.",
+            "Atribuir o mesmo peso às variáveis biológicas e sociais, independentemente dos resultados.",
+            "Selecionar o fator com a correlação individual mais forte como explicação completa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vários níveis de explicação exigem hipóteses específicas, não pesos predeterminados nem uma única explicação total.",
+            "Reconsidere os limites da investigação. Vários níveis de explicação exigem hipóteses específicas, não pesos predeterminados nem uma única explicação total.",
+            "Reconsidere os limites da investigação. Vários níveis de explicação exigem hipóteses específicas, não pesos predeterminados nem uma única explicação total."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
