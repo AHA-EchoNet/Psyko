@@ -2345,9 +2345,9 @@
       <section><h4>Fiktivt undervisningseksempel</h4><p>${escapeHtml(module.case)}</p></section>
       ${module.practice?`<section class="academy-practice" data-academy-practice><h4>Praktisk kasusverksted</h4><p>Fiktiv fagøvelse med to beslutninger. Valgene påvirker ikke quizresultatet eller lagret progresjon. Ikke uavhengig fagvurdert.</p><details data-practice-workshop><summary>${escapeHtml(module.practice.title)} – start kasus</summary><div data-practice-content></div></details></section>`:""}
       </div><div data-lesson-section="4">
-      <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>
-      ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
-      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p>${returnTo==="study"?`<div data-study-completion hidden><button type="button" class="psychology-room-primary" data-study-continue>Fortsett studieprogrammet →</button><button type="button" class="psychology-room-back" data-study-overview>Studiekart</button></div>`:""}</form>
+      <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>${guided?`<div class="psyko-quiz-progress"><p data-quiz-progress role="status"></p><progress aria-label="Mestrede spørsmål" max="${questions.length||1}" value="0"></progress></div><p data-quiz-round></p>`:""}
+      ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question" ${guided?`data-quiz-question="${i}"`:""}><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" ${guided?"":"required"}> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
+      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button>${guided?`<button type="button" class="psychology-room-primary" data-quiz-next hidden>Neste spørsmål →</button><button type="button" class="psychology-room-back" data-quiz-retry hidden>Prøv igjen</button>`:""}<p id="academy-result" role="status"></p>${returnTo==="study"?`<div data-study-completion hidden><button type="button" class="psychology-room-primary" data-study-continue>Fortsett studieprogrammet →</button><button type="button" class="psychology-room-back" data-study-overview>Studiekart</button></div>`:""}</form>
       <section><h4>Les videre i fagkapittelet</h4><div class="psychology-room-list">${related.map(t=>`<button type="button" class="psychology-room-list-item" data-academy-theory="${escapeHtml(t.id)}">${escapeHtml(t.title)} →</button>`).join("")}</div></section>
       ${phenomenon||tool?`<section><h4>Fra teori til anvendelse</h4><p>Frivillige fordypninger, ikke en del av kunnskapskontrollen.</p>${phenomenon?'<button type="button" class="psychology-room-back" data-academy-phenomenon="1">'+escapeHtml(phenomenon.title)+' →</button>':""} ${tool?'<button type="button" class="psychology-room-back" data-academy-tool="1">'+escapeHtml(tool.title)+' →</button>':""}</section>`:""}
       </div>${guided?`<div class="psyko-lesson-nav"><button type="button" class="psychology-room-back" data-lesson-prev>← Forrige</button><button type="button" class="psychology-room-primary" data-lesson-next>Neste fase →</button></div>`:""}
@@ -2368,6 +2368,14 @@
       const route=academyStudyRoute(dataCache?.academyStudy,dataCache?.academyModules||[],academyCompleted());
       if(route.next)renderAcademyModule(route.next,"study");else renderAcademyStudy();
     });
+    if(guided&&form&&reading&&questions.length){
+      bindGuidedAcademyQuiz(form,questions,()=>{
+        const saved=completeAcademyModule(module);
+        if(completion){completion.hidden=!saved;if(saved){const route=academyStudyRoute(dataCache?.academyStudy,dataCache?.academyModules||[],academyCompleted());completion.querySelector("[data-study-continue]").textContent=route.next?"Fortsett: "+route.next.title+" →":"Tilbake til studiekartet →";}}
+        return saved;
+      });
+      return;
+    }
     form?.addEventListener("submit",event=>{
       event.preventDefault();
       if(!reading||!questions.length)return;
@@ -2389,6 +2397,75 @@
     });
   }
 
+
+
+  // Ephemeral mastery: a correct answer removes a question from the next round.
+  // Nothing is written until every question has been answered correctly.
+  function createAcademyQuizState(questions) {
+    const mastered=new Set();
+    let queue=questions.map((_,index)=>index),round=1,cursor=0,answered=false;
+    return {
+      snapshot:()=>({index:queue[cursor]??null,round,position:cursor+1,length:queue.length,mastered:mastered.size,total:questions.length,answered,done:mastered.size===questions.length}),
+      answer(value){
+        const index=queue[cursor],q=questions[index];
+        if(answered||!q||!Number.isInteger(value)||value<0||value>=q.options.length)return null;
+        answered=true;
+        const correct=value===q.correct;
+        if(correct)mastered.add(index);
+        return {correct,feedback:q.feedback[value]||""};
+      },
+      advance(){
+        if(!answered||mastered.size===questions.length)return false;
+        cursor++;answered=false;
+        if(cursor>=queue.length){queue=questions.map((_,i)=>i).filter(i=>!mastered.has(i));cursor=0;round++;}
+        return true;
+      }
+    };
+  }
+
+  function bindGuidedAcademyQuiz(form,questions,onComplete) {
+    const state=createAcademyQuizState(questions);
+    const fields=Array.from(form.querySelectorAll("[data-quiz-question]"));
+    const submit=form.querySelector('button[type="submit"]'),next=form.querySelector("[data-quiz-next]"),retry=form.querySelector("[data-quiz-retry]");
+    const result=form.querySelector("#academy-result"),progress=form.querySelector("[data-quiz-progress]"),round=form.querySelector("[data-quiz-round]");
+    const meter=form.querySelector("progress");
+    function finish(){
+      const saved=onComplete();
+      result.textContent=saved?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
+      retry.hidden=saved;
+    }
+    function draw(moveFocus=false){
+      const s=state.snapshot();
+      fields.forEach((field,i)=>{
+        field.hidden=s.done||i!==s.index;
+        field.disabled=field.hidden||s.answered;
+        if(i===s.index&&!s.answered){field.querySelectorAll("input").forEach(input=>{input.checked=false;});field.querySelector("[data-academy-feedback]").textContent="";}
+      });
+      progress.textContent=s.mastered+" av "+s.total+" mestret";
+      meter.value=s.mastered;
+      round.textContent=s.done?"Alle spørsmål mestret":(s.round===1?"Første runde":"Repetisjon "+(s.round-1))+" · Spørsmål "+s.position+" av "+s.length;
+      submit.hidden=s.done||s.answered;submit.disabled=!fields[s.index]?.querySelector("input:checked");
+      next.hidden=s.done||!s.answered;
+      if(moveFocus&&!s.done){const legend=fields[s.index]?.querySelector("legend");if(legend){legend.tabIndex=-1;legend.focus({preventScroll:true});}}
+    }
+    form.addEventListener("change",()=>{const s=state.snapshot();if(!s.answered&&!s.done)submit.disabled=!fields[s.index]?.querySelector("input:checked");});
+    form.addEventListener("submit",event=>{
+      event.preventDefault();
+      const s=state.snapshot(),selected=fields[s.index]?.querySelector("input:checked");
+      if(!selected)return;
+      const answer=state.answer(Number(selected.value));if(!answer)return;
+      const feedback=fields[s.index].querySelector("[data-academy-feedback]");
+      feedback.textContent=(answer.correct?"Riktig. ":"Undersøk videre. ")+answer.feedback;
+      const after=state.snapshot();
+      progress.textContent=after.mastered+" av "+after.total+" mestret";meter.value=after.mastered;
+      fields[s.index].disabled=true;submit.hidden=true;
+      next.hidden=after.done;
+      if(after.done){round.textContent="Alle spørsmål mestret";finish();}
+    });
+    next.addEventListener("click",()=>{if(state.advance())draw(true);});
+    retry.addEventListener("click",finish);
+    draw();
+  }
 
   function bindGuidedAcademyLesson(phases) {
     const lesson=document.querySelector(".psyko-guided-lesson");
