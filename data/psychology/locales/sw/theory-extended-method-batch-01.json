@@ -1,0 +1,568 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_method_and_limit",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Uainishaji wa utambuzi wa kitabibu – Kraepelin, DSM na ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Wanahistoria wa taaluma huchambua matoleo ya mifumo ya uainishaji, fasili zenye tarehe, muktadha wa rekodi za kitabibu na sababu zilizochapishwa za marekebisho. Utafiti wa kitabibu huchunguza makubaliano kati ya watathmini tofauti na uhalali wa jambo linalotathminiwa. Masharti ya kitabibu ya ICD-11 ya WHO yanahusu tathmini ya wataalamu wenye sifa, si zana ya kutoa makisio ya haraka kuhusu watu katika programu au mazingira ya elimu.",
+      "limit": "Msimbo wa utambuzi hauthibitishi sababu fulani ya kibayolojia wala mpaka wa asili kati ya watu. Makubaliano makubwa kati ya watathmini si sawa na uhalali. Picha, tukio moja au zoezi fupi la elimu halina taarifa zinazohitajika kwa utambuzi wa kitabibu. Mabadiliko ya kihistoria ya makundi lazima yawekewe tarehe kabla ya kulinganishwa.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Uchanganuzi wa kisaikolojia",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Breuer na Freud walitegemeza uchambuzi wao wa awali katika visa vya kitabibu vilivyochaguliwa na tafsiri, bila ugawaji kwa nasibu wala makundi huru ya udhibiti. Katika dibaji ya kazi yao ya awali walieleza kwamba wasiwasi kuhusu kutambulika kwa wagonjwa uliathiri visa vilivyoweza kuchapishwa. Tiba za kisasa za saikodinamiki, kwa upande mwingine, huchunguzwa katika majaribio ya kitabibu na mapitio ya kimfumo; matokeo ya tiba si kipimo cha moja kwa moja cha madai ya kihistoria ya Freud kuhusu michakato.",
+      "limit": "Katika dibaji ya Studien über Hysterie (1895), Breuer na Freud walieleza kwamba visa vilitokana na huduma zao binafsi na kwamba masuala ya kimaadili kuhusu kutambulika kwa wagonjwa yalizuia uchapishaji wa uchunguzi wote waliouona kuwa muhimu. Hili linaweka mipaka kwa uteuzi na uthibitishaji huru. Leichsenring na wenzake (2023) walipata ushahidi unaounga mkono tiba ya kisasa ya saikodinamiki kwa baadhi ya matatizo ya akili kwa watu wazima, lakini walitaja pia majaribio ya zamani au dhaifu na mchanganyiko wa makundi ya utambuzi. Ufanisi wa tiba hauthibitishi tafsiri za awali za Freud kuhusu ndoto na migogoro.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Mkabala wa kitabia na kujifunza kupitia matokeo",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio yaliyodhibitiwa ya kujifunza, uchunguzi wa kimfumo na upimaji wa marudio ya tabia.",
+      "limit": "Kanuni za kimajaribio za kujifunza zinaweza kueleza tabia katika hali fulani lakini hazitoi peke yake taarifa kamili kuhusu uzoefu wa ndani, mielekeo ya kibayolojia au mazingira ya kijamii; matumizi katika mazingira mengine yanahitaji utafiti.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Ufahamu – kutoka kwa James hadi nafasi ya kazi ya kimataifa ya akili",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Katika majaribio yanayotumia kufunika vichocheo na kuonyesha vichocheo kwa muda mfupi, watafiti hulinganisha majaribio ambayo taarifa ileile inaweza kuripotiwa au inabaki bila kutambuliwa. Wanarekodi majibu, usahihi, muda wa kuitikia na ishara za neva ili kupima dhahania za upatikanaji wa taarifa kwa ufahamu. Kitabu cha Baars cha 1988 kiliunda nadharia, ilhali Dehaene na Changeux baadaye waliunganisha matokeo ya kimajaribio na neurofiziolojia. Taarifa binafsi wala picha za shughuli za ubongo hazipaswi kuchanganywa na maelezo kamili ya uzoefu wa ndani.",
+      "limit": "Kuripoti kunahitaji umakini, lugha au tendo na hakuwezi kulinganishwa moja kwa moja na uzoefu wote wa ufahamu. Nadharia ya nafasi ya kazi ya kimataifa ya akili inashindana na nadharia nyingine za ufahamu; matokeo ya kazi maalumu za maabara hayathibitishi ni nadharia gani inayoeleza kila hali ya ufahamu. Kutokuwepo kwa jibu au kipimo kimoja hakutoshi kudai kwamba mtu hana uzoefu wa ndani.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Saikolojia ya utambuzi",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio ya muda wa kuitikia, kazi za kumbukumbu na umakini, na kulinganisha modeli zilizo wazi za michakato na data; uwakilishi wa kiakili ni dhana za kinadharia zinazochunguzwa kwa njia isiyo ya moja kwa moja.",
+      "limit": "Modeli kuendana na kazi ya kimajaribio hakuthibitishi kwamba ndiyo mchakato pekee unaowezekana au kwamba inaeleza fikra zote za mtu. Kazi tofauti na modeli pinzani lazima zipimwe.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Saikolojia ya kibinadamu",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Uchambuzi wa dhana na historia ya mawazo, maelezo ya kitaamuli, na tafiti za mahusiano na motisha. Masharti ya mabadiliko ya kitiba yaliyopendekezwa na Rogers ni dhahania zinazopaswa kutofautishwa na tafiti za baadaye za kiempiria za matokeo.",
+      "limit": "Masharti sita ya Rogers ya 1957 ni dai la kinadharia kuhusu mabadiliko ya kitiba, si ushahidi kwamba daima yanatosha. Mpangilio wa mahitaji wa Maslow wa 1943 pia hauthibitishi mlolongo wa jumla uliobainishwa kiempiria kwa kila mtu. Dhana kama ukuaji binafsi lazima zifafanuliwe kwa namna inayopimika.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modeli ya vipengele vitano vya utu (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Uchanganuzi wa vipengele katika maelezo ya utu na data za dodoso, kwa kuchunguza uthabiti wa vipimo, uhalali wa dhana, tofauti kati ya watoa taarifa na kama muundo wa sifa unajitokeza tena katika sampuli tofauti.",
+      "limit": "Sifa za utu ni maelezo ya kitakwimu. Alama si utambuzi wa kitabibu wala haielezi peke yake tabia katika hali fulani.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Upimaji wa kisaikolojia – kutoka kupima akili hadi uhalali wa dhana",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Spearman alilinganisha vipimo vya utendaji mbalimbali na kuchunguza mahusiano yake ya kitakwimu. Cronbach (1951) alichambua mahusiano kati ya vipengee vya kipimo na kuonyesha jinsi alfa inavyohusiana na muundo wake wa ndani; makala inaendeleza mbinu ya kitakwimu badala ya kuthibitisha kila dodoso kwa jaribio. Cronbach na Meehl (1955) walijadili ushahidi wa kiempiria unaohitajika kudai kwamba kipimo kinapima dhana ya kinadharia. Viwango vya kisasa vya upimaji vinahitaji kuzingatia kusudi, sampuli, makosa, haki na matokeo yanayowezekana.",
+      "limit": "Alfa ya juu inaweza kupatikana hata kipimo kisipopima kile kinachodai kupima; alfa peke yake haithibitishi kwamba kipimo kina mwelekeo mmoja. Kipengele cha jumla cha Spearman kinawakilisha mabadiliko yanayohusiana na hakitatui mijadala kuhusu kujifunza, utamaduni, urithi au upimaji wa uwezo. Majibu ya zoezi fupi katika programu hayawezi kutumiwa kwa utambuzi wa kitabibu, wa kielimu au kwa kupanga watu binafsi kwa daraja.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Udhibiti wa hisia – modeli ya mchakato ya Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Gross (1998) aliwaonyesha washiriki 120 vipande vya filamu vilivyoweza kuchochea hisia za kuchukizwa. Washiriki waliagizwa kutathmini upya hali, kuficha usemi wa hisia au kutazama bila maagizo maalumu. Watafiti walirekodi uzoefu ulioripotiwa, usemi ulioonekana na miitikio ya kifiziolojia. Modeli ya mchakato iliyochapishwa mwaka huohuo ilikuwa muunganiko wa kinadharia wa mikondo tofauti ya utafiti. Kazi fupi ya maabara na makala ya mapitio hivyo hutoa aina tofauti za ushahidi.",
+      "limit": "Kutathmini upya kulipunguza hisia za kuchukizwa zilizoripotiwa katika jaribio; kuzuia usemi kulipunguza usemi ulioonekana lakini kuliongeza msisimko wa mfumo wa neva wa simpathetiki. Matokeo haya yanahusu hali maalumu za kimajaribio na hayamaanishi kwamba kuficha hisia daima kunadhuru au kwamba kutathmini upya ni bora kwa kila hisia, umri na utamaduni. Vipimo vya neva vya hali ya kihisia haviwezi kutumiwa kumtambua mtu kitabibu au kusoma hisia moja moja kwa moja katika eneo moja la ubongo.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Njia za mkato za kufikiri na upendeleo wa kiutambuzi",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio yaliyodhibitiwa ya hukumu na maamuzi yenye modeli za viwango vilivyofafanuliwa, thamani za kuanzia au maelezo mbadala; matokeo lazima yazingatiwe pamoja na uthabiti wa vipimo na mazingira halisi ya maamuzi.",
+      "limit": "Athari za thamani ya kuanzia na namna ya kuwasilisha chaguo zinategemea kazi, sampuli na mazingira ya maamuzi. Upendeleo wa kimfumo katika utafiti wa kundi hauhalalishi kuita maoni ya mtu yasiyo na mantiki au kudhani kwamba njia rahisi za mkato daima zinakosea.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Kumbukumbu tendaji – Baddeley na Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Baddeley na Hitch (1974) walitumia majaribio ya kazi zinazofanyika kwa wakati mmoja kuchunguza kama kuongeza mzigo wa kumbukumbu kuliathiri kufikiri kwa mantiki, kuelewa lugha na kujifunza kwa namna ileile. Kulinganisha utendaji chini ya mizigo tofauti kunatoa ushahidi usio wa moja kwa moja kuhusu michakato midogo, si uchunguzi wa moja kwa moja wa sehemu tofauti za ubongo. Hifadhi iliyopendekezwa mwaka 2000 ilikuwa upanuzi wa kinadharia wa kueleza matukio ambayo modeli ya awali haikueleza vizuri. Mapitio ya karibuni yanatathmini modeli pinzani na matokeo kutoka kazi tofauti.",
+      "limit": "Modeli ya vipengele vingi si ramani ya kianatomia ya maeneo tofauti yasiyobadilika ya ubongo. Utendaji duni katika zoezi la kazi mbili unaweza kutokana na maagizo, maarifa ya awali, uwezo wa kuona, lugha au mzigo na hauonyeshi peke yake kumbukumbu dhaifu kwa ujumla. Mifumo midogo na udhibiti mkuu ni dhana za kinadharia zenye maelezo pinzani; uhusiano wa kitakwimu katika jaribio hautatui kila undani wa modeli.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Utambuzi wa hisi – Gibson, matarajio na uchakataji wa kitabiri",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Utafiti wa utambuzi wa hisi hutumia utata wa picha, vichocheo vya kuona vilivyodhibitiwa, mabadiliko ya umakini, vipimo vya majibu na rekodi za neurofiziolojia, miongoni mwa mbinu nyingine. Mkabala wa kimazingira huchunguza taarifa katika mwingiliano halisi na mazingira. Modeli za kitabiri hupimwa kwa kubadilisha matarajio na kurekodi ishara zinazowezekana za makosa na utabiri. Walsh na wenzake (2020) walitathmini kama data za neurofiziolojia kweli zinatofautisha modeli hizo na maelezo ya uchakataji unaoelekea mbele na kuzoea kichocheo.",
+      "limit": "Athari ya matarajio kwenye utambuzi wa hisi haithibitishi kwamba utambuzi wote unaongozwa na mchakato uleule wa kitabiri. Mwitikio kwa kichocheo kisichotarajiwa unaweza kuwa na sababu nyingine mbali na kosa la utabiri. Picha zenye utata na kazi za maabara hazitoshi kuthibitisha kama mtu fulani anatathmini uhalisia kwa usahihi. Mikabala ya Gibson na Helmholtz inatabiri michakato tofauti; yote inahitaji kutathminiwa kwa data maalumu za kazi na mazingira.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Saikolojia ya kila siku – Heider, njia za mkato na mazoea",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Tafiti za uhusishaji wa sababu hubadilisha taarifa zinazotolewa kwa watazamaji kuhusu hali ya mtu na kupima maelezo yao ya matendo yake. Utafiti wa maamuzi hufafanua vichocheo, chaguo na viwango husika kabla ya kutathmini kama njia ya mkato ni muhimu au inaweza kukosea. Utafiti wa mazoea huchunguza mazoezi yanayorudiwa na mazingira yanayofanya matendo yapatikane kwa urahisi. Hakuna kipimo kifupi kimoja kinachothibitisha sababu au sifa za utu za mtu fulani.",
+      "limit": "Maelezo yanayoonekana kuwa na mantiki ya tabia si lazima yawe dhahania ya kisababishi iliyopimwa. Njia ya mkato si daima upendeleo, na zoea si sifa isiyobadilika. Kuchelewa mara moja au uchaguzi mmoja hauhalalishi kumwita mtu mvivu, mdanganyifu au mwenye kutenda bila kufikiri. Kumbukumbu, mazingira, chaguo mbadala na matendo yaliyoonekana lazima vitofautishwe na makisio kuhusu nia.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Msongo na tathmini ya kiutambuzi",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Tafiti za shajara na dodoso pamoja na uchambuzi wa ndani ya mtu wa mahusiano kati ya tathmini ya hali, mikakati ya kukabiliana na hali na matokeo; mahusiano haya hayathibitishi moja kwa moja athari za kisababishi.",
+      "limit": "Modeli ya tathmini haichukui nafasi ya utafiti wa kifiziolojia wa msongo wala haimaanishi kwamba matatizo ni «wazo tu».",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Nadharia ya uhusiano wa kushikamana",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Makala ya Bowlby ya 1958 inaendeleza nadharia kwa hoja za kitabibu, etholojia na uchunguzi, si jaribio la matokeo lililodhibitiwa. Hati ya awali ya Ainsworth, Bell na Stayton ya Julai 1969 (ERIC ED056742, hasa kurasa zilizochapishwa 4–8 na 26–27) tayari inaeleza makundi A/B/C na makundi madogo manane, yaliyosimbwa hasa kutokana na tabia ya kukutana tena. Inaonyesha kwamba ni watoto 23 tu kati ya 56 waliokuwa na uchunguzi wa muda mrefu nyumbani ulioweza kulinganishwa na makundi ya maabara; wengine 33 walichunguzwa maabara. Hii si tafiti mpya ya watoto wengine 56 wala mwongozo tofauti uliohifadhiwa NAPS 00762. Ainsworth na Bell (1970) walichunguza watoto 56 weupe wa tabaka la kati wenye umri wa wiki 49–51, 23 kutoka utafiti wa awali wa muda mrefu na 33 kutoka mradi tofauti. Walitumia vipindi vinane vilivyosanifishwa vya kuwapo, kutengana na kukutana tena. Vipimo mbalimbali vya tabia vilisimbwa kutokana na uchunguzi; hesabu za uthabiti zilitumia sampuli ndogo za visa vinne, vinane na kumi na vinne. Katika makala ya awali (1970, kur. 54–56), visa vinne vilitumika kwa mapitio ya pamoja ya watazamaji, vinane vilivyochaguliwa kwa nasibu kwa alama za marudio, na kumi na vinne kwa mizani ya tabia ya mwingiliano wa kijamii. Utafiti unataja mizani mitano ya tabia yenye pointi saba na kuelekeza wazi kwenye hati NAPS 00762 kwa maagizo kamili. Kitabu cha baadaye Patterns of Attachment kina viambatisho vinavyotambulika (toleo la 2015, I uk. 316: maagizo kwa mama; II uk. 319: usimbaji wa marudio; III uk. 336: alama za mwingiliano wa kijamii). Dibaji za 1978 na 2015 zilichunguzwa katika dondoo la kurasa 148 la Classic Edition, lakini maandishi kamili ya viambatisho na ulinganifu wake na NAPS 00762 hayajathibitishwa. Dibaji ya awali (1978, kur. xli na xliv) inaeleza kwamba Hali Isiyozoeleka si jaribio la ugawaji kwa nasibu: watoto wote walipitia vipindi kwa mpangilio mmoja. Sura ya mbinu ya kitabu inaeleza watoto wachanga 106 kutoka sampuli ndogo kadhaa, si watoto 56 tu wa makala ya 1970; usimbaji unatofautisha marudio ya tabia, alama za mwingiliano na uainishaji wa kushikamana. Mwongozo wa Waters wa kurasa 18 unaotaja Waters (2002), uliochapishwa na Chuo Kikuu cha Stony Brook, unatoa nyenzo za awali na uzoefu wa baadaye. Unaeleza mizani minne ya msingi yenye pointi saba katika vipindi vya kukutana tena 5 na 8: kutafuta ukaribu, kudumisha mgusano, kuepuka na kupinga; vipindi vyote vinane lazima vizingatiwe. Mwongozo unahitaji video inayoruhusu kukagua tena mfululizo muhimu wa tabia, mafunzo maalumu na makubaliano yaliyorekodiwa na wasimbaji wenye uzoefu. Mizani minne si sawa na vipimo vyote vitano vya tabia ya kijamii vya 1970. Uchunguzi wa moja kwa moja wa nakala ya kurasa 24 ya makala ya awali ya Bowlby (1958, kur. 350–373) unaonyesha kwamba alilinganisha modeli nne kabla ya kupendekeza vipengele vya tabia vya kuzaliwa navyo vinavyoingiliana. Makala ni muunganiko wa kinadharia wa taarifa za kitabibu, etholojia na uchunguzi wa watoto wachanga, bila sampuli tofauti iliyogawanywa kwa nasibu, jedwali jipya la vipimo au uchambuzi wa athari.",
+      "limit": "Hali Isiyozoeleka ni utaratibu wa utafiti, si utambuzi wa kitabibu au tathmini kamili ya malezi. Katika dibaji ya 1978 (uk. xli), waandishi wanasema ni uchunguzi uliosanifishwa, si jaribio lenye matibabu yaliyogawanywa kwa nasibu au udhibiti wa athari za mpangilio. Kurasa xliii–xliv zinasisitiza pia kwamba huenda utaratibu usiwafae watoto wa tamaduni au familia nyingine, na wazazi wenye hofu au wasiotaka kushiriki hawapaswi kushinikizwa. Sampuli ya jumla ya watoto wachanga 106 ya kitabu isichanganywe na N = 56 ya makala ya 1970 au N = 23 ya ulinganisho wa uchunguzi wa nyumbani. Katika kurasa 26–27 za hati ya 1969, waandishi wanakataa kupanga watoto A/B/C kwenye mizani moja ya kushikamana «kwa nguvu zaidi» au «dhaifu zaidi» na kusisitiza kurudia tafiti kwa kujitegemea, fasili za vipimo zinazolingana na kupima umri na tamaduni nyingine. Viambatisho I–III vya kitabu vimetambuliwa kibibliografia lakini havijakaguliwa wala kulinganishwa na NAPS 00762. Nyenzo za awali za usimbaji NAPS 00762 bado hazijasomwa; makala au hati iliyohifadhiwa si maagizo hayo. Sampuli ya 1970 ilikuwa na watoto 56 weupe wa tabaka la kati; baadhi ya makadirio ya uthabiti wa watazamaji au alama yalitegemea visa 4, 8 au 14 tu. Mahusiano makubwa ya uthabiti hayathibitishi moja kwa moja uhalali kwa familia na tamaduni nyingine. Katika kur. 64–65 waandishi wenyewe walionya kuwa uchunguzi mfupi unaweza kupotosha na dhidi ya kupima mapema «nguvu» ya kushikamana. Mwongozo tofauti wa wakati huo NAPS 00762 umetambuliwa lakini haujapatikana; makala haithibitishi alama ya utambuzi ya jumla wala uainishaji unaofaa watoto wote. Opie na wenzake (2021) walipata uthabiti mdogo wa kundi: salama/isiyo salama r = 0.28 (95% CI 0.21–0.35), makundi manne κ = 0.23 (95% CI 0.17–0.29), na dalili za upendeleo wa uchapishaji. Huu si utabiri wa kutegemewa wa mtu binafsi. Mwongozo wa Waters wa 2002 (kur. 1 na 11) unaruhusu kutouainisha uchunguzi ikiwa rekodi au utaratibu umevurugwa au hautoshi; uamuzi usitegemee mwitikio mmoja. Kundi D (kushikamana kusiko na mpangilio) ni nyongeza ya baadaye iliyoelezwa wazi, si sehemu ya mfumo wa awali wa A/B/C. Haya ni maoni ya baadaye ya mbinu na dondoo kutoka kwa mwandishi mwenza, si uundaji upya wa NAPS 00762 au ushahidi wa utambuzi binafsi. Bowlby mwenyewe (1958, kur. 365–366) alisisitiza kwamba modeli ya kietholojia bado ilikuwa pendekezo la utafiti linalohitaji kupimwa. Monotropia ilikuwa ya kimaelezo, bila kudaiwa kuwa maelezo ya kisababishi (uk. 370). Dhahania za kihistoria kuhusu mlezi mmoja anayependelewa hazithibitishi kwamba mtoto anaweza kushikamana na mama wa kibiolojia pekee au kwamba mipango ya makazi au mawasiliano inaweza kuamuliwa kutokana na kipimo kimoja.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Kujifunza kijamii na imani katika uwezo binafsi",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio ya Bandura ya 1961 yalichunguza kuiga mifano maalumu ya watu wazima na watoto katika hali maalumu. Imani katika uwezo binafsi iliundwa baadaye kama dhana tofauti ya kinadharia (1977) inayohitaji kipimo maalumu cha kazi; michango hiyo miwili isichukuliwe kama jaribio moja.",
+      "limit": "Matokeo ya maabara kuhusu kuiga hayaonyeshi kwamba watoto huiga moja kwa moja tabia waliyoiona katika mazingira mengine. Imani katika uwezo binafsi inategemea kazi, uzoefu na mazingira, si sifa ya jumla ya utu.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Nadharia ya kujitawala",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio ya Deci ya 1971 yalilinganisha hali za zawadi katika kazi maalumu. Maendeleo ya baadaye ya nadharia, tafiti za dodoso na uchanganuzi-jumuishi huchunguza aina za motisha, msaada unaohisiwa kwa mahitaji ya kisaikolojia na matokeo ya elimu. Mahusiano ya kitakwimu katika uchanganuzi-jumuishi hayathibitishi moja kwa moja athari ya kisababishi katika darasa fulani.",
+      "limit": "Uhuru wa kuchagua unamaanisha hisia ya umiliki wa matendo yako, si kutokuwepo kwa uongozi wa mwalimu au sheria. Nadharia haimaanishi kwamba zawadi zote zinadhuru au wanafunzi wote huitikia sawa. Vipimo vya motisha, mazingira ya kujifunza, ukuaji, muktadha na maelezo mbadala lazima yazingatiwe kabla ya kutumia matokeo katika mazingira mengine.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Kumbukumbu, kukumbuka bila msaada na mazoezi yenye nafasi",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Ebbinghaus aliendeleza majaribio ya kimfumo ya kumbukumbu. Roediger na Karpicke (2006) walilinganisha kusoma tena na vipimo vya urejeshaji kabla ya tathmini katika nyakati tofauti. Cepeda na wenzake (2006) walichunguza mazoezi yaliyotenganishwa kwa muda katika muunganiko wa kitakwimu. Majaribio, muunganiko wa tafiti na matumizi darasani yana masharti tofauti ya ushahidi.",
+      "limit": "Utendaji mzuri mara tu baada ya mazoezi haumaanishi maarifa yatahifadhiwa kwa muda mrefu. Athari za kujikumbusha hutofautiana kwa kazi, maarifa ya awali, mrejesho na wakati wa tathmini inayofuata. Hakuna pia muda mmoja bora wa jumla kati ya vipindi vya mazoezi. Majaribio ya maandishi au maneno hayawezi kutumiwa moja kwa moja kwa stadi zote au uwezo wa wanafunzi.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Ukuaji wa utambulisho – Erikson na Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Marcia (1966) aliwahoji wanafunzi 86 wa kiume mmoja mmoja na kugawa majibu kwa vigezo vya mgogoro au uchunguzi wa chaguo na kujifunga kwa maamuzi. Alichunguza mahusiano na kazi, malengo na mitazamo; sampuli hiyo haiungi mkono sheria za jumla kuhusu jinsia, utamaduni au maisha yote. Kazi ya Erikson ni muunganiko wa kinadharia na kihistoria, si jaribio la muda mrefu. Mapitio ya karibuni yanaunganisha tafiti za ufuatiliaji na kuchunguza michakato ya utambulisho iliyo thabiti na inayobadilika.",
+      "limit": "Hali ya utambulisho si utambuzi wa kitabibu, aina ya utu wala lebo ya maisha yote. Sampuli ya awali ya Marcia ilikuwa finyu, na vipimo vya awali vilihusu kazi na itikadi miongoni mwa mada nyingine, si utambulisho wote. Utamaduni, majukumu ya kijamii, mahusiano na matukio ya maisha yanaweza kubadili njia za ukuaji; nadharia ya hatua za Erikson isichukuliwe kama ratiba maalumu kwa kila mtu.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Nadharia ya utambulisho wa kijamii",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio ya makundi yaliyoundwa kwa vigezo vidogo huchunguza jinsi uainishaji wa nasibu unavyoweza kuathiri mgawanyo wa zawadi kati ya kundi la mtu na makundi mengine. Tafiti za mazingira halisi na dodoso hupima utambulisho na kanuni za kundi katika hali nyingine; matumizi hayo yanahitaji uthibitishaji tofauti wa kiempiria.",
+      "limit": "Athari za kundi zinategemea mazingira; nadharia ya michakato ya kundi haihalalishi fikra za jumla kuhusu watu binafsi.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Kufuata kundi na ushawishi wa kijamii",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Majaribio ya maabara ya aina ya Asch hupima majibu mbele ya wengi wanaokubaliana. Bond na Smith (1996) waliunganisha seti 133 za kazi zinazolinganishwa kutoka nchi 17 na kuchambua tofauti kwa nyakati na tamaduni; tafiti hizi hazihusu aina zote za utii au ushawishi wa kijamii.",
+      "limit": "Matokeo ya kawaida ya Asch hayawezi kutumiwa kama kiwango kisichobadilika cha jumla cha kufuata kundi. Uchanganuzi-jumuishi wa kazi za aina hiyo unaonyesha tofauti kati ya nchi na vipindi; matokeo ya kundi hayaelezi mtu binafsi.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Upweke na hisia ya kuwa sehemu ya jamii – Weiss, Baumeister na Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Weiss aliunganisha uchambuzi wa mahusiano na wa kisosholojia kueleza aina tofauti za kutengwa. Baumeister na Leary walitathmini matokeo kutoka maeneo kadhaa ya utafiti katika mapitio ya kinadharia, si jaribio moja la kuthibitisha sheria ya jumla. Tafiti za karibuni hupima kando upweke unaohisiwa, ukubwa wa mtandao wa mahusiano, msaada wa kijamii na ubora wa mahusiano. Tafiti za uingiliaji lazima zichunguze mabadiliko ya uzoefu na si ushiriki pekee.",
+      "limit": "Idadi ya marafiki pekee haionyeshi jinsi mtu anavyohisi kuwa sehemu ya jamii. Vipimo vya kijamii huathiriwa na utamaduni, matarajio, namna ya kuuliza maswali na muda. Mahusiano kati ya upweke na afya hayawezi kuhusishwa moja kwa moja na sababu moja, na mahali pa kukutana hapawezi kudhaniwa kuwa na manufaa kwa kila mtu bila tathmini. Muda wa kuwa peke yako, uso au picha havithibitishi upweke.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Unyanyapaa – Goffman, Link na Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Kitabu cha Goffman cha 1963 kilikuwa uchambuzi wa kisosholojia na wa kutafsiri mwingiliano na uainishaji, si jaribio lililodhibitiwa. Link na Phelan (2001) walipitia tafiti na kuboresha modeli ya dhana. Mapitio na tafiti za baadaye kuhusu unyanyapaa wa kimuundo huchambua mitazamo, ubaguzi na sheria kando. Aina hizo za data zisichanganywe, na modeli lazima ipimwe kwa vipimo maalumu na mazingira halisi ya kijamii.",
+      "limit": "Mfumo wa kinadharia hauthibitishi kwamba kila kauli ya jumla kuhusu kundi husababisha ubaguzi halisi au kwamba mtu fulani amekubali unyanyapaa ndani ya nafsi yake. Utambuzi wa kitabibu unaweza kuwezesha msaada lakini pia kuamsha imani hasi; mazingira ni muhimu. Unyanyapaa si kisawe cha utambuzi wa kitabibu, kutofautiana na kanuni za jamii au kila kutokubaliana, na mifumo ya kundi haihamishwi moja kwa moja kwa mtu binafsi.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Migogoro ya pamoja – kutoka kwa Lindemann hadi utafiti wa 22 Julai",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Uchambuzi wa nyaraka za kihistoria unatofautisha tukio lililorekodiwa, tathmini za wakati huo na kumbukumbu za baadaye. Tafiti za muda mrefu hulinganisha mahojiano na vipimo vya nyakati tofauti; sampuli lazima zielezwe kwa kiwango cha majibu, waliopotea katika ufuatiliaji, mizani na washiriki halisi. Hobfoll na wenzake (2007) walitegemeza kanuni tano kwenye muunganiko wa tafiti na makubaliano ya wataalamu wa kimataifa, si jaribio moja la nasibu linalothibitisha kila uingiliaji. Utafiti wa Utøya wa NKVTS huchunguza mifumo ya makundi, si utambuzi wa kitabibu wa watu binafsi.",
+      "limit": "Uchunguzi wa Lindemann wa 1944 hauwezi kuwa modeli ya jumla ya kila njia ya kukabiliana na kiwewe. Watu walioathiriwa na tukio moja wanaweza kuwa na uzoefu tofauti sana; wastani au asilimia si utabiri wa mtu binafsi. Maeneo ya kumbukumbu, nyaraka za habari na simulizi ni nyaraka za kihistoria badala ya vipimo vya kitabibu. Kufikia huduma hakumaanishi mahitaji yametimizwa, na kukosa msaada hakuthibitishi kukosekana kwa dhiki.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Ustahimilivu na mambo yanayolinda",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Kundi la utafiti wa muda mrefu wa Kauai la Werner na Smith lilianza na watoto 698 waliozaliwa 1955. Utafiti wa awali wa Werner, Bierman na wenzake (1968) ulichambua watoto 866 wenye umri wa miaka kumi; kwa mujibu wa muhtasari wa mchapishaji wa awali, ulihusisha watoto waliozaliwa 1955 na sampuli tofauti ya 1956. Hii ni sampuli tofauti ya uchambuzi na kundi la awali la 698. Katika taarifa ya wakati huo ya 1989 (Scientific American, uk. 106), Werner anatofautisha mimba 2,203 zilizosajiliwa 1954–1956, vifo vya vijusi 240 na watoto 1,963 waliozaliwa hai katika miaka hiyo mitatu; 698 inahusu waliozaliwa 1955 pekee. Uk. 110 anaripoti kwamba juhudi za kutafuta washiriki zilizoanza 1985 ziliwapata wanakundi 545, wakiwemo 62 kati ya watoto 72 wa hatari kubwa waliokuwa wameainishwa kuwa wastahimilivu. Werner (1993, kur. 504–507) anaeleza kundi la hatari kubwa la 201, kati yao 72 walikuwa na njia nzuri za ukuaji. Watafiti walifuatilia tangu kuzaliwa hadi umri wa miaka 1, 2, 10, 18 na 32 kwa kutumia mahojiano yenye muundo wa sehemu katika utu uzima na rekodi za umma. Werner (1993, kur. 505–506) alifafanua kipimo cha kukabiliana na maisha ya utu uzima kwa tathmini za washiriki kuhusu kazi, mahusiano na ustawi pamoja na rekodi za jamii. Hiki ni kipimo changamani cha kihistoria, si mizani ya jumla ya ustahimilivu. Werner (1993, kur. 508–510) pia anaeleza uchambuzi wa njia za mahusiano kwa vigezo fiche kuhusu hali za awali, msaada na kukabiliana. Anamnukuu Lohmöller (1984), ambaye kazi yake ya mbinu ni sehemu ya mapokeo ya PLS ya modeli za vigezo fiche. Rejea inaonyesha familia ya mbinu, si kikadiriaji, vipimo vya udhibiti au thamani za vigezo zilizotumiwa Kauai. Kitabu cha 1982 hakihusu matokeo ya umri wa miaka 32; michoro ya kina inaelekezwa kwa Werner na Smith (1992). Cornell University Press inaeleza watu 505 katika uchunguzi wa utu uzima wa kitabu cha 1992, lakini hii si moja kwa moja idadi ya walio hai au waliohojiwa kila wakati. Utafiti ulikuwa wa uchunguzi, si jaribio la uingiliaji lenye ugawaji kwa nasibu. Zalta na wenzake (2021), kwa upande mwingine, wanahusu mahusiano kati ya msaada na PTSD kwa watu wazima waliokabiliwa na kiwewe.",
+      "limit": "Katika utafiti wa Kauai, 698 ni kundi la waliozaliwa 1955 (uchambuzi wa 1968 wa watoto wenye miaka kumi ulijumuisha 866 waliozaliwa 1955 na waliochaguliwa kutoka 1956), 201 ni kundi lililofafanuliwa la hatari kubwa, na 72 ni watoto wastahimilivu ndani ya kundi hilo; 72/698 si «sehemu ya watoto wastahimilivu» ya utafiti. Werner (1993) aliripoti data za ufuatiliaji wa utu uzima kwa 88% ya kundi wastahimilivu la hatari kubwa, 90% ya akina mama vijana na 80% ya vijana wa hatari kubwa wenye matatizo makubwa ya awali; hizi ni asilimia za makundi maalumu, si ufuatiliaji kamili wa kundi lote. Uchambuzi wa njia ni wa uchunguzi na hauwezi kutenga athari za kisababishi za msaada, hulka au shule. Bila maandishi kamili ya kiambatisho I cha Werner na Smith (1992), utekelezaji wa PLS, ulinganifu au uteuzi wa modeli, ushughulikiaji wa data zinazokosekana na migawo ya njia haviwezi kuthibitishwa. Werner alisisitiza mwaka 1993 (kur. 513–514) kwamba njia hizo za ukuaji hazikuwa matokeo ya uingiliaji uliotathminiwa na kwamba hali za utotoni zinazotegemea utamaduni zinaweka mipaka kwa matumizi ya jumla. Kupotea kwa washiriki, vigezo vya hatari na matokeo pamoja na mambo yanayochanganya uchambuzi lazima yazingatiwe. Vigezo vya «kukabiliana vizuri katika utu uzima» vilijumuisha pia makosa ya sheria yaliyorekodiwa, kushindwa kutimiza wajibu wa kutoa matunzo, matatizo ya matumizi ya vileo au dawa na matatizo ya akili kama matokeo hasi (Werner 1993, uk. 506). Viashiria hivi vinatofautiana katika uhalali wa kipimo, vinaathiriwa na taasisi na maadili ya kihistoria na haviwezi kutumiwa kutambua kitabibu, kupanga kwa daraja au kutabiri ustahimilivu wa mtu. Mchapishaji wa kitabu cha 1992 anaeleza watu wazima 505; katalogi ya National Library of Medicine inaita 614 «waliozaliwa», ilhali makala ya Werner ya 1993 inaripoti watoto 698 waliozaliwa. Tasnifu za pili zinaeleza 614 walioendelea kuwa hai na 505 waliofuatiliwa, lakini sura ya mbinu ya kitabu haijathibitisha hilo. Asilimia ya jumla ya waliobaki au idadi ya vifo haiwezi kubainishwa kutokana na tarakimu hizi. Makala ya Werner (1989, uk. 110) inaripoti watu 545 waliopatikana katika ufuatiliaji wa awali wa utu uzima; si lazima wawe wale 505 wa uchambuzi wa 1992, wala hii si hesabu kamili ya waliopotea. Zalta na wenzake (2021): msaada/PTSD r = −0.27 katika tafiti za wakati mmoja na −0.25 za muda mrefu kwa watu wazima, zenye utofauti mkubwa; si ushahidi wa kisababishi wa ustahimilivu kwa watoto.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Usalama baada ya mgogoro – Hobfoll na huduma ya kwanza ya kisaikolojia",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Utafiti wa huduma unaweza kutofautisha hatari halisi ya kimwili, usalama unaoripotiwa na mtu, uzoefu wa taarifa zinazotabirika na msaada uliowafikia watu kwa kweli. Vipimo hivi lazima vichunguzwe tofauti. Mfumo wa Hobfoll wa 2007 unategemea mapitio na makubaliano kuhusu kanuni za jumla, si jaribio la nasibu la kila kanuni. Mwongozo wa WHO wa 2011 unatoa maelekezo ya vitendo ya kikanuni, ilhali utafiti wa NKVTS baada ya 22 Julai unaripoti mawasiliano ya kuwafikia watu na mahitaji yasiyotimizwa.",
+      "limit": "Mawasiliano ya heshima hayawezi kuchukua nafasi ya usalama halisi au huduma zinazopatikana. Mtu anaweza kuhisi kutokuwa salama hata hatari iliyoonekana ikipungua, au kinyume chake. Huduma ya kwanza ya kisaikolojia isichanganywe na tiba ya kukabili kumbukumbu za kiwewe, mazungumzo ya lazima ya kuchambua tukio au utambuzi binafsi wa kitabibu. Miongozo haithibitishi kwamba uingiliaji fulani ulifanya kazi kwa kila aliyeathiriwa.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Vurugu na matatizo – udhibiti wa kulazimisha na kukabiliwa kwa muda mrefu",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Watafiti lazima warekodi kando matukio yenye tarehe, mifumo inayowezekana inayorudiwa, hali za usalama na huduma zinazopatikana. Kitabu cha Stark cha 2007 ni kazi ya kiempiria na kinadharia inayochambua visa na taasisi; mfumo wake si kanuni ya moja kwa moja ya ushahidi katika visa binafsi. NKVTS inachunguza vurugu zinazoendelea kupitia tafiti za afya na ubora wa maisha, ilhali vyanzo vya WHO vinaweka matatizo katika mazingira mapana ya usalama na huduma. Uchambuzi wa mifumo inayowezekana unahitaji vyanzo vilivyoandikwa na kuzingatia maelezo mbadala.",
+      "limit": "Udhibiti wa kulazimisha hauwezi kutumiwa kutangaza mtu aliyetajwa kuwa mtendaji wa vurugu, na kukosekana kwa aina moja ya jeraha hakuthibitishi kukosekana kwa madhara mengine. Tabia kama ukimya, kuwa macho au hasira si maalumu na haziwezi kuthibitisha kukabiliwa na vurugu, utambuzi wa kitabibu au wajibu. Uchambuzi wa afya ya akili hauchukui nafasi ya ulinzi wa dharura, uchunguzi au tathmini ya kisheria ya ushahidi. Hakuna msingi wa kudai kwamba wote walioathiriwa wana miitikio au mustakabali sawa.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Huzuni ya kufiwa – kutoka modeli za hatua hadi modeli ya michakato miwili",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Kitabu cha Kübler-Ross cha 1969 kilitokana na mazungumzo ya kitaamuli na kina umuhimu wa kihistoria, lakini hakithibitishi ratiba ya jumla kwa waliofiwa. Stroebe na Schut (1999) walipendekeza modeli ya kinadharia kwa kupitia maandiko ya awali kuhusu huzuni ya kufiwa na kukabiliana nayo; kazi za baadaye zilijadili matokeo ya kiempiria yanayounga mkono na yanayopinga. Ufuatiliaji kwa muda, tafiti maalumu za tamaduni na kutofautisha huzuni ya hasara na miitikio ya kiwewe vinahitajika kuchunguza modeli.",
+      "limit": "Modeli ya michakato miwili ni mfumo usiothibitisha kwamba kila mtu lazima apishane kati ya michakato kwa namna fulani. Miitikio inaweza kutofautiana sana kulingana na mahusiano, utamaduni na mazingira ya hasara. Huzuni ya kawaida ya kufiwa si moja kwa moja tatizo la akili; matatizo makali yanayoendelea yanahitaji tathmini huru ya kitabibu. Mifano ya elimu isitumike kuhukumu au kupanga waliofiwa halisi kwa daraja.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Tiba ya kiutambuzi na tiba ya kiutambuzi-tabia",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Beck (1963) alichunguza wagonjwa 50 wenye unyogovu (wanaume 16 na wanawake 34 wenye miaka 18–48), akiwalinganisha na wagonjwa 31 wa magonjwa ya akili wasio na unyogovu. Taarifa zilitokana hasa na maelezo yake mwenyewe yaliyoandikwa kwa mkono katika tiba ya kisaikolojia na uchanganuzi wa kisaikolojia, pamoja na taarifa za wagonjwa kuhusu yaliyopita. Huu ulikuwa utafiti wa uchunguzi wa kitabibu, si jaribio la matibabu la nasibu. Kovacs na wenzake (1981) walichunguza watu wazima 44 wenye unyogovu waliopata tiba ya kiutambuzi au imipramine kwa wiki 12; watu 35 waliokamilisha utaratibu walishiriki katika ufuatiliaji wa mwaka mmoja katika mazingira ya kawaida. Cuijpers na wenzake (2023) walichambua majaribio 409 ya nasibu kuhusu unyogovu. Utafiti tofauti wa Rush, Kovacs, Beck, Weissenburger na Hollon (1981, Journal of Affective Disorders 3:221–229) ulichunguza wagonjwa 35 waliopata tiba ya kiutambuzi au imipramine. Uchanganuzi wa paneli wenye mahusiano ya muda yanayovukana ulitathmini mpangilio wa mabadiliko katika dhana ya nafsi, kukata tamaa, hali ya hisia, motisha na dalili za kimwili katika wiki 1–4. Huu ni uchambuzi wa michakato inayowezekana wakati wa matibabu, si mpangilio uleule wa ufuatiliaji wa mwaka mmoja wa Kovacs na wenzake (1981). Makala ya awali ya Rush, Beck, Kovacs na Hollon ya 1977 katika Cognitive Therapy and Research 1(1):17–37 iliripoti watu 41 waliogawanywa 19/22. Wakati wa kuingia, waombaji 110 walitathminiwa kwa kina na 41 wakajumuishwa (kur. 22–23). Ugawaji unaelezwa kuwa wa nasibu lakini ulizuiwa na upatikanaji wa wataalamu wa tiba na ulifanywa kabla ya tathmini kamili ya kitabibu (uk. 23). Watathmini walijua matibabu yaliyotolewa (uk. 23); matibabu yalitofautiana kwa kiasi cha mawasiliano (hadi vikao 20 vya dakika 50 vya tiba ya kiutambuzi dhidi ya hadi mashauriano 12 ya dawa ya takriban dakika 20, uk. 24). Makala ya 1977 (uk. 25) inaonyesha kwamba 18 kati ya 19 wa tiba ya kiutambuzi na 14 kati ya 22 wa imipramine walikamilisha matibabu, jumla 32. Hata hivyo, Kovacs na wenzake (1981, muhtasari wa awali wa mchapishaji) wanaripoti 44 walioanza na 35 waliokamilisha utaratibu katika ufuatiliaji wa mwaka mmoja. Sampuli 41/32 na 44/35 haziwezi kuelezwa kuwa makundi yaleyale kabisa bila kiungo kilichorekodiwa cha uandikishaji na uondoaji wa washiriki. Rush, Beck, Kovacs, Weissenburger na Hollon (1982, American Journal of Psychiatry 139:862–866) waliripoti katika muhtasari wa awali ulinganisho wa tiba ya kiutambuzi na imipramine kwa wagonjwa 35 wenye unyogovu wa upande mmoja bila saikosi kwa takriban wiki 11, huku kukata tamaa na dhana ya nafsi zikiwa matokeo makuu. Hili ni chapisho la tatu la uchambuzi kutoka kundi lilelile, tofauti na tafiti za 1981 za matokeo ya mwaka mmoja na mpangilio wa dalili. Katika makala ya 1977, waliokamilisha tiba ya kiutambuzi walipata wastani wa vikao 15.3 kwa wiki 10.90, ilhali waliokamilisha dawa walipata wiki 10.86 za matibabu na mashauriano mafupi ya kila wiki. Utaratibu wa kihistoria wa imipramine ulipanga kuongeza kipimo cha dawa na baadaye kukipunguza katika wiki mbili za mwisho (uk. 24); unaeleza mpango, si vipimo halisi vya kila mgonjwa, wala si ushauri wa kuagiza dawa. Vikao vya tiba ya kiutambuzi vilirekodiwa, wataalamu walisimamiwa kila wiki na rekodi zilizochaguliwa zilikaguliwa kwa kujitegemea kwa kufuata mwongozo (uk. 25); hatua hizi hazichukui nafasi ya tathmini ya matokeo bila kujua kundi la matibabu.",
+      "limit": "Sampuli ya kitabibu ya Beck (1963) ilikuwa finyu kijamii, hasa wagonjwa wa tabaka la kati na la juu katika tiba ya kisaikolojia. Mwandishi mwenyewe alitaja hatari ya upendeleo na ushawishi katika maelezo yaliyoandikwa kwa mkono; tofauti za maudhui ya mawazo hazikuthibitisha kwamba mawazo yalisababisha unyogovu. Cuijpers na wenzake (2023) walipata athari za tiba ya kiutambuzi-tabia kwa unyogovu dhidi ya hali za udhibiti (g = 0.79), lakini utofauti mkubwa (I² = 85%), athari ndogo katika tafiti zenye hatari ndogo ya upendeleo (g = 0.60) na baada ya kurekebisha upendeleo wa uchapishaji (g = 0.47). Tofauti dhidi ya tiba nyingine za kisaikolojia ilikuwa ndogo sana (g = 0.06), muhimu kitakwimu katika uchambuzi mkuu lakini si thabiti katika uchambuzi mwingi wa unyeti. Katika jaribio dogo la Kovacs na wenzake (1981), ni 35 kati ya 44 tu walioingia katika ufuatiliaji wa mwaka mmoja; tofauti moja ya taarifa binafsi ilikuwa muhimu kitakwimu, nyingine kati ya makundi hazikuwa hivyo. Hakuna matokeo yanayothibitisha ufanisi wa jumla au tiba inayotolewa na History Go. Rush na wenzake (1981) waliripoti kwamba mabadiliko ya kukata tamaa, dhana ya nafsi na hali ya hisia kwa kawaida yalitangulia mabadiliko ya motisha na dalili za kimwili kwa wagonjwa wa tiba ya kiutambuzi. Walieleza matokeo kuwa yanaendana na dhahania ya mchakato wa kiutambuzi, si uthibitisho, na wakaomba udhibiti zaidi wa placebo au orodha ya kusubiri. Tafiti za Rush na ufuatiliaji wa mwaka mmoja wa Kovacs zote zinataja watu 35; bila maandishi kamili yaliyokaguliwa na majedwali ya mtiririko wa uandikishaji, haiwezi kuthibitishwa kuwa zilitumia sampuli ndogo ileile. Katika makala ya 1977, 1 kati ya 19 wa tiba ya kiutambuzi na 8 kati ya 22 wa imipramine waliacha; tofauti ya alama za unyogovu lazima itafsiriwe kwa kuzingatia tofauti za kuacha, watathmini waliojua matibabu na kiasi kisicho sawa cha mawasiliano. Waandishi walijadili upendeleo huo katika kur. 32–35. Makala inaripoti N = 41, ilhali Kovacs na wenzake (1981) wanaripoti N = 44 mwanzoni mwa kundi la jaribio na ufuatiliaji lililoripotiwa baadaye; haijaandikwa kwamba ni sampuli ileile kamili, na tofauti haiwezi kuainishwa moja kwa moja kama wagonjwa watatu wapya au kupotea fulani. Taarifa zote zina tofauti ya tisa kati ya walioanza na waliokamilisha, lakini hii haithibitishi sababu sawa za kuacha au utambulisho sawa wa washiriki. Mwaka 1977 idadi ya waliokamilisha kwa makundi ilikuwa 18 na 14; idadi ya kuanza na kukamilisha kwa makundi katika makala ya 1981 haiwezi kuthibitishwa kutokana na muhtasari wa mchapishaji. Muhtasari wa 1982 unaripoti nafuu kubwa zaidi ya kukata tamaa na nafuu pana zaidi ya dhana ya nafsi katika tiba ya kiutambuzi kuliko imipramine. Hata kwa N = 35 sawa na makala mbili za 1981, ulinganifu wa wagonjwa haujathibitishwa. Idadi za awali za makundi, uteuzi, utofauti wa matokeo, ushughulikiaji wa waliopotea na modeli za vipimo hazijakaguliwa katika maandishi kamili; tofauti za kitakwimu hazithibitishi kwamba kubadili mawazo ndiyo sababu iliyotengwa ya nafuu. Rush na wenzake (1977) walitumia alama ya mwisho iliyorekodiwa ya unyogovu katika uchambuzi wa mwisho kwa walioacha mapema, huku idadi ya vipimo halali ikitofautiana kati ya mizani. Waliripoti watu 38 waliofuatiliwa baada ya takriban miezi mitatu na sita; hii itofautishwe na 32 waliokamilisha na sampuli za baadaye za watu 35. Katika makala ya 1977, kukomesha imipramine kulilingana na sehemu ya mwisho ya tathmini ya wiki 12. Uk. 27 watafiti wanataja ongezeko la wastani wa BDI wa kundi la dawa kwa 2.43 kati ya wiki 10 na 12, hasa kutokana na kisa kimoja cha kuzorota, na wanauliza kama kupunguza kipimo kulichangia. Huu ni ukosefu maalumu wa uhakika katika ulinganisho wa dawa, si uthibitisho wa athari ya kisababishi ya kupunguza kipimo. Usimamizi kwa mwongozo na rekodi zinaunga mkono kwa kiasi uaminifu wa utekelezaji, lakini haziondoi mawasiliano yasiyo sawa, kukosekana kwa tathmini iliyofichwa au tofauti za kuacha.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ],
+      "translation_note": "Mpango wa kihistoria wa vipimo vya dawa umefupishwa; rejea chanzo cha awali kwa maelezo ya utaratibu wa kihistoria."
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Historia ya taasisi za tiba ya magonjwa ya akili – Gaustad, Dikemark na Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Historia ya usanifu, maandishi ya sheria, nyaraka, vitu vya makumbusho na vyanzo vyenye tarehe hutumiwa kuchunguza taasisi katika mazingira yake ya kihistoria. Oslo byleksikon inaandika kufunguliwa kwa Gaustad mwaka 1855, makumbusho ya Dikemark yanaeleza shughuli tangu 1905, na historia ya Vinderen inahusishwa na ufundishaji wa chuo kikuu tangu 1926. Mwongozo wa WHO unachambuliwa kama pendekezo la kikanuni la mpangilio wa huduma, si ushahidi wa kiempiria wa athari za kila mageuzi. Nyaraka za taasisi lazima ziongezwe mitazamo ya wagonjwa na tafiti huru.",
+      "limit": "Jengo au sheria inaonyesha kilichopangwa au kudhibitiwa, si lazima jinsi kila mgonjwa alivyotibiwa au kupata uzoefu wa huduma. Matibabu ya kihistoria yasiwasilishwe kama viwango vya sasa. Haki za kisheria zinaweza kuelezwa katika elimu bila kuamua kama kulazimisha kulikuwa halali katika kisa fulani. Modeli ya historia ya taasisi haiwezi kutambua watu kitabibu wala kuwahusisha wagonjwa na uzoefu maalumu bila nyaraka.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modeli ya kibayolojia, kisaikolojia na kijamii",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Tathmini ya taaluma mbalimbali na tafiti zinazopima vigezo maalumu vya kibayolojia, kisaikolojia na kijamii; mfumo lazima ugeuzwe kuwa dhahania zinazopimika kabla ya kupimwa kiempiria.",
+      "limit": "Makala ya awali ya Engel ya 1977 inapendekeza mfumo unaounganisha utafiti na huduma za kitabibu, si mgawanyo uliothibitishwa wa ushawishi wa kisababishi kati ya mambo ya kibayolojia, kisaikolojia na kijamii. Kila dai maalumu la sababu au matibabu linahitaji data zake na kipimo kilichofafanuliwa cha modeli.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Matibabu na utunzaji – kutoka mahusiano ya uuguzi hadi huduma zilizoratibiwa",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Historia ya taaluma inalinganisha nadharia ya Peplau ya 1952, makala ya mpango wa Engel ya 1977 na mpangilio wa huduma wa baadaye. Tafiti za utendaji halisi lazima zibainishe nani alitoa msaada gani, mwendelezo, kuvunjika kwa ushirikiano, uzoefu wa wagonjwa na matokeo yanayopimika. Mwongozo wa WHO na njia za huduma za Norway zinaeleza mifumo inayopendekezwa; si tafiti za matokeo za nasibu za kila aina ya utunzaji.",
+      "limit": "Nadharia ya uuguzi haiwezi kuchukuliwa kuwa sababu iliyothibitishwa ya nafuu kwa wagonjwa wote. Matibabu na utunzaji vinaingiliana lakini havifanani, na nia nzuri haithibitishi ubora. Wajibu wa kisheria, utendaji wa kitaaluma na hadhi inayohisiwa vinahitaji tathmini tofauti. Kadi hii haitoi mapendekezo ya matibabu binafsi wala hukumu za uhalali wa kulazimisha.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Uingiliaji kati wakati wa mgogoro – kutoka Lindemann na Caplan hadi huduma za kisasa",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Linganisha tarehe za awali za uchapishaji na aina za maarifa kutoka kila chanzo: uchunguzi wa kitabibu (Lindemann), mpango wa kitaaluma (Caplan), muunganiko wa tafiti na makubaliano ya wataalamu (Hobfoll), mwongozo wa kikanuni (WHO). Tathmini ya huduma inahitaji data tofauti kuhusu usalama, upatikanaji, ridhaa, msaada halisi, rufaa, waliopotea katika ufuatiliaji na njia za mabadiliko kwa muda. Maelezo ya njia za mawasiliano si upangaji wa kipaumbele wa matibabu kwa mtu binafsi.",
+      "limit": "Dhana ya mgogoro wala kanuni iliyochapishwa si utambuzi wa mtu au sheria ya kile kila mtu anahitaji. Uchambuzi wa lazima wa hisia uliosanifishwa hauwezi kulinganishwa na huduma ya kwanza ya kisaikolojia. Viashiria vya mawasiliano ya muda mfupi havithibitishi athari za muda mrefu. Miongozo ya WHO ni ya kikanuni na haichukui nafasi ya utaalamu wa kitabibu, huduma za eneo husika au tafiti zinazoweza kuthibitishwa za ufanisi.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Wajibu na ushiriki wa mgonjwa – kutoka nafasi ya mgonjwa hadi maamuzi ya pamoja",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Uchambuzi wa majukumu wa Parsons na kazi za dhana za Charles na wenzake zinachunguzwa kama modeli za kihistoria, kikanuni na kisosholojia. Mahojiano ya kitaamuli yanaweza kuangazia uzoefu wa wagonjwa; tafiti za rekodi na mipango ya huduma zinaandika hatua za maamuzi; dodoso huchunguza mifumo. Dai kwamba ushiriki unaathiri matokeo ya tiba linahitaji mipangilio tofauti inayoshughulikia uteuzi na maelezo mbadala.",
+      "limit": "Jukumu la mgonjwa la Parsons lilieleza lengo maalumu la kijamii na kitaaluma, si kila mgonjwa au utamaduni. Modeli ya 1997 iliundwa katika mazingira ya kufanya maamuzi ya kitabibu na haiwezi kuchukuliwa moja kwa moja kama utafiti wa matokeo ya huduma za afya ya akili. Ushiriki unaohisiwa, mamlaka halisi ya maamuzi na haki rasmi ni mambo matatu tofauti. Kadi hii haiamui uwezo wa mtu wa kutoa ridhaa au mahitaji yake.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Muungano wa kitiba – Rogers, Bordin na uhusiano katika tiba",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Makala ya Rogers ya 1957 ni muundo wa kinadharia badala ya jaribio la nasibu la masharti sita. Bordin (1979) anatoa mfumo wa dhana. Flückiger na wenzake (2018) waliunganisha tafiti huru 295 zenye zaidi ya wagonjwa 30,000 na kupata uhusiano chanya kati ya muungano na matokeo. Tathmini za muda mrefu na udhibiti wa nafuu ya mapema zinahitajika kuchunguza mpangilio wa muda. Maelezo ya Norway ya tiba ya mtandaoni inayoongozwa na mtaalamu yanaeleza aina ya huduma, si ubora wa mahusiano unaohisiwa na mtu.",
+      "limit": "Uhusiano kati ya muungano na matokeo kwa msingi wake ni uhusiano wa kitakwimu na hauthibitishi kwamba muungano peke yake unasababisha nafuu. Nafuu ya mapema inaweza pia kuathiri alama za muungano. Vipimo na aina tofauti za matibabu huleta utofauti. Samani, simu za video au uchunguzi bila mitazamo ya washiriki haviwezi kuthibitisha ubora wa uhusiano fulani wa kitiba. Kadi hii haitathmini mtaalamu au mgonjwa aliyetajwa.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
