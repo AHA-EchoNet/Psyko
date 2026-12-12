@@ -256,6 +256,26 @@ for(const [name,engine,options] of [
    await page.locator('#knowledge-query').fill('tanke eller fakta');
    await page.locator('#knowledge-kind').selectOption('tool');
    assert.ok(await page.locator('[data-knowledge-open="tool:tanke_fakta_v1"]').isVisible());
+   // Direct original-entry links must return to the same local search, not the general list.
+   for(const [queryText,kind,id] of [
+     ['tanke eller fakta','tool','tanke_fakta_v1'],
+     ['katastrofetanke','phenomenon','katastrofetanke'],
+     ['tilknytning','theory','tilknytning'],
+     ['Forklar utvikling og læring','academy','laring']
+   ]){
+     await page.locator('#knowledge-query').fill(queryText);
+     await page.locator('#knowledge-kind').selectOption(kind);
+     const key=kind+':'+id;
+     await page.locator('[data-knowledge-open="'+key+'"]').click();
+     await page.locator('[data-psych-back="knowledge-result"]').click();
+     assert.equal(await page.locator('#knowledge-query').inputValue(),queryText);
+     assert.equal(await page.locator('#knowledge-kind').inputValue(),kind);
+     assert.ok(await page.locator('[data-knowledge-open="'+key+'"]').isVisible());
+   }
+   await openDirectory(page);
+   await page.locator('[data-open-knowledge]').click();
+   assert.equal(await page.locator('#knowledge-query').inputValue(),'','a new search starts empty');
+
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
    await openDirectory(page);
    await page.locator('[data-psych-action="library"]').click();
@@ -753,6 +773,19 @@ for(const [name,engine,options] of [
      assert.ok(await page.locator('[data-map-content="'+id+'"]').isVisible());
      assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
    }
+   // Return to the exact map panel after reading an original reflection.
+   for(const [panel,selector] of [['details','[data-psych-map-open]'],['timeline','[data-psych-map-timeline-open]']]){
+     await page.locator('[data-map-panel="'+panel+'"]').click();
+     await page.locator(selector).first().click();
+     assert.ok(await page.locator('.psychology-room-workbench-detail').isVisible());
+     await page.locator('[data-psych-back="inner-map:'+panel+'"]').click();
+     assert.equal(await page.locator('[data-map-panel="'+panel+'"]').getAttribute('aria-pressed'),'true');
+     assert.ok(await page.locator('[data-map-content="'+panel+'"]').isVisible());
+     await page.locator(selector).first().click();
+     await page.locator('[data-psych-open-map]').click();
+     assert.equal(await page.locator('[data-map-panel="'+panel+'"]').getAttribute('aria-pressed'),'true');
+     assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   }
    await page.locator('[data-map-panel="map"]').click();
    assert.equal(await page.locator('[data-map-content]:visible').count(),0);
    assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
@@ -982,6 +1015,29 @@ for (const [name,engine,options] of [
    assert.equal(await page.locator('[data-journey-theory]').count(),1);
    await page.locator('[data-journey-workbench]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
+   const draftStorage = await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const firstAnswer=page.locator('input[name="situation_choice"]').first();
+   const firstValue=await firstAnswer.getAttribute('value');
+   await firstAnswer.check();
+   await page.locator('[data-workbench-next]').click();
+   await page.locator('input[name="thoughts_choice"]').first().check();
+   const thoughtValue=await page.locator('input[name="thoughts_choice"]:checked').getAttribute('value');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await openDirectory(page);
+   await page.locator('[data-workspace-id="workbench"]').click();
+   assert.match(await page.locator('[data-workbench-step]').innerText(),/2 av 6/);
+   assert.equal(await page.locator('input[name="thoughts_choice"]:checked').getAttribute('value'),thoughtValue);
+   await page.locator('[data-workbench-prev]').click();
+   assert.equal(await page.locator('input[name="situation_choice"]:checked').getAttribute('value'),firstValue);
+   page.once('dialog',dialog=>dialog.dismiss());
+   await page.locator('[data-workbench-discard]').click();
+   assert.ok(await page.locator('input[name="situation_choice"]:checked').count());
+   page.once('dialog',dialog=>dialog.accept());
+   await page.locator('[data-workbench-discard]').click();
+   assert.equal(await page.locator('#psychologyRoomWorkbenchForm input:checked').count(),0);
+   assert.ok(await page.locator('[data-workbench-discard]').isHidden());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),draftStorage);
+
    await openDirectory(page);
    await page.locator('[data-workspace-id="tests"]').click();
    await page.locator('[data-test-id="stressprofil_kort_v1"]').click();

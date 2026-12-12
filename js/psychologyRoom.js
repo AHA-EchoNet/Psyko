@@ -32,11 +32,17 @@
     ? new URL("../", document.currentScript.src).href : null;
   const catalogFields = { tests: "tests", exercises: "exercises", textConfig: "terms",
     phenomena: "phenomena", tools: "tools", paths: "paths", theories: "theories", academy: "modules" };
+  // Valid public catalogs remain available during retries, in memory only.
+  const loadedCatalogs = new Map();
   let dataCache = null;
   let pendingLoad = null;
   let activeSection = "home";
   let activeWorkspace = "home";
   let activeMapPanel = null;
+  // Unsaved workbench answers live only in the current page's memory.
+  let workbenchDraft = null;
+  // Only the current search return context, never saved or sent anywhere.
+  let knowledgeReturn = null;
   const WORKSPACE_TITLES = Object.freeze({"phenomena":"Fenomenleksikon","theories":"Psykoteori","academy":"PsykoAkademiet","library":"Forskningsbiblioteket","knowledge":"PsykoAI","lab":"Psykologilaboratoriet","workbench":"Tankeverkstedet","relationships":"Relasjonsrommet","tools":"Refleksjonsverktøy","exercises":"Øvelser","paths":"7-dagersløp","journal":"Fri refleksjon","tests":"Frivillig innsjekk","profile":"Min oversikt","inner-map":"Mitt indre kart","life":"Min livshistorie","development":"Min utvikling"});
 
   function readJson(key, fallback) {
@@ -58,6 +64,7 @@
   }
 
   async function fetchJsonSoft(key, url, fallback, errors) {
+    if (loadedCatalogs.has(key)) return loadedCatalogs.get(key);
     try {
       const res = await fetch(dataRoot ? new URL(url, dataRoot).href : url, { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -66,6 +73,7 @@
           (key === "theories" && (!Array.isArray(value.chapters) || !value.chapters.length))) {
         throw new Error("Invalid or empty catalog");
       }
+      loadedCatalogs.set(key, value);
       return value;
     } catch (err) {
       errors[key] = true;
@@ -371,6 +379,7 @@
           else renderTheoryList();
         }
         else if (target === "relationships") renderRelationships();
+        else if (target === "knowledge-result") renderKnowledge(true);
         else if (target === "knowledge") renderKnowledge();
         else if (target === "library") renderResearchLibrary();
         else if (target === "lab") renderLaboratory();
@@ -391,6 +400,7 @@
         else if (target === "archive") renderReflectionArchive();
         else if (target === "theme-journeys") renderThemeJourneys();
         else if(target.startsWith("theme:")){const [group,stage="experience",id=""]=target.slice(6).split("|").map(decodeURIComponent);renderThemeJourney(group,stage,id);}
+        else if(target.startsWith("inner-map:"))renderInnerMap(target.slice(10));
         else if(target==="inner-map")renderInnerMap();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -1002,11 +1012,11 @@
     });
     document.querySelectorAll("[data-psych-map-timeline-open]").forEach((button) => {
       button.addEventListener("click", () =>
-        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open")));
+        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open"), "inner-map:timeline"));
     });
   }
 
-  function renderInnerMap() {
+  function renderInnerMap(returnPanel = null) {
     setActiveSection("profile", "inner-map");
     const selected = getInnerMapModel();
     const selectedIds = new Set(selected.map((entry) => entry.id));
@@ -1091,7 +1101,8 @@
       tools.forEach(tool => tool.setAttribute("aria-pressed", String(tool.dataset.mapPanel === id)));
     };
     tools.forEach(tool => tool.addEventListener("click", () => selectPanel(tool.dataset.mapPanel)));
-    selectPanel(activeMapPanel || (selected.length ? "map" : "notes"));
+    const requestedPanel = tools.some(tool => tool.dataset.mapPanel === returnPanel) ? returnPanel : null;
+    selectPanel(requestedPanel || activeMapPanel || (selected.length ? "map" : "notes"));
     bindInnerMapCanvas();
     bindInnerMapGroups();
     document.querySelectorAll("[data-psych-map-add], [data-psych-map-remove]").forEach((button) => {
@@ -1104,7 +1115,7 @@
       });
     });
     document.querySelectorAll("[data-psych-map-open]").forEach((button) =>
-      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen)));
+      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen, "inner-map:details")));
     document.querySelector("[data-psych-map-new]")?.addEventListener("click", renderWorkbench);
     document.getElementById("psychologyRoomLinkForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -1246,7 +1257,7 @@
       if (!result.ok) window.showToast?.("Kunne ikke oppdatere kartet.");
       else renderWorkbenchEntry(entry.id,returnTo);
     });
-    document.querySelector("[data-psych-open-map]")?.addEventListener("click", renderInnerMap);
+    document.querySelector("[data-psych-open-map]")?.addEventListener("click", () => renderInnerMap(returnTo.startsWith("inner-map:") ? returnTo.slice(10) : null));
     const ahaShareForm = /** @type {HTMLFormElement | null} */ (document.getElementById("psychologyRoomAhaShareForm"));
     const ahaShareStatus = document.getElementById("psychologyRoomAhaShareStatus");
     const ahaShareText = /** @type {HTMLTextAreaElement | null} */ (ahaShareForm?.querySelector('textarea[name="selected_insight"]') || null);
@@ -1651,6 +1662,8 @@
     setContent(shell(`${backButton()}
       <section class="psychology-room-workbench">
         <h3>Tankeverkstedet</h3>
+        <p data-workbench-draft-status class="psychology-room-muted" role="status">Kladden beholdes mens Psyko er åpent, men lagres ikke før du velger Lagre.</p>
+        <button class="psychology-room-back" type="button" data-workbench-discard hidden>Forkast kladd</button>
         <div class="psyko-workbench-progress"><span data-workbench-step role="status">1 av 6</span><progress aria-label="Trinn i Tankeverkstedet" max="6" value="1"></progress></div>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
           <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
@@ -1662,7 +1675,28 @@
     `));
     bindBack();
     const workbenchForm = document.getElementById("psychologyRoomWorkbenchForm");
-    let stage = 0;
+    const discard = document.querySelector("[data-workbench-discard]");
+    const draftStatus = document.querySelector("[data-workbench-draft-status]");
+    const previous = workbenchDraft;
+    let stage = previous?.stage || 0;
+    if (previous) {
+      for (const field of fields) {
+        const answer = previous.answers[field];
+        if (!answer) continue;
+        Array.from(workbenchForm.querySelectorAll(`input[name="${field}_choice"]`)).forEach(input => { input.checked = input.value === answer.choice; });
+        if (workbenchForm.elements[field]) workbenchForm.elements[field].value = answer.note;
+      }
+      draftStatus.textContent = "Du fortsetter en ulagret kladd. Ingen kladd er lagret permanent.";
+    }
+    const rememberDraft = () => {
+      const answers = Object.fromEntries(fields.map(field => [field, {
+        choice: String(workbenchForm.elements[field + "_choice"]?.value || ""),
+        note: String(workbenchForm.elements[field]?.value || "")
+      }]));
+      const hasAnswers = Object.values(answers).some(answer => answer.choice || answer.note);
+      workbenchDraft = hasAnswers ? { stage, answers } : null;
+      discard.hidden = !hasAnswers;
+    };
     const showStage = next => {
       stage = Math.max(0, Math.min(fields.length - 1, next));
       workbenchForm.querySelectorAll("[data-workbench-stage]").forEach((el,i) => { el.hidden = i !== stage; });
@@ -1672,8 +1706,17 @@
       workbenchForm.querySelector("[data-workbench-next]").hidden = stage === fields.length - 1;
       workbenchForm.querySelector("button[type=submit]").hidden = stage !== fields.length - 1;
     };
-    workbenchForm.querySelector("[data-workbench-prev]").addEventListener("click", () => showStage(stage-1));
-    workbenchForm.querySelector("[data-workbench-next]").addEventListener("click", () => showStage(stage+1));
+    showStage(stage);
+    rememberDraft();
+    workbenchForm.addEventListener("input", rememberDraft);
+    workbenchForm.addEventListener("change", rememberDraft);
+    discard.addEventListener("click", () => {
+      if (!window.confirm("Forkaste den ulagrede kladden? Lagrede refleksjoner endres ikke.")) return;
+      workbenchDraft = null;
+      renderWorkbench();
+    });
+    workbenchForm.querySelector("[data-workbench-prev]").addEventListener("click", () => { showStage(stage-1); rememberDraft(); });
+    workbenchForm.querySelector("[data-workbench-next]").addEventListener("click", () => { showStage(stage+1); rememberDraft(); });
     workbenchForm.addEventListener("submit", (event) => {
       event.preventDefault();
       if (stage !== fields.length - 1) return;
@@ -1683,11 +1726,13 @@
       const result = saveWorkbench(values);
       if (!result.saved) {
         if (result.reason === "situation_required") showStage(0);
+        rememberDraft();
         window.showToast?.(result.reason === "situation_required"
           ? "Velg først hva slags situasjon du vil reflektere over."
           : "Refleksjonen ble IKKE lagret. Kontroller ledig plass og nettleserlagring før du prøver igjen.");
         return;
       }
+      workbenchDraft = null;
       window.showToast?.("Refleksjonen er lagret på denne enheten");
       renderPhenomenaList(true);
     });
@@ -2456,7 +2501,9 @@
       ...(catalog.academyModules||[]).map(t=>({id:t.id,kind:"academy",title:t.title,summary:t.goal||"",limit:"Introduksjon til fagstoff, ikke formell utdanning.",terms:[t.id,t.theory,t.chapter,t.goal],catalogPath:"data/psychology/psykoakademiet.json",source:t}))
     ];
   }
-  function renderKnowledge() {
+  function renderKnowledge(restore = false) {
+    const previous = restore === true ? knowledgeReturn : null;
+    knowledgeReturn = null;
     setActiveSection("theories", "knowledge");
     const index=knowledgeIndex(),labels={theory:"Psykoteori",phenomenon:"Fenomen",tool:"Refleksjonsverktøy",academy:"PsykoAkademiet"};
     setContent(shell(backButton()+`<section class="academy-intro psychology-room-section"><div class="psychology-room-eyebrow">PSYKOAI · LOKALT FAGOPPSLAG 0.2</div><h3>Søk i fagkunnskapen</h3>
@@ -2486,12 +2533,14 @@
         <details class="knowledge-provenance"><summary>Kildegrunnlag og oppførings-ID</summary><p class="research-host">${escapeHtml(e.catalogPath)} · ${escapeHtml(e.id)}</p>${registeredSources(e).length?`<p>Registrerte referanser ${e.kind==="academy"?"for tilknyttet teori":"for teorien"} (ikke kontrollert på nytt):</p><ul>${registeredSources(e).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul>`:"<p>Ingen direkte forskningsreferanser vises for denne oppføringen. Les originaloppføringen og eventuelt relatert fagstoff.</p>"}</details><button type="button" class="psychology-room-back" data-knowledge-open="${escapeHtml(e.kind+":"+e.id)}">Åpne original fagoppføring${e.kind==="theory"?" og kilder":""} →</button></article>`).join("")||"<p>Ingen fagoppføringer samsvarer med søket. Prøv et kortere fagord. Oppslaget gir ikke personlig helsehjelp.</p>";
       results.querySelectorAll("[data-knowledge-open]").forEach(b=>b.addEventListener("click",()=>{
         const e=index.find(x=>x.kind+":"+x.id===b.dataset.knowledgeOpen);if(!e)return;
-        if(e.kind==="theory")renderTheoryDetail(e.source);
-        else if(e.kind==="phenomenon")renderPhenomenonDetail(e.source);
-        else if(e.kind==="academy")renderAcademyModule(e.source);
-        else renderToolDetail(e.source);
+        knowledgeReturn = { query: query.value, kind: kind.value };
+        if(e.kind==="theory")renderTheoryDetail(e.source, "knowledge-result");
+        else if(e.kind==="phenomenon")renderPhenomenonDetail(e.source, {type:"knowledge"});
+        else if(e.kind==="academy")renderAcademyModule(e.source, "knowledge-result");
+        else renderToolDetail(e.source, {type:"knowledge"});
       }));
     }
+    if(previous){query.value=previous.query;kind.value=previous.kind;}
     query.addEventListener("input",update);kind.addEventListener("change",update);
     document.querySelectorAll("[data-knowledge-topic]").forEach(b=>b.addEventListener("click",()=>{query.value=b.dataset.knowledgeTopic;kind.value="";update();}));
     update();
@@ -2589,7 +2638,7 @@
     });
   }
 
-  function renderTheoryDetail(theory) {
+  function renderTheoryDetail(theory, returnTo = "theories") {
     setActiveSection("theories", "theories");
     const theories = dataCache?.theories || [];
     const chapter = (dataCache?.theoryChapters || []).find((item) => item.id === theory.chapter_id);
@@ -2647,7 +2696,7 @@
           ')</summary>' + referenceItems(remaining) + '</details>' : '') +
         '</section>'
       : '';
-    setContent(shell(backButton("theories") + '<article class="psychology-room-detail psychology-room-theory-detail">' +
+    setContent(shell(backButton(returnTo) + '<article class="psychology-room-detail psychology-room-theory-detail">' +
       '<div class="psychology-room-kicker">Psykoteori · ' + escapeHtml(chapter?.title || "Psykologi") + '</div>' +
       '<h3>' + escapeHtml(theory.title) + '</h3><p class="psychology-room-muted">' +
       escapeHtml(theory.founders || "") + ' · ' + escapeHtml(reading.period || theory.period || "") + '</p>' +
@@ -2662,7 +2711,7 @@
       '</article>'));
     bindBack();
     document.querySelector("[data-theory-compare]")?.addEventListener("click", () => {
-      if (comparison) renderTheoryDetail(comparison);
+      if (comparison) renderTheoryDetail(comparison, returnTo);
     });
     document.querySelectorAll("[data-theory-phenomenon]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -3201,7 +3250,7 @@
   function renderPhenomenonDetail(item, context = null) {
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
-    const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton("phenomena");
+    const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "phenomena");
     setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
       <div class="psychology-room-kicker">${escapeHtml(item.category || "fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
@@ -3313,7 +3362,7 @@
     const reward = tool.reward || {};
     const points = Number(reward.insight_points || 0);
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
-    const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton("tools");
+    const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "tools");
     const steps = Array.isArray(tool.steps) ? tool.steps : [];
     const questions = Array.isArray(tool.reflection_questions) ? tool.reflection_questions : [];
     const priorCompletions = getToolCompletions(tool.id).length;
