@@ -1,0 +1,740 @@
+{
+  "locale": "ur",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "تشخیصی درجہ بندی – کریپلن، DSM اور ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایمل کریپلن؛ امریکی نفسیاتی طب کی انجمن؛ عالمی ادارہ صحت",
+      "example": "تعلیمی مثال: کلاس مختلف ادوار کی دو فرضی تشخیصی کتابوں کے فہرستِ مضامین کا موازنہ کرتی ہے۔ طلبہ کسی شخص کی تشخیص کیے بغیر ناموں اور شرائط میں تبدیلی کا جائزہ لیتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: ایک فرضی کیس میں چند علامات ہیں لیکن مدت، شدت اور روزمرہ کارکردگی کی معلومات نہیں۔ طلبہ گم شدہ معلومات شناخت کرتے اور بتاتے ہیں کہ بظاہر مناسب تشخیصی زمرہ بھی کیوں ثابت نہیں ہوتا۔",
+      "contrast": "نفسی پیمائش یہ جانچتی ہے کہ پیمائش درست ہے اور اس کی منصفانہ تشریح ممکن ہے یا نہیں۔ طبی درجہ بندی زمروں اور فیصلہ کرنے کی شرائط کا نظام ہے۔ آزمائشی اسکور اور تشخیصی زمرے ایک ہی سائنسی موضوع نہیں ہیں۔",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "تحلیل نفسی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "یوزف بروئر اور سگمنڈ فرائڈ؛ بعد کی تحلیل نفسی اور نفسی حرکی روایات",
+      "example": "تعلیمی مثال: ایک طالب علم زبانی امتحان سے پہلے گھبرا جاتا ہے۔ نفسی حرکی نقطۂ نظر پوچھتا ہے کہ صورت حال اسے کیا یاد دلاتی ہے اور تعلقات سے متعلق کون سی توقعات ابھرتی ہیں۔",
+      "example_secondary": "تعلیمی مثال: محقق ابتدائی تحلیل نفسی کے ایک گمنام تاریخی کیس میں مریض کے اپنے بیانات اور معالج کی بعد کی تشریحات کو الگ کرتا ہے۔ گروہ بحث کرتا ہے کہ کون سے دعوے آزادانہ جانچے جا سکتے ہیں۔",
+      "contrast": "تحلیل نفسی طبی گفتگو اور تشریح کے ذریعے لاشعوری تنازعات کا مطالعہ کرتی ہے۔ ادراکی نفسیات قابل پیمائش کاموں میں یادداشت اور توجہ کے زیادہ محدود ماڈل آزماتی ہے۔ کیس کی تشریح اور تجرباتی پیش گوئی الگ شواہد ہیں؛ کوئی بھی اکیلا ہمہ گیر وضاحت ثابت نہیں کرتا۔",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رویّہ پسندی اور نتیجہ پر مبنی سیکھنا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جان بی واٹسن اور بی ایف سکنر",
+      "example": "تعلیمی مثال: فون کی اطلاع پڑھائی میں خلل ڈالتی ہے۔ رویے کا تجزیہ دیکھتا ہے کہ فون کھولنے سے فوراً پہلے اور بعد میں کیا ہوتا ہے۔",
+      "example_secondary": "تعلیمی مثال: کنٹرول شدہ سیکھنے کے کام میں ایک ناخوشگوار آواز مخصوص عمل پر رک جاتی ہے۔ طلبہ جانچتے ہیں کہ عمل کی تکرار بڑھنا منفی تقویت کیوں ہو سکتی ہے، سزا کیوں نہیں۔",
+      "contrast": "نتیجہ پر مبنی رویہ پسندی جانچتی ہے کہ عمل کے نتائج اس کی تکرار کا امکان کیسے بدلتے ہیں۔ سماجی سیکھنا اپنے نتائج کا تجربہ کرنے سے پہلے دوسروں کو دیکھ کر سیکھنے کا بھی مطالعہ کرتا ہے۔ تقویت اور نقل کے تجربات مختلف مگر ممکنہ طور پر ہم آہنگ عمل آزماتے ہیں۔",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "شعور – جیمز سے عالمی عملی میدان تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ولیم جیمز؛ برنارڈ جے بارز؛ اسٹینسلاس ڈی ہین اور ژاں پیئر شانژو",
+      "example": "تعلیمی مثال: محقق ایک لفظ اتنی مختصر مدت کے لیے دکھاتا ہے کہ کچھ شرکا پڑھ لیتے ہیں اور کچھ نہیں۔ طلبہ محرک، پیمائش شدہ کارکردگی، شرکا کے بیانات اور معلومات تک رسائی کے ممکنہ نتائج کو الگ کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی تجربہ گاہیں ایک ہی کام میں بالترتیب بٹن دبانے اور EEG کو ریکارڈ کرتی ہیں۔ کلاس جانچتی ہے کہ ہر پیمائش کیا بتاتی ہے، خطا کے ذرائع کیا ہیں اور کوئی ایک ذاتی تجربے کا سوال کیوں حل نہیں کرتی۔",
+      "contrast": "ادراکی نفسیات ذہنی نمائندگی، یادداشت اور معلومات کی پراسیسنگ کا مطالعہ کرتی ہے، چاہے شعوری رپورٹ ممکن نہ ہو۔ عالمی عملی میدان کا نظریہ پوچھتا ہے کہ معلومات مربوط استعمال اور شعوری رپورٹ کے لیے کب دستیاب ہوتی ہیں۔ شعور کے متبادل نظریات ایک ہی عصبی نتیجے کی مختلف تشریح کر سکتے ہیں۔",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "ادراکی نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "الرک نائسر اور ادراکی تبدیلی کے محققین",
+      "example": "تعلیمی مثال: دو افراد کو ایک ہی لیکچر کی مختلف تفصیلات یاد ہیں۔ کنٹرول شدہ کام میں توجہ کے تقاضے اور یاد کرنے کے حالات بدلے جاتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو تجرباتی گروہ ایک ہی فہرست کے الفاظ یاد کرتے ہیں، مگر صرف ایک گروہ سیکھنے اور آزمائش کے درمیان توجہ ہٹانے والا کام کرتا ہے۔ طلبہ مشاہدہ شدہ نتائج اور یادداشت کے متبادل نظریات میں فرق کرتے ہیں۔",
+      "contrast": "رویہ پسندی مشاہدہ پذیر حالات اور اعمال کے تعلقات جانچتی ہے۔ ادراکی نفسیات ردعمل کے وقت اور یادداشت کی غلطیوں جیسے پیمانوں سے ذہنی عمل کے ماڈل بھی آزماتی ہے۔ بالواسطہ پیمائش کا ایک نمونہ کئی ماڈلوں سے مطابقت رکھ سکتا ہے؛ یہ خیالات تک براہ راست رسائی نہیں دیتا۔",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "انسان دوست نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "کارل راجرز اور ابراہام میسلو",
+      "example": "تعلیمی مثال: طالب علم ایک محفوظ تعلیمی راستے اور اپنے پسندیدہ مضمون میں انتخاب کرتا ہے۔ سوال یہ ہے کہ وہ انتخاب کو کیسے محسوس کرتا اور اس کی وجہ بیان کرتا ہے۔",
+      "example_secondary": "تعلیمی مثال: دو طلبہ راجرز کی علاجی تبدیلی کی چھ مجوزہ شرائط اور میسلو کے ضروریات کے نظریے کا موازنہ کرتے ہیں۔ وہ قابل آزمائش مفروضے بناتے اور واضح کرتے ہیں کہ تاریخی متون کیا ثابت نہیں کرتے۔",
+      "contrast": "رویہ پسندی سیکھنے کے حالات اور نتائج کے اعمال پر اثرات جانچتی ہے۔ انسان دوست ماڈل ذاتی معنی، محسوس شدہ اختیار اور تعلقات بھی دیکھتے ہیں۔ راجرز کی شرائط اور سکنر کے اصول الگ سوالات کے لیے موزوں تجرباتی جانچ چاہتے ہیں۔",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "شخصیت کا پانچ عوامل کا ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "لیوس گولڈبرگ، پال کوسٹا اور رابرٹ مک کری",
+      "example": "تعلیمی مثال: محقق لوگوں کو اقسام میں بانٹنے کے بجائے وقت کے ساتھ خود رپورٹوں کا موازنہ اور پیمائش کی خطا کا جائزہ لیتا ہے۔",
+      "example_secondary": "تعلیمی مثال: ایک طالب علم کی ذمہ داری اور تنظیم کے اسکور اس کی اپنی اور استاد کی رپورٹ میں مختلف ہیں۔ کلاس پیمائش کی خطا، مختلف حالات اور اس بات پر بحث کرتی ہے کہ صفات کا خاکہ تشخیص کیوں نہیں۔",
+      "contrast": "پانچ عوامل کا ماڈل صفات کے ابعاد پر نسبتاً مستحکم فرق بیان کرتا ہے۔ سماجی شناخت کا نظریہ دیکھتا ہے کہ ایک جیسی صفات کے باوجود گروہی رکنیت اور درجہ بندی فیصلوں کو کیسے متاثر کرتی ہیں۔ HEXACO صفات کی متبادل ساخت ہے، سماجی شناخت کا نظریہ نہیں۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "نفسی پیمائش – ذہانت کی پیمائش سے نظریاتی تصور کی درستگی تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "چارلس اسپیئرمن؛ لی جے کرونباخ؛ پال ای میہل",
+      "example": "تعلیمی مثال: اسکول داخلے کے لیے توجہ کا نیا سوال نامہ استعمال کرنا چاہتا ہے۔ طلبہ اسکور کی پائیداری، متعلقہ کام سے تعلق اور زبان یا سہولتوں کے سبب ممکنہ ناانصافی کا بالترتیب جائزہ لیتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی سوال ناموں کی داخلی مطابقت یکساں بلند ہے، مگر صرف ایک کا مطلوبہ نظریاتی تصور سے مستند تعلق ہے۔ کلاس بتاتی ہے کہ اسکور کا اعتبار اور پیمائش کی درستگی الگ کیوں جانچنے چاہییں۔",
+      "contrast": "پانچ عوامل کا ماڈل شخصیت کے ابعاد کی ساخت بیان کرتا ہے۔ نفسی پیمائش کی درستگی کی تحقیق پوچھتی ہے کہ مخصوص آلات ماڈل کی مطلوبہ تشریحات کی حمایت کرتے ہیں یا نہیں۔ انفرادی فرق کا شماریاتی ماڈل توثیق شدہ آزمائش نہیں ہے۔",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "جذبات کی تنظیم – گروس کا عمل پر مبنی ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جیمز جے گروس؛ بعد کی تحقیق بشمول اولیور پی جان",
+      "example": "تعلیمی مثال: دو طلبہ کو مشکل تنقید ملتی ہے۔ ایک چہرے کے تاثرات چھپاتا ہے، دوسرا اسے عملی مشورہ سمجھنے کی کوشش کرتا ہے۔ کلاس ظاہر رویے، محسوس شدہ جذبے اور تشریح کی ممکنہ تبدیلی کو الگ کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: محقق غیر متوقع فلمی منظر کے بعد دو حکمت عملیوں کا موازنہ چاہتا ہے۔ طلبہ مختلف ہدایات، گمنام خود رپورٹوں اور چہرے کے تاثرات کے مشاہدے کے ساتھ فرضی تجربہ بناتے ہیں اور بتاتے ہیں کہ ایک پیمانہ پورا جذباتی عمل کیوں نہیں دکھاتا۔",
+      "contrast": "لیزرَس کا جائزے کا نظریہ دباؤ میں تقاضوں اور مقابلہ کرنے کی گنجائش کی تشریح جانچتا ہے۔ گروس کا ماڈل جذباتی ردعمل کے دوران تنظیمی حکمت عملی کے وقت پر مرکوز ہے۔ جائزہ اور تنظیم باہم اثرانداز ہو سکتے ہیں مگر ایک ہی تصور نہیں۔",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "ذہنی مختصر راستے اور ادراکی تعصبات",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایموس ٹورسکی اور ڈینیئل کاہنمن",
+      "example": "تعلیمی مثال: دو تصادفی گروہوں کو ایک ہی فیصلے کی مختلف عبارت ملتی ہے؛ ایک ممکنہ فائدے اور دوسری نقصان نمایاں کرتی ہے۔ محققین افراد کی قوتِ فیصلہ کی تشخیص کیے بغیر جوابات کی تقسیم دیکھتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دوسرا تجربہ نامعلوم مقدار کے اندازے سے پہلے ایک تصادفی عدد بدلتا ہے۔ محققین ابتدائی عدد کے اثر کو عبارت کے اثر سے الگ جانچتے اور کاموں کو ماحول سے مطابقت رکھنے والے ذہنی مختصر راستوں کے نظریات سے ملاتے ہیں۔",
+      "contrast": "مختصر راستوں کی تحقیق انفرادی فیصلہ آسان بنانے والے قواعد جانچتی ہے؛ ماحولیاتی عقلیت پوچھتی ہے کہ کون سے ماحول میں یہ مفید ہیں۔ سماجی شناخت گروہی رکنیت اور اصولوں کے اثرات دیکھتی ہے۔ ابتدائی عدد کا اثر بذات خود گروہی شناخت ثابت نہیں کرتا۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "عملی یادداشت – بیڈلی اور ہچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایلن بیڈلی اور گراہم ہچ؛ بعد میں ایلن بیڈلی",
+      "example": "تعلیمی مثال: طالب علم اعداد کی ترتیب یاد رکھتے ہوئے زبانی وضاحت سنتا ہے۔ کلاس اس حالت کا موازنہ وضاحت کے دوران سادہ نقشہ بنانے سے کرتی اور معلوماتی تقاضوں کے وسائل کے لیے مقابلے پر بحث کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: فرضی تجربہ گاہ میں طلبہ استدلال کا کام بیک وقت یادداشت کے کام کے ساتھ اور اس کے بغیر کرتے ہیں۔ وقت اور غلطیوں کی تشریح سے پہلے ہدایات، ترتیب، مشق کے اثر اور جائز نتائج طے کرتے ہیں۔",
+      "contrast": "بازیافت کی تحقیق معلومات کو محفوظ کرنے اور بعد کی آزمائش میں یاد کرنے کو جانچتی ہے۔ عملی یادداشت کا ماڈل موجودہ فعال پراسیسنگ کی محدود گنجائش دیکھتا ہے۔ منقسم توجہ میں خراب کارکردگی لازماً طویل مدتی یادداشت کا نتیجہ نہیں۔",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گبسن، توقعات اور پیش گوئی پر مبنی پراسیسنگ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ہرمن فان ہیلم ہولٹز؛ جیمز جے گبسن؛ جدید پیش گوئی پر مبنی پراسیسنگ کے محققین بشمول اینڈی کلارک",
+      "example": "تعلیمی مثال: تصویر میں غیر معمولی روشنی میں ایک شے دکھائی گئی ہے۔ طلبہ دیکھتے ہیں کہ سیاق، سابقہ تجربہ اور روشنی ان کی بتائی ہوئی شکلوں کو کیسے متاثر کر سکتے ہیں؛ کارکردگی کو ذاتی صفات کے مفروضوں سے الگ رکھتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: طلبہ متوقع اور غیر متوقع آواز یا روشنی کے نمونوں کا تجربہ بناتے ہیں۔ پہلے سے پیش گوئی والے ماڈل کی توقع، سادہ عادت پڑنے والے ماڈل کی وضاحت اور مفروضوں میں فرق کرنے والی پیمائشیں طے کرتے ہیں۔",
+      "contrast": "عملی یادداشت کا ماڈل سوچ کے دوران معلومات برقرار رکھنے اور بدلنے کی گنجائش دیکھتا ہے۔ ادراک کے نظریات حسی معلومات سے ماحول کو سمجھنے کے عمل کو دیکھتے ہیں؛ یہ تاثر لازماً عملی یادداشت میں شعوری طور پر محفوظ نہیں ہوتا۔",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روزمرہ نفسیات – ہائیڈر، ذہنی مختصر راستے اور عادتیں",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "فرٹز ہائیڈر؛ ایموس ٹورسکی اور ڈینیئل کاہنمن؛ گیرڈ گیگرینزر؛ عادتوں اور سیاق کے محققین",
+      "example": "تعلیمی مثال: فرضی تقریب میں ایک شخص دیر سے پہنچتا ہے۔ طلبہ بے پروائی کے دعوے کا سفر، بدلے ہوئے اوقاتِ کار اور دستیاب معلومات کے مفروضوں سے موازنہ کرتے اور فرق کرنے والے مشاہدات تجویز کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو اسکولی گروہ کچرا الگ کرنے کے مختلف طریقے اپناتے ہیں۔ کلاس گروہوں کو مستقل ذاتی صفات دینے کے بجائے دیکھتی ہے کہ ڈبوں کی دستیابی، تکرار یا انتخاب کی معلومات میں سے کون رویے کی بہتر وضاحت کرتا ہے۔",
+      "contrast": "مختصر راستوں کی تحقیق فیصلے آسان بنانے والے قواعد دیکھتی ہے۔ ہائیڈر کی نسبتِ اسباب کی روایت پوچھتی ہے کہ اعمال کی وجوہ کیسے بیان ہوتی ہیں؛ عادتوں کی تحقیق مستحکم سیاقی اشاروں کے سامنے تکرار جانچتی ہے۔ نیت اور خودکار عادت کے استنباط کو مختلف شواہد اور تجربات درکار ہیں۔",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "دباؤ اور ادراکی جائزہ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "رچرڈ لیزرس اور سوزن فولک مین",
+      "example": "تعلیمی مثال: دو شرکا کو ایک ہی مشکل کام دیا جاتا ہے مگر دستیاب مدد کے بارے میں مختلف معلومات ملتی ہیں۔",
+      "example_secondary": "تعلیمی مثال: روزنامچے پر مبنی تحقیق مختلف تعلیمی حالات میں ایک فرد کے تقاضوں، مدد اور عمل کی گنجائش کے جائزے کو دنبال کرتی ہے۔ جائزے اور رپورٹ شدہ دباؤ کی وابستگی کو خودکار طور پر سبب نہیں سمجھا جاتا۔",
+      "contrast": "لیزرس اور فولک مین کا ماڈل مخصوص صورت حال میں تقاضوں اور مقابلے کی گنجائش کی تشریح دیکھتا ہے۔ نفسیاتی لچک زندگی میں مدد اور موافقت کی تبدیلی جانچتی ہے۔ دونوں میں حقیقی مشکلات کو ملحوظ رکھنا لازم ہے؛ جائزہ الزام یا ذاتی طاقت کا پیمانہ نہیں۔",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "وابستگی کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جان بولبی (وابستگی کا نشوونمائی نظریہ) اور میری اینس ورتھ (میدانی مشاہدے اور اجنبی صورت حال)",
+      "example": "تعلیمی مثال: محققین مختصر معیاری جدائی اور دوبارہ ملاپ کے مشاہدے کا تجزیہ کرتے ہیں، مگر ایک نشست سے کسی بچے کی دیکھ بھال کی تاریخ کا نتیجہ نہیں نکالتے۔",
+      "example_secondary": "تعلیمی مثال: تحقیقی طریقوں کی کلاس اجنبی صورت حال کی معیاری درجہ بندی کا بچپن کے بعد کے آزاد پیمانے سے موازنہ کرتی ہے۔ طلبہ گروہی پائیداری، اشاعتی تعصب اور انفرادی مستقبل کی پیش گوئی کی حدود دیکھتے ہیں۔",
+      "contrast": "وابستگی کا نظریہ دیکھتا ہے بچے پریشانی میں قربت اور تحفظ کیسے تلاش کرتے اور تعلقاتی توقعات بناتے ہیں۔ سماجی سیکھنا بڑوں کو دیکھ کر سیکھنے کو بھی جانچتا ہے۔ جدائی کے ردعمل اور مشاہدہ شدہ نقل مختلف اعداد و شواہد ہیں؛ کوئی اکیلا تشخیص نہیں دیتا۔",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "سماجی سیکھنا اور اپنی صلاحیت پر یقین",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "البرٹ بینڈورا",
+      "example": "تعلیمی مثال: نیا طالب علم خود کوشش کرنے سے پہلے ہم جماعت کو مشکل مسئلہ حل کرتے دیکھتا ہے۔",
+      "example_secondary": "تعلیمی مثال: دو تعلیمی گروہوں میں ہم جماعت ایک ہی طریقہ دکھاتا ہے، مگر شرکا کے خود کام کرنے کی شرط مختلف ہے۔ کلاس مشاہداتی سیکھنے اور خود رپورٹ شدہ اپنی صلاحیت پر یقین میں فرق کرتی ہے۔",
+      "contrast": "نتیجہ پر مبنی رویہ پسندی اپنے اعمال کے نتائج کے بعد تبدیلی دیکھتی ہے۔ بینڈورا براہ راست تقویت سے پہلے نمونے سے سیکھنے کو بھی جانچتا ہے؛ اپنی صلاحیت پر یقین مخصوص کام کی توقع ہے۔ نقل، تقویت اور صلاحیت پر یقین کے پیمانے مختلف سوالات کے جواب دیتے ہیں۔",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "خود اختیاری کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایڈورڈ ایل ڈیسی اور رچرڈ ایم ریان",
+      "example": "تعلیمی مثال: دو طلبہ ایک ہی ریاضی کا مسئلہ حل کرتے ہیں؛ ایک ڈانٹ سے بچنے اور دوسرا اپنے منتخب مقصد کے لیے مضمون کی اہمیت کی وجہ سے۔ کلاس بحث کرتی ہے کہ دونوں کی ترغیب بیرونی ہوتے ہوئے خود اختیاری میں فرق کیوں ہو سکتا ہے۔",
+      "example_secondary": "تعلیمی مثال: استاد دو کلاسوں کو ایک ہی مشکل کام دیتا ہے۔ ایک کو وجہ، انتخاب اور قابلیت بڑھانے میں عملی مدد ملتی ہے؛ دوسری کو صرف نمبر اور غلطیوں کی سزا۔ طلبہ نظریے کی پیش گوئی اور اسے جانچنے کے لیے درکار مشاہدات بیان کرتے ہیں۔",
+      "contrast": "بینڈورا کا اپنی صلاحیت پر یقین کا نظریہ مخصوص عمل انجام دینے کی توقع پر زور دیتا اور مشاہداتی سیکھنے سے جڑتا ہے۔ خود اختیاری کا نظریہ ترغیب کے معیار، اختیار اور تعلق کے تجربے کو بھی جانچتا ہے۔ تصورات ملتے ہیں مگر یکساں نہیں۔",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "یادداشت، بازیافت اور وقفوں سے مشق",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ہرمن ایبنگ ہاؤس؛ ہنری ایل روڈیگر سوم اور جیفری ڈی کارپک؛ نکولس جے سیپیڈا اور ساتھی",
+      "example": "تعلیمی مثال: دو گروہ ایک ہی تاریخی مواد پڑھتے ہیں۔ ایک تین بار پڑھتا، دوسرا ایک بار پڑھ کر دیکھے بغیر مرکزی نکات یاد کرتا ہے۔ کلاس فوری اور تاخیری بازیافت کا موازنہ کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: طلبہ غیر ملکی زبان کے چند الفاظ سیکھتے ہیں۔ ایک گروہ ایک دن تمام مشق کرتا ہے، دوسرا وہی وقت کئی دنوں میں تقسیم کرتا ہے۔ تاخیری آزمائش سے پہلے دونوں اپنے اعتماد کی رپورٹ دیتے ہیں۔ یہ خاکہ اصل یادداشت کو مہارت کے احساس اور فوری کارکردگی سے الگ کرتا ہے۔",
+      "contrast": "خود اختیاری دیکھتی ہے طالب علم کیوں شریک ہوتا اور سیکھنے پر اپنا اختیار محسوس کرتا ہے۔ بازیافت اور وقفوں کی تحقیق مشق کے بعد معلومات یاد رکھنے کا طریقہ دیکھتی ہے۔ ترغیب اور یادداشت باہم متاثر ہوتی ہیں لیکن وضاحت کی الگ سطحیں ہیں۔",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "شناخت کی نشوونما – ایرکسن اور مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایرک ایچ ایرکسن؛ جیمز ای مارسیا؛ شناخت کی بعد کی طولی تحقیق",
+      "example": "تعلیمی مثال: فرضی نوجوان مختلف تعلیمی ماحول سے ملنے کے بعد اپنا نصاب بدلتا ہے۔ طلبہ اسے بالغ یا نابالغ قرار دیے بغیر امکانات کی تلاش اور انتخاب سے وابستگی الگ کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی انٹرویو ایک ہی پیشہ ورانہ انتخاب کی مختلف وجوہ دکھاتے ہیں۔ طلبہ جائزہ لیتے ہیں کہ تلاش اور وابستگی کے بارے میں واقعی کیا معلوم ہے اور ایک گفتگو مستقل شناختی حیثیت کیوں ثابت نہیں کرتی۔",
+      "contrast": "سماجی شناخت گروہی رکنیت اور بین الجماعتی عمل کے خود فہمی پر اثرات دیکھتی ہے۔ ایرکسن اور مارسیا ذاتی تلاش، وابستگی اور وقت کے ساتھ نشوونما پر زیادہ توجہ دیتے ہیں۔ دونوں ایک فرد کو مختلف سطحوں پر سمجھا سکتے ہیں مگر یکساں نہیں۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "سماجی شناخت کا نظریہ",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ہنری تاجفل اور جان ٹرنر",
+      "example": "تعلیمی مثال: تصادفی طور پر بنائے گئے طلبہ کے دو گروہ مختلف گروہی ناموں کے تحت ایک ہی تجاویز کا جائزہ لیتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: کلاس کو دو تصادفی گروہی نام دیے جاتے ہیں اور گمنام وصول کنندگان میں نمبر تقسیم کیے جاتے ہیں۔ طلبہ دیکھتے ہیں کہ تقسیم کم سے کم گروہ کے اثر کی حمایت کرتی ہے یا نہیں، بغیر یہ مانے کہ حقیقی تنازعات کی ہمیشہ یہی وجہ ہے۔",
+      "contrast": "شریف کا حقیقی مفادات کے تنازع کا نظریہ مقابلے اور مشترکہ مقاصد کے گروہوں پر اثرات دیکھتا ہے؛ سماجی شناخت وسائل کے تنازع کے بغیر درجہ بندی بھی دیکھتی ہے۔ پانچ عوامل کا ماڈل انفرادی صفات سے متعلق ہے اور اکیلا گروہی تقسیم کے بعد فیصلے کی تبدیلی کی پیش گوئی نہیں کرتا۔",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "مطابقت اور سماجی اثر",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "سولومن ایش اور بعد کے سماجی ماہرین نفسیات",
+      "example": "تعلیمی مثال: شرکت کنندہ اپنی باری سے پہلے کئی لوگوں کو ایک ہی واضح غلط جواب دیتے سنتا ہے۔",
+      "example_secondary": "تعلیمی مثال: تجربے کی تکرار میں سادہ لکیروں کے کام کے جوابوں کا موازنہ ہوتا ہے جب اکثریت بلند آواز سے یا گمنام جواب دیتی ہے۔ طلبہ عالمی اطاعت کی شرح کے بجائے گروہ کی ساخت اور پیمائش کا خاکہ جانچتے ہیں۔",
+      "contrast": "ایش جیسے تجربات دیکھتے ہیں کہ گروہی دباؤ میں مخصوص جواب بدلتا ہے یا نہیں، مثلاً متفق اکثریت غلط ہو۔ سماجی شناخت دیکھتی ہے گروہ سے شناخت اس کے اصولوں کو معنی کیسے دیتی ہے۔ اکثریت کی پیروی مضبوط گروہی شناخت خودکار ثابت نہیں کرتی۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنہائی اور وابستگی کا احساس – وائس، باؤمائستر اور لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "رابرٹ ایس وائس؛ رائے ایف باؤمائستر؛ مارک آر لیری؛ عالمی ادارہ صحت کا سماجی روابط کمیشن",
+      "example": "تعلیمی مثال: دو فرضی طلبہ کے جاننے والے برابر ہیں لیکن مدد کی بہت مختلف سطحیں بتاتے ہیں۔ کلاس رابطوں کی تعداد کو تعلق کی قربت اور ذاتی خواہش سے الگ کرتی اور تنہائی بیان کرنے سے پہلے ضروری سوالات طے کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: فرضی بلدیہ ملاقات کی جگہ کھول کر زیادہ آنے والوں کی بنا پر اسے کامیاب کہتی ہے۔ طلبہ حقیقی شرکت، رضاکارانہ شمولیت، تنہائی اور تعلق کے احساس کو وقت کے ساتھ الگ الگ ناپنے کی تجویز دیتے ہیں۔",
+      "contrast": "سماجی شناخت گروہی رکنیت اور موازنے کے خود فہمی اور بین الجماعتی تعلقات پر اثرات دیکھتی ہے۔ تنہائی کا نظریہ زیادہ براہ راست تعلق کی کیفیت، قربت اور رابطے اور ذاتی تجربے کے فرق کو جانچتا ہے۔ گروہ کی رکنیت تنہائی کا نہ ہونا ثابت نہیں کرتی۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "بدنامی اور سماجی داغ – گوفمین، لنک اور فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ارونگ گوفمین؛ بروس جی لنک اور جو سی فیلن",
+      "example": "تعلیمی مثال: دو اخباری مضامین ایک ہی امدادی پروگرام کو مختلف زبان میں بیان کرتے ہیں۔ طلبہ لوگوں کی صحت پر نتیجہ نکالے بغیر زمروں، مفروضوں اور طاقت کے تعلقات کا جائزہ لیتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: عوامی عمارت میں الیکٹرانک فارم بعض آنے والوں کے لیے ناقابل رسائی ہے۔ گروہ ساختی اخراج، ملازم کے رویے اور ذاتی تجربے کو الگ کرتا اور ہر دعوے کے شواہد پوچھتا ہے۔",
+      "contrast": "سماجی شناخت گروہی رکنیت اور موازنے کے فیصلوں پر اثرات دیکھتی ہے۔ سماجی داغ کا نظریہ معاشرتی بدنامی، مرتبے کے فرق، امتیاز اور ادارہ جاتی طاقت بھی جانچتا ہے۔ گروہوں میں فرق کرنا لازماً سماجی داغ نہیں ہے۔",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "اجتماعی بحران – لنڈیمن سے 22 جولائی کی تحقیق تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایرک لنڈیمن؛ اسٹیون ای ہوبفول اور ساتھی؛ اوٹویا کے متاثرین کی پیروی کرنے والے NKVTS محققین",
+      "example": "تعلیمی مثال: کلاس دیکھتی ہے کہ 22 جولائی مرکز مستند واقعات کیسے بیان کرتا اور NKVTS نے مختلف بعد کے ردعمل کیسے جانچے۔ طلبہ کسی خاص متاثرہ فرد کی صحت کا اندازہ لگائے بغیر واقعے اور تحقیق کی الگ زمانی ترتیب بناتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: فرضی بلدیہ آفت کے بعد اسکول، عوامی آمدورفت اور صحت کی خدمات تک رسائی کھو دیتی ہے۔ طلبہ مادی، سماجی اور انفرادی اسباب کو الگ کرتے اور سمجھاتے ہیں کہ شرکا کی تعداد سے اکیلے امدادی پروگرام کی جانچ کیوں نہیں ہو سکتی۔",
+      "contrast": "نفسیاتی لچک وقت کے ساتھ حفاظتی عوامل اور موافقت دیکھتی ہے۔ اجتماعی بحران کی تحقیق خدمات، عوامی زندگی اور مختلف آبادیوں میں خلل بھی جانچتی ہے۔ لچک مشکلات سے متاثر افراد کی اخلاقی قدر کا پیمانہ نہیں۔",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "نفسیاتی لچک اور حفاظتی عوامل",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایمی ای ورنر اور روتھ ایس اسمتھ (کاؤائی کے طولی مطالعات)؛ این ایس ماسٹن (نشوونمائی نظام)",
+      "example": "تعلیمی مثال: تحقیق اسکول کے ماحول اور بالغوں کی مدد کے مشکل واقعے کے بعد نشوونما سے تعلق کو دنبال کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: فرضی طولی اسکولی مطالعہ مشکلات اور بڑوں کی مدد تک رسائی دونوں کو دنبال کرتا ہے۔ طلبہ نشوونمائی نتائج کو بالغوں کی خود رپورٹ شدہ بعد از صدمہ دباؤ کی علامات سے الگ کرتے اور مخل عوامل پر بحث کرتے ہیں۔",
+      "contrast": "دباؤ کے جائزے کا ماڈل مخصوص صورت حال کے تقاضے اور عمل کی گنجائش دیکھتا ہے۔ لچک کی تحقیق کئی برسوں کی تبدیلی اور حفاظتی عوامل دیکھتی ہے۔ طولی وابستگی بھی کسی فرد کی نشوونما کا سبب یا مستقبل خودکار طور پر ثابت نہیں کرتی۔",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "بحران کے بعد تحفظ – ہوبفول اور نفسیاتی ابتدائی امداد",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اسٹیون ای ہوبفول، پیٹریشیا واٹسن اور ساتھی؛ عالمی ادارہ صحت، War Trauma Foundation اور World Vision International",
+      "example": "تعلیمی مثال: فرضی انخلا مرکز میں محافظ اور بند دروازے ہیں مگر خاندانوں کی منزل کی معلومات غیر واضح ہیں۔ طلبہ جسمانی تحفظ، اصل معلوماتی بہاؤ اور محسوس شدہ اعتماد الگ کرتے اور ضروری اعداد و شواہد بتاتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: بلدیہ درج کرتی ہے کہ فرضی ہنگامی پروگرام میں تقریباً ہر شخص کو فون کیا گیا۔ کلاس رابطے، عملی مدد، آگے بھیجنے اور نامکمل ضروریات کے الگ سوالات بناتی ہے، زیادہ رابطے کو کامیاب پیروی کا ثبوت نہیں مانتی۔",
+      "contrast": "اجتماعی بحران کی تحقیق مختلف اوقات میں مختلف سطحوں پر واقعات کے اثرات بیان کرتی ہے۔ تحفظ کا نقطۂ نظر زیادہ محدود طور پر دیکھتا ہے کہ کون سی حفاظتی اور معاون شرائط صورت حال قابل انتظام بناتی ہیں اور خدمات قابل پیش گوئی محسوس ہوتی ہیں یا نہیں۔",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "تشدد اور مشکلات – جبری کنٹرول اور مسلسل سامنا",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایون اسٹارک؛ ناروے کا تشدد اور صدماتی دباؤ کا تحقیقی مرکز (NKVTS)",
+      "example": "تعلیمی مثال: ایک فرضی کیس کے دو تحقیقی خلاصے بالترتیب ایک جسمانی واقعہ اور وقت کے ساتھ کئی مبینہ کنٹرول کے اعمال بتاتے ہیں۔ طلبہ مستند حقائق، متنازع باتوں اور صحت و قانون کے الگ سوالات کو جدا کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: فرضی امدادی ادارہ فرد کی رہائش بدلنے کو درج کر کے سمجھتا ہے مشکلات ختم ہو گئیں۔ کلاس تشخیص کیے بغیر معلومات، تحفظ، رہائش اور مزید مدد تک اصل رسائی دیکھنے کی ضرورت جانچتی ہے۔",
+      "contrast": "دباؤ کا جائزہ مشکلات کی تشریح اور مقابلہ کرنے کا عمل دیکھتا ہے۔ تشدد کا الگومحور نقطۂ نظر حقیقی اعمال، ذمہ داری، دھمکیوں، وسائل پر کنٹرول اور خطرے کو قائم رکھنے والی شرائط بھی جانچتا ہے۔ مقابلے کی جانچ حقیقی واقعات کی دستاویز کا متبادل نہیں۔",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "غم – مراحل کے ماڈل سے دوہرے عمل کے ماڈل تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "الزبتھ کیوبلر راس؛ مارگریٹ اسٹروبی اور ہینک شٹ",
+      "example": "تعلیمی مثال: موت کے بعد ایک شخص تصویریں دیکھنا چاہتا ہے لیکن بل اور نئے روزمرہ معمول بھی سنبھالنے ہیں۔ طلبہ ماڈل کے ذریعے دونوں کام اور توجہ کا معمول کے مطابق بدلنا بیان کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: استاد ایک پوسٹر دیکھتا ہے جس میں ہر سوگوار کے لیے پانچ مقررہ مراحل کا دعویٰ ہے۔ طلبہ 1969 کی تاریخی کتاب اور مختلف ردعمل کی تحقیق سے موازنہ کر کے بہتر تعلیمی متن تجویز کرتے ہیں۔",
+      "contrast": "نفسیاتی لچک مشکلات کے بعد موافقت اور حفاظتی حالات کے فرق کو وقت کے ساتھ دیکھتی ہے۔ دوہرے عمل کا ماڈل روزمرہ تقاضوں اور نقصان کے ردعمل کی باری باری موجودگی بیان کرتا ہے۔ روزمرہ میں اچھی کارکردگی غم نہ ہونے کا ثبوت نہیں۔",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "ادراکی علاج اور ادراکی رویہ جاتی علاج",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آرون ٹی بیک (افسردگی کی ادراکی تحقیق) اور البرٹ ایلس (الگ عقلی جذباتی روایت)؛ بیک، رش، شا اور ایمری (1979)",
+      "example": "تعلیمی مثال: طالب علم کسی مخصوص تعلیمی صورت حال کی متبادل وضاحتیں تشخیصی نتیجہ نکالے بغیر آزماتا ہے۔",
+      "example_secondary": "تعلیمی مثال: تحقیقی مشق مختلف کنٹرول گروہوں والی افسردگی کی دو شائع شدہ تصادفی تحقیقات کا موازنہ کرتی ہے۔ طلبہ علاج تجویز کیے بغیر تعصب کے خطرے اور تقابلی علاج کے مجموعی تجزیے کے اثر پر نتائج دیکھتے ہیں۔",
+      "contrast": "نفسی حرکی علاج تعلقات کے نمونے اور جذباتی پراسیسنگ جانچتا ہے؛ CBT اکثر منظم ادراکی اور رویہ جاتی طریقے استعمال کرتا ہے۔ دونوں کی طبی نتائج کی تحقیق ہے، مگر علاج کا اثر نہ تمام تحلیل نفسی کی وضاحتوں کو ثابت کرتا ہے نہ بیک کے پورے سببی ماڈل کو۔",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "نفسیاتی علاج کے اداروں کی تاریخ – گاؤستاد، ڈیکیمارک اور وندرن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ہرمن ویڈل میجر؛ ہائنرش ارنسٹ شرمر؛ وکٹر نورڈان؛ بعد کے ماہرین نفسیاتی طب، مریض اور حکام",
+      "example": "تعلیمی مثال: کلاس تاریخی نفسیاتی ہسپتال کا نقشہ فرضی بلدیاتی خدمت سے ملاتی ہے۔ طلبہ مقام، رسائی، ذمہ داری اور مریض کی شمولیت کے کردار دیکھتے اور قانونی آرمان کو مستند عمل سے الگ کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی عجائب گھر کی عبارتیں تاریخی ہسپتال کو صرف علاج یا صرف کنٹرول کی جگہ دکھاتی ہیں۔ طلبہ تاریخوں، نقشوں، کام اور علاج کے ذرائع اور ممکنہ مریضوں کی روایات سے زیادہ دقیق اور متوازن بیان بناتے ہیں۔",
+      "contrast": "حیاتیاتی، نفسیاتی اور سماجی ماڈل تینوں طرح کے حالات کے باہمی عمل کا وضاحتی خاکہ ہے۔ ادارہ جاتی تاریخ پوچھتی ہے کہ مختلف ادوار میں کن حکام، پیشوں، عمارتوں اور قوانین نے علاج منظم کیا۔ کوئی ایک خاکہ دوسرے کا خودکار ثبوت نہیں۔",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "حیاتیاتی، نفسیاتی اور سماجی ماڈل",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جارج ایل اینگل",
+      "example": "تعلیمی مثال: محقق دیکھتا ہے کہ نیند، کام کے حالات اور سماجی مدد ایک ہی رپورٹ شدہ مسئلے پر کیسے اثر ڈال سکتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: نیند کے ایک ہی مسئلے کے دو تحقیقی خاکے مقابل ہیں؛ ایک صرف جسمانی عمل اور دوسرا اوقاتِ کار اور سماجی مشکلات بھی ناپتا ہے۔ کلاس قابل آزمائش متغیرات اور یہ کہ خاکہ اکیلا سبب کیوں ثابت نہیں کرتا، زیر بحث لاتی ہے۔",
+      "contrast": "انسان دوست نفسیات ذاتی تجربے، اختیار اور معنی پر زور دیتی ہے۔ اینگل مخصوص حیاتیاتی، نفسیاتی اور سماجی حالات کو ایک دوسرے کے تعلق میں ناپنے کا کہتا ہے۔ دونوں بیماری کی محدود سمجھ وسیع کرتے ہیں مگر مخصوص تحقیق کے بغیر سببی اثر ثابت نہیں ہوتا۔",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "علاج اور دیکھ بھال – نرسنگ کے تعلق سے مربوط خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ہلڈیگارڈ ای پیپلاو؛ جارج ایل اینگل؛ عالمی ادارہ صحت اور ناروے کے صحت کے حکام",
+      "example": "تعلیمی مثال: فرضی بیرونی مریض کی نگہداشت میں مکمل مشاورت درج ہے مگر رخصتی کے بعد بلدیاتی پیروی نہیں۔ کلاس فرضی اعداد سے علاج، دیکھ بھال، ذمہ داری اور حقیقی تسلسل کو الگ کرتی ہے۔",
+      "example_secondary": "تعلیمی مثال: مختلف دہائیوں کے دو فرضی ہسپتالی نوٹ نرسنگ کا ایک ہی کام اختیار اور تعاون کے بارے میں مختلف زبان سے بیان کرتے ہیں۔ طلبہ تاریخی پیشہ ورانہ آرمان اور مریضوں کے تجربات کے اعداد میں فرق کرتے ہیں۔",
+      "contrast": "ادارہ جاتی تاریخ ذہنی صحت کی خدمات میں عمارتیں، ضابطے، پیشے اور اختیار دیکھتی ہے۔ علاج اور نگہداشت کی تحقیق اصل مدد، تسلسل اور مریض کا تجربہ بھی جانچتی ہے۔ تاریخی قانون اور تنظیمی منصوبہ کامیاب نگہداشت ثابت نہیں کرتے۔",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "بحران میں مداخلت – لنڈیمن اور کیپلن سے جدید خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایرک لنڈیمن؛ جیرالڈ کیپلن؛ اسٹیون ای ہوبفول اور ساتھی؛ عالمی ادارہ صحت",
+      "example": "تعلیمی مثال: فرضی بلدیہ بتاتی ہے کہ واقعے کے بعد 90 فیصد پیش قدم رابطے مکمل ہوئے۔ طلبہ خدمت کی جانچ سے پہلے عملی مدد، مزید پیروی اور نامکمل ضروریات کے الگ اعداد طے کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی بحرانی ذخیرے واقعے اور امدادی خدمات کی الگ زمانی ترتیب رکھتے ہیں۔ طلبہ ان کا موازنہ کر کے دکھاتے ہیں کہ صرف تاریخی دستاویز انفرادی ردعمل بیان نہیں کرتی۔",
+      "contrast": "تحفظ کا نقطۂ نظر بحران کے بعد جسمانی سلامتی، محسوس تحفظ، معلومات اور اصل مدد جانچتا ہے۔ بحران میں مداخلت کی تاریخ ذمہ داری اور پہلے رابطے کے بعد خدمات کے تسلسل کو بھی دیکھتی ہے۔ تحفظ کا اصول اکیلا طبی طریقہ یا خدمات کی مؤثریت کا ثبوت نہیں۔",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "مریض کا کردار اور شرکت – بیمار کے کردار سے مشترکہ فیصلوں تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ٹالکٹ پارسنز؛ کیتھی چارلس، امیرام گفنی اور ٹم وہیلن؛ مریضوں اور خدمات استعمال کرنے والوں کی تحریکیں",
+      "example": "تعلیمی مثال: فرضی طبی ریکارڈ کہتا ہے مریض کو بتایا گیا مگر متبادل یا ذاتی مقاصد درج نہیں۔ طلبہ علاج منتخب کیے بغیر معلومات دینے اور مشترکہ فیصلہ سازی میں فرق کے سوالات بناتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: کلاس کو ایک ہی نوع کی خدمت کے دو فرضی مریضوں کے انٹرویو ملتے ہیں جن کے سنے جانے کے تجربات مختلف ہیں۔ طلبہ تعمیم سے پہلے نمونہ، زبان اور سیاق پر بحث کرتے ہیں۔",
+      "contrast": "دیکھ بھال کی تحقیق خدمات کے اعمال، تنظیم اور تسلسل کو جانچتی ہے۔ مریض کے کردار کی تحقیق پوچھتی ہے کس کو قابل فہم معلومات اور فیصلے پر حقیقی اثر ملتا ہے، بشمول مریض کے اپنے پیمانے۔ علاج کا منصوبہ درج ہونا حقیقی شرکت ثابت کرنے کے لیے ناکافی ہے۔",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "علاجی اتحاد – راجرز، بورڈن اور علاجی تعلق",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "کارل آر راجرز؛ ایڈورڈ ایس بورڈن؛ کرسٹوف فلوکیگر اور ساتھی",
+      "example": "تعلیمی مثال: فرضی گفتگو میں مراجع اور معالج مقصد پر متفق مگر طریقے پر مختلف رائے رکھتے ہیں۔ طلبہ نتیجے کا اندازہ لگائے بغیر بورڈن کے تین اجزا سے فرق بیان کرتے ہیں۔",
+      "example_secondary": "تعلیمی مثال: دو فرضی ڈیجیٹل علاجوں کے سیشن برابر مدت کے ہیں مگر نجی جگہ اور درمیان کی پیروی کی رسائی مختلف ہے۔ کلاس فرضی تحقیق میں رازداری، رسائی، اتحاد اور مؤثریت کے الگ پیمانے تجویز کرتی ہے۔",
+      "contrast": "ادراکی علاج مخصوص طریقے بیان اور نتائج کی تحقیق میں اثرات جانچتا ہے۔ علاجی اتحاد مختلف طریقوں میں مقصد، کام اور تعلق پر تعاون سے متعلق ہے۔ اتحاد اور نتیجے کا تعلق ثابت نہیں کرتا کہ تعلق نے بہتری پیدا کی؛ اثر الٹا بھی ہو سکتا ہے۔",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
