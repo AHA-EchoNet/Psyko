@@ -936,3 +936,48 @@ for (const [name,engine,options] of [
   } finally {await browser.close();}
  });
 }
+
+
+for(const [name,engine,options] of [
+ ['Chromium',chromium,{viewport:{width:390,height:844}}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]){
+ test(name+' guided Academy lesson retains authored sections and in-progress answers',async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on('pageerror',error=>errors.push(String(error)));
+   await page.goto(origin+'/');
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-academy-module="metode"]').click();
+   const root=page.locator('[data-lesson-root]'),mode=page.locator('[data-lesson-mode]');
+   const all=await root.locator(':scope > section, :scope > form').count();
+   assert.ok(all>=8);
+   const before=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await mode.click();
+   assert.equal(await mode.getAttribute('aria-pressed'),'true');
+   assert.equal(await root.locator(':scope > section:visible, :scope > form:visible').count(),1);
+   assert.ok(await page.locator('[data-lesson-prev]').isDisabled());
+   assert.equal(await page.locator('[data-lesson-select] option').count(),all);
+   for(let i=1;i<all;i++){
+    await page.locator('[data-lesson-next]').click();
+    assert.equal(await page.locator('[data-lesson-select]').inputValue(),String(i));
+    assert.equal(await root.locator(':scope > section:visible, :scope > form:visible').count(),1);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   }
+   assert.ok(await page.locator('[data-lesson-next]').isDisabled());
+   const quizIndex=await root.locator(':scope > section, :scope > form').evaluateAll(els=>els.findIndex(el=>el.id==='academy-quiz'));
+   await page.locator('[data-lesson-select]').selectOption(String(quizIndex));
+   await page.locator('#academy-quiz input[type=radio]').first().check();
+   await page.locator('[data-lesson-prev]').click();
+   await page.locator('[data-lesson-next]').click();
+   assert.ok(await page.locator('#academy-quiz input[type=radio]').first().isChecked());
+   await mode.click();
+   assert.equal(await mode.getAttribute('aria-pressed'),'false');
+   assert.equal(await root.locator(':scope > section:visible, :scope > form:visible').count(),all);
+   assert.ok(await page.locator('#academy-quiz input[type=radio]').first().isChecked());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
