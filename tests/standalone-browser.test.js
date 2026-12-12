@@ -674,9 +674,25 @@ for(const [name,engine,options] of [
    const vault=page.locator('#psychologyAccountVaultPilot a');
    assert.equal(await vault.getAttribute('href'),'https://echonetaha.github.io/AHA-EchoNet/psykologi-vault.html');
    assert.equal(await vault.getAttribute('rel'),'noopener noreferrer');
+   assert.equal(await page.locator('.psychology-room-personal-overview .psyko-activity-mark svg').count(),7);
    await page.locator('[data-psych-overview-map]').click();
+   assert.equal(await page.locator('[data-map-panel]').count(),6);
+   assert.equal(await page.locator('[data-map-content]:visible').count(),1);
+   assert.equal(await page.locator('[data-map-panel="notes"]').getAttribute('aria-pressed'),'true');
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   const mapStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   for(const id of ['groups','links','timeline','details','notes']){
+     await page.locator('[data-map-panel="'+id+'"]').click();
+     assert.equal(await page.locator('[data-map-content]:visible').count(),1);
+     assert.ok(await page.locator('[data-map-content="'+id+'"]').isVisible());
+     assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   }
+   await page.locator('[data-map-panel="map"]').click();
+   assert.equal(await page.locator('[data-map-content]:visible').count(),0);
+   assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),mapStorage);
    await page.locator('[data-psych-nav="profile"]').click();
    const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-development]').click();
