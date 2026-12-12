@@ -652,6 +652,26 @@ for(const [name,engine,options] of [
    assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_spaced_review').length),1);
    await page.locator('[data-psych-back="academy"]').click();
    assert.equal(await page.locator('[data-spaced-module="metode"]').count(),0);
+   assert.match(await page.locator('[data-spaced-progress]').innerText(),/^1 av 5/);
+   await page.locator('[data-spaced-upcoming] summary').click();
+   assert.equal(await page.locator('[data-spaced-upcoming-id="metode"]').count(),1);
+   const allReviewModules=require('../data/psychology/psykoakademiet.json').modules.slice(1,8);
+   await page.evaluate(modules=>{
+     const key=window.PsychologyRoom.storageKeys.sessions,rows=JSON.parse(localStorage.getItem(key));
+     for(const [i,m] of modules.entries())rows.push({id:'synthetic_calendar_'+m.id,type:'academy_lesson',source_id:m.id,title:m.title,reflection:'',insight_points:0,created_at:new Date(Date.now()-(i<6?2:0)*86400000).toISOString()});
+     localStorage.setItem(key,JSON.stringify(rows));
+   },allReviewModules);
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.match(await page.locator('[data-spaced-count]').innerText(),/^6 fagmoduler/);
+   assert.match(await page.locator('[data-spaced-progress]').innerText(),/^1 av 40/);
+   assert.equal(await page.locator('[data-spaced-module]:visible').count(),4);
+   const calendarBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   await page.locator('[data-spaced-more] summary').click();
+   assert.equal(await page.locator('[data-spaced-module]:visible').count(),6);
+   await page.locator('[data-spaced-upcoming] summary').click();
+   assert.equal(await page.locator('[data-spaced-upcoming-id]:visible').count(),2);
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),calendarBefore);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),originalReviewSessions);
    await page.reload();
    await page.locator('[data-psych-nav="academy"]').click();
