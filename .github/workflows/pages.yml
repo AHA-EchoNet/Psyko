@@ -49,6 +49,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/configure-pages@v5
       - name: Deploy verified app
         id: deployment
@@ -93,3 +99,28 @@ jobs:
             console.log(file + ': ' + data[key].length);
           }
           NODE
+      - name: Verify deployed files match this exact release
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          base="${PAGE_URL%/}/"
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          node --input-type=module -e 'import {publicFiles} from "./scripts/stage-pages.mjs"; console.log(publicFiles.join("\n"))' > "$work/files"
+          while IFS= read -r file; do
+            if [ "$file" = index.html ]; then url="$base"; else url="$base$file"; fi
+            verified=no
+            for attempt in 1 2 3 4 5 6; do
+              if curl --fail --silent --show-error --location --max-time 30 -H 'Cache-Control: no-cache' "$url" -o "$work/live" && cmp -s "$file" "$work/live"; then
+                verified=yes
+                break
+              fi
+              if [ "$attempt" -lt 6 ]; then sleep 10; fi
+            done
+            if [ "$verified" != yes ]; then
+              echo "::error file=$file::Published file differs from the tested release or is inaccessible"
+              exit 1
+            fi
+            printf 'Verified exact release: %s\n' "$file"
+          done < "$work/files"
