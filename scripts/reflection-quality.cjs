@@ -82,8 +82,8 @@ function inspectBank(bank,review) {
   const intersection=[...x].filter(w=>y.has(w)).length;
   if(intersection>=7&&intersection/(x.size+y.size-intersection)>=0.8&&normalize(a.text)!==normalize(b.text))warn(a.where,'similar wording: '+b.where);
  }
- if(review){
-  if(review.schema!==1||!Array.isArray(review.themes))err('review','invalid review manifest');
+ if(review!==undefined){
+  if(!obj(review)||review.schema!==1||!Array.isArray(review.themes))err('review','invalid review manifest');
   else{
    const approved=new Map();
    for(const p of review.themes){if(!obj(p)||!nonempty(p.id)||approved.has(p.id)){err('review','invalid/duplicate theme entry');continue;}approved.set(p.id,p);}
@@ -100,3 +100,19 @@ function inspectBank(bank,review) {
  return {errors,warnings,rows,themes};
 }
 module.exports={inspectBank,fingerprint,criteria};
+
+if(require.main===module){
+ const fs=require('node:fs'),path=require('node:path');
+ const root=path.resolve(__dirname,'..');
+ const load=file=>JSON.parse(fs.readFileSync(path.join(root,'data/psychology',file),'utf8'));
+ try {
+  const bank=load('psychology_tests.json');
+  const report=process.argv.includes('--report');
+  const result=inspectBank(bank,report?undefined:load('reflection_editorial_review.json'));
+  for(const message of result.errors)console.error('ERROR '+message);
+  for(const message of result.warnings)console.warn('REVIEW '+message);
+  console.log(result.rows.length+' prompts; '+result.themes.length+' themes; '+result.errors.length+' errors; '+result.warnings.length+' editorial warnings.');
+  if(report)console.log(JSON.stringify(result.themes,null,2));
+  if(result.errors.length)process.exitCode=1;
+ }catch(err){console.error('Reflection quality check failed:',err.message);process.exitCode=1;}
+}
