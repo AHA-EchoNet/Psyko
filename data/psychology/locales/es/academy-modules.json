@@ -2105,6 +2105,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "Historia del diagnóstico y la clasificación",
+      "goal": "Distinguir las categorías históricas, la concordancia entre evaluadores y la validez.",
+      "case": "Dos investigadores ficticios comparan manuales diagnósticos de diferentes épocas. Encuentran cambios en la terminología y los requisitos de evaluación.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué puede documentar la comparación?",
+          "options": [
+            "Cómo han cambiado las categorías y los criterios.",
+            "Que los diagnósticos antiguos siempre eran correctos.",
+            "Que las categorías tienen límites biológicos inmutables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los manuales son fuentes fechadas que documentan cambios en la clasificación.",
+            "El uso histórico no constituye evidencia de validez.",
+            "Una categoría por sí sola no establece límites biológicos."
+          ]
+        },
+        {
+          "prompt": "Dos evaluadores utilizan la misma categoría. ¿Qué demuestra esto principalmente?",
+          "options": [
+            "Que la categoría ha sido demostrada biológicamente.",
+            "Que los evaluadores coinciden en este caso.",
+            "Que no se necesita ninguna investigación adicional."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La concordancia no constituye por sí misma evidencia biológica.",
+            "La concordancia y la validez son cuestiones distintas.",
+            "La interpretación y la validez requieren una evaluación independiente."
+          ]
+        },
+        {
+          "prompt": "¿Para qué puede utilizarse aquí un breve cuestionario de conocimientos?",
+          "options": [
+            "Para establecer un diagnóstico.",
+            "Para clasificar a un compañero de estudios.",
+            "Para evaluar la comprensión de la historia de la clasificación."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un cuestionario de conocimientos no es una evaluación clínica.",
+            "La tarea se refiere al conocimiento académico, no a categorizar personas.",
+            "El cuestionario puede evaluar la comprensión conceptual."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Del curso de la enfermedad a una clasificación compartida",
+            "paragraphs": [
+              "Una clasificación organiza descripciones de fenómenos según un conjunto de criterios. En la historia de la psiquiatría, Kraepelin destacó los patrones de síntomas y el curso de la enfermedad. Manuales posteriores, como el DSM y la CIE, han proporcionado a los profesionales una terminología normalizada y requisitos más explícitos para la evaluación clínica.",
+              "Una terminología compartida puede facilitar la comparación de estadísticas e investigaciones, pero esto no significa que las categorías sean inmutables. Los cambios entre ediciones también muestran la importancia del conocimiento, las instituciones y las prioridades profesionales."
+            ]
+          },
+          {
+            "title": "Dos cuestiones distintas de calidad",
+            "paragraphs": [
+              "La fiabilidad en la clasificación se refiere, entre otras cosas, a si distintos evaluadores llegan a la misma categoría con la misma información disponible. La validez plantea otra pregunta: ¿hasta qué punto están justificadas la categoría y las inferencias que se extraen de ella?",
+              "Imagina un manual ficticio con criterios claros que todos los evaluadores siguen. Pueden coincidir en la clasificación aunque esta distinga mal diferentes mecanismos subyacentes. Por tanto, la concordancia por sí sola no determina la validez científica de una categoría."
+            ]
+          },
+          {
+            "title": "Comparación histórica sin anacronismos",
+            "paragraphs": [
+              "Al estudiar registros o manuales antiguos, los investigadores deben examinar qué conceptos estaban disponibles en la época. Una misma palabra puede haber tenido significados distintos, y palabras diferentes pueden haber descrito experiencias parcialmente coincidentes.",
+              "Compara dos ediciones ficticias de un manual describiendo qué requisitos han cambiado y qué información sería necesaria para una evaluación profesional. La tarea se refiere a sistemas de clasificación, no al diagnóstico de personas reales."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Ambos campos investigan cómo las evaluaciones sistemáticas pueden proporcionar una base de conocimiento justificada y comparable. Ambos necesitan distinguir la concordancia de la validez.",
+        "difference": "La clasificación organiza categorías clínicas y criterios de decisión. La psicometría investiga la calidad de las mediciones y la interpretación de las puntuaciones. Una categoría no equivale a una dimensión medida.",
+        "synthesis": "Los estudios psicométricos pueden aclarar con qué consistencia funciona un instrumento empleado en la evaluación clínica. La validez de la clasificación también exige sus propios argumentos clínicos y científicos.",
+        "question": "Dos evaluadores eligen la misma categoría después de utilizar un cuestionario. ¿Qué podemos concluir sobre la concordancia y la validez, respectivamente?",
+        "model_answer": "La concordancia demuestra coincidencia en este caso, no necesariamente una fiabilidad elevada en una muestra mayor. La validez requiere respaldo independiente para la interpretación; el breve ejemplo tampoco permite fundamentar un diagnóstico clínico."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Manuales de dos épocas",
+        "stages": [
+          {
+            "evidence": "Dos manuales históricos utilizan el mismo nombre de categoría, pero distintos requisitos de evaluación.",
+            "prompt": "¿Cómo debería compararse el material?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Combinar todos los registros que tienen el mismo nombre.",
+                "feedback": "El mismo nombre puede tener diferentes significados históricos."
+              },
+              {
+                "label": "Fechar las ediciones y comparar las definiciones antes de interpretar las cifras.",
+                "feedback": "Esto evita tratar criterios de clasificación diferentes como equivalentes."
+              },
+              {
+                "label": "Reclasificar a todas las personas de los registros históricos.",
+                "feedback": "El material puede carecer de la información clínica necesaria."
+              }
+            ]
+          },
+          {
+            "evidence": "Dos evaluadores siguen el mismo manual y coinciden con frecuencia.",
+            "prompt": "¿Qué se necesita para investigar la validez?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Más ejemplares impresos del manual.",
+                "feedback": "La disponibilidad no dice nada sobre la validez de la categoría."
+              },
+              {
+                "label": "Únicamente una concordancia aún mayor.",
+                "feedback": "La fiabilidad y la validez son requisitos distintos."
+              },
+              {
+                "label": "Evidencia independiente sobre el significado y el uso de las categorías.",
+                "feedback": "Esto esclarece la validez más allá de la concordancia entre evaluadores."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué descripciones son observaciones y cuáles son categorías o conceptos?",
+          "¿Qué exigiría una evaluación cualificada además de esta anotación?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "Dos profesionales aplican el mismo criterio de clasificación y llegan al mismo resultado. ¿Qué se ha examinado directamente?",
+          "options": [
+            "La concordancia entre evaluadores en la situación concreta.",
+            "La validez clínica completa del criterio.",
+            "Que la categoría ha permanecido inalterada a lo largo de la historia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. La concordancia entre evaluadores en la situación concreta. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de la concordancia entre evaluadores en la situación concreta.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de la concordancia entre evaluadores en la situación concreta."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_klassifikasjon_critical_01",
+          "prompt": "Un nuevo conjunto de criterios aumenta la concordancia entre evaluadores. ¿Qué pregunta queda pendiente antes de interpretar los criterios como más válidos?",
+          "options": [
+            "Si los evaluadores pueden alcanzar una concordancia aún mayor sin más investigación.",
+            "Si la categoría proporciona información pertinente y bien fundamentada para el uso previsto.",
+            "Si la nueva categoría tiene el mismo nombre que la anterior."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera los límites de la investigación. La concordancia entre evaluadores y la validez son propiedades distintas de una clasificación.",
+            "La concordancia entre evaluadores y la validez son propiedades distintas de una clasificación.",
+            "Reconsidera los límites de la investigación. La concordancia entre evaluadores y la validez son propiedades distintas de una clasificación."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Psicoanálisis e interpretación",
+      "goal": "Distinguir las hipótesis históricas de las pruebas sobre la eficacia de los tratamientos.",
+      "case": "Un grupo ficticio de profesionales lee un relato histórico de caso y un estudio más reciente sobre tratamiento psicodinámico.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué puede aportar el relato de caso?",
+          "options": [
+            "Una demostración universal de causalidad.",
+            "Una comprensión de cómo se desarrolló una interpretación histórica.",
+            "Una conclusión definitiva sobre todos los pacientes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un único relato no puede establecer una causa universal.",
+            "El material de un caso puede esclarecer interpretaciones e hipótesis.",
+            "Su alcance se limita al material y su contexto."
+          ]
+        },
+        {
+          "prompt": "Un estudio reciente de tratamiento encuentra resultados positivos. ¿Qué no se deduce automáticamente?",
+          "options": [
+            "Que el estudio puede evaluarse metodológicamente.",
+            "Que el tratamiento puede investigarse más a fondo.",
+            "Que se han confirmado todas las teorías históricas de Freud."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La evaluación metodológica sigue siendo pertinente.",
+            "Otras investigaciones pueden esclarecer los efectos del tratamiento.",
+            "La eficacia del tratamiento y los modelos explicativos históricos deben evaluarse por separado."
+          ]
+        },
+        {
+          "prompt": "¿Cómo pueden compararse las dos fuentes?",
+          "options": [
+            "Distinguir la importancia histórica, el método y lo que respalda cada fuente.",
+            "Tratarlas como si fueran el mismo experimento.",
+            "Elegir el relato porque resulta más convincente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Deben respetarse las distintas finalidades y los métodos de las fuentes.",
+            "Un relato de caso y un estudio de tratamiento son tipos de material diferentes.",
+            "La capacidad de persuasión de un relato no sustituye la evaluación crítica de las fuentes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Un alejamiento histórico de las explicaciones superficiales",
+            "paragraphs": [
+              "El psicoanálisis surgió en la intersección entre las observaciones clínicas y las interpretaciones de experiencias que no eran necesariamente accesibles a la reflexión consciente. Breuer y Freud describieron casos en los que intentaban relacionar síntomas con experiencias anteriores. Freud desarrolló posteriormente teorías sobre los sueños y los conflictos inconscientes, entre otros temas.",
+              "Es importante distinguir la relevancia de una tradición histórica para la psicología de la existencia de respaldo empírico para sus hipótesis concretas. Una interpretación interesante de un relato no demuestra automáticamente la causa de un síntoma."
+            ]
+          },
+          {
+            "title": "Los casos como base del conocimiento",
+            "paragraphs": [
+              "Un caso clínico puede proporcionar detalles sobre el desarrollo, la interacción y las posibles relaciones que fácilmente se pierden en los resúmenes estadísticos. Al mismo tiempo, es difícil distinguir la observación, la interpretación del terapeuta y las explicaciones alternativas cuando el material se selecciona y carece de condiciones de comparación.",
+              "Los propios Breuer y Freud describieron limitaciones a la publicación de observaciones clínicas para proteger la identidad de los pacientes. Esto ilustra una tensión real entre la protección de la privacidad y la posibilidad de verificación independiente."
+            ]
+          },
+          {
+            "title": "La interpretación y la eficacia del tratamiento son cuestiones diferentes",
+            "paragraphs": [
+              "La psicoterapia psicodinámica contemporánea puede investigarse mediante ensayos clínicos y revisiones sistemáticas. Aunque un programa de tratamiento produzca mejores resultados en condiciones específicas, eso no establece que la teoría histórica de los sueños de Freud o un mecanismo concreto de conflicto sean correctos.",
+              "Parte de un relato ficticio que admita varias interpretaciones. Describe las observaciones que respaldan cada interpretación y lo que podría contradecirla. El ejercicio se refiere a la aplicación crítica de la teoría, no al análisis de los motivos inconscientes de una persona real."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Ambas tradiciones investigan procesos que no pueden observarse directamente con facilidad. Cuestionan la idea de que los relatos explícitos de las personas agoten todas las explicaciones de la conducta.",
+        "difference": "La teoría psicoanalítica utiliza, entre otros elementos, la interpretación clínica y las hipótesis sobre conflictos inconscientes. La psicología cognitiva investiga procesos específicos como la atención y la memoria mediante tareas comprobables.",
+        "synthesis": "Una interpretación puede inspirar una pregunta concreta de investigación sobre qué información se recuerda o se pasa por alto. Esto exige una operacionalización independiente, y un hallazgo cognitivo sobre la memoria no demuestra un mecanismo psicoanalítico de conflicto.",
+        "question": "Una persona participante ficticia no recuerda un detalle de un relato. ¿Cómo podemos distinguir una interpretación sobre el conflicto de una hipótesis sobre la atención limitada?",
+        "model_answer": "Un investigador puede variar las demandas de atención y medir la recuperación posterior. Una interpretación basada en conflictos debe generar sus propias predicciones comprobables y evaluarse frente a alternativas. No recordar algo no establece por sí solo qué explicación es correcta."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "¿Interpretación o comprobación?",
+        "stages": [
+          {
+            "evidence": "Dos estudiantes de psicología proponen distintas interpretaciones de conflictos en un relato histórico de caso.",
+            "prompt": "¿Cómo deberían evaluarse las propuestas?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguir la observación de la interpretación y buscar alternativas.",
+                "feedback": "Esto aclara la base de cada interpretación."
+              },
+              {
+                "label": "Elegir la explicación más dramática.",
+                "feedback": "Un relato convincente no proporciona evidencia empírica más sólida."
+              },
+              {
+                "label": "Tratar la discrepancia como confirmación de ambas.",
+                "feedback": "Las explicaciones deben poder cuestionarse mediante observaciones pertinentes."
+              }
+            ]
+          },
+          {
+            "evidence": "Un estudio contemporáneo encuentra una mejoría después de un tratamiento psicodinámico.",
+            "prompt": "¿Qué no puede confirmar por sí solo el resultado?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Que el estudio investigó los resultados del tratamiento.",
+                "feedback": "El resultado fue lo que midió el estudio."
+              },
+              {
+                "label": "Que un mecanismo histórico concreto de conflicto es correcto.",
+                "feedback": "La eficacia del tratamiento y su mecanismo son preguntas de investigación distintas."
+              },
+              {
+                "label": "Que pueden compararse obras históricas y contemporáneas.",
+                "feedback": "La comparación es posible cuando se mantienen diferenciados los tipos de evidencia."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué interpretaciones son posibles sin tratar los motivos ocultos como hechos establecidos?",
+          "¿Qué tipo de información podría contradecir una interpretación?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "Un caso histórico presenta una interpretación, mientras que un ensayo más reciente mide un resultado de tratamiento. ¿Cómo deberían compararse las fuentes?",
+          "options": [
+            "Tratar ambas como formas idénticas de estudios de eficacia.",
+            "Distinguir la importancia histórica de la interpretación del diseño del ensayo y de la evidencia empírica de eficacia.",
+            "Utilizar el resultado más reciente como confirmación de toda la teoría histórica."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir la importancia histórica de la interpretación del diseño del ensayo y de la evidencia empírica de eficacia.",
+            "Correcto. Hay que distinguir la importancia histórica de la interpretación del diseño del ensayo y de la evidencia empírica de eficacia. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir la importancia histórica de la interpretación del diseño del ensayo y de la evidencia empírica de eficacia."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_psykoanalyse_critical_01",
+          "prompt": "Un estudio contemporáneo encuentra una mejoría con un tratamiento históricamente asociado al psicoanálisis. ¿Cuál es una evaluación crítica precisa de la evidencia?",
+          "options": [
+            "El resultado confirma la teoría histórica si se ha conservado el nombre del tratamiento.",
+            "Los casos históricos pueden sustituir la condición de control del estudio contemporáneo.",
+            "El resultado puede esclarecer el tratamiento estudiado, pero las afirmaciones teóricas históricas requieren sus propias comprobaciones."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera los límites de la investigación. La eficacia empírica del tratamiento y la evidencia sobre los supuestos teóricos históricos son cuestiones diferentes.",
+            "Reconsidera los límites de la investigación. La eficacia empírica del tratamiento y la evidencia sobre los supuestos teóricos históricos son cuestiones diferentes.",
+            "La eficacia empírica del tratamiento y la evidencia sobre los supuestos teóricos históricos son cuestiones diferentes."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
