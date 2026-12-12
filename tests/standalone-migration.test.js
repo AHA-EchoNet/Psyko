@@ -347,3 +347,19 @@ test('guided mastery quiz repeats only unmastered questions for every module',()
    assert.equal(s.answer(q[0].correct).correct,true);assert.equal(s.snapshot().done,true);assert.equal(s.advance(),false);
  }
 });
+
+test('academic overview derives progress without new storage or false exam completion',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyProgressSummary('),source.indexOf('  function renderAcademyStudy('));
+ const summary=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyProgressSummary;')();
+ const ids=data.study_program.chapters.flatMap(c=>c.module_ids);
+ for(let i=0;i<=ids.length;i++){
+  const completed=new Set(ids.slice(0,i)),sessions=ids.slice(0,i).map(source_id=>({type:'academy_lesson',source_id}));
+  sessions.push({type:'reflection',source_id:ids[0]},{type:'academy_lesson',source_id:'unknown'});
+  const r=summary(data.study_program,data.modules,completed,sessions);
+  assert.equal(r.percent,Math.round(i*100/35));assert.equal(r.remaining,35-i);
+  assert.equal(r.completedChapters,data.study_program.chapters.filter(ch=>ch.module_ids.every(id=>completed.has(id))).length);
+  assert.equal(r.chapterCount,6);assert.deepEqual(r.recent.map(x=>x.id),ids.slice(0,i).reverse().slice(0,3));
+ }
+});
