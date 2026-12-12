@@ -110,3 +110,13 @@ test('all two-answer dialogues select contextual questions without clinical infe
  assert.equal(new Set(allIds).size,27);
  assert.equal(allPrompts.length,81);assert.equal(new Set(allPrompts).size,81);
 });
+
+const saveInsight=vm.runInNewContext(extract('  function saveTestInsight(', '  function renderTestInsightForm(')+'\nsaveTestInsight');
+test('insight transfer uses only explicitly written fields and refuses blank or oversized notes',()=>{
+ const calls=[];const persist=v=>{calls.push(v);return {saved:true,entry:{id:'synthetic'}}};
+ for(const v of [{},{situation:' ',thoughts:'x'},{situation:'x',thoughts:' '},{situation:'x',thoughts:'y'.repeat(2401)},{situation:1,thoughts:'x'}])assert.equal(saveInsight(v,persist).saved,false);
+ assert.equal(calls.length,0);
+ assert.equal(saveInsight({situation:'  own situation  ',thoughts:' own insight ',next_step:' next ',answers:{private:5},result_text:'not copied'},persist).saved,true);
+ assert.deepEqual(JSON.parse(JSON.stringify(calls)),[{situation:'own situation',thoughts:'own insight',next_step:'next'}]);
+ assert.equal(saveInsight({situation:'x',thoughts:'y'},()=>({saved:false,reason:'storage_failed'})).reason,'storage_failed');
+});
