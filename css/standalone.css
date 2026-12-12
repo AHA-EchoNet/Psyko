@@ -725,3 +725,17 @@ button { cursor: pointer; }
 .psyko-paged-questions legend { font-size:clamp(19px,2.6vw,25px); line-height:1.4; }
 .psyko-paged-questions fieldset label { min-height:48px; line-height:1.4; }
 .psyko-paged-questions fieldset label:has(input:checked) { outline:2px solid #83e0d6; border-radius:8px; }
+
+/* Personal academic overview; derived from completed modules, never clinical data. */
+.psyko-study-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-block:18px; }
+.psyko-study-summary > div { display:grid; align-content:start; gap:5px; padding:10px 0; min-width:0; border-bottom:2px solid var(--psyche-border); }
+.psyko-study-summary strong { font-size:clamp(24px,4vw,38px); color:var(--psyche-text); font-variant-numeric:tabular-nums; line-height:1.15; }
+.psyko-study-summary span { color:var(--psyche-muted); font-size:13px; line-height:1.4; overflow-wrap:anywhere; }
+.psyko-study-history { margin:20px 0; }
+.psyko-study-history h4 { margin:0 0 8px; font-size:18px; }
+.psyko-study-history > div { display:grid; gap:4px; }
+.psyko-study-history button { display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:10px; align-items:center; text-align:left; background:transparent; min-height:48px; border:0; border-bottom:1px solid var(--psyche-border); }
+.psyko-study-history button span:first-child { color:#83e0d6; }
+.psyko-study-history button span:last-child { color:var(--psyche-muted); font-size:12px; }
+.psyko-study-history strong { overflow-wrap:anywhere; }
+@media(max-width:400px){.psyko-study-summary{gap:8px;}.psyko-study-summary span{font-size:11px;}.psyko-study-history button{grid-template-columns:20px minmax(0,1fr);}.psyko-study-history button span:last-child{display:none;}}
