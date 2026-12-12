@@ -5024,6 +5024,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "stigma_sosial_merking",
+      "title": "Stigmatisation, étiquetage social et institutions",
+      "goal": "Distinguer l’étiquetage, les interactions sociales et les obstacles institutionnels documentés.",
+      "case": "Une étude fictive compare les expériences des demandeurs auprès d’un service, les règles écrites et les décisions enregistrées.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut englober la stigmatisation au-delà des préjugés personnels ?",
+          "options": [
+            "Uniquement la perception de l’individu.",
+            "Un diagnostic clinique.",
+            "Des obstacles à la participation et à l’accès aux possibilités offertes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La stigmatisation concerne également les interactions sociales et les institutions.",
+            "L’étiquetage social n’est pas équivalent au diagnostic.",
+            "Le pouvoir et la répartition des possibilités peuvent être pertinents."
+          ]
+        },
+        {
+          "prompt": "Pourquoi comparer plusieurs sources de données ?",
+          "options": [
+            "Pour étudier les différences entre les règles, les interactions et les pratiques effectives.",
+            "Pour supposer que toutes les expériences sont identiques.",
+            "Pour remplacer la documentation par une étiquette."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les sources éclairent différents mécanismes et niveaux.",
+            "Les personnes peuvent rencontrer et vivre les obstacles de manière différente.",
+            "Les affirmations doivent être reliées à des éléments probants pertinents."
+          ]
+        },
+        {
+          "prompt": "Que faut-il pour étayer une affirmation de discrimination dans l’étude ?",
+          "options": [
+            "Uniquement une théorie de la stigmatisation.",
+            "Des événements ou des régularités documentés et pertinents pour cette affirmation.",
+            "Une supposition sur les motivations de chaque membre du personnel."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une théorie fournit des concepts, mais pas la preuve d’un événement particulier.",
+            "La documentation doit être adaptée à la question précise.",
+            "Les motivations ne peuvent pas être établies par de simples suppositions."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De l’étiquetage social au pouvoir",
+            "paragraphs": [
+              "Goffman a étudié comment les identités socialement discréditées influencent les interactions et comment les personnes réagissent aux attentes d’autrui. Link et Phelan ont ensuite relié la stigmatisation à une combinaison d’étiquetage, de stéréotypes, de séparation sociale, de perte de statut et de discrimination dans des contextes caractérisés par des rapports de pouvoir inégaux.",
+              "Une déclaration négative ne suffit donc pas nécessairement à documenter l’ensemble de ce processus. Les chercheurs doivent étudier les catégories utilisées, leurs conséquences et les acteurs susceptibles d’influencer ces conséquences."
+            ]
+          },
+          {
+            "title": "Niveaux individuel, social et structurel",
+            "paragraphs": [
+              "La stigmatisation publique concerne notamment les croyances et les réactions négatives dans l’environnement social. La stigmatisation intériorisée désigne la possibilité que ces croyances soient intégrées dans la compréhension de soi. La stigmatisation structurelle attire l’attention sur les règles et les dispositifs institutionnels susceptibles de restreindre les possibilités.",
+              "Une étude des attitudes ne révèle pas nécessairement ce qui se passe dans le recrutement ou l’accès aux services. Pour étudier les différents niveaux, les chercheurs peuvent combiner des entretiens, une analyse des règles et des données sur les décisions effectives."
+            ]
+          },
+          {
+            "title": "Une catégorie peut avoir différentes conséquences",
+            "paragraphs": [
+              "Dans un exemple fictif, une classification professionnelle donne accès à un service adapté, mais peut également être utilisée par autrui pour limiter les attentes à l’égard du participant. Cet exemple montre pourquoi une catégorie et ses conséquences sociales ne constituent pas le même phénomène.",
+              "Décrivez comment les chercheurs pourraient étudier si une intervention hypothétique modifie l’accès effectif à un service. Distinguez les changements d’attitudes, les changements de pratiques et les expériences propres aux participants ; aucun de ces éléments ne peut simplement remplacer les autres."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Les deux perspectives étudient la catégorisation sociale et la manière dont les perceptions des groupes peuvent influencer le comportement et les relations sociales.",
+        "difference": "La théorie de l’identité sociale éclaire l’identification et les jugements concernant les groupes. La théorie de la stigmatisation étudie également le discrédit, les différences de statut, la discrimination et le pouvoir de transformer les catégories en restrictions effectives.",
+        "synthesis": "Une étude peut examiner les liens entre l’appartenance à un groupe et les attitudes, tout en étudiant si les décisions institutionnelles créent des possibilités inégales. Les attitudes et la discrimination documentée constituent des mesures distinctes.",
+        "question": "Deux groupes expriment des préférences différentes dans un questionnaire. Cela suffit-il à documenter une stigmatisation structurelle ?",
+        "model_answer": "Non. Examinez quelles règles, décisions et relations de pouvoir restreignent effectivement les possibilités, et envisagez des explications alternatives. Les préférences des groupes ne documentent pas à elles seules une discrimination institutionnelle."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Règles et possibilités",
+        "stages": [
+          {
+            "evidence": "Un service fictif utilise des catégories pour traiter les demandes ; certains groupes reçoivent moins fréquemment des propositions.",
+            "prompt": "Que faut-il étudier ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Les règles, les décisions, la catégorisation et les expériences des demandeurs.",
+                "feedback": "Cela peut éclairer l’interaction entre les attitudes et les mécanismes institutionnels."
+              },
+              {
+                "label": "Uniquement l’amabilité perçue du personnel.",
+                "feedback": "Des interactions positives n’excluent pas des obstacles institutionnels."
+              },
+              {
+                "label": "Supposer que toutes les différences expriment la même motivation.",
+                "feedback": "Différents processus décisionnels peuvent sous-tendre les différences observées."
+              }
+            ]
+          },
+          {
+            "evidence": "Une évaluation montre qu’une règle crée un obstacle supplémentaire pour une catégorie.",
+            "prompt": "Quelle suite les chercheurs devraient-ils donner ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Tirer des conclusions sur les attitudes personnelles de chaque membre du personnel.",
+                "feedback": "Une règle ne documente pas les motivations de chaque membre du personnel."
+              },
+              {
+                "label": "Étudier les effets de la règle et les relations de pouvoir, et envisager des alternatives.",
+                "feedback": "Cela éclaire les inégalités structurelles sans les confondre avec les attitudes individuelles."
+              },
+              {
+                "label": "Ignorer la règle si personne n’emploie de termes négatifs.",
+                "feedback": "Des obstacles institutionnels peuvent exister sans langage explicitement négatif."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels mots, quelles règles ou quelles décisions peut-on décrire sans supposer les motivations d’autrui ?",
+          "Quelle différence y a-t-il entre une attitude et une restriction effective des possibilités ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stigma_transfer_01",
+          "prompt": "Un service applique des règles formellement identiques, mais les dossiers montrent des différences systématiques dans l’accès effectif. Que faut-il étudier ?",
+          "options": [
+            "Uniquement si les règles sont formulées de manière identique.",
+            "Les relations entre les règles, les interactions et les pratiques documentées.",
+            "Si chaque inégalité est causée par les motivations d’une personne particulière."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier les relations entre les règles, les interactions et les pratiques documentées.",
+            "Exact. Il faut étudier les relations entre les règles, les interactions et les pratiques documentées. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut étudier les relations entre les règles, les interactions et les pratiques documentées."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stigma_critical_01",
+          "prompt": "Un entretien décrit un obstacle possible à l’accès. Quelle démarche pourrait renforcer une affirmation concernant une régularité institutionnelle systématique ?",
+          "options": [
+            "Utiliser cet entretien unique pour estimer la fréquence du phénomène dans toute l’institution.",
+            "Étudier uniquement les règles formelles et écarter les expériences.",
+            "Comparer les entretiens, les données pertinentes sur l’accès et les pratiques documentées dans plusieurs cas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Une affirmation concernant une régularité systématique exige des régularités pertinentes dans les données et non une source unique.",
+            "Reconsidérez les limites de l’étude. Une affirmation concernant une régularité systématique exige des régularités pertinentes dans les données et non une source unique.",
+            "Une affirmation concernant une régularité systématique exige des régularités pertinentes dans les données et non une source unique."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "kollektiv_krise_flerniva",
+      "title": "Crises collectives et recherche multiniveau",
+      "goal": "Distinguer un événement partagé des expériences individuelles et évaluer les études longitudinales.",
+      "case": "Dans un projet de recherche fictif mené après un événement naturel dangereux, différents groupes sont suivis au fil du temps. Les chercheurs relèvent le soutien, les services et les expériences rapportées par les participants.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que signifie le fait que de nombreuses personnes aient vécu le même événement ?",
+          "options": [
+            "L’exposition commune peut être étudiée, mais les expériences peuvent varier.",
+            "Tout le monde reçoit le même diagnostic.",
+            "Tout le monde a les mêmes besoins futurs."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Un événement partagé n’implique pas une expérience identique.",
+            "L’exposition seule n’établit pas un diagnostic.",
+            "Les besoins et les trajectoires peuvent varier d’une personne à l’autre."
+          ]
+        },
+        {
+          "prompt": "Quel est un défi méthodologique important lors de séries d’entretiens répétées ?",
+          "options": [
+            "Tous les chercheurs doivent obtenir les mêmes réponses.",
+            "L’attrition et les différences entre les personnes qui répondent.",
+            "Toutes les réactions doivent être mesurées par une seule variable."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L’accord sur toutes les réponses n’est pas l’objectif.",
+            "L’attrition peut influencer l’interprétation des changements au fil du temps.",
+            "Plusieurs mesures peuvent éclairer différentes dimensions de l’expérience."
+          ]
+        },
+        {
+          "prompt": "Quels niveaux la recherche sur les crises peut-elle étudier ?",
+          "options": [
+            "Uniquement les émotions individuelles.",
+            "Uniquement le nombre de services.",
+            "Les réponses individuelles, les liens sociaux et les services."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les réponses individuelles constituent un niveau parmi plusieurs.",
+            "Le nombre de services ne rend pas compte à lui seul des expériences ou du soutien.",
+            "Une perspective multiniveau réunit ces questions."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Un événement partagé, des expériences différentes",
+            "paragraphs": [
+              "Les crises collectives peuvent toucher simultanément plusieurs niveaux d’une société : la vie quotidienne, les relations, les institutions et l’accès aux services essentiels. Cependant, un événement historique partagé n’implique pas que toutes les personnes touchées aient la même expérience ou la même trajectoire.",
+              "Les premières observations cliniques de Lindemann et les cadres de recherche psychosociale ultérieurs illustrent différentes manières d’étudier les crises. Les observations historiques peuvent susciter des questions, mais ne doivent pas servir de calendrier universel des réactions humaines."
+            ]
+          },
+          {
+            "title": "Protocoles de recherche multiniveaux",
+            "paragraphs": [
+              "Les études longitudinales permettent d’examiner les changements à plusieurs moments. Une moyenne obtenue à un moment donné renseigne moins sur les trajectoires individuelles que des observations répétées, mais ces études doivent également tenir compte de l’attrition et de la composition de l’échantillon.",
+              "Les chercheurs peuvent étudier le soutien social, l’accès aux services et les expériences rapportées comme des variables distinctes. Les associations entre elles n’établissent pas automatiquement un sens causal particulier ni l’efficacité d’un dispositif d’aide donné."
+            ]
+          },
+          {
+            "title": "Mémoire historique et évaluation des services",
+            "paragraphs": [
+              "Des archives historiques ou un centre mémoriel peuvent documenter des événements et la manière dont ils ont été compris au fil du temps. Il s’agit d’une tâche de recherche différente de celle qui consiste à déterminer si un service a atteint certains groupes ou comment ceux-ci ont vécu le soutien.",
+              "Élaborez un plan d’évaluation simple pour une communauté fictive après un événement naturel dangereux. Distinguez la documentation historique, les expériences individuelles et les conditions institutionnelles, puis décrivez les données manquantes. L’exercice ne doit pas servir à prédire la santé de personnes réelles."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Les deux perspectives étudient la diversité des expériences, du soutien et de l’adaptation après l’adversité, et soulignent l’importance du suivi des changements au fil du temps.",
+        "difference": "La recherche sur les crises collectives englobe la société, les institutions et différents groupes après un événement partagé. La recherche sur la résilience étudie l’adaptation dans des conditions de risque définies et en présence de conditions de protection pertinentes.",
+        "synthesis": "Une étude peut examiner si les services sont rétablis à des moments différents selon les zones et comment cela covarie avec les trajectoires individuelles d’adaptation. Les données communautaires et individuelles doivent rester analytiquement distinctes.",
+        "question": "Une communauté a rétabli les services publics après un événement naturel dangereux. Cela montre-t-il que tous les habitants se sont bien adaptés ?",
+        "model_answer": "Non. Le rétablissement constitue un résultat institutionnel. Les expériences individuelles, les ressources et les mesures de l’adaptation doivent être étudiées séparément, en tenant compte des groupes non atteints par la collecte de données."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La communauté après l’inondation",
+        "stages": [
+          {
+            "evidence": "Une étude longitudinale fictive relève la réouverture des services et les expériences des habitants après une inondation.",
+            "prompt": "Quels niveaux d’analyse faut-il distinguer ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Uniquement l’expérience moyenne dans la commune.",
+                "feedback": "Une moyenne peut masquer les différences entre groupes et zones géographiques."
+              },
+              {
+                "label": "Uniquement le moment de réouverture des services.",
+                "feedback": "L’état des services ne décrit pas automatiquement les expériences des habitants."
+              },
+              {
+                "label": "Les conditions institutionnelles, les différences entre groupes et les trajectoires individuelles.",
+                "feedback": "Cela permet une analyse multiniveau qui n’assimile pas les résultats sociétaux et individuels."
+              }
+            ]
+          },
+          {
+            "evidence": "Après deux ans, les réponses de plusieurs personnes en situation de logement instable manquent.",
+            "prompt": "Quelle décision de recherche est rigoureuse ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Étudier l’attrition et la manière dont elle peut influencer les conclusions.",
+                "feedback": "Une attrition systématique peut rendre les résultats moins représentatifs."
+              },
+              {
+                "label": "Supposer que les réponses manquantes indiquent une adaptation réussie.",
+                "feedback": "Des données manquantes ne documentent pas une absence d’adversité."
+              },
+              {
+                "label": "Supprimer toutes les données de la première mesure.",
+                "feedback": "Les premières mesures peuvent rester précieuses pour étudier les trajectoires et l’attrition."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles conditions concernent l’individu, la communauté ou les services ?",
+          "Qu’est-ce qui devient invisible si différentes expériences sont réunies dans une seule explication ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_transfer_01",
+          "prompt": "Après un événement naturel dangereux fictif, plusieurs participants cessent de répondre à l’étude de suivi. De quoi les chercheurs doivent-ils tenir compte ?",
+          "options": [
+            "Que tous les non-répondants ont la même expérience que les répondants.",
+            "Que l’événement partagé rend la composition de l’échantillon sans importance.",
+            "De l’influence éventuelle de l’attrition sur la représentativité et l’interprétation du changement."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut examiner si l’attrition affecte la représentativité et l’interprétation du changement.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut examiner si l’attrition affecte la représentativité et l’interprétation du changement.",
+            "Exact. Il faut examiner si l’attrition affecte la représentativité et l’interprétation du changement. Cela applique le principe de l’objectif pédagogique du module."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_critical_01",
+          "prompt": "Une étude longitudinale signale une amélioration, mais les personnes qui ont connu la plus grande adversité au début participent moins souvent au suivi. Que devraient faire les chercheurs ?",
+          "options": [
+            "Analyser qui a abandonné l’étude et examiner la sensibilité des conclusions aux données manquantes.",
+            "Calculer l’amélioration uniquement chez les répondants et généraliser sans réserve.",
+            "Supprimer les premières mesures de l’adversité parce que les mesures ultérieures ne sont pas disponibles pour certains participants."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’attrition sélective peut influencer la trajectoire estimée et doit être prise en compte.",
+            "Reconsidérez les limites de l’étude. L’attrition sélective peut influencer la trajectoire estimée et doit être prise en compte.",
+            "Reconsidérez les limites de l’étude. L’attrition sélective peut influencer la trajectoire estimée et doit être prise en compte."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
