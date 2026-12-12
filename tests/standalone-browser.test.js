@@ -15,6 +15,7 @@ async function openFeature(page,id){
  const room=roomFeatures.findIndex(items=>items.includes(id));
  assert.ok(room>=0,'known feature '+id);
  await openRoom(page,room);
+ if(room===1) await page.locator('[data-activity-id="'+id+'"]').click();
  await page.locator('[data-workspace-id="'+id+'"]').click();
 }
 
@@ -58,6 +59,29 @@ for(const [name,engine,options] of [
      await page.setViewportSize({width,height:originalViewport.height});
      for(let room=0;room<roomFeatures.length;room++){
        await openRoom(page,room);
+       if(room===1){
+         assert.deepEqual(await page.locator('[data-activity-id]').evaluateAll(els=>els.map(el=>el.dataset.activityId)),roomFeatures[room]);
+         assert.equal(await page.locator('[data-activity-stage]').count(),1);
+         assert.equal(await page.locator('[data-workspace-id]').count(),1);
+         assert.ok(await page.getByRole('button',{name:'Forrige aktivitet'}).isDisabled());
+         await page.getByRole('button',{name:'Neste aktivitet'}).click();
+         assert.equal(await page.locator('[data-activity-stage]').getAttribute('data-activity-stage'),'relationships');
+         await page.getByRole('button',{name:'Forrige aktivitet'}).click();
+         const before=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+         for(const id of roomFeatures[room]){
+           await page.locator('[data-activity-id="'+id+'"]').click();
+           assert.equal(await page.locator('[data-activity-stage]').getAttribute('data-activity-stage'),id);
+           assert.equal(await page.locator('[data-activity-id][aria-pressed="true"]').count(),1);
+           assert.equal(await page.locator('[data-workspace-id="'+id+'"]').count(),1);
+           assert.ok(await page.locator('[data-workspace-id="'+id+'"]').isVisible());
+           assert.ok(await page.locator('.psyko-activity-select button').evaluateAll(els=>els.every(el=>el.getBoundingClientRect().height>=44&&el.scrollWidth<=el.clientWidth+1)));
+           assert.ok(await page.locator('.psyko-activity-stage').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+           assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+         }
+         assert.ok(await page.getByRole('button',{name:'Neste aktivitet'}).isDisabled());
+         assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before,'selecting an activity never saves personal data');
+         continue;
+       }
        assert.deepEqual(await page.locator('[data-workspace-id]').evaluateAll(els=>els.map(el=>el.dataset.workspaceId)),roomFeatures[room]);
        const layout=await page.locator('.psyko-workspace-tile').evaluateAll(tiles=>{
          const boxes=tiles.map(t=>t.getBoundingClientRect());
