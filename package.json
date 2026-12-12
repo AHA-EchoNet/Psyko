@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.2.0",
   "scripts": {
-    "test": "node tests/civication-psychology-room-tools.test.js && node --test tests/standalone-migration.test.js && node --test tests/psychology-inner-map.test.js tests/psychology-workbench-storage.test.cjs tests/psychology-private-backup.test.cjs && node --test tests/reflection-test-quality.test.cjs && node --test tests/reflection-editorial-gate.test.cjs && node --test tests/reflection-semantic.test.cjs",
+    "test": "node tests/civication-psychology-room-tools.test.js && node --test tests/standalone-migration.test.js && node --test tests/psychology-inner-map.test.js tests/psychology-workbench-storage.test.cjs tests/psychology-private-backup.test.cjs && node --test tests/reflection-test-quality.test.cjs && node --test tests/reflection-editorial-gate.test.cjs && node --test tests/reflection-semantic.test.cjs && node --test tests/choice-data-regression.test.cjs",
     "check": "node --check js/psychologyRoom.js && node --check js/psychologyPrivateBackup.js && node --check js/standalone.js && npm run check:reflection && npm run check:reflection:semantic",
     "check:reflection": "node scripts/reflection-quality.cjs",
     "check:reflection:semantic": "node scripts/reflection-semantic.cjs"
