@@ -190,3 +190,15 @@ test("French academy runtime loads all 35 modules with independent cache and can
  assert.deepEqual(seen,[root+"data/psychology/locales/fr/academy-modules.json"]);
  assert.throws(()=>api.combineAcademy("fr",source,{...data,modules:data.modules.slice(1)}));
 });
+
+test("Portuguese academy draft preserves the catalog, canonical assessment keys and translated module structures",()=>{
+ const data=read("locales/pt/academy-modules.json"),catalog=read("locales/pt/academy-catalog.json");
+ assert.equal(data.locale,"pt");assert.equal(data.editorial_state,"draft_not_independently_reviewed");
+ assert.equal(catalog.locale,"pt");assert.equal(catalog.editorial_state,"draft_not_independently_reviewed");
+ assert.deepEqual(catalog.modules.map(m=>m.id),source.map(m=>m.id));
+ assert.ok(data.modules.length>=6&&data.modules.length<=source.length);
+ assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
+ for(const original of source){const listing=catalog.modules.find(m=>m.id===original.id);for(const k of ["title","goal"]){assert.ok(typeof listing[k]==="string"&&listing[k].trim());assert.notEqual(listing[k],original[k]);}}
+ for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
+ for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validate(original,m,[m.id]);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
+});
