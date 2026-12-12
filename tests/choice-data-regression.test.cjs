@@ -198,3 +198,32 @@ test('critical analysis covers all 35 modules without changing original or appli
  }
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
+
+test('spaced review honors five sequential due intervals and current question identity',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpacedReview('),end=source.indexOf('  function getAcademySpacedReview(',start);
+ assert.ok(start>=0&&end>start);
+ const calculate=vm.runInNewContext(source.slice(start,end)+'\nacademySpacedReview');
+ const module=read('psykoakademiet').modules[0],day=86400000,base=Date.parse('2026-01-01T00:00:00Z');
+ const rows=[{type:'academy_lesson',source_id:module.id,created_at:new Date(base).toISOString()}];
+ const state=now=>calculate([module],rows,now)[0];
+ assert.equal(calculate([module],[],base).length,0);
+ assert.equal(state(base).due,false);
+ let previous=base;
+ for(const [i,interval] of [1,3,7,14,30].entries()){
+  const due=previous+interval*day;
+  assert.equal(state(due-1).due,false);
+  assert.equal(state(due).due,true);
+  const record={type:'academy_spaced_review',source_id:module.id,stage:i+1,review_signature:state(due).signature,created_at:new Date(due).toISOString()};
+  rows.push({...record,created_at:new Date(due-1).toISOString()});
+  assert.equal(state(due).stage,i);
+  rows.push(record,record);
+  assert.equal(state(due).stage,i+1);
+  previous=due;
+ }
+ assert.equal(state(previous).dueAt,null);
+ assert.equal(state(previous+100*day).due,false);
+ const revised={...module,transfer_questions:[{...module.transfer_questions[0],prompt:'Revised prompt'}]};
+ assert.equal(calculate([revised],rows,previous)[0].stage,0);
+ assert.equal(calculate([module],[{...rows[0],type:'journal'}],previous).length,0);
+});
