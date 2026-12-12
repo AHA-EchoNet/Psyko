@@ -898,6 +898,7 @@ for (const [name,engine,options] of [
    await page.locator('[data-psych-map-remove="'+id+'"]').click();
    assert.equal(await page.locator('[data-psych-map-add="'+id+'"]').count(),1);
    assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),stored);
+   await page.locator('[data-psych-map-new]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('.psychology-room-hero-secondary').click();
