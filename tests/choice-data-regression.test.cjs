@@ -139,7 +139,7 @@ test('competency profile separates unique voluntary practice from recorded achie
  const key=JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct]),success=new Set([key,key,'unrelated']);
  const initial=profile(modules,areas,[],[],new Set());
  assert.equal(initial.areas.length,6);
- assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),181);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),274);
  assert.equal(initial.levels.reduce((n,l)=>n+l.practiced,0),0);
  const result=profile(modules,areas,[{mastered:true},{mastered:false}],[{id:m.id,stage:2,total:5}],success);
  assert.equal(result.levels.find(l=>l.mode==='recall').practiced,1);
@@ -205,7 +205,7 @@ test('critical analysis covers all 35 modules without changing original or appli
  const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
  assert.equal(a.modules.length,35);
  for(const m of a.modules){
-  assert.ok([1,3].includes(m.critical_questions.length));
+  assert.equal(m.critical_questions.length,3);
   for(const q of m.critical_questions){
   assert.equal(q.source_module_id,m.id);
   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
@@ -221,8 +221,8 @@ test('critical analysis covers all 35 modules without changing original or appli
   positions[q.correct]++;
   }
  }
- assert.equal(ids.size,83);
- assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,24);
+ assert.equal(ids.size,105);
+ assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,35);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 
@@ -297,7 +297,7 @@ test('topic profile resolves only canonical curriculum links and separates pract
  assert.equal(rows.filter(r=>r.theory).length,35);
  assert.equal(rows.filter(r=>r.phenomenon).length,9);
  assert.equal(rows.filter(r=>r.completed).length,1);
- assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),181);
+ assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),274);
  assert.equal(rows[0].levels[0].practiced,1);
  assert.equal(rows[0].reviewStage,2);
  assert.equal(rows[0].reviewTotal,5);

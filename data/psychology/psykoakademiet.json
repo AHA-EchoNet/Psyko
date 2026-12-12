@@ -5718,6 +5718,40 @@
           ],
           "source_module_id": "fordypning_attribusjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_02",
+          "prompt": "En observatør forklarer en enkelt uteblivelse med en stabil personlig egenskap. Hvilke data kan særlig utfordre denne slutningen?",
+          "options": [
+            "Opplysninger om samme persons handlinger i andre situasjoner og om betingelsene ved uteblivelsen.",
+            "Flere beskrivelser av observatørens første inntrykk.",
+            "En generell liste over personlighetstrekk uten nye observasjoner."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Variasjon på tvers av situasjoner kan skille personforklaringer fra kontekstforklaringer.",
+            "Gjentakelse av inntrykket tilfører ikke uavhengig informasjon om handlingen.",
+            "En liste over trekk tester ikke den konkrete årsakshypotesen."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_03",
+          "prompt": "Et forsøk endrer plasseringen av en gjenstand, og en daglig rutine endres. Hva kan resultatet ikke alene avgjøre?",
+          "options": [
+            "Om forskerne registrerte at rutinen endret seg.",
+            "Om endringen skyldes en ny bevisst intensjon eller en endring i situasjonssignaler.",
+            "Om gjenstanden ble flyttet i forsøket."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Endringen er en oppgitt observasjon, ikke en uavklart mekanisme.",
+            "Atferdsendring er forenlig med flere prosesser; intensjon krever egne data.",
+            "Flyttingen er forsøksbetingelsen, ikke den ukjente forklaringen."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -5916,6 +5950,40 @@
           ],
           "source_module_id": "fordypning_stress",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_02",
+          "prompt": "En arbeidsoppgave har samme frist for alle, men noen mangler nødvendig utstyr. En undersøkelse måler bare opplevd mestring. Hva er den viktigste mangelen?",
+          "options": [
+            "Den mangler en antakelse om at fristen oppleves likt av alle.",
+            "Den burde erstatte alle subjektive mål med fysiologiske målinger.",
+            "Den kartlegger ikke faktiske ressurser og hindringer som kan påvirke både vurdering og belastning."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Like frister betyr ikke like krav eller opplevelser.",
+            "Fysiologiske og subjektive mål belyser ulike sider av stress.",
+            "Den transaksjonelle modellen omfatter både situasjonsbetingelser og personens vurderinger."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_03",
+          "prompt": "To mestringsstrategier sammenlignes i situasjoner med ulik grad av påvirkningsmulighet. Hva bør forskeren undersøke før en strategi kåres som best?",
+          "options": [
+            "Om strategienes sammenheng med utfall varierer med hva deltakerne faktisk kan påvirke.",
+            "Bare hvilken strategi flest deltakere foretrekker.",
+            "Bare gjennomsnittet på tvers av situasjoner, uten å undersøke variasjon."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Strategienes hensiktsmessighet kan avhenge av situasjonens handlingsrom.",
+            "Preferanse er ikke alene evidens for virkningen.",
+            "Et samlet gjennomsnitt kan skjule kontekstavhengige forskjeller."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -6111,6 +6179,40 @@
             "Mestringstro og faktisk oppgaveløsning er ulike utfall.",
             "Vurder begrensningen i undersøkelsen på nytt. Mestringstro og faktisk oppgaveløsning er ulike utfall.",
             "Vurder begrensningen i undersøkelsen på nytt. Mestringstro og faktisk oppgaveløsning er ulike utfall."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_02",
+          "prompt": "En gruppe elever imiterer en demonstrasjon straks etter at den er vist. Hva kan en forsinket prøve med en endret oppgave særlig undersøke?",
+          "options": [
+            "Om elevene så demonstrasjonen første gang.",
+            "Om den observerte læringen bevares og kan overføres til en ny situasjon.",
+            "Om alle elevene har samme generelle selvfølelse."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Eksponeringen er allerede kjent fra forsøksopplegget.",
+            "Senere utførelse og overføring gir andre læringsindikatorer enn umiddelbar imitasjon.",
+            "Generell selvfølelse er ikke det samme som læring eller oppgavespesifikk mestringstro."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_03",
+          "prompt": "Elever med mye tidligere erfaring har både høy mestringstro og gode prestasjoner. Hvordan kan betydningen av mestringstro undersøkes bedre?",
+          "options": [
+            "Slutte at mestringstro alene skapte alle ferdighetsforskjellene.",
+            "Bruke prestasjonsskåren som eneste mål på begge variablene.",
+            "Kartlegge tidligere ferdigheter og følge forventninger og prestasjoner over flere tidspunkter."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Samvariasjonen avgjør ikke årsaksretningen.",
+            "Mestringstro og faktisk utførelse er analytisk forskjellige.",
+            "Tidligere ferdigheter kan påvirke både forventninger og senere prestasjon; tidsrekkefølgen er relevant."
           ],
           "source_module_id": "fordypning_sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
@@ -6314,6 +6416,40 @@
           ],
           "source_module_id": "fordypning_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_02",
+          "prompt": "En forsker vil bruke kriterier fra et historisk studentutvalg til å sammenligne identitetsprosesser blant voksne i ulike kulturer. Hva bør undersøkes?",
+          "options": [
+            "Om intervjuene og kriteriene fanger relevant utforskning og forpliktelse i de ulike gruppene.",
+            "Om alle deltakerne kan klassifiseres med de samme ordene uten tilpasning.",
+            "Om voksne kan plasseres i den samme aldersrekkefølgen som studentene."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Overføring av modellen krever at målene vurderes i den aktuelle livsfasen og konteksten.",
+            "Lik terminologi sikrer ikke sammenlignbar måling.",
+            "Modellen beskriver ikke en obligatorisk utviklingskalender."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_03",
+          "prompt": "En deltaker endrer utdanningsvalg etter nye erfaringer. En forsker omtaler endringen som feil i det første intervjuet. Hvilken alternativ tolkning bør vurderes?",
+          "options": [
+            "At alle identitetsforpliktelser nødvendigvis er uekte.",
+            "At utforskning og forpliktelse faktisk har endret seg som del av et utviklingsforløp.",
+            "At identitetsstatus må være uendret dersom målingen er gyldig."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ett endret valg sier ikke noe sikkert om alle andre forpliktelser.",
+            "Identitetsprosesser kan endres når erfaringer og livsbetingelser endres.",
+            "Gyldig måling av en prosess forutsetter ikke at prosessen er stabil."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -6511,6 +6647,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. En påstand om systematikk trenger relevante mønstre i data, ikke bare én kilde.",
             "Vurder begrensningen i undersøkelsen på nytt. En påstand om systematikk trenger relevante mønstre i data, ikke bare én kilde.",
             "En påstand om systematikk trenger relevante mønstre i data, ikke bare én kilde."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_02",
+          "prompt": "En holdningskampanje gir mer positive spørreskjemasvar, men forskerne har ikke undersøkt ansettelsesbeslutninger. Hvilken slutning er best underbygget?",
+          "options": [
+            "Institusjonelle adgangsbarrierer er dermed fjernet.",
+            "Deltakernes egen selvforståelse er nødvendigvis forbedret.",
+            "De målte holdningene har endret seg; en eventuell endring i diskriminerende praksis må undersøkes særskilt."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Positive holdninger dokumenterer ikke alene endrede beslutninger.",
+            "Selvforståelse krever egne relevante målinger.",
+            "Holdningsmål, institusjonell praksis og internalisert stigma er ulike indikatorer."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_03",
+          "prompt": "En administrativ kategori gir tilgang til støtte, men brukes også i beslutninger som kan begrense muligheter. Hvordan analyseres dette mest presist?",
+          "options": [
+            "Undersøke kategoriens ulike konsekvenser, beslutningspraksis og maktforhold uten å anta at alle virkninger er like.",
+            "Betrakte enhver bruk av kategorien som dokumentasjon på samme skade.",
+            "Bruke eksistensen av støttetilbudet som bevis på at negative virkninger ikke kan forekomme."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Merkingen og dens sosiale konsekvenser må undersøkes i konkrete institusjonelle sammenhenger.",
+            "Kategorier kan ha forskjellige funksjoner og konsekvenser.",
+            "Støtte og begrensninger kan eksistere samtidig."
           ],
           "source_module_id": "fordypning_stigma",
           "editorial_state": "draft_not_independently_reviewed"
@@ -6715,6 +6885,40 @@
           ],
           "source_module_id": "fordypning_kollektiv_krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_02",
+          "prompt": "Et lokalsamfunn har gjenåpnet alle offentlige tjenester etter en naturhendelse. Kan dette alene dokumentere at befolkningens individuelle belastning er redusert?",
+          "options": [
+            "Ja, dersom tjenestene har samme åpningstider som før.",
+            "Nei, institusjonell gjenoppretting og individuelle erfaringer krever forskjellige indikatorer.",
+            "Ja, dersom befolkningen opplevde den samme historiske hendelsen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Åpningstider måler tilgjengelighet, ikke individuell belastning.",
+            "Endring på samfunnsnivå gir ikke alene informasjon om individuelle utviklingsforløp.",
+            "Felles hendelse innebærer ikke ensartede erfaringer."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_03",
+          "prompt": "En historisk minnesamling dokumenterer en krise og enkelte deltakeres fortellinger. Et team vil evaluere et hjelpetiltaks virkning. Hvilket tillegg er særlig relevant?",
+          "options": [
+            "Flere historiske fotografier som eneste effektmål.",
+            "En opptelling av fortellinger uten informasjon om hvem som mottok hjelpen.",
+            "Data om tjenestens målgruppe, faktisk bruk og relevante utfall med en begrunnet sammenligning."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fotografier kan dokumentere hendelser, men ikke alene tiltakets utfall.",
+            "Fortellingene kan belyse erfaringer uten å etablere tiltakseffekt.",
+            "Historisk dokumentasjon og evaluering av tjenestevirkning er ulike kunnskapsoppgaver."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -6912,6 +7116,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. Mønsteranalyse krever tidsmessig og kontekstuell dokumentasjon; den avgjør ikke kliniske eller juridiske spørsmål.",
             "Mønsteranalyse krever tidsmessig og kontekstuell dokumentasjon; den avgjør ikke kliniske eller juridiske spørsmål.",
             "Vurder begrensningen i undersøkelsen på nytt. Mønsteranalyse krever tidsmessig og kontekstuell dokumentasjon; den avgjør ikke kliniske eller juridiske spørsmål."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_02",
+          "prompt": "En forskningsrapport finner stressreaksjoner hos deltakere, men mangler opplysninger om hendelsene de har opplevd. Hva kan rapporten ikke alene fastslå?",
+          "options": [
+            "Hvilke konkrete kontrollerende eller skadelige handlinger den enkelte har vært utsatt for.",
+            "At deltakerne rapporterte reaksjoner i undersøkelsen.",
+            "At reaksjonene kan være relevante som egne forskningsdata."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Reaksjoner er ikke entydige bevis på bestemte hendelser; hendelsesopplysninger og kildekvalitet må vurderes.",
+            "Rapporterte reaksjoner er oppgitte observasjoner.",
+            "Reaksjoner kan være relevante uten å dokumentere hendelsesforløpet."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_03",
+          "prompt": "Et hjelpetilbud registrerer økt kontakt med en berørt gruppe. Hva bør undersøkes for å vurdere om tilbudet styrker handlefriheten?",
+          "options": [
+            "Antall kontakter som eneste mål på handlefrihet.",
+            "Faktisk tilgang til ressurser, opplevd valgfrihet og praktisk trygghet som separate utfall.",
+            "Om alle deltakerne reagerer følelsesmessig på samme måte."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Flere kontakter kan forekomme uten at praktiske begrensninger opphører.",
+            "Registrert kontakt er et aktivitetsmål, ikke tilstrekkelig dokumentasjon på endret handlingsrom.",
+            "Individuelle reaksjoner kan variere uten å avgjøre tiltakets kvalitet."
           ],
           "source_module_id": "fordypning_tvangskontroll",
           "editorial_state": "draft_not_independently_reviewed"
@@ -7116,6 +7354,40 @@
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_02",
+          "prompt": "Et forsøk finner at endring i tanker og følelser målt ved avslutning samvarierer. Forskerne hevder at tankeforandringen kom først. Hvilke data mangler?",
+          "options": [
+            "Et større antall spørsmål ved avslutning som eneste tillegg.",
+            "En ny beskrivelse av den kognitive modellen uten målinger underveis.",
+            "Gjentatte målinger som kan belyse rekkefølgen og alternative forklaringer på endringene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flere sluttmål gir ikke nødvendigvis tidsinformasjon.",
+            "En teoretisk antakelse kan ikke erstatte observasjoner av forløpet.",
+            "Samtidige sluttmålinger etablerer ikke hvilken endring som kom først."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_03",
+          "prompt": "En systematisk oversikt finner en gjennomsnittlig fordel ved en behandling, men forsøkene har ulik risiko for systematiske skjevheter. Hva styrker tolkningen?",
+          "options": [
+            "Undersøke om resultatet er robust når studiekvalitet og sammenligningsbetingelser tas med i analysen.",
+            "Gi alle studier lik evidensvekt uavhengig av design.",
+            "Tolke gjennomsnittet som en sikker individuell behandlingsprognose."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Robusthetsanalyser kan belyse hvor mye funnet avhenger av studienes egenskaper.",
+            "Ulike design kan gi forskjellig grad av tillit til effektestimatene.",
+            "Gjennomsnittlig effekt avgjør ikke den enkelte persons utfall."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -7313,6 +7585,40 @@
             "Normative kilder sier hva som skulle skje, ikke nødvendigvis hva som faktisk skjedde.",
             "Vurder begrensningen i undersøkelsen på nytt. Normative kilder sier hva som skulle skje, ikke nødvendigvis hva som faktisk skjedde.",
             "Vurder begrensningen i undersøkelsen på nytt. Normative kilder sier hva som skulle skje, ikke nødvendigvis hva som faktisk skjedde."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_02",
+          "prompt": "En institusjons årsrapport beskriver gode forhold, mens samtidige pasientberetninger beskriver problemer. Hvordan bør historikeren håndtere kildene?",
+          "options": [
+            "Forkaste pasientberetningene fordi årsrapporten er offisiell.",
+            "Undersøke kildenes formål, perspektiv og representativitet og bevare motstridende opplysninger.",
+            "Velge den mest dramatiske kilden som representativ for alle institusjoner."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Offisiell status garanterer ikke en fullstendig fremstilling.",
+            "Kildekritikk krever at ulike perspektiver og motstridende opplysninger vurderes.",
+            "En enkelt beretning kan være verdifull uten å representere alle forhold."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_03",
+          "prompt": "To institusjoner sammenlignes ved hjelp av plantegninger fra forskjellige tiår. Hvilken begrensning bør historikeren særlig ta hensyn til?",
+          "options": [
+            "Bare hvor mange rom hver tegning viser.",
+            "Antakelsen om at like romtyper alltid innebærer identisk pasientbehandling.",
+            "Tidsperiode, institusjonsoppgaver og forskjellen mellom planlagt og faktisk bruk av rom."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Romantall alene forklarer ikke institusjonell praksis.",
+            "Arkitektonisk likhet etablerer ikke identiske behandlingsforhold.",
+            "Historiske sammenligninger må ta hensyn til samtidens organisering og kildenes karakter."
           ],
           "source_module_id": "fordypning_institusjoner",
           "editorial_state": "draft_not_independently_reviewed"
@@ -7516,6 +7822,40 @@
           ],
           "source_module_id": "fordypning_omsorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_02",
+          "prompt": "En reform reduserer ventetiden, men pasienter beskriver mindre kontinuitet i relasjonene. Hvordan bør tjenestens utvikling vurderes?",
+          "options": [
+            "Rapportere de forskjellige utfallene separat og undersøke mulige organisatoriske avveininger.",
+            "Bruke redusert ventetid som bevis på at all omsorg er forbedret.",
+            "Forkaste ventetidsmålet fordi enkelte pasienter beskriver dårligere kontinuitet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tilgjengelighet og relasjonell kontinuitet kan utvikle seg ulikt.",
+            "Bedring i én indikator garanterer ikke bedring i alle dimensjoner.",
+            "Ventetid er fortsatt relevant for andre sider av tjenestens kvalitet."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_03",
+          "prompt": "To avdelinger har avtalt hvem som skal følge opp ved overføring. Journaldata viser likevel manglende kontakt etter enkelte overganger. Hva belyser forskjellen?",
+          "options": [
+            "At skriftlige avtaler aldri har noen praktisk nytte.",
+            "At dokumentert ansvarsfordeling og faktisk gjennomført oppfølging er ulike evalueringsnivåer.",
+            "At manglende kontakt alene avgjør hvem som har juridisk ansvar."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Forskjellen gjør ikke avtaler generelt unyttige.",
+            "Planer beskriver organisering; gjennomføringsdata belyser hvordan den faktisk fungerer.",
+            "Juridisk ansvar kan ikke avgjøres av denne ene indikatoren."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -7714,6 +8054,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. Anbefalinger og dokumentert tjenestevirkning må holdes fra hverandre.",
             "Vurder begrensningen i undersøkelsen på nytt. Anbefalinger og dokumentert tjenestevirkning må holdes fra hverandre.",
             "Anbefalinger og dokumentert tjenestevirkning må holdes fra hverandre."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_02",
+          "prompt": "En evaluering av et nytt krisetilbud registrerer høy bruk den første uken, men ingen senere utfall. Hvilken påstand er forsvarlig?",
+          "options": [
+            "Tilbudet har dokumentert langtidseffekt for samtlige brukere.",
+            "Tiltaket er ineffektivt fordi langtidsdata ikke er samlet inn.",
+            "Tilbudet hadde registrert aktivitet; varig virkning og egnethet krever ytterligere evaluering."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Aktivitetsdata alene støtter ikke denne effektpåstanden.",
+            "Manglende dokumentasjon er ikke i seg selv bevis på manglende virkning.",
+            "Tidlig kontakt er et gjennomføringsmål, ikke et mål på varig virkning."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_03",
+          "prompt": "To studier av krisehjelp bruker ulike målgrupper, tjenester og utfall. Hva bør en forskningssyntese gjøre?",
+          "options": [
+            "Avgrense hvilke studier som kan sammenlignes og undersøke betydningen av forskjellene.",
+            "Slå sammen alle utfall som om de målte samme effekt.",
+            "Velge den studien med flest kontakter som den eneste relevante."
+          ],
+          "correct": 0,
+          "feedback": [
+            "En syntese må begrunne sammenlignbarheten og håndtere variasjon mellom undersøkelser.",
+            "Ulike utfall er ikke automatisk utskiftbare.",
+            "Antall kontakter avgjør ikke alene studiens relevans eller kvalitet."
           ],
           "source_module_id": "fordypning_kriseintervensjon",
           "editorial_state": "draft_not_independently_reviewed"
