@@ -751,7 +751,7 @@
           "text": "Det er vanskelig å holde en leggetid som passer til hverdagen min.",
           "dimension": "dognrytme",
           "follow_up": {
-            "low": "Hvilken leggetid passer til hverdagen din?",
+            "low": "Hva avgjør når du velger å legge deg på en vanlig dag?",
             "mixed": "Når passer leggetiden med planene dine, og når passer den dårlig?",
             "high": "Hva gjør det vanskelig å legge seg på et tidspunkt som passer for deg?"
           }
@@ -1214,8 +1214,8 @@
           ],
           "prompts": {
             "equal": "Hvilke samtaler belyser forholdet mellom å sette grenser og uttrykke egne behov?",
-            "first": "Hva kan gjøre det vanskelig å si nei, også når du ikke frykter reaksjonen på å uttrykke et behov?",
-            "second": "Hva kan gjøre det vanskelig å uttrykke behov selv når du klarer å si nei?"
+            "first": "Hva gjør det vanskelig å avslå en forespørsel når du ellers kan fortelle hva du trenger?",
+            "second": "Hvilket behov er vanskelig å si høyt, selv om du kan avslå en forespørsel?"
           }
         },
         {
