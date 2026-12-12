@@ -981,3 +981,41 @@ for(const [name,engine,options] of [
   }finally{await browser.close();}
  });
 }
+
+for(const [name,engine,options] of [
+ ['Chromium',chromium,{viewport:{width:390,height:844},reducedMotion:'reduce'}],
+ ['iPad WebKit',webkit,{...devices['iPad Pro 11'],reducedMotion:'reduce'}]
+]){
+ test(name+' original educational illustrations retain content and respect reduced motion',async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on('pageerror',e=>errors.push(String(e)));
+   await page.goto(origin+'/');
+   const theoryData=require('../data/psychology/psychology_theories.json');
+   for(const chapter of theoryData.chapters){
+    await page.locator('[data-psych-nav="theories"]').click();
+    const theory=theoryData.theories.find(t=>t.chapter_id===chapter.id);
+    const button=page.locator('[data-theory-id="'+theory.id+'"]');
+    if(!(await button.isVisible()))await button.evaluate(el=>{const details=el.closest('details');if(details)details.open=true;});
+    await button.click();
+    const art=page.locator('[data-chapter-art="'+chapter.id+'"]');
+    assert.equal(await art.count(),1);
+    assert.equal(await art.getAttribute('aria-hidden'),'true');
+    assert.equal(await art.locator('.psyko-art-orbit').evaluate(el=>getComputedStyle(el).animationName),'none');
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   }
+   for(const id of ['tankelesing','alt_eller_ingenting_tenkning','bekreftelsesbias','ruminasjon','spotlight_effekten','arbeidsminne']){
+    await page.locator('[data-psych-nav="phenomena"]').click();
+    await page.locator('[data-phenomenon-id="'+id+'"]').click();
+    const art=page.locator('[data-phenomenon-art="'+id+'"]');
+    assert.ok(await art.isVisible());
+    assert.equal(await art.locator('.psyko-phenomenon-labels span').count(),2);
+    assert.match(await art.locator('figcaption').innerText(),/Prinsippskisse/i);
+    assert.ok(await page.locator('.psychology-room-phenomenon-detail .psychology-room-lead').isVisible());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   }
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
