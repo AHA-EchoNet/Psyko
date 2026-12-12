@@ -43,6 +43,34 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-workspace-id]').count(),17);
    assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),17);
    const originalViewport=page.viewportSize();
+   // Check the new branded chrome and personal launcher across five viewport widths.
+   for(const width of [320,390,768,1024,1440]){
+     await page.setViewportSize({width,height:originalViewport.height});
+     await page.locator('[data-psych-nav="profile"]').click();
+     const chrome=await page.evaluate(()=>{
+       const nav=document.querySelector('.psychology-room-footer');
+       const header=document.querySelector('.psychology-room-header');
+       const buttons=[...nav.querySelectorAll('button')];
+       const bounds=nav.getBoundingClientRect();
+       const within=(el,container)=>{if(!el)return false;const a=el.getBoundingClientRect(),b=container.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1;};
+       const actions=[...document.querySelectorAll('.psychology-room-personal-overview .psychology-room-inner-actions button')];
+       const stats=[...document.querySelectorAll('.psychology-room-personal-overview .psychology-room-inner-stats > div')];
+       return {
+         navCount:buttons.length,
+         navFits:bounds.left>=-1&&bounds.right<=innerWidth+1&&bounds.bottom<=innerHeight+2,
+         targets:buttons.every(b=>b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().width>=44&&within(b,nav)),
+         labels:buttons.every(b=>within(b.lastElementChild,b)&&within(b.querySelector('.psyko-nav-mark'),b)&&parseFloat(getComputedStyle(b).fontSize)>=10.5),
+         logo:within(header.querySelector('.psychology-room-header-logo img'),header),
+         actions:actions.length===7&&actions.every(b=>b.getBoundingClientRect().height>=44&&b.scrollWidth<=b.clientWidth+1&&within(b.querySelector('.psyko-activity-mark'),b)),
+         stats:stats.length===3&&stats.every(b=>b.scrollWidth<=b.clientWidth+1),
+         noOverflow:document.documentElement.scrollWidth<=innerWidth+2
+       };
+     });
+     assert.deepEqual(chrome,{navCount:6,navFits:true,targets:true,labels:true,logo:true,actions:true,stats:true,noOverflow:true},'branded touch chrome and overview at '+width+'px');
+     await page.locator('[data-psych-nav="home"]').click();
+   }
+   await page.setViewportSize(originalViewport);
+
    for(const width of [320,390,768,1024,1440]){
      await page.setViewportSize({width,height:originalViewport.height});
      const layout=await page.locator('.psyko-workspace-tile').evaluateAll(tiles=>{
@@ -955,13 +983,17 @@ for (const [name,engine,options] of [
    assert.ok((await page.locator('[data-test-insight-status]').innerText()).includes('ikke lagt i kartet automatisk'));
    assert.equal(await page.locator('[data-test-insight-form]').isVisible(),false);
    await page.locator('[data-test-insight-map]').click();
+   await page.locator('[data-map-panel="notes"]').click();
    const candidate=page.locator('[data-psych-map-add]').filter({hasText:'Syntetisk situasjon'});
    assert.equal(await candidate.count(),1);
    const id=await candidate.getAttribute('data-psych-map-add');
    await candidate.click();
    assert.equal(await page.locator('[data-psych-map-remove="'+id+'"]').count(),1);
+   await page.locator('[data-map-panel="details"]').click();
+   assert.equal(await page.locator('[data-psych-map-remove="'+id+'"]').isVisible(),true);
    await page.locator('[data-psych-map-remove="'+id+'"]').click();
-   assert.equal(await page.locator('[data-psych-map-add="'+id+'"]').count(),1);
+   await page.locator('[data-map-panel="notes"]').click();
+   assert.equal(await page.locator('[data-psych-map-add="'+id+'"]').isVisible(),true);
    assert.equal(await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1')),stored);
    await page.locator('[data-psych-map-new]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
