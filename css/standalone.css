@@ -416,3 +416,28 @@ body:has(.psykorom-app.is-open){overflow:hidden;}
 .psyko-academy-hub .academy-directory .academy-module:hover{background:#28242a;}
 .psyko-academy-hub button:focus-visible{outline:2px solid #e5bf84;outline-offset:3px;}
 @media(max-width:650px){.psyko-academy-stage{grid-template-columns:1fr;gap:8px;}.psyko-academy-art{width:90px;margin:auto;}.psyko-academy-art svg{width:50px;height:50px;}.psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-academy-hub .academy-directory .academy-grid{grid-template-columns:1fr;}}
+
+/* Design 2.5: a personal, read-only map preview with no private text exposed. */
+.psyko-personal-hub{display:grid;gap:clamp(12px,2vw,24px);margin:18px 0;min-width:0;}
+.psyko-personal-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;padding:clamp(16px,4vw,34px);border-radius:26px;overflow:hidden;background:radial-gradient(ellipse at 23% 45%,#62475f,#372d40 55%,#211d29);color:#f7eaf4;}
+.psyko-personal-graph{display:block;width:100%;max-height:205px;background:radial-gradient(ellipse,#d3aed219,transparent 70%);}
+.psyko-personal-copy{min-width:0;}
+.psyko-personal-copy h3{font-size:clamp(25px,4vw,42px);letter-spacing:-.04em;line-height:1.1;margin:8px 0;}
+.psyko-personal-copy p{color:#ead6e5;line-height:1.55;}
+.psyko-personal-copy .psyko-activity-start{background:#efd0e2;color:#422438;}
+.psyko-personal-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:4px 0;}
+.psyko-personal-stats div{display:grid;gap:4px;min-width:0;text-align:center;}
+.psyko-personal-stats strong{font-size:clamp(23px,4vw,36px);font-weight:600;color:#edb4cc;}
+.psyko-personal-stats span{font-size:13px;color:var(--psyche-muted);overflow-wrap:anywhere;}
+.psyko-personal-destinations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;}
+.psyko-personal-destinations .psyko-workspace-tile{border:0;border-bottom:1px solid #edb4cc24;background:transparent;border-radius:0;min-height:82px;padding:12px 0;align-items:center;}
+.psyko-personal-destinations .psyko-workspace-icon{color:#edb4cc;background:#35283b;border-radius:50%;}
+.psyko-personal-destinations .psyko-workspace-copy strong{font-size:17px;}
+.psyko-personal-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+.psyko-personal-actions button{min-width:0;min-height:64px;display:grid;grid-template-columns:22px minmax(0,1fr) 12px;gap:8px;align-items:center;border:0;background:#2c2532;color:#f2dce9;border-radius:14px;padding:12px;text-align:left;font:inherit;font-size:14px;}
+.psyko-personal-actions button svg{width:22px;height:22px;color:#edb4cc;}
+.psyko-personal-actions button span{overflow-wrap:anywhere;}
+.psyko-personal-actions small{display:block;margin-top:4px;color:#cfb3c5;font-size:11px;}
+.psyko-personal-hub button:focus-visible{outline:2px solid #edb4cc;outline-offset:3px;}
+@media(max-width:650px){.psyko-personal-stage{grid-template-columns:1fr;gap:6px;}.psyko-personal-graph{max-height:120px;}.psyko-personal-destinations{grid-template-columns:1fr;}.psyko-personal-stats{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-personal-actions{grid-template-columns:1fr;}}
+@media(max-height:720px) and (orientation:landscape){.psyko-personal-stage{padding:12px 20px;}.psyko-personal-graph{max-height:150px;}.psyko-personal-hub{gap:10px;}}
