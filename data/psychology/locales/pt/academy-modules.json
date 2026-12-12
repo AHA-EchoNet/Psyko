@@ -5758,6 +5758,556 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "psykiatri_institusjonshistorie",
+      "title": "História institucional da psiquiatria norueguesa",
+      "goal": "Examinar conjuntamente arquitetura, legislação, experiências dos pacientes e práticas em seu contexto histórico.",
+      "case": "Um grupo fictício de museu compara plantas arquitetônicas históricas, arquivos hospitalares e relatos de pacientes de diferentes períodos.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que uma planta arquitetônica histórica pode documentar?",
+          "options": [
+            "Como os espaços foram projetados, mas não, por si só, as experiências dos pacientes.",
+            "Que todos os pacientes receberam o mesmo tratamento.",
+            "Que as práticas correspondiam aos padrões atuais."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A arquitetura é uma das fontes para compreender a história institucional.",
+            "Uma planta não revela todos os percursos de tratamento.",
+            "O projeto histórico não estabelece os padrões profissionais atuais."
+          ]
+        },
+        {
+          "prompt": "O que deve ser investigado para compreender como a legislação funcionava?",
+          "options": [
+            "Apenas quando a lei foi aprovada.",
+            "Como as regras eram seguidas na prática documentada.",
+            "Apenas a fachada do edifício."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A data de aprovação é relevante, mas não abrange a prática.",
+            "Os textos jurídicos e seu cumprimento são questões distintas.",
+            "A fachada oferece informações insuficientes sobre os direitos."
+          ]
+        },
+        {
+          "prompt": "Como esclarecer a vida dos pacientes de maneira mais abrangente?",
+          "options": [
+            "Substituir os relatos pessoais pelas plantas arquitetônicas.",
+            "Supor que uma fonte abrange todos os períodos.",
+            "Comparar várias fontes e seus contextos históricos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Diferentes tipos de fontes esclarecem diferentes aspectos da história.",
+            "O alcance das fontes precisa ser avaliado.",
+            "Experiências dos pacientes, arquivos e práticas situadas historicamente podem se complementar."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "A instituição como contexto histórico",
+            "paragraphs": [
+              "A história da psiquiatria diz respeito não apenas às teorias de tratamento, mas também a quem tem acesso à assistência, a como os serviços são organizados e a como o poder decisório é distribuído. Asilos e hospitais foram moldados pelos ideais médicos, pela administração pública e pelas condições sociais de suas épocas.",
+              "Gaustad, Dikemark e Vinderen representam diferentes capítulos da história institucional norueguesa. Edifícios, arquivos e objetos podem esclarecer como as responsabilidades e a organização das instituições mudaram ao longo do tempo."
+            ]
+          },
+          {
+            "title": "O que as fontes históricas nos informam?",
+            "paragraphs": [
+              "Uma planta arquitetônica pode mostrar como os espaços e as enfermarias foram planejados, enquanto um regulamento descreve como se pretendia organizar o funcionamento. Nenhuma dessas fontes documenta, por si só, como pacientes e profissionais realmente vivenciavam o cotidiano.",
+              "Ao comparar materiais de arquivo, descrições históricas e perspectivas documentadas dos pacientes, os pesquisadores podem investigar tanto a finalidade declarada de uma instituição quanto sua prática. As fontes precisam ser datadas, e informações contraditórias não devem ser ocultadas."
+            ]
+          },
+          {
+            "title": "Das instituições à continuidade dos serviços",
+            "paragraphs": [
+              "Os modelos contemporâneos de serviços comunitários e fundamentados em direitos representam outros ideais organizacionais. As orientações da OMS descrevem estruturas desejáveis, mas não demonstram que todas as reformas tenham produzido as mesmas consequências em todos os contextos.",
+              "Compare duas descrições fictícias de serviços, examinando a continuidade, a autoridade decisória e as perspectivas dos pacientes. As condições históricas não devem ser avaliadas pressupondo que todas as instituições eram iguais nem apresentadas como padrões atuais de tratamento."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "biopsykososial_modell",
+        "shared": "Ambas as perspectivas permitem investigar a saúde mental em relação a circunstâncias que ultrapassam o indivíduo. Podem contribuir com perguntas diferentes sobre os contextos históricos e sociais da assistência à saúde.",
+        "difference": "A história institucional investiga como profissões, edifícios, regulamentos e autoridades organizam o cuidado. O modelo de Engel oferece um referencial para analisar fatores biológicos, psicológicos e sociais.",
+        "synthesis": "Fontes históricas podem esclarecer como uma instituição facilitava ou restringia vínculos sociais. Uma pergunta de pesquisa biopsicossocial pode investigar a importância dessas condições, mas exige dados separados sobre os resultados.",
+        "question": "Uma planta antiga mostra grandes espaços de convivência. Que conclusões podemos tirar sobre a saúde mental dos pacientes?",
+        "model_answer": "A planta documenta a organização física planejada, não as experiências nem os resultados de saúde. Compare a utilização efetiva, os testemunhos da época e outras fontes pertinentes antes de investigar possíveis associações."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A planta arquitetônica e o cotidiano",
+        "stages": [
+          {
+            "evidence": "Um grupo fictício de museu encontra uma planta histórica com grandes espaços de convivência.",
+            "prompt": "Para que essa fonte pode ser utilizada?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Estabelecer que todos os pacientes receberam bons cuidados.",
+                "feedback": "A planta não documenta a prática vivenciada."
+              },
+              {
+                "label": "Estabelecer quais diagnósticos os pacientes receberam.",
+                "feedback": "A arquitetura não pode fornecer essas informações clínicas."
+              },
+              {
+                "label": "Investigar a organização planejada e compará-la com outras fontes.",
+                "feedback": "Isso considera o edifício uma evidência histórica de alcance limitado."
+              }
+            ]
+          },
+          {
+            "evidence": "Um diário da época descreve que o espaço de convivência raramente era acessível.",
+            "prompt": "O que o grupo do museu deve fazer?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Apresentar a diferença entre o planejamento e a prática documentada, explicitando as limitações das fontes.",
+                "feedback": "Isso torna visíveis as informações históricas contraditórias, em vez de ocultá-las."
+              },
+              {
+                "label": "Rejeitar automaticamente a planta arquitetônica.",
+                "feedback": "Ela continua relevante para compreender o planejamento e os ideais."
+              },
+              {
+                "label": "Generalizar o diário para todas as instituições.",
+                "feedback": "Uma única fonte de um único contexto não fornece essa base de comparação."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais informações descrevem um sistema formal e quais descrevem a prática efetiva?",
+          "Quais outras fontes seriam necessárias antes de chegar a uma conclusão histórica ou institucional?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_institusjoner_transfer_01",
+          "prompt": "Um arquivo contém a planta arquitetônica de uma antiga instituição. Qual utilização dessa fonte é defensável?",
+          "options": [
+            "Inferir diretamente da planta as experiências subjetivas dos pacientes.",
+            "Supor que todas as instituições apresentavam práticas idênticas.",
+            "Comparar a organização espacial com fontes da época sobre práticas e experiências."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso comparar a organização espacial com fontes da época sobre práticas e experiências.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso comparar a organização espacial com fontes da época sobre práticas e experiências.",
+            "Correto. É preciso comparar a organização espacial com fontes da época sobre práticas e experiências. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_institusjoner_critical_01",
+          "prompt": "Um regulamento institucional de determinado ano descreve uma nova prática. Como os pesquisadores podem investigar se ela foi efetivamente implementada?",
+          "options": [
+            "Comparar o regulamento com registros datados, relatórios e relatos de experiências, quando essas fontes existirem.",
+            "Tratar a redação do regulamento como documentação completa da prática efetiva.",
+            "Utilizar regulamentos de outro período como confirmação direta, sem considerar o contexto."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Fontes normativas descrevem o que deveria acontecer, não necessariamente o que de fato aconteceu.",
+            "Reconsidere os limites da investigação. Fontes normativas descrevem o que deveria acontecer, não necessariamente o que de fato aconteceu.",
+            "Reconsidere os limites da investigação. Fontes normativas descrevem o que deveria acontecer, não necessariamente o que de fato aconteceu."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_omsorg",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "behandling_omsorg_relationshistorie",
+      "title": "Tratamento, cuidado e continuidade dos serviços",
+      "goal": "Distinguir intervenções profissionais de apoio prático, dignidade e continuidade.",
+      "case": "Uma avaliação fictícia compara as diretrizes de um serviço com os percursos de cuidado dos pacientes, o apoio percebido e as falhas na colaboração.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qual é a relação entre tratamento e cuidado neste material?",
+          "options": [
+            "São sempre idênticos.",
+            "Estão relacionados, mas esclarecem aspectos diferentes da assistência.",
+            "O cuidado não tem importância para os percursos assistenciais dos pacientes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Os conceitos estão relacionados, mas não são idênticos.",
+            "O tratamento diz respeito a intervenções profissionais; o cuidado também abrange apoio e continuidade.",
+            "O apoio prático e a dignidade são aspectos relevantes do cuidado."
+          ]
+        },
+        {
+          "prompt": "O que uma diretriz demonstra principalmente?",
+          "options": [
+            "Que todos receberam a assistência descrita.",
+            "Que todas as intervenções possuem eficácia documentada.",
+            "Quais objetivos ou procedimentos são recomendados."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A prática efetiva precisa ser investigada separadamente.",
+            "Recomendações não constituem automaticamente evidências de eficácia.",
+            "As diretrizes descrevem objetivos e práticas recomendadas."
+          ]
+        },
+        {
+          "prompt": "Quais fontes são necessárias para investigar um serviço?",
+          "options": [
+            "Fontes que esclareçam resultados, direitos e experiências dos pacientes.",
+            "Apenas uma teoria histórica.",
+            "Apenas o número de conversas registradas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Questões diferentes exigem tipos diferentes de documentação.",
+            "Contribuições históricas, por si sós, não demonstram a qualidade de um percurso específico de cuidado.",
+            "O número de contatos não revela todo o conteúdo da assistência."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tratamento e cuidado como responsabilidades que se sobrepõem",
+            "paragraphs": [
+              "O tratamento pode ter um objetivo profissional claro e um método descrito. O cuidado também inclui respeito, apoio prático, segurança e continuidade. A teoria de enfermagem de Peplau enfatiza o vínculo profissional, enquanto o modelo biopsicossocial de Engel chama a atenção para vários níveis de explicação.",
+              "Essas perspectivas geram perguntas diferentes sobre como a assistência é organizada e vivenciada. Uma teoria do cuidado relacional não equivale a um estudo de eficácia de determinado método psicoterapêutico."
+            ]
+          },
+          {
+            "title": "Transições e responsabilidade",
+            "paragraphs": [
+              "Quando uma pessoa utiliza vários serviços, a qualidade da colaboração entre eles pode influenciar a continuidade do acompanhamento. Um plano pode especificar responsabilidades, tarefas previstas e momentos de contato, mas não demonstra, por si só, que a transição realmente funcionou.",
+              "Em um percurso fictício de cuidado, os pesquisadores podem examinar tanto os acordos documentados quanto o que aconteceu após a transferência. Isso fornece medidas distintas da organização, da implementação e da experiência."
+            ]
+          },
+          {
+            "title": "Avaliação da qualidade dos serviços",
+            "paragraphs": [
+              "Os relatos dos pacientes podem esclarecer a dignidade, a comunicação e a continuidade percebida. Dados registrados podem ser utilizados para investigar tempos de espera ou interrupções no acompanhamento. Para avaliar um serviço, as medidas precisam estar associadas a perguntas claras e às possíveis fontes de erro.",
+              "Analise um percurso fictício de cuidado em que o acompanhamento foi planejado, mas não implementado conforme o previsto. Distinga objetivos profissionais, prática efetiva e cuidado vivenciado sem realizar uma avaliação clínica ou jurídica individual."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykiatri_institusjonshistorie",
+        "shared": "Ambos os campos investigam como a assistência em saúde mental é moldada pela organização, pelos ideais e papéis profissionais e pelas interações.",
+        "difference": "A história institucional examina mudanças históricas na organização e na autoridade. A pesquisa sobre cuidado e tratamento também examina como a assistência é efetivamente oferecida, vivenciada e mantida.",
+        "synthesis": "A comparação entre planos históricos e percursos assistenciais documentados pode esclarecer a distância entre ideais organizacionais e práticas efetivas. A perspectiva do paciente pode complementar a documentação da própria instituição.",
+        "question": "Uma reforma introduz um novo plano de colaboração entre serviços. O que falta para estabelecer se o cuidado realmente se tornou mais contínuo?",
+        "model_answer": "Investigue a implementação efetiva, as transições, as interrupções no acompanhamento e as experiências dos participantes, preferencialmente antes e depois da reforma. Um plano organizacional, por si só, não documenta qualidade nem eficácia."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A transição entre serviços",
+        "stages": [
+          {
+            "evidence": "Uma reforma fictícia fornece planos mais claros para transferências entre dois serviços.",
+            "prompt": "Como a implementação deve ser avaliada?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Contar apenas o número de planos elaborados.",
+                "feedback": "O planejamento não equivale à continuidade efetiva."
+              },
+              {
+                "label": "Acompanhar as transições efetivas, os acordos, as interrupções e as experiências dos usuários dos serviços.",
+                "feedback": "Isso fornece informações tanto sobre a prática organizacional quanto sobre o cuidado vivenciado."
+              },
+              {
+                "label": "Medir apenas a satisfação com a aparência dos documentos.",
+                "feedback": "Isso não mede a qualidade do percurso de cuidado."
+              }
+            ]
+          },
+          {
+            "evidence": "Os planos estão completos, mas várias pessoas enfrentam longas interrupções no acompanhamento.",
+            "prompt": "Qual deve ser a conclusão?",
+            "best": 2,
+            "options": [
+              {
+                "label": "A reforma funciona plenamente porque todos os planos estão completos.",
+                "feedback": "Planejamento documentado não equivale a implementação documentada."
+              },
+              {
+                "label": "Todos os profissionais carecem de capacidade para oferecer bons cuidados.",
+                "feedback": "O material não permite estabelecer essa caracterização individual."
+              },
+              {
+                "label": "Distinguir a melhoria da documentação da continuidade insuficiente e investigar as causas das interrupções.",
+                "feedback": "Isso identifica em que ponto do percurso de cuidado a avaliação exige dados adicionais."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qual assistência foi planejada e qual foi efetivamente oferecida?",
+          "Como o cuidado vivenciado e a continuidade documentada podem ser descritos separadamente?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_omsorg_transfer_01",
+          "prompt": "Uma nova diretriz recomenda acompanhamento contínuo. O que deve ser investigado para avaliar se a continuidade realmente melhorou?",
+          "options": [
+            "Prática documentada, resultados pertinentes e experiências dos pacientes.",
+            "Apenas se a diretriz contém uma recomendação.",
+            "Apenas se o número de consultas planejadas é maior."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. É preciso investigar a prática documentada, os resultados pertinentes e as experiências dos pacientes. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar a prática documentada, os resultados pertinentes e as experiências dos pacientes.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar a prática documentada, os resultados pertinentes e as experiências dos pacientes."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_omsorg_critical_01",
+          "prompt": "Um serviço relata mais consultas após uma reforma. O que proporcionaria uma avaliação mais abrangente do cuidado e da continuidade?",
+          "options": [
+            "Utilizar o número de consultas como medida direta da dignidade e da continuidade.",
+            "Investigar o acompanhamento efetivamente realizado, as transições entre serviços, os resultados e as experiências.",
+            "Comparar apenas os recursos planejados e supor que a prática seguiu o plano."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. Atividade do serviço, qualidade, experiência e resultados são medidas distintas.",
+            "Atividade do serviço, qualidade, experiência e resultados são medidas distintas.",
+            "Reconsidere os limites da investigação. Atividade do serviço, qualidade, experiência e resultados são medidas distintas."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kriseintervensjon_historie",
+      "title": "Intervenção em crises e desenvolvimento de serviços",
+      "goal": "Distinguir modelos históricos de crise, recomendações e estudos de eficácia dos serviços.",
+      "case": "Um grupo fictício de pesquisa lê textos históricos sobre crises, orientações contemporâneas para serviços e avaliações de acompanhamento.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que a assistência em crises abrange, segundo o material?",
+          "options": [
+            "Apenas um método específico de conversação.",
+            "Apenas o registro de contatos.",
+            "Apoio prático, avaliação profissional e acompanhamento posterior."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A assistência em crises pode ter vários componentes.",
+            "Os registros de contatos são apenas uma possível fonte de informações.",
+            "Os três aspectos podem ser relevantes e precisam ser compreendidos em seu contexto."
+          ]
+        },
+        {
+          "prompt": "O que precisa ser investigado para avaliar a eficácia de um serviço?",
+          "options": [
+            "Práticas e resultados pertinentes em estudos específicos.",
+            "Apenas a antiguidade do modelo histórico.",
+            "Apenas se foram publicadas orientações."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A eficácia dos serviços exige evidências apropriadas.",
+            "As origens históricas não estabelecem a eficácia.",
+            "As orientações descrevem recomendações, não automaticamente resultados."
+          ]
+        },
+        {
+          "prompt": "Qual é uma limitação importante?",
+          "options": [
+            "Todas as crises seguem a mesma trajetória.",
+            "Uma crise não é, por si só, um diagnóstico, e o contato não comprova que as necessidades tenham sido atendidas.",
+            "Uma solicitação registrada mostra que toda a assistência foi concluída."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Nenhum modelo isolado descreve todas as crises.",
+            "O conceito profissional e o contato registrado têm alcance limitado.",
+            "As necessidades posteriores e o acompanhamento efetivo precisam ser investigados."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Assistência em crises: história das práticas profissionais e dos serviços",
+            "paragraphs": [
+              "A intervenção em crises refere-se a diferentes formas de assistência adaptadas às circunstâncias, não a um diagnóstico ou tratamento específico. As observações clínicas de Lindemann sobre o luto e a perspectiva preventiva de Caplan contribuíram com perguntas distintas sobre a adversidade e os sistemas de apoio disponíveis.",
+              "Diretrizes e sínteses de pesquisas posteriores concentram-se, entre outros aspectos, no apoio prático, na segurança e na coordenação. Programas profissionais históricos precisam ser distinguidos das evidências sobre a eficácia de serviços contemporâneos específicos."
+            ]
+          },
+          {
+            "title": "Diferentes fundamentos do conhecimento",
+            "paragraphs": [
+              "Uma observação clínica pode gerar hipóteses sobre experiências e necessidades, enquanto uma síntese de pesquisa compara resultados de vários estudos. Orientações normativas descrevem estruturas recomendadas e podem se apoiar em pesquisas e consensos profissionais, mas não constituem, por si sós, um ensaio controlado de eficácia.",
+              "Em uma comunidade fictícia, os pesquisadores podem investigar se a assistência era acessível, se os participantes puderam participar das decisões e se o acompanhamento posterior realmente ocorreu. O contato registrado e a eficácia duradoura precisam ser medidos separadamente."
+            ]
+          },
+          {
+            "title": "Do contato de curto prazo à continuidade da assistência",
+            "paragraphs": [
+              "A assistência em crises pode incluir tarefas práticas, sociais e de saúde com finalidades e requisitos de competência diferentes. Um serviço que alcançou muitas pessoas rapidamente não está automaticamente comprovado como adequado a todas as necessidades nem como eficaz durante um período mais longo.",
+              "Sugira um delineamento para avaliar um serviço fictício de assistência em crises em dois momentos. Descreva possíveis fontes de erro e resultados pertinentes. A tarefa diz respeito à pesquisa sobre serviços e não deve ser utilizada como triagem individual nem como recomendação de tratamento."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "trygghet_tillit_krisehjelp",
+        "shared": "Ambas as perspectivas investigam como a assistência após adversidades pode ser organizada em torno da segurança, das necessidades práticas, do respeito e do apoio acessível.",
+        "difference": "A perspectiva da segurança distingue a segurança efetiva da segurança percebida. A história dos serviços de intervenção em crises também examina a organização, a competência, o acompanhamento posterior e a distribuição de responsabilidades.",
+        "synthesis": "Uma avaliação pode investigar se o contato inicial conduz ao acesso a apoio pertinente e se a responsabilidade e o acompanhamento são mantidos. A segurança de curto prazo e a continuidade dos serviços a longo prazo são resultados diferentes.",
+        "question": "Um programa de assistência em crises relata alta cobertura de contatos durante a primeira semana. Quais dados são necessários para avaliar a segurança e o acompanhamento posterior?",
+        "model_answer": "Investigue a acessibilidade efetiva, a segurança percebida, as necessidades pertinentes, os contatos posteriores e as perdas de acompanhamento em vários momentos. A cobertura dos contatos, por si só, não documenta segurança nem eficácia."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Do contato ao acompanhamento",
+        "stages": [
+          {
+            "evidence": "Um serviço fictício de assistência em crises relata alta cobertura de contatos na primeira semana.",
+            "prompt": "O que a próxima avaliação deve investigar?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Acessibilidade, necessidades pertinentes, acompanhamento posterior e perdas de acompanhamento.",
+                "feedback": "Isso distingue o contato de curto prazo do percurso efetivo da assistência."
+              },
+              {
+                "label": "Apenas se todos os contatos tiveram a mesma duração.",
+                "feedback": "A duração da conversa não documenta se as necessidades foram atendidas."
+              },
+              {
+                "label": "Supor que alta cobertura significa eficácia duradoura.",
+                "feedback": "Informações sobre processos de curto prazo não constituem resultados de longo prazo."
+              }
+            ]
+          },
+          {
+            "evidence": "No acompanhamento, verifica-se que alguns grupos não tiveram acesso a ajuda adicional.",
+            "prompt": "Como esse resultado deve ser utilizado?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Rejeitar todos os registros anteriores de contato.",
+                "feedback": "Eles continuam pertinentes como dados sobre o processo."
+              },
+              {
+                "label": "Investigar as barreiras, a distribuição de responsabilidades e as diferenças entre grupos.",
+                "feedback": "Isso direciona a avaliação para deficiências específicas da organização dos serviços."
+              },
+              {
+                "label": "Atribuir a diferença à falta de resiliência pessoal.",
+                "feedback": "Isso desconsidera as condições efetivas de acesso e atribui responsabilidade sem evidências."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qual é a diferença entre contato registrado, acesso e acompanhamento posterior?",
+          "Quais resultados estão faltando se desejamos avaliar se um serviço funcionou?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_transfer_01",
+          "prompt": "Um programa de assistência em crises registra muitos contatos iniciais. O que deve ser investigado antes de tirar conclusões sobre a eficácia?",
+          "options": [
+            "Que o número de contatos, por si só, demonstra que todas as necessidades foram atendidas.",
+            "A assistência efetiva, o acompanhamento e os resultados pertinentes.",
+            "Que todas as pessoas que fizeram contato vivenciaram o mesmo efeito."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar a assistência efetiva, o acompanhamento e os resultados pertinentes.",
+            "Correto. É preciso investigar a assistência efetiva, o acompanhamento e os resultados pertinentes. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar a assistência efetiva, o acompanhamento e os resultados pertinentes."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_critical_01",
+          "prompt": "Um novo modelo de intervenção em crises é recomendado em orientações profissionais. O que precisa ser investigado antes de afirmar que o modelo melhora a assistência?",
+          "options": [
+            "Se as orientações são mais recentes que as recomendações anteriores, como prova de eficácia.",
+            "Se mais profissionais leram as orientações, como única medida de eficácia.",
+            "Como o modelo é implementado na prática, os resultados pertinentes e as explicações alternativas para a mudança."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. Recomendações e eficácia documentada dos serviços precisam permanecer distintas.",
+            "Reconsidere os limites da investigação. Recomendações e eficácia documentada dos serviços precisam permanecer distintas.",
+            "Recomendações e eficácia documentada dos serviços precisam permanecer distintas."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
