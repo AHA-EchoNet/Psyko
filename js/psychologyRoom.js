@@ -2251,6 +2251,21 @@
       return true;
     } catch { return false; }
   }
+  // Derived local record, never an accredited or identity-verified credential.
+  function academyProgramCompetency(areas) {
+    const rows = Array.isArray(areas) ? areas : [];
+    const valid = rows.length === 6 && new Set(rows.map(a=>a.chapter)).size === 6 &&
+      rows.every(a=>typeof a.chapter === "string" && a.chapter && Number.isInteger(a.total) && a.total > 0 && Number.isInteger(a.count) && a.count >= 0 && a.count <= a.total);
+    const earned = valid ? rows.filter(a=>a.mastered === true && a.passed === true && a.count === a.total).length : 0;
+    return {earned, required:6, modules:valid?rows.reduce((n,a)=>n+a.count,0):0, moduleTotal:valid?rows.reduce((n,a)=>n+a.total,0):0, eligible:valid&&earned===6};
+  }
+  function getAcademyProgramCompetency() {
+    return academyProgramCompetency(getAcademyMastery());
+  }
+  function renderAcademyProgramCompetency(areas) {
+    const state = academyProgramCompetency(areas);
+    return `<section class="psychology-room-section" data-program-competency><h4>Samlet kompetansebevis</h4><p data-program-status>${state.eligible?"Alle seks fagområder mestret – internt kompetansebevis tilgjengelig.":state.earned+" av "+state.required+" kompetansemerker oppnådd"}</p><progress aria-label="Kompetansemerker oppnådd" max="${state.required}" value="${state.earned}"></progress><p>${state.modules} av ${state.moduleTotal} fagmoduler fullført. Bestå alle seks gjeldende kapittelprøver for å oppnå beviset.</p>${state.eligible?'<details data-program-certificate><summary>Vis internt kompetansebevis</summary><h5>PsykoAkademiet – faglig selvstudium</h5><p>Alle seks fagområder er registrert som mestret på denne enheten.</p><ul>'+areas.map(a=>'<li>'+escapeHtml(a.title)+' – '+a.total+' fagmoduler og bestått kapittelprøve</li>').join("")+'</ul><p>Beviset er lokalt, egenregistrert og ikke identitetsverifisert. Det er ikke en akademisk grad, autorisasjon eller klinisk kvalifikasjon.</p></details>':'<p>Fortsett med ufullførte fagmoduler eller kapittelprøver.</p>'}<p class="psychology-room-muted">Status beregnes fra gjeldende faglige krav. Private refleksjoner teller ikke, og ingen opplysninger sendes til andre tjenester.</p></section>`;
+  }
   function renderAcademyMasterySummary() {
     const areas = getAcademyMastery();
     if (!areas.length) return "";
@@ -2280,7 +2295,7 @@
       ${next?`<button type="button" class="psychology-room-primary" data-academy-continue="${escapeHtml(next.id)}">Fortsett: ${escapeHtml(next.title)} →</button>`:""}
       <p class="psychology-room-muted">Fullførte moduler og beståtte kapittelprøver lagres lokalt, ikke individuelle svar. Fordypningsstudier får foreløpig ingen lagret status. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       ${studySummary.recent.length?`<section class="psyko-study-history"><h4>Sist registrerte fagmoduler</h4><div>${studySummary.recent.map(m=>`<button type="button" class="psychology-room-back" data-study-review="${escapeHtml(m.id)}"><span aria-hidden="true">✓</span><strong>${escapeHtml(m.title)}</strong><span>Repeter →</span></button>`).join("")}</div></section>`:""}
-      ${renderAcademyMasterySummary()}<div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
+      ${renderAcademyMasterySummary()}${renderAcademyProgramCompetency(getAcademyMastery())}<div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Videregående fordypningsstudier →</span></button>`:""}
       ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("knowledge")}</span><span>PsykoAI · faglig læringsassistent →</span></button>`:""}
@@ -4437,6 +4452,7 @@
     open,
     getProfile,
     getAcademyMastery,
+    getAcademyProgramCompetency,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

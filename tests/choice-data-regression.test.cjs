@@ -78,3 +78,26 @@ test('chapter mastery requires all modules and an up-to-date perfect exam', () =
   const reflections=passes.map(p=>({...p,type:'journal'}));
   assert.equal(mastery(program,exams,all,reflections).filter(a=>a.mastered).length,0);
 });
+
+test('program competency unlocks only for all six distinct mastered areas', () => {
+  const vm=require('node:vm');
+  const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+  const start=source.indexOf('  function academyProgramCompetency(');
+  const end=source.indexOf('  function getAcademyProgramCompetency(',start);
+  assert.ok(start>=0 && end>start);
+  const calculate=vm.runInNewContext(source.slice(start,end)+'\nacademyProgramCompetency');
+  const chapters=read('psykoakademiet').study_program.chapters;
+  const all=chapters.map(c=>({chapter:c.chapter,total:c.module_ids.length,count:c.module_ids.length,passed:true,mastered:true}));
+  const full=calculate(all);
+  assert.equal(full.eligible,true);assert.equal(full.earned,6);assert.equal(full.modules,35);
+  for(let n=0;n<6;n++){
+    const rows=all.map((a,i)=>({...a,passed:i<n,mastered:i<n}));
+    const state=calculate(rows);
+    assert.equal(state.eligible,false);assert.equal(state.earned,n);
+  }
+  assert.equal(calculate(all.slice(1)).eligible,false);
+  assert.equal(calculate([...all.slice(1),all[1]]).eligible,false);
+  assert.equal(calculate(all.map((a,i)=>i===0?{...a,count:a.total-1}:a)).eligible,false);
+  assert.equal(calculate(all.map((a,i)=>i===0?{...a,passed:false}:a)).eligible,false);
+  assert.equal(calculate(null).eligible,false);
+});

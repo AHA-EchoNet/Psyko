@@ -400,9 +400,28 @@ for(const [name,engine,options] of [
    const savedPasses=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_exam_pass'));
    assert.equal(savedPasses.length,6);
    assert.ok(savedPasses.every(e=>!e.answers && e.reflection==='' && e.insight_points===0));
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),false);
+   const academyData=require('../data/psychology/psykoakademiet.json');
+   // Synthetic module completions in this isolated browser test only.
+   await page.evaluate(modules=>{
+     const key=window.PsychologyRoom.storageKeys.sessions;
+     const rows=JSON.parse(localStorage.getItem(key));
+     for(const m of modules)if(!rows.some(e=>e.type==='academy_lesson'&&e.source_id===m.id))rows.push({id:'test_'+m.id,type:'academy_lesson',source_id:m.id,title:m.title,reflection:'',insight_points:0,created_at:'2026-01-01T00:00:00.000Z'});
+     localStorage.setItem(key,JSON.stringify(rows));
+   },academyData.modules);
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.locator('[data-mastery-count]').innerText(),'6 av 6 fagområder mestret');
+   assert.match(await page.locator('[data-program-status]').innerText(),/kompetansebevis tilgjengelig/);
+   const cert=page.locator('[data-program-certificate]');
+   await cert.locator('summary').click();
+   assert.equal(await cert.locator('li').count(),6);
+   assert.match(await cert.innerText(),/ikke identitetsverifisert/);
+   await page.locator('[data-open-exams]').click();
+
    await page.evaluate(before=>{const key=window.PsychologyRoom.storageKeys.sessions;if(before===null)localStorage.removeItem(key);else localStorage.setItem(key,before);},examBefore);
 
    await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.locator('[data-program-certificate]').count(),0);
    for(const id of ["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"]){
     await page.locator('[data-academy-module="'+id+'"]').click();
     const reading=page.locator('[data-academy-reading]');
