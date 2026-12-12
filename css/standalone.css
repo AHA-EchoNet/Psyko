@@ -739,3 +739,6 @@ button { cursor: pointer; }
 .psyko-study-history button span:last-child { color:var(--psyche-muted); font-size:12px; }
 .psyko-study-history strong { overflow-wrap:anywhere; }
 @media(max-width:400px){.psyko-study-summary{gap:8px;}.psyko-study-summary span{font-size:11px;}.psyko-study-history button{grid-template-columns:20px minmax(0,1fr);}.psyko-study-history button span:last-child{display:none;}}
+
+/* An empty or discarded workbench draft must not expose the discard action. */
+.psykorom-app [data-workbench-discard][hidden] { display:none !important; }
