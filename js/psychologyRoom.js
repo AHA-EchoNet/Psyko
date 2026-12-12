@@ -391,6 +391,7 @@
         else if (target === "archive") renderReflectionArchive();
         else if (target === "theme-journeys") renderThemeJourneys();
         else if(target.startsWith("theme:")){const [group,stage="experience",id=""]=target.slice(6).split("|").map(decodeURIComponent);renderThemeJourney(group,stage,id);}
+        else if(target.startsWith("inner-map:"))renderInnerMap(target.slice(10));
         else if(target==="inner-map")renderInnerMap();
         else if (target === "profile") renderProfile();
         else if (target.startsWith("phenomenon:")) {
@@ -1002,11 +1003,11 @@
     });
     document.querySelectorAll("[data-psych-map-timeline-open]").forEach((button) => {
       button.addEventListener("click", () =>
-        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open")));
+        renderWorkbenchEntry(button.getAttribute("data-psych-map-timeline-open"), "inner-map:timeline"));
     });
   }
 
-  function renderInnerMap() {
+  function renderInnerMap(returnPanel = null) {
     setActiveSection("profile", "inner-map");
     const selected = getInnerMapModel();
     const selectedIds = new Set(selected.map((entry) => entry.id));
@@ -1091,7 +1092,8 @@
       tools.forEach(tool => tool.setAttribute("aria-pressed", String(tool.dataset.mapPanel === id)));
     };
     tools.forEach(tool => tool.addEventListener("click", () => selectPanel(tool.dataset.mapPanel)));
-    selectPanel(activeMapPanel || (selected.length ? "map" : "notes"));
+    const requestedPanel = tools.some(tool => tool.dataset.mapPanel === returnPanel) ? returnPanel : null;
+    selectPanel(requestedPanel || activeMapPanel || (selected.length ? "map" : "notes"));
     bindInnerMapCanvas();
     bindInnerMapGroups();
     document.querySelectorAll("[data-psych-map-add], [data-psych-map-remove]").forEach((button) => {
@@ -1104,7 +1106,7 @@
       });
     });
     document.querySelectorAll("[data-psych-map-open]").forEach((button) =>
-      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen)));
+      button.addEventListener("click", () => renderWorkbenchEntry(button.dataset.psychMapOpen, "inner-map:details")));
     document.querySelector("[data-psych-map-new]")?.addEventListener("click", renderWorkbench);
     document.getElementById("psychologyRoomLinkForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -1246,7 +1248,7 @@
       if (!result.ok) window.showToast?.("Kunne ikke oppdatere kartet.");
       else renderWorkbenchEntry(entry.id,returnTo);
     });
-    document.querySelector("[data-psych-open-map]")?.addEventListener("click", renderInnerMap);
+    document.querySelector("[data-psych-open-map]")?.addEventListener("click", () => renderInnerMap(returnTo.startsWith("inner-map:") ? returnTo.slice(10) : null));
     const ahaShareForm = /** @type {HTMLFormElement | null} */ (document.getElementById("psychologyRoomAhaShareForm"));
     const ahaShareStatus = document.getElementById("psychologyRoomAhaShareStatus");
     const ahaShareText = /** @type {HTMLTextAreaElement | null} */ (ahaShareForm?.querySelector('textarea[name="selected_insight"]') || null);

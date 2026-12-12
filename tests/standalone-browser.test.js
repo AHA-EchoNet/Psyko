@@ -746,6 +746,19 @@ for(const [name,engine,options] of [
      assert.ok(await page.locator('[data-map-content="'+id+'"]').isVisible());
      assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
    }
+   // Return to the exact map panel after reading an original reflection.
+   for(const [panel,selector] of [['details','[data-psych-map-open]'],['timeline','[data-psych-map-timeline-open]']]){
+     await page.locator('[data-map-panel="'+panel+'"]').click();
+     await page.locator(selector).first().click();
+     assert.ok(await page.locator('.psychology-room-workbench-detail').isVisible());
+     await page.locator('[data-psych-back="inner-map:'+panel+'"]').click();
+     assert.equal(await page.locator('[data-map-panel="'+panel+'"]').getAttribute('aria-pressed'),'true');
+     assert.ok(await page.locator('[data-map-content="'+panel+'"]').isVisible());
+     await page.locator(selector).first().click();
+     await page.locator('[data-psych-open-map]').click();
+     assert.equal(await page.locator('[data-map-panel="'+panel+'"]').getAttribute('aria-pressed'),'true');
+     assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   }
    await page.locator('[data-map-panel="map"]').click();
    assert.equal(await page.locator('[data-map-content]:visible').count(),0);
    assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
