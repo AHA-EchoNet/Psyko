@@ -27,7 +27,13 @@
     academy: "data/psychology/psykoakademiet.json"
   };
 
+  // Resolve content relative to the actual app script, not a stale entry URL.
+  const dataRoot = typeof document !== "undefined" && document.currentScript?.src
+    ? new URL("../", document.currentScript.src).href : null;
+  const catalogFields = { tests: "tests", exercises: "exercises", textConfig: "terms",
+    phenomena: "phenomena", tools: "tools", paths: "paths", theories: "theories", academy: "modules" };
   let dataCache = null;
+  let pendingLoad = null;
   let activeSection = "home";
 
   function readJson(key, fallback) {
@@ -48,32 +54,46 @@
     }
   }
 
-  async function fetchJsonSoft(url, fallback) {
+  async function fetchJsonSoft(key, url, fallback, errors) {
     try {
-      const res = await fetch(url, { cache: "no-cache" });
+      const res = await fetch(dataRoot ? new URL(url, dataRoot).href : url, { cache: "no-cache" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.json();
+      const value = await res.json();
+      if (!Array.isArray(value?.[catalogFields[key]]) || !value[catalogFields[key]].length ||
+          (key === "theories" && (!Array.isArray(value.chapters) || !value.chapters.length))) {
+        throw new Error("Invalid or empty catalog");
+      }
+      return value;
     } catch (err) {
+      errors[key] = true;
       console.warn("[PsychologyRoom.fetchJsonSoft]", url, err);
       return fallback;
     }
   }
 
-  async function loadData() {
-    if (dataCache) return dataCache;
+  async function loadData(force = false) {
+    if (pendingLoad) return pendingLoad;
+    if (dataCache && !force) return dataCache;
+    pendingLoad = loadCatalogs();
+    try { return await pendingLoad; } finally { pendingLoad = null; }
+  }
+
+  async function loadCatalogs() {
+    const errors = {};
 
     const [tests, exercises, textConfig, phenomena, tools, paths, theoryCatalog, academy] = await Promise.all([
-      fetchJsonSoft(DATA_URLS.tests, { tests: [] }),
-      fetchJsonSoft(DATA_URLS.exercises, { exercises: [] }),
-      fetchJsonSoft(DATA_URLS.textConfig, {}),
-      fetchJsonSoft(DATA_URLS.phenomena, { phenomena: [], safety_note: "" }),
-      fetchJsonSoft(DATA_URLS.tools, { tools: [], safety_note: "" }),
-      fetchJsonSoft(DATA_URLS.paths, { paths: [], safety_note: "" }),
-      fetchJsonSoft(DATA_URLS.theories, { chapters: [], theories: [], introduction: "", safety_note: "" }),
-      fetchJsonSoft(DATA_URLS.academy, { modules: [] })
+      fetchJsonSoft("tests", DATA_URLS.tests, { tests: [] }, errors),
+      fetchJsonSoft("exercises", DATA_URLS.exercises, { exercises: [] }, errors),
+      fetchJsonSoft("textConfig", DATA_URLS.textConfig, {}, errors),
+      fetchJsonSoft("phenomena", DATA_URLS.phenomena, { phenomena: [], safety_note: "" }, errors),
+      fetchJsonSoft("tools", DATA_URLS.tools, { tools: [], safety_note: "" }, errors),
+      fetchJsonSoft("paths", DATA_URLS.paths, { paths: [], safety_note: "" }, errors),
+      fetchJsonSoft("theories", DATA_URLS.theories, { chapters: [], theories: [], introduction: "", safety_note: "" }, errors),
+      fetchJsonSoft("academy", DATA_URLS.academy, { modules: [] }, errors)
     ]);
 
     dataCache = {
+      errors,
       tests: Array.isArray(tests.tests) ? tests.tests : [],
       exercises: Array.isArray(exercises.exercises) ? exercises.exercises : [],
       textConfig: textConfig && typeof textConfig === "object" ? textConfig : {},
@@ -94,6 +114,12 @@
     };
 
     return dataCache;
+  }
+
+  function catalogFailure(key, emptyText, target = key) {
+    if (!dataCache?.errors?.[key]) return '<p class="psychology-room-muted">' + escapeHtml(emptyText) + '</p>';
+    return '<section class="psychology-room-section" role="alert"><p>Faginnholdet kunne ikke lastes. Det betyr ikke at innholdet er slettet.</p>' +
+      '<button type="button" class="psychology-room-primary" data-catalog-retry="' + escapeHtml(target) + '">Prøv innlastingen på nytt</button></section>';
   }
 
   function escapeHtml(value) {
@@ -186,6 +212,22 @@
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
       content.innerHTML = html;
+      const retryViews = { home: renderHome, phenomena: renderPhenomenaList,
+        "phenomena-workbench": () => renderPhenomenaList(true), tools: renderToolsList,
+        theories: renderTheoryList, academy: renderAcademy, tests: renderTestList,
+        exercises: renderExerciseList, paths: renderPathsList };
+      content.querySelectorAll("[data-catalog-retry]").forEach(button => {
+        button.addEventListener("click", async () => {
+          button.disabled = true;
+          button.textContent = "Laster faginnhold …";
+          try {
+            await loadData(true);
+            if (button.isConnected) retryViews[button.dataset.catalogRetry]?.();
+          } finally {
+            if (button.isConnected) { button.disabled = false; button.textContent = "Prøv innlastingen på nytt"; }
+          }
+        });
+      });
       window.scrollTo?.(0, 0);
     }
     overlay.dataset.activeSection = activeSection;
@@ -1882,6 +1924,11 @@
   function renderAcademy() {
     setActiveSection("academy");
     const modules = dataCache?.academyModules || [];
+    if (dataCache?.errors?.academy) {
+      setContent(shell(backButton() + '<h3>PsykoAkademiet</h3>' + catalogFailure("academy", "Ingen fagmoduler funnet.")));
+      bindBack();
+      return;
+    }
     const completed = academyCompleted();
     setContent(shell(backButton()+`<section class="psychology-room-section academy-intro">
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · GRUNN- OG FORDYPNINGSMODULER</div>
@@ -2313,7 +2360,7 @@
     setContent(shell(backButton() + '<section class="psychology-room-section"><h3>Psykoteori</h3><p class="psychology-room-muted">' +
       escapeHtml(dataCache?.theoryIntroduction || "Innføring i psykologiske teorier.") +
       '</p><button type="button" class="psychology-room-primary" data-open-library="1">Åpne Forskningsbiblioteket →</button><p><a class="psychology-room-fagverk-link" href="https://paradispartiet.github.io/History-Go/fagverk.html?subject=psykologi">Åpne hele psykologifagverket ↗</a></p></section>' +
-      (sections || '<p class="psychology-room-muted">Ingen teorier funnet.</p>') + 
+      (sections || catalogFailure("theories", "Ingen teorier funnet.")) + 
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '')));
     bindBack();
     document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
@@ -2592,9 +2639,9 @@
     setActiveSection("home");
     const groups=[
       {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
-        {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:(dataCache?.phenomena||[]).length+" begreper"},
-        {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:(dataCache?.theories||[]).length+" teorier"},
-        {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
+        {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:dataCache?.errors?.phenomena?"Ikke lastet":(dataCache?.phenomena||[]).length+" begreper"},
+        {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:dataCache?.errors?.theories?"Ikke lastet":(dataCache?.theories||[]).length+" teorier"},
+        {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
         {id:"library",title:"Forskningsbiblioteket",text:"Undersøk kilder og hva de underbygger.",icon:"library",meta:researchCatalog().length+" kilder"},
         {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"knowledge",meta:knowledgeIndex().length+" fagoppføringer"},
         {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"lab",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
@@ -2616,7 +2663,8 @@
     ];
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
     const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${navigationIcon(item.icon)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
-    setContent(shell(`<section class="psychology-room-hero psyko-workspace-hero">
+    const firstError = Object.keys(dataCache?.errors || {})[0];
+    setContent(shell(`${firstError ? catalogFailure(firstError, "", "home") : ""}<section class="psychology-room-hero psyko-workspace-hero">
       <div class="psychology-room-eyebrow">PSYKO · DIN ARBEIDSFLATE</div><h3>Forstå mer.<br><em>Utforsk på dine premisser.</em></h3>
       <p>Et sted for psykologi, faglig læring og egne refleksjoner. Velg hvor du ønsker å begynne.</p>
       <div class="psychology-room-hero-actions"><button type="button" class="psychology-room-hero-primary" data-psych-action="workbench">Åpne Tankeverkstedet <span aria-hidden="true">→</span></button><button type="button" class="psychology-room-hero-secondary" data-psych-action="tests">Frivillig innsjekk <span aria-hidden="true">→</span></button></div>
@@ -2633,7 +2681,7 @@
   function renderTestList() {
     setActiveSection("home");
     const tests = dataCache?.tests || [];
-    setContent(shell(`${backButton()}<section class="psychology-room-list">${tests.map(test => `<button class="psychology-room-list-item psychology-room-card" type="button" data-test-id="${escapeHtml(test.id)}"><strong>${escapeHtml(test.title)}</strong><span>${escapeHtml(test.description)}</span></button>`).join("") || `<p class="psychology-room-muted">Ingen tester funnet.</p>`}</section>`));
+    setContent(shell(`${backButton()}<section class="psychology-room-list">${tests.map(test => `<button class="psychology-room-list-item psychology-room-card" type="button" data-test-id="${escapeHtml(test.id)}"><strong>${escapeHtml(test.title)}</strong><span>${escapeHtml(test.description)}</span></button>`).join("") || catalogFailure("tests", "Ingen tester funnet.")}</section>`));
     bindBack();
     document.querySelectorAll("[data-test-id]").forEach((/** @type {HTMLElement} */ button) => {
       button.addEventListener("click", () => {
@@ -2742,7 +2790,7 @@
   function renderExerciseList() {
     setActiveSection("practice");
     const exercises = dataCache?.exercises || [];
-    setContent(shell(`${backButton()}<section class="psychology-room-list">${exercises.map(exercise => `<button class="psychology-room-list-item psychology-room-card" type="button" data-exercise-id="${escapeHtml(exercise.id)}"><strong>${escapeHtml(exercise.title)}</strong><span>${escapeHtml(exercise.description)}</span></button>`).join("") || `<p class="psychology-room-muted">Ingen øvelser funnet.</p>`}</section>`));
+    setContent(shell(`${backButton()}<section class="psychology-room-list">${exercises.map(exercise => `<button class="psychology-room-list-item psychology-room-card" type="button" data-exercise-id="${escapeHtml(exercise.id)}"><strong>${escapeHtml(exercise.title)}</strong><span>${escapeHtml(exercise.description)}</span></button>`).join("") || catalogFailure("exercises", "Ingen øvelser funnet.")}</section>`));
     bindBack();
     document.querySelectorAll("[data-exercise-id]").forEach((/** @type {HTMLElement} */ button) => {
       button.addEventListener("click", () => {
@@ -2786,7 +2834,7 @@
     setActiveSection("phenomena");
     const phenomena = dataCache?.phenomena || [];
     const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
-    setContent(shell(`${backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>Fenomenleksikon</h3><p class="psychology-room-muted">Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.</p></section><section class="psychology-room-list">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || `<p class="psychology-room-muted">Ingen fenomener funnet.</p>`}</section>`));
+    setContent(shell(`${backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>Fenomenleksikon</h3><p class="psychology-room-muted">Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.</p></section><section class="psychology-room-list">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`));
     bindBack();
     document.querySelectorAll("[data-phenomenon-id]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -2895,7 +2943,7 @@
     setContent(shell(`${backButton()}<section class="psychology-room-section"><h3>CBT-verktøy</h3><p class="psychology-room-muted">Kognitive og atferdsbaserte verktøy for strukturert selvhjelp. Fyll ut verktøyet steg for steg. Refleksjonene dine blir ikke brukt som psykologiske målinger eller Civication-poeng.</p></section><section class="psychology-room-list">${tools.map((tool) => {
       const done = getToolCompletions(tool.id).length;
       return `<button class="psychology-room-list-item psychology-room-card" type="button" data-tool-id="${escapeHtml(tool.id)}"><strong>${escapeHtml(tool.title)}</strong><span>${escapeHtml(tool.short || "")}</span>${renderTags([label(tool.type), `${Number(tool.duration_minutes || 0)} min`, ...(done ? [`Utfylt ${done}×`] : [])])}</button>`;
-    }).join("") || `<p class="psychology-room-muted">Ingen verktøy funnet.</p>`}</section>`));
+    }).join("") || catalogFailure("tools", "Ingen verktøy funnet.")}</section>`));
     bindBack();
     document.querySelectorAll("[data-tool-id]").forEach((/** @type {HTMLElement} */ button) => {
       button.addEventListener("click", () => {
@@ -2946,7 +2994,7 @@
       const total = Array.isArray(path.days) ? path.days.length : Number(path.duration_days || 7);
       const status = progress?.completed_at ? "Fullført" : progress?.started_at ? `${completed}/${total} dager` : "Ikke startet";
       return `<button class="psychology-room-list-item psychology-room-card" type="button" data-path-id="${escapeHtml(path.id)}"><strong>${escapeHtml(path.title)}</strong><span>${escapeHtml(path.description || "")}</span>${renderTags([`${total} dager`, status, ...(path.focus || [])])}</button>`;
-    }).join("") || `<p class="psychology-room-muted">Ingen løp funnet.</p>`}</section>`));
+    }).join("") || catalogFailure("paths", "Ingen løp funnet.")}</section>`));
     bindBack();
     document.querySelector("[data-psych-return-workbench]")?.addEventListener("click", () => {
       if (selectedEntry) renderWorkbenchEntry(selectedEntry.id);
