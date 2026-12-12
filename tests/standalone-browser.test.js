@@ -12,7 +12,7 @@ before(async()=>{
   const file=path.resolve(root,'.'+(url.pathname==='/'?'/index.html':url.pathname));
   if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
   try{
-   const types={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json'};
+   const types={'.js':'text/javascript','.css':'text/css','.html':'text/html','.json':'application/json','.svg':'image/svg+xml'};
    res.setHeader('content-type',(types[path.extname(file)]||'application/octet-stream')+'; charset=utf-8');
    res.end(await fs.readFile(file));
   }catch{res.writeHead(404).end();}
@@ -39,12 +39,12 @@ for(const [name,engine,options] of [
    await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
-   assert.equal(await page.locator('.psyko-workspace-group').count(),3);
-   assert.equal(await page.locator('[data-workspace-id]').count(),16);
-   assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),16);
+   assert.equal(await page.locator('.psyko-workspace-group').count(),4);
+   assert.equal(await page.locator('[data-workspace-id]').count(),17);
+   assert.equal(await page.locator('[data-workspace-id]').evaluateAll(els=>new Set(els.map(el=>el.dataset.workspaceId)).size),17);
    const originalViewport=page.viewportSize();
-   // All six navigation targets and overview actions must fit at touch sizes.
-   for(const width of [320,390,768,1024,1366]){
+   // Check the new branded chrome and personal launcher across five viewport widths.
+   for(const width of [320,390,768,1024,1440]){
      await page.setViewportSize({width,height:originalViewport.height});
      await page.locator('[data-psych-nav="profile"]').click();
      const chrome=await page.evaluate(()=>{
@@ -52,21 +52,21 @@ for(const [name,engine,options] of [
        const header=document.querySelector('.psychology-room-header');
        const buttons=[...nav.querySelectorAll('button')];
        const bounds=nav.getBoundingClientRect();
-       const within=(el,container)=>{const a=el.getBoundingClientRect(),b=container.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1;};
+       const within=(el,container)=>{if(!el)return false;const a=el.getBoundingClientRect(),b=container.getBoundingClientRect();return a.left>=b.left-1&&a.right<=b.right+1&&a.top>=b.top-1&&a.bottom<=b.bottom+1;};
        const actions=[...document.querySelectorAll('.psychology-room-personal-overview .psychology-room-inner-actions button')];
        const stats=[...document.querySelectorAll('.psychology-room-personal-overview .psychology-room-inner-stats > div')];
        return {
          navCount:buttons.length,
          navFits:bounds.left>=-1&&bounds.right<=innerWidth+1&&bounds.bottom<=innerHeight+2,
          targets:buttons.every(b=>b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().width>=44&&within(b,nav)),
-         labels:buttons.every(b=>within(b.querySelector('span'),b)&&within(b.querySelector('svg'),b)&&parseFloat(getComputedStyle(b).fontSize)>=10.5),
-         logo:within(header.querySelector('.psychology-room-header-logo'),header),
-         actions:actions.length>=7&&actions.every(b=>b.getBoundingClientRect().height>=44&&b.scrollWidth<=b.clientWidth+1),
+         labels:buttons.every(b=>within(b.lastElementChild,b)&&within(b.querySelector('.psyko-nav-mark'),b)&&parseFloat(getComputedStyle(b).fontSize)>=10.5),
+         logo:within(header.querySelector('.psychology-room-header-logo img'),header),
+         actions:actions.length===7&&actions.every(b=>b.getBoundingClientRect().height>=44&&b.scrollWidth<=b.clientWidth+1&&within(b.querySelector('.psyko-activity-mark'),b)),
          stats:stats.length===3&&stats.every(b=>b.scrollWidth<=b.clientWidth+1),
          noOverflow:document.documentElement.scrollWidth<=innerWidth+2
        };
      });
-     assert.deepEqual(chrome,{navCount:6,navFits:true,targets:true,labels:true,logo:true,actions:true,stats:true,noOverflow:true},'touch chrome and overview at '+width+'px');
+     assert.deepEqual(chrome,{navCount:6,navFits:true,targets:true,labels:true,logo:true,actions:true,stats:true,noOverflow:true},'branded touch chrome and overview at '+width+'px');
      await page.locator('[data-psych-nav="home"]').click();
    }
    await page.setViewportSize(originalViewport);
@@ -85,19 +85,37 @@ for(const [name,engine,options] of [
      assert.deepEqual(layout,{contained:true,disjoint:true,overflow:false},'workspace layout at '+width+'px');
    }
    await page.setViewportSize(originalViewport);
-   for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']){
+   for(const id of ['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','tests','profile','inner-map','life','development']){
+     const mark=await page.locator('[data-workspace-id="'+id+'"] .psyko-workspace-icon').innerHTML();
      await page.locator('[data-workspace-id="'+id+'"]').click();
+     assert.equal(await page.locator('.psykorom-app').getAttribute('data-active-workspace'),id);
+     assert.ok(await page.locator('[data-current-workspace]').isVisible());
+     assert.equal(await page.locator('.psyko-current-mark').innerHTML(),mark);
      assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no overflow in '+id);
      await page.locator('[data-psych-nav="home"]').click();
+     assert.ok(await page.locator('[data-current-workspace]').isHidden());
    }
+   assert.equal(await page.locator('.psyko-workspace-icon svg').count(),17);
+   assert.equal(await page.locator('.psychology-room-hero').count(),0);
+   assert.equal(await page.locator('.psychology-room-header-logo img').evaluate(img=>img.complete&&img.naturalWidth>0),true);
+   assert.equal(await page.locator('.psychology-room-header .psychology-room-kicker').count(),0);
+   assert.equal(await page.locator('.psychology-room-footer .psyko-nav-mark').count(),6);
+   assert.equal(await page.locator('[data-psych-nav="home"] img').getAttribute('src'),'psyko-mark.svg');
+   for(const [section,id] of [['phenomena','phenomena'],['practice','tools'],['theories','theories'],['academy','academy'],['profile','profile']]){
+     const mark=await page.locator('[data-workspace-id="'+id+'"] .psyko-workspace-icon').innerHTML();
+     assert.equal(await page.locator('[data-psych-nav="'+section+'"] .psyko-nav-mark').innerHTML(),mark);
+   }
+   const navTargets=await page.locator('.psychology-room-footer button').evaluateAll(buttons=>buttons.map(b=>({width:b.getBoundingClientRect().width,height:b.getBoundingClientRect().height})));
+   assert.ok(navTargets.every(b=>b.width>=44&&b.height>=44),'persistent navigation touch targets');
+
    const palette=await page.locator('.psykorom-app').evaluate(el=>{
-     const primary=el.querySelector('.psychology-room-hero-primary');
-     const style=getComputedStyle(primary);
+     const tile=el.querySelector('.psyko-workspace-tile');
+     const style=getComputedStyle(tile);
      return {background:style.backgroundColor,foreground:style.color,appBackground:getComputedStyle(el.querySelector('.psychology-room-panel')).backgroundColor};
    });
-   assert.equal(palette.background,'rgb(36, 89, 204)');
-   assert.equal(palette.foreground,'rgb(255, 255, 255)');
+   assert.equal(palette.background,'rgba(0, 0, 0, 0)');
+   assert.equal(palette.foreground,'rgb(241, 245, 251)');
    assert.equal(palette.appBackground,'rgb(13, 20, 32)');
 
    assert.equal(await page.locator('[role="dialog"],[aria-modal],.psychology-room-close,#open-room').count(),0,'no modal or close launcher');
@@ -107,7 +125,7 @@ for(const [name,engine,options] of [
    assert.ok(await page.locator('#psychologyRoomTitle').isVisible(),'Escape cannot close the app');
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true,'no horizontal page overflow');
    await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
-   await page.waitForFunction(()=>window.scrollY>0);
+   if(await page.evaluate(()=>document.documentElement.scrollHeight>innerHeight+2)) await page.waitForFunction(()=>window.scrollY>0);
    assert.ok(await page.locator('.psychology-room-footer').isVisible(),'persistent navigation while scrolling');
    await page.evaluate(()=>window.scrollTo(0,0));
    const footer=await page.locator('.psychology-room-footer').boundingBox();
@@ -118,12 +136,31 @@ for(const [name,engine,options] of [
     await nav.click();
     assert.equal(await nav.getAttribute('aria-current'),'page');
    }
+   for (const [section,selector] of [['phenomena','[data-phenomenon-id]'],['theories','[data-theory-id]']]) {
+     await page.locator('[data-psych-nav="'+section+'"]').click();
+     const count=await page.locator(selector).count();
+     assert.ok(count>0);
+     const query=page.locator('#psyko-directory-query');
+     const title=await page.locator(selector).first().locator('strong').innerText();
+     await query.fill(title);
+     assert.ok(await page.locator(selector+':visible').count()>0);
+     assert.ok(await page.locator(selector).first().isVisible());
+     await query.fill('zzzzunmatchedsynthetic');
+     assert.equal(await page.locator(selector+':visible').count(),0);
+     assert.match(await page.locator('#psyko-directory-count').innerText(),/^0 av /);
+     await query.clear();
+     assert.equal(await page.locator(selector+':visible').count(),count);
+   }
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.equal(await page.locator('.academy-entry-actions .psyko-activity-mark svg').count(),5);
+   await page.locator('[data-psych-nav="home"]').click();
    const beforeRelationships=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-relationships]').click();
    assert.equal(await page.locator('[data-relationship-id]').count(),6);
    for(const id of ['naerhet','kommunikasjon','grenser','konflikt','tilhorighet','trygghet']){
      await page.locator('[data-relationship-id="'+id+'"]').click();
      assert.equal(await page.locator('[data-relationship-choice]').count(),3);
+     assert.equal(await page.locator('[data-relationship-reveal]:visible').count(),0);
      const feedback=new Set();
      for(let i=0;i<3;i++){
        await page.locator('[data-relationship-choice="'+i+'"]').click();
@@ -131,6 +168,7 @@ for(const [name,engine,options] of [
        feedback.add(await page.locator('#relationship-feedback').innerText());
      }
      assert.equal(feedback.size,3);
+     assert.equal(await page.locator('[data-relationship-reveal]:visible').count(),2);
      assert.ok(await page.locator('[data-relationship-theory]').isVisible());
      await page.locator('[data-psych-back="relationships"]').click();
    }
@@ -435,8 +473,17 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-action="workbench"]').first().click();
    await page.locator('fieldset').filter({has:page.locator('textarea[name="situation"]')}).locator('summary').click();
    await page.locator('textarea[name="situation"]').fill('Synthetic paper boat test');
+   assert.equal(await page.locator('[data-workbench-stage]:visible').count(),1);
+   await page.locator('[data-workbench-next]').click();
    await page.locator('fieldset').filter({has:page.locator('textarea[name="thoughts"]')}).locator('summary').click();
    await page.locator('textarea[name="thoughts"]').fill('Synthetic reflection');
+   await page.locator('[data-workbench-prev]').click();
+   assert.equal(await page.locator('textarea[name="situation"]').inputValue(),'Synthetic paper boat test');
+   await page.locator('[data-workbench-next]').click();
+   assert.equal(await page.locator('textarea[name="thoughts"]').inputValue(),'Synthetic reflection');
+   for(let i=0;i<4;i++) await page.locator('[data-workbench-next]').click();
+   assert.equal(await page.locator('[data-workbench-stage]:visible').count(),1);
+   assert.equal(await page.locator('[data-workbench-step]').innerText(),'6 av 6');
    await page.locator('#psychologyRoomWorkbenchForm button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries().length),1);
    await page.reload();
@@ -665,9 +712,25 @@ for(const [name,engine,options] of [
    const vault=page.locator('#psychologyAccountVaultPilot a');
    assert.equal(await vault.getAttribute('href'),'https://echonetaha.github.io/AHA-EchoNet/psykologi-vault.html');
    assert.equal(await vault.getAttribute('rel'),'noopener noreferrer');
+   assert.equal(await page.locator('.psychology-room-personal-overview .psyko-activity-mark svg').count(),7);
    await page.locator('[data-psych-overview-map]').click();
+   assert.equal(await page.locator('[data-map-panel]').count(),6);
+   assert.equal(await page.locator('[data-map-content]:visible').count(),1);
+   assert.equal(await page.locator('[data-map-panel="notes"]').getAttribute('aria-pressed'),'true');
    await page.locator('[data-psych-map-add]').first().click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getInnerMapIds().length),1);
+   assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   const mapStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   for(const id of ['groups','links','timeline','details','notes']){
+     await page.locator('[data-map-panel="'+id+'"]').click();
+     assert.equal(await page.locator('[data-map-content]:visible').count(),1);
+     assert.ok(await page.locator('[data-map-content="'+id+'"]').isVisible());
+     assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   }
+   await page.locator('[data-map-panel="map"]').click();
+   assert.equal(await page.locator('[data-map-content]:visible').count(),0);
+   assert.ok(await page.locator('.psychology-room-map-stage').isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),mapStorage);
    await page.locator('[data-psych-nav="profile"]').click();
    const beforeDevelopment=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-development]').click();
@@ -789,8 +852,10 @@ for (const [name, engine, options] of [
    const workbench=page.locator('#psychologyRoomWorkbenchForm');
    assert.equal(await workbench.locator('textarea[required]').count(),0);
    for(const field of ['situation','thoughts','feelings','body','actions','next_step']){
+    assert.equal(await workbench.locator('[data-workbench-stage]:visible').count(),1);
     await workbench.locator('input[name="'+field+'_choice"]').first().check();
     assert.equal(await workbench.locator('textarea[name="'+field+'"]').inputValue(),'');
+    if(field!=='next_step') await workbench.locator('[data-workbench-next]').click();
    }
    await workbench.locator('button[type="submit"]').click();
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].situation),'En samtale eller melding');
@@ -861,7 +926,7 @@ for (const [name,engine,options] of [
    const context=await browser.newContext(options),page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(String(e)));
    await page.goto(origin+'/');
-   await page.locator('.psychology-room-hero-secondary').click();
+   await page.locator('[data-workspace-id="tests"]').click();
    const before=await page.evaluate(()=>localStorage.getItem('hg_psychology_sessions_v1'));
    await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
    assert.equal(await page.locator('.psychology-room-journey-question').count(),1);
@@ -889,7 +954,7 @@ for (const [name,engine,options] of [
    await page.locator('[data-journey-workbench]').click();
    assert.ok(await page.locator('#psychologyRoomWorkbenchForm').isVisible());
    await page.locator('[data-psych-nav="home"]').click();
-   await page.locator('.psychology-room-hero-secondary').click();
+   await page.locator('[data-workspace-id="tests"]').click();
    await page.locator('[data-test-id="stressprofil_kort_v1"]').click();
    await page.locator('input[name="journey-answer"][value="1"]').check();
    await page.locator('[data-journey-exit]').click();

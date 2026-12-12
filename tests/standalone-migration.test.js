@@ -279,3 +279,26 @@ test('linked archive restoration rolls back quota failure and never overwrites',
  await assert.rejects(api.restoreEncrypted(occupied,file.text,password),e=>e.code==='archive_not_empty');
  assert.equal(occupied.getItem(NOTE),raw[NOTE]);
 });
+
+test('workspace identity covers every destination and clears on returning home',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const setup=source.slice(source.indexOf('  let activeSection ='),source.indexOf('  function readJson'));
+ const mark=source.slice(source.indexOf('  function workspaceMark('),source.indexOf('  function mountApp('));
+ const update=source.slice(source.indexOf('  function setActiveSection('),source.indexOf('  function setContent('));
+ const api=new Function(setup+mark+update+'return {WORKSPACE_TITLES,setActiveSection,updateWorkspaceIdentity,workspaceMark};')();
+ const title={textContent:''},icon={innerHTML:''};
+ const node={hidden:true,querySelector:s=>s.includes('title')?title:icon},overlay={querySelector:()=>node};
+ const seen=new Set();
+ for(const [id,label] of Object.entries(api.WORKSPACE_TITLES)){
+   api.setActiveSection('home',id);api.updateWorkspaceIdentity(overlay);
+   assert.equal(node.hidden,false);assert.equal(title.textContent,label);assert.equal(icon.innerHTML,api.workspaceMark(id));seen.add(icon.innerHTML);
+   api.setActiveSection('home','home');api.updateWorkspaceIdentity(overlay);
+   assert.equal(node.hidden,true);assert.equal(title.textContent,'');assert.equal(icon.innerHTML,'');
+ }
+ assert.equal(seen.size,17);
+ const home=source.slice(source.indexOf('  function renderHome('),source.indexOf('  function renderTestList('));
+ const ids=[...home.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(ids.sort(),Object.keys(api.WORKSPACE_TITLES).sort());
+ const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
+ assert.ok(routes.length>=41);assert.ok(routes.every(m=>m[2]==='home'||Object.hasOwn(api.WORKSPACE_TITLES,m[2])));
+});
