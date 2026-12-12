@@ -1804,6 +1804,130 @@
     };
   }
 
+  function reflectionFollowUp(test, result, questionId) {
+    const item = (result.response_items || []).find(q => q.id === questionId);
+    const question = (test.questions || []).find(q => q.id === questionId);
+    if (!item || !question || item.text !== question.text ||
+        !Number.isInteger(item.value) || item.value < 1 || item.value > 5 ||
+        result.test_revision !== test.revision) return null;
+    const band = item.value <= 2 ? "low" : item.value === 3 ? "mixed" : "high";
+    const prompt = question.follow_up?.[band];
+    if (typeof prompt !== "string" || !prompt.trim()) return null;
+    return { id: item.id, text: item.text, label: item.label, prompt };
+  }
+
+  function renderTestAnswerFollowUps(test, result) {
+    const choices = (result.response_items || []).filter(item => reflectionFollowUp(test,result,item.id));
+    if (!choices.length) return "";
+    return `<section class="psychology-room-section psychology-room-followup"><h4>Hva vil du undersøke nærmere?</h4><p>Velg selv et av svarene dine. Oppfølgingsspørsmålet tar utgangspunkt i svaret, ikke en vurdering av deg. Du trenger ikke velge noe.</p><div class="psychology-room-followup-choices">${choices.map(item => `<button class="psychology-room-list-item" type="button" data-followup-item="${escapeHtml(item.id)}" aria-pressed="false"><strong>${escapeHtml(item.text)}</strong><span>${escapeHtml(item.label)}</span></button>`).join("")}</div><section data-followup-panel hidden aria-live="polite"></section></section>`;
+  }
+
+  function bindReflectionFollowUps(test, result) {
+    const panel = document.querySelector("[data-followup-panel]");
+    if (!panel) return;
+    const buttons = Array.from(document.querySelectorAll("[data-followup-item]"));
+    buttons.forEach(button => button.addEventListener("click", () => {
+      const selected = reflectionFollowUp(test,result,button.dataset.followupItem);
+      if (!selected) return;
+      buttons.forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+      panel.innerHTML = `<h4>Et spørsmål å tenke videre på</h4><p class="psychology-room-lead">${escapeHtml(selected.prompt)}</p><p class="psychology-room-muted">Du kan tenke gjennom dette uten å skrive noe, eller åpne Tankeverksted hvis du vil utforske en konkret situasjon. Ingen nye svar lagres her.</p><button type="button" class="psychology-room-back" data-followup-close>Lukk spørsmålet</button><button type="button" class="psychology-room-primary" data-followup-workbench>Åpne Tankeverksted →</button>`;
+      panel.hidden = false;
+      panel.querySelector("[data-followup-close]")?.addEventListener("click", () => {
+        panel.hidden = true;
+        panel.innerHTML = "";
+        buttons.forEach(other => other.setAttribute("aria-pressed", "false"));
+        button.focus();
+      });
+      panel.querySelector("[data-followup-workbench]")?.addEventListener("click", renderWorkbench);
+    }));
+  }
+
+  // Compare only explicitly selected pairs within one completed reflection.
+  // A small difference is not interpreted; no score or personality inference.
+  function testAnswerDialogue(test, result, pairId) {
+    if (!test || !result || test.revision !== result.test_revision) return null;
+    const pair = (test.dialogue_pairs || []).find(p => p.id === pairId);
+    if (!pair || !Array.isArray(pair.question_ids) || pair.question_ids.length !== 2 ||
+        pair.question_ids[0] === pair.question_ids[1]) return null;
+    const items = pair.question_ids.map(id => {
+      const question = (test.questions || []).find(q => q.id === id);
+      const matches = (result.response_items || []).filter(q => q.id === id);
+      const answer = matches[0];
+      if (!question || matches.length !== 1 || question.text !== answer.text ||
+          !Number.isInteger(answer.value) || answer.value < 1 || answer.value > 5 ||
+          test.scale.labels[String(answer.value)] !== answer.label) return null;
+      return { id, text: answer.text, value: answer.value, label: answer.label };
+    });
+    if (items.some(item => !item)) return null;
+    const [a,b] = items;
+    const mode = a.value >= 4 && b.value <= 2 ? "first" : b.value >= 4 && a.value <= 2 ? "second" : "equal";
+    const prompt = pair.prompts?.[mode];
+    if (typeof prompt !== "string" || !prompt.trim()) return null;
+    return { id: pair.id, title: pair.title, items, prompt };
+  }
+
+  function renderTestAnswerDialogues(test,result) {
+    const pairs = (test.dialogue_pairs || []).filter(p => testAnswerDialogue(test,result,p.id));
+    if (!pairs.length) return "";
+    return `<details class="psychology-room-section psychology-room-dialogue"><summary>Utforsk sammenhengen mellom to svar</summary><p>To svar kan handle om forskjellige situasjoner. De trenger ikke motsi hverandre. Velg et tema du vil undersøke; ingen konklusjon trekkes automatisk.</p><div class="psychology-room-dialogue-choices">${pairs.map(p => `<button type="button" class="psychology-room-list-item" data-dialogue-pair="${escapeHtml(p.id)}" aria-pressed="false">${escapeHtml(p.title)} →</button>`).join("")}</div><section data-dialogue-panel hidden aria-live="polite"></section></details>`;
+  }
+
+  function bindTestAnswerDialogues(test,result) {
+    const panel = document.querySelector("[data-dialogue-panel]");
+    if (!panel) return;
+    const buttons = Array.from(document.querySelectorAll("[data-dialogue-pair]"));
+    buttons.forEach(button => button.addEventListener("click", () => {
+      const selected = testAnswerDialogue(test,result,button.dataset.dialoguePair);
+      if (!selected) return;
+      buttons.forEach(other => other.setAttribute("aria-pressed",String(other === button)));
+      panel.innerHTML = `<h4>${escapeHtml(selected.title)}</h4><div class="psychology-room-dialogue-answers">${selected.items.map(item => `<div><p>${escapeHtml(item.text)}</p><strong>${escapeHtml(item.label)}</strong></div>`).join("")}</div><h4>Et spørsmål til videre refleksjon</h4><p class="psychology-room-lead">${escapeHtml(selected.prompt)}</p><p class="psychology-room-muted">Tenk gjerne på en konkret situasjon. Ingen nye opplysninger lagres her.</p><button type="button" class="psychology-room-back" data-dialogue-close>Lukk sammenhengen</button><button type="button" class="psychology-room-primary" data-dialogue-workbench>Utforsk i Tankeverksted →</button>`;
+      panel.hidden = false;
+      panel.querySelector("[data-dialogue-close]")?.addEventListener("click", () => {
+        panel.hidden = true;
+        panel.innerHTML = "";
+        buttons.forEach(other => other.setAttribute("aria-pressed","false"));
+        button.focus();
+      });
+      panel.querySelector("[data-dialogue-workbench]")?.addEventListener("click",renderWorkbench);
+    }));
+  }
+
+  // A new map candidate contains only text the user explicitly entered.
+  function saveTestInsight(values, persist = saveWorkbench) {
+    const situation = typeof values?.situation === "string" ? values.situation.trim() : "";
+    const thoughts = typeof values?.thoughts === "string" ? values.thoughts.trim() : "";
+    const next_step = typeof values?.next_step === "string" ? values.next_step.trim() : "";
+    if (!situation || !thoughts) return { saved: false, reason: "insight_required" };
+    if (situation.length > 2400 || thoughts.length > 2400 || next_step.length > 2400)
+      return { saved: false, reason: "too_long" };
+    return persist({situation,thoughts,next_step});
+  }
+
+  function renderTestInsightForm() {
+    return `<details class="psychology-room-section psychology-room-test-insight"><summary>Bevar en egen innsikt</summary><p>Hvis refleksjonen ga deg en ny tanke, kan du skrive den med egne ord. Ingen testsvar, poeng eller automatisk analyse kopieres inn.</p><form data-test-insight-form class="psychology-room-form"><label class="psychology-room-textarea-label">Hvilken konkret situasjon eller erfaring tenker du på?<textarea name="situation" maxlength="2400" rows="2" required></textarea></label><label class="psychology-room-textarea-label">Hva legger du merke til eller forstår annerledes?<textarea name="thoughts" maxlength="2400" rows="3" required></textarea></label><label class="psychology-room-textarea-label">Hva vil du eventuelt undersøke videre?<textarea name="next_step" maxlength="2400" rows="2"></textarea></label><p class="psychology-room-privacy">Notatet lagres lokalt i Tankeverkstedet. Du velger etterpå om det skal vises i Mitt indre kart.</p><button type="submit" class="psychology-room-primary">Lagre min innsikt</button></form><div data-test-insight-status role="status" aria-live="polite"></div></details>`;
+  }
+
+  function bindTestInsightForm() {
+    const form = document.querySelector("[data-test-insight-form]");
+    const status = document.querySelector("[data-test-insight-status]");
+    if (!form || !status) return;
+    let saved = false;
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      if (saved) return;
+      const result = saveTestInsight({situation:form.elements.situation.value,thoughts:form.elements.thoughts.value,next_step:form.elements.next_step.value});
+      if (!result.saved) {
+        status.textContent = result.reason === "insight_required" ? "Skriv både en situasjon og en egen innsikt." : result.reason === "too_long" ? "Notatet er for langt." : "Notatet ble ikke lagret. Teksten din er fortsatt her.";
+        return;
+      }
+      saved = true;
+      form.hidden = true;
+      status.innerHTML = '<p>Innsikten er lagret på denne enheten. Den er ikke lagt i kartet automatisk.</p><button type="button" class="psychology-room-primary" data-test-insight-map>Åpne Mitt indre kart →</button><button type="button" class="psychology-room-back" data-test-insight-original>Se notatet →</button>';
+      status.querySelector("[data-test-insight-map]")?.addEventListener("click",renderInnerMap);
+      status.querySelector("[data-test-insight-original]")?.addEventListener("click",()=>renderWorkbenchEntry(result.entry.id));
+    });
+  }
+
   function renderReflectionAnswers(result) {
     return (result.response_items || []).map(item =>
       `<article class="psychology-room-insight"><p>${escapeHtml(item.text)}</p><strong>${escapeHtml(item.label)} (${escapeHtml(item.value)}/5)</strong></article>`
@@ -2771,8 +2895,11 @@
     if (Number(result.test_revision) >= 2) {
       const phenomenon = findById(dataCache?.phenomena || [], test.learning_links?.phenomenon_id);
       const theory = findById(dataCache?.theories || [], test.learning_links?.theory_id);
-      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><section class="psychology-room-section"><h4>Utforsk temaet videre</h4><p>Disse fagressursene hører til temaet, uavhengig av svarene dine. Du velger selv hva som er relevant.</p>${phenomenon ? `<button type="button" class="psychology-room-list-item" data-journey-phenomenon>Fenomen: ${escapeHtml(phenomenon.title)} →</button>` : ""}${theory ? `<button type="button" class="psychology-room-list-item" data-journey-theory>Teori: ${escapeHtml(theory.title)} →</button>` : ""}<button type="button" class="psychology-room-primary" data-journey-workbench>Åpne Tankeverksted →</button></section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
+      setContent(shell(`${backButton()}<section class="psychology-room-result"><h3>${escapeHtml(test.title)}</h3><p>${escapeHtml(result.result_text)}</p>${renderReflectionAnswers(result)}${renderTestAnswerFollowUps(test,result)}${renderTestAnswerDialogues(test,result)}${renderTestInsightForm()}<section class="psychology-room-section"><h4>Spørsmål til videre refleksjon</h4>${result.reflection_prompts.map(prompt => `<p>${escapeHtml(prompt)}</p>`).join("")}</section><section class="psychology-room-section"><h4>Utforsk temaet videre</h4><p>Disse fagressursene hører til temaet, uavhengig av svarene dine. Du velger selv hva som er relevant.</p>${phenomenon ? `<button type="button" class="psychology-room-list-item" data-journey-phenomenon>Fenomen: ${escapeHtml(phenomenon.title)} →</button>` : ""}${theory ? `<button type="button" class="psychology-room-list-item" data-journey-theory>Teori: ${escapeHtml(theory.title)} →</button>` : ""}<button type="button" class="psychology-room-primary" data-journey-workbench>Åpne Tankeverksted →</button></section><p class="psychology-room-guidance">Dette er ikke en klinisk validert test. Ved vedvarende plager som påvirker hverdagen kan det være nyttig å kontakte helsepersonell.</p></section>`));
       bindBack();
+      bindReflectionFollowUps(test,result);
+      bindTestAnswerDialogues(test,result);
+      bindTestInsightForm();
       document.querySelector("[data-journey-phenomenon]")?.addEventListener("click", () => { if (phenomenon) renderPhenomenonDetail(phenomenon); });
       document.querySelector("[data-journey-theory]")?.addEventListener("click", () => { if (theory) renderTheoryDetail(theory); });
       document.querySelector("[data-journey-workbench]")?.addEventListener("click", renderWorkbench);
