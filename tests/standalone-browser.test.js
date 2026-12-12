@@ -268,7 +268,7 @@ for(const [name,engine,options] of [
    const practiceProfile=await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile());
    assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,70);
    assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,105);
-   assert.equal(practiceProfile.levels.find(l=>l.mode==='comparison').practiced,59);
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='comparison').practiced,83);
    assert.equal(practiceProfile.areas.filter(a=>a.mastered).length,0);
    assert.equal(practiceProfile.advanced.earned,0);
    await page.locator('[data-psych-back="academy"]').click();
