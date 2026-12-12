@@ -775,3 +775,10 @@ button { cursor: pointer; }
 .psyko-language-notice[hidden] { display:none; }
 .psykorom-app .psychology-room-footer button span { overflow-wrap: anywhere; }
 .psykorom-app .psychology-room-footer[dir="rtl"] button { text-align: center; }
+
+/* Scoped translated articles: retain Norwegian direction in other workspaces. */
+.psyko-localized-theory { text-align:start; min-width:0; overflow-wrap:anywhere; }
+.psyko-localized-theory .psychology-room-list-item { text-align:start; }
+.psyko-localized-theory details { margin-block:12px; }
+.psyko-localized-theory summary { cursor:pointer; font-weight:700; }
+.psyko-localized-theory [lang="nb"] { text-align:left; }

@@ -14,7 +14,7 @@
     "navigation": "Navigasjon i Psyko",
     "home": "Hjem",
     "phenomena": "Fenomener",
-    "practice": "Øvelser",
+    "practice": "Verktøy",
     "theories": "Teori",
     "academyShort": "Akademi",
     "profile": "Oversikt",
@@ -252,7 +252,7 @@
         const button = nav.querySelector('[data-psych-nav="'+section+'"]');
         const short = section === "academy" ? locale.academyShort : locale[section];
         button.querySelector("span:last-child").textContent = short;
-        button.setAttribute("aria-label", section === "academy" ? locale.academy : short);
+        button.setAttribute("aria-label", section === "academy" ? locale.academy : locale.code === "nb" && section === "practice" ? "Øvelser og verktøy" : short);
       }
       notice.textContent = root.PsykoTheoryLocale?.strings(locale.code)?.notice || locale.notice;
       notice.hidden = !locale.notice;

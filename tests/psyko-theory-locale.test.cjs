@@ -12,7 +12,7 @@ for(const code of api.codes)test("integrates every theory and source: "+code,()=
  assert.equal(bundle.labels.dir,["ar","fa","ur"].includes(code)?"rtl":"ltr");
  for(const t of bundle.theories){
   const original=base.find(o=>o.id===t.id);
-  assert.notEqual(t.title,original.title);
+  assert.equal(t.title,files[0].theories.find(x=>x.id===t.id).title);
   assert.deepEqual(t.reference_links.map(r=>r.url),original.reference_links.map(r=>r.url));
   for(const field of ["founders","period","idea","method","limit","example","example_secondary","contrast"])assert.ok(t[field].trim());
  }
