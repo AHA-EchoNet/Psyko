@@ -2099,20 +2099,45 @@
     }));
   }
 
+  // Derive the study route from the authored curriculum and existing completion records.
+  function academyStudyRoute(program, modules, completed) {
+    const seen = new Set();
+    const chapters = (program?.chapters || []).map(chapter => {
+      const entries = (chapter.module_ids || []).map(id => findById(modules, id)).filter(m => {
+        if (!m || seen.has(m.id)) return false;
+        seen.add(m.id);
+        return true;
+      });
+      return {chapter, entries, done: entries.filter(m => completed.has(m.id)).length};
+    });
+    const ordered = chapters.flatMap(c => c.entries);
+    return {chapters, ordered, done: ordered.filter(m => completed.has(m.id)).length,
+      next: ordered.find(m => !completed.has(m.id)) || null};
+  }
+
   function renderAcademyStudy(){
     const program=dataCache?.academyStudy;
     if(!program){renderAcademy();return;}
     setActiveSection("academy", "academy");
     const modules=dataCache?.academyModules||[],exams=dataCache?.academyExams||[],completed=academyCompleted();
-    const chapters=program.chapters;
-    const ordered=chapters.flatMap(c=>c.module_ids.map(id=>findById(modules,id)).filter(Boolean));
-    const done=ordered.filter(m=>completed.has(m.id)).length;
-    const next=ordered.find(m=>!completed.has(m.id));
+    const route=academyStudyRoute(program,modules,completed);
+    const {ordered,done,next}=route;
+    const chapters=route.chapters.map(item=>item.chapter);
+    const nextChapter=route.chapters.find(item=>item.entries.some(m=>m.id===next?.id));
+    const routeMap=`<nav class="psyko-study-route" aria-label="Studieprogrammets fagområder">${route.chapters.map(({chapter,entries,done},i)=>`<button type="button" data-study-jump="${escapeHtml(chapter.chapter)}" ${nextChapter?.chapter===chapter?'aria-current="step"':""}><span class="psyko-study-number">${i+1}</span><span><strong>${escapeHtml(chapter.title)}</strong><small>${done} av ${entries.length} fullført</small><progress aria-label="Moduler fullført" max="${entries.length||1}" value="${done}"></progress></span></button>`).join("")}</nav>`;
     setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYKOAKADEMIET · STUDIEPROGRAM</div><h3>${escapeHtml(program.title)}</h3><p>En anbefalt rekkefølge gjennom seks fagområder. Les undervisningsteksten, sammenlign teoriene, gjennomfør kasusverkstedet og svar på modulens kunnskapskontroll. Ta kapittelprøven etterpå.</p><p>Selvstudium, ikke en formell utdanning. Undervisningsinnholdet er ikke uavhengig fagvurdert.</p><label data-study-progress>Fullførte moduler: ${done} av ${ordered.length}<progress max="${ordered.length||1}" value="${done}"></progress></label>${next?`<button type="button" class="psychology-room-primary" data-study-next="${escapeHtml(next.id)}">Fortsett: ${escapeHtml(next.title)} →</button>`:"<p>Alle fagmodulene er registrert som fullført. Bruk kapittelprøvene og repetisjonsoppgavene videre.</p>"}<p>Du kan åpne alle fagmoduler i valgfri rekkefølge. Bare eksisterende modulfullføring lagres; kapittelprøver og kasusvalg lagres ikke.</p></section>
-      ${chapters.map(c=>{const ms=c.module_ids.map(id=>findById(modules,id)).filter(Boolean),count=ms.filter(m=>completed.has(m.id)).length,e=findById(exams,c.exam_id);return `<section class="psychology-room-section" data-study-chapter="${escapeHtml(c.chapter)}"><h4>${c.order}. ${escapeHtml(c.title)}</h4><p>${escapeHtml(c.introduction)}</p><p data-study-chapter-progress>${count} av ${ms.length} moduler fullført</p><progress max="${ms.length||1}" value="${count}"></progress><details><summary>Læringsmål og modulrekkefølge</summary><ul>${c.outcomes.map(o=>`<li>${escapeHtml(o)}</li>`).join("")}</ul><div class="academy-grid">${ms.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-study-module="${escapeHtml(m.id)}"><span>${i+1}. ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong></button>`).join("")}</div><h5>Avsluttende refleksjon</h5><p>${escapeHtml(c.reflection)}</p>${e?`<button type="button" class="psychology-room-back" data-study-exam="${escapeHtml(e.id)}">Ta kapittelprøven →</button>`:""}</details></section>`;}).join("")}`));
+      ${routeMap}${chapters.map(c=>{const item=route.chapters.find(item=>item.chapter===c),ms=item.entries,count=item.done,e=findById(exams,c.exam_id);return `<section class="psychology-room-section" data-study-chapter="${escapeHtml(c.chapter)}"><h4>${c.order}. ${escapeHtml(c.title)}</h4><p>${escapeHtml(c.introduction)}</p><p data-study-chapter-progress>${count} av ${ms.length} moduler fullført</p><progress max="${ms.length||1}" value="${count}"></progress><details><summary>Læringsmål og modulrekkefølge</summary><ul>${c.outcomes.map(o=>`<li>${escapeHtml(o)}</li>`).join("")}</ul><div class="academy-grid">${ms.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-study-module="${escapeHtml(m.id)}"><span>${i+1}. ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong></button>`).join("")}</div><h5>Avsluttende refleksjon</h5><p>${escapeHtml(c.reflection)}</p>${e?`<button type="button" class="psychology-room-back" data-study-exam="${escapeHtml(e.id)}">Ta kapittelprøven →</button>`:""}</details></section>`;}).join("")}`));
     bindBack();
     const openModule=id=>{const m=findById(modules,id);if(m)renderAcademyModule(m,"study");};
     document.querySelector("[data-study-next]")?.addEventListener("click",e=>openModule(e.currentTarget.dataset.studyNext));
+    const chapterSections=Array.from(document.querySelectorAll("[data-study-chapter]"));
+    document.querySelectorAll("[data-study-jump]").forEach(button=>button.addEventListener("click",()=>{
+      const section=chapterSections.find(el=>el.dataset.studyChapter===button.dataset.studyJump);
+      if(!section)return;
+      chapterSections.forEach(el=>{const details=el.querySelector("details");if(details)details.open=el===section;});
+      section.querySelector("summary")?.focus({preventScroll:true});
+      section.scrollIntoView({block:"start"});
+    }));
     document.querySelectorAll("[data-study-module]").forEach(button=>button.addEventListener("click",()=>openModule(button.dataset.studyModule)));
     document.querySelectorAll("[data-study-exam]").forEach(button=>button.addEventListener("click",()=>{const exam=findById(exams,button.dataset.studyExam);if(exam)renderAcademyExam(exam,"study");}));
   }
@@ -2306,7 +2331,7 @@
       ${module.practice?`<section class="academy-practice" data-academy-practice><h4>Praktisk kasusverksted</h4><p>Fiktiv fagøvelse med to beslutninger. Valgene påvirker ikke quizresultatet eller lagret progresjon. Ikke uavhengig fagvurdert.</p><details data-practice-workshop><summary>${escapeHtml(module.practice.title)} – start kasus</summary><div data-practice-content></div></details></section>`:""}
       <form id="academy-quiz" class="psychology-room-form"><h4>Kunnskapskontroll</h4>
       ${questions.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="academy_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("")}
-      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p></form>
+      <button class="psychology-room-primary" type="submit" ${!reading||!questions.length?"disabled":""}>Kontroller svar</button><p id="academy-result" role="status"></p>${returnTo==="study"?`<div data-study-completion hidden><button type="button" class="psychology-room-primary" data-study-continue>Fortsett studieprogrammet →</button><button type="button" class="psychology-room-back" data-study-overview>Studiekart</button></div>`:""}</form>
       <section><h4>Les videre i fagkapittelet</h4><div class="psychology-room-list">${related.map(t=>`<button type="button" class="psychology-room-list-item" data-academy-theory="${escapeHtml(t.id)}">${escapeHtml(t.title)} →</button>`).join("")}</div></section>
       ${phenomenon||tool?`<section><h4>Fra teori til anvendelse</h4><p>Frivillige fordypninger, ikke en del av kunnskapskontrollen.</p>${phenomenon?'<button type="button" class="psychology-room-back" data-academy-phenomenon="1">'+escapeHtml(phenomenon.title)+' →</button>':""} ${tool?'<button type="button" class="psychology-room-back" data-academy-tool="1">'+escapeHtml(tool.title)+' →</button>':""}</section>`:""}
       </article>`));
@@ -2319,6 +2344,12 @@
     document.querySelector("[data-academy-tool]")?.addEventListener("click",()=>{if(tool)renderToolDetail(tool);});
     if(module.practice)bindAcademyPractice(module.practice);
     const form=document.getElementById("academy-quiz");
+    const completion=form?.querySelector("[data-study-completion]");
+    form?.querySelector("[data-study-overview]")?.addEventListener("click",renderAcademyStudy);
+    form?.querySelector("[data-study-continue]")?.addEventListener("click",()=>{
+      const route=academyStudyRoute(dataCache?.academyStudy,dataCache?.academyModules||[],academyCompleted());
+      if(route.next)renderAcademyModule(route.next,"study");else renderAcademyStudy();
+    });
     form?.addEventListener("submit",event=>{
       event.preventDefault();
       if(!reading||!questions.length)return;
@@ -2333,8 +2364,10 @@
       const result=document.getElementById("academy-result");
       if(!result)return;
       if(correct===questions.length){
-        result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
-      }else result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";
+        const saved=completeAcademyModule(module);
+        result.textContent=saved?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
+        if(completion){completion.hidden=!saved;if(saved){const route=academyStudyRoute(dataCache?.academyStudy,dataCache?.academyModules||[],academyCompleted());completion.querySelector("[data-study-continue]").textContent=route.next?"Fortsett: "+route.next.title+" →":"Tilbake til studiekartet →";}}
+      }else {if(completion)completion.hidden=true;result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";}
     });
   }
 
