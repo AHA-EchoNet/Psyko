@@ -54,3 +54,27 @@ test('each study chapter has an explained multiple-choice synthesis', () => {
     assert.ok(chapter.reflection.trim());
   }
 });
+
+test('chapter mastery requires all modules and an up-to-date perfect exam', () => {
+  const vm = require('node:vm');
+  const source = fs.readFileSync('js/psychologyRoom.js','utf8');
+  const start = source.indexOf('  function academyMastery(');
+  const end = source.indexOf('  function getAcademyMastery(',start);
+  assert.ok(start >= 0 && end > start);
+  const mastery = vm.runInNewContext(source.slice(start,end)+'\nacademyMastery');
+  const academy = read('psykoakademiet');
+  const program = academy.study_program, exams = academy.chapter_exams;
+  const all = new Set(program.chapters.flatMap(c=>c.module_ids));
+  const passes = exams.map(e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))}));
+  assert.equal(mastery(program,exams,new Set(),passes).filter(a=>a.mastered).length,0);
+  assert.equal(mastery(program,exams,all,[]).filter(a=>a.mastered).length,0);
+  assert.equal(mastery(program,exams,all,passes).filter(a=>a.mastered).length,6);
+  const partial=new Set(all);partial.delete(program.chapters[0].module_ids[0]);
+  assert.equal(mastery(program,exams,partial,passes).filter(a=>a.mastered).length,5);
+  const stale=passes.map((p,i)=>i===0?{...p,exam_signature:'obsolete'}:p);
+  assert.equal(mastery(program,exams,all,stale).filter(a=>a.mastered).length,5);
+  const wrong=passes.map((p,i)=>i===0?{...p,score:p.total-1}:p);
+  assert.equal(mastery(program,exams,all,wrong).filter(a=>a.mastered).length,5);
+  const reflections=passes.map(p=>({...p,type:'journal'}));
+  assert.equal(mastery(program,exams,all,reflections).filter(a=>a.mastered).length,0);
+});
