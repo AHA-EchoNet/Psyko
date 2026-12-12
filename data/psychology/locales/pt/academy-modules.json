@@ -1010,6 +1010,372 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Comportamento, aprendizagem e consequências",
+      "goal": "Distinguir reforço de punição e avaliar o alcance de um experimento de aprendizagem.",
+      "case": "Em um experimento de aprendizagem planejado, uma ação se torna mais frequente quando faz cessar um som desagradável. Os pesquisadores registram a frequência da ação.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Qual termo descreve o aumento da frequência de uma ação quando o som é removido?",
+          "options": [
+            "Reforço negativo.",
+            "Punição, porque o som é desagradável.",
+            "Extinção, porque toda aprendizagem cessa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Remover um estímulo desagradável após uma ação, quando essa ação se torna mais frequente, constitui reforço negativo.",
+            "A punição descreve uma consequência que reduz a frequência de uma ação. Aqui, a frequência aumenta.",
+            "A frequência da ação aumenta; o experimento não demonstra extinção."
+          ]
+        },
+        {
+          "prompt": "O que o experimento não pode explicar por si só?",
+          "options": [
+            "Se a ação foi registrada.",
+            "A experiência subjetiva global do participante e suas circunstâncias sociais.",
+            "Se a ação ocorre com maior frequência no experimento."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O registro faz parte do delineamento.",
+            "Registros comportamentais, por si sós, não abrangem todos os demais níveis de explicação.",
+            "Mudanças na frequência podem ser medidas diretamente nesse delineamento."
+          ]
+        },
+        {
+          "prompt": "Qual seria uma conclusão cientificamente cautelosa?",
+          "options": [
+            "A mesma consequência sempre afeta todas as pessoas igualmente.",
+            "Toda a motivação humana foi explicada.",
+            "O comportamento mudou nas condições observadas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A transferência para novas situações exige investigação.",
+            "O experimento investiga uma relação delimitada.",
+            "A conclusão se restringe ao que o experimento realmente investigou."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "O comportamento como objeto de pesquisa",
+            "paragraphs": [
+              "O behaviorismo direcionou a atenção para ações que podiam ser observadas e medidas sistematicamente. O programa metodológico de Watson e a análise operante de Skinner são relacionados, mas não idênticos. A aprendizagem operante investiga especialmente como as consequências se relacionam com mudanças na probabilidade de uma ação.",
+              "Uma consequência recebe seu nome de acordo com sua função em determinada situação. É a mudança observada na ação, e não a intenção do pesquisador, que determina se uma consequência funciona como reforço ou punição."
+            ]
+          },
+          {
+            "title": "Reforço não é o mesmo que recompensa",
+            "paragraphs": [
+              "O reforço positivo significa que algo é acrescentado após uma ação e que essa ação se torna mais frequente. No reforço negativo, algo é removido ou cessa, e a frequência da ação aumenta. A punição, por sua vez, descreve consequências que reduzem a ocorrência de uma ação.",
+              "No experimento fictício do módulo, um som cessa após determinada ação. Se a ação se torna mais frequente nessas condições, o reforço negativo é uma descrição pertinente. O caráter desagradável do som não transforma a consequência em punição."
+            ]
+          },
+          {
+            "title": "Do registro à explicação",
+            "paragraphs": [
+              "Um estudo pode registrar a frequência do comportamento antes e depois de uma mudança nas condições. É útil manter as demais circunstâncias tão constantes quanto possível e investigar se a mudança se repete quando a condição da consequência é modificada.",
+              "Uma mudança comportamental medida não revela necessariamente como a pessoa vivencia a situação. Distinga o que o experimento investiga de questões sobre experiência, expectativas, condições corporais e contexto social que exigem outros dados."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Ambas as perspectivas investigam como as ações podem mudar por meio da aprendizagem e das condições ambientais.",
+        "difference": "A aprendizagem operante investiga como as consequências da própria ação afetam sua frequência posterior. A aprendizagem social também investiga como observar outras pessoas pode afetar o que alguém aprende ou realiza.",
+        "synthesis": "Um estudante fictício pode inicialmente observar uma solução e depois repeti-la porque funciona. A observação e as consequências podem contribuir em diferentes etapas sem excluir nenhuma das explicações.",
+        "question": "Como distinguir a aprendizagem por observação do efeito das consequências das próprias ações em um experimento de ensino?",
+        "model_answer": "Ofereça a alguns participantes um modelo para observar e a outros nenhum modelo; depois, varie independentemente as consequências das próprias ações. Registre separadamente o desempenho inicial e as mudanças posteriores."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "O experimento de aprendizagem",
+        "stages": [
+          {
+            "evidence": "Em uma simulação, uma distração visual desaparece após o acionamento de um botão; os acionamentos se tornam mais frequentes.",
+            "prompt": "Qual termo corresponde a esse padrão?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Punição.",
+                "feedback": "A punição reduz a ocorrência da ação."
+              },
+              {
+                "label": "Reforço negativo.",
+                "feedback": "Um estímulo é removido após a ação, e a ação se torna mais frequente."
+              },
+              {
+                "label": "Reforço positivo.",
+                "feedback": "Aqui, um estímulo é removido, e não acrescentado."
+              }
+            ]
+          },
+          {
+            "evidence": "Um novo grupo aciona o botão com menor frequência na mesma condição de consequência.",
+            "prompt": "O que o pesquisador deve investigar?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Rejeitar todos os princípios de aprendizagem.",
+                "feedback": "A função de uma consequência pode variar conforme as condições."
+              },
+              {
+                "label": "Atribuir um rótulo de personalidade aos participantes.",
+                "feedback": "A frequência de uma ação, por si só, não descreve a personalidade."
+              },
+              {
+                "label": "Investigar a frequência inicial, a compreensão da tarefa e a função da consequência.",
+                "feedback": "Isso torna as explicações alternativas concretas e testáveis."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais eventos observáveis ocorreram antes e depois de uma ação?",
+          "A frequência realmente mudou ou estou apenas supondo isso?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "Uma máquina emite um som desagradável que cessa quando um botão é acionado. Os acionamentos se tornam mais frequentes. Qual conceito se aplica?",
+          "options": [
+            "Reforço negativo.",
+            "Punição positiva.",
+            "Extinção do acionamento do botão."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. Reforço negativo. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Trata-se de reforço negativo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Trata-se de reforço negativo."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_atferd_critical_01",
+          "prompt": "Uma ação se torna mais frequente depois que um som desagradável cessa, mas o pesquisador também introduziu uma recompensa em pontos. O que deve ser investigado?",
+          "options": [
+            "Classificar a mudança como reforço negativo sem distinguir as condições.",
+            "Variar separadamente a remoção do som e os pontos para distinguir seus possíveis efeitos reforçadores.",
+            "Classificar o aumento como punição porque o som era desagradável."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. Alterar duas consequências simultaneamente dificulta identificar qual delas afetou a ação.",
+            "Alterar duas consequências simultaneamente dificulta identificar qual delas afetou a ação.",
+            "Reconsidere os limites da investigação. Alterar duas consequências simultaneamente dificulta identificar qual delas afetou a ação."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Memória de trabalho e tarefas simultâneas",
+      "goal": "Compreender o modelo da memória de trabalho e distinguir padrões de desempenho de explicações causais.",
+      "case": "Dois grupos fictícios resolvem a mesma tarefa de linguagem. Um grupo precisa simultaneamente memorizar uma sequência de números. Os pesquisadores comparam o desempenho.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Qual hipótese esse delineamento permite investigar?",
+          "options": [
+            "Se os participantes têm determinada personalidade.",
+            "Se tarefas simultâneas competem pelos recursos da memória de trabalho.",
+            "Se todos os estudantes têm a mesma capacidade."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A tarefa não mede a personalidade.",
+            "O delineamento permite investigar como demandas simultâneas afetam o desempenho.",
+            "Não se pode presumir capacidade igual com base na comparação entre grupos."
+          ]
+        },
+        {
+          "prompt": "O que representam os componentes do modelo de memória de trabalho?",
+          "options": [
+            "Compartimentos físicos que podem ser vistos diretamente.",
+            "Categorias diagnósticas.",
+            "Modelos que procuram explicar padrões de desempenho."
+          ],
+          "correct": 2,
+          "feedback": [
+            "São explicações teóricas, não compartimentos anatômicos.",
+            "O modelo não é um manual diagnóstico.",
+            "O modelo é avaliado, entre outros critérios, em relação aos padrões dos dados experimentais."
+          ]
+        },
+        {
+          "prompt": "Como interpretar um desempenho insatisfatório nessa tarefa?",
+          "options": [
+            "Como um resultado limitado a essa tarefa.",
+            "Como prova de baixa inteligência geral.",
+            "Como um diagnóstico clínico definitivo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "As condições da tarefa e as explicações alternativas devem ser consideradas.",
+            "Um único desempenho não estabelece a inteligência geral.",
+            "Esse exemplo pedagógico não oferece base diagnóstica."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Manter informações disponíveis durante uma atividade",
+            "paragraphs": [
+              "A memória de trabalho diz respeito às informações temporariamente disponíveis enquanto compreendemos, raciocinamos ou resolvemos uma tarefa. Ao ler uma frase, pode ser necessário manter as palavras anteriores disponíveis enquanto construímos o sentido do restante da frase.",
+              "Baddeley e Hitch propuseram várias funções que interagem, em vez de um único depósito passivo. O modelo descreve, entre outros elementos, o processamento verbal e visuoespacial e uma função de controle. Posteriormente, foi proposto um buffer episódico para explicar a integração de informações."
+            ]
+          },
+          {
+            "title": "Por que utilizar tarefas simultâneas?",
+            "paragraphs": [
+              "Se duas tarefas exigem processos semelhantes, o desempenho em uma delas pode ser afetado quando ambas são realizadas simultaneamente. Variando o tipo e a carga da segunda tarefa, os pesquisadores podem investigar quais padrões um modelo precisa explicar.",
+              "No experimento fictício, ambos os grupos realizam uma tarefa de linguagem, mas um deles também memoriza números. É importante examinar o desempenho tanto na linguagem quanto nos números. Caso contrário, um desempenho linguístico aparentemente inalterado pode ocultar que os participantes deram menor prioridade aos números."
+            ]
+          },
+          {
+            "title": "Modelo, mensuração e explicações alternativas",
+            "paragraphs": [
+              "Os componentes da memória de trabalho são descrições teóricas de funções, e não compartimentos diretamente observáveis no cérebro. Modelos concorrentes podem explicar alguns dos mesmos resultados de maneiras diferentes.",
+              "Um resultado insatisfatório em uma tarefa pode ser influenciado pela linguagem, pela compreensão da tarefa, pelo conhecimento prévio ou pela situação. Proponha uma condição adicional de comparação que permita testar melhor duas explicações concorrentes."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Ambas as perspectivas investigam como as informações são mantidas disponíveis e utilizadas. O desempenho em uma tarefa pode ser influenciado simultaneamente por vários processos de memória.",
+        "difference": "Os modelos de memória de trabalho investigam o processamento ativo durante tarefas em andamento. A pesquisa sobre recuperação da memória investiga, entre outras questões, como a prática afeta aquilo que pode ser lembrado posteriormente.",
+        "synthesis": "Um experimento pode variar a carga simultânea de memória durante a aprendizagem e avaliar a recuperação posterior. Isso permite examinar se as condições de processamento estão relacionadas à retenção posterior sem tratar as medidas como equivalentes.",
+        "question": "Uma estudante resolve menos problemas de linguagem enquanto memoriza números. Isso demonstra que ela lembrará menos na próxima semana?",
+        "model_answer": "Não necessariamente. O experimento mede o desempenho sob demandas simultâneas. É necessário um teste separado, após um intervalo, do material aprendido para investigar a retenção posterior."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Duas tarefas ao mesmo tempo",
+        "stages": [
+          {
+            "evidence": "Os participantes leem frases e memorizam números simultaneamente, em seu próprio ritmo.",
+            "prompt": "De quais dados o pesquisador precisa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Medir a precisão e a velocidade em ambas as tarefas.",
+                "feedback": "Um bom desempenho de leitura pode ocultar a negligência da tarefa numérica."
+              },
+              {
+                "label": "Registrar apenas a quantidade de palavras lidas.",
+                "feedback": "Isso desconsidera a qualidade e o desempenho na segunda tarefa."
+              },
+              {
+                "label": "Medir apenas a carga percebida.",
+                "feedback": "A carga subjetiva não substitui as medidas de desempenho."
+              }
+            ]
+          },
+          {
+            "evidence": "A leitura é igualmente precisa, mas menos números são lembrados durante a realização simultânea.",
+            "prompt": "Qual é a melhor interpretação?",
+            "best": 1,
+            "options": [
+              {
+                "label": "A memória de trabalho é ilimitada.",
+                "feedback": "O desempenho numérico sugere um possível custo das demandas simultâneas."
+              },
+              {
+                "label": "O resultado pode revelar uma compensação entre as tarefas.",
+                "feedback": "Compare com condições de tarefa única antes de estabelecer um mecanismo."
+              },
+              {
+                "label": "Os participantes têm memória de longo prazo deficiente.",
+                "feedback": "O experimento diz respeito ao processamento ativo, e não à retenção geral de longo prazo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais tarefas simultâneas exigiram atenção?",
+          "Como distinguir a dificuldade imediata da memória posterior?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "Um participante lembra menos palavras enquanto realiza simultaneamente outra tarefa de memória. O que o pesquisador pode investigar?",
+          "options": [
+            "Se o participante tem baixa inteligência geral.",
+            "Se as tarefas competem por recursos limitados da memória de trabalho.",
+            "Se o padrão observado, por si só, comprova determinado modelo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A questão é se as tarefas competem por recursos limitados da memória de trabalho.",
+            "Correto. A questão é se as tarefas competem por recursos limitados da memória de trabalho. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. A questão é se as tarefas competem por recursos limitados da memória de trabalho."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_arbeidsminne_critical_01",
+          "prompt": "Duas tarefas simultâneas produzem desempenho inferior ao de uma tarefa isolada. Como um pesquisador poderia distinguir a competição pela memória de trabalho das diferenças na carga geral das tarefas?",
+          "options": [
+            "Repetir várias vezes a mesma tarefa dupla sem condições de tarefa única.",
+            "Utilizar o escore total da tarefa dupla como medida direta de cada componente da memória de trabalho.",
+            "Comparar várias combinações de tarefas com dificuldade controlada e diferentes demandas de memória."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. Controlar explicações alternativas e comparar diferentes tipos de tarefa fortalece o teste do modelo.",
+            "Reconsidere os limites da investigação. Controlar explicações alternativas e comparar diferentes tipos de tarefa fortalece o teste do modelo.",
+            "Controlar explicações alternativas e comparar diferentes tipos de tarefa fortalece o teste do modelo."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
