@@ -381,6 +381,18 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();
    }
    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),examBefore);
+   const targetedPlan=await page.evaluate(()=>window.PsychologyRoom.getAcademyLearningPlan());
+   assert.equal(targetedPlan[0].kind,'review');
+   assert.equal(targetedPlan.length,4);
+   assert.equal(new Set(targetedPlan.map(x=>x.id)).size,4);
+   await page.locator('[data-psych-back="academy"]').click();
+   const nextReview=page.locator('[data-learning-kind="review"]').first();
+   assert.equal(await nextReview.getAttribute('data-learning-id'),targetedPlan[0].id);
+   await nextReview.click();
+   assert.ok(await page.locator('[data-academy-reading]').isVisible());
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-open-exams]').click();
+
    // Preserve the guided flow above; verify successful submissions separately in all-question mode.
    for(const exam of exams){
     await page.locator('[data-academy-exam="'+exam.id+'"]').click();
@@ -396,6 +408,7 @@ for(const [name,engine,options] of [
    }
    const mastery=await page.evaluate(()=>window.PsychologyRoom.getAcademyMastery());
    assert.equal(mastery.filter(x=>x.passed).length,6);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyLearningPlan().some(x=>x.kind==='review')),false);
    assert.equal(mastery.filter(x=>x.mastered).length,0);
    const savedPasses=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_exam_pass'));
    assert.equal(savedPasses.length,6);
