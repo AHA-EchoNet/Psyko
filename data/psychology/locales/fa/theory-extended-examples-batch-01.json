@@ -1,0 +1,740 @@
+{
+  "locale": "fa",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "طبقه‌بندی تشخیصی – کرپلین، DSM و ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "امیل کرپلین؛ انجمن روان‌پزشکی آمریکا؛ سازمان جهانی بهداشت",
+      "example": "مثال آموزشی: دانش‌آموزان فهرست مطالب دو راهنمای تشخیصی فرضی از دوره‌های مختلف را مقایسه می‌کنند و تغییر نام‌ها و معیارها را بدون تشخیص‌گذاری برای افراد مثال‌ها بررسی می‌کنند.",
+      "example_secondary": "مثال آموزشی: در یک مورد فرضی چند نشانه توصیف شده، اما مدت، شدت و تأثیر آنها بر عملکرد روزمره مشخص نیست. دانش‌آموزان اطلاعات مفقود را شناسایی می‌کنند و توضیح می‌دهند چرا حتی یک دسته ظاهراً مناسب را نمی‌توان تأیید کرد.",
+      "contrast": "روان‌سنجی اعتبار اندازه‌گیری و امکان تفسیر منصفانه آن را بررسی می‌کند؛ طبقه‌بندی بالینی نظامی از دسته‌ها و معیارهای تصمیم‌گیری است. نمره آزمون و دسته تشخیصی یک موضوع علمی واحد نیستند.",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "روان‌کاوی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "یوزف برویر و زیگموند فروید؛ سنت‌های بعدی روان‌کاوی و روان‌پویشی",
+      "example": "مثال آموزشی: دانشجویی پیش از امتحان شفاهی مضطرب می‌شود. رویکرد روان‌پویشی می‌پرسد این موقعیت چه چیزی را تداعی می‌کند و چه انتظارات رابطه‌ای فعال می‌شوند.",
+      "example_secondary": "مثال آموزشی: پژوهشگری شرح موردی تاریخی و بی‌نام از آغاز روان‌کاوی را می‌خواند و گفته‌های بیمار را از تفسیرهای بعدی تحلیلگر جدا می‌کند. گروه درباره ادعاهای قابل آزمون مستقل بحث می‌کند.",
+      "contrast": "روان‌کاوی از جمله تعارض‌های ناهشیار را با گفت‌وگوی بالینی و تفسیر بررسی می‌کند. روان‌شناسی شناختی مدل‌های محدودتر حافظه و توجه را با تکالیف قابل اندازه‌گیری می‌آزماید. تفسیر موردی و پیش‌بینی آزمایشی شواهد متفاوتی هستند و هیچ‌کدام به‌تنهایی توضیحی همگانی را ثابت نمی‌کند.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رفتارگرایی و یادگیری کنشگر",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جان بی. واتسون و بی. اف. اسکینر",
+      "example": "مثال آموزشی: اعلان تلفن مطالعه را قطع می‌کند. تحلیل رفتاری آنچه بلافاصله پیش و پس از نگاه کردن به تلفن رخ می‌دهد بررسی می‌کند.",
+      "example_secondary": "مثال آموزشی: در تکلیف یادگیری کنترل‌شده، صدای ناخوشایند با انجام عملی مشخص قطع می‌شود. دانش‌آموزان بررسی می‌کنند که آیا افزایش تکرار عمل نشان‌دهنده تقویت منفی است و چرا این تنبیه نیست.",
+      "contrast": "رفتارگرایی کنشگر بررسی می‌کند پیامد رفتار چگونه احتمال تکرار آن را تغییر می‌دهد. یادگیری اجتماعی، یادگیری از مشاهده دیگران را پیش از تجربه مستقیم پیامد نیز بررسی می‌کند. آزمایش‌های تقویت و تقلید سازوکارهایی متفاوت اما بالقوه سازگار را می‌آزمایند.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "آگاهی – از جیمز تا فضای کاری جهانی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ویلیام جیمز؛ برنارد جی. بارز؛ استانیسلاس دُهان و ژان پیر شانژو",
+      "example": "مثال آموزشی: پژوهشگر واژه‌ای را چنان کوتاه نمایش می‌دهد که بعضی شرکت‌کنندگان آن را می‌خوانند و بعضی نه. دانش‌آموزان محرک، عملکرد سنجیده‌شده، گزارش افراد و نتیجه‌گیری ممکن درباره دسترسی به اطلاعات را جدا می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو آزمایشگاه فرضی در تکلیف یکسان به‌ترتیب فشار دکمه و نوار مغزی را ثبت می‌کنند. گروه بررسی می‌کند هر سنجه چه چیزی نشان می‌دهد، چه خطاهایی دارد و چرا هیچ‌کدام به‌تنهایی مسئله تجربه ذهنی را حل نمی‌کند.",
+      "contrast": "روان‌شناسی شناختی بازنمایی، حافظه و پردازش اطلاعات را حتی بدون گزارش آگاهانه بررسی می‌کند. نظریه فضای کاری جهانی سؤال محدودتری دارد: اطلاعات چه زمانی برای استفاده هماهنگ و گزارش آگاهانه در دسترس است؟ نظریه‌های رقیب آگاهی ممکن است یافته‌های عصبی یکسان را متفاوت تفسیر کنند.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "روان‌شناسی شناختی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اولریک نایسر و پژوهشگران انقلاب شناختی",
+      "example": "مثال آموزشی: دو نفر جزئیات متفاوتی از یک درس به یاد می‌آورند. در تکلیفی کنترل‌شده نیازهای توجه و شرایط بازیابی تغییر داده می‌شوند.",
+      "example_secondary": "مثال آموزشی: دو گروه آزمایشی واژه‌های فهرستی یکسان را بازیابی می‌کنند، اما فقط یک گروه بین یادگیری و آزمون تکلیف حواس‌پرت‌کن انجام می‌دهد. دانش‌آموزان نتیجه مشاهده‌شده را از نظریه‌های رقیب حافظه جدا می‌کنند.",
+      "contrast": "رفتارگرایی رابطه شرایط مشاهده‌پذیر و اعمال را بررسی می‌کند. روان‌شناسی شناختی مدل‌های پردازش ذهنی را نیز با زمان واکنش و خطاهای حافظه می‌آزماید. یک الگوی سنجش غیرمستقیم ممکن است با چند مدل سازگار باشد و دسترسی مستقیم به افکار نمی‌دهد.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "روان‌شناسی انسان‌گرا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "کارل راجرز و آبراهام مزلو",
+      "example": "مثال آموزشی: دانشجویی میان رشته‌ای با آینده مطمئن و موضوعی که عمیقاً به آن علاقه دارد انتخاب می‌کند. سؤال این است که انتخاب را چگونه تجربه و توجیه می‌کند.",
+      "example_secondary": "مثال آموزشی: دو دانشجو شش شرط پیشنهادی راجرز برای تغییر درمانی را با نظریه نیازهای مزلو مقایسه می‌کنند؛ فرضیه‌های آزمون‌پذیر می‌سازند و مشخص می‌کنند متن‌های تاریخی چه چیزی را اثبات نمی‌کنند.",
+      "contrast": "رفتارگرایی اثر شرایط یادگیری و پیامدها بر اعمال را می‌کاود. مدل‌های انسان‌گرا معنای ذهنی، اختیار ادراک‌شده و روابط را نیز بررسی می‌کنند. شرایط درمانی راجرز و اصول یادگیری اسکینر به پرسش‌های متفاوتی پاسخ می‌دهند که به آزمون‌های تجربی مناسب نیاز دارند.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "مدل پنج عاملی شخصیت (پنج عامل بزرگ)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "لوئیس گلدبرگ، پل کاستا و رابرت مک‌کری",
+      "example": "مثال آموزشی: پژوهشگر گزارش‌های شخصی را در طول زمان مقایسه و خطای اندازه‌گیری را بررسی می‌کند، نه اینکه افراد را به تیپ‌ها تقسیم کند.",
+      "example_secondary": "مثال آموزشی: یک دانش‌آموز در خودارزیابی و ارزیابی معلم نمره‌های متفاوتی برای وظیفه‌شناسی می‌گیرد. گروه درباره خطای سنجش، تفاوت موقعیت‌ها و اینکه چرا نمایه صفات تشخیص نیست بحث می‌کند.",
+      "contrast": "مدل پنج عاملی تفاوت‌های نسبتاً پایدار در ابعاد صفات را توصیف می‌کند. نظریه هویت اجتماعی اثر عضویت و دسته‌بندی گروهی بر قضاوت را حتی در افراد با صفات مشابه بررسی می‌کند. HEXACO ساختار جایگزین صفات است، نه گونه‌ای از نظریه هویت اجتماعی.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "روان‌سنجی – از سنجش هوش تا اعتبار سازه",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "چارلز اسپیرمن؛ لی جی. کرونباخ؛ پل ای. میل",
+      "example": "مثال آموزشی: مدرسه‌ای می‌خواهد پرسش‌نامه تمرکز تازه‌ای برای پذیرش به کار ببرد. دانش‌آموزان ابتدا پایایی نمره‌ها، سپس رابطه با تکلیف مربوط و در پایان تأثیر زبان و تسهیلات بر انصاف کاربرد را بررسی می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو پرسش‌نامه فرضی همسانی درونی بالای یکسان دارند، اما تنها یکی رابطه مستندی با سازه مورد ادعا دارد. گروه توضیح می‌دهد چرا پایایی و اعتبار جداگانه ارزیابی می‌شوند.",
+      "contrast": "مدل پنج عاملی ساختار ابعاد شخصیت را توصیف می‌کند؛ پژوهش اعتبار روان‌سنجی می‌پرسد ابزارهای مشخص آیا تفسیرهای مفروض مدل را پشتیبانی می‌کنند. مدل آماری تفاوت‌های فردی معادل آزمون معتبر نیست.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظیم هیجان – مدل فرایندی گروس",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جیمز جی. گروس؛ پژوهش‌های بعدی از جمله الیور پی. جان",
+      "example": "مثال آموزشی: دو دانش‌آموز بازخورد دشواری دریافت می‌کنند. یکی حالت چهره را پنهان می‌کند و دیگری می‌کوشد نقد را توصیه‌ای عملی بداند. گروه رفتار آشکار، هیجان تجربه‌شده و تغییر احتمالی تفسیر را جدا می‌کند.",
+      "example_secondary": "مثال آموزشی: پژوهشگر می‌خواهد دو راهبرد را پس از نمایش فیلمی غیرمنتظره مقایسه کند. دانش‌آموزان آزمایشی فرضی با دستورهای متفاوت، خودگزارشی بی‌نام و مشاهده چهره طراحی می‌کنند و توضیح می‌دهند چرا یک سنجه کل فرایند هیجان را نشان نمی‌دهد.",
+      "contrast": "نظریه ارزیابی لازاروس تفسیر مطالبات و امکان مقابله در استرس را بررسی می‌کند. مدل فرایندی گروس بر زمان به‌کارگیری راهبرد تنظیم در جریان پاسخ هیجانی متمرکز است. ارزیابی و تنظیم می‌توانند تعامل داشته باشند اما یکسان نیستند.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "میانبرهای ذهنی و سوگیری‌های شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آموس تورسکی و دنیل کانمن",
+      "example": "مثال آموزشی: دو گروه تصادفی دو صورت‌بندی از تصمیم یکسان دریافت می‌کنند؛ یکی بر سود و دیگری بر زیان احتمالی تأکید دارد. پژوهشگران توزیع پاسخ‌ها را بدون تشخیص‌گذاری درباره قضاوت افراد مقایسه می‌کنند.",
+      "example_secondary": "مثال آموزشی: آزمایشی دیگر پیش از برآورد کمیتی ناشناخته عدد آغازین تصادفی را تغییر می‌دهد. پژوهشگران اثر لنگراندازی را مستقل از چارچوب‌بندی بررسی و تکالیف را با نظریه میانبرهای سازگارانه مقایسه می‌کنند.",
+      "contrast": "پژوهش میانبرهای ذهنی قواعد ساده‌سازی قضاوت فردی را بررسی می‌کند و عقلانیت بوم‌شناختی می‌پرسد این قواعد در چه محیطی خوب عمل می‌کنند. نظریه هویت اجتماعی تأثیر عضویت و هنجارها بر همین قضاوت‌ها را بررسی می‌کند. لنگراندازی به‌تنهایی هویت گروهی را اثبات نمی‌کند.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "حافظه کاری – بدلی و هیچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آلن بدلی و گراهام هیچ؛ سپس آلن بدلی",
+      "example": "مثال آموزشی: دانش‌آموزی هم‌زمان با دنبال کردن توضیح شفاهی، رشته اعدادی را حفظ می‌کند. گروه آن را با کشیدن نقشه ساده هنگام توضیح مقایسه می‌کند و درباره رقابت نیازهای اطلاعاتی بر سر منابع بحث می‌کند.",
+      "example_secondary": "مثال آموزشی: در طرح آزمایشگاهی فرضی، دانش‌آموزان تکلیف استدلال را با تکلیف حافظه هم‌زمان و بدون آن حل می‌کنند. پیش از تفسیر زمان و خطا، دستورها، ترتیب تکالیف، اثر تمرین و استنتاج مجاز را تعیین می‌کنند.",
+      "contrast": "پژوهش بازیابی حافظه نگهداری و یادآوری دانش در آزمون‌های بعدی را می‌سنجد. مدل حافظه کاری ظرفیت محدود پردازش فعال در زمان حال را بررسی می‌کند. عملکرد ضعیف با توجه تقسیم‌شده لزوماً یافته‌ای درباره حافظه بلندمدت نیست.",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گیبسون، انتظارها و پردازش پیش‌بینانه",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هرمان فون هلمهولتز؛ جیمز جی. گیبسون؛ پژوهشگران پردازش پیش‌بینانه از جمله اندی کلارک",
+      "example": "مثال آموزشی: عکسی شیئی را در نور غیرمعمول نشان می‌دهد. دانش‌آموزان تأثیر احتمالی زمینه، تجربه گذشته و نور بر شکل گزارش‌شده را مقایسه و عملکرد تکلیف را از فرضیات مربوط به صفات شخصی جدا می‌کنند.",
+      "example_secondary": "مثال آموزشی: دانشجویان آزمایشی با الگوهای صوتی یا نوری مورد انتظار و غیرمنتظره طراحی می‌کنند. پیشاپیش پیش‌بینی مدل، توضیح احتمالی مدل سازگاری ساده‌تر و سنجه‌های متمایزکننده فرضیه‌ها را تعیین می‌کنند.",
+      "contrast": "مدل حافظه کاری آنچه هنگام تفکر قابل نگهداری و دستکاری است بررسی می‌کند. نظریه‌های ادراک چگونگی استفاده از اطلاعات حسی برای ساخت یا دریافت فهم محیط را می‌کاوند؛ لازم نیست این دریافت آگاهانه در حافظه کاری نگهداری شود.",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روان‌شناسی روزمره – هایدر، میانبرهای ذهنی و عادت",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "فریتس هایدر؛ آموس تورسکی و دنیل کانمن؛ گرد گیگرنزر؛ پژوهشگران عادت و زمینه",
+      "example": "مثال آموزشی: فردی به رویدادی فرضی دیر می‌رسد. دانش‌آموزان ادعای بی‌اعتنایی را با فرضیه‌های مسیر، تغییر ساعات کار و اطلاعات دریافتی مقایسه و مشاهداتی برای تمایز آنها پیشنهاد می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو گروه مدرسه روش‌های متفاوت تفکیک زباله را آغاز می‌کنند. گروه بررسی می‌کند دسترسی به مخزن، تکرار یا اطلاعات گزینه‌ها کدام بهتر رفتار را توضیح می‌دهد، نه اینکه صفات ثابت شخصیتی به گروه‌ها نسبت دهد.",
+      "contrast": "پژوهش میانبرها قواعد ساده‌سازی قضاوت و تصمیم را بررسی می‌کند. سنت اسناد هایدر درباره توضیح علت اعمال است؛ پژوهش عادت تکرار در حضور نشانه‌های ثابت زمینه‌ای را می‌کاود. استنباط انگیزه و عادت خودکار به شواهد و طرح‌های متفاوت نیاز دارد.",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "استرس و ارزیابی شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ریچارد لازاروس و سوزان فولکمن",
+      "example": "مثال آموزشی: دو شرکت‌کننده تکلیف دشوار یکسان ولی اطلاعات متفاوتی درباره حمایت در دسترس دریافت می‌کنند.",
+      "example_secondary": "مثال آموزشی: مطالعه روزنگار ارزیابی یک فرد از مطالبات، حمایت و امکان اقدام در موقعیت‌های درسی مختلف را دنبال می‌کند. همبستگی ارزیابی و استرس گزارش‌شده بدون فرض خودکار علیت تفسیر می‌شود.",
+      "contrast": "مدل لازاروس و فولکمن تفسیر مطالبات و امکان مقابله در موقعیت مشخص را می‌کاود. پژوهش تاب‌آوری تغییر حمایت و سازگاری در طول زندگی را پیگیری می‌کند. هر دو باید دشواری واقعی را در نظر بگیرند؛ ارزیابی سنجه تقصیر یا قدرت شخصی نیست.",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظریه دلبستگی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جان بالبی (نظریه رشدی دلبستگی) و مری اینسورث (مشاهدات میدانی و موقعیت ناآشنا)",
+      "example": "مثال آموزشی: پژوهشگران مشاهدات جدایی کوتاه و دیدار دوباره استاندارد را تحلیل می‌کنند، بدون اینکه از یک جلسه درباره پیشینه مراقبت کودک مشخص نتیجه بگیرند.",
+      "example_secondary": "مثال آموزشی: دانش‌آموزان روش تحقیق، طبقه‌بندی موقعیت ناآشنا را با سنجه مستقلی در مرحله بعدی کودکی مقایسه می‌کنند و درباره ثبات گروهی، سوگیری انتشار و محدودیت پیش‌بینی آینده فرد بحث می‌کنند.",
+      "contrast": "نظریه دلبستگی جست‌وجوی نزدیکی و امنیت هنگام پریشانی و شکل‌گیری انتظارات رابطه‌ای را بررسی می‌کند. یادگیری اجتماعی همچنین یادگیری از مشاهده بزرگسالان را می‌کاود. واکنش جدایی و تقلید مشاهده‌شده داده‌های متفاوتی هستند و هیچ‌کدام برای تشخیص کافی نیست.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "یادگیری اجتماعی و خودکارآمدی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آلبرت بندورا",
+      "example": "مثال آموزشی: دانش‌آموز تازه‌وارد پیش از تلاش شخصی، همکلاسی خود را در حال حل مسئله‌ای دشوار مشاهده می‌کند.",
+      "example_secondary": "مثال آموزشی: در دو گروه یادگیری، همکلاسی روش حل یکسان را نمایش می‌دهد، اما انجام تکلیف توسط شرکت‌کنندگان متفاوت است. گروه یادگیری مشاهده‌ای را از خودکارآمدی گزارش‌شده جدا می‌کند.",
+      "contrast": "رفتارگرایی کنشگر تغییر پس از پیامد عمل خود فرد را بررسی می‌کند. بندورا یادگیری از الگو پیش از تقویت مستقیم را نیز می‌کاود؛ خودکارآمدی انتظار توانایی انجام تکلیف مشخص است. آزمایش تقلید، تقویت و سنجش خودکارآمدی پرسش‌های متفاوتی دارند.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظریه خودتعیین‌گری",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ادوارد ال. دسی و ریچارد ام. رایان",
+      "example": "مثال آموزشی: دو دانش‌آموز مسئله ریاضی یکسانی حل می‌کنند؛ یکی برای پرهیز از سرزنش و دیگری به دلیل اهمیت موضوع برای هدف انتخابی خود. گروه درباره انگیزش بیرونی هر دو با درجات متفاوت خودتعیین‌گری بحث می‌کند.",
+      "example_secondary": "مثال آموزشی: معلم تکلیف دشواری به دو کلاس می‌دهد. یکی توضیح اهمیت، حق انتخاب و حمایت عملی برای شایستگی دریافت می‌کند؛ دیگری فقط امتیاز و جریمه اشتباه. دانش‌آموزان فرایندهای پیش‌بینی‌شده و مشاهدات لازم برای بررسی آنها را بیان می‌کنند.",
+      "contrast": "نظریه خودکارآمدی بندورا بر انتظار توانایی انجام اعمال مشخص تأکید دارد و با یادگیری مشاهده‌ای مرتبط است. خودتعیین‌گری کیفیت انگیزش و تجربه خودمختاری و تعلق را نیز بررسی می‌کند. مفاهیم همپوشانی دارند اما یکسان نیستند.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "حافظه، بازیابی و تمرین فاصله‌دار",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هرمان ابینگهاوس؛ هنری ال. رودیگر سوم و جفری دی. کارپیک؛ نیکلاس جی. سپدا و همکاران",
+      "example": "مثال آموزشی: دو گروه مطالب تاریخی یکسان را می‌خوانند. یکی سه بار متن را می‌خواند و دیگری یک بار می‌خواند و سپس نکات اصلی را بدون متن بازیابی می‌کند. گروه یادآوری فوری و تأخیری را مقایسه می‌کند.",
+      "example_secondary": "مثال آموزشی: دانش‌آموزان چند واژه زبان خارجی می‌آموزند. یک گروه تمام تمرین را یک روز و دیگری همان مدت را در چند روز انجام می‌دهد. پیش از آزمون تأخیری، هر دو میزان اطمینان خود را گزارش می‌کنند. طرح نگهداری واقعی را از احساس تسلط و عملکرد فوری جدا می‌کند.",
+      "contrast": "خودتعیین‌گری دلیل مشارکت و احساس مالکیت یادگیری را بررسی می‌کند. پژوهش بازیابی و تمرین فاصله‌دار یادآوری اطلاعات پس از تمرین را می‌سنجد. انگیزش و حافظه بر هم اثر دارند اما سطوح توضیحی متفاوتی هستند.",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "رشد هویت – اریکسون و مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اریک اچ. اریکسون؛ جیمز ای. مارسیا؛ پژوهش‌های طولی بعدی هویت",
+      "example": "مثال آموزشی: نوجوان فرضی پس از آشنایی با محیط‌های تحصیلی متفاوت مسیرش را تغییر می‌دهد. دانش‌آموزان کاوش گزینه‌ها را از تعهد به انتخاب جدا می‌کنند، بدون آنکه فرد را بالغ یا نابالغ بنامند.",
+      "example_secondary": "مثال آموزشی: دو مصاحبه فرضی انتخاب شغلی یکسان با دلایل متفاوت نشان می‌دهند. دانشجویان آنچه واقعاً درباره کاوش و تعهد می‌دانند و اینکه چرا یک گفت‌وگو وضعیت هویتی دائمی را تعیین نمی‌کند بررسی می‌کنند.",
+      "contrast": "هویت اجتماعی اثر عضویت گروه و فرایندهای بین‌گروهی بر فهم خود را بررسی می‌کند. اریکسون و مارسیا بیشتر به کاوش شخصی، تعهد و رشد در طول زمان می‌پردازند. می‌توانند فرد واحدی را در سطوح مختلف روشن کنند، بدون آنکه یکسان باشند.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظریه هویت اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هانری تاجفل و جان ترنر",
+      "example": "مثال آموزشی: دو گروه تصادفی دانش‌آموزان پیشنهادهای یکسان را با عنوان‌های گروهی متفاوت ارزیابی می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو عنوان تصادفی گروهی به کلاس داده می‌شود و امتیازها میان دریافت‌کنندگان بی‌نام تقسیم می‌شود. دانش‌آموزان بررسی می‌کنند که توزیع از اثر گروه حداقلی پشتیبانی می‌کند یا نه، بدون اینکه همه تعارض‌های واقعی را به همان علت نسبت دهند.",
+      "contrast": "نظریه تعارض واقع‌گرایانه شریف اثر رقابت و اهداف مشترک بر گروه‌ها را می‌کاود؛ نظریه هویت اجتماعی دسته‌بندی بدون رقابت منابع را نیز بررسی می‌کند. مدل پنج عاملی درباره صفات فردی است و به‌تنهایی تغییر قضاوت پس از عضویت گروهی را پیش‌بینی نمی‌کند.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "همنوایی و نفوذ اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "سولومون اش و روان‌شناسان اجتماعی بعدی",
+      "example": "مثال آموزشی: شرکت‌کننده پیش از نوبت خود می‌شنود که چند نفر پاسخ آشکارا نادرست یکسانی می‌دهند.",
+      "example_secondary": "مثال آموزشی: تمرین بازآزمایی، پاسخ‌ها در مقایسه ساده خطوط را هنگامی که اکثریت بلند یا ناشناس پاسخ می‌دهند مقایسه می‌کند. دانش‌آموزان ترکیب گروه و طرح اندازه‌گیری را بررسی می‌کنند، نه درصد جهانی اطاعت.",
+      "contrast": "آزمایش‌های همنوایی اش تغییر پاسخ مشخص زیر فشار گروه را می‌آزمایند، مثلاً وقتی اکثریت هم‌نظر اشتباه می‌کنند. نظریه هویت اجتماعی بررسی می‌کند همانندسازی با گروه چگونه هنجارهای آن را معنادار می‌کند. پیروی از اکثریت لزوماً هویت گروهی قوی را نشان نمی‌دهد.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنهایی و تعلق – وایس، بامیستر و لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "رابرت اس. وایس؛ روی اف. بامیستر؛ مارک آر. لیری؛ کمیسیون پیوند اجتماعی سازمان جهانی بهداشت",
+      "example": "مثال آموزشی: دو دانشجوی فرضی شمار آشنایان یکسان اما حمایت بسیار متفاوتی گزارش می‌کنند. گروه تعداد تماس‌ها را از صمیمیت و خواسته‌های فردی جدا می‌کند و سؤال‌های لازم برای توصیف تنهایی را می‌سنجد.",
+      "example_secondary": "مثال آموزشی: شهرداری فرضی محل ملاقات ایجاد می‌کند و به دلیل مراجعه زیاد آن را موفق می‌خواند. دانش‌آموزان سنجه‌های جداگانه در طول زمان برای مشارکت واقعی و داوطلبانه، تنهایی و تعلق پیشنهاد می‌کنند.",
+      "contrast": "هویت اجتماعی اثر عضویت و مقایسه اجتماعی بر خودشناسی و روابط گروهی را می‌کاود. نظریه‌های تنهایی بیشتر کیفیت روابط، صمیمیت و تفاوت تماس اجتماعی و تجربه ذهنی را بررسی می‌کنند. عضویت گروه لزوماً به معنی نبود تنهایی نیست.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "انگ اجتماعی – گافمن، لینک و فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اروینگ گافمن؛ بروس جی. لینک و جو سی. فیلن",
+      "example": "مثال آموزشی: دو مقاله روزنامه یک برنامه حمایتی را با زبان متفاوت توصیف می‌کنند. دانش‌آموزان دسته‌ها، پیش‌فرض‌ها و روابط قدرت را بدون نتیجه‌گیری درباره سلامت افراد بررسی می‌کنند.",
+      "example_secondary": "مثال آموزشی: ساختمان عمومی فرم الکترونیکی دارد که برخی مراجعان به آن دسترسی ندارند. گروه حذف ساختاری احتمالی، نگرش کارمند و تجربه فرد را جدا می‌کند و شواهد لازم برای هر ادعا را می‌پرسد.",
+      "contrast": "هویت اجتماعی اثر عضویت و مقایسه گروهی بر قضاوت را بررسی می‌کند. نظریه انگ همچنین بی‌ارزش‌سازی اجتماعی، تفاوت منزلت، تبعیض و قدرت نهادی را می‌کاود. هر تمایز گروهی لزوماً انگ نیست.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "بحران‌های جمعی – از لیندمان تا پژوهش‌های ۲۲ ژوئیه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اریش لیندمان؛ استیون ای. هابفول و همکاران؛ پژوهشگران NKVTS که بازماندگان اوتویا را پیگیری کردند",
+      "example": "مثال آموزشی: کلاس بررسی می‌کند مرکز ۲۲ ژوئیه چگونه رویدادهای مستند را روایت می‌کند و NKVTS چگونه واکنش‌های متفاوت بعدی را مطالعه کرده است. دو خط زمانی برای رویداد و پژوهش می‌سازند، بدون استنباط سلامت افراد مشخص.",
+      "example_secondary": "مثال آموزشی: شهرداری فرضی پس از فاجعه دسترسی به مدارس، حمل‌ونقل عمومی و خدمات سلامت را از دست می‌دهد. دانش‌آموزان سطوح مادی، اجتماعی و فردی علت را جدا می‌کنند و توضیح می‌دهند چرا تعداد شرکت‌کنندگان برای ارزیابی برنامه حمایت کافی نیست.",
+      "contrast": "تاب‌آوری عوامل محافظتی و سازگاری را در طول زمان بررسی می‌کند. پژوهش بحران جمعی همچنین اختلال خدمات، زندگی عمومی و گروه‌های جمعیتی مختلف را می‌کاود. تاب‌آوری سنجه ارزش اخلاقی افراد آسیب‌دیده نیست.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "تاب‌آوری و عوامل محافظتی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "امی ای. ورنر و روث اس. اسمیت (مطالعات طولی کائوآی)؛ آن اس. مستن (نظام‌های رشدی)",
+      "example": "مثال آموزشی: پژوهشی رابطه محیط مدرسه و حمایت بزرگسالان با رشد پس از رویدادی دشوار را دنبال می‌کند.",
+      "example_secondary": "مثال آموزشی: در مطالعه طولی فرضی مدرسه، هم دشواری‌ها و هم دسترسی به حمایت بزرگسالان پیگیری می‌شود. دانش‌آموزان پیامدهای رشد را از نشانه‌های خودگزارش‌شده اختلال استرس پس از سانحه بزرگسالان جدا می‌کنند و عوامل مخدوش‌کننده را بررسی می‌کنند.",
+      "contrast": "مدل ارزیابی استرس مطالبات و امکانات اقدام در موقعیت مشخص را می‌کاود. مطالعات تاب‌آوری تغییر و عوامل محافظتی را طی چندین سال دنبال می‌کنند. حتی همبستگی طولی به‌خودی‌خود علت رشد فرد یا پیش‌آگهی او را ثابت نمی‌کند.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "ایمنی پس از بحران – هابفول و کمک‌های اولیه روان‌شناختی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "استیون ای. هابفول، پاتریشیا واتسون و همکاران؛ سازمان جهانی بهداشت، War Trauma Foundation و World Vision International",
+      "example": "مثال آموزشی: مرکز تخلیه فرضی نگهبان و درهای بسته دارد اما اطلاعات درباره محل انتقال خانواده‌ها نامشخص است. دانش‌آموزان حفاظت جسمی، جریان واقعی اطلاعات و اعتماد ادراک‌شده را جدا می‌کنند و داده لازم را مشخص می‌کنند.",
+      "example_secondary": "مثال آموزشی: شهرداری ثبت می‌کند تقریباً همه افراد برنامه اضطراری فرضی تماس تلفنی دریافت کرده‌اند. گروه سؤال‌های جداگانه‌ای درباره تماس، کمک عملی، ارجاع و نیازهای برآورده‌نشده طرح می‌کند و نرخ تماس بالا را معادل پیگیری مؤثر نمی‌داند.",
+      "contrast": "پژوهش بحران جمعی اثر رویداد بر سطوح مختلف در زمان‌های متفاوت را توضیح می‌دهد. دیدگاه ایمنی دقیق‌تر بررسی می‌کند چه شرایط حفاظتی و حمایتی وضعیت را قابل مدیریت می‌کند و آیا خدمات قابل پیش‌بینی و اعتماد به نظر می‌رسند.",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "خشونت و دشواری – کنترل اجباری و مواجهه مستمر",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "ایوان استارک؛ مرکز نروژی مطالعات خشونت و استرس آسیب‌زا (NKVTS)",
+      "example": "مثال آموزشی: دو خلاصه پژوهشی فرضی درباره موردی ساختگی به‌ترتیب یک حادثه جسمی و چند رفتار کنترلی ادعایی در طول زمان را ذکر می‌کنند. دانش‌آموزان مستندات، موارد مورد اختلاف و پرسش‌های متفاوت نظام سلامت و حقوق را جدا می‌کنند.",
+      "example_secondary": "مثال آموزشی: خدمت حمایتی فرضی جابه‌جایی محل زندگی فرد را ثبت و پایان دشواری‌ها را فرض می‌کند. گروه ضرورت بررسی دسترسی واقعی به اطلاعات، حفاظت، مسکن و کمک بعدی را بدون تشخیص‌گذاری تحلیل می‌کند.",
+      "contrast": "مدل ارزیابی استرس تفسیر و مقابله با دشواری را بررسی می‌کند. دیدگاه الگومحور خشونت اعمال واقعی، مسئولیت، تهدید، کنترل منابع و شرایط تداوم خطر را نیز می‌کاود. ارزیابی مقابله جای مستندسازی رخداد واقعی را نمی‌گیرد.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "سوگ – از مدل‌های مرحله‌ای تا مدل فرایند دوگانه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "الیزابت کوبلر راس؛ مارگارت استروبه و هنک شوت",
+      "example": "مثال آموزشی: پس از مرگ عزیزی، فردی می‌خواهد عکس‌ها را ببیند ولی باید قبض‌ها را نیز بپردازد و روال تازه‌ای بسازد. دانش‌آموزان دو نوع فعالیت را توصیف و تغییر طبیعی توجه بین آنها را توضیح می‌دهند.",
+      "example_secondary": "مثال آموزشی: معلم پوستری می‌بیند که می‌گوید همه سوگواران باید پنج مرحله ثابت را طی کنند. دانش‌آموزان ادعا را با کتاب تاریخی ۱۹۶۹ و پژوهش تفاوت واکنش‌ها مقایسه و متن آموزشی دقیق‌تری پیشنهاد می‌کنند.",
+      "contrast": "پژوهش تاب‌آوری تفاوت سازگاری و شرایط محافظتی در طول زمان را بررسی می‌کند. مدل فرایند دوگانه نوسان ممکن میان مطالبات زندگی روزانه و واکنش‌های فقدان را توضیح می‌دهد. عملکرد خوب روزمره نبود سوگ را ثابت نمی‌کند.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "درمان شناختی و درمان شناختی‌رفتاری",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "آرون تی. بک (پژوهش شناختی افسردگی) و آلبرت الیس (سنت مستقل عقلانی هیجانی)؛ بک، راش، شاو و امری (۱۹۷۹)",
+      "example": "مثال آموزشی: دانش‌آموز تفسیرهای جایگزین یک موقعیت درسی مشخص را بدون نتیجه‌گیری تشخیصی می‌آزماید.",
+      "example_secondary": "مثال آموزشی: تمرین روش‌شناسی دو مطالعه تصادفی منتشرشده درباره افسردگی با گروه‌های کنترل متفاوت را مقایسه می‌کند. دانش‌آموزان اثر خطر سوگیری و درمان مقایسه‌ای بر برآورد اثر در فراتحلیل را بدون توصیه درمانی بررسی می‌کنند.",
+      "contrast": "درمان روان‌پویشی از جمله الگوهای رابطه و پردازش هیجان را بررسی می‌کند؛ درمان شناختی‌رفتاری غالباً از روش‌های ساختاریافته شناختی و رفتاری بهره می‌برد. هر دو موضوع پژوهش نتایج بالینی‌اند، اما اثر درمان همه تبیین‌های روان‌کاوی یا مدل علّی کامل بک را ثابت نمی‌کند.",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "تاریخ نهادی روان‌پزشکی – گاوستاد، دیکمارک و ویندرِن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هرمان ودل ماژور؛ هاینریش ارنست شیرمر؛ ویکتور نوردان؛ روان‌پزشکان، بیماران و نهادهای سلامت بعدی",
+      "example": "مثال آموزشی: کلاس نقشه بیمارستان روان‌پزشکی تاریخی را با خدمت شهرداری فرضی مقایسه می‌کند. دانش‌آموزان نقش مکان، دسترسی، مسئولیت و مشارکت بیمار را بررسی و آرمان حقوقی را از عمل مستند جدا می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو متن موزه‌ای فرضی بیمارستانی تاریخی را فقط محل درمان یا فقط محل کنترل معرفی می‌کنند. دانش‌آموزان با تاریخ‌ها، نقشه‌ها، منابع کار و درمان و روایت‌های احتمالی بیمار شرح دقیق‌تر و چندوجهی می‌نویسند.",
+      "contrast": "مدل زیستی‌روانی‌اجتماعی چارچوب تعامل سه نوع شرایط است. تاریخ نهادی می‌پرسد کدام نهادها، حرفه‌ها، ساختمان‌ها و قوانین درمان را در دوره‌های مختلف سازمان داده‌اند. هیچ چارچوبی خودبه‌خود دیگری را مستند نمی‌کند.",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "مدل زیستی‌روانی‌اجتماعی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "جورج ال. انگل",
+      "example": "مثال آموزشی: پژوهشگر بررسی می‌کند الگوهای خواب، شرایط کار و حمایت اجتماعی چگونه ممکن است بر مشکل گزارش‌شده واحدی اثر بگذارند.",
+      "example_secondary": "مثال آموزشی: دو طرح پژوهش مشکل خواب یکسان مقایسه می‌شوند؛ یکی تنها فیزیولوژی و دیگری ساعات کار و فشار اجتماعی را نیز می‌سنجد. گروه درباره متغیرهای آزمون‌پذیر و اینکه چرا چارچوب به‌تنهایی علیت را اثبات نمی‌کند بحث می‌کند.",
+      "contrast": "روان‌شناسی انسان‌گرا بر تجربه ذهنی، خودمختاری و معنا تأکید دارد. مدل انگل سنجش شرایط زیستی، روانی و اجتماعی مشخص در ارتباط با یکدیگر را می‌طلبد. هر دو دید محدود بیماری را گسترش می‌دهند، اما بدون مطالعات مشخص اثر علّی را ثابت نمی‌کنند.",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "درمان و مراقبت – از روابط پرستاری تا خدمات هماهنگ",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "هیلدگارد ای. پپلاو؛ جورج ال. انگل؛ سازمان جهانی بهداشت و نهادهای سلامت نروژ",
+      "example": "مثال آموزشی: در مسیر فرضی مراقبت سرپایی، جلسه‌های انجام‌شده ثبت می‌شوند ولی پیگیری شهرداری پس از ترخیص صورت نمی‌گیرد. کلاس با داده فرضی روش درمان، مراقبت، تقسیم مسئولیت و تداوم واقعی را جدا می‌کند.",
+      "example_secondary": "مثال آموزشی: دو یادداشت فرضی بیمارستانی از دهه‌های مختلف تکلیف پرستاری یکسانی را با زبانی متفاوت درباره اقتدار و همکاری توصیف می‌کنند. دانش‌آموزان آرمان حرفه‌ای تاریخی را از داده تجربه بیماران جدا می‌کنند.",
+      "contrast": "تاریخ نهادی ساختمان، مقررات، حرفه‌ها و قدرت را در خدمات سلامت روان تحلیل می‌کند. پژوهش درمان و مراقبت کمک واقعی، تداوم و تجربه بیماران را نیز بررسی می‌کند. متن قانون و برنامه سازمانی تاریخی موفقیت مسیر مراقبت را ثابت نمی‌کند.",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "مداخله در بحران – از لیندمان و کاپلان تا خدمات نوین بحران",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "اریش لیندمان؛ جرالد کاپلان؛ استیون ای. هابفول و همکاران؛ سازمان جهانی بهداشت",
+      "example": "مثال آموزشی: شهرداری فرضی گزارش می‌دهد ۹۰ درصد تماس‌های پیش‌دستانه پس از رویداد انجام شده‌اند. دانش‌آموزان پیش از ارزیابی خدمت، داده‌های جداگانه لازم درباره کمک عملی، پیگیری بعدی و نیازهای برآورده‌نشده را تعیین می‌کنند.",
+      "example_secondary": "مثال آموزشی: دو آرشیو فرضی بحران خط زمانی مستقل رویداد و خدمات حمایتی دارند. دانش‌آموزان آنها را مقایسه می‌کنند تا نشان دهند مستندسازی تاریخی رویداد به‌تنهایی واکنش فردی را شرح نمی‌دهد.",
+      "contrast": "دیدگاه ایمنی حفاظت جسمی، امنیت ادراک‌شده، اطلاعات و کمک واقعی بعد از بحران را می‌کاود. تاریخ مداخله بحران همچنین مسئولیت و تداوم خدمات پس از تماس اول را بررسی می‌کند. یک اصل ایمنی به‌تنهایی پروتکل بالینی یا شاهد اثربخشی خدمت نیست.",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "نقش بیمار و مشارکت – از نقش بیمار تا تصمیم‌گیری مشترک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "تالکوت پارسونز؛ کتی چارلز، امیرام گفنی و تیم ویلن؛ جنبش‌های بیماران و کاربران خدمات",
+      "example": "مثال آموزشی: پرونده بالینی فرضی می‌گوید بیمار مطلع شده اما گزینه‌های جایگزین و اهداف شخصی را ثبت نمی‌کند. دانش‌آموزان سؤال‌هایی برای تمایز اطلاع‌رسانی و تصمیم‌گیری مشترک طرح می‌کنند، بدون انتخاب درمان برای بیمار.",
+      "example_secondary": "مثال آموزشی: کلاس دو مصاحبه فرضی با بیماران نوع خدمت یکسان اما تجربه متفاوت شنیده‌شدن دریافت می‌کند. دانشجویان درباره نمونه‌گیری، زبان و زمینه پیش از تعمیم بحث می‌کنند.",
+      "contrast": "پژوهش مراقبت اقدامات، سازمان‌دهی و تداوم خدمات را بررسی می‌کند. پژوهش نقش بیمار می‌پرسد چه کسی اطلاعات قابل فهم و نفوذ واقعی در تصمیم دارد و دیدگاه بیمار چگونه سنجیده می‌شود. ثبت برنامه درمانی برای اثبات مشارکت واقعی کافی نیست.",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "اتحاد درمانی – راجرز، بوردین و رابطه درمانی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "کارل آر. راجرز؛ ادوارد اس. بوردین؛ کریستوف فلوکیگر و همکاران",
+      "example": "مثال آموزشی: در گفت‌وگوی فرضی درمانگر و مراجع بر هدف توافق ولی درباره روش رسیدن به آن اختلاف دارند. دانش‌آموزان سه مؤلفه بوردین را برای توصیف تفاوت بدون پیش‌بینی نتیجه به کار می‌برند.",
+      "example_secondary": "مثال آموزشی: دو مسیر فرضی درمان دیجیتال جلسه‌هایی هم‌مدت دارند اما از نظر فضای خصوصی و پیگیری بین جلسات متفاوت‌اند. کلاس سنجه‌های جداگانه حریم خصوصی، دسترسی، اتحاد و اثربخشی را پیشنهاد می‌کند.",
+      "contrast": "درمان شناختی روش‌های مشخص و اثر آنها در پژوهش پیامد را بررسی می‌کند. اتحاد درمانی همکاری بر سر اهداف، تکالیف و پیوند رابطه‌ای در رویکردهای مختلف است. همبستگی اتحاد و پیامد ثابت نمی‌کند رابطه علت بهبود بوده؛ تأثیر می‌تواند معکوس نیز باشد.",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
