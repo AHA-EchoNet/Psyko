@@ -156,8 +156,8 @@
     },
     {
       "id": "depressivt_preg_kort_v1",
-      "revision": 3,
-      "fingerprint": "70af57ff8598adaf",
+      "revision": 4,
+      "fingerprint": "0911982d76d138fb",
       "question_ids": [
         {
           "id": "depressiv_01",
@@ -172,16 +172,16 @@
           "fingerprint": "87072fb3b5bab91b"
         },
         {
-          "id": "depressiv_04_v2",
-          "fingerprint": "a8f51f57a59e5b3a"
+          "id": "depressiv_04_v4",
+          "fingerprint": "327b948c5af62597"
         },
         {
           "id": "depressiv_05_v3",
           "fingerprint": "81555ea661878fe5"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller energi, oppstart, mening, selvkritikk og interesse. Ingen svar tolkes som depresjonsdiagnose.",
+      "status": "editorial_review",
+      "rationale": "Skiller energi, oppstart, mening, interesse i nåtid og forventet glede fremover. Gjentatt selvkritikk er fjernet fra dette temaet og beholdt i grublingsprofilen. Ingen diagnostiske slutninger.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
