@@ -37,6 +37,8 @@
   let activeSection = "home";
   let activeWorkspace = "home";
   let activeMapPanel = null;
+  // Unsaved workbench answers live only in the current page's memory.
+  let workbenchDraft = null;
   const WORKSPACE_TITLES = Object.freeze({"phenomena":"Fenomenleksikon","theories":"Psykoteori","academy":"PsykoAkademiet","library":"Forskningsbiblioteket","knowledge":"PsykoAI","lab":"Psykologilaboratoriet","workbench":"Tankeverkstedet","relationships":"Relasjonsrommet","tools":"Refleksjonsverktøy","exercises":"Øvelser","paths":"7-dagersløp","journal":"Fri refleksjon","tests":"Frivillig innsjekk","profile":"Min oversikt","inner-map":"Mitt indre kart","life":"Min livshistorie","development":"Min utvikling"});
 
   function readJson(key, fallback) {
@@ -1651,6 +1653,8 @@
     setContent(shell(`${backButton()}
       <section class="psychology-room-workbench">
         <h3>Tankeverkstedet</h3>
+        <p data-workbench-draft-status class="psychology-room-muted" role="status">Kladden beholdes mens Psyko er åpent, men lagres ikke før du velger Lagre.</p>
+        <button class="psychology-room-back" type="button" data-workbench-discard hidden>Forkast kladd</button>
         <div class="psyko-workbench-progress"><span data-workbench-step role="status">1 av 6</span><progress aria-label="Trinn i Tankeverkstedet" max="6" value="1"></progress></div>
         <form id="psychologyRoomWorkbenchForm" class="psychology-room-form">
           <p class="psychology-room-muted">Velg svar eller utdyp frivillig. Du trenger ikke skrive noe. Velg «Ønsker ikke å svare» hvis du vil avstå.</p>
@@ -1662,7 +1666,28 @@
     `));
     bindBack();
     const workbenchForm = document.getElementById("psychologyRoomWorkbenchForm");
-    let stage = 0;
+    const discard = document.querySelector("[data-workbench-discard]");
+    const draftStatus = document.querySelector("[data-workbench-draft-status]");
+    const previous = workbenchDraft;
+    let stage = previous?.stage || 0;
+    if (previous) {
+      for (const field of fields) {
+        const answer = previous.answers[field];
+        if (!answer) continue;
+        Array.from(workbenchForm.querySelectorAll(`input[name="${field}_choice"]`)).forEach(input => { input.checked = input.value === answer.choice; });
+        if (workbenchForm.elements[field]) workbenchForm.elements[field].value = answer.note;
+      }
+      draftStatus.textContent = "Du fortsetter en ulagret kladd. Ingen kladd er lagret permanent.";
+    }
+    const rememberDraft = () => {
+      const answers = Object.fromEntries(fields.map(field => [field, {
+        choice: String(workbenchForm.elements[field + "_choice"]?.value || ""),
+        note: String(workbenchForm.elements[field]?.value || "")
+      }]));
+      const hasAnswers = Object.values(answers).some(answer => answer.choice || answer.note);
+      workbenchDraft = hasAnswers ? { stage, answers } : null;
+      discard.hidden = !hasAnswers;
+    };
     const showStage = next => {
       stage = Math.max(0, Math.min(fields.length - 1, next));
       workbenchForm.querySelectorAll("[data-workbench-stage]").forEach((el,i) => { el.hidden = i !== stage; });
@@ -1672,8 +1697,17 @@
       workbenchForm.querySelector("[data-workbench-next]").hidden = stage === fields.length - 1;
       workbenchForm.querySelector("button[type=submit]").hidden = stage !== fields.length - 1;
     };
-    workbenchForm.querySelector("[data-workbench-prev]").addEventListener("click", () => showStage(stage-1));
-    workbenchForm.querySelector("[data-workbench-next]").addEventListener("click", () => showStage(stage+1));
+    showStage(stage);
+    rememberDraft();
+    workbenchForm.addEventListener("input", rememberDraft);
+    workbenchForm.addEventListener("change", rememberDraft);
+    discard.addEventListener("click", () => {
+      if (!window.confirm("Forkaste den ulagrede kladden? Lagrede refleksjoner endres ikke.")) return;
+      workbenchDraft = null;
+      renderWorkbench();
+    });
+    workbenchForm.querySelector("[data-workbench-prev]").addEventListener("click", () => { showStage(stage-1); rememberDraft(); });
+    workbenchForm.querySelector("[data-workbench-next]").addEventListener("click", () => { showStage(stage+1); rememberDraft(); });
     workbenchForm.addEventListener("submit", (event) => {
       event.preventDefault();
       if (stage !== fields.length - 1) return;
@@ -1683,11 +1717,13 @@
       const result = saveWorkbench(values);
       if (!result.saved) {
         if (result.reason === "situation_required") showStage(0);
+        rememberDraft();
         window.showToast?.(result.reason === "situation_required"
           ? "Velg først hva slags situasjon du vil reflektere over."
           : "Refleksjonen ble IKKE lagret. Kontroller ledig plass og nettleserlagring før du prøver igjen.");
         return;
       }
+      workbenchDraft = null;
       window.showToast?.("Refleksjonen er lagret på denne enheten");
       renderPhenomenaList(true);
     });
