@@ -350,3 +350,10 @@ button { cursor: pointer; }
 .psyko-lab-workspace .lab-controls { grid-template-columns:minmax(0,1fr); }
 .psyko-lab-workspace .lab-bar meter { height:28px; }
 @media(max-width:700px) { .psyko-lab-workspace { grid-template-columns:minmax(0,1fr); gap:12px; } }
+
+/* WebKit: avoid intrinsic flex min-size and button text inflation on narrow screens. */
+.psykorom-app .psyko-home-directory .psyko-workspace-tile { box-sizing:border-box; height:auto; white-space:normal; }
+.psykorom-app .psyko-home-directory .psyko-workspace-copy { display:block; flex:0 0 auto; width:100%; max-width:100%; min-width:0; box-sizing:border-box; overflow-wrap:anywhere; word-break:normal; }
+.psykorom-app .psyko-home-directory .psyko-workspace-copy strong,
+.psykorom-app .psyko-home-directory .psyko-workspace-copy small { display:block; white-space:normal; max-width:100%; overflow-wrap:anywhere; }
+@media(max-width:360px) { .psykorom-app .psyko-home-directory .psyko-workspace-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .psykorom-app .psyko-home-directory .psyko-workspace-tile { min-height:124px; padding-inline:6px; } }
