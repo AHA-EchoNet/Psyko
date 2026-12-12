@@ -2296,9 +2296,13 @@
     const questions=module.questions || [];
     const phenomenon=findById(dataCache?.phenomena || [],module.phenomenon);
     const tool=findById(dataCache?.tools || [],module.tool);
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail">
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail" data-lesson-root>
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
       <p>${escapeHtml(module.goal)}</p>
+      <div class="psyko-lesson-navigation" data-lesson-navigation>
+        <div class="psyko-lesson-top"><button type="button" class="psychology-room-primary" data-lesson-mode aria-pressed="false">Start fagreise →</button><span data-lesson-position aria-live="polite" hidden></span></div>
+        <div data-lesson-controls hidden><progress data-lesson-progress aria-label="Posisjon i fagreisen" max="1" value="1"></progress><div class="psyko-lesson-controls"><button type="button" data-lesson-prev>← Forrige</button><label>Gå til steg<select data-lesson-select></select></label><button type="button" data-lesson-next>Neste →</button></div></div>
+      </div>
       ${reading ? [["Kjerneidé",reading.idea],["Hvordan undersøkes dette?",reading.method],["Begrensninger",reading.limit]].map(([title,value])=>`<section><h4>${title}</h4><p>${escapeHtml(value)}</p></section>`).join("") : "<p>Fagstoffet kunne ikke lastes.</p>"}
       ${module.lesson?.sections?.length?`<section class="academy-teaching-text" data-academy-reading><h4>Undervisningstekst</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${module.lesson.sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>Kildegrunnlag for undervisningsteksten</summary><p>Referanser fra tilknyttet Psykoteori, ikke kontrollert på nytt for denne teksten.</p><ul>${(theory?.reference_links||[]).filter(r=>module.lesson.source_urls.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details></section>`:""}
       ${comparison&&comparisonTheory&&comparisonModule?`<section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section>`:""}
@@ -2318,6 +2322,7 @@
     document.querySelector("[data-academy-phenomenon]")?.addEventListener("click",()=>{if(phenomenon)renderPhenomenonDetail(phenomenon);});
     document.querySelector("[data-academy-tool]")?.addEventListener("click",()=>{if(tool)renderToolDetail(tool);});
     if(module.practice)bindAcademyPractice(module.practice);
+    bindGuidedAcademyLesson();
     const form=document.getElementById("academy-quiz");
     form?.addEventListener("submit",event=>{
       event.preventDefault();
@@ -2336,6 +2341,44 @@
         result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
       }else result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";
     });
+  }
+
+  // Guide the existing authored sections without rerendering them: form answers,
+  // disclosure state and workshop feedback remain intact while navigating.
+  function bindGuidedAcademyLesson() {
+    const root=document.querySelector("[data-lesson-root]");
+    if(!root)return;
+    const nav=root.querySelector("[data-lesson-navigation]");
+    if(!nav)return;
+    const panels=Array.from(root.children).filter(el=>el.matches("section,form"));
+    if(!panels.length)return;
+    const steps=panels.map((panel,index)=>({panel,title:panel.querySelector("h4")?.textContent?.trim()||"Fagsteg "+(index+1)}));
+    const toggle=nav.querySelector("[data-lesson-mode]"),controls=nav.querySelector("[data-lesson-controls]");
+    const position=nav.querySelector("[data-lesson-position]"),progress=nav.querySelector("[data-lesson-progress]");
+    const select=nav.querySelector("[data-lesson-select]"),prev=nav.querySelector("[data-lesson-prev]"),next=nav.querySelector("[data-lesson-next]");
+    let guided=false,index=0;
+    select.replaceChildren(...steps.map((step,i)=>{const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+step.title;return option;}));
+    function draw(focus=false){
+      root.classList.toggle("psyko-lesson-guided",guided);
+      controls.hidden=!guided;position.hidden=!guided;
+      toggle.setAttribute("aria-pressed",String(guided));
+      toggle.textContent=guided?"Vis hele fagmodulen":"Start fagreise →";
+      steps.forEach((step,i)=>{step.panel.hidden=guided&&i!==index;});
+      position.textContent=(index+1)+" av "+steps.length+" · "+steps[index].title;
+      progress.max=steps.length;progress.value=index+1;select.value=String(index);
+      prev.disabled=index===0;next.disabled=index===steps.length-1;
+      if(focus&&guided){
+        const heading=steps[index].panel.querySelector("h4");
+        if(heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true});}
+        nav.scrollIntoView({block:"start",behavior:"instant"});
+      }
+    }
+    function move(value){if(!Number.isInteger(value)||value<0||value>=steps.length)return;index=value;draw(true);}
+    toggle.addEventListener("click",()=>{guided=!guided;draw(guided);});
+    select.addEventListener("change",()=>move(Number(select.value)));
+    prev.addEventListener("click",()=>move(index-1));
+    next.addEventListener("click",()=>move(index+1));
+    draw();
   }
 
   function bindAcademyPractice(practice) {
