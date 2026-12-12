@@ -6233,6 +6233,26 @@
           "source_module_id": "fordypning_attribusjon",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_attribusjon_comparison_01",
+          "prompt": "Et nyhetsoppslag gjør en bestemt forklaring på forsinkelser lett å huske. Deretter tilskriver lesere flere forsinkelser samme årsak. Hvilken sammenligning er mest presis?",
+          "options": [
+            "Tilgjengelighetsheuristikken kan belyse hvor lett en forklaring hentes frem, mens attribusjonsteori undersøker hvilken årsak leserne tilskriver hendelsen.",
+            "Attribusjonsteori beviser at den lettest tilgjengelige forklaringen er riktig.",
+            "Heuristikkforskning undersøker bare vaner, ikke vurderinger under begrenset informasjon."
+          ],
+          "correct": 0,
+          "feedback": [
+            "De to perspektivene kan beskrive henholdsvis en vurderingsprosess og innholdet i årsaksforklaringen.",
+            "En attribusjon er en tilskrevet årsak, ikke nødvendigvis en dokumentert årsak.",
+            "Heuristikker gjelder blant annet forenklede vurderingsregler."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -6465,6 +6485,26 @@
           "source_module_id": "fordypning_stress",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stress_comparison_01",
+          "prompt": "En undersøkelse registrerer både hvordan ansatte vurderer arbeidskrav daglig og hvordan deres fungering utvikler seg gjennom en langvarig omstilling. Hvordan utfyller perspektivene hverandre?",
+          "options": [
+            "Resiliens kan fastslås ut fra én dags opplevde stress.",
+            "Stressvurderingsmodellen belyser vurderte krav og ressurser, mens resiliensforskning kan undersøke tilpasning under definert belastning over tid.",
+            "Stressvurderingsmodellen gjør faktiske arbeidsvilkår irrelevante."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resiliens krever avgrensning av belastning, tilpasning og tidsforløp.",
+            "De ulike tidsperspektivene og målene gjør det mulig å undersøke sammenhenger uten å likestille begrepene.",
+            "Faktiske krav og ressurser inngår også i forståelsen av stress."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -6695,6 +6735,26 @@
             "Tidligere ferdigheter kan påvirke både forventninger og senere prestasjon; tidsrekkefølgen er relevant."
           ],
           "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sosial_laring_comparison_01",
+          "prompt": "En deltaker løser en ny oppgave riktig ved første forsøk etter en demonstrasjon. Senere endrer handlingsfrekvensen seg når egne konsekvenser varierer. Hvilket skille er relevant?",
+          "options": [
+            "Den første utførelsen må skyldes en tidligere egen konsekvens av akkurat samme handling.",
+            "Endret handlingsfrekvens etter egne konsekvenser utelukker tidligere observasjonslæring.",
+            "Observasjonslæring kan belyse første utførelse, mens operant analyse kan undersøke hvordan egne konsekvenser påvirker senere handlingsfrekvens."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Observasjon kan bidra til læring før en egen handling er utført.",
+            "Tidligere læring og senere konsekvensvirkninger kan sameksistere.",
+            "De to læringsprosessene kan undersøkes på forskjellige stadier av samme forløp."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6931,6 +6991,26 @@
           "source_module_id": "fordypning_identitet",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_identitet_comparison_01",
+          "prompt": "En student identifiserer seg sterkt med en ny studentforening, men har ennå ikke tatt stilling til utdanningsretning. Hvordan beskrives dette med Marcia og sosial identitetsteori?",
+          "options": [
+            "Sterk gruppeidentifikasjon kan eksistere samtidig med pågående utforskning og uavklarte forpliktelser på et annet livsområde.",
+            "Sterk gruppeidentifikasjon beviser at alle personlige identitetsvalg er avklart.",
+            "Uavklart utdanningsretning innebærer at studenten ikke kan identifisere seg med grupper."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Gruppetilhørighet og utforskning eller forpliktelse innen bestemte livsområder er forskjellige analytiske dimensjoner.",
+            "Gruppemedlemskap avgjør ikke alle personlige forpliktelser.",
+            "Sosial identifikasjon krever ikke et ferdig avklart utdanningsvalg."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -7163,6 +7243,26 @@
             "Støtte og begrensninger kan eksistere samtidig."
           ],
           "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stigma_comparison_01",
+          "prompt": "I et forsøk favoriserer deltakere egen gruppe. En separat undersøkelse viser at en adgangsregel begrenser mulighetene for medlemmer av en bestemt kategori. Hva skiller perspektivene?",
+          "options": [
+            "Egen gruppefavorisering dokumenterer alene hele prosessen med strukturelt stigma.",
+            "Sosial identitetsteori kan belyse gruppefavorisering, mens stigmateori også undersøker status, makt og institusjonelle konsekvenser av kategorisering.",
+            "Institusjonelle adgangsregler er irrelevante for stigmateori dersom holdninger ikke er målt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En laboratoriepreferanse dokumenterer ikke alene diskriminerende institusjonell praksis.",
+            "Gruppevurderinger og strukturelle begrensninger må undersøkes særskilt.",
+            "Regler og maktforhold kan være sentrale i strukturelt stigma."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7400,6 +7500,26 @@
           "source_module_id": "fordypning_kollektiv_krise",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_comparison_01",
+          "prompt": "Et lokalsamfunn gjenoppretter transport og skoler, men innbyggernes utviklingsforløp varierer fortsatt. Hvordan kan de to forskningsperspektivene kombineres?",
+          "options": [
+            "Samfunnets gjenoppretting er et tilstrekkelig mål på alle innbyggernes tilpasning.",
+            "Individuelle tilpasningsforløp gjør samfunnets tjenester irrelevante.",
+            "Kollektiv kriseforskning kan undersøke gjenoppretting på flere samfunnsnivåer, mens resiliensforskning kan undersøke avgrensede tilpasningsforløp under belastning."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Et institusjonelt utfall sier ikke alene hvordan hver person har det.",
+            "Tilgjengelige tjenester kan inngå blant relevante beskyttelsesbetingelser.",
+            "Samfunns- og individdata kan knyttes sammen uten å behandle dem som samme utfall."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -7632,6 +7752,26 @@
             "Individuelle reaksjoner kan variere uten å avgjøre tiltakets kvalitet."
           ],
           "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tvangskontroll_comparison_01",
+          "prompt": "I en fiktiv tjenestestudie øker tilgang til praktisk støtte, og deltakerne opplever større handlingsmuligheter. Hvilke spørsmål må holdes atskilt?",
+          "options": [
+            "Stressvurdering kan belyse opplevde krav og ressurser, mens tvangskontrollperspektivet undersøker dokumenterte begrensninger og ansvar for skadelige handlinger.",
+            "Opplevd bedring dokumenterer alene at alle kontrollerende handlinger er opphørt.",
+            "Stressvurdering kan brukes til å fastsette hvem som har ansvar for de skadelige handlingene."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Opplevelse, faktisk handlingsrom og dokumenterte hendelser krever forskjellige opplysninger.",
+            "Bedre opplevelse er ikke alene dokumentasjon på faktisk sikkerhet.",
+            "En psykologisk modell avgjør ikke ansvar eller juridiske forhold."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7869,6 +8009,26 @@
           "source_module_id": "fordypning_kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_01",
+          "prompt": "To behandlinger gir sammenlignbare målte utfall. Den ene er kognitivt orientert, den andre psykodynamisk. Hva kreves for å sammenligne mulige virkningsmekanismer?",
+          "options": [
+            "Behandle like utfall som bevis for at de teoretiske mekanismene er identiske.",
+            "Undersøke de prosessene hver modell foreslår med egne mål og relevant tidsrekkefølge, uavhengig av sammenligningen av samlet utfall.",
+            "Tolke funnet som bekreftelse på alle historiske psykoanalytiske hypoteser."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Samme utfall kan oppstå gjennom ulike prosesser.",
+            "Behandlingsutfall og mekanismer er forskjellige empiriske spørsmål.",
+            "Moderne psykodynamisk behandling er ikke identisk med alle historiske hypoteser."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -8101,6 +8261,26 @@
             "Historiske sammenligninger må ta hensyn til samtidens organisering og kildenes karakter."
           ],
           "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_institusjoner_comparison_01",
+          "prompt": "Et historisk arkiv dokumenterer en endring i institusjonens organisering av sosial kontakt. Hvordan kan institusjonshistorie og biopsykososial modell utfylle hverandre?",
+          "options": [
+            "Institusjonens reglement dokumenterer direkte alle biologiske og psykologiske utfall.",
+            "Den biopsykososiale modellen kan erstatte daterte historiske kilder.",
+            "Historiske kilder belyser organiseringen, mens biopsykososiale hypoteser om helseutfall krever egne relevante data."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Regler dokumenterer ikke alene faktisk praksis eller helseutfall.",
+            "En modell er ikke en erstatning for historisk kildebelegg.",
+            "De to perspektivene kan knytte kontekst til forskningsspørsmål uten å utlede helseutfall fra organisatoriske dokumenter alene."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8337,6 +8517,26 @@
           "source_module_id": "fordypning_omsorg",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_omsorg_comparison_01",
+          "prompt": "Historiske reformdokumenter beskriver nye ansvarsforhold mellom institusjoner. Hvilken tilleggsanalyse er særlig relevant fra omsorgs- og behandlingsforskning?",
+          "options": [
+            "Undersøke om de dokumenterte organisatoriske endringene faktisk ga sammenhengende hjelp, med data om gjennomføring og pasienterfaringer.",
+            "Bruke reformens uttalte mål som fullstendig dokumentasjon på forbedret omsorg.",
+            "Erstatte all historisk dokumentasjon med én moderne tilfredshetsmåling."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Institusjonshistorie og omsorgsforskning belyser henholdsvis organisatoriske endringer og blant annet faktisk praksis og erfaring.",
+            "Planlagte endringer er ikke det samme som dokumentert gjennomføring.",
+            "En moderne måling kan ikke alene beskrive et historisk forløp."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -8570,6 +8770,26 @@
             "Antall kontakter avgjør ikke alene studiens relevans eller kvalitet."
           ],
           "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_comparison_01",
+          "prompt": "En fiktiv krisetjeneste rapporterer bedre opplevd trygghet ved første kontakt, men mangler data om videre henvisning og oppfølging. Hva belyser teorisammenligningen?",
+          "options": [
+            "Bedre opplevd trygghet dokumenterer at all videre oppfølging er gjennomført.",
+            "Trygghetsperspektivet kan belyse den første erfaringen, mens kriseintervensjon som tjenestefelt også krever undersøkelse av koordinering og kontinuitet.",
+            "Kriseintervensjon gjelder bare første kontakt og har ingen organisatorisk dimensjon."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Opplevelsen ved første kontakt er ikke dokumentasjon på senere hendelser.",
+            "Kortsiktig trygghet, faktisk sikkerhet og langsiktig tjenestekontinuitet er ulike evalueringsspørsmål.",
+            "Organisering, ansvar og videre oppfølging inngår i tjenesteperspektivet."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
