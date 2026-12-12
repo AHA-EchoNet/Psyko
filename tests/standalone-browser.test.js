@@ -1007,3 +1007,47 @@ for (const [name,engine,options] of [
   } finally {await browser.close();}
  });
 }
+
+for(const [name,engine,options] of [
+ ['Chromium',chromium,{viewport:{width:390,height:844},hasTouch:true}],
+ ['iPad WebKit',webkit,devices['iPad Pro 11']]
+]){
+ test(name+' guided Academy quiz repeats only missed questions and saves once',async()=>{
+  const browser=await engine.launch({headless:true});
+  try{
+   const page=await browser.newPage(options),errors=[];
+   page.on('pageerror',e=>errors.push(String(e)));
+   await page.goto(origin+'/');
+   await page.locator('[data-psych-nav="academy"]').click();
+   await page.locator('[data-open-study]').click();
+   const id=await page.locator('[data-study-next]').getAttribute('data-study-next');
+   const module=require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id===id);
+   const before=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-study-next]').click();
+   await page.locator('[data-lesson-phase="4"]').click();
+   const form=page.locator('#academy-quiz'),submit=form.locator('button[type="submit"]');
+   for(let i=0;i<module.questions.length;i++){
+    const q=module.questions[i],field=form.locator('[data-quiz-question="'+i+'"]');
+    assert.equal(await form.locator('[data-quiz-question]:visible').count(),1);
+    assert.ok(await field.isVisible());assert.ok(await submit.isDisabled());
+    await field.locator('input[value="'+(i===0?(q.correct+1)%q.options.length:q.correct)+'"]').check();
+    await submit.click();
+    assert.match(await field.locator('[data-academy-feedback]').innerText(),i===0?/Undersøk videre/:/^Riktig/);
+    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),before);
+    await form.locator('[data-quiz-next]').click();
+   }
+   assert.match(await form.locator('[data-quiz-round]').innerText(),/Repetisjon 1 · Spørsmål 1 av 1/);
+   assert.match(await form.locator('[data-quiz-progress]').innerText(),new RegExp((module.questions.length-1)+' av '+module.questions.length));
+   const missed=form.locator('[data-quiz-question="0"]');
+   assert.ok(await missed.isVisible());
+   await missed.locator('input[value="'+module.questions[0].correct+'"]').check();
+   await submit.click();
+   assert.match(await form.locator('#academy-result').innerText(),/Modulen er fullført/);
+   assert.equal(await page.evaluate(id=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_lesson'&&e.source_id===id).length,id),1);
+   assert.ok(await form.locator('[data-study-completion]').isVisible());
+   await form.locator('[data-study-continue]').click();
+   assert.match(await page.locator('[data-lesson-progress]').innerText(),/1 av 5/);
+   assert.deepEqual(errors,[]);
+  }finally{await browser.close();}
+ });
+}
