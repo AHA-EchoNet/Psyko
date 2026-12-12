@@ -457,7 +457,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-study-jump][aria-current="step"]').count(),1);
    await page.locator('[data-study-jump]').last().click();
    assert.equal(await page.locator('[data-study-chapter] details[open]').count(),1);
-   assert.ok(await page.locator('[data-study-chapter]').last().locator('details').evaluate(el=>el.open));
+   assert.ok(await page.locator('[data-study-chapter]').last().locator(':scope > details').evaluate(el=>el.open));
 
    const first=page.locator('[data-study-chapter]').first();
    assert.match(await first.locator('[data-study-chapter-progress]').innerText(),/1 av 9/);
