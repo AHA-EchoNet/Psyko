@@ -188,7 +188,7 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('#knowledge-count').innerText(),/112 fagoppføringer/);
    await page.locator('[data-knowledge-tutor]').click();
    assert.equal(await page.locator('#tutor-module option').count(),35);
-   assert.equal(await page.locator('[data-tutor-mode]').count(),7);
+   assert.equal(await page.locator('[data-tutor-mode]').count(),8);
    assert.equal(await page.locator('#tutor-module').inputValue(),'metode');
    assert.match(await page.locator('[data-tutor-recommendation]').innerText(),/Psykologi som vitenskap/);
    const tutorModules=["metode","kognisjon","laring","sosial","krise","helse","fordypning_atferd","fordypning_arbeidsminne","fordypning_motivasjon","fordypning_grupper","fordypning_sorg","fordypning_allianse","fordypning_klassifikasjon","fordypning_psykoanalyse","fordypning_trekk","fordypning_persepsjon","fordypning_tilknytning","fordypning_ensomhet","fordypning_krisetrygghet","fordypning_medvirkning","fordypning_bevissthet","fordypning_kognisjon","fordypning_humanisme","fordypning_emosjoner","fordypning_attribusjon","fordypning_stress","fordypning_sosial_laring","fordypning_identitet","fordypning_stigma","fordypning_kollektiv_krise","fordypning_tvangskontroll","fordypning_kognitiv_terapi","fordypning_institusjoner","fordypning_omsorg","fordypning_kriseintervensjon"];
@@ -249,13 +249,30 @@ for(const [name,engine,options] of [
    }
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
 
+   for(const m of transferModules){
+    await page.locator('#tutor-module').selectOption(m.id);
+    await page.locator('[data-tutor-mode="comparison"]').click();
+    if(!m.comparison_questions?.length){assert.match(await page.locator('#tutor-content').innerText(),/ennå ikke tilgjengelige/);continue;}
+    for(const [index,q] of m.comparison_questions.entries()){
+     assert.equal(await page.locator('[data-tutor-question-count]').innerText(),'Spørsmål '+(index+1)+' av '+m.comparison_questions.length);
+     assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),q.prompt);
+     assert.ok(await page.locator('[data-tutor-next-question]').isDisabled());
+     await page.locator('input[name="tutor_answer"][value="'+((q.correct+1)%3)+'"]').check();
+     assert.match(await page.locator('[data-tutor-feedback]').innerText(),/Vurder dette videre/);
+     await page.locator('input[name="tutor_answer"][value="'+q.correct+'"]').check();
+     assert.match(await page.locator('[data-tutor-feedback]').innerText(),/^Riktig/);
+     await page.locator('[data-tutor-next-question]').click();
+    }
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
    const practiceProfile=await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile());
    assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,70);
    assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,105);
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='comparison').practiced,12);
    assert.equal(practiceProfile.areas.filter(a=>a.mastered).length,0);
    assert.equal(practiceProfile.advanced.earned,0);
    await page.locator('[data-psych-back="academy"]').click();
-   assert.equal(await page.locator('[data-profile-level]').count(),3);
+   assert.equal(await page.locator('[data-profile-level]').count(),4);
    assert.match(await page.locator('[data-profile-level="transfer"] [data-profile-level-count]').innerText(),/^70 av 70/);
    await page.locator('[data-profile-areas] summary').click();
    assert.equal(await page.locator('[data-profile-area]:visible').count(),6);

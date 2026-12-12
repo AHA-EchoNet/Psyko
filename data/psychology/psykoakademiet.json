@@ -220,6 +220,26 @@
           "source_module_id": "metode",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "metode_comparison_01",
+          "prompt": "Et spørreskjema gir fem tydelige faktorer og stabile skårer. Hvordan utfyller psykometri og femfaktormodellen hverandre i vurderingen?",
+          "options": [
+            "Trekkmodellen gir en hypotese om dimensjonene, mens psykometri undersøker evidens for målingen og bruken.",
+            "Trekkmodellen dokumenterer automatisk validiteten til alle skjemaer med fem faktorer.",
+            "Psykometri kan bare undersøke om personer har stabile trekk, ikke måleegenskaper."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Modellen og måleundersøkelsen besvarer forskjellige, utfyllende spørsmål.",
+            "Antall faktorer er ikke alene tilstrekkelig validitetsevidens.",
+            "Psykometri undersøker blant annet reliabilitet og validitet."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -439,6 +459,26 @@
             "Et samlet gjennomsnitt kan skjule kontekstavhengige forskjeller."
           ],
           "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "kognisjon_comparison_01",
+          "prompt": "Deltakere får prisanslag fra egen eller fremmed gruppe, og anslagene begynner på ulike tall. Hvordan skiller heuristikkforskning og sosial identitetsteori seg her?",
+          "options": [
+            "Begge teoriene forutsetter at alle vurderinger skyldes gruppetilhørighet.",
+            "Heuristikkforskning kan undersøke tallankeret, mens sosial identitetsteori kan undersøke betydningen av avsenderens gruppetilhørighet.",
+            "Sosial identitetsteori undersøker bare tallankre, mens heuristikkforskning bare undersøker gruppenormer."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Gruppetilhørighet er ikke den eneste mulige forklaringen.",
+            "Perspektivene gir forskjellige hypoteser som kan undersøkes samtidig.",
+            "Alternativet bytter om de sentrale forklaringsspørsmålene."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -661,6 +701,26 @@
           "source_module_id": "laring",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "laring_comparison_01",
+          "prompt": "Et kurs kombinerer gjenhentingsøving med selvvalgte oppgaver. Hvilke to utfall er særlig relevante når teoriene sammenlignes?",
+          "options": [
+            "Bare antall gjennomførte oppgaver, som fullstendig mål på begge prosesser.",
+            "Bare resultatet straks etter øvingen, som direkte mål på begge teoriene.",
+            "Senere gjenhenting av kunnskap og opplevd motivasjonskvalitet eller autonomi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Gjennomføring alene viser verken retensjon eller begrunnelsen for handling.",
+            "Umiddelbar prestasjon måler ikke alene langtidsbevaring eller motivasjon.",
+            "Hukommelsesforskningen og selvbestemmelsesteorien belyser forskjellige sider av læring."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -878,6 +938,26 @@
             "Et avgrenset utvalg og forsøk støtter ikke en slik samfunnsdiagnose."
           ],
           "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "sosial_comparison_01",
+          "prompt": "To like store flertall har ulik innflytelse på deltakere avhengig av gruppetilhørighet. Hvordan kan konformitetsforskning og sosial identitetsteori kombineres?",
+          "options": [
+            "Undersøke svarendring under flertallspress og om gruppeidentifikasjon bidrar til forskjellen.",
+            "Tolke alle svarendringer som stabile personlighetstrekk.",
+            "Anse de to perspektivene som identiske fordi begge undersøker grupper."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Konformitetsmål og identifikasjonsmål kan bidra til å skille mulige prosesser.",
+            "Situasjonsendring gir ikke alene evidens for et stabilt trekk.",
+            "Perspektivene overlapper, men har ulike forklaringsspørsmål."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -1098,6 +1178,26 @@
           "source_module_id": "krise",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "krise_comparison_01",
+          "prompt": "En studie finner endrede vurderinger av mestringsmuligheter etter en belastning. Hvordan skiller stressvurderingsmodellen seg fra resiliensforskningen?",
+          "options": [
+            "Begge kan måles uttømmende ved én enkelt vurdering av humøret.",
+            "Stressvurdering undersøker blant annet krav og ressurser i situasjonen, mens resiliens krever avgrensede mål på tilpasning under belastning over tid.",
+            "Resiliens handler bare om medfødte egenskaper, mens stress alltid skyldes tanker."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En humørmåling dekker ikke disse konstruksjonene.",
+            "Perspektivene har ulike tidslige og analytiske tyngdepunkter.",
+            "Begge perspektiver tar også hensyn til omgivelser og ressurser."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -1313,6 +1413,26 @@
             "En hypotese om samspill kan testes ved å undersøke betingede sammenhenger."
           ],
           "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "helse_comparison_01",
+          "prompt": "Et prosjekt undersøker arbeidsvilkår, søvn og opplevd mening. Hvilken rolle kan humanistisk psykologi ha ved siden av den biopsykososiale modellen?",
+          "options": [
+            "Erstatte alle biologiske og sosiale data med én generell vurdering av mening.",
+            "Fastslå at alle observerte sammenhenger har én humanistisk årsak.",
+            "Gi mer presise spørsmål om erfaring og mening innenfor et prosjekt som også undersøker biologiske og sosiale forhold."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Erfaringsdata gjør ikke andre forklaringsnivåer overflødige.",
+            "Et perspektiv er ikke alene dokumentasjon på en felles årsak.",
+            "Perspektivene kan utfylle hverandre uten at ett forklaringsnivå erstatter alle andre."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -1549,6 +1669,26 @@
           "source_module_id": "fordypning_atferd",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_atferd_comparison_01",
+          "prompt": "En elev lærer en løsning ved å se en annen, og gjentar den senere når egne forsøk gir et bestemt utfall. Hvordan skiller operant analyse og sosial læring seg?",
+          "options": [
+            "Sosial læring kan belyse observasjonen av modellen, mens operant analyse kan belyse virkningen av egne konsekvenser på senere handlinger.",
+            "Begge krever at eleven først selv mottar en forsterkende konsekvens.",
+            "Operant analyse og sosial læring kan ikke belyse samme handlingsforløp."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observasjon og egne konsekvenser kan bidra på forskjellige stadier.",
+            "Observasjonslæring forutsetter ikke alltid egne tidligere konsekvenser.",
+            "Flere prosesser kan inngå i samme forløp."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -1783,6 +1923,26 @@
           "source_module_id": "fordypning_arbeidsminne",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_arbeidsminne_comparison_01",
+          "prompt": "En elev presterer svakere under samtidig talloppbevaring, men husker stoffet godt en uke senere. Hvilket skille mellom teoriene er relevant?",
+          "options": [
+            "Arbeidsminnemodellen forutsier nødvendigvis identiske resultater på alle senere prøver.",
+            "Arbeidsminnemodellen belyser samtidige bearbeidingskrav, mens gjenhentingsforskning belyser senere tilgang til kunnskap.",
+            "Gjenhentingsforskning handler bare om å holde tall tilgjengelige i øyeblikket."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En samtidig oppgave avgjør ikke alene langtidsbevaring.",
+            "Prestasjon under belastning og senere retensjon er forskjellige utfall.",
+            "Gjenhentingsforskning undersøker også læring over tidsintervaller."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -2014,6 +2174,26 @@
             "Et kontrollert opplegg kan bidra til å skille støttevirkning fra alternative forklaringer."
           ],
           "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_motivasjon_comparison_01",
+          "prompt": "En student tror hun kan løse en oppgave, men opplever at hun gjør den under press. Hvordan beskrives dette med mestringstro og selvbestemmelsesteori?",
+          "options": [
+            "Høy mestringstro beviser at motivasjonen er selvbestemt.",
+            "Lav autonomi betyr at studenten nødvendigvis mangler ferdigheter.",
+            "Høy forventning om oppgavemestring kan eksistere sammen med lav opplevd autonomi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tro på egen utførelse avgjør ikke hvorfor man handler.",
+            "Opplevd press er ikke et direkte ferdighetsmål.",
+            "Mestringsforventning og opplevd eierskap er forskjellige dimensjoner."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2250,6 +2430,26 @@
           "source_module_id": "fordypning_grupper",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_grupper_comparison_01",
+          "prompt": "En deltaker endrer vurdering når gruppetilhørigheten endres, mens en trekkmåling er stabil. Hvordan kan teoriene utfylle hverandre?",
+          "options": [
+            "Trekkmodellen beskriver mønstre i individuelle forskjeller, mens sosial identitetsteori kan undersøke den situasjonsavhengige gruppeeffekten.",
+            "Stabile trekk utelukker enhver situasjonsavhengig endring.",
+            "Endret vurdering beviser at personlighetstrekk ikke finnes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Relativt stabile forskjeller kan sameksistere med situasjonseffekter.",
+            "Stabilitet i et trekkmål innebærer ikke identisk atferd i alle situasjoner.",
+            "En situasjonseffekt motbeviser ikke en hel målemodell."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -2483,6 +2683,26 @@
           "source_module_id": "fordypning_sorg",
           "editorial_state": "draft_not_independently_reviewed"
         }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sorg_comparison_01",
+          "prompt": "En person veksler mellom minner om et tap og praktiske oppgaver. Samtidig undersøkes fungering i arbeid og relasjoner over tid. Hva skiller modellene?",
+          "options": [
+            "Begge krever at savnet forsvinner før praktisk fungering kan bedres.",
+            "Dobbelprosessmodellen belyser vekslingen mellom orienteringer, mens resiliensforskning undersøker avgrensede tilpasningsforløp.",
+            "Resiliensforskning erstatter behovet for å undersøke variasjon i sorgreaksjoner."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Verken modellen eller eksemplet krever en slik fast rekkefølge.",
+            "Modellene har ulike, men delvis overlappende forskningsspørsmål.",
+            "Tilpasningsmål gir ikke en komplett beskrivelse av sorgopplevelsen."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
       ]
     },
     {
@@ -2714,6 +2934,26 @@
             "Bordins modell omfatter bånd, mål og oppgaver som ulike sider."
           ],
           "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_allianse_comparison_01",
+          "prompt": "En studie av kognitiv terapi måler både gjennomføring av behandlingsoppgaver og samarbeid om mål. Hvilken analytisk forskjell er viktig?",
+          "options": [
+            "God allianse dokumenterer alene effekten av alle kognitive teknikker.",
+            "Kognitiv terapi innebærer at samarbeid om mål ikke har faglig relevans.",
+            "Kognitiv terapi beskriver behandlingsmodeller og metoder, mens alliansebegrepet beskriver samarbeidet, også på tvers av terapiretninger."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En allianseskår beviser ikke virkningen av en bestemt teknikk.",
+            "Samarbeid kan være relevant også i kognitiv terapi.",
+            "Metode og samarbeid kan undersøkes som egne, muligens samvirkende forhold."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
