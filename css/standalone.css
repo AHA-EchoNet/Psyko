@@ -479,3 +479,20 @@ button { cursor: pointer; }
 .psykorom-app [data-study-completion] { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
 .psykorom-app [data-study-completion][hidden] { display:none!important; }
 @media(max-width:640px) { .psyko-study-route { grid-template-columns:minmax(0,1fr); } }
+
+/* Guided Academy lesson: keep all content mounted while switching phases. */
+.psyko-guided-lesson { max-width:800px; margin-inline:auto; }
+.psyko-lesson-phases { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:6px; margin-top:10px; }
+.psyko-lesson-phases button { display:grid; justify-items:center; align-content:center; gap:7px; min-width:0; min-height:76px; padding:6px 3px; border:1px solid transparent; border-bottom:2px solid var(--psyche-border); color:var(--psyche-text); background:transparent; font:inherit; font-size:clamp(11px,1.4vw,15px); overflow-wrap:anywhere; }
+.psyko-lesson-phases button span { display:grid; place-items:center; width:32px; height:32px; border:1px solid #435879; border-radius:50%; }
+.psyko-lesson-phases button[aria-current=step] { background:#19283c; border-bottom-color:#83e0d6; border-radius:8px; font-weight:700; }
+.psyko-lesson-phases button[aria-current=step] span { background:#244c50; color:#a7f1e5; border-color:#83e0d6; }
+.psyko-guided-lesson [data-lesson-section][hidden],.psyko-guided-lesson .psyko-lesson-nav [hidden] { display:none!important; }
+.psyko-guided-lesson [data-lesson-section] { min-width:0; display:grid; gap:18px; }
+.psyko-guided-lesson [data-lesson-section] h4 { scroll-margin-top:90px; }
+.psyko-guided-lesson [data-lesson-progress] { margin:0; color:var(--psyche-muted); font-size:14px; }
+.psyko-guided-lesson [data-lesson-all] { justify-self:start; min-height:44px; }
+.psyko-lesson-nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+.psyko-lesson-nav button { min-height:48px; }
+.psyko-lesson-nav button:disabled { opacity:.45; }
+@media(max-width:380px){.psyko-lesson-phases{grid-template-columns:repeat(3,minmax(0,1fr));}}
