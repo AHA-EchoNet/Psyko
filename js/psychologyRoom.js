@@ -842,7 +842,7 @@
   }
 
 
-  function bindInnerMapCanvas() {
+  function bindInnerMapCanvas(onSelect = () => {}) {
     /** @type {NodeListOf<HTMLButtonElement>} */ (document.querySelectorAll("[data-psych-map-drag]")).forEach((button) => {
       const id = button.dataset.psychMapDrag;
       const stage = button.closest(".psychology-room-map-stage");
@@ -886,11 +886,14 @@
         if (!drag || event.pointerId !== drag.pointerId) return;
         const current = drag;
         drag = null;
+        if (!current.moved) onSelect(id);
         if (current.moved && !setInnerMapPosition(id, current.x, current.y).ok) {
           window.showToast?.("Kunne ikke lagre plasseringen.");
           renderInnerMap();
         }
       });
+      button.addEventListener("focus", () => onSelect(id));
+      button.addEventListener("click", event => { if (event.detail === 0) onSelect(id); });
       button.addEventListener("pointercancel", () => {
         if (!drag) return;
         drag = null;
@@ -1006,8 +1009,9 @@
     });
   }
 
-  function renderInnerMap() {
+  function renderInnerMap(initial = {}) {
     setActiveSection("profile", "inner-map");
+    const returnTo = typeof initial.returnTo === "string" && initial.returnTo.startsWith("theme:") ? initial.returnTo : "profile";
     const selected = getInnerMapModel();
     const selectedIds = new Set(selected.map((entry) => entry.id));
     const available = getWorkbenchEntries().filter((entry) => !selectedIds.has(entry.id));
@@ -1052,7 +1056,7 @@
       escapeHtml(String(entry.created_at || "").slice(0, 10)) + '</span><strong>' +
       escapeHtml(entry.situation.slice(0, 110)) +
       '</strong><span>Legg i kartet +</span></button>').join("");
-    setContent(shell(backButton("profile") +
+    setContent(shell(backButton(returnTo) +
       '<section class="psychology-room-section psychology-room-inner-map">' +
       '<div class="psychology-room-eyebrow">MITT PERSONLIGE KART</div>' +
       '<h3>Mitt indre kart</h3>' +
@@ -1061,6 +1065,7 @@
       '</strong><span>av 16 mulige refleksjoner i kartet</span></div>' +
       '<nav class="psyko-map-toolbar" aria-label="Kartverktøy">' + [["map","Kart","inner-map"],["notes","Legg til","workbench"],["links","Forbindelser","relationships"],["groups","Temagrupper","tools"],["timeline","Tidslinje","life"],["details","Refleksjoner","journal"]].map(([id,title,mark])=>'<button type="button" data-map-panel="' + id + '" aria-pressed="false"><span class="psyko-map-toolbar-mark" aria-hidden="true">' + workspaceMark(mark) + '</span><span>' + title + '</span></button>').join("") + '</nav>' +
       (renderInnerMapCanvas(selected, links, caseTitle) || '<div class="psyko-map-empty"><span aria-hidden="true">' + workspaceMark("inner-map") + '</span><strong>Kartet er tomt</strong><p>Legg til en refleksjon for å begynne.</p></div>') +
+      '<section class="psyko-map-inspector" data-map-inspector aria-label="Valgt refleksjon" hidden></section>' +
       '<div class="psyko-map-panel" data-map-content="groups" hidden>' + renderInnerMapGroups(selected, caseTitle) + '</div>' +
       '<div class="psyko-map-panel" data-map-content="timeline" hidden>' + renderInnerMapTimeline() + '</div>' +
       '<div class="psyko-map-panel" data-map-content="details" hidden>' + (cards || '<div class="psychology-room-inner-empty"><strong>Et tomt kart er også et godt utgangspunkt.</strong><p>Ingen refleksjoner legges inn automatisk. Velg en lagret situasjon eller opprett en ny.</p></div>') + '</div>' +
@@ -1091,8 +1096,35 @@
       tools.forEach(tool => tool.setAttribute("aria-pressed", String(tool.dataset.mapPanel === id)));
     };
     tools.forEach(tool => tool.addEventListener("click", () => selectPanel(tool.dataset.mapPanel)));
-    selectPanel(activeMapPanel || (selected.length ? "map" : "notes"));
-    bindInnerMapCanvas();
+    selectPanel(initial.picked && selectedIds.has(initial.picked) ? "map" : activeMapPanel || (selected.length ? "map" : "notes"));
+    const inspector = document.querySelector("[data-map-inspector]");
+    function selectNode(id) {
+      if (!selectedIds.has(id)) return;
+      document.querySelectorAll("[data-psych-map-drag]").forEach(node => node.setAttribute("aria-pressed", String(node.dataset.psychMapDrag === id)));
+      inspector.hidden = false;
+      const group = getInnerMapAssignments()[id];
+      inspector.innerHTML = '<div><small>VALGT REFLEKSJON</small><h4>' + escapeHtml(caseTitle.get(id) || "Min refleksjon") + '</h4></div>' +
+        '<div class="psyko-map-inspector-actions"><button type="button" class="psychology-room-primary" data-map-open>Åpne notatet</button>' +
+        (group && getInnerMapGroups().some(g => g.id === group) ? '<button type="button" class="psychology-room-back" data-map-theme>Åpne temaløpet</button>' : '') +
+        (selected.length > 1 ? '<button type="button" class="psychology-room-back" data-map-connect>Koble til en annen</button>' : '') +
+        '<button type="button" class="psychology-room-back" data-map-clear>Lukk valg</button></div>';
+      inspector.querySelector("[data-map-open]").addEventListener("click", () => renderWorkbenchEntry(id, "inner-map"));
+      inspector.querySelector("[data-map-theme]")?.addEventListener("click", () => renderThemeJourney(group, "experience", id));
+      inspector.querySelector("[data-map-connect]")?.addEventListener("click", () => {
+        selectPanel("links");
+        const form = document.getElementById("psychologyRoomLinkForm");
+        if (form) { form.querySelector('[name="from"]').value = id; form.querySelector('[name="to"]').focus(); }
+      });
+      inspector.querySelector("[data-map-clear]").addEventListener("click", () => {
+        inspector.hidden = true;
+        inspector.replaceChildren();
+        document.querySelectorAll("[data-psych-map-drag]").forEach(node => node.setAttribute("aria-pressed", "false"));
+        tools.find(tool => tool.dataset.mapPanel === "map")?.focus();
+      });
+    }
+    document.querySelectorAll("[data-psych-map-drag]").forEach(node => node.setAttribute("aria-pressed", "false"));
+    bindInnerMapCanvas(selectNode);
+    if (initial.picked) selectNode(initial.picked);
     bindInnerMapGroups();
     document.querySelectorAll("[data-psych-map-add], [data-psych-map-remove]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -1425,13 +1457,14 @@
     const current=THEME_STAGES.find(s=>s[0]===stage)||THEME_STAGES[0];
     const index=THEME_STAGES.indexOf(current);
     const entry=notes.find(n=>n.id===selectedId)||notes[0];
+    const noteIndex=notes.findIndex(n=>n.id===entry?.id);
     const back=themeReturn(groupId,current[0],entry?.id||"");
     const count=notes.length;
     const links=[...new Set(notes.flatMap(reflectionTheoryIds))];
     const followCount=notes.reduce((n,e)=>n+reflectionContinuation(e).count,0);
     const noteLabel=n=>n.situation.slice(0,100)||"Refleksjon";
     const date=n=>{const d=Date.parse(n.created_at||"");return Number.isFinite(d)?String(n.created_at).slice(0,10):"Ukjent dato";};
-    const noteSelect=entry?`<label for="theme-note">Velg refleksjon (${notes.findIndex(n=>n.id===entry.id)+1} av ${count})</label><select id="theme-note">${notes.map(n=>`<option value="${escapeHtml(n.id)}" ${n.id===entry.id?"selected":""}>${escapeHtml(date(n)+" · "+noteLabel(n))}</option>`).join("")}</select>`:"";
+    const noteSelect=entry?`<div class="theme-note-switch"><label for="theme-note">Refleksjon ${noteIndex+1} av ${count}</label><div class="theme-note-controls"><button type="button" class="psychology-room-back" data-theme-note-step="-1" aria-label="Forrige refleksjon" ${noteIndex===0?"disabled":""}>←</button><select id="theme-note">${notes.map(n=>`<option value="${escapeHtml(n.id)}" ${n.id===entry.id?"selected":""}>${escapeHtml(date(n)+" · "+noteLabel(n))}</option>`).join("")}</select><button type="button" class="psychology-room-back" data-theme-note-step="1" aria-label="Neste refleksjon" ${noteIndex===count-1?"disabled":""}>→</button></div></div>`:"";
     const paragraph=(label,value)=>`<div class="theme-field"><h5>${label}</h5><p>${escapeHtml(typeof value==="string"&&value.trim()?value:"Ikke skrevet")}</p></div>`;
     let content="";
     if(!entry)content='<p>Ingen refleksjoner er knyttet til denne gruppen. Legg til en refleksjon fra Mitt indre kart.</p><button type="button" class="psychology-room-primary" data-theme-map>Åpne Mitt indre kart</button>';
@@ -1444,17 +1477,25 @@
       content=noteSelect+paragraph("Siste refleksjon om forståelse",c.newView)+paragraph("Siste valgte neste steg",c.step)+`<p>${c.count} tidligere oppfølginger. Et tomt neste steg betyr ikke at temaet er ferdig.</p><button type="button" class="psychology-room-primary" data-theme-followup>Legg til en oppfølging →</button>`;
     }else{
       const c=reflectionContinuation(entry);
-      content=noteSelect+paragraph("Første forståelse",entry.thoughts)+paragraph("Sist skrevne nye forståelse",c.newView)+`<h4>Undersøk din egen forståelse</h4><p>Hva har endret seg? Hva taler imot den første forståelsen? Hva mangler du opplysninger om? Du kan la en motsetning stå åpen.</p><button type="button" class="psychology-room-primary" data-theme-followup>Skriv dine egne tanker i en oppfølging →</button><button type="button" class="psychology-room-back" data-theme-open>Les alle tidligere oppfølginger</button>`;
+      content=noteSelect+paragraph("Situasjonen",entry.situation)+paragraph("Første forståelse",entry.thoughts)+paragraph("Sist skrevne nye forståelse",c.newView)+`<h4>Undersøk din egen forståelse</h4><p>Hva har endret seg? Hva taler imot den første forståelsen? Hva mangler du opplysninger om? Du kan la en motsetning stå åpen.</p><button type="button" class="psychology-room-primary" data-theme-followup>Skriv dine egne tanker i en oppfølging →</button><button type="button" class="psychology-room-back" data-theme-open>Les alle tidligere oppfølginger</button>${notes.length>1?`<section class="theme-compare"><h4>Sammenlign to refleksjoner</h4><p>Velg en annen refleksjon i samme temagruppe. Du avgjør selv hvilke likheter, forskjeller eller åpne spørsmål som er relevante.</p><label for="theme-compare-note">Sammenlign med</label><select id="theme-compare-note"><option value="">Velg refleksjon</option>${notes.filter(n=>n.id!==entry.id).map(n=>`<option value="${escapeHtml(n.id)}">${escapeHtml(date(n)+" · "+noteLabel(n))}</option>`).join("")}</select><div data-theme-comparison></div></section>`:""}`;
     }
-    setContent(shell(backButton("theme-journeys")+`<section class="theme-journey"><div class="psychology-room-eyebrow">MITT PSYKO · TEMALØP</div><h3>${escapeHtml(group.label)}</h3><p class="psychology-room-muted" data-theme-summary>${count} refleksjoner · ${links.length} fagperspektiver · ${followCount} oppfølginger</p><nav class="theme-stages" aria-label="Velg del av temaløpet">${THEME_STAGES.map(([id,label],i)=>`<button type="button" data-theme-stage="${id}" aria-current="${id===current[0]?"step":"false"}"><span>${i+1}</span>${label}</button>`).join("")}</nav><section class="theme-focus" aria-labelledby="theme-stage-title"><p class="psychology-room-eyebrow">Del ${index+1} av 4 · valgfri rekkefølge</p><h4 id="theme-stage-title" tabindex="-1">${current[2]}</h4>${content}</section><div class="theme-navigation">${index>0?`<button type="button" class="psychology-room-back" data-theme-stage="${THEME_STAGES[index-1][0]}">← Forrige</button>`:""}${index<3?`<button type="button" class="psychology-room-primary" data-theme-stage="${THEME_STAGES[index+1][0]}">Neste perspektiv →</button>`:'<button type="button" class="psychology-room-back" data-theme-list>Til alle temaløp</button>'}</div><p class="psychology-room-privacy">Ingen ny lagring eller automatisk deling. Refleksjonene tilhører fortsatt Tankeverkstedet.</p></section>`));
+    setContent(shell(backButton("theme-journeys")+`<section class="theme-journey"><div class="psychology-room-eyebrow">MITT PSYKO · TEMALØP</div><h3>${escapeHtml(group.label)}</h3><p class="psychology-room-muted" data-theme-summary>${count} refleksjoner · ${links.length} fagperspektiver · ${followCount} oppfølginger</p><div class="theme-context-actions"><button type="button" class="psychology-room-back" data-theme-map>Se temaet i kartet →</button></div><nav class="theme-stages" aria-label="Velg del av temaløpet">${THEME_STAGES.map(([id,label],i)=>`<button type="button" data-theme-stage="${id}" aria-current="${id===current[0]?"step":"false"}"><span>${i+1}</span>${label}</button>`).join("")}</nav><section class="theme-focus" aria-labelledby="theme-stage-title"><p class="psychology-room-eyebrow">Del ${index+1} av 4 · valgfri rekkefølge</p><h4 id="theme-stage-title" tabindex="-1">${current[2]}</h4>${content}</section><div class="theme-navigation">${index>0?`<button type="button" class="psychology-room-back" data-theme-stage="${THEME_STAGES[index-1][0]}">← Forrige</button>`:""}${index<3?`<button type="button" class="psychology-room-primary" data-theme-stage="${THEME_STAGES[index+1][0]}">Neste perspektiv →</button>`:'<button type="button" class="psychology-room-back" data-theme-list>Til alle temaløp</button>'}</div><p class="psychology-room-privacy">Ingen ny lagring eller automatisk deling. Refleksjonene tilhører fortsatt Tankeverkstedet.</p></section>`));
     bindBack();
     document.querySelectorAll("[data-theme-stage]").forEach(button=>button.addEventListener("click",()=>{renderThemeJourney(groupId,button.dataset.themeStage,entry?.id);document.getElementById("theme-stage-title")?.focus();}));
-    document.getElementById("theme-note")?.addEventListener("change",event=>renderThemeJourney(groupId,current[0],event.target.value));
+    const changeNote=id=>{renderThemeJourney(groupId,current[0],id);document.getElementById("theme-note")?.focus();};
+    document.getElementById("theme-note")?.addEventListener("change",event=>changeNote(event.target.value));
+    document.querySelectorAll("[data-theme-note-step]").forEach(button=>button.addEventListener("click",()=>{const next=notes[noteIndex+Number(button.dataset.themeNoteStep)];if(next)changeNote(next.id);}));
+    document.getElementById("theme-compare-note")?.addEventListener("change",event=>{
+      const host=document.querySelector("[data-theme-comparison]"),other=themeNotes(groupId).find(n=>n.id===event.target.value&&n.id!==entry?.id);
+      const fresh=themeNotes(groupId).find(n=>n.id===entry?.id);
+      if(!fresh||!other){host.innerHTML="";return;}
+      host.innerHTML='<div class="theme-compare-grid">'+[fresh,other].map(n=>{const c=reflectionContinuation(n);return '<article><h5>'+escapeHtml(date(n))+'</h5>'+paragraph("Situasjon",n.situation)+paragraph("Første forståelse",n.thoughts)+paragraph("Sist skrevne nye forståelse",c.newView)+paragraph("Siste valgte neste steg",c.step)+'</article>';}).join("")+'</div><p>Dette er dine egne tidligere formuleringer. Ingen automatisk sammenligning eller konklusjon.</p>';
+    });
     document.querySelectorAll("[data-theme-open]").forEach(button=>button.addEventListener("click",()=>renderWorkbenchEntry(entry.id,back)));
     document.querySelector("[data-theme-followup]")?.addEventListener("click",()=>renderWorkbenchEntry(entry.id,back,true));
     document.querySelector("[data-theme-lenses]")?.addEventListener("click",()=>{const ids=reflectionTheoryIds(entry).map(id=>modules.find(m=>m.theory===id)?.id).filter(Boolean);renderReflectionLenses(entry.id,back,ids[0]||"",ids[1]||"");});
     document.querySelectorAll("[data-theme-module]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.themeModule);if(m)renderAcademyModule(m,back);}));
-    document.querySelector("[data-theme-map]")?.addEventListener("click",renderInnerMap);
+    document.querySelectorAll("[data-theme-map]").forEach(button=>button.addEventListener("click",()=>renderInnerMap({picked:entry?.id||"",returnTo:back})));
     document.querySelector("[data-theme-list]")?.addEventListener("click",renderThemeJourneys);
   }
 
@@ -2061,10 +2102,14 @@
       return;
     }
     const completed = academyCompleted();
+    const chapters=dataCache?.theoryChapters||[];
+    const ordered=(dataCache?.academyStudy?.chapters||[]).flatMap(c=>c.module_ids).map(id=>findById(modules,id)).filter(Boolean);
+    const next=(ordered.length?ordered:modules).find(m=>!completed.has(m.id));
     setContent(shell(backButton()+`<section class="psychology-room-section academy-intro">
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · GRUNN- OG FORDYPNINGSMODULER</div>
       <h3>Psykologi som fag</h3><p>Selvstudium gjennom fagstoff, fiktive eksempler og kunnskapskontroll. Dette er ikke en formell utdanning eller klinisk vurdering.</p>
       <label>Fullførte fagmoduler: ${completed.size} av ${modules.length}<progress max="${modules.length || 1}" value="${completed.size}"></progress></label>
+      ${next?`<button type="button" class="psychology-room-primary" data-academy-continue="${escapeHtml(next.id)}">Fortsett: ${escapeHtml(next.title)} →</button>`:""}
       <p class="psychology-room-muted">Bare fullførte moduler lagres lokalt, ikke svaralternativene dine. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
@@ -2073,9 +2118,11 @@
       <button type="button" class="psychology-room-back" data-open-lab="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("lab")}</span><span>Psykologilaboratoriet →</span></button>
       ${dataCache?.academyExams?.length?`<button type="button" class="psychology-room-back" data-open-exams="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("tests")}</span><span>Kapittelprøver →</span></button>`:""}
       </div>
+      <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <section class="academy-directory" aria-label="Finn en fagmodul"><h4>Finn en fagmodul</h4><div class="research-filters"><label>Fagområde<select id="academy-chapter-filter"><option value="">Alle seks fagområder</option>${(dataCache?.theoryChapters||[]).map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.title)}</option>`).join("")}</select></label><label>Progresjon<select id="academy-status-filter"><option value="">Alle moduler</option><option value="remaining">Ikke fullført</option><option value="completed">Fullført</option></select></label></div><p data-academy-filter-count role="status"></p>
       <section class="academy-grid">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section><p data-academy-empty hidden>Ingen moduler samsvarer med filteret.</p></section>`));
     bindBack();
+    document.querySelector("[data-academy-continue]")?.addEventListener("click",()=>{if(next)renderAcademyModule(next);});
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
@@ -2084,6 +2131,7 @@
     const chapterFilter=document.getElementById("academy-chapter-filter"),statusFilter=document.getElementById("academy-status-filter");
     const updateDirectory=()=>{
       let visible=0;
+      document.querySelectorAll("[data-academy-chapter]").forEach(button=>button.setAttribute("aria-pressed",String(chapterFilter.value===button.dataset.academyChapter)));
       document.querySelectorAll("[data-academy-module]").forEach(button=>{
         const m=findById(modules,button.dataset.academyModule),done=m&&completed.has(m.id);
         const matches=m&&(!chapterFilter.value||m.chapter===chapterFilter.value)&&(!statusFilter.value||(statusFilter.value==="completed"?done:!done));
@@ -2092,6 +2140,7 @@
       document.querySelector("[data-academy-filter-count]").textContent=visible+" av "+modules.length+" fagmoduler";
       document.querySelector("[data-academy-empty]").hidden=visible>0||modules.length===0;
     };
+    document.querySelectorAll("[data-academy-chapter]").forEach(button=>button.addEventListener("click",()=>{chapterFilter.value=chapterFilter.value===button.dataset.academyChapter?"":button.dataset.academyChapter;updateDirectory();}));
     chapterFilter.addEventListener("change",updateDirectory);statusFilter.addEventListener("change",updateDirectory);updateDirectory();
     document.querySelectorAll("[data-academy-module]").forEach(button=>button.addEventListener("click",()=>{
       const module=modules.find(m=>m.id===button.dataset.academyModule);
@@ -2304,9 +2353,14 @@
     const questions=module.questions || [];
     const phenomenon=findById(dataCache?.phenomena || [],module.phenomenon);
     const tool=findById(dataCache?.tools || [],module.tool);
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail">
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail" data-lesson-root>
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
       <p>${escapeHtml(module.goal)}</p>
+      ${renderChapterIllustration(module.chapter)}
+      <div class="psyko-lesson-navigation" data-lesson-navigation>
+        <div class="psyko-lesson-top"><button type="button" class="psychology-room-primary" data-lesson-mode aria-pressed="false">Start fagreise →</button><span data-lesson-position aria-live="polite" hidden></span></div>
+        <div data-lesson-controls hidden><progress data-lesson-progress aria-label="Posisjon i fagreisen" max="1" value="1"></progress><div class="psyko-lesson-controls"><button type="button" data-lesson-prev>← Forrige</button><label>Gå til steg<select data-lesson-select></select></label><button type="button" data-lesson-next>Neste →</button></div></div>
+      </div>
       ${reading ? [["Kjerneidé",reading.idea],["Hvordan undersøkes dette?",reading.method],["Begrensninger",reading.limit]].map(([title,value])=>`<section><h4>${title}</h4><p>${escapeHtml(value)}</p></section>`).join("") : "<p>Fagstoffet kunne ikke lastes.</p>"}
       ${module.lesson?.sections?.length?`<section class="academy-teaching-text" data-academy-reading><h4>Undervisningstekst</h4><p>Redaksjonelt undervisningsutkast – ikke uavhengig fagvurdert.</p>${module.lesson.sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>Kildegrunnlag for undervisningsteksten</summary><p>Referanser fra tilknyttet Psykoteori, ikke kontrollert på nytt for denne teksten.</p><ul>${(theory?.reference_links||[]).filter(r=>module.lesson.source_urls.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a><p>${escapeHtml(r.supports)}</p></li>`).join("")}</ul></details></section>`:""}
       ${comparison&&comparisonTheory&&comparisonModule?`<section data-academy-comparison class="academy-comparison"><h4>Sammenlign teoriene</h4><p><strong>${escapeHtml(theory?.title||module.title)}</strong> ↔ <strong>${escapeHtml(comparisonTheory.title)}</strong></p><p>Faglig undervisningsutkast basert på Psykoteori – ikke uavhengig fagvurdert.</p>${[["Likheter",comparison.shared],["Forskjeller",comparison.difference],["Hvordan perspektivene kan utfylle hverandre",comparison.synthesis]].map(([label,value])=>`<section><h5>${label}</h5><p>${escapeHtml(value)}</p></section>`).join("")}<section><h5>Tenk selv</h5><p>${escapeHtml(comparison.question)}</p><details data-comparison-answer><summary>Vis forslag til faglig svar</summary><p>${escapeHtml(comparison.model_answer)}</p></details></section><p>Kildegrunnlag: de to tilknyttede undervisningsmodulene og deres registrerte referanser, ikke kontrollert på nytt.</p><button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(comparisonModule.id)}">Les undervisningsmodulen: ${escapeHtml(comparisonModule.title)} →</button></section>`:""}
@@ -2326,6 +2380,7 @@
     document.querySelector("[data-academy-phenomenon]")?.addEventListener("click",()=>{if(phenomenon)renderPhenomenonDetail(phenomenon);});
     document.querySelector("[data-academy-tool]")?.addEventListener("click",()=>{if(tool)renderToolDetail(tool);});
     if(module.practice)bindAcademyPractice(module.practice);
+    bindGuidedAcademyLesson();
     const form=document.getElementById("academy-quiz");
     form?.addEventListener("submit",event=>{
       event.preventDefault();
@@ -2344,6 +2399,44 @@
         result.textContent=completeAcademyModule(module)?"Modulen er fullført. Du kan gå videre til neste fagmodul.":"Alle svar er riktige, men fremdriften kunne ikke lagres.";
       }else result.textContent=correct+" av "+questions.length+" riktige. Les forklaringene og prøv på nytt.";
     });
+  }
+
+  // Guide the existing authored sections without rerendering them: form answers,
+  // disclosure state and workshop feedback remain intact while navigating.
+  function bindGuidedAcademyLesson() {
+    const root=document.querySelector("[data-lesson-root]");
+    if(!root)return;
+    const nav=root.querySelector("[data-lesson-navigation]");
+    if(!nav)return;
+    const panels=Array.from(root.children).filter(el=>el.matches("section,form"));
+    if(!panels.length)return;
+    const steps=panels.map((panel,index)=>({panel,title:panel.querySelector("h4")?.textContent?.trim()||"Fagsteg "+(index+1)}));
+    const toggle=nav.querySelector("[data-lesson-mode]"),controls=nav.querySelector("[data-lesson-controls]");
+    const position=nav.querySelector("[data-lesson-position]"),progress=nav.querySelector("[data-lesson-progress]");
+    const select=nav.querySelector("[data-lesson-select]"),prev=nav.querySelector("[data-lesson-prev]"),next=nav.querySelector("[data-lesson-next]");
+    let guided=false,index=0;
+    select.replaceChildren(...steps.map((step,i)=>{const option=document.createElement("option");option.value=String(i);option.textContent=(i+1)+". "+step.title;return option;}));
+    function draw(focus=false){
+      root.classList.toggle("psyko-lesson-guided",guided);
+      controls.hidden=!guided;position.hidden=!guided;
+      toggle.setAttribute("aria-pressed",String(guided));
+      toggle.textContent=guided?"Vis hele fagmodulen":"Start fagreise →";
+      steps.forEach((step,i)=>{step.panel.hidden=guided&&i!==index;});
+      position.textContent=(index+1)+" av "+steps.length+" · "+steps[index].title;
+      progress.max=steps.length;progress.value=index+1;select.value=String(index);
+      prev.disabled=index===0;next.disabled=index===steps.length-1;
+      if(focus&&guided){
+        const heading=steps[index].panel.querySelector("h4");
+        if(heading){heading.setAttribute("tabindex","-1");heading.focus({preventScroll:true});}
+        nav.scrollIntoView({block:"start",behavior:"instant"});
+      }
+    }
+    function move(value){if(!Number.isInteger(value)||value<0||value>=steps.length)return;index=value;draw(true);}
+    toggle.addEventListener("click",()=>{guided=!guided;draw(guided);});
+    select.addEventListener("change",()=>move(Number(select.value)));
+    prev.addEventListener("click",()=>move(index-1));
+    next.addEventListener("click",()=>move(index+1));
+    draw();
   }
 
   function bindAcademyPractice(practice) {
@@ -2599,7 +2692,7 @@
       '<div class="psychology-room-kicker">Psykoteori · ' + escapeHtml(chapter?.title || "Psykologi") + '</div>' +
       '<h3>' + escapeHtml(theory.title) + '</h3><p class="psychology-room-muted">' +
       escapeHtml(theory.founders || "") + ' · ' + escapeHtml(reading.period || theory.period || "") + '</p>' +
-      information + comparisonHtml + phenomenaHtml + sourcesHtml +
+      renderChapterIllustration(theory.chapter_id) + information + comparisonHtml + phenomenaHtml + sourcesHtml +
       '<section class="psychology-room-theory-source"><h4>Fordypning i psykologifagverket</h4>' +
       '<p>Kortet er en innføring. Les hele fagkapittelet for forskning, historikk og kildegrunnlag.</p>' +
       '<div class="psychology-room-theory-links"><a class="psychology-room-fagverk-link" href="' +
@@ -2833,9 +2926,113 @@
     const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
     const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${workspaceMark(item.id)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span></button>`;
     const firstError = Object.keys(dataCache?.errors || {})[0];
-    setContent(shell(`${firstError ? catalogFailure(firstError, "", "home") : ""}<div class="psyko-workspace-groups psyko-home-directory">${groups.map((group,i)=>`<section class="psyko-workspace-group" data-workspace-group-size="${group.items.length}" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
+    setContent(shell(`${firstError ? catalogFailure(firstError, "", "home") : ""}<button type="button" class="psychology-room-primary psyko-preview-entry" data-open-room-preview>Prøv ny romvisning →</button><div class="psyko-workspace-groups psyko-home-directory">${groups.map((group,i)=>`<section class="psyko-workspace-group" data-workspace-group-size="${group.items.length}" aria-labelledby="workspace-group-${i}"><header><h3 id="workspace-group-${i}">${group.title}</h3></header><div class="psyko-workspace-grid">${group.items.map(renderTile).join("")}</div></section>`).join("")}</div>
       <p class="psychology-room-safety-inline">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>`));
+    document.querySelector("[data-open-room-preview]")?.addEventListener("click",()=>renderRoomPreview());
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
+    document.querySelectorAll("[data-workspace-id]").forEach(button=>{
+      const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
+    });
+  }
+
+  function renderRoomPreview(room = -1, activity = 0, focusActivity = false) {
+    setActiveSection("home", "home");
+    const groups=[
+      {title:"Forstå",subtitle:"Fagkunnskap, forskning og læring",items:[
+        {id:"phenomena",title:"Fenomenleksikon",text:"Utforsk psykologiske fenomener.",icon:"phenomena",meta:dataCache?.errors?.phenomena?"Ikke lastet":(dataCache?.phenomena||[]).length+" begreper"},
+        {id:"theories",title:"Psykoteori",text:"Teorier, forskere og faglige begrensninger.",icon:"theories",meta:dataCache?.errors?.theories?"Ikke lastet":(dataCache?.theories||[]).length+" teorier"},
+        {id:"academy",title:"PsykoAkademiet",text:"Lær gjennom fagmoduler og kunnskapskontroll.",icon:"academy",meta:dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"},
+        {id:"library",title:"Forskningsbiblioteket",text:"Undersøk kilder og hva de underbygger.",icon:"library",meta:researchCatalog().length+" kilder"},
+        {id:"knowledge",title:"PsykoAI · fagoppslag",text:"Søk lokalt i eksisterende faginnhold.",icon:"knowledge",meta:knowledgeIndex().length+" fagoppføringer"},
+        {id:"lab",title:"Psykologilaboratoriet",text:"Utforsk forskningsmetoder med simulerte data.",icon:"lab",meta:LAB_EXPERIMENTS.length+" eksperimenter"}
+      ]},
+      {title:"Utforsk og reflekter",subtitle:"Praktisk arbeid på dine egne premisser",items:[
+        {id:"workbench",title:"Tankeverkstedet",text:"Skill observasjoner fra tanker og tolkninger.",icon:"workbench"},
+        {id:"relationships",title:"Relasjonsrommet",text:"Utforsk fiktive situasjoner og mulige perspektiver.",icon:"relationships",meta:RELATIONSHIP_SCENARIOS.length+" verksteder"},
+        {id:"tools",title:"Refleksjonsverktøy",text:"Strukturerte, frivillige verktøy.",icon:"practice"},
+        {id:"exercises",title:"Øvelser",text:"Finn korte øvelser i fagrommet.",icon:"practice"},
+        {id:"paths",title:"7-dagersløp",text:"Velg et tema du ønsker å fordype deg i.",icon:"paths"},
+        {id:"journal",title:"Fri refleksjon",text:"Velg svar og utdyp med egne ord hvis du vil.",icon:"journal"}
+      ]},
+      {title:"Mitt Psyko",subtitle:"Din private arbeidsflate",items:[
+        {id:"profile",title:"Min oversikt",text:"Dine refleksjoner og sikkerhetskopier.",icon:"profile"},
+        {id:"inner-map",title:"Mitt indre kart",text:"Lag dine egne forbindelser mellom refleksjoner.",icon:"map"},
+        {id:"life",title:"Min livshistorie",text:"Bygg en tidslinje med selvvalgte hendelser.",icon:"life"},
+        {id:"development",title:"Min utvikling",text:"Følg faglig læring og egne mål.",icon:"development"}
+      ]}
+    ];
+    const special={knowledge:"data-open-knowledge",relationships:"data-open-relationships",lab:"data-open-lab"};
+    const renderTile=item=>`<button type="button" class="psyko-workspace-tile" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}><span class="psyko-workspace-icon" aria-hidden="true">${workspaceMark(item.id)}</span><span class="psyko-workspace-copy"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.text)}</span>${item.meta?`<small>${escapeHtml(item.meta)}</small>`:""}</span><span aria-hidden="true" class="psyko-workspace-arrow">→</span></button>`;
+    // Only the selected activity is expanded. Selection is transient UI state, not personal data.
+    const activities = groups[1].items;
+    const selected = Math.max(0, Math.min(activities.length - 1, Number.isInteger(activity) ? activity : 0));
+    const activityDescriptions = [
+      "Ta utgangspunkt i en situasjon du selv velger. Skill det du observerte fra hvordan du tolket det.",
+      "Prøv forskjellige svar i en fiktiv samtale og undersøk hva perspektivene kan bety.",
+      "Velg et strukturert verktøy og utforsk tanker eller handlinger trinn for trinn.",
+      "Velg en kort øvelse. Du trenger ikke skrive noe for å delta.",
+      "Velg et tema og utforsk én dag om gangen, i ditt eget tempo.",
+      "Velg et svar eller utdyp med egne ord. Du bestemmer selv hva du vil dele med denne enheten."
+    ];
+    const renderActivity = () => {
+      const item = activities[selected];
+      return `<section class="psyko-activity" aria-label="Velg aktivitet">
+        <div class="psyko-activity-select" role="group" aria-label="Aktiviteter">
+          ${activities.map((entry,i)=>`<button type="button" data-activity-select="${i}" data-activity-id="${entry.id}" aria-pressed="${i===selected}">${workspaceMark(entry.id)}<span>${escapeHtml(entry.title)}</span></button>`).join("")}
+        </div>
+        <div class="psyko-activity-stage" data-activity-stage="${item.id}" style="--activity-index:${selected}">
+          <div class="psyko-activity-art" aria-hidden="true">${workspaceMark(item.id)}<i></i><i></i><i></i></div>
+          <div class="psyko-activity-copy"><p class="psyko-activity-index">AKTIVITET ${selected+1} / ${activities.length}</p><h3 tabindex="-1" data-activity-heading>${escapeHtml(item.title)}</h3><p>${escapeHtml(activityDescriptions[selected])}</p><button type="button" class="psyko-activity-start" data-workspace-id="${item.id}" ${special[item.id]||'data-psych-action="'+item.id+'"'}>Åpne ${escapeHtml(item.title)} <span aria-hidden="true">→</span></button></div>
+        </div>
+        <div class="psyko-activity-controls"><button type="button" data-activity-select="${selected-1}" ${selected===0?"disabled":""} aria-label="Forrige aktivitet">← Forrige</button><span aria-live="polite">${selected+1} av ${activities.length}</span><button type="button" data-activity-select="${selected+1}" ${selected===activities.length-1?"disabled":""} aria-label="Neste aktivitet">Neste →</button></div>
+      </section>`;
+    };
+    const names=["Forstå","Utforsk","Mitt Psyko"];
+    // A read-only preview of connections explicitly chosen by the user.
+    // No note text, group labels or inferred associations appear on the landing screen.
+    const renderPersonal = () => {
+      const points = getInnerMapPositions();
+      const links = getInnerMapLinks();
+      const notes = getWorkbenchEntries();
+      const themes = getInnerMapGroups();
+      const assignments = getInnerMapAssignments();
+      const byId = new Map(points.map(p=>[p.id,p]));
+      const colors = ["#e5b4cd","#c4b4e7","#9ac5bd","#d8c292","#b1c8e8","#e0a3a3"];
+      const color = id => colors[themes.findIndex(group=>group.id===assignments[id])] || "#d9c9df";
+      const mapArt = points.length ? links.map(link=>{
+        const from=byId.get(link.from),to=byId.get(link.to);
+        return from&&to?`<line x1="${from.x*280}" y1="${from.y*170}" x2="${to.x*280}" y2="${to.y*170}" stroke="#d8b5d4" stroke-opacity=".65" stroke-width="1.5"/>`:"";
+      }).join("")+points.map(p=>`<circle cx="${p.x*280}" cy="${p.y*170}" r="5" fill="${color(p.id)}" stroke="#fff" stroke-opacity=".4"/>`).join("") : '<ellipse cx="140" cy="85" rx="82" ry="48" fill="none" stroke="#d9b8d5" stroke-opacity=".22" transform="rotate(-20 140 85)"/><ellipse cx="140" cy="85" rx="82" ry="48" fill="none" stroke="#d9b8d5" stroke-opacity=".22" transform="rotate(45 140 85)"/><circle cx="140" cy="85" r="16" fill="none" stroke="#e5b4cd" stroke-opacity=".7"/>';
+      const counts=[notes.length,points.length,getLifeHistory().length,getDevelopmentGoals().filter(goal=>goal.goal_status==="active").length];
+      const labels=["Refleksjoner","Valgte kartpunkter","Livshendelser","Aktive mål"];
+      return `<section class="psyko-personal-hub" aria-label="Mitt personlige univers">
+        <div class="psyko-personal-stage">
+          <svg class="psyko-personal-graph" aria-hidden="true" viewBox="0 0 280 170">${mapArt}</svg>
+          <div class="psyko-personal-copy"><p class="psyko-activity-index">MINE VALGTE FORBINDELSER</p><h3>${points.length?"Ditt indre kart":"Begynn med en refleksjon"}</h3><p>${points.length?`${points.length} kartpunkter · ${links.length} forbindelser du selv har valgt.`:"Kartet får form når du selv velger refleksjoner og forbindelser."}</p><button type="button" class="psyko-activity-start" data-personal-action="${points.length?"inner-map":"workbench"}">${points.length?"Utforsk kartet":"Ny refleksjon"} →</button></div>
+        </div>
+        <div class="psyko-personal-stats" aria-label="Lokale aktivitetstall">${counts.map((value,i)=>`<div><strong data-personal-stat="${i}">${value}</strong><span>${labels[i]}</span></div>`).join("")}</div>
+        <div class="psyko-personal-destinations">${groups[2].items.map(renderTile).join("")}</div>
+        <div class="psyko-personal-actions" aria-label="Fortsett eget arbeid">
+          <button type="button" data-personal-action="themes">${workspaceMark("paths")}<span>Mine temaløp <small>${themes.length} valgte grupper</small></span><span aria-hidden="true">→</span></button>
+          <button type="button" data-personal-action="archive">${workspaceMark("library")}<span>Refleksjonsarkiv</span><span aria-hidden="true">→</span></button>
+          <button type="button" data-personal-action="followups">${workspaceMark("journal")}<span>Ta opp igjen en tråd</span><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="psyko-disclaimer">Kun lokale, selvvalgte opplysninger. Aktivitetstallene er ikke en vurdering av psykisk helse. Selve refleksjonsteksten vises først når du åpner den.</p>
+      </section>`;
+    };
+
+    const safety='<p class="psyko-disclaimer">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>';
+    const firstError = Object.keys(dataCache?.errors || {})[0];
+    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><button type="button" class="psychology-room-back" data-room-directory>Vis alle funksjoner</button><section class="psyko-stage"><div class="psyko-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="psyko-stage-copy"><h2>Psyko</h2><button type="button" data-psyko-room="0">Oppdag kunnskapsuniverset →</button></div></section><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${workspaceMark(["knowledge","relationships","inner-map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${workspaceMark("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
+    document.querySelector("[data-room-directory]")?.addEventListener("click",renderHome);
+    document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>renderRoomPreview(Number(button.dataset.psykoRoom))));
+    document.querySelectorAll("[data-activity-select]").forEach(button=>button.addEventListener("click",()=>renderRoomPreview(1,Number(button.dataset.activitySelect),true)));
+    if (room===1 && focusActivity) document.querySelector("[data-activity-heading]")?.focus({preventScroll:true});
+    const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
+    const personalActions={workbench:renderWorkbench,"inner-map":renderInnerMap,themes:renderThemeJourneys,archive:renderReflectionArchive,followups:renderReflectionFollowUps};
+    document.querySelectorAll("[data-personal-action]").forEach(button=>{
+      const action=personalActions[button.dataset.personalAction];if(action)button.addEventListener("click",()=>action());
+    });
     document.querySelectorAll("[data-workspace-id]").forEach(button=>{
       const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
     });
@@ -3008,6 +3205,38 @@
     });
   }
 
+
+  // Editorial vectors: symbolic chapter identities, not evidence or clinical models.
+  function renderChapterIllustration(id) {
+    const illustrations={
+      "fagtradisjoner-teori-og-sinnet":["#cbb8ef","<circle cx='160' cy='72' r='36'/><circle cx='116' cy='72' r='36'/><circle cx='204' cy='72' r='36'/><path d='M68 125h184' stroke-dasharray='3 7'/>"],
+      "kognisjon-folelser-og-atferd":["#9ddbd1","<path d='M80 105L160 30L240 105Z'/><circle cx='80' cy='105' r='20'/><circle cx='160' cy='30' r='20'/><circle cx='240' cy='105' r='20'/><circle cx='160' cy='80' r='12'/>"],
+      "utvikling-oppvekst-og-laring":["#e2c391","<path d='M55 115Q100 115 100 88T160 65T225 35H265'/><circle cx='55' cy='115' r='10'/><circle cx='100' cy='88' r='13'/><circle cx='160' cy='65' r='16'/><circle cx='225' cy='35' r='19'/>"],
+      "sosialpsykologi-normalitet-og-stigma":["#e5b4cd","<path d='M80 40L160 115L240 40M80 40H240M80 40L75 115H245L240 40'/><circle cx='80' cy='40' r='18'/><circle cx='240' cy='40' r='18'/><circle cx='160' cy='115' r='18'/><circle cx='75' cy='115' r='10'/><circle cx='245' cy='115' r='10'/>"],
+      "traume-krise-resiliens-og-omsorg":["#adc8ed","<path d='M45 92Q85 20 125 92T205 92T275 92'/><path d='M45 112Q85 40 125 112T205 112T275 112' opacity='.35'/><path d='M45 60H275M45 125H275' stroke-dasharray='4 7' opacity='.35'/>"],
+      "psykisk-helse-institusjoner-og-behandling":["#b8d7a4","<path d='M80 115V65L160 28L240 65V115Z'/><path d='M125 115V80H195V115M145 49H175M160 34V64'/><circle cx='160' cy='80' r='10'/>"]
+    };
+    if(!Object.hasOwn(illustrations,id))return "";
+    const [color,art]=illustrations[id];
+    return `<div class="psyko-chapter-art" data-chapter-art="${id}" style="--psyko-art-color:${color}" aria-hidden="true"><svg viewBox="0 0 320 150" focusable="false"><g class="psyko-art-orbit" fill="none" stroke="currentColor" stroke-width="1" opacity=".2"><ellipse cx="160" cy="75" rx="125" ry="56"/><ellipse cx="160" cy="75" rx="105" ry="45" transform="rotate(-14 160 75)"/></g><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${art}</g></svg></div>`;
+  }
+
+  // These diagrams summarize the existing phenomenon entries; they are schematic,
+  // not measurements, causal claims, or assessments of the person viewing them.
+  function renderPhenomenonIllustration(id) {
+    const diagrams={
+      tankelesing:{labels:["Det som ble sagt","Min tolkning"],caption:"En tolkning er ikke det samme som det som faktisk ble sagt.",art:"<rect x='30' y='32' width='100' height='56' rx='14'/><path d='M48 88v12l18-12M57 52h46M57 66h33'/><path d='M145 60h30' stroke-dasharray='4 5'/><ellipse cx='240' cy='60' rx='50' ry='30'/><text x='240' y='69' text-anchor='middle' fill='currentColor' stroke='none' font-size='26'>?</text>"},
+      alt_eller_ingenting_tenkning:{labels:["Total fiasko","Full suksess"],caption:"Mellom ytterpunktene finnes nyanser som lett kan falle bort.",art:"<path d='M42 62H278' opacity='.45'/><circle cx='42' cy='62' r='17' fill='currentColor'/><circle cx='278' cy='62' r='17' fill='currentColor'/><circle cx='101' cy='62' r='7' opacity='.5'/><circle cx='160' cy='62' r='7' opacity='.5'/><circle cx='219' cy='62' r='7' opacity='.5'/>"},
+      bekreftelsesbias:{labels:["Tegn som støtter","Tegn som utfordrer"],caption:"Se etter både støtte og motbevis, ikke bare det som passer med den første tolkningen.",art:"<circle cx='80' cy='58' r='40'/><path d='M60 58l12 12 26-28' stroke-width='4'/><circle cx='240' cy='58' r='40' stroke-dasharray='5 5'/><path d='M230 47l20 22m0-22-20 22'/><path d='M130 58h60' opacity='.4'/>"},
+      ruminasjon:{labels:["Samme tema","Mulig neste steg"],caption:"Grubling kan gjenta det samme temaet uten at det fører til problemløsning.",art:"<path d='M105 22a40 40 0 1 1-29 12m0 0v18m0-18h18'/><path d='M160 64h100m-14-12 14 12-14 12' stroke-dasharray='5 5'/><circle cx='274' cy='64' r='10'/>"},
+      spotlight_effekten:{labels:["Min opplevelse","Andres oppmerksomhet"],caption:"Opplevelsen av å bli lagt merke til kan være sterkere enn oppmerksomheten andre faktisk gir.",art:"<path d='M48 12L17 106H143L112 12Z' fill='currentColor' opacity='.15'/><circle cx='80' cy='60' r='15'/><circle cx='210' cy='38' r='13'/><circle cx='260' cy='64' r='13'/><circle cx='195' cy='90' r='13'/><path d='M210 38l-18-15m68 41 18 3m-83 23-8 18' opacity='.65'/>"},
+      arbeidsminne:{labels:["Informasjon i øyeblikket","Ytre støtte"],caption:"Arbeidsminnet holder og bruker informasjon i øyeblikket. Ytre støtte kan avlaste.",art:"<rect x='25' y='25' width='100' height='70' rx='16'/><circle cx='50' cy='60' r='9'/><circle cx='75' cy='60' r='9'/><circle cx='100' cy='60' r='9'/><path d='M140 60h40' stroke-dasharray='4 5'/><rect x='195' y='20' width='100' height='80' rx='10'/><path d='M215 42h60m-60 18h60m-60 18h40'/>"}
+    };
+    if(!Object.hasOwn(diagrams,id))return "";
+    const d=diagrams[id];
+    return `<figure class="psyko-phenomenon-art" data-phenomenon-art="${id}"><svg viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${d.art}</g></svg><div class="psyko-phenomenon-labels"><span>${escapeHtml(d.labels[0])}</span><span>${escapeHtml(d.labels[1])}</span></div><figcaption><small>Prinsippskisse</small> ${escapeHtml(d.caption)}</figcaption></figure>`;
+  }
+
   function renderPhenomenonDetail(item, context = null) {
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
@@ -3018,6 +3247,7 @@
       ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
       <p>${escapeHtml(item.description || "")}</p>
+      ${renderPhenomenonIllustration(item.id)}
       ${renderTags(item.appears_when)}
       ${renderLinkedList("Vanlige tegn", item.common_signs, [])}
       ${renderLinkedList("Spørsmål å undersøke", item.helpful_questions, [])}
