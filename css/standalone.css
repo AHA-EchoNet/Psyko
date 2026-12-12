@@ -404,6 +404,67 @@ button { cursor: pointer; }
 @media(min-width:768px) { .psykorom-app { --psyko-mark-size:64px; --psyko-nav-mark-size:30px; } .psykorom-app .psyko-home-directory .psyko-workspace-tile { min-height:126px; } }
 @media(max-width:360px) { .psykorom-app { --psyko-nav-mark-size:24px; } .psykorom-app .psychology-room-footer { gap:1px; padding-inline:3px; } .psykorom-app .psychology-room-footer button { font-size:9px; } }
 @media(prefers-reduced-motion:reduce) { .psykorom-app *, .psykorom-app *::before, .psykorom-app *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; } }
+ 
+/* Touch chrome refinements: preserve the new marks and personal launcher. */
+.psykorom-app {
+  --psyko-header-height: 64px;
+  --psyko-nav-height: 76px;
+}
+.psykorom-app .psychology-room-header {
+  min-height: calc(var(--psyko-header-height) + env(safe-area-inset-top, 0px));
+  padding-block: calc(8px + env(safe-area-inset-top, 0px)) 8px;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px), calc((100% - 1060px) / 2))
+                  max(16px, env(safe-area-inset-right, 0px), calc((100% - 1060px) / 2));
+}
+.psykorom-app .psychology-room-footer {
+  min-height: calc(var(--psyko-nav-height) + env(safe-area-inset-bottom, 0px));
+  padding-block: 6px calc(6px + env(safe-area-inset-bottom, 0px));
+  padding-inline: max(4px, env(safe-area-inset-left, 0px), calc((100% - 820px) / 2))
+                  max(4px, env(safe-area-inset-right, 0px), calc((100% - 820px) / 2));
+  gap: 2px;
+}
+.psykorom-app .psychology-room-footer button {
+  min-height: 58px;
+  padding: 4px 1px;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.15;
+  white-space: normal;
+  text-align: center;
+}
+.psykorom-app .psychology-room-footer button > span:last-child {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.psykorom-app .psychology-room-footer button[aria-current="page"] { color: #e2ebff; }
+.psykorom-app .psychology-room-content {
+  padding-bottom: calc(var(--psyko-nav-height) + 32px + env(safe-area-inset-bottom, 0px));
+}
+.psykorom-app .psychology-room-personal-overview .psychology-room-inner-stats > div {
+  background: var(--psyche-surface);
+  border-color: var(--psyche-border);
+  overflow-wrap: anywhere;
+}
+.psykorom-app .psychology-room-personal-overview .psychology-room-inner-stats span {
+  font-size: 13px;
+  line-height: 1.35;
+}
+.psykorom-app .psychology-room-personal-overview .psychology-room-inner-actions button {
+  font-size: 16px;
+  line-height: 1.35;
+  margin: 0;
+}
+.psykorom-app .psychology-room-profile-card > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media(max-width:560px) {
+  .psykorom-app .psychology-room-footer button { font-size: 11px; }
+}
+@media(max-width:360px) {
+  .psykorom-app .psychology-room-footer button { font-size: 10.5px; }
+}
+
 
 /* Guided reading mode: authored content remains accessible in full-view mode. */
 .psyko-lesson-navigation{display:grid;gap:12px;padding:14px 0;margin:14px 0 22px;border-block:1px solid #ad95754d;scroll-margin-top:12px;}
@@ -433,3 +494,34 @@ button { cursor: pointer; }
 @keyframes psyko-orbit-reveal{from{opacity:0;transform:scale(.9);}to{opacity:.2;transform:scale(1);}}
 @media(prefers-reduced-motion:reduce){.psyko-art-orbit{animation:none;}}
 @media(max-width:480px){.psyko-chapter-art svg{max-height:120px;}.psyko-phenomenon-art{padding:12px;}.psyko-phenomenon-labels{font-size:13px;}}
+
+
+/* 2.8: landscape touch workspace. Portrait and desktop retain bottom navigation. */
+@media (min-width:820px) and (orientation:landscape) and (pointer:coarse) {
+  .psykorom-app { --psyko-rail-width: 116px; }
+  .psykorom-app .psychology-room-header { padding-inline: max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px)); }
+  .psykorom-app .psychology-room-footer {
+    top:calc(var(--psyko-header-height,64px) + env(safe-area-inset-top,0px));
+    bottom:0;left:0;right:auto;width:calc(var(--psyko-rail-width) + env(safe-area-inset-left,0px));
+    min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(6,minmax(48px,auto));
+    align-content:start;gap:8px;padding:10px 8px max(8px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));
+    border:0;border-right:1px solid var(--psyche-border);overflow-y:auto;overscroll-behavior:contain;
+  }
+  .psykorom-app .psychology-room-footer button { width:100%;min-height:56px;font-size:13px; }
+  .psykorom-app .psychology-room-content {
+    width:calc(100% - var(--psyko-rail-width) - env(safe-area-inset-left,0px));max-width:1120px;
+    margin-inline-start:calc(var(--psyko-rail-width) + env(safe-area-inset-left,0px));margin-inline-end:0;
+    padding:clamp(18px,3vw,36px) max(20px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px));
+  }
+  .psykorom-app .psychology-room-content :is(input,textarea,select) { font-size:16px; }
+  .psykorom-app .psyko-lesson-navigation { scroll-margin-top:calc(var(--psyko-header-height,64px) + 12px); }
+  .psykorom-app .psyko-home-directory { gap:clamp(16px,3vh,28px); }
+}
+@media (min-width:820px) and (orientation:landscape) and (pointer:coarse) and (max-height:600px) {
+  .psykorom-app .psychology-room-footer { gap:3px;padding-block:4px; }
+  .psykorom-app .psychology-room-footer button { min-height:48px;font-size:12px; }
+}
+@media (pointer:coarse) {
+  .psykorom-app button { touch-action:manipulation; }
+  .psykorom-app :is(.psyko-lesson-controls button,.psyko-lesson-controls select,.psychology-room-back-nav) { min-height:44px; }
+}
