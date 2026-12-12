@@ -388,6 +388,7 @@
         else if (target === "tutor") renderAcademyTutor();
         else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
+        else if (target === "education-journey") renderAcademyEducationJourney();
         else if (target === "competency-atlas") renderAcademyCompetencyAtlas();
         else if (target === "level-exams") renderAcademyLevelExams();
         else if (target === "academy") renderAcademy();
@@ -2394,11 +2395,38 @@
     }));
   }
 
+
+  // The main proof is an additive curriculum achievement, not a new stored credential.
+  function academyEducationJourney(atlas){
+    const valid=atlas?.available===true&&atlas.badges.length===24&&atlas.areas.length===6&&atlas.levels.length===4;
+    const badges=valid?atlas.badges:[],areas=valid?atlas.areas:[],levels=valid?atlas.levels:[];
+    const earned=badges.filter(b=>b.passed).length;
+    const areaCount=areas.filter(a=>a.passed).length,levelCount=levels.filter(l=>l.passed).length;
+    const eligible=valid&&earned===24&&areaCount===6&&levelCount===4;
+    const next=areas.flatMap(a=>badges.filter(b=>b.chapter===a.chapter&&!b.passed&&b.unlocked&&b.available).slice(0,1));
+    return {available:valid,earned,total:24,areaCount,levelCount,eligible,next,areas,levels,questions:badges.reduce((n,b)=>n+b.total,0),passedQuestions:badges.filter(b=>b.passed).reduce((n,b)=>n+b.total,0)};
+  }
+  function getAcademyEducationJourney(){return academyEducationJourney(getAcademyCompetencyAtlas());}
+  function renderAcademyEducationJourney(){
+    setActiveSection("academy","academy");
+    const state=getAcademyEducationJourney();
+    const examButton=r=>`<button type="button" class="psychology-room-back" data-journey-next="${escapeHtml(r.id)}">${escapeHtml(r.chapterTitle)} · ${r.rank}. ${escapeHtml(r.levelTitle)} →</button>`;
+    const progress=(title,earned,total)=>`<article class="psychology-room-list-item"><strong>${escapeHtml(title)}</strong><span>${earned} av ${total} bestått</span><progress aria-label="${escapeHtml(title)}" max="${total}" value="${earned}"></progress></article>`;
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-education-journey><h3>Min faglige utdanningsreise</h3><p>Følg dine registrerte faglige resultater fra begrepsforståelse til teorisammenligning. Dette er et internt selvstudium; ingen formell utdanning, autorisasjon eller identitetsverifisert kvalifikasjon.</p>${state.available?`<p data-journey-count>${state.earned} av 24 nivåprøver bestått</p><progress aria-label="Beståtte nivåprøver" max="24" value="${state.earned}"></progress><p data-journey-questions>${state.passedQuestions} av ${state.questions} oppgaver i beståtte nivåprøver</p><p>${state.areaCount} av 6 fagområder · ${state.levelCount} av 4 overordnede nivåer</p>`:"<p>Faglige progresjonsdata er ikke tilgjengelige.</p>"}</section>${state.available?`<section class="psychology-room-section" data-journey-main><h4>Samlet akademisk hovedbevis</h4>${academyAtlasInsignia(-1,0,state.eligible)}<p data-journey-main-status>${state.eligible?"Hovedbevis oppnådd":"Hovedbevis ikke oppnådd – bestå alle 24 nivåprøvene"}</p>${state.eligible?`<details data-journey-proof><summary>Vis samlet internt hovedbevis</summary><h5>PsykoAkademiet · fullført faglig nivåprogram</h5><p>Alle 24 gjeldende nivåprøver i seks fagområder og fire læringsnivåer er bestått på denne enheten, med ${state.questions} flervalgsoppgaver totalt.</p><ul>${state.areas.map(a=>`<li>${escapeHtml(a.title)} – fire nivåer bestått</li>`).join("")}</ul><p>Lokalt, egenregistrert og ikke identitetsverifisert. Ikke en akademisk grad, offentlig godkjent utdanning eller klinisk kvalifikasjon.</p></details>`:""}<p class="psychology-room-muted">Hovedbeviset beregnes fra gjeldende prøveresultater. Tidligere kapittelbevis og fordypningsmerker beholdes uendret.</p></section><section class="psychology-room-section"><h4>Neste faglige steg</h4>${state.next.length?state.next.map(examButton).join(""):state.eligible?"<p>Alle nivåprøver er bestått. Du kan fortsatt repetere fagstoffet.</p>":"<p>Ingen nye prøver er tilgjengelige akkurat nå.</p>"}</section><section class="psychology-room-section"><h4>Fagområder</h4><div class="academy-grid">${state.areas.map(a=>progress(a.title,a.earned,a.total)).join("")}</div></section><section class="psychology-room-section"><h4>Læringsnivåer</h4><div class="academy-grid">${state.levels.map(l=>progress(l.title,l.earned,l.total)).join("")}</div></section>`:""}<button type="button" class="psychology-room-back" data-journey-atlas>Åpne kompetanseatlas →</button>`));
+    bindBack();
+    document.querySelector("[data-journey-atlas]")?.addEventListener("click",renderAcademyCompetencyAtlas);
+    document.querySelectorAll("[data-journey-next]").forEach(button=>button.addEventListener("click",()=>{
+      const id=button.dataset.journeyNext;
+      const exam=findById(academyLevelExams(dataCache?.academyStudy,dataCache?.academyModules||[]),id);
+      if(exam&&getAcademyLevelStatus().some(r=>r.id===id&&r.unlocked))renderAcademyExam(exam,"education-journey");
+    }));
+  }
+
   function renderAcademyLevelSummary(){
     const rows=getAcademyLevelStatus();
     if(!rows.length)return "";
     const earned=rows.filter(r=>r.passed).length;
-    return `<section class="psychology-room-section" data-level-certification><h4>Faglige nivåmerker</h4><p data-level-count>${earned} av ${rows.length} nivåmerker oppnådd</p><progress aria-label="Nivåmerker oppnådd" max="${rows.length}" value="${earned}"></progress><p>Fire nivåprøver per fagområde. Bestå alle oppgaver på ett nivå for å åpne neste. Dette er interne, lokale læringsmerker, ikke en formell kvalifikasjon. Tidligere kapittelmerker påvirkes ikke.</p><button type="button" class="psychology-room-primary" data-open-level-exams>Åpne nivåprøver →</button><button type="button" class="psychology-room-back" data-open-competency-atlas>Åpne kompetanseatlas →</button></section>`;
+    return `<section class="psychology-room-section" data-level-certification><h4>Faglige nivåmerker</h4><p data-level-count>${earned} av ${rows.length} nivåmerker oppnådd</p><progress aria-label="Nivåmerker oppnådd" max="${rows.length}" value="${earned}"></progress><p>Fire nivåprøver per fagområde. Bestå alle oppgaver på ett nivå for å åpne neste. Dette er interne, lokale læringsmerker, ikke en formell kvalifikasjon. Tidligere kapittelmerker påvirkes ikke.</p><button type="button" class="psychology-room-primary" data-open-level-exams>Åpne nivåprøver →</button><button type="button" class="psychology-room-back" data-open-competency-atlas>Åpne kompetanseatlas →</button><button type="button" class="psychology-room-back" data-open-education-journey>Min faglige utdanningsreise →</button></section>`;
   }
   function renderAcademyLevelExams(){
     setActiveSection("academy","academy");
@@ -2633,6 +2661,7 @@
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-open-level-exams]")?.addEventListener("click",renderAcademyLevelExams);
     document.querySelector("[data-open-competency-atlas]")?.addEventListener("click",renderAcademyCompetencyAtlas);
+    document.querySelector("[data-open-education-journey]")?.addEventListener("click",renderAcademyEducationJourney);
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
@@ -4824,6 +4853,7 @@
     getAcademyMastery,
     getAcademyLevelStatus,
     getAcademyCompetencyAtlas,
+    getAcademyEducationJourney,
     getAcademyProgramCompetency,
     getAcademyLearningPlan,
     getAcademySpacedReview,

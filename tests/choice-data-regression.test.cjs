@@ -369,3 +369,19 @@ test('competency atlas derives 24 badges and ten aggregate proofs only from vali
  const duplicate=status(exams,[]);duplicate[1]=duplicate[0];assert.equal(atlas(duplicate).available,false);
  state=atlas(status(exams,[]).map((r,i)=>i===1?{...r,available:true,unlocked:true,passed:true}:r));assert.equal(state.earned,0);
 });
+
+test('education journey derives the main proof and next steps without changing any credential',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const part=(a,b)=>source.slice(source.indexOf('  function '+a+'('),source.indexOf('  function '+b+'('));
+ const {build,status,atlas,journey}=vm.runInNewContext(part('academyLevelExams','getAcademyLevelStatus')+part('academyCompetencyAtlas','getAcademyCompetencyAtlas')+part('academyEducationJourney','getAcademyEducationJourney')+'\n({build:academyLevelExams,status:academyLevelStatus,atlas:academyCompetencyAtlas,journey:academyEducationJourney})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ const state=records=>journey(atlas(status(exams,records)));
+ let j=state([]);assert.equal(j.available,true);assert.equal(j.eligible,false);assert.equal(j.questions,379);assert.equal(j.passedQuestions,0);assert.equal(j.next.length,6);assert.ok(j.next.every(r=>r.rank===1));
+ j=state([pass(exams[0])]);assert.equal(j.earned,1);assert.equal(j.passedQuestions,exams[0].questions.length);assert.equal(j.next.length,6);assert.ok(j.next.some(r=>r.id===exams[1].id));
+ j=state(exams.slice(0,4).map(pass));assert.equal(j.areaCount,1);assert.equal(j.next.length,5);assert.equal(j.eligible,false);
+ j=state(exams.slice(0,23).map(pass));assert.equal(j.earned,23);assert.equal(j.eligible,false);assert.equal(j.next.length,1);
+ j=state(exams.map(pass));assert.equal(j.eligible,true);assert.equal(j.areaCount,6);assert.equal(j.levelCount,4);assert.equal(j.passedQuestions,379);assert.equal(j.next.length,0);
+ assert.equal(journey(atlas(status(exams,[]).slice(1))).available,false);
+ const records=exams.map(pass),before=JSON.stringify(records);state(records);assert.equal(JSON.stringify(records),before);
+});
