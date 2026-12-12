@@ -340,6 +340,676 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Desarrollo y aprendizaje",
+      "goal": "Distinguir la sensación de dominio del conocimiento que puede recuperarse posteriormente.",
+      "case": "Dos estudiantes practican durante el mismo tiempo. Uno relee el texto; el otro intenta explicarlo sin consultarlo y distribuye la práctica a lo largo de varios días.",
+      "questions": [
+        {
+          "prompt": "¿Cuál es la forma más informativa de comparar el aprendizaje?",
+          "options": [
+            "Preguntar a quién le resulta familiar el texto.",
+            "Evaluar la recuperación de la información después de un intervalo.",
+            "Contar las páginas del texto."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El reconocimiento no equivale al aprendizaje duradero.",
+            "Una prueba posterior puede mostrar lo que realmente se recuerda.",
+            "El número de páginas no mide los resultados del aprendizaje."
+          ]
+        },
+        {
+          "prompt": "¿Qué conclusión debemos evitar?",
+          "options": [
+            "Un método siempre funciona mejor para todos.",
+            "La dificultad de la tarea puede influir en el resultado.",
+            "Los conocimientos previos pueden desempeñar un papel."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ningún método es universalmente superior.",
+            "La dificultad es una condición pertinente.",
+            "Los conocimientos previos también influyen en la situación de aprendizaje."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Reconocer no es lo mismo que saber",
+            "paragraphs": [
+              "Al releer un texto, puede parecerte más familiar. La recuperación de la memoria exige algo diferente: intentar reconstruir el conocimiento sin ver la respuesta. La codificación, la retención y la recuperación son aspectos distintos de la memoria.",
+              "Un diseño didáctico puede, por tanto, distinguir la fluidez inmediata durante el aprendizaje de lo que un estudiante puede explicar después de un intervalo."
+            ]
+          },
+          {
+            "title": "Dos formas de organizar la práctica",
+            "paragraphs": [
+              "La práctica de recuperación puede consistir en recordar los puntos principales y después contrastarlos con el texto. La práctica distribuida consiste en organizar las sesiones a lo largo del tiempo, en lugar de concentrarlas en una sola sesión.",
+              "El experimento ficticio compara la lectura y la recuperación. Para interpretar los resultados, los grupos deberían disponer de tiempos de práctica, materiales y condiciones de evaluación comparables. Una prueba posterior investiga un resultado diferente de una prueba inmediatamente después de la práctica."
+            ]
+          },
+          {
+            "title": "De los resultados experimentales a las situaciones de aprendizaje",
+            "paragraphs": [
+              "Roediger y Karpicke estudiaron la recuperación después de diferentes intervalos, mientras que Cepeda y sus colaboradores sintetizaron investigaciones sobre la práctica distribuida. Los resultados deben interpretarse teniendo en cuenta qué se aprendió y cuándo se midió.",
+              "Una tarea académica consiste en explicar por qué un buen rendimiento inmediatamente después de la lectura no implica necesariamente una mejor retención a largo plazo. No existe un único intervalo óptimo de práctica para todos los tipos de conocimiento."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Ambas perspectivas pueden esclarecer el aprendizaje, pero investigan partes diferentes del proceso. Pueden contribuir a formular preguntas más precisas sobre una situación de enseñanza.",
+        "difference": "La investigación sobre recuperación estudia cómo una forma de práctica afecta a la memoria posterior. La teoría de la autodeterminación examina por qué los estudiantes se implican y cómo experimentan la autonomía, la competencia y la vinculación con otras personas, entre otros factores.",
+        "synthesis": "Un diseño didáctico puede ofrecer a los estudiantes la posibilidad de elegir tareas y utilizar al mismo tiempo la práctica de recuperación. Puede afectar a la motivación y a la retención mediante procesos distintos; ambos resultados requieren una investigación separada.",
+        "question": "Una clase elige sus propias tareas de práctica y también utiliza la recuperación de la memoria. Su rendimiento posterior mejora. ¿Qué falta para distinguir las explicaciones?",
+        "model_answer": "Compara de manera independiente el método de práctica y la libertad de elección, mantén las demás condiciones lo más similares posible y mide tanto la motivación como la recuperación posterior."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "¿Qué permanece después de la práctica?",
+        "stages": [
+          {
+            "evidence": "Dos clases prueban métodos de práctica distintos, pero tienen diferentes niveles de conocimientos previos.",
+            "prompt": "¿Cómo puede mejorarse la comparación?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Medir solo cuánto les gusta el método a los estudiantes.",
+                "feedback": "La fluidez percibida no debe confundirse con la memoria posterior."
+              },
+              {
+                "label": "Dar al grupo de recuperación el doble de tiempo.",
+                "feedback": "El tiempo de práctica podría explicar entonces una diferencia en el resultado."
+              },
+              {
+                "label": "Equilibrar los conocimientos previos, el tiempo de práctica y el material.",
+                "feedback": "Esto hace más significativa la comparación de los métodos de práctica."
+              }
+            ]
+          },
+          {
+            "evidence": "El grupo de lectura rinde mejor inmediatamente después de la práctica; el grupo de recuperación rinde mejor una semana después.",
+            "prompt": "¿Cuál es la conclusión más precisa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguir el rendimiento inmediato de la retención después de un intervalo.",
+                "feedback": "Los momentos de medición investigan resultados diferentes del aprendizaje."
+              },
+              {
+                "label": "Utilizar únicamente la primera prueba.",
+                "feedback": "Esto pasa por alto el objetivo de un aprendizaje duradero."
+              },
+              {
+                "label": "Convertir una semana en un intervalo universal.",
+                "feedback": "El estudio no comparó todos los intervalos ni todos los tipos de conocimiento."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué puedo reproducir sin consultar lo que acabo de leer?",
+          "¿Qué distinguiría una sensación de comprensión de lo que realmente recuerdo más tarde?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Dos estudiantes responden igual de bien inmediatamente después de una clase. ¿Cómo puede investigarse un aprendizaje más duradero?",
+          "options": [
+            "Medir solo su satisfacción con la clase.",
+            "Suponer que unas respuestas inmediatas iguales implican un aprendizaje equivalente a largo plazo.",
+            "Utilizar otra tarea de recuperación después de un intervalo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que utilizar otra tarea de recuperación después de un intervalo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que utilizar otra tarea de recuperación después de un intervalo.",
+            "Correcto. Hay que utilizar otra tarea de recuperación después de un intervalo. Esto aplica el principio del objetivo de aprendizaje del módulo."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "Una clase obtiene mejores resultados que otra una semana después de la enseñanza. Las clases tenían conocimientos previos distintos. ¿Qué diseño fortalece la comparación?",
+          "options": [
+            "Evaluar los conocimientos previos y comparar los métodos de aprendizaje en condiciones lo más similares posible, utilizando la recuperación después de un intervalo.",
+            "Comparar solo el resultado final porque se midió después de una semana.",
+            "Dejar que la clase con más conocimientos previos elija el método y utilizar la satisfacción como medida de control."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La medición posterior es pertinente, pero los diferentes puntos de partida aún podrían explicar la diferencia.",
+            "Reconsidera los límites de la investigación. La medición posterior es pertinente, pero los diferentes puntos de partida aún podrían explicar la diferencia.",
+            "Reconsidera los límites de la investigación. La medición posterior es pertinente, pero los diferentes puntos de partida aún podrían explicar la diferencia."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "El individuo en el grupo",
+      "goal": "Investigar la influencia social como un fenómeno dependiente del contexto.",
+      "case": "Un grupo responde en voz alta a una tarea sencilla. Una persona participante cambia su respuesta después de escuchar a la mayoría.",
+      "questions": [
+        {
+          "prompt": "¿Qué podría ilustrar esto?",
+          "options": [
+            "Un tipo fijo de personalidad.",
+            "Un diagnóstico definitivo.",
+            "La influencia social sobre una respuesta."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una sola situación no permite establecer la personalidad.",
+            "Esta información no tiene valor diagnóstico.",
+            "La conducta puede investigarse como un posible caso de conformidad social."
+          ]
+        },
+        {
+          "prompt": "¿Qué hace que una comparación sea más informativa?",
+          "options": [
+            "Utilizar la misma tarea con y sin presión grupal.",
+            "Suponer que el efecto es igual en todas las culturas.",
+            "Registrar solo la opinión de la mayoría."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Una comparación controlada puede esclarecer la importancia de la situación.",
+            "Los efectos varían entre contextos.",
+            "La respuesta de la mayoría por sí sola revela poco sobre su influencia en la persona participante."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La influencia social en contexto",
+            "paragraphs": [
+              "La conformidad describe cómo una respuesta o una acción puede cambiar en presencia de normas grupales. Una persona puede tener dudas sobre la respuesta correcta o querer evitar destacar. Una respuesta observable no revela necesariamente sus creencias privadas.",
+              "La distinción entre influencia informativa e influencia normativa ofrece dos posibles explicaciones. Pueden darse conjuntamente, y un investigador no puede determinar cuál se aplica observando únicamente un cambio de respuesta."
+            ]
+          },
+          {
+            "title": "¿Cómo se estudia la presión grupal?",
+            "paragraphs": [
+              "Los experimentos inspirados en Asch comparan las respuestas cuando una persona se enfrenta a una mayoría unánime. Una condición de control sin la misma presión proporciona una base para evaluar el papel de la situación.",
+              "Este experimento debe distinguirse de cuestiones más amplias sobre la obediencia y la pertenencia grupal. La síntesis de investigaciones de Bond y Smith examinó variaciones entre países y periodos en tareas definidas, no todas las situaciones en que las personas se influyen entre sí."
+            ]
+          },
+          {
+            "title": "Interpretar una acción sin etiquetar a la persona",
+            "paragraphs": [
+              "Si una persona participante ficticia cambia su respuesta, hay varias explicaciones posibles: dudas sobre su propio juicio, deseo de integrarse o una reacción a la manera en que se organiza la tarea.",
+              "Propón un cambio en el experimento que podría hacer más o menos probable una explicación. Por ejemplo, podrían compararse respuestas públicas y privadas, pero ni siquiera esa diferencia explica por completo la motivación de un individuo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas perspectivas investigan la influencia social, especialmente cómo las respuestas de otras personas y las normas grupales pueden cambiar un juicio.",
+        "difference": "La investigación sobre conformidad mide, entre otros aspectos, los cambios en las respuestas bajo la presión de la mayoría. La teoría de la identidad social pregunta qué diferencia supone que el grupo se considere parte de la propia comprensión de uno mismo.",
+        "synthesis": "Una hipótesis es que una mayoría ejerce una influencia distinta dependiendo de si la persona participante se identifica con el grupo. Esta relación requiere una medida de identificación y condiciones comparables de influencia.",
+        "question": "Una persona sigue a la mayoría. ¿Cómo podríamos investigar si contribuyó la pertenencia al grupo o simplemente el tamaño de la mayoría?",
+        "model_answer": "Varía por separado la pertenencia grupal y el tamaño de la mayoría y registra los cambios de respuesta. Seguir a la mayoría no establece por sí solo qué explicación es adecuada."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Voces en el aula",
+        "stages": [
+          {
+            "evidence": "Un grupo responde públicamente y otro de forma anónima después de escuchar la misma respuesta mayoritaria.",
+            "prompt": "¿Qué datos proporcionan la base más sólida para la interpretación?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Registrar solo la respuesta de la mayoría.",
+                "feedback": "Esto no revela si las personas participantes cambiaron sus propias respuestas."
+              },
+              {
+                "label": "Registrar las respuestas individuales e incluir una condición de control sin mayoría.",
+                "feedback": "Esto esclarece la influencia y las diferencias entre las condiciones de respuesta."
+              },
+              {
+                "label": "Clasificar la obediencia de los estudiantes como un rasgo de personalidad.",
+                "feedback": "Una tarea breve no permite fundamentar esa evaluación."
+              }
+            ]
+          },
+          {
+            "evidence": "Las respuestas públicas siguen a la mayoría con más frecuencia que las respuestas anónimas.",
+            "prompt": "¿Cómo debe interpretarse este resultado?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Todos creen en privado que la mayoría tiene razón.",
+                "feedback": "Las creencias privadas no se midieron directamente."
+              },
+              {
+                "label": "El anonimato elimina toda influencia.",
+                "feedback": "El estudio muestra una diferencia, no necesariamente una ausencia de influencia."
+              },
+              {
+                "label": "La condición de respuesta puede influir en la conformidad; es necesario investigar los motivos.",
+                "feedback": "Esta es una conclusión delimitada que admite mecanismos alternativos."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Cuál era mi propio juicio antes de saber lo que pensaban los demás?",
+          "¿Qué circunstancias podrían haber influido en mi respuesta sin cambiar mi opinión privada?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "Un estudiante elige otra respuesta cuando la clase puede ver la elección mayoritaria. ¿Qué comparación resulta más informativa?",
+          "options": [
+            "La misma tarea con y sin una respuesta visible de la mayoría.",
+            "Tareas diferentes en clases distintas sin controlar las condiciones.",
+            "Una evaluación de la personalidad del estudiante basada en esa única respuesta."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. La misma tarea con y sin una respuesta visible de la mayoría. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que comparar la misma tarea con y sin una respuesta visible de la mayoría.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que comparar la misma tarea con y sin una respuesta visible de la mayoría."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Las personas participantes cambian sus respuestas más a menudo cuando la mayoría es visible, pero ese grupo recibió preguntas más difíciles. ¿Qué debería cambiarse en el experimento?",
+          "options": [
+            "Comparar todos los cambios sin controlar la dificultad de la tarea.",
+            "Mantener idénticas las preguntas y la dificultad y variar si se muestra la respuesta de la mayoría.",
+            "Utilizar solo el grupo con mayoría visible y medir cuánta confianza sentían las personas participantes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera los límites de la investigación. La variación controlada facilita distinguir la influencia social de la dificultad de la tarea.",
+            "La variación controlada facilita distinguir la influencia social de la dificultad de la tarea.",
+            "Reconsidera los límites de la investigación. La variación controlada facilita distinguir la influencia social de la dificultad de la tarea."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Adversidad, apoyo y resiliencia",
+      "goal": "Comprender la adaptación en interacción con las relaciones y el entorno.",
+      "case": "Dos personas ficticias experimentan adversidades similares, pero cuentan con redes de apoyo y recursos prácticos muy diferentes.",
+      "questions": [
+        {
+          "prompt": "¿Qué perspectiva es la más adecuada?",
+          "options": [
+            "La resiliencia es una característica inmutable.",
+            "La adaptación puede depender de los recursos, las relaciones y el entorno.",
+            "Las dos personas responderán necesariamente de la misma manera."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La resiliencia no constituye una clasificación fija de las personas.",
+            "La resiliencia se comprende en interacción con las circunstancias de la persona.",
+            "Una adversidad similar no implica una adaptación idéntica."
+          ]
+        },
+        {
+          "prompt": "¿Qué no puede establecer con certeza un estudio observacional por sí solo?",
+          "options": [
+            "Si los investigadores registraron el apoyo.",
+            "Si las personas participantes tuvieron experiencias distintas.",
+            "Si un factor específico causó un resultado individual."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El apoyo puede registrarse.",
+            "Pueden observarse experiencias diferentes.",
+            "Una asociación por sí sola no establece causalidad."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La adaptación en un contexto determinado",
+            "paragraphs": [
+              "La resiliencia se refiere a procesos de adaptación ante adversidades significativas. El concepto exige definir la adversidad investigada, el periodo pertinente y lo que se considera adaptación.",
+              "Un niño puede desenvolverse bien en un ámbito y tener dificultades en otro. Los recursos familiares, escolares y comunitarios forman parte de las condiciones del desarrollo. El concepto no debería utilizarse como un juicio moral sobre la fortaleza personal."
+            ]
+          },
+          {
+            "title": "¿Por qué seguir el desarrollo a lo largo del tiempo?",
+            "paragraphs": [
+              "Los estudios longitudinales, como las investigaciones de Kauai, pueden examinar cómo cambian las trayectorias de desarrollo. También pueden revelar patrones que relacionan las condiciones de la infancia, el apoyo y los resultados posteriores. Los investigadores deben aclarar los criterios de riesgo y de resultados.",
+              "Que el apoyo y un resultado determinado se den conjuntamente no establece que el apoyo haya causado ese resultado. Otras condiciones pueden influir en ambos, y las pérdidas de seguimiento pueden modificar quién está representado en la muestra."
+            ]
+          },
+          {
+            "title": "De la investigación a la evaluación académica",
+            "paragraphs": [
+              "En la situación ficticia, dos personas se enfrentan a adversidades similares, pero cuentan con redes y recursos prácticos diferentes. Un análisis académico puede examinar las diferencias entre sus circunstancias sin establecer una jerarquía entre las personas.",
+              "Pregunta qué información falta para comprender el desarrollo a lo largo del tiempo. No utilices una descripción breve para predecir la trayectoria de una persona ni decidir qué ayuda necesita."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Ambas perspectivas examinan la adversidad en relación con los recursos, las relaciones y el entorno. Ninguna debería entenderse como una clasificación moral de las personas.",
+        "difference": "La valoración cognitiva del estrés se refiere a cómo se evalúan las demandas y las posibilidades de acción en una situación. La investigación sobre resiliencia estudia la adaptación ante adversidades significativas, a menudo durante periodos más largos.",
+        "synthesis": "Las valoraciones repetidas de las demandas y los recursos pueden ser una posible explicación de las diferencias en las trayectorias de desarrollo. Los investigadores también deben examinar las condiciones efectivas y evitar atribuir a la persona la responsabilidad de la adversidad.",
+        "question": "Una persona refiere mayores posibilidades de afrontamiento después de una semana. ¿Basta esto para concluir algo definitivo sobre la resiliencia?",
+        "model_answer": "No. Puede esclarecer la valoración actual del estrés, pero la resiliencia requiere criterios definidos de adversidad y adaptación e información sobre la trayectoria durante un periodo pertinente."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Adaptación en dos barrios",
+        "stages": [
+          {
+            "evidence": "Un proyecto ficticio sigue a familias después de una inundación; el acceso al transporte y a la escuela varía.",
+            "prompt": "¿Cómo investigarías la resiliencia?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Definir la adversidad, los recursos y los resultados en varios momentos.",
+                "feedback": "Esto permite investigar las trayectorias de adaptación en su contexto."
+              },
+              {
+                "label": "Utilizar una única puntuación de fortaleza personal.",
+                "feedback": "Eso puede pasar por alto los recursos y las distintas formas de adaptación."
+              },
+              {
+                "label": "Registrar únicamente la vuelta al trabajo.",
+                "feedback": "El empleo es un resultado posible, no el panorama completo."
+              }
+            ]
+          },
+          {
+            "evidence": "Las familias con apoyo se desenvuelven mejor, pero también disponían de más recursos económicos antes de la inundación.",
+            "prompt": "¿Qué conclusión está justificada?",
+            "best": 1,
+            "options": [
+              {
+                "label": "El apoyo explica toda la diferencia.",
+                "feedback": "Los recursos anteriores pueden influir tanto en el apoyo como en el funcionamiento cotidiano."
+              },
+              {
+                "label": "Informar de la asociación e investigar las diferencias previas y las pérdidas de seguimiento.",
+                "feedback": "Esto hace visibles las explicaciones alternativas en los datos observacionales."
+              },
+              {
+                "label": "Por tanto, el apoyo es irrelevante.",
+                "feedback": "La confusión entre factores limita la interpretación causal, no la relevancia de la asociación."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué recursos y condiciones efectivas han cambiado?",
+          "¿Qué aspectos distintos de la vida cotidiana distinguiría al describir los cambios?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Dos barrios sufren la misma inundación, pero tienen diferente acceso al transporte y al apoyo. ¿Qué hipótesis está justificada?",
+          "options": [
+            "El mismo acontecimiento produce necesariamente la misma trayectoria.",
+            "Los recursos y las relaciones pueden contribuir a diferentes trayectorias de adaptación.",
+            "Una adaptación diferente revela por sí sola diferencias de fortaleza personal."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Los recursos y las relaciones pueden contribuir a diferentes trayectorias de adaptación.",
+            "Correcto. Los recursos y las relaciones pueden contribuir a diferentes trayectorias de adaptación. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Los recursos y las relaciones pueden contribuir a diferentes trayectorias de adaptación."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "Después de un acontecimiento natural, las personas con buen apoyo social presentan mejores resultados de media. ¿Qué fortalecería un estudio del papel del apoyo?",
+          "options": [
+            "Comparar los resultados en un solo momento y atribuir toda la diferencia al apoyo.",
+            "Utilizar el número de conocidos como única medida de apoyo y adaptación.",
+            "Evaluar el apoyo y los resultados a lo largo del tiempo, incluyendo los recursos y las adversidades anteriores, y considerar explicaciones alternativas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera los límites de la investigación. Una asociación puede surgir de varias condiciones; el orden temporal y los factores de contexto pertinentes son importantes.",
+            "Reconsidera los límites de la investigación. Una asociación puede surgir de varias condiciones; el orden temporal y los factores de contexto pertinentes son importantes.",
+            "Una asociación puede surgir de varias condiciones; el orden temporal y los factores de contexto pertinentes son importantes."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Salud mental y modelos psicológicos",
+      "goal": "Comprender diferentes niveles de explicación sin realizar una evaluación individual.",
+      "case": "Una persona ficticia duerme mal durante un periodo de elevada carga de trabajo, rutinas irregulares y escaso apoyo social.",
+      "questions": [
+        {
+          "prompt": "¿Qué pregunta se ajusta al modelo biopsicosocial?",
+          "options": [
+            "¿Qué condiciones biológicas, psicológicas y sociales pueden investigarse?",
+            "¿Qué factor aislado tiene que ser la causa?",
+            "¿Qué diagnóstico se deduce automáticamente?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "El modelo abre varios niveles que requieren investigación.",
+            "El modelo no especifica una única causa predeterminada.",
+            "Una descripción tan breve no permite establecer un diagnóstico."
+          ]
+        },
+        {
+          "prompt": "¿Cuál es una limitación del modelo?",
+          "options": [
+            "No puede utilizarse para formular preguntas de investigación.",
+            "No especifica cuánto contribuye cada factor en una situación determinada.",
+            "Excluye las condiciones sociales."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El modelo puede ayudar a formular preguntas.",
+            "Las explicaciones específicas requieren sus propias investigaciones.",
+            "Las condiciones sociales forman parte del modelo."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tres niveles en una misma pregunta",
+            "paragraphs": [
+              "El modelo biopsicosocial de Engel invita a investigar conjuntamente las condiciones biológicas, psicológicas y sociales. Los procesos corporales, las experiencias y expectativas, las relaciones y las circunstancias materiales ofrecen distintas formas de estudiar un fenómeno.",
+              "El modelo es un marco para formular preguntas. No proporciona automáticamente una explicación causal ni implica que cada nivel contribuya por igual en todas las situaciones."
+            ]
+          },
+          {
+            "title": "De una perspectiva amplia a una hipótesis comprobable",
+            "paragraphs": [
+              "Para investigar una cuestión concreta, los investigadores deben definir qué observar. En un ejemplo ficticio sobre el sueño, esto puede incluir los patrones de sueño, las preocupaciones referidas y los horarios de trabajo. Las variables deben medirse de formas adecuadas a la pregunta.",
+              "Un estudio puede examinar asociaciones entre estas condiciones. Establecer la dirección causal exige una justificación adicional y un diseño apropiado. La relevancia de varios niveles no significa que todos sean causas confirmadas."
+            ]
+          },
+          {
+            "title": "Distinguir el análisis de la evaluación personal",
+            "paragraphs": [
+              "La persona ficticia del módulo duerme mal en condiciones de trabajo exigentes. Pueden formularse preguntas en varios niveles, pero la información no permite establecer un diagnóstico.",
+              "Propón una hipótesis de investigación delimitada y describe qué debe medirse para investigarla. Este es un ejercicio de aplicación de un modelo, no de evaluación de la salud ni de las necesidades de tratamiento de una persona real."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Ambas perspectivas permiten investigar más allá de una descripción limitada de los síntomas. Las experiencias y las relaciones pueden ser pertinentes para comprender a una persona.",
+        "difference": "El modelo biopsicosocial organiza preguntas en los niveles biológico, psicológico y social. La psicología humanista destaca especialmente la experiencia subjetiva, el sentido y las oportunidades de desarrollo.",
+        "synthesis": "Un proyecto puede examinar los patrones de sueño, las condiciones laborales y el sentido experimentado en una misma situación. Los conceptos humanistas pueden aportar preguntas precisas sobre la experiencia, mientras que el marco biopsicosocial puede organizar varios niveles explicativos.",
+        "question": "Un servicio ficticio registra una mejora del sueño y una mayor percepción de respeto después de un cambio. ¿Demuestra esto una única causa compartida?",
+        "model_answer": "No. Las medidas describen resultados distintos. Investiga la secuencia temporal, otros cambios y las condiciones de comparación antes de extraer conclusiones causales."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Una reunión de investigación multidisciplinar",
+        "stages": [
+          {
+            "evidence": "Un grupo ficticio estudia el sueño en un lugar de trabajo con turnos.",
+            "prompt": "¿Qué diseño se ajusta mejor al modelo?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Medir únicamente los horarios de trabajo.",
+                "feedback": "Esto aborda una condición, pero no varios niveles explicativos."
+              },
+              {
+                "label": "Suponer que la preocupación es la única causa.",
+                "feedback": "El modelo no proporciona una explicación causal predeterminada."
+              },
+              {
+                "label": "Registrar por separado los patrones de sueño, las preocupaciones y las condiciones laborales.",
+                "feedback": "Esto convierte varios niveles en variables concretas de investigación."
+              }
+            ]
+          },
+          {
+            "evidence": "Los horarios de trabajo y las preocupaciones covarían con el sueño; todas las medidas se tomaron al mismo tiempo.",
+            "prompt": "¿Cómo debería proceder el investigador?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigar secuencias temporales alternativas mediante mediciones repetidas.",
+                "feedback": "Esto proporciona una mejor base para estudiar la interacción y la dirección de las relaciones."
+              },
+              {
+                "label": "Repartir la causalidad por igual entre los tres niveles.",
+                "feedback": "El marco no especifica una distribución porcentual fija."
+              },
+              {
+                "label": "Diagnosticar al grupo.",
+                "feedback": "Las mediciones grupales no permiten fundamentar diagnósticos individuales."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué condiciones corporales, psicológicas y sociales es pertinente distinguir?",
+          "¿Qué desconozco sobre la interacción entre estas condiciones?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "Un proyecto de investigación sobre dificultades de sueño encuentra tanto demandas laborales como diferencias fisiológicas. ¿Cómo debería utilizarse el modelo biopsicosocial?",
+          "options": [
+            "Asignar exactamente el mismo peso causal a todos los niveles.",
+            "Elegir un nivel e ignorar los demás.",
+            "Investigar varios niveles explicativos sin decidir de antemano las causas individuales."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que investigar varios niveles explicativos sin decidir de antemano las causas individuales.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que investigar varios niveles explicativos sin decidir de antemano las causas individuales.",
+            "Correcto. Hay que investigar varios niveles explicativos sin decidir de antemano las causas individuales. Esto aplica el principio del objetivo de aprendizaje del módulo."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "Un estudio encuentra asociaciones entre el entorno laboral, el sueño y los síntomas. ¿Cómo puede investigarse una explicación biopsicosocial de la forma más precisa?",
+          "options": [
+            "Formular hipótesis comprobables sobre las interacciones y distinguir la asociación del establecimiento de causas individuales.",
+            "Dar el mismo peso a las variables biológicas y sociales independientemente de los resultados.",
+            "Seleccionar el factor con la correlación individual más fuerte como explicación completa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Varios niveles explicativos requieren hipótesis específicas, no pesos predeterminados ni una única explicación total.",
+            "Reconsidera los límites de la investigación. Varios niveles explicativos requieren hipótesis específicas, no pesos predeterminados ni una única explicación total.",
+            "Reconsidera los límites de la investigación. Varios niveles explicativos requieren hipótesis específicas, no pesos predeterminados ni una única explicación total."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
