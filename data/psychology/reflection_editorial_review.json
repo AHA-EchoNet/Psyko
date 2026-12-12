@@ -195,7 +195,7 @@
     {
       "id": "sovnrytme_kort_v1",
       "revision": 3,
-      "fingerprint": "9941911f0226ae65",
+      "fingerprint": "a5cd5b98eb5f1305",
       "question_ids": [
         {
           "id": "sovn_01",
@@ -218,8 +218,8 @@
           "fingerprint": "ade02d74e4ca9b51"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller innsovning, oppvåkninger, leggetid, dagsform og tanker. Søvnrytme vurderes i lys av egen hverdag.",
+      "status": "editorial_review",
+      "rationale": "Skiller innsovning, oppvåkninger, leggetid, dagsform og tanker. Søvnrytme vurderes i lys av egen hverdag. Oppfølgingen er presisert etter begreps- og likhetskontroll.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
@@ -309,7 +309,7 @@
     {
       "id": "relasjonsmonster_kort_v1",
       "revision": 3,
-      "fingerprint": "5c753ba38d67f98e",
+      "fingerprint": "4cb796e6683c99b6",
       "question_ids": [
         {
           "id": "relasjon_01",
@@ -332,8 +332,8 @@
           "fingerprint": "fd1728a78406f392"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller grenser, sårbarhet, konflikt, tilhørighet og uttrykte behov. Trygghet går foran forventning om å konfrontere andre.",
+      "status": "editorial_review",
+      "rationale": "Skiller grenser, sårbarhet, konflikt, tilhørighet og uttrykte behov. Trygghet går foran forventning om å konfrontere andre. Oppfølgingen er presisert etter begreps- og likhetskontroll.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
