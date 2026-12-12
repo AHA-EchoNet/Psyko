@@ -302,3 +302,22 @@ test('workspace identity covers every destination and clears on returning home',
  const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
  assert.ok(routes.length>=41);assert.ok(routes.every(m=>m[2]==='home'||Object.hasOwn(api.WORKSPACE_TITLES,m[2])));
 });
+
+test('academy route follows authored chapter order and existing completion records',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyStudyRoute('),source.indexOf('  function renderAcademyStudy('));
+ const route=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyStudyRoute;')();
+ const ids=data.study_program.chapters.flatMap(ch=>ch.module_ids);
+ assert.equal(ids.length,35);assert.equal(new Set(ids).size,35);
+ for(let i=0;i<=ids.length;i++){
+   const state=route(data.study_program,data.modules,new Set(ids.slice(0,i)));
+   assert.equal(state.done,i);
+   assert.deepEqual(state.ordered.map(m=>m.id),ids);
+   assert.equal(state.next?.id||null,ids[i]||null);
+   assert.equal(state.chapters.reduce((sum,ch)=>sum+ch.done,0),i);
+ }
+ const partial=route({chapters:[{module_ids:[ids[0],ids[0],'missing']},{module_ids:[ids[0],ids[1]]}]},data.modules,new Set([ids[0],'unknown']));
+ assert.deepEqual(partial.ordered.map(m=>m.id),ids.slice(0,2));
+ assert.equal(partial.next.id,ids[1]);
+});
