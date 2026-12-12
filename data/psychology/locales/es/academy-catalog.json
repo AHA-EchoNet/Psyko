@@ -1,0 +1,184 @@
+{
+  "locale": "es",
+  "title": "Academia de Psicología",
+  "source_version": 4,
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": "titles_and_goals_only",
+  "modules": [
+    {
+      "id": "metode",
+      "title": "La psicología como ciencia",
+      "goal": "Distinguir la medición, la teoría y las conclusiones válidas."
+    },
+    {
+      "id": "kognisjon",
+      "title": "Pensamiento y toma de decisiones",
+      "goal": "Comprender las heurísticas sin etiquetar a las personas como irracionales."
+    },
+    {
+      "id": "laring",
+      "title": "Desarrollo y aprendizaje",
+      "goal": "Distinguir la sensación de dominio del conocimiento que puede recuperarse posteriormente."
+    },
+    {
+      "id": "sosial",
+      "title": "El individuo en el grupo",
+      "goal": "Investigar la influencia social como un fenómeno dependiente del contexto."
+    },
+    {
+      "id": "krise",
+      "title": "Adversidad, apoyo y resiliencia",
+      "goal": "Comprender la adaptación en interacción con las relaciones y el entorno."
+    },
+    {
+      "id": "helse",
+      "title": "Salud mental y modelos psicológicos",
+      "goal": "Comprender diferentes niveles de explicación sin realizar una evaluación individual."
+    },
+    {
+      "id": "fordypning_atferd",
+      "title": "Conducta, aprendizaje y consecuencias",
+      "goal": "Distinguir el refuerzo del castigo y evaluar el alcance de un experimento de aprendizaje."
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "title": "Memoria de trabajo y tareas simultáneas",
+      "goal": "Comprender el modelo de memoria de trabajo y distinguir los patrones de rendimiento de las explicaciones causales."
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "title": "Motivación y autodeterminación",
+      "goal": "Distinguir diferentes razones para actuar y examinar el papel del entorno de aprendizaje."
+    },
+    {
+      "id": "fordypning_grupper",
+      "title": "Pertenencia a grupos y categorización social",
+      "goal": "Investigar la categorización sin extraer conclusiones generalizadas sobre los individuos."
+    },
+    {
+      "id": "fordypning_sorg",
+      "title": "Duelo y adaptación a lo largo del tiempo",
+      "goal": "Comprender el modelo del proceso dual sin tratar el duelo como una secuencia obligatoria de etapas."
+    },
+    {
+      "id": "fordypning_allianse",
+      "title": "Alianza terapéutica y colaboración",
+      "goal": "Distinguir las relaciones, los objetivos y las tareas de las afirmaciones sobre la eficacia demostrada de un tratamiento."
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "title": "Historia del diagnóstico y la clasificación",
+      "goal": "Distinguir las categorías históricas, la concordancia entre evaluadores y la validez."
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "title": "Psicoanálisis e interpretación",
+      "goal": "Distinguir las hipótesis históricas de las pruebas sobre la eficacia de los tratamientos."
+    },
+    {
+      "id": "fordypning_trekk",
+      "title": "Rasgos de personalidad y modelos de medición",
+      "goal": "Comprender las dimensiones continuas de los rasgos y las limitaciones de las mediciones individuales."
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "title": "Percepción, expectativa y contexto",
+      "goal": "Comparar posibles explicaciones de cómo el contexto influye en las impresiones sensoriales."
+    },
+    {
+      "id": "fordypning_tilknytning",
+      "title": "Apego y exploración segura",
+      "goal": "Distinguir los conceptos de investigación sobre relaciones de los tipos fijos de personalidad."
+    },
+    {
+      "id": "fordypning_ensomhet",
+      "title": "Soledad, redes y pertenencia",
+      "goal": "Distinguir la experiencia subjetiva de conexión social del tamaño observable de la red."
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "title": "Seguridad, apoyo y asistencia en crisis",
+      "goal": "Distinguir la seguridad percibida, la protección efectiva y el acceso al apoyo."
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "title": "El papel del paciente, sus derechos y su participación",
+      "goal": "Distinguir la información formal, las decisiones documentadas y la participación experimentada."
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "title": "Conciencia y espacio de trabajo global",
+      "goal": "Distinguir el procesamiento de información, el informe consciente y la explicación teórica."
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "title": "Procesos y modelos cognitivos",
+      "goal": "Evaluar cómo las tareas pueden distinguir modelos contrapuestos de los procesos cognitivos."
+    },
+    {
+      "id": "fordypning_humanisme",
+      "title": "Psicología humanista y sentido",
+      "goal": "Distinguir la experiencia subjetiva, los modelos teóricos de las necesidades y las pruebas empíricas."
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "title": "Regulación y expresión de las emociones",
+      "goal": "Distinguir los cambios de interpretación, la supresión expresiva y las diferentes medidas de la emoción."
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "title": "Explicaciones cotidianas, elecciones y hábitos",
+      "goal": "Distinguir las acciones observables de los motivos atribuidos y examinar su contexto."
+    },
+    {
+      "id": "fordypning_stress",
+      "title": "Estrés, demandas situacionales y recursos de afrontamiento",
+      "goal": "Comprender los modelos de valoración cognitiva sin reducir la adversidad a los pensamientos ni atribuir la culpa a la persona."
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "title": "Aprendizaje por observación y autoeficacia",
+      "goal": "Distinguir la observación de las acciones ajenas de las expectativas sobre la propia capacidad para realizar una tarea."
+    },
+    {
+      "id": "fordypning_identitet",
+      "title": "Identidad, exploración y compromiso",
+      "goal": "Comprender los conceptos de identidad como herramientas de investigación y no como etiquetas individuales."
+    },
+    {
+      "id": "fordypning_stigma",
+      "title": "Estigma, etiquetado social e instituciones",
+      "goal": "Distinguir el etiquetado, la interacción social y las barreras institucionales documentadas."
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "title": "Crisis colectivas e investigación multinivel",
+      "goal": "Distinguir un acontecimiento compartido de las experiencias individuales y evaluar estudios longitudinales."
+    },
+    {
+      "id": "fordypning_tvangskontroll",
+      "title": "Violencia, autonomía y adversidad prolongada",
+      "goal": "Comprender la importancia de los patrones documentados y distinguir la investigación de la evaluación clínica y jurídica."
+    },
+    {
+      "id": "fordypning_kognitiv_terapi",
+      "title": "Terapia cognitiva: modelo, método y eficacia",
+      "goal": "Distinguir los modelos explicativos cognitivos, los métodos clínicos y las pruebas de eficacia."
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "title": "Historia institucional de la psiquiatría noruega",
+      "goal": "Examinar conjuntamente la arquitectura, la legislación, las experiencias de los pacientes y las prácticas situadas en su contexto histórico."
+    },
+    {
+      "id": "fordypning_omsorg",
+      "title": "Tratamiento, cuidados y continuidad de los servicios",
+      "goal": "Distinguir las intervenciones profesionales del apoyo práctico, la dignidad y la continuidad."
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "title": "Intervención en crisis y desarrollo de servicios",
+      "goal": "Distinguir los modelos históricos de crisis, las recomendaciones y los estudios de eficacia de los servicios."
+    }
+  ]
+}
