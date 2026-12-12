@@ -101,3 +101,29 @@ test('program competency unlocks only for all six distinct mastered areas', () =
   assert.equal(calculate(all.map((a,i)=>i===0?{...a,passed:false}:a)).eligible,false);
   assert.equal(calculate(null).eligible,false);
 });
+
+test('personal study plan prioritizes current review topics and ready exams, not private reflections',()=>{
+  const vm=require('node:vm');
+  const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+  const start=source.indexOf('  function academyLearningPlan(');
+  const end=source.indexOf('  function getAcademyLearningPlan(',start);
+  assert.ok(start>=0&&end>start);
+  const plan=vm.runInNewContext(source.slice(start,end)+'\nacademyLearningPlan');
+  const a=read('psykoakademiet'),p=a.study_program,modules=a.modules,exams=a.chapter_exams;
+  const first=p.chapters[0],exam=exams.find(e=>e.id===first.exam_id);
+  const all=new Set(modules.map(m=>m.id));
+  const areas=(completed,passed)=>p.chapters.map(c=>({chapter:c.chapter,total:c.module_ids.length,count:c.module_ids.filter(id=>completed.has(id)).length,passed}));
+  const empty=new Set(),fresh=plan(p,modules,exams,empty,areas(empty,false),new Map());
+  assert.equal(fresh[0].kind,'module');assert.equal(fresh[0].id,first.module_ids[0]);
+  assert.equal(fresh.length,4);
+  const partial=new Set(first.module_ids),ready=plan(p,modules,exams,partial,areas(partial,false),new Map());
+  assert.equal(ready[0].kind,'exam');assert.equal(ready[0].id,first.exam_id);
+  const missed=exam.questions[0].module_id;
+  const targeted=plan(p,modules,exams,partial,areas(partial,false),new Map([[exam.id,[missed,missed,'not-a-module']]]));
+  assert.equal(targeted[0].kind,'review');assert.equal(targeted[0].id,missed);
+  assert.equal(targeted.filter(x=>x.id===missed).length,1);
+  assert.equal(targeted[1].kind,'exam');
+  assert.equal(plan(p,modules,exams,all,areas(all,true),new Map()).length,0);
+  assert.equal(plan(p,modules,exams,all,areas(all,true),new Map([['unknown',[missed]]])).length,0);
+  assert.equal(plan(p,modules,exams,all,areas(all,true),new Map([[exam.id,[missed]]]))[0].id,missed);
+});
