@@ -2916,6 +2916,40 @@
           ],
           "source_module_id": "fordypning_klassifikasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_02",
+          "prompt": "En manualrevisjon deler én kategori i to. Registeret viser deretter flere tilfeller av den ene nye kategorien. Hva må undersøkes før dette tolkes som en endring i forekomst?",
+          "options": [
+            "Om den nye kategorien har et kortere navn.",
+            "Om endrede kriterier og registreringsrutiner kan forklare forskjellen.",
+            "Om vurdererne er enige om den nye kategorien, som eneste kontroll."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Navnelengde belyser ikke hvordan tilfeller identifiseres.",
+            "Endret klassifikasjon kan påvirke registrert forekomst uten endret underliggende fenomen.",
+            "Vurdererenighet avklarer ikke sammenlignbarheten over tid."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_03",
+          "prompt": "To klassifikasjoner grupperer samme symptombeskrivelser ulikt. Hvordan kan deres vitenskapelige nytte sammenlignes?",
+          "options": [
+            "Velge den med flest kategorier fordi den nødvendigvis er mer presis.",
+            "Velge den som historisk ble introdusert først.",
+            "Undersøke hvilke uavhengige observasjoner og forløp hver inndeling bidrar til å forklare eller forutsi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flere kategorier garanterer ikke bedre prediksjon.",
+            "Historisk prioritet avgjør ikke empirisk nytte.",
+            "Kategorienes gyldighet og nytte må vurderes mot relevante data og formål."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -3116,6 +3150,40 @@
           ],
           "source_module_id": "fordypning_psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_02",
+          "prompt": "En historisk kasusbeskrivelse inneholder bare de hendelsene som støtter behandlerens foretrukne fortolkning. Hva svekkes særlig?",
+          "options": [
+            "Muligheten til å vurdere alternative forklaringer og selektiv rapportering.",
+            "Muligheten til å bruke teksten som kilde til behandlerens ideer.",
+            "Muligheten til å beskrive hvilken teori behandleren foretrakk."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Seleksjon gjør det vanskelig å prøve fortolkningen mot konkurrerende hypoteser.",
+            "Teksten kan fortsatt belyse fagtradisjonens ideer.",
+            "En tydelig fortolkning kan identifiseres selv om evidensen er begrenset."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_03",
+          "prompt": "To fortolkninger av en fiktiv drøm er begge forenlige med fortellingen. Hva vil gjøre dem mer empirisk etterprøvbare?",
+          "options": [
+            "Velge den mest detaljerte fortolkningen uten nye observasjoner.",
+            "Formulere på forhånd ulike observasjoner som ville støtte eller utfordre hver fortolkning.",
+            "Tilpasse begge fortolkningene slik at enhver mulig observasjon bekrefter dem."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Detaljrikdom alene skiller ikke forklaringene.",
+            "Ulike forventninger og mulige motfunn gjør hypotesene mer etterprøvbare.",
+            "Hvis alle utfall regnes som bekreftelse, blir det vanskelig å teste hypotesene."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -3312,6 +3380,40 @@
             "Forskjeller kan skyldes både måleforhold og situasjon; avgrensede resultater krever ny testing.",
             "Vurder begrensningen i undersøkelsen på nytt. Forskjeller kan skyldes både måleforhold og situasjon; avgrensede resultater krever ny testing.",
             "Vurder begrensningen i undersøkelsen på nytt. Forskjeller kan skyldes både måleforhold og situasjon; avgrensede resultater krever ny testing."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_02",
+          "prompt": "En deltakers egen beskrivelse av planmessighet avviker fra kollegers vurderinger. Hva er den mest informative analysen?",
+          "options": [
+            "Bruke kollegenes gjennomsnitt som automatisk fasit.",
+            "Forkaste selvrapport som metode i alle personlighetstudier.",
+            "Undersøke vurderingsperspektiv, situasjoner og måleegenskaper før forskjellen tolkes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flertallsvurdering er ikke nødvendigvis et mer gyldig mål.",
+            "Avvik i ett tilfelle gjør ikke hele metoden ugyldig.",
+            "Ulike informanter kan observere ulike sider ved trekkrelatert atferd."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_03",
+          "prompt": "To trekkmodeller passer de samme spørreskjemadataene omtrent like godt. Hvordan kan deres nytte undersøkes videre?",
+          "options": [
+            "Teste modellene på nye utvalg og relevante uavhengige atferdsindikatorer.",
+            "Velge modellen med flest dimensjoner uten ny vurdering.",
+            "Anse dimensjonene i begge modellene som direkte observerte biologiske enheter."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Replikasjon og eksterne kriterier kan skille modellene empirisk.",
+            "Antallet dimensjoner avgjør ikke alene modellens nytte.",
+            "Trekkdimensjoner er teoretiske beskrivelser av observerte mønstre."
           ],
           "source_module_id": "fordypning_trekk",
           "editorial_state": "draft_not_independently_reviewed"
@@ -3515,6 +3617,40 @@
           ],
           "source_module_id": "fordypning_persepsjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_02",
+          "prompt": "En instruksjon endrer hvilken tolkning deltakerne rapporterer av en tvetydig figur. Hva er en alternativ forklaring til endret sanseopplevelse?",
+          "options": [
+            "Figurens fysiske linjer må nødvendigvis ha endret seg.",
+            "Instruksjonen kan ha endret deltakernes svarstrategi uten tilsvarende endring i opplevelsen.",
+            "Deltakerne må ha fått en varig endring i synsevnen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En uendret figur kan gi forskjellige svar.",
+            "Rapport og sanseopplevelse er ikke identiske indikatorer.",
+            "Forsøket gir ikke grunnlag for en slik varig individuell slutning."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_03",
+          "prompt": "Et forsøk finner en nevral respons på uventede stimuli. Hvorfor er dette ikke alene en avgjørende test av prediktiv persepsjon?",
+          "options": [
+            "Nevrale målinger kan aldri være relevante for persepsjon.",
+            "Respons på uventede stimuli beviser alle varianter av prediktive modeller.",
+            "Andre modeller kan også forklare responsen; ulike modellforutsigelser må sammenlignes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Nevrale data kan være relevante når de knyttes til presise hypoteser.",
+            "Én observasjon dokumenterer ikke alle modellens antakelser.",
+            "Et forenlig funn er ikke nødvendigvis et funn som skiller konkurrerende teorier."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -3712,6 +3848,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. Standardisering er nyttig, men alder, kultur og situasjon kan påvirke tolkningen.",
             "Vurder begrensningen i undersøkelsen på nytt. Standardisering er nyttig, men alder, kultur og situasjon kan påvirke tolkningen.",
             "Standardisering er nyttig, men alder, kultur og situasjon kan påvirke tolkningen."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_02",
+          "prompt": "En studie observerer samme barn i samspill med to omsorgspersoner og finner ulike mønstre. Hvilken analyse er mest presis?",
+          "options": [
+            "Undersøke forskjeller i relasjon og observasjonsbetingelser uten å tilordne barnet én fast type.",
+            "Velge den ene observasjonen som barnets egentlige personlighet.",
+            "Gjennomsnittsberegne mønstrene og konkludere om kvaliteten på begge relasjoner."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mønstre beskrives i relasjonelle og situasjonelle sammenhenger.",
+            "Én observasjon er ikke et uttømmende personlighetstrekk.",
+            "Et gjennomsnitt kan skjule meningsfulle relasjonsforskjeller."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_03",
+          "prompt": "En observasjonsstudie finner sammenheng mellom tidlige samspillsmønstre og senere utforskning. Hva trengs før sammenhengen tolkes kausalt?",
+          "options": [
+            "Anta at en standardisert observasjonsprosedyre tilsvarer tilfeldig fordeling.",
+            "Undersøke tidsforløp, omsorgsbetingelser og andre mulige felles forklaringsfaktorer.",
+            "Bruke sammenhengen som sikker prognose for alle barn."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Standardisering er ikke det samme som randomisering.",
+            "Observasjonsstudier krever vurdering av alternative årsaksforklaringer.",
+            "Gruppesammenhenger gir ikke sikre individuelle prognoser."
           ],
           "source_module_id": "fordypning_tilknytning",
           "editorial_state": "draft_not_independently_reviewed"
@@ -3915,6 +4085,40 @@
           ],
           "source_module_id": "fordypning_ensomhet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_02",
+          "prompt": "Et spørreskjema kombinerer antall kontakter og savn av fortrolighet i én skår. Hvilken risiko oppstår?",
+          "options": [
+            "Skåren blir nødvendigvis mer valid fordi den har flere indikatorer.",
+            "Skåren måler automatisk bare emosjonell ensomhet.",
+            "Skåren kan skjule forskjellen mellom sosial isolasjon og subjektiv ensomhet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flere indikatorer forbedrer ikke automatisk konstruktvaliditeten.",
+            "Kontaktantall er ikke et direkte mål på emosjonell ensomhet.",
+            "De to målene kan variere uavhengig og bør begrunnes separat."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_03",
+          "prompt": "Et frivillig sosialt tilbud får særlig deltakere som allerede har store nettverk. Hvorfor kan en evaluering basert bare på deltakerne bli misvisende?",
+          "options": [
+            "Selvseleksjon kan begrense hva resultatene sier om personer med andre nettverk og behov.",
+            "Frivillig deltakelse gjør selvseleksjon umulig.",
+            "Positive deltakererfaringer dokumenterer at alle målgrupper er nådd."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Utvalgets sammensetning påvirker rekkevidden av evalueringen.",
+            "Frivillige tilbud kan tiltrekke bestemte grupper.",
+            "Erfaringer blant fremmøtte dokumenterer ikke tilgang for andre."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -4114,6 +4318,40 @@
           ],
           "source_module_id": "fordypning_krisetrygghet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_02",
+          "prompt": "Et tiltak bygger på anbefalte prinsipper for psykososial støtte. En rapport hevder at dette alene dokumenterer lokal effekt. Hva er innvendingen?",
+          "options": [
+            "Faglige anbefalinger er uten verdi i planlegging av tjenester.",
+            "Anbefalingene begrunner tiltakets ramme, men lokale utfall og gjennomføring må undersøkes.",
+            "Lokal effekt kan fastslås ved å telle prinsippene som nevnes i rapporten."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Anbefalinger kan gi faglig retning uten å være en lokal effektstudie.",
+            "Veiledning og empirisk evaluering besvarer ulike spørsmål.",
+            "Antall omtalte prinsipper måler ikke faktiske utfall."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_03",
+          "prompt": "En evaluering finner høy opplevd trygghet i et fiktivt hjelpetilbud, men mangler data om reell beskyttelse. Hva bør konklusjonen avgrenses til?",
+          "options": [
+            "At alle relevante farer er fjernet.",
+            "At opplevd trygghet er irrelevant når beskyttelse undersøkes.",
+            "Deltakernes rapporterte trygghet, mens faktisk beskyttelse må undersøkes særskilt."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Selvrapport dokumenterer ikke alene ytre sikkerhetsbetingelser.",
+            "Opplevelsen er relevant, men kan ikke erstatte beskyttelsesdata.",
+            "Opplevelse og faktisk sikkerhet er separate evalueringsdimensjoner."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -4310,6 +4548,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. Dokumentasjon av valg, forståelse og opplevd innflytelse belyser forskjellige sider av medvirkning.",
             "Vurder begrensningen i undersøkelsen på nytt. Dokumentasjon av valg, forståelse og opplevd innflytelse belyser forskjellige sider av medvirkning.",
             "Dokumentasjon av valg, forståelse og opplevd innflytelse belyser forskjellige sider av medvirkning."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_02",
+          "prompt": "Et nytt beslutningsverktøy tilbys ved én avdeling. Pasientene der har bedre utfall enn ved en annen avdeling. Hvordan vurderes verktøyets mulige effekt?",
+          "options": [
+            "Undersøke forskjeller i pasientgrupper, tjenester og innføring før utfallet tilskrives verktøyet.",
+            "Tilskrive hele forskjellen verktøyet fordi det er nytt.",
+            "Bruke antall utfylte skjemaer som erstatning for sammenlignbare utfall."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Avdelingsforskjeller og seleksjon kan være alternative forklaringer.",
+            "Nyhet er ikke bevis på årsaksvirkning.",
+            "Gjennomføringsmål er ikke det samme som behandlingsutfall."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_03",
+          "prompt": "En samtaleobservasjon viser at tre alternativer presenteres, mens brukeren beskriver at forskjellene var vanskelige å forstå. Hvordan bør dataene tolkes?",
+          "options": [
+            "Som bevis på at brukerens beskrivelse er feil fordi alternativer ble presentert.",
+            "Som ulike indikatorer på presentasjon av alternativer og brukerens forståelse.",
+            "Som bevis på at alternativene aldri ble omtalt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Presentasjon sikrer ikke nødvendigvis forståelse.",
+            "Formell informasjon og opplevd forståelse kan avvike.",
+            "Opplevd uklarhet motsier ikke nødvendigvis observasjonen av presentasjon."
           ],
           "source_module_id": "fordypning_medvirkning",
           "editorial_state": "draft_not_independently_reviewed"
@@ -4514,6 +4786,40 @@
           ],
           "source_module_id": "fordypning_bevissthet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_02",
+          "prompt": "I et maskeringsforsøk sammenfaller et nevralt signal med muntlig rapport. Hva er en mulig konkurrerende forklaring?",
+          "options": [
+            "Signalet beviser at subjektiv erfaring er identisk med tale.",
+            "Signalet må være irrelevant fordi det opptrer samtidig med rapportering.",
+            "Signalet kan være knyttet til beslutningen eller selve rapporteringen snarere enn opplevelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sammenfall fastslår ikke identitet mellom prosessene.",
+            "Samtidighet kan være informativ, men er ikke en entydig mekanismeforklaring.",
+            "Forsøket må skille prosesser knyttet til opplevelse fra rapportkrav."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_03",
+          "prompt": "Et forsøk viser at informasjon kan brukes fleksibelt i flere oppgaver. Hva er fortsatt åpent dersom en modell bare forklarer slik tilgang?",
+          "options": [
+            "Hvordan modellen forholder seg til subjektiv erfaring, og om alternative modeller forklarer resultatet.",
+            "Om fleksibel informasjonsbruk i det hele tatt ble observert.",
+            "Om all subjektiv erfaring dermed er uttømmende forklart."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Bevisst tilgang og fenomenal erfaring er relaterte, men forskjellige teoretiske spørsmål.",
+            "Oppgaven opplyser allerede at fleksibel bruk ble observert.",
+            "En forklaring på tilgang avgjør ikke automatisk alle spørsmål om opplevelse."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -4709,6 +5015,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. God tilpasning alene viser ikke at modellen gir bedre nye prediksjoner.",
             "God tilpasning alene viser ikke at modellen gir bedre nye prediksjoner.",
             "Vurder begrensningen i undersøkelsen på nytt. God tilpasning alene viser ikke at modellen gir bedre nye prediksjoner."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_02",
+          "prompt": "En modell treffer gjennomsnittlig reaksjonstid, men forutsier et annet feilmønster enn forsøket viser. Hva bør forskeren gjøre?",
+          "options": [
+            "Utelate feilene fordi gjennomsnittlig reaksjonstid stemmer.",
+            "Vurdere avviket i feilmønsteret som en utfordring for modellen og undersøke mulige forklaringer.",
+            "Konkludere med at modellen er bekreftet for alle oppgavetyper."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Selektiv rapportering kan skjule viktige modellavvik.",
+            "En prosessmodell bør vurderes mot flere relevante observerte resultater.",
+            "Én treffende indikator etablerer ikke generell gyldighet."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_03",
+          "prompt": "To grupper får forskjellige hukommelsesskårer, men har også fått ulikt formulerte instruksjoner. Hvilken slutning er mest forsvarlig?",
+          "options": [
+            "Forskjellen må skyldes en varig forskjell i generell hukommelsesevne.",
+            "Instruksjonene er irrelevante dersom testen har samme navn.",
+            "Forskjellen kan skyldes flere oppgaveprosesser; instruksjonsforståelse bør undersøkes før generelle evnepåstander."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Én oppgave gir ikke grunnlag for en så omfattende evneslutning.",
+            "Lik testbetegnelse sikrer ikke like betingelser.",
+            "Oppgaveinstruksjon og forståelse kan påvirke observerte skårer."
           ],
           "source_module_id": "fordypning_kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
@@ -4911,6 +5251,40 @@
           ],
           "source_module_id": "fordypning_humanisme",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_02",
+          "prompt": "Et forskningsprosjekt bruker deltakelse i en aktivitet som eneste mål på personlig mening. Hva er den sentrale målebegrensningen?",
+          "options": [
+            "Deltakelse kan ha flere begrunnelser; opplevd mening trenger egne relevante indikatorer.",
+            "Deltakelse beviser nødvendigvis at aktiviteten oppleves meningsfull.",
+            "Personlig mening kan ikke undersøkes empirisk på noen måte."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Det humanistiske perspektivet vektlegger erfaring, som ikke kan avledes entydig av handling.",
+            "Folk kan delta av forskjellige grunner.",
+            "Intervjuer og andre begrunnede metoder kan belyse mening."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_03",
+          "prompt": "En studie finner at flere personer søker fellesskap samtidig som materielle behov er utilstrekkelig dekket. Hvordan vurderes funnet opp mot en rigid behovstrapp?",
+          "options": [
+            "Som dokumentasjon på at mennesker ikke har materielle behov.",
+            "Som en utfordring for antakelsen om at behov alltid må oppfylles i en fast rekkefølge.",
+            "Som bevis på at Rogers og Maslow utviklet identiske teorier."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Søken etter fellesskap utelukker ikke materielle behov.",
+            "Behov kan opptre samtidig; en rigid universell rekkefølge krever særskilt evidens.",
+            "De to perspektivene undersøker ulike fenomener."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -5107,6 +5481,40 @@
             "Like uttrykk kan skjule ulike opplevelser; målene må derfor holdes atskilt.",
             "Vurder begrensningen i undersøkelsen på nytt. Like uttrykk kan skjule ulike opplevelser; målene må derfor holdes atskilt.",
             "Vurder begrensningen i undersøkelsen på nytt. Like uttrykk kan skjule ulike opplevelser; målene må derfor holdes atskilt."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_02",
+          "prompt": "En forsker tolker økt fysiologisk aktivering etter en reguleringsinstruksjon som bevis på én bestemt følelse. Hvilken innvending er viktigst?",
+          "options": [
+            "Fysiologiske mål er alltid ubrukelige i emosjonsforskning.",
+            "Aktivering er det samme som personens synlige følelsesuttrykk.",
+            "Fysiologisk aktivering kan ha flere forklaringer og bør sammenholdes med andre relevante mål."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Slike mål kan bidra sammen med andre data.",
+            "Fysiologi og synlig uttrykk er ulike utfall.",
+            "Fysiologiske reaksjoner er ikke entydige indikatorer på én bestemt opplevelse."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_03",
+          "prompt": "Et forsøk med filmklipp viser en fordel ved revurdering. En forsker anbefaler deretter strategien som best i alle sosiale situasjoner. Hva mangler?",
+          "options": [
+            "Evidens om hvordan strategi, mål, kulturell kontekst og tidsperspektiv påvirker resultatene i andre situasjoner.",
+            "Et større utvalg som ser akkurat samme filmklipp, som eneste nødvendige tillegg.",
+            "En antakelse om at mindre synlig uttrykk alltid betyr bedre regulering."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Generaliserbarhet krever vurdering av betingelsene der strategien brukes.",
+            "Større utvalg av samme oppgave tester ikke nødvendigvis andre kontekster.",
+            "Uttrykk alene avgjør ikke hvor hensiktsmessig en strategi er."
           ],
           "source_module_id": "fordypning_emosjoner",
           "editorial_state": "draft_not_independently_reviewed"

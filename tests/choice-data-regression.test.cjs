@@ -221,8 +221,8 @@ test('critical analysis covers all 35 modules without changing original or appli
   positions[q.correct]++;
   }
  }
- assert.equal(ids.size,59);
- assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,12);
+ assert.equal(ids.size,83);
+ assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,24);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 
