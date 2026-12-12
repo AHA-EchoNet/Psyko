@@ -96,6 +96,36 @@ for(const [name,engine,options] of [
      }
    }
    await page.setViewportSize(originalViewport);
+   // Use a separate browser page so existing learning and reflection scenarios keep their original fixtures.
+   const personalPage=await context.newPage();
+   try {
+     await personalPage.goto(origin+'/');
+     await personalPage.locator('#psychologyRoomTitle').waitFor({state:'visible'});
+     const original=await personalPage.evaluate(()=>Object.entries(localStorage));
+     await openRoom(personalPage,2);
+     assert.equal(await personalPage.locator('.psyko-personal-graph line').count(),0);
+     assert.equal(await personalPage.locator('[data-personal-action="workbench"]').count(),1);
+     assert.deepEqual(await personalPage.locator('[data-personal-stat]').allTextContents(),['0','0','0','0']);
+     await personalPage.evaluate(()=>{
+       const keys=window.PsychologyRoom.storageKeys;
+       localStorage.setItem(keys.workbench,JSON.stringify([{id:'preview-a',situation:'PRIVATE_PREVIEW_A',created_at:'2026-01-01'},{id:'preview-b',situation:'PRIVATE_PREVIEW_B',created_at:'2026-01-02'}]));
+       localStorage.setItem(keys.innerMap,JSON.stringify({selected_ids:['preview-a','preview-b'],links:[{from:'preview-a',to:'preview-b',kind:'similar'}],groups:[{id:'group-1',label:'PRIVATE_THEME_LABEL'}],assignments:{'preview-a':'group-1'}}));
+       localStorage.setItem(keys.sessions,JSON.stringify([{type:'development_goal',id:'goal-preview',title:'PRIVATE_GOAL',goal_status:'active'}]));
+     });
+     const seeded=await personalPage.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+     await openRoom(personalPage,2);
+     assert.deepEqual(await personalPage.locator('[data-personal-stat]').allTextContents(),['2','2','0','1']);
+     assert.equal(await personalPage.locator('.psyko-personal-graph circle').count(),2);
+     assert.equal(await personalPage.locator('.psyko-personal-graph line').count(),1);
+     assert.doesNotMatch(await personalPage.locator('#psykorom-content').innerText(),/PRIVATE_/);
+     assert.equal(await personalPage.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),seeded);
+     await personalPage.locator('[data-personal-action="themes"]').click();
+     assert.equal(await personalPage.locator('[data-theme-group]').count(),1);
+     await openRoom(personalPage,2);
+     await personalPage.locator('[data-personal-action="inner-map"]').click();
+     assert.ok(await personalPage.locator('.psychology-room-inner-map').isVisible());
+     await personalPage.evaluate(entries=>{localStorage.clear();for(const [key,value] of entries)localStorage.setItem(key,value);},original);
+   } finally {await personalPage.close();}
    for(const id of roomFeatures.flat()){
      await openFeature(page,id);
      assert.equal(await page.locator('[data-workspace-id]').count(),0,'destination opens: '+id);
