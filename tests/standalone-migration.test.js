@@ -309,3 +309,57 @@ test('workspace identity covers every destination and clears on returning home',
  const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
  assert.ok(routes.length>=41);assert.ok(routes.every(m=>m[2]==='home'||Object.hasOwn(api.WORKSPACE_TITLES,m[2])));
 });
+
+test('academy route follows authored chapter order and existing completion records',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyStudyRoute('),source.indexOf('  function renderAcademyStudy('));
+ const route=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyStudyRoute;')();
+ const ids=data.study_program.chapters.flatMap(ch=>ch.module_ids);
+ assert.equal(ids.length,35);assert.equal(new Set(ids).size,35);
+ for(let i=0;i<=ids.length;i++){
+   const state=route(data.study_program,data.modules,new Set(ids.slice(0,i)));
+   assert.equal(state.done,i);
+   assert.deepEqual(state.ordered.map(m=>m.id),ids);
+   assert.equal(state.next?.id||null,ids[i]||null);
+   assert.equal(state.chapters.reduce((sum,ch)=>sum+ch.done,0),i);
+ }
+ const partial=route({chapters:[{module_ids:[ids[0],ids[0],'missing']},{module_ids:[ids[0],ids[1]]}]},data.modules,new Set([ids[0],'unknown']));
+ assert.deepEqual(partial.ordered.map(m=>m.id),ids.slice(0,2));
+ assert.equal(partial.next.id,ids[1]);
+});
+
+test('guided mastery quiz repeats only unmastered questions for every module',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function createAcademyQuizState('),source.indexOf('  function bindGuidedAcademyQuiz('));
+ const make=new Function(helper+'return createAcademyQuizState;')();
+ for(const m of data.modules){
+   const q=m.questions,s=make(q);
+   assert.equal(s.advance(),false);assert.equal(s.answer(-1),null);
+   for(let i=0;i<q.length;i++){
+     assert.equal(s.snapshot().index,i);
+     assert.equal(s.answer(i===0?(q[i].correct+1)%q[i].options.length:q[i].correct).correct,i!==0);
+     assert.equal(s.answer(q[i].correct),null);assert.equal(s.advance(),true);
+   }
+   assert.equal(s.snapshot().index,0);assert.equal(s.snapshot().round,2);
+   assert.equal(s.snapshot().length,1);assert.equal(s.snapshot().mastered,q.length-1);
+   assert.equal(s.answer(q[0].correct).correct,true);assert.equal(s.snapshot().done,true);assert.equal(s.advance(),false);
+ }
+});
+
+test('academic overview derives progress without new storage or false exam completion',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyProgressSummary('),source.indexOf('  function renderAcademyStudy('));
+ const summary=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyProgressSummary;')();
+ const ids=data.study_program.chapters.flatMap(c=>c.module_ids);
+ for(let i=0;i<=ids.length;i++){
+  const completed=new Set(ids.slice(0,i)),sessions=ids.slice(0,i).map(source_id=>({type:'academy_lesson',source_id}));
+  sessions.push({type:'reflection',source_id:ids[0]},{type:'academy_lesson',source_id:'unknown'});
+  const r=summary(data.study_program,data.modules,completed,sessions);
+  assert.equal(r.percent,Math.round(i*100/35));assert.equal(r.remaining,35-i);
+  assert.equal(r.completedChapters,data.study_program.chapters.filter(ch=>ch.module_ids.every(id=>completed.has(id))).length);
+  assert.equal(r.chapterCount,6);assert.deepEqual(r.recent.map(x=>x.id),ids.slice(0,i).reverse().slice(0,3));
+ }
+});
