@@ -1,0 +1,338 @@
+{
+  "locale": "ur",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": "title_and_teaching_idea_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "ادراکی نفسیات",
+      "idea": "ادراکی نفسیات ادراک، یادداشت، زبان اور مسائل حل کرنے کا مطالعہ کرتی ہے۔ ذہنی نمائندگی اور معلومات کی پراسیسنگ وضاحتی ماڈل ہیں، براہ راست دکھائی دینے والی اشیا نہیں۔",
+      "featured_reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "انسان دوست نفسیات",
+      "idea": "انسان دوست روایت ذاتی تجربے، شخصی معنویت، تحریک اور تعلقات کا جائزہ لیتی ہے۔ میسلو کا ضروریات کا نظریہ اور راجرز کا علاجی طریقہ متعلقہ مگر الگ خدمات ہیں۔",
+      "featured_reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "شخصیت کا پانچ عوامل کا ماڈل",
+      "idea": "یہ ماڈل شخصیت کی صفات کے پانچ مسلسل پیمانے بیان کرتا ہے۔ یہ لوگوں کو پانچ مقررہ اقسام میں تقسیم نہیں کرتا، اور ایک اسکور ہر صورت حال میں کسی کے عمل کی پیش گوئی نہیں کرتا۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "نفسی پیمائش – ذہانت کی پیمائش سے نظریاتی تصور کی درستگی تک",
+      "idea": "کوئی ٹیسٹ مستقل جوابات دے سکتا ہے مگر وہ چیز نہ ناپے جس کا دعویٰ کرتا ہے۔ نفسی پیمائش اسکور نکالنے کے طریقے اور ان کے جائز استعمال دونوں کا مطالعہ کرتی ہے۔",
+      "featured_reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "جذبات کی تنظیم – گروس کا عمل پر مبنی ماڈل",
+      "idea": "ہم جذبات کے مکمل پیدا ہونے سے پہلے اور بعد میں ان پر اثر ڈال سکتے ہیں۔ صورت حال کی نئی تعبیر کرنا اپنے احساس کو چھپانے کی کوشش سے مختلف ہے۔",
+      "featured_reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "ذہنی مختصر راستے اور ادراکی تعصبات",
+      "idea": "ذہنی مختصر راستے فیصلوں اور انتخاب کو آسان بناتے ہیں۔ بعض کام منظم تعصبات ظاہر کرتے ہیں، جبکہ دوسرے ماحول میں سادہ اصول اچھے فیصلے دے سکتا ہے۔",
+      "featured_reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "عملی یادداشت – بیڈلی اور ہچ",
+      "idea": "عملی یادداشت معلومات کو استعمال کرتے ہوئے ذہن میں رکھنے میں مدد دیتی ہے۔ اعداد یاد رکھتے ہوئے جملہ سمجھنے میں اس صلاحیت کے مختلف اجزا استعمال ہو سکتے ہیں۔",
+      "featured_reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گبسن، توقعات اور پیش گوئی پر مبنی پراسیسنگ",
+      "idea": "دنیا کا ہمارا ادراک حسی معلومات اور اردگرد کی صورت حال پر منحصر ہے۔ محققین اس بات پر مختلف رائے رکھتے ہیں کہ اس میں اندرونی استنباط اور پیش گوئی کتنی ضروری ہے۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روزمرہ نفسیات – ہائیڈر، ذہنی مختصر راستے اور عادتیں",
+      "idea": "ہم دوسروں کے اعمال کی فوری وضاحتیں بناتے ہیں۔ کبھی ہم عمل کے حالات نظرانداز کرتے ہیں یا ایسا فیصلہ کن اصول اپناتے ہیں جو کام کے لیے مناسب نہیں۔",
+      "featured_reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "دباؤ اور ادراکی جائزہ",
+      "idea": "دباؤ کو صورت حال کے تقاضوں، ان کی جانچ اور ان سے نمٹنے کے دستیاب وسائل کے باہمی اثر کے طور پر سمجھا جاتا ہے۔ اس کا مطلب یہ نہیں کہ مشکلات صرف سوچ میں موجود ہیں۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "وابستگی کا نظریہ",
+      "idea": "بچے دیکھ بھال کرنے والوں سے تحفظ حاصل کرتے اور قریبی تعلقات کو ماحول کی کھوج کے لیے بنیاد بناتے ہیں۔ وابستگی مخصوص تعلقات میں باہمی عمل ہے، شخصیت کی مقررہ قسم یا کسی ایک حیاتیاتی والد کی لازمی موجودگی نہیں۔",
+      "featured_reference_urls": [
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "سماجی سیکھنا اور اپنی صلاحیت پر یقین",
+      "idea": "ہم خود انعام حاصل کیے بغیر دوسروں کو دیکھ کر سیکھ سکتے ہیں۔ اپنی صلاحیت پر یقین کسی مخصوص کام کو انجام دینے کی توقع ہے، شخصیت کی عمومی صفت نہیں۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "خود اختیاری کا نظریہ",
+      "idea": "تحریک صرف خواہش کی شدت نہیں بلکہ اس کی وجہ بھی ہے۔ طالب علم انعام، سزا کے خوف، ذاتی دلچسپی یا سیکھنے کی اہمیت کے احساس کی وجہ سے کام کر سکتا ہے۔ بیرونی تحریک میں خود اختیاری کی مختلف سطحیں ہو سکتی ہیں۔",
+      "featured_reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "یادداشت، بازیافت اور وقفوں سے مشق",
+      "idea": "بار بار پڑھنے سے مواد مانوس لگ سکتا ہے، مگر پائیدار سیکھنے کا جائزہ بعد میں لینا چاہیے۔ جواب دیکھے بغیر علم یاد کرنا اور مشق کو وقت میں پھیلانا کئی تعلیمی حالات میں یادداشت مضبوط کر سکتا ہے۔",
+      "featured_reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "شناخت کی نشوونما – ایرکسن اور مارسیا",
+      "idea": "شناخت میں امکانات کی کھوج، اپنے عہد و انتخاب کا تعین اور ان پر تعلقات و تجربات کے اثرات کو سمجھنا شامل ہے۔",
+      "featured_reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "سماجی شناخت کا نظریہ",
+      "idea": "سماجی زمرہ بندی اور شناخت اپنے گروہ اور دوسرے گروہوں کے بارے میں لوگوں کی جانچ پر اثر ڈال سکتی ہیں۔ طویل مقابلے کے بغیر بھی زمرہ بندی کا اثر ہو سکتا ہے۔",
+      "featured_reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "مطابقت اور سماجی اثر",
+      "idea": "مطابقت میں فرد کے جوابات یا انتخاب گروہ کے دوسرے افراد سے متاثر ہوتے ہیں۔ اثر کی شدت صورت حال، سماجی اصولوں اور کام کی ساخت کے مطابق بدل سکتی ہے۔",
+      "featured_reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنہائی اور وابستگی کا احساس – وائس، باؤمائستر اور لیری",
+      "idea": "تنہائی ناکافی سماجی تعلق کے احساس سے وابستہ ہے۔ یہ لازماً اکیلے رہنے یا کم دوست ہونے کے مترادف نہیں۔",
+      "featured_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "بدنامی اور سماجی داغ – گوفمین، لنک اور فیلن",
+      "idea": "سماجی داغ صرف تکلیف دہ الفاظ یا ذاتی تعصب نہیں۔ یہ مواقع تک رسائی، لوگوں کی بات پر یقین کیے جانے اور ادارہ جاتی رکاوٹوں پر اثر انداز ہو سکتا ہے۔",
+      "featured_reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "اجتماعی بحران – لنڈیمن سے 22 جولائی کی تحقیق تک",
+      "idea": "ایک واقعہ بہت سے افراد کو متاثر کر سکتا ہے مگر ان کے تجربات اور نمٹنے کے طریقے مختلف ہوتے ہیں۔ بحرانوں کی تحقیق انفرادی ردعمل، سماجی روابط اور خدمات کا جائزہ لیتی ہے۔",
+      "featured_reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "نفسیاتی لچک اور حفاظتی عوامل",
+      "idea": "نفسیاتی لچک شدید مشکلات کے بعد نمٹنے یا بحال ہونے کے طریقے بیان کرتی ہے۔ موافقت ذاتی وسائل، مستحکم تعلقات اور ماحول کے باہمی اثر سے پیدا ہوتی ہے؛ یہ غیر متغیر صفت نہیں۔",
+      "featured_reference_urls": [
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "بحران کے بعد تحفظ – ہوبفول اور نفسیاتی ابتدائی امداد",
+      "idea": "تحفظ میں جسمانی حفاظت، قابل فہم معلومات اور قابل اعتماد مدد شامل ہے۔ محفوظ محسوس کرنا اور خطرے سے واقعی محفوظ ہونا ہمیشہ ایک ہی بات نہیں۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "تشدد اور مشکلات – جبری کنٹرول اور مسلسل سامنا",
+      "idea": "تشدد میں بار بار دھمکیاں، تنہائی مسلط کرنا اور خود اختیاری محدود کرنا شامل ہو سکتا ہے، نہ کہ صرف ایک جسمانی واقعہ۔ باقاعدہ علیحدگی کے بعد بھی مشکلات جاری رہ سکتی ہیں۔",
+      "featured_reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "غم – مراحل کے ماڈل سے دوہرے عمل کے ماڈل تک",
+      "idea": "کسی عزیز کی وفات کے بعد انسان اسے یاد بھی کر سکتا ہے اور روزمرہ زندگی چلانے کی کوشش بھی۔ ماڈل جدائی کی یادوں اور نئے معمولات کے درمیان توجہ کی تبدیلی بیان کرتا ہے۔",
+      "featured_reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "ادراکی علاج اور ادراکی رویہ جاتی علاج",
+      "idea": "ادراکی علاج تعبیروں، خیالات، جذبات اور اعمال کے باہمی اثر کا جائزہ لیتا ہے۔ علاج میں غیر مفید ذہنی انداز کی کھوج اور حالات کو سمجھنے اور سنبھالنے کے دوسرے طریقے آزمانا سیکھا جاتا ہے۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "نفسیاتی علاج کے اداروں کی تاریخ – گاؤستاد، ڈیکیمارک اور وندرن",
+      "idea": "ہسپتالوں کی تاریخ صرف علاج تک محدود نہیں۔ عمارتوں، قوانین، مریضوں کی زندگی، ماہرین اور تنظیمی طریقوں نے طے کیا کہ مدد کس کو اور کیسے ملی۔",
+      "featured_reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "حیاتیاتی، نفسیاتی اور سماجی ماڈل",
+      "idea": "اینگل کا ماڈل محققین اور معالجین کو حیاتیاتی، نفسیاتی اور سماجی عوامل ایک ساتھ دیکھنے کی دعوت دیتا ہے۔ یہ تحقیق کے سوالات پیش کرتا ہے، اسباب کی پہلے سے طے شدہ تقسیم نہیں۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "علاج اور دیکھ بھال – نرسنگ کے تعلق سے مربوط خدمات تک",
+      "idea": "علاج پیشہ ورانہ مداخلتوں سے متعلق ہے، جبکہ دیکھ بھال میں عملی مدد، وقار اور تسلسل بھی شامل ہیں۔ دونوں متعلقہ مگر مختلف ہیں۔",
+      "featured_reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "بحران میں مداخلت – لنڈیمن اور کیپلن سے جدید خدمات تک",
+      "idea": "بحران میں مدد میں عملی تعاون، پیشہ ورانہ جائزہ اور بعد کی پیروی شامل ہیں۔ کوئی ایک طریقہ تمام بحرانوں کی وضاحت نہیں کرتا۔",
+      "featured_reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "مریض کا کردار اور شرکت – بیمار کے کردار سے مشترکہ فیصلوں تک",
+      "idea": "مریض حقوق رکھتا ہے اور اپنی دیکھ بھال کے عمل کے بارے میں علم کا ذریعہ بھی ہے۔ شرکت کا مطلب محض معلومات حاصل کرنا نہیں۔",
+      "featured_reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "علاجی اتحاد – راجرز، بورڈن اور علاجی تعلق",
+      "idea": "علاجی اتحاد اہداف اور کاموں پر باہمی تعاون اور مراجع و معالج کے درمیان تعلق سے متعلق ہے۔",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+      ]
+    }
+  ]
+}

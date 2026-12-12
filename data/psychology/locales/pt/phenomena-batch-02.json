@@ -1,0 +1,376 @@
+{
+  "locale": "pt",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 11,
+    "total": 26
+  },
+  "description": "Fenómenos psicológicos, padrões cognitivos e conceitos de autoajuda para o Psyko.",
+  "safety_note": "Este conteúdo destina-se à autoajuda, à psicoeducação e à reflexão. Não substitui os cuidados de saúde.",
+  "phenomena": [
+    {
+      "id": "trygghetssokende_atferd",
+      "title": "Comportamentos de segurança",
+      "category": "mestring",
+      "short": "Utilizar rituais para reduzir a incerteza no momento.",
+      "description": "Estas estratégias podem ajudar a curto prazo, mas também impedir que se aprenda a lidar com uma situação efetivamente segura.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "laert_hjelpeloshet",
+      "title": "Desamparo aprendido",
+      "category": "mestring",
+      "short": "Quando fracassos repetidos levam a deixar de tentar.",
+      "description": "Este padrão pode assemelhar-se à sensação de que o esforço é inútil. Pode ser útil explorar pequenas ações mensuráveis.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "sosial_sammenligning",
+      "title": "Comparação social",
+      "category": "relasjon",
+      "short": "Medir o próprio valor pela aparência exterior da vida dos outros.",
+      "description": "A comparação social pode estar associada à vergonha e a sentimentos de inadequação, sobretudo em períodos de grande pressão.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "spotlight_effekten",
+      "title": "Efeito de holofote",
+      "category": "relasjon",
+      "short": "Sobrevalorizar a atenção que os outros nos dedicam.",
+      "description": "Este efeito pode criar pressão social adicional. Pode ser útil considerar até que ponto os outros estão ocupados com as suas próprias preocupações.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "fundamental_attribusjonsfeil",
+      "title": "Erro fundamental de atribuição",
+      "category": "relasjon",
+      "short": "Explicar as ações alheias pela personalidade em vez das circunstâncias.",
+      "description": "Isto pode cristalizar conflitos. Pode ser útil explorar uma explicação situacional antes de tirar conclusões.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "stressrespons",
+      "title": "Resposta ao stress",
+      "category": "stress",
+      "short": "O sistema de preparação do corpo perante exigências ou perigos percebidos.",
+      "description": "A resposta ao stress pode aumentar a frequência cardíaca e a tensão e estreitar o foco da atenção. Sono, carga e recuperação podem estar intimamente relacionados.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "toleransevindu",
+      "title": "Janela de tolerância",
+      "category": "stress",
+      "short": "O intervalo de ativação que permite funcionar sem hiperativação ou hipoativação.",
+      "description": "A hiperativação pode manifestar-se como inquietação, pressa ou alarme. A hipoativação pode parecer entorpecimento, vazio ou desligamento. Pode ser útil identificar ambas.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "affektregulering",
+      "title": "Regulação dos afetos",
+      "category": "affekt",
+      "short": "A capacidade de reconhecer, tolerar e ajustar emoções intensas.",
+      "description": "Não se trata de eliminar emoções, mas de lidar com elas sem deixar que os impulsos determinem tudo.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "oppmerksomhetsbias",
+      "title": "Viés atencional",
+      "category": "oppmerksomhet",
+      "short": "Quando a atenção é atraída por ameaças, erros ou interrupções.",
+      "description": "Isto pode refletir a prioridade dada pelo cérebro ao perigo em vez da concentração. Pode ser útil explorar pausas estruturadas.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "arbeidsminne",
+      "title": "Memória de trabalho",
+      "category": "oppmerksomhet",
+      "short": "A capacidade de manter e utilizar informação no momento.",
+      "description": "Quando a memória de trabalho está sobrecarregada, pode perder-se o fio do raciocínio e alternar entre tarefas. Apoios externos podem reduzir a carga.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "eksekutiv_funksjon",
+      "title": "Funções executivas",
+      "category": "oppmerksomhet",
+      "short": "Capacidades de iniciar tarefas, planear, estabelecer prioridades e autorregular-se.",
+      "description": "Dizem respeito à organização das ações, inclusive sob pressão. As dificuldades podem manifestar-se como iniciar e parar repetidamente, adiar tarefas ou mudar de tarefa impulsivamente.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "locale": "fr",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Classification diagnostique – Kraepelin, DSM et CIM",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1899 : le manuel d’Emil Kraepelin développe une classification psychiatrique davantage orientée vers l’évolution des maladies. 1948 : l’OMS reprend les révisions de la CIM. 1952 : publication du premier DSM américain. 1980 : le DSM-III évolue vers des critères diagnostiques explicites. 2019 : adoption de la CIM-11 ; 2022 : entrée en vigueur internationale ; 2024 : publication par l’OMS des descriptions cliniques et exigences diagnostiques (CDDR).",
+      "idea": "Kraepelin étudiait l’évolution des maladies et les regroupements de symptômes, tandis que le DSM et la CIM ont ensuite standardisé les termes et les critères cliniques. Une classification peut rendre comparables la recherche, les traitements et les statistiques sans que toutes ses catégories correspondent à des frontières biologiques nettes. Les changements entre le DSM-I de 1952 et le manuel clinique de la CIM-11 de 2024 illustrent également l’histoire disciplinaire et institutionnelle du diagnostic.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psychanalyse",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1895 : Breuer et Freud publient Studien über Hysterie (Études sur l’hystérie) ; 1896 : Freud emploie le terme psychanalyse ; 1899/1900 : Die Traumdeutung (L’Interprétation du rêve).",
+      "idea": "La psychanalyse est apparue comme une tradition clinique et interprétative historiquement située. Breuer et Freud ont analysé des cas cliniques, puis Freud a associé rêves et symptômes à des conflits inconscients. Ces explications des mécanismes doivent être éprouvées séparément des données sur l’efficacité des traitements psychodynamiques contemporains.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Béhaviorisme et apprentissage opérant",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "À partir de 1913, notamment des années 1930 aux années 1960.",
+      "idea": "Le béhaviorisme méthodologique de Watson a fait du comportement observable un objet de recherche scientifique. Skinner a développé l’analyse opérante, dans laquelle les conséquences et les conditions de renforcement influencent la fréquence de répétition des actions. Le renforcement négatif ne se confond pas avec la punition.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Conscience – de James à l’espace de travail global",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1890 : William James publie The Principles of Psychology et décrit la conscience comme un flux d’expériences. 1988 : Bernard Baars développe la théorie de l’espace de travail global comme modèle cognitif de l’accès à l’information. 2001 et 2011 : des chercheurs, dont Dehaene et Changeux, étudient comment une quantité limitée d’informations devient consciemment accessible et peut faire l’objet d’un rapport.",
+      "idea": "La conscience recouvre à la fois l’expérience subjective et la possibilité de rapporter des informations et de les utiliser dans différentes tâches. James décrit la continuité de l’expérience subjective ; l’espace de travail global de Baars propose qu’une information devienne disponible pour plusieurs processus autrement spécialisés lorsqu’elle accède à un système fonctionnel commun. La variante neuronale étudie comment cet accès peut être associé à une activité cérébrale à longue distance. Un modèle de l’accès conscient n’explique pas nécessairement pourquoi l’expérience possède un caractère subjectif.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psychologie cognitive",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Notamment à partir des années 1950 et 1960.",
+      "idea": "La perception, la mémoire, le langage et la résolution de problèmes sont étudiés en termes de traitement de l’information et de représentations mentales.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psychologie humaniste",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Notamment à partir des années 1950.",
+      "idea": "L’approche centrée sur la personne de Rogers met l’accent sur l’expérience subjective, l’empathie et la relation thérapeutique ; la théorie de la motivation de Maslow insiste sur les besoins et les possibilités de développement. Ces contributions sont apparentées, mais distinctes.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modèle des cinq facteurs (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Développé au cours des recherches sur les traits de personnalité au XXe siècle.",
+      "idea": "Le modèle des cinq facteurs décrit la personnalité selon cinq traits continus : extraversion, agréabilité, conscienciosité, névrosisme (instabilité émotionnelle) et ouverture à l’expérience. Il s’agit de dimensions statistiques, non de cinq types humains fixes.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psychométrie – de la mesure de l’intelligence à la validité de construit",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1904 : Spearman analyse les relations entre les performances à différentes tâches et défend l’existence d’un facteur général. 1951 : Cronbach publie le coefficient alpha relatif à la structure interne des tests. 1955 : Cronbach et Meehl approfondissent la validité de construit. Les Standards for Educational and Psychological Testing de 2014 réunissent des exigences relatives à l’interprétation, à l’équité et à l’utilisation des tests.",
+      "idea": "La psychométrie examine comment des caractéristiques qui ne sont pas directement observables peuvent être reliées aux réponses à des tâches ou à des questionnaires. Les travaux de Spearman montrent comment étudier statistiquement les covariations, mais un facteur modélise des régularités dans les données : il ne représente pas directement la valeur d’une personne ni la totalité de son intelligence. La fidélité concerne la cohérence de la mesure ; la validité exige des arguments et des éléments probants pour une interprétation et un usage précis du score. Cronbach et Meehl relient ces arguments à une théorie et à un réseau de relations attendues.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Régulation émotionnelle – modèle processuel de Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1998 : Gross publie à la fois une comparaison expérimentale de la réévaluation cognitive et de la suppression expressive, et une synthèse présentant un modèle processuel de la régulation émotionnelle ; 2002 : le modèle est approfondi à travers ses conséquences cognitives et sociales.",
+      "idea": "La régulation émotionnelle désigne les tentatives d’influer sur les émotions qui apparaissent, le moment de leur apparition et la manière dont elles sont vécues et exprimées. Le modèle processuel de Gross distingue le choix ou la modification de la situation, l’orientation de l’attention, la modification de l’interprétation et la régulation de la réponse après l’activation de l’émotion. La réévaluation cognitive et la suppression expressive sont deux stratégies aux conséquences différentes ; le modèle décrit des processus possibles, non une obligation de maîtriser toutes ses émotions.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heuristiques et biais cognitifs",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "À partir des années 1970.",
+      "idea": "Tversky et Kahneman ont montré comment la disponibilité, la représentativité et l’ancrage peuvent produire des biais systématiques de jugement dans des tâches précises. D’autres programmes de recherche étudient les conditions dans lesquelles des heuristiques simples peuvent être précises et adaptatives.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Mémoire de travail – Baddeley et Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1974 : Baddeley et Hitch présentent la mémoire de travail comme un système de stockage temporaire et de traitement de l’information, notamment pendant le raisonnement et les tâches langagières. 2000 : Baddeley propose un buffer épisodique. 2012 : il examine le modèle multicomposant et les explications concurrentes.",
+      "idea": "La mémoire de travail désigne les processus permettant de maintenir une quantité limitée d’informations disponibles pendant la résolution d’une tâche. Baddeley et Hitch distinguent une fonction de contrôle et des sous-systèmes consacrés aux informations verbales et visuospatiales. Le modèle s’est développé comme alternative à l’idée d’un stockage passif unique à court terme. Le buffer épisodique a ensuite été proposé pour décrire l’intégration temporaire d’informations provenant de plusieurs sources.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Perception – Gibson, attentes et traitement prédictif",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Années 1860 : Helmholtz développe des idées sur l’inférence inconsciente dans la perception. 1979 : James J. Gibson publie The Ecological Approach to Visual Perception, en insistant sur l’information présente dans l’environnement et la perception directe. À partir des années 2000 : le traitement prédictif devient une famille importante de modèles. 2020 : Walsh et ses collègues examinent des études neurophysiologiques favorables et contradictoires.",
+      "idea": "Les sens enregistrent des signaux, mais ce que nous percevons dépend aussi des relations entre ces signaux, les expériences antérieures, l’action et l’environnement. Helmholtz souligne l’interprétation en situation d’incertitude ; Gibson soutient que les structures de l’environnement peuvent fournir directement des informations pour l’action, sans que toute expérience nécessite une reconstruction interne. Les modèles prédictifs proposent que le cerveau compare ses attentes aux informations entrantes et ajuste ses modèles en cas d’écart. Ces cadres explicatifs sont en partie concurrents, et le traitement prédictif ne constitue pas une loi unique démontrée.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Psychologie du quotidien – Heider, heuristiques et habitudes",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958 : Fritz Heider publie The Psychology of Interpersonal Relations et analyse les explications causales du quotidien. 1974 : Tversky et Kahneman publient Judgment under Uncertainty. À partir des années 1990, Gigerenzer et d’autres chercheurs développent les recherches sur la rationalité écologique des heuristiques. Des travaux plus récents étudient les habitudes comme des réponses répétées à des indices situationnels stables.",
+      "idea": "La psychologie du quotidien étudie comment les personnes interprètent spontanément les actions d’autrui et développent leurs propres routines. Heider montre que nous cherchons des causes du côté de la personne et de la situation, mais que ces attributions peuvent être erronées. Tversky et Kahneman montrent comment des heuristiques rapides peuvent produire des biais dans certaines tâches ; les travaux ultérieurs soulignent aussi que des règles simples peuvent être efficaces lorsqu’elles sont adaptées à l’environnement. Les habitudes ne sont pas synonymes de choix réfléchis : des indices situationnels peuvent déclencher des actions apprises.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Stress et évaluation cognitive",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Notamment des années 1960 aux années 1980.",
+      "idea": "Dans le modèle transactionnel de Lazarus et Folkman, le stress et les stratégies d’adaptation sont liés à l’évaluation de ce qui est en jeu (évaluation primaire), à celle des possibilités d’action perçues (évaluation secondaire) et aux exigences réelles de la situation.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Théorie de l’attachement",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958 : Bowlby formule la théorie de l’attachement de l’enfant ; années 1960 : observations de terrain d’Ainsworth ; juillet 1969 : Ainsworth, Bell et Stayton décrivent les groupes A/B/C et huit sous-groupes dans un manuscrit de recherche distinct archivé dans ERIC (remanié ensuite en chapitre de livre en 1971) ; 1970 : Ainsworth et Bell publient des analyses comportementales dans Child Development ; 1978/1979 : Ainsworth, Blehar, Waters et Wall publient Patterns of Attachment (Erlbaum ; les catalogues divergent entre 1978 et 1979) ; 2015 : une nouvelle Classic Edition comprend des annexes publiées de procédure et de codage avec une nouvelle pagination. En 2002, Everett Waters, coauteur du livre de 1978, publie un guide professionnel de codage distinct, comprenant des extraits du livre original, des commentaires ultérieurs et une matrice de similarité séparée ; il ne correspond pas au document NAPS 00762 de 1970.",
+      "idea": "Bowlby (1958) décrit l’attachement comme une interaction entre les comportements de recherche de proximité de l’enfant et la réponse de la personne qui s’occupe de lui. Il précise que le terme « mère » dans son texte désigne la personne assurant effectivement les soins, pas nécessairement la mère biologique. Il propose cinq composantes : succion, agrippement, suivi, pleurs et sourire ; il s’agit d’une hypothèse théorique. Ainsworth étudie ensuite par observation l’exploration, la séparation et les retrouvailles, et non des types d’enfants immuables. Dans l’article original (Bowlby, 1958, p. 370), il introduit la « monotropie » comme terme descriptif désignant la concentration des réponses d’attachement autour d’une personne particulière qui prend soin de l’enfant ; il précise que le mot n’explique pas en lui-même la cause de cette organisation. Il ne s’agit pas d’une affirmation selon laquelle l’attachement serait exclusivement réservé à la mère biologique.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Apprentissage social et sentiment d’efficacité personnelle",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "À partir des années 1960.",
+      "idea": "L’apprentissage par observation de Bandura décrit comment des modèles peuvent influencer l’apprentissage sans que l’observateur ait lui-même été préalablement récompensé. Le sentiment d’efficacité personnelle désigne les attentes relatives à sa propre capacité à accomplir des actions précises.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Théorie de l’autodétermination",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Des expériences de Deci sur la motivation en 1971 aux synthèses de Deci et Ryan en 2000, en passant par les développements théoriques des années 1980.",
+      "idea": "La théorie de l’autodétermination distingue le caractère intrinsèquement intéressant d’une activité des raisons pour lesquelles une personne l’accomplit pour d’autres motifs. La motivation extrinsèque peut être contrôlée ou intériorisée et autodéterminée. L’autonomie, la compétence et le sentiment d’appartenance sociale constituent des besoins psychologiques centraux dans cette théorie.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Mémoire, récupération et pratique espacée",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Des études expérimentales de Hermann Ebbinghaus sur la mémoire en 1885 aux recherches systématiques sur la récupération et la pratique espacée dans les années 2000.",
+      "idea": "La mémoire implique l’encodage, la conservation et la récupération de l’information. Ebbinghaus a montré que la mémoire pouvait être étudiée expérimentalement ; les recherches plus récentes indiquent que la récupération active et la répartition des exercices dans le temps peuvent favoriser la rétention ultérieure. Le sentiment de familiarité avec un contenu lors de lectures répétées ne se confond pas avec un apprentissage durable.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Développement de l’identité – Erikson et Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1966 : Marcia publie une étude des statuts identitaires fondée sur des entretiens. 1968 : Erikson publie Identity: Youth and Crisis, qui rassemble des travaux sur l’identité et le développement psychosocial. À partir des années 2000 : les études longitudinales donnent une image plus nuancée de la stabilité, de l’exploration et du changement.",
+      "idea": "Erikson fait de l’identité une question centrale du développement psychosocial et décrit la tension entre identité et confusion des rôles pendant l’adolescence. Marcia cherche à étudier empiriquement ce concept à travers l’exploration et l’engagement dans des domaines tels que la formation, la profession et les convictions. Ses quatre statuts identitaires décrivent des configurations dans une opérationnalisation particulière, non des catégories permanentes où il faudrait enfermer les personnes. Les recherches ultérieures examinent l’identité comme un processus qui se construit à travers les relations et les événements de la vie.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Théorie de l’identité sociale",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "À partir des années 1970.",
+      "idea": "La théorie de l’identité sociale étudie comment la catégorisation et l’identification sociales peuvent influencer les jugements sur l’endogroupe et les exogroupes. Les recherches sur les groupes minimaux montrent que la catégorisation peut jouer un rôle même en l’absence de rivalité ancienne.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Conformisme et influence sociale",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Notamment à partir des années 1950.",
+      "idea": "Les normes de groupe et la pression sociale perçue peuvent influencer les réponses et les décisions, même lorsque la tâche paraît simple.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Solitude et appartenance – Weiss, Baumeister et Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1973 : Robert Weiss publie Loneliness: The Experience of Emotional and Social Isolation. 1995 : Baumeister et Leary publient une vaste synthèse théorique et empirique sur le besoin d’appartenance. Dans les années 2020, l’OMS poursuit les travaux sur le lien social, la solitude et l’isolement social comme enjeux de santé publique.",
+      "idea": "Robert Weiss distingue la solitude émotionnelle, liée au manque de relations proches, de la solitude sociale, liée à une intégration sociale insuffisante. En 1995, Baumeister et Leary réunissent des recherches soutenant l’existence d’une motivation humaine largement répandue pour des relations durables et positives. L’OMS distingue la solitude subjective de l’isolement social, qui peut être décrit par les liens sociaux effectifs. De nombreux contacts peuvent donc coexister avec un sentiment de solitude, tandis qu’un temps passé seul par choix n’implique pas nécessairement ce sentiment.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Stigmatisation – Goffman, Link et Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1963 : Goffman publie Stigma: Notes on the Management of Spoiled Identity ; 2001 : Link et Phelan formulent un modèle reliant étiquetage, stéréotypes, séparation, perte de statut et discrimination aux rapports de pouvoir.",
+      "idea": "Goffman étudie la manière dont les personnes gèrent une identité socialement discréditée dans leurs interactions avec autrui. Link et Phelan élargissent cette analyse : la stigmatisation apparaît lorsque l’étiquetage, les stéréotypes, la séparation sociale, la perte de statut et la discrimination agissent conjointement dans des conditions d’inégalité de pouvoir. Il importe donc de distinguer la stigmatisation publique, son intériorisation individuelle et les dispositifs institutionnels qui excluent certaines personnes.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Crises collectives – de Lindemann aux recherches sur le 22 juillet",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944 : Erich Lindemann publie une étude clinique observationnelle sur le deuil aigu, qui s’inscrit dans les débuts de la recherche sur les catastrophes et les crises. 2007 : Hobfoll et un groupe international de chercheurs synthétisent les principes du soutien psychosocial après des catastrophes et des violences de masse. 22 juillet 2011 : attentats terroristes à Oslo et à Utøya. Les vagues d’entretiens ultérieures du NKVTS étudient la variation dans le temps des réactions, du soutien et des besoins en services.",
+      "idea": "Une crise collective est un événement historique partagé, mais non une réaction psychologique commune à tous. Les catastrophes peuvent simultanément affecter la sécurité physique, les familles, le travail, la confiance sociale et les services. Les premières recherches de Lindemann relevaient d’une tradition d’observation clinique limitée ; Hobfoll et ses collègues ont ensuite formulé des principes généraux de soutien psychosocial. Les enquêtes répétées du NKVTS après le 22 juillet montrent pourquoi il faut distinguer analytiquement l’exposition, le soutien social, les besoins d’aide, les souvenirs et les changements dans le temps. Un centre mémoriel documente l’histoire, mais n’étudie pas la santé de ses visiteurs.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Résilience et facteurs de protection",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1955 : constitution de la cohorte de naissance de Kauai, comprenant 698 enfants ; 1968 : Werner, Bierman et leurs collègues publient un suivi distinct à dix ans de 866 enfants, comprenant les naissances de 1955 et un échantillon distinct de 1956 ; 1982 : Werner et Smith publient Vulnerable, but Invincible (enfance et adolescence) ; 1989 : réimpression du livre et publication par Werner, dans un article distinct, d’un suivi jusqu’à 32 ans ; 1992 : Werner et Smith publient Overcoming the Odds (ouvrage distinct sur le suivi à l’âge adulte) ; 1993 : Werner synthétise les trajectoires et analyses à l’âge adulte ; 2001 : Masten publie Ordinary Magic.",
+      "idea": "La résilience désigne des processus d’adaptation face à une adversité importante, étudiés à travers les trajectoires développementales et les interactions entre ressources, relations et société. Les études de Kauai menées par Werner et Smith ont contribué à la tradition de recherche longitudinale. Werner (1993) décrit comment les résultats développementaux peuvent évoluer à différentes étapes de la vie, tandis que Masten met ensuite l’accent sur les systèmes développementaux protecteurs ordinaires plutôt que sur un trait inné fixe. La résilience doit être comprise au regard d’un risque défini, d’une période déterminée et de critères d’adaptation.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Sécurité après une crise – Hobfoll et premiers secours psychologiques",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007 : Hobfoll et un groupe international d’experts publient cinq principes de soutien à court et moyen terme après une catastrophe. 2011 : l’OMS et ses partenaires publient Psychological First Aid: Guide for Field Workers. Après le 22 juillet 2011, la recherche norvégienne étudie aussi les démarches proactives d’aide, l’accès aux services et les besoins non satisfaits.",
+      "idea": "La sécurité comprend plusieurs conditions mesurables : la protection réelle contre le danger, le sentiment de sécurité, l’information accessible, l’aide pour les besoins fondamentaux et la fiabilité des services. Hobfoll et ses collègues examinent cinq principes : la sécurité, l’apaisement, le sentiment d’efficacité individuelle et collective, le lien social et l’espoir. Les premiers secours psychologiques sont une forme de soutien humain et pratique : écouter sans pression, clarifier les besoins concrets et orienter les personnes vers une aide appropriée. Ils ne constituent pas une psychothérapie particulière et ne garantissent ni la sécurité ni un rétablissement rapide.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Violence et adversité – contrôle coercitif et exposition prolongée",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007 : Evan Stark publie Coercive Control et systématise une approche des conduites répétées d’isolement, de menace, de restriction de la liberté d’action et de contrôle dans les relations intimes. Des travaux norvégiens plus récents du NKVTS étudient les violences qui se poursuivent après la séparation et la manière dont l’adversité et les problèmes de sécurité peuvent persister même après la fin officielle d’une relation.",
+      "idea": "Les effets des violences ne peuvent être compris uniquement comme une accumulation d’incidents physiques isolés. Le concept de contrôle coercitif de Stark met en lumière des conduites répétées de menace, d’isolement, de contrôle des ressources et de restriction de la liberté d’action. La recherche sur les violences persistantes distingue la séparation officielle de la cessation effective des actes nuisibles ou de contrôle. Les effets psychologiques varient selon l’exposition, le soutien disponible et la sécurité matérielle. L’analyse situe la responsabilité du côté des actes et de leur auteur, et non des réactions de la personne qui les subit.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Deuil – des modèles par étapes au modèle du double processus",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1969 : Kübler-Ross publie On Death and Dying à partir d’entretiens avec des patients en fin de vie ; 1999 : Stroebe et Schut publient le modèle du double processus d’adaptation au deuil ; 2010 : les chercheurs examinent les données empiriques ultérieures et les besoins de mise à l’épreuve du modèle.",
+      "idea": "Le deuil n’est pas un parcours obligatoire à travers des étapes fixes. Kübler-Ross décrit des réactions possibles principalement à partir d’entretiens portant sur la mort et les pertes majeures ; la présentation populaire en cinq étapes devient trompeuse lorsqu’elle est traitée comme un calendrier universel. Le modèle du double processus de Stroebe et Schut décrit comment les personnes peuvent alterner entre des activités orientées vers la perte, comme le manque et les souvenirs, et des tâches orientées vers la restauration, comme l’établissement de nouvelles routines et de nouveaux rôles.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Thérapie cognitive et thérapie cognitivo-comportementale",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Années 1950 : approche rationnelle-émotive d’Ellis ; 1963 : Beck écrit sur les distorsions cognitives dans la dépression ; 1977 : Rush, Beck, Kovacs et Hollon publient une comparaison contrôlée précoce de traitements avec N = 41 (19 en thérapie cognitive, 22 sous imipramine) ; 1979 : Cognitive Therapy of Depression ; janvier 1981 : Kovacs et ses collègues rapportent un suivi à un an après douze semaines de traitement de la dépression ; septembre 1981 : Rush et ses collègues utilisent une analyse de panel à décalages croisés pour étudier l’ordre temporel des changements cognitifs, affectifs et corporels pendant les semaines 1 à 4 du traitement ; juillet 1982 : Rush, Beck, Kovacs, Weissenburger et Hollon publient une comparaison distincte du désespoir et de la perception de soi sur environ onze semaines, avec N = 35 ; 2023 : vaste méta-analyse des TCC.",
+      "idea": "En 1963, Beck étudie des entretiens cliniques menés avec 50 patients dépressifs et 31 patients psychiatriques non dépressifs servant de comparaison. Il décrit notamment l’autoévaluation négative, l’autoculpabilisation et les distorsions cognitives, et propose une explication cognitive des émotions dépressives. Ces données ne déterminent pas le sens de la causalité entre pensées et émotions. Ellis développe une tradition rationnelle-émotive distincte à partir des années 1950. Les TCC contemporaines comprennent diverses interventions cognitives et comportementales. Un article théorique historique ou l’observation de schémas de pensée ne suffisent pas à démontrer un mécanisme causal ou un effet thérapeutique clinique.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Histoire institutionnelle de la psychiatrie – Gaustad, Dikemark et Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1848 : la Norvège adopte une loi sur les maladies mentales régissant la création des asiles. 1855 : l’asile de Gaustad ouvre comme premier hôpital psychiatrique norvégien construit à cet effet. 1905 : Dikemark ouvre comme hôpital municipal de Kristiania. 1926 : la clinique psychiatrique universitaire ouvre à Vinderen. Les traitements, le cadre juridique et l’organisation des services d’aide évoluent par la suite.",
+      "idea": "L’histoire de la psychiatrie décrit les traitements médicaux, les bâtiments, l’administration, les conditions de vie des patients et la répartition du pouvoir décisionnel. Les asiles historiques se développent à une époque où les nouveaux idéaux thérapeutiques et le contrôle public sont étroitement liés. Gaustad, Dikemark et Vinderen illustrent les changements de l’architecture et des fonctions institutionnelles. Les services contemporains communautaires et fondés sur les droits relèvent d’un autre modèle organisationnel, sans justifier l’idée que toutes les institutions, tous les parcours de patients ou toutes les époques auraient été identiques. Cette fiche relève de l’histoire institutionnelle et disciplinaire, non d’une théorie psychologique de la personnalité.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modèle biopsychosocial",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "À partir de 1977.",
+      "idea": "Le modèle biopsychosocial d’Engel est une perspective médicale intégrative dans laquelle les facteurs biologiques, psychologiques et sociaux sont considérés conjointement. Il constitue un cadre pour formuler des questions et mener des analyses, non une loi causale unique ayant été éprouvée.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Traitement et soins – de la relation infirmière aux services coordonnés",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1952 : Hildegard Peplau publie Interpersonal Relations in Nursing et fait de l’interaction entre patient et personnel infirmier une question professionnelle. 1977 : George Engel présente le modèle biopsychosocial dans Science. 2021 : l’OMS décrit des services de santé mentale centrés sur la personne, fondés sur les droits et ancrés dans la communauté. En Norvège, les parcours nationaux de soins révisés entrent en usage en janvier 2025.",
+      "idea": "Le traitement comporte généralement des objectifs et des méthodes professionnels explicites, tandis que les soins englobent aussi le respect, l’aide pratique et la continuité. Peplau s’intéresse aux relations dans les soins infirmiers, et non aux effets d’une méthode psychothérapeutique particulière. Engel souhaite élargir la compréhension médicale aux facteurs biologiques, psychologiques et sociaux. Les parcours contemporains de soins associent le suivi à une répartition claire des responsabilités et aux transitions entre services. Un parcours bien documenté ne montre toutefois pas à lui seul comment les soins ont été vécus.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Intervention de crise – de Lindemann et Caplan aux services modernes",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944 : Lindemann décrit des réactions de deuil aigu dans une étude clinique. 1964 : Gerald Caplan publie Principles of Preventive Psychiatry et inscrit le soutien en situation de crise dans une psychiatrie préventive et communautaire. 2007 : Hobfoll et ses collègues synthétisent cinq principes de soutien après des événements traumatiques de grande ampleur. 2011 : l’OMS publie un guide de premiers secours psychologiques. 2021 : l’OMS publie un guide distinct sur les services de crise centrés sur la personne.",
+      "idea": "L’intervention de crise n’est ni un traitement unique ni un diagnostic. Historiquement, le domaine a évolué de la description du deuil et de la souffrance psychique vers une aide organisée, adaptée à la situation, et une répartition des responsabilités entre services. Les données cliniques de Lindemann, le programme préventif de Caplan et les recommandations internationales ultérieures doivent être distingués. Le soutien pratique, l’évaluation professionnelle des risques et la psychothérapie répondent à des fonctions différentes ; un événement seul ne détermine pas la réaction d’une personne.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Rôle du patient et participation – du rôle de malade à la décision partagée",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1951 : Talcott Parsons décrit la maladie et le rôle du médecin en termes sociologiques. 1997 : Charles, Gafni et Whelan analysent les exigences de la décision partagée dans la rencontre médicale. En 1999, ils développent davantage le modèle pour différentes situations décisionnelles. En 2021, l’OMS publie des recommandations sur les services de santé mentale centrés sur la personne et fondés sur les droits. Les droits norvégiens des patients mettent l’accent sur l’information et la participation.",
+      "idea": "Historiquement, le patient pouvait être décrit principalement comme destinataire des jugements professionnels. Les théories ultérieures de la décision partagée interrogent la manière dont les connaissances, les options et les objectifs propres à la personne sont mis en commun. L’expérience du patient est une source importante pour comprendre comment les services sont vécus, tandis que les recherches contrôlées sur l’efficacité répondent à d’autres questions. Un plan signé ne démontre pas nécessairement une participation réelle.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Alliance thérapeutique – Rogers, Bordin et la relation thérapeutique",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1957 : Carl Rogers publie un article théorique sur les conditions du changement thérapeutique de la personnalité. 1979 : Edward Bordin décrit l’alliance de travail à travers les objectifs, les tâches et le lien relationnel. 2018 : Flückiger et ses collègues publient une méta-analyse de 295 études indépendantes sur l’alliance et les résultats thérapeutiques, en présentiel comme par Internet. Les traitements contemporains en ligne accompagnés par un professionnel élargissent le cadre concret du contact thérapeutique.",
+      "idea": "L’alliance thérapeutique désigne la collaboration entre thérapeute et patient, et pas seulement une impression de bonne entente. Rogers examine l’empathie, l’acceptation et l’authenticité du thérapeute ; Bordin distingue l’accord sur les objectifs, les tâches et le lien dans l’alliance de travail. Celle-ci peut être décrite par le patient, le thérapeute ou un observateur. L’espace physique, le contact numérique, la confidentialité et la répartition des rôles professionnels façonnent le cadre, mais ne disent pas à eux seuls comment la relation est vécue.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

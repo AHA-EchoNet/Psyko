@@ -1,0 +1,376 @@
+{
+  "locale": "sw",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 11,
+    "total": 26
+  },
+  "description": "Matukio ya kisaikolojia, mifumo ya kufikiri na dhana za kujisaidia katika Psyko.",
+  "safety_note": "Maudhui haya yamekusudiwa kwa kujisaidia, elimu ya kisaikolojia na kujitafakari. Hayachukui nafasi ya huduma za afya.",
+  "phenomena": [
+    {
+      "id": "trygghetssokende_atferd",
+      "title": "Tabia za kutafuta uhakikisho wa usalama",
+      "category": "mestring",
+      "short": "Kutumia vitendo vya kurudiarudia ili kupunguza hali ya kutokuwa na uhakika kwa wakati huo.",
+      "description": "Vitendo hivi vinaweza kusaidia kwa muda mfupi, lakini pia kuzuia kujifunza kwamba unaweza kukabiliana na hali ambayo kwa kweli ni salama.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "laert_hjelpeloshet",
+      "title": "Hali ya kukosa uwezo iliyojifunzwa",
+      "category": "mestring",
+      "short": "Kushindwa mara kwa mara kunapokufanya uache kujaribu.",
+      "description": "Hali hii inaweza kufanana na mtazamo kwamba juhudi hazina manufaa. Inaweza kusaidia kuchunguza hatua ndogo zinazoweza kupimwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "sosial_sammenligning",
+      "title": "Ulinganisho wa kijamii",
+      "category": "relasjon",
+      "short": "Kupima thamani yako kwa kuangalia jinsi maisha ya wengine yanavyoonekana kwa nje.",
+      "description": "Ulinganisho wa kijamii unaweza kuhusiana na aibu na hisia za kutotosha, hasa wakati wa shinikizo kubwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "spotlight_effekten",
+      "title": "Athari ya kujiona kitovu cha umakini",
+      "category": "relasjon",
+      "short": "Kukadiria kupita kiasi jinsi wengine wanavyokutambua.",
+      "description": "Athari hii inaweza kuongeza shinikizo la kijamii. Inaweza kusaidia kufikiria jinsi wengine wanavyojishughulisha na mambo yao wenyewe.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "fundamental_attribusjonsfeil",
+      "title": "Kosa la msingi la kuhusisha tabia na utu",
+      "category": "relasjon",
+      "short": "Kueleza matendo ya wengine kwa kutegemea utu wao badala ya mazingira yao.",
+      "description": "Hali hii inaweza kuendeleza migogoro. Inaweza kusaidia kuchunguza maelezo yanayotegemea mazingira kabla ya kufikia hitimisho.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "stressrespons",
+      "title": "Mwitikio wa msongo",
+      "category": "stress",
+      "short": "Mfumo wa mwili wa kujiandaa unapohisi hitaji au hatari.",
+      "description": "Mwitikio wa msongo unaweza kuongeza mapigo ya moyo na mvutano wa mwili na kupunguza upeo wa umakini. Usingizi, mzigo na kupona vinaweza kuhusiana kwa karibu.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "toleransevindu",
+      "title": "Dirisha la ustahimilivu",
+      "category": "stress",
+      "short": "Kiwango cha msisimko kinachokuwezesha kufanya shughuli bila msisimko kupita kiasi au kuwa mdogo mno.",
+      "description": "Msisimko mkubwa unaweza kuonekana kama wasiwasi, haraka au hali ya tahadhari. Msisimko mdogo unaweza kuonekana kama kufa ganzi, hisia za utupu au kujihisi umetengana. Inaweza kusaidia kutambua hali zote mbili.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "affektregulering",
+      "title": "Udhibiti wa hisia",
+      "category": "affekt",
+      "short": "Uwezo wa kutambua, kustahimili na kurekebisha hisia kali.",
+      "description": "Lengo si kuondoa hisia, bali kukabiliana nazo bila kuruhusu misukumo ya ghafla iamue kila kitu.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "oppmerksomhetsbias",
+      "title": "Upendeleo wa umakini",
+      "category": "oppmerksomhet",
+      "short": "Umakini unapovutwa kuelekea vitisho, makosa au usumbufu.",
+      "description": "Hali hii inaweza kuonyesha kwamba ubongo unatanguliza hatari badala ya umakini kwenye shughuli. Inaweza kusaidia kuchunguza mapumziko yaliyopangwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "arbeidsminne",
+      "title": "Kumbukumbu tendaji",
+      "category": "oppmerksomhet",
+      "short": "Uwezo wa kushikilia na kutumia taarifa kwa wakati huo.",
+      "description": "Kumbukumbu tendaji inapolemewa, unaweza kupoteza mwelekeo wa mawazo na kurukaruka kati ya shughuli. Misaada ya nje inaweza kupunguza mzigo.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "eksekutiv_funksjon",
+      "title": "Utendaji mtendaji wa akili",
+      "category": "oppmerksomhet",
+      "short": "Ujuzi wa kuanzisha shughuli, kupanga, kuweka vipaumbele na kujidhibiti.",
+      "description": "Unahusu jinsi matendo yanavyopangwa, ikiwemo wakati wa shinikizo. Changamoto zinaweza kuonekana kama kuanza na kusimama mara kwa mara, kuahirisha au kubadilisha shughuli kwa msukumo.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    }
+  ]
+}

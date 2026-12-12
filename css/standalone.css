@@ -766,3 +766,26 @@ button { cursor: pointer; }
 .psyko-academy-hub .academy-module{min-height:70px;padding:10px;}
 @media(min-width:700px){.psyko-academy-hub .academy-entry-actions{grid-template-columns:repeat(3,minmax(0,1fr));}.psyko-academy-hub .academy-entry-actions>[data-open-study]{grid-column:auto;}}
 @media(max-width:400px){.psyko-academy-hub .psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-academy-hub .psyko-academy-chapters button{grid-template-columns:auto minmax(0,1fr);}.psyko-academy-hub .psyko-academy-chapters small{grid-column:2;}.psyko-academy-hub .psyko-academy-chapters progress{grid-column:1/-1;}}
+
+/* Multilingual navigation preview; untranslated articles retain Norwegian LTR. */
+.psykorom-app .psychology-room-header { flex-wrap: wrap; }
+.psyko-language-picker { margin-inline-start: auto; display: grid; gap: 3px; min-width: 0; max-width: 45%; font-size: 12px; }
+.psyko-language-picker select { min-height: 44px; max-width: 100%; width: 100%; padding: 5px 8px; border-radius: 8px; border: 1px solid #435879; color: #f1f5fb; background: #111b29; font: inherit; font-size: 15px; }
+.psyko-language-notice { max-width: 1060px; margin: 12px auto 0; padding-inline: 20px; font-size: 14px; color: #c5d7ff; }
+.psyko-language-notice[hidden] { display:none; }
+.psykorom-app .psychology-room-footer button span { overflow-wrap: anywhere; }
+.psykorom-app .psychology-room-footer[dir="rtl"] button { text-align: center; }
+
+/* Scoped translated articles: retain Norwegian direction in other workspaces. */
+.psyko-localized-theory { text-align:start; min-width:0; overflow-wrap:anywhere; }
+.psyko-localized-theory .psychology-room-list-item { text-align:start; }
+.psyko-localized-theory details { margin-block:12px; }
+.psyko-localized-theory summary { cursor:pointer; font-weight:700; }
+.psyko-localized-theory [lang="nb"] { text-align:left; }
+
+/* Keep the language selector within the existing 64px landscape header. */
+@media (min-width:820px) and (orientation:landscape) and (pointer:coarse) {
+  .psykorom-app .psychology-room-header { flex-wrap:nowrap; }
+  .psyko-language-picker { display:flex; align-items:center; gap:8px; }
+  .psyko-language-picker select { width:auto; min-width:100px; }
+}

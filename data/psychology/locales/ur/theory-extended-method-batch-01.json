@@ -1,0 +1,568 @@
+{
+  "locale": "ur",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_method_and_limit",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "تشخیصی درجہ بندی – کریپلن، DSM اور ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "علمی تاریخ کے محققین درجہ بندی کے نسخے، تاریخ وار تعریفیں، طبی ریکارڈ کا سیاق اور نظرثانی کی شائع شدہ وجوہ جانچتے ہیں۔ طبی تحقیق جائزہ لینے والوں کے اتفاق اور مطلوبہ تصور کی درستگی کو الگ دیکھتی ہے۔ عالمی ادارہ صحت کے ICD-11 کے طبی تقاضے اہل ماہرین کی تشخیص کے لیے ہیں، نہ کہ ایپ یا تعلیمی ماحول میں لوگوں کے بارے میں فوری نتیجے کے لیے۔",
+      "limit": "تشخیصی کوڈ کسی مخصوص حیاتیاتی سبب یا افراد کے درمیان قدرتی حد کو ثابت نہیں کرتا۔ جائزہ لینے والوں کا بلند اتفاق درستگی کے برابر نہیں۔ تصویر، ایک واقعہ یا مختصر تعلیمی مشق میں تشخیص کے لیے ضروری معلومات نہیں ہوتیں۔ تاریخی زمروں کی تبدیلی کا موازنہ تاریخ کے ساتھ کرنا ضروری ہے۔",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "تحلیل نفسی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بروئر اور فرائڈ کا ابتدائی تجزیہ منتخب طبی کیسوں اور تشریح پر مبنی تھا، بے ترتیب تقسیم یا آزاد کنٹرول گروہ پر نہیں۔ انہوں نے اصل دیباچے میں بتایا کہ مریضوں کی شناخت ظاہر ہونے کا خدشہ قابل اشاعت کیسوں کے انتخاب کو متاثر کرتا تھا۔ جدید نفسی حرکی علاج طبی تجربات اور منظم جائزوں میں جانچے جاتے ہیں؛ علاج کے نتائج فرائڈ کے تاریخی مفروضوں کا براہ راست امتحان نہیں ہیں۔",
+      "limit": "بروئر اور فرائڈ نے Studien über Hysterie (1895) کے دیباچے میں بتایا کہ کیس نجی طبی کام سے آئے اور شناخت کے اخلاقی مسائل نے تمام اہم مشاہدات شائع کرنے سے روکا۔ اس سے انتخاب اور آزاد تصدیق محدود ہیں۔ Leichsenring اور ساتھیوں (2023) نے بعض بالغ ذہنی عوارض میں جدید نفسی حرکی علاج کے حق میں شواہد پائے مگر پرانے یا کمزور تجربات اور مختلف تشخیصی گروہوں کا ذکر کیا۔ علاج کا اثر خوابوں اور تنازعات کی اصل تشریحات کی تصدیق نہیں۔",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رویّہ پسندی اور نتیجہ پر مبنی سیکھنا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "سیکھنے کے کنٹرول شدہ تجربات، منظم مشاہدہ اور رویے کی تکرار کی پیمائش۔",
+      "limit": "تجرباتی اصول مخصوص حالات میں رویہ بیان کرتے ہیں لیکن ذاتی تجربے، حیاتیاتی رجحانات یا سماجی سیاق کی پوری وضاحت نہیں کرتے؛ دوسرے ماحول میں اطلاق الگ تحقیق مانگتا ہے۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "شعور – جیمز سے عالمی عملی میدان تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "محرک چھپانے اور مختصر نمائش کے تجربات میں محققین ان کوششوں کا موازنہ کرتے ہیں جہاں ایک ہی معلومات رپورٹ ہو سکتی ہیں یا غیر شناخت شدہ رہتی ہیں۔ شعوری رسائی کے مفروضے جانچنے کے لیے جواب، درستگی، ردعمل کا وقت اور عصبی اشارے درج ہوتے ہیں۔ بارز کی 1988 کی کتاب نے نظریہ بنایا جبکہ ڈی ہین اور شانژو نے بعد میں تجرباتی اور عصبی فعلی نتائج جمع کیے۔ خود رپورٹ یا دماغی سرگرمی کی تصویر مکمل ذاتی تجربہ نہیں بتاتی۔",
+      "limit": "رپورٹ کے لیے توجہ، زبان یا عمل درکار ہے اور اسے تمام شعوری تجربے کے مساوی نہیں سمجھا جا سکتا۔ عالمی عملی میدان کا نظریہ دیگر نظریات سے مقابل ہے؛ مخصوص تجربہ گاہی کام ہر حالت کے لیے درست نظریہ طے نہیں کرتے۔ جواب نہ دینا یا ایک پیمائش کسی شخص کے ذاتی تجربے کی عدم موجودگی ثابت نہیں کرتی۔",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "ادراکی نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ردعمل کے وقت، یادداشت اور توجہ کے تجربات اور واضح ذہنی عملوں کے ماڈلوں کا اعداد سے موازنہ؛ ذہنی نمائندگی نظریاتی تصورات ہیں جن کی بالواسطہ جانچ ہوتی ہے۔",
+      "limit": "تجربے سے ماڈل کی مطابقت ثابت نہیں کرتی کہ یہی واحد ممکنہ عمل ہے یا فرد کی تمام سوچ بیان کرتا ہے۔ مختلف کاموں اور متبادل ماڈلوں کو جانچنا چاہیے۔",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "انسان دوست نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تصورات اور افکار کی تاریخ کا تجزیہ، کیفی بیانات اور تعلقات و ترغیب کی تحقیق۔ راجرز کی علاجی تبدیلی کی مجوزہ شرائط مفروضے ہیں، بعد کی تجرباتی نتائج کی تحقیق سے الگ۔",
+      "limit": "راجرز کی 1957 کی چھ شرائط نظریاتی دعویٰ ہیں، ان کے ہمیشہ کافی ہونے کا ثبوت نہیں۔ میسلو کی 1943 کی ضروریات کی ترتیب بھی سب کے لیے تجرباتی طور پر ثابت شدہ ترتیب نہیں ہے۔ ذاتی نشوونما جیسے تصورات کی قابل پیمائش تعریف درکار ہے۔",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "شخصیت کا پانچ عوامل کا ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "شخصیت کے بیانات اور سوال ناموں کے اعداد کا عاملی تجزیہ؛ پیمائش کی پائیداری، نظریاتی تصور کی درستگی، مختلف رپورٹ کنندگان اور نمونوں میں صفات کی ساخت کی تکرار کا جائزہ۔",
+      "limit": "شخصیتی صفات شماریاتی بیانات ہیں۔ اسکور تشخیص نہیں اور کسی مخصوص حالت کے رویے کی اکیلی وضاحت نہیں کرتا۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "نفسی پیمائش – ذہانت کی پیمائش سے نظریاتی تصور کی درستگی تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "اسپیئرمن نے مختلف کارکردگی کے پیمانوں اور ان کے باہمی تعلق کا تجزیہ کیا۔ کرونباخ (1951) نے آزمائش کے سوالات کی وابستگی اور الفا کے داخلی ساخت سے تعلق کو دکھایا؛ مقالہ شماریاتی طریقہ بناتا ہے، ہر سوال نامے کی تجرباتی توثیق نہیں کرتا۔ کرونباخ اور میہل (1955) نے نظریاتی تصور ناپنے کے دعوے کے لیے درکار شواہد دیکھے۔ جدید معیار مقصد، نمونہ، خطا، انصاف اور ممکنہ نتائج پر توجہ مانگتے ہیں۔",
+      "limit": "الفا بلند ہو سکتا ہے خواہ پیمانہ مطلوبہ تصور نہ ناپے؛ الفا اکیلا ایک جہتی ساخت ثابت نہیں کرتا۔ اسپیئرمن کا عمومی عامل مشترکہ تغیر کا ماڈل ہے اور سیکھنے، ثقافت، وراثت یا صلاحیت کی پیمائش کی بحث حل نہیں کرتا۔ ایپ میں مختصر مشق کے جواب طبی یا تعلیمی تشخیص یا افراد کی درجہ بندی کے لیے کافی نہیں۔",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "جذبات کی تنظیم – گروس کا عمل پر مبنی ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "گروس (1998) نے 120 شرکا کو کراہت پیدا کرنے والے فلمی مناظر دکھائے۔ انہیں صورت حال کا ازسرنو جائزہ لینے، اظہار چھپانے یا خصوصی ہدایت کے بغیر دیکھنے کو کہا گیا۔ محسوس تجربہ، ظاہر اظہار اور جسمانی ردعمل درج ہوئے۔ اسی سال شائع شدہ عمل کا ماڈل مختلف تحقیقوں کا نظریاتی مجموعہ تھا۔ مختصر تجرباتی کام اور جائزہ مختلف قسم کے شواہد ہیں۔",
+      "limit": "ازسرنو جائزے سے رپورٹ شدہ کراہت کم ہوئی؛ اظہار دبانے سے ظاہری اظہار کم مگر ہمدرد عصبی نظام کی فعالیت بڑھی۔ نتائج مخصوص تجرباتی حالات کے ہیں اور یہ ثابت نہیں کرتے کہ اظہار دبانا ہمیشہ نقصان دہ ہے یا ازسرنو جائزہ ہر جذبے، عمر اور ثقافت میں بہتر ہے۔ عصبی پیمائش سے انفرادی تشخیص یا ایک دماغی حصے سے براہ راست جذبہ پڑھنا ممکن نہیں۔",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "ذہنی مختصر راستے اور ادراکی تعصبات",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "متعین معیاری ماڈل، ابتدائی عدد یا مختلف عبارتوں کے ساتھ فیصلے کے کنٹرول شدہ تجربات؛ نتائج کو پیمائش کی پائیداری اور حقیقی فیصلہ سازی کے ماحول کے ساتھ دیکھنا چاہیے۔",
+      "limit": "ابتدائی عدد اور عبارت کے اثرات کام، نمونے اور سیاق پر منحصر ہیں۔ گروہی سطح کا منظم تعصب کسی شخص کو غیر عقلی کہنے یا مختصر قواعد کو ہمیشہ غلط ماننے کی اجازت نہیں دیتا۔",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "عملی یادداشت – بیڈلی اور ہچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بیڈلی اور ہچ (1974) نے دو بیک وقت کاموں کے تجربات سے جانچا کہ بڑھتا یادداشتی بوجھ استدلال، زبان سمجھنے اور سیکھنے پر یکساں اثر ڈالتا ہے یا نہیں۔ مختلف بوجھ میں کارکردگی کا موازنہ ذیلی عملوں کے بالواسطہ شواہد دیتا ہے، دماغی حصوں کا براہ راست مشاہدہ نہیں۔ 2000 کا واقعاتی ذخیرہ ان مظاہر کی وضاحت کے لیے نظریاتی اضافہ تھا جنہیں سابق ماڈل پوری طرح نہیں سمجھاتا تھا۔ جدید جائزے متبادل ماڈلوں اور مختلف کاموں کے نتائج دیکھتے ہیں۔",
+      "limit": "کثیر اجزائی ماڈل دماغ کے مقررہ الگ حصوں کا جسمانی نقشہ نہیں۔ دوہری مشق میں خراب کارکردگی ہدایات، سابقہ علم، بصارت، زبان یا بوجھ کی وجہ سے ہو سکتی ہے؛ عمومی کمزور یادداشت کا ثبوت نہیں۔ ذیلی نظام اور مرکزی کنٹرول نظریاتی تصورات ہیں جن کی متبادل وضاحتیں موجود ہیں؛ تجرباتی وابستگی تمام تفصیلات نہیں طے کرتی۔",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گبسن، توقعات اور پیش گوئی پر مبنی پراسیسنگ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ادراک کی تحقیق مبہم تصاویر، کنٹرول شدہ بصری محرکات، توجہ میں تبدیلی، ردعمل کے پیمانے اور عصبی فعلی ریکارڈ استعمال کرتی ہے۔ ماحولیاتی نقطۂ نظر حقیقی ماحول سے تعامل میں معلومات جانچتا ہے۔ پیش گوئی والے ماڈل توقعات بدل کر ممکنہ غلطی اور پیش گوئی کے اشارے درج کرتے ہیں۔ والش اور ساتھیوں (2020) نے دیکھا کہ عصبی اعداد ان ماڈلوں کو سادہ آگے بڑھنے والی پراسیسنگ اور عادت پڑنے کی وضاحت سے واقعی الگ کرتے ہیں یا نہیں۔",
+      "limit": "توقعات کا ادراک پر اثر ثابت نہیں کرتا کہ تمام ادراک ایک پیش گوئی والے عمل سے چلتا ہے۔ غیر متوقع محرک کا ردعمل پیش گوئی کی غلطی کے علاوہ بھی ہو سکتا ہے۔ مبہم شکلیں یا تجرباتی کام کسی فرد کے درست ادراکِ حقیقت کو ثابت نہیں کرتے۔ گبسن اور ہیلم ہولٹز مختلف عملوں کی پیش گوئی کرتے ہیں، جنہیں مخصوص کام اور ماحول کے شواہد سے جانچنا چاہیے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روزمرہ نفسیات – ہائیڈر، ذہنی مختصر راستے اور عادتیں",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "نسبتِ اسباب کی تحقیق کسی شخص کی صورت حال کے بارے میں ناظرین کی معلومات بدل کر اعمال کی ان کی وضاحت ناپتی ہے۔ فیصلہ سازی کی تحقیق محرکات، انتخاب اور معیار واضح کر کے مختصر قاعدے کی افادیت یا خطا جانچتی ہے۔ عادت کی تحقیق تکرار اور ایسے ماحول کو دیکھتی ہے جو عمل آسان بناتا ہے۔ کوئی ایک مختصر آزمائش ذاتی اسباب یا صفات طے نہیں کرتی۔",
+      "limit": "رویے کی معقول وضاحت لازماً آزمودہ سببی مفروضہ نہیں۔ ذہنی مختصر راستہ ہمیشہ تعصب نہیں اور عادت مستقل صفت نہیں۔ ایک تاخیر یا انتخاب سے کسی کو سست، چالاک یا بے سوچ نہیں کہنا چاہیے۔ یادداشت، سیاق، متبادل اور مشاہدہ شدہ عمل کو نیت کے مفروضوں سے الگ رکھنا چاہیے۔",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "دباؤ اور ادراکی جائزہ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "روزنامچے اور سوال ناموں کی تحقیق، اور ایک ہی فرد کے اندر جائزے، مقابلے اور نتائج کے تعلق کا تجزیہ؛ وابستگی خودکار طور پر سببی اثر ثابت نہیں کرتی۔",
+      "limit": "جائزے کا ماڈل دباؤ کی جسمانی تحقیق کا متبادل نہیں اور یہ نہیں کہتا کہ مشکل محض ایک خیال ہے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "وابستگی کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بولبی کا 1958 کا مقالہ طبی، حیوانی رویے کے علم اور مشاہداتی دلائل پر نظریہ بناتا ہے، کنٹرول شدہ نتائج کے تجربے پر نہیں۔ اینس ورتھ، بیل اور اسٹےٹن کا جولائی 1969 کا اصل مسودہ (ERIC ED056742، خاص طور پر مطبوعہ ص 4–8 اور 26–27) مرکزی A/B/C گروہ اور آٹھ ذیلی گروہ بیان کرتا ہے، جن کی کوڈنگ بنیادی طور پر دوبارہ ملاپ کے رویے سے تھی۔ 56 میں سے صرف 23 بچوں کے طویل گھریلو مشاہدات کا تجربہ گاہی زمروں سے موازنہ ممکن تھا؛ دوسرے 33 کا تجزیہ تجربہ گاہ میں ہوا۔ یہ 56 دوسرے بچوں کا نیا مطالعہ یا الگ محفوظ NAPS 00762 رہنما نہیں۔ اینس ورتھ اور بیل (1970) نے 49–51 ہفتوں کے 56 سفید فام متوسط طبقے کے بچے دیکھے، 23 سابق طولی مطالعے اور 33 الگ منصوبے سے۔ موجودگی، جدائی اور ملاپ کے آٹھ معیاری حصے استعمال کیے۔ مشاہدات سے مختلف رویہ جاتی پیمانے کوڈ ہوئے؛ پائیداری کا حساب چار، آٹھ اور چودہ کیسوں کے ذیلی نمونوں پر تھا۔ اصل مقالے (1970، ص 54–56) میں چار مشترکہ مشاہداتی جائزے، آٹھ تصادفی منتخب کیس تکرار کی کوڈنگ اور چودہ سماجی تعامل کے پیمانوں کے لیے تھے۔ مقالہ پانچ سات نکاتی رویہ جاتی پیمانے اور مکمل طریقے اور کوڈنگ کے لیے NAPS 00762 کا حوالہ دیتا ہے۔ بعد کی Patterns of Attachment میں شناخت شدہ ضمیمے ہیں (2015: I ص 316 ماں کے لیے ہدایات؛ II ص 319 تکرار کی کوڈنگ؛ III ص 336 سماجی تعامل کی درجہ بندی)۔ 1978 اور 2015 کے دیباچے 148 صفحات کے Classic Edition اقتباس میں دیکھے گئے ہیں، لیکن ضمیموں کا مکمل متن اور NAPS 00762 سے مطابقت کی تصدیق نہیں ہوئی۔ اصل دیباچہ (1978، ص xli اور xliv) واضح کرتا ہے اجنبی صورت حال تصادفی تجربہ نہیں؛ تمام بچوں نے حصے ایک ہی ترتیب سے دیکھے۔ کتاب کے طریقے کے باب میں کئی ذیلی نمونوں کے 106 شیر خوار بیان ہیں، نہ صرف 1970 کے 56؛ کوڈنگ تکرار، تعامل کے اسکور اور وابستگی کی درجہ بندی الگ کرتی ہے۔ اسٹونی بروک یونیورسٹی کے 18 صفحات کے واٹرز رہنما (2002) میں اصل مواد اور بعد کا تجربہ شامل ہے۔ یہ ملاپ کے حصوں 5 اور 8 میں چار اہم سات نکاتی پیمانے بیان کرتا ہے: قربت تلاش، رابطہ برقرار رکھنا، گریز اور مزاحمت؛ تاہم آٹھوں حصے دیکھنے ہیں۔ ویڈیو سے اہم رویہ دوبارہ دیکھنے، خصوصی تربیت اور تجربہ کار کوڈرز سے مستند اتفاق کی ضرورت ہے۔ چار پیمانے 1970 کے پانچ سماجی رویہ پیمانوں کے عین مساوی نہیں۔ بولبی کے اصل 24 صفحاتی مقالے (1958، ص 350–373) کے براہ راست جائزے سے معلوم ہوتا ہے کہ انہوں نے باہم عمل کرنے والے پیدائشی اجزا تجویز کرنے سے پہلے چار موجودہ وضاحتیں ملائیں۔ مقالہ طبی رپورٹوں، حیوانی رویے اور شیر خواروں کے مشاہدات کا نظریاتی مجموعہ ہے؛ الگ تصادفی نمونہ، نئی پیمائش کی جدول یا اثر کا تجزیہ نہیں۔",
+      "limit": "اجنبی صورت حال تحقیقی طریقہ ہے، تشخیص یا نگہداشت کا جامع جائزہ نہیں۔ 1978 کے دیباچے (ص xli) میں مصنفین اسے معیاری مشاہدہ کہتے ہیں، تصادفی مداخلت یا ترتیب کے اثر کے کنٹرول کا تجربہ نہیں۔ ص xliii–xliv دوسرے ثقافتی یا خاندانی ماحول کے بچوں کے لیے ناموزونیت اور فکرمند یا غیر رضامند والدین پر دباؤ نہ ڈالنے پر زور دیتے ہیں۔ کتاب کے 106 شیر خواروں کو 1970 کے N=56 یا گھریلو موازنے کے N=23 سے نہ ملائیں۔ 1969 کے مسودے کے ص 26–27 میں A/B/C کو مضبوط یا کمزور وابستگی کے ایک پیمانے پر رکھنے سے انکار اور آزاد تکرار، یکساں عملی تعریفیں اور دیگر عمروں اور ثقافتوں کی جانچ کی ضرورت بیان ہے۔ ضمیمے I–III کتابی طور پر شناخت ہوئے مگر مواد نہیں دیکھا گیا یا NAPS 00762 سے ملایا نہیں گیا۔ اصل NAPS 00762 کوڈنگ مواد ابھی نہیں پڑھا؛ محفوظ مقالہ یا مسودہ یہ ہدایات نہیں۔ 1970 کا نمونہ 56 سفید فام متوسط طبقے کے بچوں تک محدود تھا اور کچھ مشاہداتی یا اسکور پائیداری صرف 4، 8 یا 14 کیسوں پر مبنی تھی۔ بلند پائیداری مختلف خاندانوں اور ثقافتوں میں درستگی خودکار ثابت نہیں کرتی۔ ص 64–65 میں مصنفین نے مختصر مشاہدات کے گمراہ کن ہونے اور وابستگی کی طاقت کی قبل از وقت پیمائش سے خبردار کیا۔ الگ ہم عصر NAPS رہنما شناخت ہوا مگر حاصل نہیں کیا گیا؛ مقالہ سب بچوں کے لیے عالمی تشخیصی اسکور یا درجہ بندی نہیں دیتا۔ Opie اور ساتھیوں (2021) نے محدود گروہی پائیداری پائی: محفوظ/غیر محفوظ r = 0.28 (95% CI 0.21–0.35)، چار گروہ κ = 0.23 (95% CI 0.17–0.29)، اور اشاعتی تعصب کے اشارے۔ یہ معتبر انفرادی پیش گوئی نہیں۔ واٹرز 2002 (ص 1 اور 11) ناکافی یا متاثرہ ریکارڈنگ اور طریقے کی صورت میں درجہ بندی نہ کرنے کی اجازت دیتے ہیں؛ ایک ردعمل پر فیصلہ نہ ہو۔ گروہ D (غیر منظم وابستگی) بعد کا اضافہ ہے، اصل A/B/C کا حصہ نہیں۔ یہ شریک مصنف کا بعد کا طریقہ کار اور اقتباس ہے، NAPS 00762 کی تشکیل نو یا انفرادی تشخیص کا ثبوت نہیں۔ بولبی (1958، ص 365–366) نے خود حیوانی رویے کے ماڈل کو آزمائش طلب مفروضہ کہا۔ یک مرکزی وابستگی وضاحتی تھی، سببی وضاحت نہیں (ص 370)۔ ایک پسندیدہ نگہداشت کنندہ کے تاریخی مفروضے صرف حیاتیاتی ماں سے وابستگی یا ایک آزمائش سے رہائش و ملاقات کے فیصلے ثابت نہیں کرتے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "سماجی سیکھنا اور اپنی صلاحیت پر یقین",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بینڈورا کے 1961 کے نمونہ جاتی تجربات نے مخصوص حالات میں بچوں کی بالغوں کے نمونوں کی نقل دیکھی۔ اپنی صلاحیت پر یقین 1977 میں الگ نظریاتی تصور بنا جس کے لیے مخصوص کام کی پیمائش درکار ہے؛ دونوں ایک تجربہ نہیں۔",
+      "limit": "تجربہ گاہ میں نقل کا نتیجہ یہ ثابت نہیں کرتا کہ بچے دوسرے ماحول میں خودکار طور پر وہی رویہ دہرائیں گے۔ اپنی صلاحیت پر یقین کام، تجربے اور سیاق سے متعلق ہے، عمومی شخصیتی صفت نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "خود اختیاری کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ڈیسی کے 1971 کے تجربات نے مخصوص کاموں میں انعام کی شرائط کا موازنہ کیا۔ بعد کی نظریاتی ترقی، سوال نامے اور مجموعی تجزیے ترغیب کی اقسام، نفسیاتی ضروریات کے لیے محسوس مدد اور تعلیمی نتائج جانچتے ہیں۔ مجموعی تجزیے کی وابستگی کسی مخصوص کلاس میں خودکار سبب ثابت نہیں کرتی۔",
+      "limit": "خود اختیاری کا مطلب اپنے عمل پر اختیار کا احساس ہے، استاد کی رہنمائی یا قواعد نہ ہونا نہیں۔ نظریہ تمام انعامات کو نقصان دہ یا تمام طلبہ کو ایک جیسا نہیں کہتا۔ ترغیب کی پیمائش، سیکھنے کا ماحول، نشوونما، سیاق اور متبادل وضاحتیں نتائج منتقل کرنے سے پہلے دیکھنی چاہییں۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "یادداشت، بازیافت اور وقفوں سے مشق",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ایبنگ ہاؤس نے یادداشت کے منظم تجربات بنائے۔ روڈیگر اور کارپک (2006) نے مختلف تاخیری جانچوں سے پہلے دوبارہ پڑھنے اور بازیافت کا موازنہ کیا۔ سیپیڈا اور ساتھیوں (2006) نے وقفوں والی مشق کا مقداری مجموعہ بنایا۔ تجربات، مجموعی تحقیق اور کلاس میں اطلاق کے شواہد کے تقاضے الگ ہیں۔",
+      "limit": "مشق کے فوراً بعد اچھی کارکردگی دیرپا علم کی ضمانت نہیں۔ بازیافت کا اثر کام، سابقہ علم، بازخورد اور اگلی جانچ کے وقت سے بدلتا ہے۔ تمام علم کے لیے وقفے کی ایک بہترین مدت نہیں۔ متن یا الفاظ کی تحقیق تمام مہارتوں یا طلبہ کی استعداد پر براہ راست لاگو نہیں ہوتی۔",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "شناخت کی نشوونما – ایرکسن اور مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مارسیا (1966) نے 86 مرد طلبہ کے الگ انٹرویو کر کے بحران یا تلاش اور وابستگی کے معیار سے جواب تقسیم کیے۔ کام، اہداف اور رویوں سے تعلق دیکھا؛ یہ نمونہ جنس، ثقافت یا پوری زندگی کے عالمی قواعد ثابت نہیں کرتا۔ ایرکسن کا کام نظریاتی تاریخی مجموعہ ہے، طولی تجربہ نہیں۔ جدید جائزے پیروی کے مطالعات اور شناخت کے مستحکم و بدلتے عمل جمع کرتے ہیں۔",
+      "limit": "شناختی حیثیت تشخیص، شخصیت کی قسم یا عمر بھر کا لیبل نہیں۔ مارسیا کا اصل نمونہ محدود تھا اور پیمائش نے پیشہ اور نظریاتی رجحانات سمیت کچھ موضوعات دیکھے، پوری شناخت نہیں۔ ثقافت، کردار، تعلق اور زندگی کے واقعات راستے بدل سکتے ہیں؛ ایرکسن کے مراحل کو سب کے لیے مقررہ وقت نہ سمجھیں۔",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "سماجی شناخت کا نظریہ",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "کم سے کم گروہ کے تجربات دیکھتے ہیں کہ من مانی تقسیم اپنے اور دوسرے گروہوں کے درمیان انعام کی تقسیم کیسے بدل سکتی ہے۔ میدانی تحقیق اور سوال نامے دوسرے حالات میں شناخت اور اصول ناپتے ہیں؛ تعمیم کے لیے الگ تجرباتی توثیق چاہیے۔",
+      "limit": "گروہی اثرات سیاق پر منحصر ہیں؛ گروہی عمل کا نظریہ افراد کے بارے میں دقیانوسی تصور کی اجازت نہیں دیتا۔",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "مطابقت اور سماجی اثر",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ایش جیسے تجربات متفق اکثریت کے سامنے جواب ناپتے ہیں۔ بانڈ اور اسمتھ (1996) نے 17 ممالک سے 133 ملتے جلتے کاموں کے مجموعے اور وقت و ثقافت کے فرق کا تجزیہ کیا؛ یہ تمام اطاعت یا سماجی اثر نہیں ناپتے۔",
+      "limit": "ایش کے کلاسیکی نتائج مطابقت کی مقررہ عالمی شرح نہیں۔ ان کاموں کا مجموعی تجزیہ ممالک اور وقت کے فرق دکھاتا ہے؛ گروہی نتیجہ فرد کی وضاحت نہیں کرتا۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنہائی اور وابستگی کا احساس – وائس، باؤمائستر اور لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "وائس نے تعلقاتی اور سماجی تجزیہ ملا کر علیحدگی کی شکلیں بیان کیں۔ باؤمائستر اور لیری نے متعدد تحقیقی شعبوں کے نتائج نظریاتی جائزے میں دیکھے، کسی ایک عالمی قانون کے تجربے میں نہیں۔ جدید مطالعات محسوس تنہائی، رابطوں کے حجم، مدد اور تعلق کی کیفیت الگ ناپتے ہیں۔ مداخلت کی تحقیق محض شرکت کے ساتھ تجربے کی تبدیلی بھی جانچے۔",
+      "limit": "دوستوں کی تعداد اکیلی تعلق کے احساس کو نہیں دکھاتی۔ سماجی پیمائش ثقافت، توقع، سوال کے انداز اور وقت سے متاثر ہوتی ہے۔ تنہائی اور صحت کی وابستگی خودکار ایک سبب نہیں، اور ہر ملاقات کی جگہ سب کے لیے مفید نہیں مانی جا سکتی۔ اکیلے وقت گزارنا، چہرہ یا تصویر تنہائی ثابت نہیں کرتے۔",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "بدنامی اور سماجی داغ – گوفمین، لنک اور فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "گوفمین کی 1963 کی کتاب تعامل اور درجہ بندی کا سماجی و تشریحی تجزیہ تھی، کنٹرول شدہ تجربہ نہیں۔ لنک اور فیلن (2001) نے تحقیق کا جائزہ لے کر تصوراتی ماڈل بہتر کیا۔ بعد کے ساختی داغ کے مطالعات رویے، امتیاز اور ضابطے الگ جانچتے ہیں۔ مختلف اعداد کو ملانے کے بجائے مخصوص پیمانوں اور سماجی ماحول میں نظریہ جانچنا چاہیے۔",
+      "limit": "نظریاتی خاکہ ثابت نہیں کرتا کہ ہر دقیانوسی بات حقیقی امتیاز یا کسی شخص میں اندرونی داغ بناتی ہے۔ تشخیص مدد تک رسائی بھی دے سکتی اور منفی یقین بھی جگا سکتی ہے؛ سیاق اہم ہے۔ داغ تشخیص، سماجی فرق یا ہر اختلاف کا مترادف نہیں؛ گروہی نمونہ خودکار فرد پر لاگو نہیں ہوتا۔",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "اجتماعی بحران – لنڈیمن سے 22 جولائی کی تحقیق تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تاریخی دستاویز کا تجزیہ درج واقعے، اس دور کے جائزے اور بعد کی یاد الگ کرتا ہے۔ طولی تحقیق مختلف اوقات میں انٹرویو اور پیمائش کا موازنہ کرتی ہے؛ نمونوں کے جواب کی شرح، شرکا کے چھوٹ جانے، پیمانے اور حقیقی شرکا بیان کرنا ضروری ہیں۔ ہوبفول اور ساتھیوں (2007) نے پانچ اصول تحقیق کے مجموعے اور بین الاقوامی اتفاق سے بنائے، ہر مداخلت ثابت کرنے والے ایک تصادفی تجربے سے نہیں۔ NKVTS اوٹویا تحقیق گروہی نمونے دیکھتی ہے، انفرادی تشخیص نہیں۔",
+      "limit": "لنڈیمن کا 1944 کا مشاہدہ ہر صدمے کا عالمی ماڈل نہیں۔ ایک واقعے سے متاثر لوگوں کے تجربات مختلف ہو سکتے ہیں؛ اوسط یا فیصد انفرادی مستقبل نہیں۔ یادگار، خبری ذخیرہ اور روایات تاریخی دستاویز ہیں، طبی پیمائش نہیں۔ خدمات تک رسائی ضرورت پوری ہونا نہیں؛ مدد کی کمی پریشانی نہ ہونے کا ثبوت نہیں۔",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "نفسیاتی لچک اور حفاظتی عوامل",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ورنر اور اسمتھ کے کاؤائی طولی گروہ کا آغاز 1955 میں پیدا ہوئے 698 بچوں سے ہوا۔ ورنر، بیئرمن اور ساتھیوں کے پہلے مطالعے (1968) نے 866 دس سالہ بچوں کا تجزیہ کیا؛ اصل ناشر کے خلاصے کے مطابق 1955 کی پیدائشیں اور 1956 کا الگ نمونہ شامل تھا۔ یہ اصل 698 کا گروہ نہیں بلکہ الگ تجزیاتی نمونہ ہے۔ ورنر کی ہم عصر رپورٹ (1989، Scientific American، ص 106) 1954–1956 کے 2,203 درج حمل، 240 جنینی اموات اور 1,963 زندہ پیدائشیں الگ کرتی ہے؛ 698 خاص 1955 کی پیدائشیں ہیں۔ ص 110 کے مطابق 1985 میں شروع ہونے والی تلاش میں 545 ارکان ملے، جن میں پہلے لچک دار قرار دیے گئے 72 زیادہ خطرے والے بچوں میں سے 62 شامل تھے۔ ورنر (1993، ص 504–507) 201 کا متعین بلند خطرے والا گروہ بیان کرتی ہیں جن میں 72 کے نشوونمائی راستے سازگار تھے۔ پیدائش، عمر 1، 2، 10، 18 اور 32 سال میں پیروی ہوئی؛ بالغوں کے نیم منظم انٹرویو اور عوامی ریکارڈ استعمال ہوئے۔ ورنر (1993، ص 505–506) نے بالغ موافقت کے لیے شرکا کے کام، تعلقات اور بہبود کے جائزے اور معاشرتی ریکارڈ استعمال کیے۔ یہ تاریخی مرکب پیمانہ ہے، عالمی لچک کا پیمانہ نہیں۔ ص 508–510 میں ابتدائی حالات، مدد اور موافقت کے پوشیدہ متغیرات کے راستہ جاتی تجزیے ہیں۔ Lohmöller (1984) کا حوالہ PLS طریقے کے خاندان کو بتاتا ہے، کاؤائی کا مخصوص تخمینہ کار، کنٹرول پیمانے یا پیرامیٹر نہیں۔ 1982 کی کتاب 32 سال کے نتائج نہیں دیتی؛ تفصیلی راستہ جاتی خاکے ورنر اور اسمتھ (1992) سے متعلق ہیں۔ Cornell University Press نے 1992 کی کتاب کی بالغ تحقیق میں 505 افراد بتائے؛ یہ ہر جانچ میں زندہ یا انٹرویو شدہ تعداد لازماً نہیں۔ تحقیق مشاہداتی تھی، تصادفی مداخلت نہیں۔ Zalta اور ساتھیوں (2021) نے اس کے برعکس صدمے سے متاثر بالغوں میں مدد اور PTSD کا تعلق دیکھا۔",
+      "limit": "کاؤائی میں 698 سال 1955 کا پیدائشی گروہ ہے (1968 میں دس سالہ 866 بچے 1955 اور منتخب 1956 سے)، 201 متعین بلند خطرے کا گروہ اور 72 اس کے اندر لچک دار بچے ہیں؛ 72/698 مطالعے کی لچک دار بچوں کی شرح نہیں۔ ورنر (1993) نے بالغ پیروی کے لیے لچک دار بلند خطرے کے گروہ کا 88%، نوعمر ماؤں کا 90% اور پہلے سنگین مشکلات والے بلند خطرے کے نوجوانوں کا 80% رپورٹ کیا؛ یہ ذیلی گروہی شرحیں ہیں، مکمل گروہ کی پیروی نہیں۔ مشاہداتی راستہ جاتی تجزیہ مدد، مزاج یا اسکول کے سببی اثر کو الگ نہیں کرتا۔ ورنر اور اسمتھ (1992) کے ضمیمہ I کے مکمل متن کے بغیر PLS کا نفاذ، ماڈل کی مطابقت، انتخاب، غائب اعداد کا انتظام اور راستے کے عددی اندازے تصدیق نہیں ہوتے۔ ورنر (1993، ص 513–514) نے کہا راستے جانچی گئی مداخلتوں کا نتیجہ نہیں اور ثقافتی بچپن کے حالات تعمیم محدود کرتے ہیں۔ پیروی سے اخراج، خطرے اور نتائج کے معیار اور مخل عوامل اہم ہیں۔ کامیاب بالغ موافقت کے معیار میں درج جرائم، کفالت نہ کرنا، مادوں کے استعمال اور ذہنی عوارض منفی نتائج شمار ہوئے (1993، ص 506)۔ ان پیمانوں کی درستگی مختلف ہے، تاریخی اداروں اور اقدار سے متاثر ہے اور فرد کی تشخیص، درجہ بندی یا پیش گوئی کے لیے مناسب نہیں۔ 1992 کے ناشر نے 505 بالغ بتائے؛ National Library of Medicine کی فہرست نے 614 کو پیدائش کہا، جبکہ ورنر کے 1993 کے اصل مقالے میں 698 پیدائشیں ہیں۔ ثانوی مقالے 614 زندہ اور 505 پیروی شدہ بتاتے ہیں مگر اصل کتاب کا طریقہ اس کی تصدیق نہیں کرتا۔ ان اعداد سے مکمل باقی رہنے کی شرح یا اموات کی تعداد نہیں نکالی جا سکتی۔ ورنر (1989، ص 110) کے اپنے مقالے میں 545 افراد پہلے بالغ جائزے میں ملے؛ یہ لازماً 1992 کے 505 نہیں اور پیروی سے اخراج کا مکمل حساب نہیں۔ Zalta اور ساتھی (2021): بالغوں میں مدد/PTSD کا تعلق مقطعی r = −0.27 اور طولی −0.25، بلند تفاوت کے ساتھ؛ بچوں میں سببی لچک کا ثبوت نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "بحران کے بعد تحفظ – ہوبفول اور نفسیاتی ابتدائی امداد",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "خدمات کی تحقیق حقیقی جسمانی خطرہ، خود رپورٹ شدہ تحفظ، معلومات کی پیش گوئی پذیری اور وصول شدہ مدد الگ کر سکتی ہے۔ یہ پیمانے جدا جانچے جائیں۔ ہوبفول کا 2007 کا خاکہ عمومی اصولوں کے جائزے اور اتفاق پر ہے، ہر اصول کے تصادفی تجربے پر نہیں۔ عالمی ادارہ صحت 2011 عملی رہنمائی دیتا ہے؛ 22 جولائی کے بعد NKVTS کی تحقیق پیش قدم رابطے اور نامکمل ضرورتیں درج کرتی ہے۔",
+      "limit": "باادب رابطہ حقیقی سلامتی یا دستیاب خدمات کی جگہ نہیں لیتا۔ کم نظر آنے والے خطرے کے باوجود شخص غیر محفوظ محسوس کر سکتا ہے یا الٹا۔ نفسیاتی ابتدائی امداد کو صدمے کی سامنا تھراپی، لازمی جذباتی گفتگو یا تشخیص سے نہ ملائیں۔ رہنمائی ہر متاثرہ شخص کے لیے مداخلت کی کامیابی ثابت نہیں کرتی۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "تشدد اور مشکلات – جبری کنٹرول اور مسلسل سامنا",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "محقق تاریخ وار واقعات، ممکنہ مسلسل نمونے، حفاظتی حالات اور دستیاب خدمات الگ درج کرتے ہیں۔ اسٹارک کی 2007 کی کتاب کیسوں اور اداروں کے تجرباتی و نظریاتی تجزیے کا کام ہے؛ اس کا خاکہ فرد کے کیس کا خودکار ثبوت نہیں۔ NKVTS صحت اور معیار زندگی کے ذریعے مسلسل تشدد جانچتا ہے، عالمی ادارہ صحت مشکلات کو سلامتی اور خدمات کے وسیع سیاق میں رکھتا ہے۔ نمونوں کے تجزیے میں مستند ذرائع اور متبادل وضاحتیں ضروری ہیں۔",
+      "limit": "جبری کنٹرول کا تصور کسی نامزد فرد کو تشدد کا مرتکب قرار دینے کے لیے کافی نہیں، اور ایک چوٹ نہ ہونا دوسرے نقصان کی عدم موجودگی ثابت نہیں کرتا۔ خاموشی، چوکس رہنا یا غصہ غیر مخصوص ہیں؛ سامنا، تشخیص یا ذمہ داری کا ثبوت نہیں۔ ذہنی صحت کا تجزیہ فوری حفاظت، تفتیش یا قانونی جائزے کا متبادل نہیں۔ تمام متاثرین کا ردعمل اور مستقبل یکساں نہیں۔",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "غم – مراحل کے ماڈل سے دوہرے عمل کے ماڈل تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "کیوبلر راس کی 1969 کی کتاب کیفی گفتگو اور تاریخی اہمیت رکھتی ہے، سب کے غم کا وقت ثابت نہیں کرتی۔ اسٹروبی اور شٹ (1999) نے سابق تحقیق کے جائزے سے نظریاتی ماڈل بنایا؛ بعد کے کام نے موافق و مخالف تجرباتی شواہد دیکھے۔ ماڈل کی جانچ کے لیے وقت کے ساتھ پیروی، ثقافتی تحقیق اور سوگ کو صدماتی ردعمل سے الگ کرنا ضروری ہے۔",
+      "limit": "دوہرے عمل کا ماڈل ہر فرد کے کسی مقررہ انداز میں بدلنے کو ثابت نہیں کرتا۔ تعلق، ثقافت اور نقصان کے حالات سے ردعمل مختلف ہو سکتا ہے۔ عام سوگ لازماً ذہنی عارضہ نہیں؛ شدید مسلسل مشکل الگ طبی جائزہ چاہتی ہے۔ تعلیمی مثال سے حقیقی سوگواروں کا فیصلہ یا درجہ بندی نہ کریں۔",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "ادراکی علاج اور ادراکی رویہ جاتی علاج",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بیک (1963) نے 50 افسردہ مریضوں (16 مرد، 34 خواتین، 18–48 سال) کا 31 غیر افسردہ نفسیاتی مریضوں سے موازنہ کیا۔ زیادہ تر معلومات نفسیاتی علاج اور تحلیل نفسی میں ان کے اپنے ہاتھ سے لکھے نوٹوں اور مریضوں کی ماضی کی رپورٹوں سے تھیں۔ طبی مشاہداتی تحقیق تھی، تصادفی علاج نہیں۔ کوواکس اور ساتھیوں (1981) نے 44 بالغ افسردہ مریضوں کے 12 ہفتوں کے ادراکی علاج یا امیپرامین کو دیکھا؛ 35 مکمل کرنے والے قدرتی حالات میں ایک سالہ پیروی میں شامل ہوئے۔ Cuijpers اور ساتھیوں (2023) نے 409 تصادفی تجربات کا تجزیہ کیا۔ رش، کوواکس، بیک، وائزن برگر اور ہولن (1981، Journal of Affective Disorders 3:221–229) کے الگ مطالعے میں 35 مریض تھے۔ متقاطع تاخیری پینل تجزیے نے ہفتے 1–4 میں خود تصور، ناامیدی، مزاج، ترغیب اور جسمانی علامات کی تبدیلی کی ترتیب دیکھی؛ یہ ممکنہ علاجی عمل کا تجزیہ ہے، کوواکس کی ایک سالہ پیروی نہیں۔ رش، بیک، کوواکس اور ہولن کے اصل 1977 مقالے (Cognitive Therapy and Research 1(1):17–37) میں 41 افراد کی 19/22 تقسیم تھی۔ 110 درخواست گزاروں کا تفصیلی جائزہ لے کر 41 شامل کیے گئے (ص 22–23)۔ تقسیم تصادفی کہی گئی مگر معالجوں کی دستیابی سے محدود اور مکمل طبی جائزے سے پہلے ہوئی (ص 23)۔ جائزہ لینے والوں کو علاج معلوم تھا؛ رابطہ غیر مساوی تھا (20 تک 50 منٹ کے ادراکی سیشن بمقابلہ تقریباً 20 منٹ کی 12 تک دوائی مشاورتیں، ص 24)۔ ص 25 کے مطابق ادراکی گروہ کے 19 میں سے 18 اور دوائی کے 22 میں سے 14، کل 32 نے مکمل کیا۔ کوواکس اور ساتھیوں (1981، اصل ناشر کا خلاصہ) میں 44 آغاز اور 35 مکمل کنندگان ہیں۔ 41/32 اور 44/35 کے نمونے بھرتی و اخراج کا مستند ربط ملے بغیر ایک جیسے نہیں کہے جا سکتے۔ رش، بیک، کوواکس، وائزن برگر اور ہولن (1982، American Journal of Psychiatry 139:862–866) کے اصل خلاصے میں تقریباً 11 ہفتے کے لیے غیر نفسیاتی یک قطبی افسردگی کے 35 مریضوں میں ادراکی علاج اور امیپرامین کا موازنہ، ناامیدی اور خود تصور مرکزی نتائج تھے۔ یہ اسی تحقیقی گروہ کی تیسری الگ تجزیاتی اشاعت ہے، 1981 کی پیروی اور علامات کی ترتیب سے مختلف۔ اصل 1977 میں ادراکی مکمل کنندگان کے اوسط 15.3 سیشن 10.90 ہفتوں میں، دوائی مکمل کنندگان کے 10.86 ہفتے مختصر ہفتہ وار مشاورتوں کے ساتھ تھے۔ تاریخی دوائی طریقے میں مقدار بڑھانے اور آخری دو ہفتوں میں بتدریج کم کرنے کا منصوبہ تھا (ص 24)؛ یہ انفرادی استعمال کی پیمائش یا تجویز نہیں۔ ادراکی سیشن ریکارڈ ہوئے، ہفتہ وار نگرانی اور منتخب ریکارڈ کی آزادانہ جانچ ہوئی (ص 25)؛ یہ مخفی نتائج کے جائزے کا متبادل نہیں۔",
+      "limit": "بیک کا 1963 کا نمونہ سماجی طور پر محدود، بیشتر متوسط اور اعلیٰ طبقے کے نفسیاتی علاج کے مریضوں پر تھا۔ انہوں نے نوٹوں میں تعصب اور اثر کا خطرہ تسلیم کیا؛ سوچ کے فرق سے افسردگی کی وجہ ثابت نہیں ہوئی۔ Cuijpers اور ساتھیوں (2023) نے کنٹرول کے مقابل CBT کا اثر g = 0.79، بلند تفاوت I² = 85%، کم تعصب والی تحقیق میں g = 0.60 اور اشاعتی تعصب کی اصلاح کے بعد g = 0.47 پایا۔ دیگر نفسیاتی علاج سے فرق بہت چھوٹا g = 0.06 تھا، اصل تجزیے میں معنی خیز مگر بیشتر حساسیتی تجزیوں میں مضبوط نہیں۔ کوواکس (1981) میں 44 میں سے صرف 35 نے ایک سالہ پیروی کی؛ ایک خود رپورٹ کا فرق معنی خیز مگر دوسرے بین الجماعتی فرق نہیں تھے۔ یہ عالمی مؤثریت یا History Go میں علاج ثابت نہیں کرتا۔ رش اور ساتھی (1981) کے مطابق ادراکی علاج میں ناامیدی، خود تصور اور مزاج کی تبدیلی عموماً ترغیب اور جسمانی علامات سے پہلے ہوئی۔ مصنفین نے اسے مفروضے سے مطابقت کہا، ثبوت نہیں، اور مزید پلیسیبو یا انتظار کی فہرست کے کنٹرول مانگے۔ دونوں 1981 مطالعات میں 35 افراد ہیں مگر مکمل متن اور بھرتی کی جدول کے بغیر عین وہی ذیلی نمونہ ثابت نہیں۔ 1977 میں ادراکی گروہ کے 19 میں سے 1 اور امیپرامین کے 22 میں سے 8 نے چھوڑا؛ افسردگی کے اسکور میں فرق کو غیر مساوی اخراج، علاج جاننے والے جائزہ کار اور رابطے کے فرق کے ساتھ پڑھیں۔ مصنفین نے ص 32–35 میں ان مسائل پر بحث کی۔ 1977 کا N=41 اور 1981 کا N=44 ایک ہی مکمل بھرتی ثابت نہیں، فرق کو خودکار تین نئے مریض یا مخصوص اخراج نہیں کہہ سکتے۔ دونوں میں آغاز و تکمیل کا فرق نو ہے مگر وجہ یا افراد ایک جیسے ثابت نہیں۔ 1977 کی گروہی تکمیل 18 اور 14 تھی؛ 1981 کی گروہی تعداد ناشر کے خلاصے سے ثابت نہیں۔ 1982 کے اصل خلاصے میں ادراکی علاج سے ناامیدی اور خود تصور میں زیادہ بہتری بتائی گئی؛ N=35 کی مماثلت کے باوجود تینوں مطالعات میں مریضوں کا باہمی اشتراک غیر مصدقہ ہے۔ اصل گروہی تعداد، انتخاب، نتائج کا تغیر، اخراج اور پیمائشی ماڈل مکمل متن میں جانچے نہیں گئے؛ شماریاتی فرق سوچ کی تبدیلی کو واحد سبب ثابت نہیں کرتا۔ رش اور ساتھی (1977) نے جلد چھوڑنے والوں کے آخری درج افسردگی اسکور کو اختتامی تجزیے میں استعمال کیا، مختلف پیمانوں کے معتبر اعداد مختلف تھے۔ تقریباً تین اور چھ ماہ میں 38 کی پیروی ہوئی؛ اسے 32 مکمل کنندگان اور بعد کے 35 سے الگ رکھیں۔ اصل 1977 میں امیپرامین کا خاتمہ 12 ہفتے کے آخری جائزے سے ملا۔ ص 27 میں دوائی گروہ کا اوسط BDI ہفتہ 10 سے 12 میں 2.43 بڑھا، زیادہ تر ایک فرد کی خرابی سے؛ محققین نے مقدار کم کرنے کے ممکنہ اثر پر سوال کیا۔ یہ موازنے کی غیر یقینی ہے، سبب کا ثبوت نہیں۔ رہنما کے مطابق نگرانی اور ریکارڈ علاج کی درست ادائیگی کے کچھ شواہد ہیں مگر رابطے کی نابرابری، غیر مخفی جائزہ اور مختلف اخراج ختم نہیں کرتے۔",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ],
+      "translation_note": "تاریخی دوائی کی مقدار کا طریقہ خلاصے میں بیان کیا گیا ہے؛ اصل تاریخی طریقے کی تفصیلات کے لیے اصل ماخذ دیکھیں۔"
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "نفسیاتی علاج کے اداروں کی تاریخ – گاؤستاد، ڈیکیمارک اور وندرن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "عمارتوں کی تاریخ، قانونی متون، آرکائیو، عجائب گھر کی اشیا اور تاریخ وار ذرائع اداروں کو ان کے سیاق میں جانچتے ہیں۔ Oslo byleksikon گاؤستاد کا 1855 کا آغاز، ڈیکیمارک کا عجائب گھر 1905 سے سرگرمی، اور وندرن کی تاریخ 1926 سے یونیورسٹی تدریس بتاتی ہے۔ عالمی ادارہ صحت کی رہنمائی خدمات کی تنظیم کی سفارش ہے، ہر اصلاح کے اثر کا تجرباتی ثبوت نہیں۔ ادارہ جاتی ریکارڈ کے ساتھ مریضوں کا نقطۂ نظر اور آزاد تحقیق بھی ضروری ہیں۔",
+      "limit": "عمارت یا قانون منصوبہ اور ضابطہ دکھاتا ہے، ہر مریض کا حقیقی علاج یا تجربہ نہیں۔ تاریخی علاج آج کا معیار نہیں۔ کسی مخصوص جبری اقدام کی قانونیت کا فیصلہ کیے بغیر حقوق کی تعلیم ممکن ہے۔ ادارہ جاتی تاریخی ماڈل فرد کی تشخیص یا بغیر دستاویز تجربہ منسوب نہیں کرتا۔",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "حیاتیاتی، نفسیاتی اور سماجی ماڈل",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "متعدد شعبوں کا جائزہ اور مخصوص حیاتیاتی، نفسیاتی اور سماجی متغیرات کی تحقیق؛ تجرباتی جانچ سے پہلے خاکے کو قابل آزمائش مفروضوں میں بدلنا ضروری ہے۔",
+      "limit": "اینگل کا 1977 کا مقالہ تحقیق اور طب کا جامع خاکہ تجویز کرتا ہے، تینوں عوامل کے سببی اثر کی ثابت شدہ تقسیم نہیں۔ ہر مخصوص سببی یا علاجی دعوے کے لیے الگ اعداد اور واضح آزمائش درکار ہے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "علاج اور دیکھ بھال – نرسنگ کے تعلق سے مربوط خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "علمی تاریخ پیپلاو کے 1952 کے نظریے، اینگل کے 1977 کے مقالے اور بعد کی تنظیم کا موازنہ کرتی ہے۔ حقیقی عمل کی تحقیق میں مدد کی قسم، فراہم کرنے والا، تسلسل، تعاون کی رکاوٹ، مریض کے تجربے اور قابل پیمائش نتائج واضح ہوں۔ عالمی ادارہ صحت اور نارویجین نگہداشت کے راستے مجوزہ خاکے ہیں، ہر طرح کی نگہداشت کے تصادفی نتائج کے مطالعات نہیں۔",
+      "limit": "نرسنگ کا نظریہ تمام مریضوں کی بہتری کا ثابت شدہ سبب نہیں۔ علاج اور دیکھ بھال ملتے مگر الگ ہیں، اچھا ارادہ معیار ثابت نہیں کرتا۔ قانونی ذمہ داری، پیشہ ورانہ عمل اور محسوس وقار الگ جانچے جائیں۔ یہ کارڈ انفرادی علاج یا جبر کی قانونیت کا فیصلہ نہیں کرتا۔",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "بحران میں مداخلت – لنڈیمن اور کیپلن سے جدید خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "اصل اشاعت کی تاریخیں اور علم کی اقسام الگ کریں: طبی مشاہدہ (لنڈیمن)، پیشہ ورانہ پروگرام (کیپلن)، تحقیق کا مجموعہ اور ماہرین کا اتفاق (ہوبفول)، معیاری رہنمائی (عالمی ادارہ صحت)۔ خدمت کی جانچ کے لیے سلامتی، رسائی، رضامندی، حقیقی مدد، ارجاع، پیروی سے اخراج اور وقت کے ساتھ راستوں کے الگ اعداد درکار ہیں۔ رابطے کا بیان طبی ترجیح بندی نہیں۔",
+      "limit": "بحران کا تصور یا شائع شدہ اصول فرد کی تشخیص یا ہر شخص کی ضرورت کا قانون نہیں۔ لازمی معیاری جذباتی گفتگو نفسیاتی ابتدائی امداد نہیں۔ مختصر رابطے کے اشارے دیرپا اثر نہیں ثابت کرتے۔ عالمی ادارہ صحت کی سفارشات طبی مہارت، مقامی خدمات یا مؤثریت کی قابل تصدیق تحقیق کی جگہ نہیں لیتیں۔",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "مریض کا کردار اور شرکت – بیمار کے کردار سے مشترکہ فیصلوں تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "پارسنز کے کردار کے تجزیے اور چارلس اور ساتھیوں کے تصوراتی کام کو تاریخی، معیاری اور سماجی ماڈل کے طور پر دیکھا جاتا ہے۔ کیفی انٹرویو مریض کا تجربہ، ریکارڈ اور منصوبوں کا مطالعہ فیصلے کے مراحل اور سوال نامے نمونے دکھاتے ہیں۔ شرکت کے علاج کے نتائج پر سببی اثر کے لیے انتخاب اور متبادل وضاحتوں کا الگ تحقیقی خاکہ چاہیے۔",
+      "limit": "پارسنز کا مریض کا کردار خاص سماجی و پیشہ ورانہ آرمان تھا، تمام مریضوں یا ثقافتوں کا بیان نہیں۔ 1997 کا ماڈل طبی فیصلہ سازی میں بنا، ذہنی صحت کے نتائج کی خودکار تحقیق نہیں۔ محسوس شرکت، حقیقی فیصلہ سازی کا اختیار اور رسمی حقوق الگ ہیں۔ کارڈ فرد کی رضامندی کی صلاحیت یا ضروریات طے نہیں کرتا۔",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "علاجی اتحاد – راجرز، بورڈن اور علاجی تعلق",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "راجرز کا 1957 کا مقالہ نظریاتی صورت بندی ہے، چھ شرائط کا تصادفی تجربہ نہیں۔ بورڈن (1979) تصوراتی خاکہ دیتا ہے۔ فلوکیگر اور ساتھیوں (2018) نے 30,000 سے زیادہ مریضوں کے 295 آزاد مطالعات جمع کر کے اتحاد اور نتیجے میں مثبت تعلق پایا۔ زمانی ترتیب جانچنے کے لیے طولی جائزہ اور ابتدائی بہتری کا کنٹرول ضروری ہے۔ ناروے کی رہنمائی والے آن لائن علاج کی تفصیل خدمت کی قسم بتاتی ہے، انفرادی تعلق کی کیفیت نہیں۔",
+      "limit": "اتحاد اور نتیجے کا تعلق بنیادی طور پر باہمی وابستگی ہے، اتحاد اکیلا بہتری کا سبب ثابت نہیں۔ ابتدائی بہتری بھی اتحاد کے اسکور بدل سکتی ہے۔ مختلف پیمانے اور علاج کی شکلیں تفاوت پیدا کرتی ہیں۔ فرنیچر، ویڈیو یا شرکا کے نقطۂ نظر کے بغیر مشاہدہ کسی خاص علاجی تعلق کا معیار ثابت نہیں کرتا۔ یہ کارڈ کسی نامزد معالج یا مریض کا جائزہ نہیں لیتا۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

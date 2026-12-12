@@ -1,0 +1,2842 @@
+{
+  "locale": "en",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "Psychology as a science",
+      "goal": "Distinguish measurement, theory and valid conclusions.",
+      "case": "A school uses a new questionnaire. Students give roughly the same answers on two occasions, but no one has examined whether the questionnaire actually measures what the school intends.",
+      "questions": [
+        {
+          "prompt": "What do consistent answers primarily tell us?",
+          "options": [
+            "The measurement may be reliable.",
+            "The questionnaire is diagnostically valid.",
+            "All students have the same characteristics."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Stability is one form of reliability.",
+            "Validity requires its own evidence.",
+            "Similar measurement properties do not mean that people are alike."
+          ]
+        },
+        {
+          "prompt": "What should be investigated next?",
+          "options": [
+            "Only how quickly students answer.",
+            "Whether the interpretation of the score is valid for its intended purpose.",
+            "Whether all scores are high."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Speed does not in itself demonstrate validity.",
+            "Validity concerns the justification for interpretation and use.",
+            "High scores do not prove that the intended construct is being measured."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From characteristic to measurement",
+            "paragraphs": [
+              "Psychological constructs such as concentration and motivation cannot be read directly from a person. Researchers therefore select observable indicators, such as responses to tasks. A score is the result of this operationalization, not the characteristic itself. Two different instruments may emphasize different aspects of the same construct.",
+              "An important distinction is between reliability, which concerns consistency, and validity, which concerns how well evidence supports a particular interpretation and use. A stable score is not necessarily a relevant score."
+            ]
+          },
+          {
+            "title": "How is a measurement evaluated?",
+            "paragraphs": [
+              "Imagine two thermometers that always read five degrees too high. They may produce consistent results, but the discrepancy makes the measurements misleading. This analogy illustrates why stability alone is insufficient; psychological constructs are also more complex than temperature.",
+              "Cronbach and Meehl linked construct validity to theory and expected relationships. Consider which other measures a concentration questionnaire should be related to, which it should be distinguishable from, and how language and task format might affect responses."
+            ]
+          },
+          {
+            "title": "Interpret the result critically",
+            "paragraphs": [
+              "In the fictional school example, a questionnaire yielding consistent responses is only a first step. Its intended purpose must be justified, possible sources of error examined, and its fairness for the groups using it evaluated.",
+              "Formulate one claim that the result could support and another that requires more information. Defining the limits of what measurement data actually tell us is an important academic skill."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Both perspectives use systematic measurements to investigate characteristics that cannot be observed directly. A pattern across multiple responses can provide a basis for a theoretical description.",
+        "difference": "The Five-Factor Model proposes five broad trait dimensions. Psychometrics asks whether a particular instrument actually supports such an interpretation for the relevant purpose and sample.",
+        "synthesis": "A trait model can generate hypotheses about which questions should covary. Validity research can challenge the model if these relationships are not found, or if the instrument measures something other than what was intended.",
+        "question": "A new personality questionnaire produces very consistent responses. Why does that alone not prove that it measures the dimensions of the Five-Factor Model?",
+        "model_answer": "Consistency concerns reliability. Evidence for the trait structure, relationships with other relevant measures and justification of the interpretation for the intended use are also needed."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Putting a questionnaire to the test",
+        "stages": [
+          {
+            "evidence": "The school finds stable scores on a test intended for selection.",
+            "prompt": "What should be investigated first?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Test more students.",
+                "feedback": "A larger sample may improve precision, but does not establish what the scores measure."
+              },
+              {
+                "label": "Examine validity and fairness for the intended purpose.",
+                "feedback": "This connects the evaluation to the actual interpretation and use of the scores."
+              },
+              {
+                "label": "Use the scores because they are stable.",
+                "feedback": "Stability alone does not establish the validity of a selection decision."
+              }
+            ]
+          },
+          {
+            "evidence": "Scores covary with reading speed, but the intended purpose is to measure concentration.",
+            "prompt": "How would you proceed?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Treat reading speed and concentration as equivalent.",
+                "feedback": "Covariation does not make two constructs identical."
+              },
+              {
+                "label": "Reject all psychological measurement.",
+                "feedback": "A weak instrument does not invalidate every measurement method."
+              },
+              {
+                "label": "Investigate whether reading ability unintentionally affects the measurement.",
+                "feedback": "This provides a specific validity hypothesis that can be investigated using alternative tasks."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What have I actually observed, and what have I merely inferred?",
+          "Which other observations would challenge my initial interpretation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "An instrument produces nearly identical results on two occasions, but may capture reading speed rather than attention. What should the researcher investigate?",
+          "options": [
+            "Whether the instrument measures what is relevant to its purpose, even though it is stable.",
+            "Whether repetition alone proves that attention is measured.",
+            "Whether a third identical measurement makes the validity question unnecessary."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Whether the instrument measures what is relevant to its purpose, even though it is stable. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the instrument measures what is relevant to its purpose, even though it is stable.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the instrument measures what is relevant to its purpose, even though it is stable."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "A concentration questionnaire has a high test–retest correlation. Scores also correlate closely with reading speed. Which next step is best?",
+          "options": [
+            "Increase the number of repetitions without investigating what the score represents.",
+            "Investigate whether the score distinguishes concentration from reading ability using independent measures of both.",
+            "Remove all participants with low reading speed and interpret stability as validity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Stability is not enough: competing explanations of what the measure captures must be investigated.",
+            "Stability is not enough: competing explanations of what the measure captures must be investigated.",
+            "Reconsider the limitation of the investigation. Stability is not enough: competing explanations of what the measure captures must be investigated."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Thinking and decision-making",
+      "goal": "Understand heuristics without labeling people as irrational.",
+      "case": "Two groups evaluate the same offer but receive different initial reference values. Their average evaluations differ.",
+      "questions": [
+        {
+          "prompt": "What is a relevant hypothesis?",
+          "options": [
+            "All participants lack logic.",
+            "The initial value may influence the evaluation.",
+            "The offer must be objectively different."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A group effect does not establish this about individuals.",
+            "A possible anchoring effect can be investigated experimentally.",
+            "The offer is identical; the reference value varies."
+          ]
+        },
+        {
+          "prompt": "How should a heuristic be evaluated scientifically?",
+          "options": [
+            "Always as an error.",
+            "From one person's result alone.",
+            "In light of the task, information and decision environment."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A simple rule may also be useful.",
+            "A single result offers limited evidence.",
+            "Context is crucial to whether the rule works."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Judgment under uncertainty",
+            "paragraphs": [
+              "A heuristic is a simplified procedure that makes judgment possible without complete information. Availability means that easily recalled information may receive considerable weight. Representativeness concerns resemblance to an imagined category, while anchoring describes how an initial value can shape later estimates.",
+              "Such procedures are not necessarily poor. A simple rule may be appropriate when information is limited and the environment supplies relevant cues."
+            ]
+          },
+          {
+            "title": "From example to experiment",
+            "paragraphs": [
+              "In this module, two groups receive different starting values. If the task and other conditions are identical, a systematic difference may support an anchoring hypothesis. Random assignment may reduce the risk that the groups already differed before the experiment.",
+              "A single experiment does not establish how long an effect lasts or whether it transfers to other decisions. Researchers must specify the basis for comparison and the normative model."
+            ]
+          },
+          {
+            "title": "Evaluate the decision environment",
+            "paragraphs": [
+              "Tversky and Kahneman's work illuminates systematic deviations in specific tasks. Adaptive-heuristic research also asks when a simple rule performs well in its environment. The perspectives can therefore investigate different aspects of the same decision.",
+              "Describe a situation in which rapid judgment may be useful and another in which more information should be examined. Avoid inferring a particular person's judgment ability from group data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate how judgments are influenced by factors beyond the objective information in the task. They allow for context-dependent changes in responses.",
+        "difference": "Heuristic research examines simplified judgment rules, such as anchoring. Social identity theory investigates the significance of group categorization, identification and norms.",
+        "synthesis": "In a designed experiment, a starting value may affect an estimate while group membership affects the perceived credibility of information. Their interaction is a hypothesis, not an established explanation.",
+        "question": "How could a researcher distinguish the effect of a numerical anchor from the effect of information described as coming from one's own group?",
+        "model_answer": "Vary the numerical anchor and the sender's group membership independently. Compare responses across all combinations; do not assume one difference is explained by both theories."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The anchor in the offer",
+        "stages": [
+          {
+            "evidence": "Two groups receive identical product information but different suggested starting prices.",
+            "prompt": "How can you isolate the anchoring effect?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Assign starting prices randomly and hold other information constant.",
+                "feedback": "Differences become more informative about the effect of the starting price."
+              },
+              {
+                "label": "Let participants choose the starting price.",
+                "feedback": "Prior price beliefs could influence group membership."
+              },
+              {
+                "label": "Give experts the higher starting price.",
+                "feedback": "Expertise and the anchor condition would then be confounded."
+              }
+            ]
+          },
+          {
+            "evidence": "Experts show a smaller price difference between anchor conditions than beginners.",
+            "prompt": "What should be investigated next?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Call the beginners irrational.",
+                "feedback": "A group pattern in one task does not establish an individual trait."
+              },
+              {
+                "label": "Investigate prior knowledge and the decision environment.",
+                "feedback": "This may clarify when heuristics are more or less useful."
+              },
+              {
+                "label": "Conclude that experts are never influenced.",
+                "feedback": "The finding cannot be generalized to every task."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What initial information might have influenced my judgment?",
+          "How would I evaluate the same situation from a different starting point?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Two groups estimate the price of the same used bicycle after seeing different random numbers. What can the difference in estimates investigate?",
+          "options": [
+            "Whether one group has a lasting weakness in thinking.",
+            "Whether starting values influence judgments in this task.",
+            "Whether participants should always ignore all prior information."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether starting values influence judgments in this task.",
+            "Correct. Whether starting values influence judgments in this task. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether starting values influence judgments in this task."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "An anchoring experiment finds different price estimates between two groups. The groups also received different information about product quality. How can the anchoring effect be investigated more effectively?",
+          "options": [
+            "Retain both differences and interpret the average as a pure anchoring effect.",
+            "Remove participants who report after the experiment that the quality information influenced them.",
+            "Vary the starting number while keeping quality information identical and assigning participants randomly."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. When starting values and quality information vary together, they cannot readily be distinguished as explanations.",
+            "Reconsider the limitation of the investigation. When starting values and quality information vary together, they cannot readily be distinguished as explanations.",
+            "When starting values and quality information vary together, they cannot readily be distinguished as explanations."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Development and learning",
+      "goal": "Distinguish perceived mastery from knowledge that can be retrieved later.",
+      "case": "Two students practise for the same amount of time. One rereads the text; the other tries to explain it without looking and distributes practice over several days.",
+      "questions": [
+        {
+          "prompt": "What is the most informative way to compare learning?",
+          "options": [
+            "Ask who finds the text familiar.",
+            "Test retrieval after a delay.",
+            "Count the pages in the text."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Recognition is not the same as durable learning.",
+            "A later test can show what is actually remembered.",
+            "Page count does not measure learning outcomes."
+          ]
+        },
+        {
+          "prompt": "What should we avoid concluding?",
+          "options": [
+            "One method always works best for everyone.",
+            "Task difficulty may influence the result.",
+            "Prior knowledge may play a role."
+          ],
+          "correct": 0,
+          "feedback": [
+            "No method is universally best.",
+            "Difficulty is a relevant condition.",
+            "Prior knowledge also influences the learning situation."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Recognition is not the same as knowing",
+            "paragraphs": [
+              "When you reread a text, it may feel more familiar. Retrieval makes a different demand: you must try to reconstruct knowledge without seeing the answer. Encoding, retention and retrieval are distinct aspects of memory.",
+              "A teaching design can therefore distinguish immediate fluency during learning from what a student can explain after a delay."
+            ]
+          },
+          {
+            "title": "Two ways to organize practice",
+            "paragraphs": [
+              "Retrieval practice may involve recalling main points and then checking them against the text. Distributed practice means organizing sessions over time rather than concentrating them into one session.",
+              "The fictional experiment compares reading and retrieval. To interpret results, groups should have comparable practice time, material and assessment conditions. A later test investigates a different outcome from a test immediately after practice."
+            ]
+          },
+          {
+            "title": "From experimental findings to learning situations",
+            "paragraphs": [
+              "Roediger and Karpicke studied retrieval at different delays, while Cepeda and colleagues synthesized research on distributed practice. Results must be interpreted in light of what was learned and when it was measured.",
+              "An academic task is to explain why good performance immediately after reading need not mean better long-term retention. There is no single optimal practice interval for all kinds of knowledge."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Both perspectives can illuminate learning, but they investigate different parts of the process. They can help formulate more precise questions about a teaching situation.",
+        "difference": "Retrieval research investigates how a form of practice affects later memory. Self-determination theory examines why students engage and how they experience autonomy, competence and relatedness, among other factors.",
+        "synthesis": "A teaching design can offer students a choice of tasks while using retrieval practice. It may affect motivation and retention through different processes; both outcomes require separate investigation.",
+        "question": "A class chooses its own practice tasks and also uses retrieval. It performs better later. What is missing to distinguish the explanations?",
+        "model_answer": "Compare practice method and freedom of choice independently, hold other conditions as similar as possible, and measure both motivation and later retrieval."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "What remains after practice?",
+        "stages": [
+          {
+            "evidence": "Two classes try different practice methods but have different levels of prior knowledge.",
+            "prompt": "How can the comparison be improved?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Measure only how much students like the method.",
+                "feedback": "Perceived fluency must not be confused with later memory."
+              },
+              {
+                "label": "Give the retrieval group twice as much time.",
+                "feedback": "Practice time could then explain a difference in outcome."
+              },
+              {
+                "label": "Balance prior knowledge, practice time and material.",
+                "feedback": "This makes the practice methods more meaningful to compare."
+              }
+            ]
+          },
+          {
+            "evidence": "Readers perform best immediately after practice; the retrieval group performs best after one week.",
+            "prompt": "What is the most precise conclusion?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguish immediate performance from delayed retention.",
+                "feedback": "The measurement times investigate different learning outcomes."
+              },
+              {
+                "label": "Use only the first test.",
+                "feedback": "This overlooks the goal of durable learning."
+              },
+              {
+                "label": "Make one week a universal interval.",
+                "feedback": "The study did not compare every interval and kind of knowledge."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What can I reproduce without looking at what I just read?",
+          "What would distinguish a feeling of understanding from what I actually remember later?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Two students answer equally well immediately after a lesson. How can more durable learning be investigated?",
+          "options": [
+            "Measure only how satisfied they were with the lesson.",
+            "Assume equal immediate responses mean equal long-term learning.",
+            "Use another retrieval task after a delay."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Use another retrieval task after a delay.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Use another retrieval task after a delay.",
+            "Correct. Use another retrieval task after a delay. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "One class performs better than another a week after instruction. The classes had different prior knowledge. Which design strengthens the comparison?",
+          "options": [
+            "Assess prior knowledge and compare learning methods under conditions as similar as possible, using delayed retrieval.",
+            "Compare only the final outcome because it was measured after a week.",
+            "Let the class with more prior knowledge choose the method and use satisfaction as a control measure."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Delayed measurement is relevant, but different starting points may still explain the difference.",
+            "Reconsider the limitation of the investigation. Delayed measurement is relevant, but different starting points may still explain the difference.",
+            "Reconsider the limitation of the investigation. Delayed measurement is relevant, but different starting points may still explain the difference."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "The individual in the group",
+      "goal": "Investigate social influence as a context-dependent phenomenon.",
+      "case": "A group answers a simple task aloud. One participant changes their answer after hearing the majority.",
+      "questions": [
+        {
+          "prompt": "What might this illustrate?",
+          "options": [
+            "A fixed personality type.",
+            "A definite diagnosis.",
+            "Social influence on a response."
+          ],
+          "correct": 2,
+          "feedback": [
+            "One situation does not establish personality.",
+            "This is not diagnostic information.",
+            "The behavior can be investigated as possible conformity."
+          ]
+        },
+        {
+          "prompt": "What makes a comparison more informative?",
+          "options": [
+            "Use the same task with and without group pressure.",
+            "Assume the same effect in all cultures.",
+            "Record only the majority's opinion."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A controlled comparison can clarify the significance of the situation.",
+            "Effects vary across contexts.",
+            "The majority's answer alone reveals little about its influence on the participant."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Social influence in context",
+            "paragraphs": [
+              "Conformity describes how a response or action can change in the presence of group norms. Someone may be uncertain about the correct answer or may wish to avoid standing out. An observable response does not necessarily reveal private beliefs.",
+              "The distinction between informational and normative influence offers two possible explanations. They can occur together, and a researcher cannot determine which applies merely by observing a changed answer."
+            ]
+          },
+          {
+            "title": "How is group pressure studied?",
+            "paragraphs": [
+              "Asch-style experiments compare responses when a participant faces a unanimous majority. A control condition without the same pressure provides a basis for assessing the role of the situation.",
+              "This experiment must be distinguished from broader questions about obedience and group membership. Bond and Smith's research synthesis examined variation across countries and periods in defined tasks, not every situation in which people influence each other."
+            ]
+          },
+          {
+            "title": "Interpret an action without labeling the person",
+            "paragraphs": [
+              "If a fictional participant changes an answer, there are several possible explanations: doubt about their own judgment, a wish to fit in, or a response to how the task is organized.",
+              "Propose a change in the experiment that might make one explanation more or less likely. Public and private responses could be compared, for example, but even such a difference does not fully explain an individual's motivation."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate social influence, especially how other people's responses and group norms can change a judgment.",
+        "difference": "Conformity research measures, among other things, response changes under majority pressure. Social identity theory asks what difference it makes when the group is seen as part of one's own self-understanding.",
+        "synthesis": "One hypothesis is that a majority has different influence depending on whether the participant identifies with the group. This connection requires a measure of identification and comparable influence conditions.",
+        "question": "A participant follows a majority. How could we investigate whether group membership or simply majority size contributed?",
+        "model_answer": "Vary group membership and majority size separately and record response changes. Following the majority alone does not establish which explanation fits."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Voices in the classroom",
+        "stages": [
+          {
+            "evidence": "One group answers publicly and another anonymously after the same majority response.",
+            "prompt": "Which data provide the strongest basis for interpretation?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Record only the majority's answer.",
+                "feedback": "This does not reveal whether participants changed their own answers."
+              },
+              {
+                "label": "Record individual responses and include a control without a majority.",
+                "feedback": "This illuminates influence and differences between response conditions."
+              },
+              {
+                "label": "Rank students' obedience as a personality trait.",
+                "feedback": "A short task cannot support that assessment."
+              }
+            ]
+          },
+          {
+            "evidence": "Public answers follow the majority more often than anonymous answers.",
+            "prompt": "How should this finding be interpreted?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Everyone privately believes the majority is correct.",
+                "feedback": "Private belief was not measured directly."
+              },
+              {
+                "label": "Anonymity removes all influence.",
+                "feedback": "The study shows a difference, not necessarily an absence of influence."
+              },
+              {
+                "label": "The response condition may influence conformity; motives require investigation.",
+                "feedback": "This is a bounded conclusion that allows alternative mechanisms."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What was my own judgment before I learned what others thought?",
+          "What circumstances might have influenced my answer without changing my private opinion?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "A student chooses another answer when the class can see the majority's choice. Which comparison is most informative?",
+          "options": [
+            "The same task with and without a visible majority response.",
+            "Different tasks in different classes without controlling conditions.",
+            "An assessment of the student's personality based on that one answer."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. The same task with and without a visible majority response. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The same task with and without a visible majority response.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The same task with and without a visible majority response."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Participants change answers more often when the majority is visible, but the visible-majority group received harder questions. What should the experiment change?",
+          "options": [
+            "Compare all changes without controlling task difficulty.",
+            "Keep questions and difficulty identical and vary whether the majority response is displayed.",
+            "Use only the visible-majority group and measure how confident participants felt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Controlled variation makes it easier to distinguish social influence from task difficulty.",
+            "Controlled variation makes it easier to distinguish social influence from task difficulty.",
+            "Reconsider the limitation of the investigation. Controlled variation makes it easier to distinguish social influence from task difficulty."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Adversity, support and resilience",
+      "goal": "Understand adaptation in interaction with relationships and surroundings.",
+      "case": "Two fictional people experience similar adversities but have very different support networks and practical resources.",
+      "questions": [
+        {
+          "prompt": "Which perspective fits best?",
+          "options": [
+            "Resilience is an unchangeable characteristic.",
+            "Adaptation may depend on resources, relationships and surroundings.",
+            "The two people will necessarily respond in the same way."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resilience is not a fixed ranking of people.",
+            "Resilience is understood in interaction with the person's circumstances.",
+            "Similar adversity does not imply identical adaptation."
+          ]
+        },
+        {
+          "prompt": "What can an observational study alone not establish with certainty?",
+          "options": [
+            "Whether researchers recorded support.",
+            "Whether participants had different experiences.",
+            "Whether one specific factor caused an individual outcome."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Support can be recorded.",
+            "Different experiences can be observed.",
+            "Association alone does not establish causation."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Adaptation in a particular context",
+            "paragraphs": [
+              "Resilience concerns processes of adaptation under significant adversity. The concept requires defining the adversity under investigation, the relevant period and what counts as adaptation.",
+              "A child may function well in one domain and struggle in another. Family, school and community resources form part of developmental conditions. The concept should not be used as a moral judgment of personal strength."
+            ]
+          },
+          {
+            "title": "Why follow development over time?",
+            "paragraphs": [
+              "Longitudinal studies such as the Kauai research can examine how developmental trajectories change. They may also reveal patterns linking childhood conditions, support and later outcomes. Researchers must clarify risk and outcome criteria.",
+              "Support and a particular outcome occurring together does not establish that support caused that outcome. Other conditions may influence both, and attrition can change which people are represented."
+            ]
+          },
+          {
+            "title": "From research to academic assessment",
+            "paragraphs": [
+              "In the fictional situation, two people face similar adversities but have different networks and practical resources. An academic analysis can examine differences in their circumstances without ranking the people.",
+              "Ask what information is missing to understand development over time. Do not use a brief description to predict an individual's trajectory or decide what assistance they need."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Both perspectives examine adversity in relation to resources, relationships and surroundings. Neither should be understood as a moral ranking of people.",
+        "difference": "Stress appraisal concerns how demands and possibilities for action are evaluated in a situation. Resilience research investigates adaptation under significant adversity, often over longer periods.",
+        "synthesis": "Repeated appraisals of demands and resources may be one possible explanation for differences in developmental trajectories. Researchers must also examine actual conditions and avoid assigning responsibility for adversity to the individual.",
+        "question": "A person reports greater coping possibilities after one week. Is this sufficient to conclude anything definitive about resilience?",
+        "model_answer": "No. It may illuminate current stress appraisal, but resilience requires defined criteria for adversity and adaptation and information about the trajectory over a relevant period."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Adaptation in two neighborhoods",
+        "stages": [
+          {
+            "evidence": "A fictional project follows families after a flood; access to transportation and school varies.",
+            "prompt": "How would you investigate resilience?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Define adversity, resources and outcomes at several time points.",
+                "feedback": "This investigates adaptation trajectories in context."
+              },
+              {
+                "label": "Use a single score for personal strength.",
+                "feedback": "That may overlook resources and different forms of adaptation."
+              },
+              {
+                "label": "Record only return to work.",
+                "feedback": "Employment is one possible outcome, not the whole picture."
+              }
+            ]
+          },
+          {
+            "evidence": "Families with support function better, but they also had greater financial resources before the flood.",
+            "prompt": "Which conclusion is justified?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Support explains the entire difference.",
+                "feedback": "Earlier resources may influence both support and functioning."
+              },
+              {
+                "label": "Report the association and investigate prior differences and attrition.",
+                "feedback": "This makes alternative explanations in observational data visible."
+              },
+              {
+                "label": "Support is therefore irrelevant.",
+                "feedback": "Confounding limits causal interpretation, not the relevance of the association."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which actual resources and conditions have changed?",
+          "Which different aspects of everyday life would I distinguish when describing change?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Two neighborhoods experience the same flood but have different access to transportation and support. What is a justified hypothesis?",
+          "options": [
+            "The same event necessarily produces the same trajectory.",
+            "Resources and relationships may contribute to different adaptation trajectories.",
+            "Different adaptation alone reveals differences in personal strength."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Resources and relationships may contribute to different adaptation trajectories.",
+            "Correct. Resources and relationships may contribute to different adaptation trajectories. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Resources and relationships may contribute to different adaptation trajectories."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "After a natural event, people with good social support have better outcomes on average. What would strengthen a study of the role of support?",
+          "options": [
+            "Compare outcomes at one time point and attribute the entire difference to support.",
+            "Use number of acquaintances as the only measure of support and adaptation.",
+            "Assess support and outcomes over time, including earlier resources and adversity, and consider alternative explanations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. An association can arise from several conditions; temporal order and relevant background factors are important.",
+            "Reconsider the limitation of the investigation. An association can arise from several conditions; temporal order and relevant background factors are important.",
+            "An association can arise from several conditions; temporal order and relevant background factors are important."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Mental health and psychological models",
+      "goal": "Understand different levels of explanation without conducting an individual assessment.",
+      "case": "A fictional person sleeps poorly during a period of heavy workload, irregular routines and little social support.",
+      "questions": [
+        {
+          "prompt": "Which question fits the biopsychosocial model?",
+          "options": [
+            "Which biological, psychological and social conditions can be investigated?",
+            "Which single factor must be the cause?",
+            "Which diagnosis automatically follows?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "The model opens several levels that require investigation.",
+            "The model does not specify a single ready-made cause.",
+            "Such a brief description cannot establish a diagnosis."
+          ]
+        },
+        {
+          "prompt": "What is a limitation of the model?",
+          "options": [
+            "It cannot be used to formulate research questions.",
+            "It does not specify how much each factor contributes in a particular situation.",
+            "It excludes social conditions."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The model can help formulate questions.",
+            "Specific explanations require their own investigations.",
+            "Social conditions are part of the model."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Three levels in the same question",
+            "paragraphs": [
+              "Engel's biopsychosocial model invites investigation of biological, psychological and social conditions together. Bodily processes, experiences and expectations, relationships and material circumstances offer different ways of studying a phenomenon.",
+              "The model is a framework for formulating questions. It does not automatically provide a causal explanation or imply that each level contributes equally in every situation."
+            ]
+          },
+          {
+            "title": "From a broad perspective to a testable hypothesis",
+            "paragraphs": [
+              "To investigate a specific question, researchers must define what to observe. In a fictional sleep example, this may include sleep patterns, reported worries and working hours. Variables must be measured in ways appropriate to the question.",
+              "A study can examine associations among these conditions. Establishing causal direction requires further justification and a suitable design. The relevance of several levels does not mean all are confirmed causes."
+            ]
+          },
+          {
+            "title": "Distinguish analysis from personal assessment",
+            "paragraphs": [
+              "The fictional person in the module sleeps poorly during demanding working conditions. Questions can be formulated at several levels, but the information does not support a diagnosis.",
+              "Propose a limited research hypothesis and describe what must be measured to investigate it. This is an exercise in applying a model, not assessing a real person's health or treatment needs."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Both perspectives allow investigation beyond a narrow description of symptoms. Experience and relationships may be relevant to understanding a person.",
+        "difference": "The biopsychosocial model organizes questions at biological, psychological and social levels. Humanistic psychology particularly emphasizes subjective experience, meaning and opportunities for development.",
+        "synthesis": "A project can examine sleep patterns, working conditions and experienced meaning in the same situation. Humanistic concepts can contribute precise questions about experience, while the biopsychosocial framework can organize several explanatory levels.",
+        "question": "A fictional service records improved sleep and greater perceived respect after a change. Does this prove a single shared cause?",
+        "model_answer": "No. The measures describe different outcomes. Investigate temporal sequence, other changes and comparison conditions before drawing causal conclusions."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A multidisciplinary research meeting",
+        "stages": [
+          {
+            "evidence": "A fictional group studies sleep in a workplace with shift work.",
+            "prompt": "Which design best fits the model?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Measure only working hours.",
+                "feedback": "This addresses one condition but not several explanatory levels."
+              },
+              {
+                "label": "Assume worry is the entire cause.",
+                "feedback": "The model does not provide a ready-made causal explanation."
+              },
+              {
+                "label": "Record sleep patterns, worries and working conditions separately.",
+                "feedback": "This turns several levels into concrete research variables."
+              }
+            ]
+          },
+          {
+            "evidence": "Working hours and worries covary with sleep; all measures were taken at the same time.",
+            "prompt": "How should the researcher proceed?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigate alternative temporal sequences using repeated measurements.",
+                "feedback": "This provides a better basis for studying interaction and direction."
+              },
+              {
+                "label": "Divide causation equally among three levels.",
+                "feedback": "The framework specifies no fixed percentage allocation."
+              },
+              {
+                "label": "Diagnose the group.",
+                "feedback": "Group measurements do not support individual diagnosis."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which bodily, psychological and social conditions are relevant to distinguish?",
+          "What do I not know about the interaction among these conditions?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "A research project on sleep difficulties finds both work demands and physiological differences. How should the biopsychosocial model be used?",
+          "options": [
+            "Assign exactly the same causal weight to all levels.",
+            "Choose one level and ignore the others.",
+            "Investigate several explanatory levels without deciding individual causes in advance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Investigate several explanatory levels without deciding individual causes in advance.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Investigate several explanatory levels without deciding individual causes in advance.",
+            "Correct. Investigate several explanatory levels without deciding individual causes in advance. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "A study finds associations among working environment, sleep and symptoms. How can a biopsychosocial explanation be investigated most precisely?",
+          "options": [
+            "Formulate testable hypotheses about interactions and distinguish association from establishing individual causes.",
+            "Give biological and social variables equal weight regardless of results.",
+            "Select the factor with the strongest individual correlation as the complete explanation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation.",
+            "Reconsider the limitation of the investigation. Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation.",
+            "Reconsider the limitation of the investigation. Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Behavior, learning and consequences",
+      "goal": "Distinguish reinforcement from punishment and assess the scope of a learning experiment.",
+      "case": "In a designed learning experiment, an action increases when it causes an unpleasant sound to stop. Researchers record how often the action occurs.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Which term describes an increase in an action when the sound is removed?",
+          "options": [
+            "Negative reinforcement.",
+            "Punishment, because the sound is unpleasant.",
+            "Extinction, because all learning stops."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Removing an unpleasant stimulus after an action, when the action increases, is negative reinforcement.",
+            "Punishment describes a consequence that reduces an action. Here the action increases.",
+            "The action increases; the experiment does not demonstrate extinction."
+          ]
+        },
+        {
+          "prompt": "What can the experiment not explain on its own?",
+          "options": [
+            "Whether the action was recorded.",
+            "The participant's overall subjective experience and social circumstances.",
+            "Whether the action occurs more often in the experiment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Recording is part of the design.",
+            "Behavioral records alone do not cover all other explanatory levels.",
+            "Changes in frequency can be measured directly in this design."
+          ]
+        },
+        {
+          "prompt": "What would be a scientifically cautious conclusion?",
+          "options": [
+            "The same consequence always affects everyone equally.",
+            "All human motivation has been explained.",
+            "Behavior changed under the observed conditions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Transfer to new situations requires investigation.",
+            "The experiment investigates a limited relationship.",
+            "The conclusion is restricted to what the experiment actually investigated."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Behavior as an object of research",
+            "paragraphs": [
+              "Behaviorism shifted attention toward actions that could be systematically observed and measured. Watson's methodological program and Skinner's operant analysis are related but not identical. Operant learning particularly examines how consequences relate to changes in the probability of an action.",
+              "A consequence is named according to its function in a particular situation. It is the observed change in the action, not the researcher's intention, that determines whether a consequence functions as reinforcement or punishment."
+            ]
+          },
+          {
+            "title": "Reinforcement is not the same as reward",
+            "paragraphs": [
+              "Positive reinforcement means that something is added after an action and the action becomes more frequent. In negative reinforcement, something is removed or stops, and the action increases. Punishment, by contrast, describes consequences that reduce the occurrence of an action.",
+              "In the module's constructed experiment, a sound stops after a particular action. If the action becomes more frequent under these conditions, negative reinforcement is a relevant description. The unpleasant character of the sound does not make the consequence punishment."
+            ]
+          },
+          {
+            "title": "From recording to explanation",
+            "paragraphs": [
+              "A study may record behavioral frequency before and after conditions change. It is useful to keep other circumstances as constant as possible and investigate whether the change recurs when the consequence condition is varied.",
+              "A measured behavioral change does not necessarily reveal how the person experiences the situation. Distinguish what the experiment investigates from questions about experience, expectations, bodily conditions and social context that require other data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Both perspectives investigate how actions can change through learning and environmental conditions.",
+        "difference": "Operant learning investigates how consequences following one's own action affect later action frequency. Social learning also investigates how observing others can affect what a person learns or performs.",
+        "synthesis": "A fictional student may first observe a solution and then repeat it because it works. Observation and consequences may contribute at different stages without excluding either explanation.",
+        "question": "How can we distinguish learning by observation from the effect of one's own consequences in a teaching experiment?",
+        "model_answer": "Give some participants a model to observe and others none, then vary the consequences of their own actions independently. Record initial performance and subsequent change separately."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The learning experiment",
+        "stages": [
+          {
+            "evidence": "In a simulation, a visual distraction disappears after a button press; presses increase.",
+            "prompt": "Which term fits the pattern?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Punishment.",
+                "feedback": "Punishment reduces the occurrence of the action."
+              },
+              {
+                "label": "Negative reinforcement.",
+                "feedback": "A stimulus is removed after the action and the action becomes more frequent."
+              },
+              {
+                "label": "Positive reinforcement.",
+                "feedback": "Here a stimulus is removed rather than added."
+              }
+            ]
+          },
+          {
+            "evidence": "A new group presses less often under the same consequence condition.",
+            "prompt": "What should the researcher investigate?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Reject all learning principles.",
+                "feedback": "The function of a consequence may vary across conditions."
+              },
+              {
+                "label": "Give participants a personality label.",
+                "feedback": "Action frequency alone does not describe personality."
+              },
+              {
+                "label": "Investigate baseline frequency, task understanding and the function of the consequence.",
+                "feedback": "This makes alternative explanations concrete and testable."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which observable events came before and after an action?",
+          "Has the frequency actually changed, or am I assuming it?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "A machine emits an unpleasant sound that stops when a button is pressed. Button presses become more frequent. Which concept fits?",
+          "options": [
+            "Negative reinforcement.",
+            "Positive punishment.",
+            "Extinction of button pressing."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Negative reinforcement. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Negative reinforcement.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Negative reinforcement."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_atferd_critical_01",
+          "prompt": "An action increases after an unpleasant sound stops, but the researcher also introduced a points reward. What should be investigated?",
+          "options": [
+            "Classify the change as negative reinforcement without distinguishing conditions.",
+            "Vary sound removal and points separately to distinguish their possible reinforcing effects.",
+            "Classify the increase as punishment because the sound was unpleasant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Changing two consequences simultaneously makes it difficult to identify which affected the action.",
+            "Changing two consequences simultaneously makes it difficult to identify which affected the action.",
+            "Reconsider the limitation of the investigation. Changing two consequences simultaneously makes it difficult to identify which affected the action."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Working memory and concurrent tasks",
+      "goal": "Understand the working memory model and distinguish performance patterns from causal explanations.",
+      "case": "Two fictional groups solve the same language task. One group must simultaneously remember a sequence of numbers. Researchers compare performance.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Which hypothesis can the design investigate?",
+          "options": [
+            "Whether participants have a particular personality.",
+            "Whether simultaneous tasks compete for working-memory resources.",
+            "Whether all students have the same capacity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The task does not measure personality.",
+            "The design can investigate how simultaneous demands affect performance.",
+            "Equal capacity cannot be assumed from the group comparison."
+          ]
+        },
+        {
+          "prompt": "What do the parts of the working-memory model represent?",
+          "options": [
+            "Physical boxes that can be seen directly.",
+            "Diagnostic categories.",
+            "Models that attempt to explain patterns of performance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "They are theoretical explanations, not anatomical boxes.",
+            "The model is not a diagnostic manual.",
+            "The model is evaluated, among other things, against patterns in experimental data."
+          ]
+        },
+        {
+          "prompt": "How should poor performance on this task be interpreted?",
+          "options": [
+            "As a limited result in this task.",
+            "As proof of low general intelligence.",
+            "As a definite clinical diagnosis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Task conditions and alternative explanations must be considered.",
+            "One performance does not establish general intelligence.",
+            "Such a teaching example provides no diagnostic basis."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Keeping information available while working",
+            "paragraphs": [
+              "Working memory concerns information that is temporarily available while we understand, reason or solve a task. When reading a sentence, earlier words may need to remain available as the rest of its meaning is constructed.",
+              "Baddeley and Hitch proposed several interacting functions rather than one passive store. The model describes verbal and visuospatial processing and a control function, among other elements. An episodic buffer was later proposed to explain integration of information."
+            ]
+          },
+          {
+            "title": "Why use simultaneous tasks?",
+            "paragraphs": [
+              "If two tasks demand similar processes, performance on one may be affected when both are performed simultaneously. By varying the type and load of the second task, researchers can investigate which patterns a model must explain.",
+              "In the fictional experiment, both groups perform a language task, but one also remembers numbers. It is important to examine both language and number performance. Otherwise apparently unchanged language performance may conceal that participants deprioritize the numbers."
+            ]
+          },
+          {
+            "title": "Model, measurement and alternative explanations",
+            "paragraphs": [
+              "Working-memory components are theoretical descriptions of functions, not boxes directly observable in the brain. Competing models may explain some of the same findings in different ways.",
+              "A poor result on one task may be influenced by language, task understanding, prior knowledge or the situation. Propose an additional comparison condition that would make two competing explanations more testable."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Both perspectives investigate how information is kept available and used. Task performance may be influenced by several memory processes simultaneously.",
+        "difference": "Working-memory models investigate active processing during ongoing tasks. Retrieval research investigates, among other questions, how practice affects what can be recalled later.",
+        "synthesis": "An experiment may vary simultaneous memory load during learning and test later retrieval. This can examine whether processing conditions relate to later retention without treating the measures as equivalent.",
+        "question": "A student solves fewer language problems while simultaneously remembering numbers. Does this show that she will remember less next week?",
+        "model_answer": "Not necessarily. The experiment measures performance under simultaneous demands. A separate delayed test of the learned material is needed to investigate later retention."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Two tasks at once",
+        "stages": [
+          {
+            "evidence": "Participants read sentences and remember numbers simultaneously at their own pace.",
+            "prompt": "Which data does the researcher need?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Measure accuracy and speed in both tasks.",
+                "feedback": "Good reading performance may conceal neglect of the number task."
+              },
+              {
+                "label": "Record only the number of words read.",
+                "feedback": "This overlooks quality and performance on the second task."
+              },
+              {
+                "label": "Measure only perceived load.",
+                "feedback": "Subjective load does not replace performance measures."
+              }
+            ]
+          },
+          {
+            "evidence": "Reading is equally accurate, but fewer numbers are recalled during simultaneous performance.",
+            "prompt": "What is the best interpretation?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Working memory is unlimited.",
+                "feedback": "Number performance suggests a possible cost of simultaneous demands."
+              },
+              {
+                "label": "The result may show a trade-off between the tasks.",
+                "feedback": "Compare with single-task conditions before establishing a mechanism."
+              },
+              {
+                "label": "Participants have poor long-term memory.",
+                "feedback": "The experiment concerns active processing, not general long-term retention."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which simultaneous tasks required attention?",
+          "How can I distinguish immediate difficulty from later memory?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "A participant remembers fewer words while simultaneously performing another memory task. What can the researcher investigate?",
+          "options": [
+            "Whether the participant has low general intelligence.",
+            "Whether the tasks compete for limited working-memory resources.",
+            "Whether the observed pattern alone proves a particular model."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the tasks compete for limited working-memory resources.",
+            "Correct. Whether the tasks compete for limited working-memory resources. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the tasks compete for limited working-memory resources."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_arbeidsminne_critical_01",
+          "prompt": "Two simultaneous tasks yield poorer performance than one task. How could a researcher distinguish competition for working memory from differences in overall task load?",
+          "options": [
+            "Repeat the same dual task several times without single-task conditions.",
+            "Use the dual-task total score as a direct measure of each working-memory component.",
+            "Compare several task combinations with controlled difficulty and different memory demands."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Controlling alternative explanations and comparing across task types strengthens the test of the model.",
+            "Reconsider the limitation of the investigation. Controlling alternative explanations and comparing across task types strengthens the test of the model.",
+            "Controlling alternative explanations and comparing across task types strengthens the test of the model."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motivation and self-determination",
+      "goal": "Distinguish different reasons for acting and examine the role of the learning environment.",
+      "case": "Three fictional students do the same task: one for a prize, one because the topic matters to her, and one because he fears criticism.",
+      "questions": [
+        {
+          "prompt": "What does the difference between the students' reasons illustrate?",
+          "options": [
+            "They all have exactly the same motivation.",
+            "Only external rewards can motivate.",
+            "The same action can have different motivational bases."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Identical actions do not imply identical reasons.",
+            "Motivation may also relate to personal interest or perceived importance.",
+            "Self-determination theory investigates, among other things, why actions are performed."
+          ]
+        },
+        {
+          "prompt": "What is autonomy not the same as?",
+          "options": [
+            "The absence of all rules.",
+            "The opportunity to experience a choice as one's own.",
+            "A relevant aspect of motivation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Autonomy can exist within clear structures.",
+            "Experiencing self-determination is relevant.",
+            "Autonomy is a central concept in the theory."
+          ]
+        },
+        {
+          "prompt": "What must be investigated before drawing conclusions about the effect of a prize?",
+          "options": [
+            "Only whether the prize is expensive.",
+            "The task, learning environment and how the prize is used.",
+            "Whether students are in the same age group, and nothing else."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Price alone reveals little about motivation.",
+            "The effect of rewards must be understood in context.",
+            "Age alone does not cover the relevant conditions."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Why do we do what we do?",
+            "paragraphs": [
+              "Self-determination theory distinguishes the strength of motivation from its quality. A person may work intensely out of interest, because the task seems meaningful, or because a reward or negative reaction is expected if the work is not done.",
+              "Extrinsic motivation is therefore not one uniform category. An activity that is not enjoyable in itself may still feel self-chosen if the person recognizes its importance."
+            ]
+          },
+          {
+            "title": "Three needs in the theory",
+            "paragraphs": [
+              "Autonomy refers to experienced ownership of actions, competence to feeling able to master relevant challenges, and relatedness to experiencing connection with others. Self-determination theory investigates how environmental conditions may support or thwart these needs.",
+              "Clear structure can coexist with autonomy. In education, teachers can explain the reasons for requirements and create room for choice within constraints. The theory does not provide an automatic recipe that works equally for all students."
+            ]
+          },
+          {
+            "title": "Investigate differences between students",
+            "paragraphs": [
+              "The three fictional students complete the same task for different reasons. Motivation quality cannot be determined just by recording that everyone submitted their work. Studies must also clarify how students experience the task and environment.",
+              "Research on rewards and need support encompasses different tasks, measures and designs. Distinguish what a controlled study can reveal about a particular condition from what a survey can reveal about associations in school."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Both perspectives investigate why people may engage in a task and how experience and learning environment may matter.",
+        "difference": "Self-efficacy describes expectations of being able to perform a specific action. Self-determination theory investigates motivation quality, including experiences of autonomy, competence and relatedness.",
+        "synthesis": "A student may believe she can accomplish a task but feel pressured to do it. Another may experience it as self-chosen but be uncertain about personal skills. The perspectives help distinguish these situations.",
+        "question": "Which two questions could help a researcher distinguish self-efficacy from perceived autonomy?",
+        "model_answer": "Ask separately whether the participant expects to master the specific task and whether they feel ownership of the decision to do it. Neither answer alone measures the other dimension."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Choice or prize?",
+        "stages": [
+          {
+            "evidence": "A course introduces topic choice alongside a prize for participation.",
+            "prompt": "How would you investigate motivation quality?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Count submitted assignments only.",
+                "feedback": "The same performance may have different underlying reasons."
+              },
+              {
+                "label": "Ask only whether students like the prize.",
+                "feedback": "This does not measure perceived self-determination or competence."
+              },
+              {
+                "label": "Vary prizes and choice separately; measure reasons.",
+                "feedback": "This can distinguish motivational conditions from observable participation."
+              }
+            ]
+          },
+          {
+            "evidence": "Participation is high in both groups, but reasons differ.",
+            "prompt": "How should this be interpreted?",
+            "best": 0,
+            "options": [
+              {
+                "label": "The same action may have different motivational bases.",
+                "feedback": "Motivation quality must be studied alongside the quantity of activity."
+              },
+              {
+                "label": "Everyone is intrinsically motivated.",
+                "feedback": "High participation does not reveal the form of motivation."
+              },
+              {
+                "label": "Prizes are always harmful.",
+                "feedback": "The experiment does not establish a universal effect of rewards."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What mattered about the task, regardless of whether it was interesting?",
+          "What role might choice, support and perceived competence have played?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "Two students practise equally much; one finds the task interesting and the other wants to earn a prize. What does this illustrate?",
+          "options": [
+            "Equal practice shows identical motivation.",
+            "A prize always excludes interest in the task.",
+            "Identical behavior may have different motivational bases."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Identical behavior may have different motivational bases.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Identical behavior may have different motivational bases.",
+            "Correct. Identical behavior may have different motivational bases. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_motivasjon_critical_01",
+          "prompt": "A school introduces prizes and greater student participation in decisions simultaneously. Interest increases. How could the researcher distinguish explanations?",
+          "options": [
+            "Vary prizes and participation in decisions separately, measuring both interest and actual participation.",
+            "Attribute the change to prizes because they are easier to record.",
+            "Measure participation only and treat it as a certain measure of intrinsic motivation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Identical actions may have different reasons; conditions and measures must be kept distinct.",
+            "Reconsider the limitation of the investigation. Identical actions may have different reasons; conditions and measures must be kept distinct.",
+            "Reconsider the limitation of the investigation. Identical actions may have different reasons; conditions and measures must be kept distinct."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Group membership and social categorization",
+      "goal": "Investigate categorization without drawing sweeping conclusions about individuals.",
+      "case": "In a fictional experiment participants are randomly assigned to two groups. They then distribute points among anonymous group members.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "What can such a design investigate?",
+          "options": [
+            "Whether categorization affects the distribution of points.",
+            "Whether all group members have the same personality.",
+            "Whether a longstanding conflict necessarily exists."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The design can illuminate the relationship between categorization and choices.",
+            "Group membership does not imply identical personality.",
+            "The groups were just created; longstanding conflict is not assumed."
+          ]
+        },
+        {
+          "prompt": "What does an average group pattern not establish?",
+          "options": [
+            "That the pattern can be investigated further.",
+            "That we know for certain how a particular participant will act.",
+            "That experimental conditions are relevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Further investigations may be informative.",
+            "A group pattern does not determine an individual's action.",
+            "Experimental conditions must inform interpretation."
+          ]
+        },
+        {
+          "prompt": "How can transfer to real conflicts be evaluated?",
+          "options": [
+            "Assume the laboratory explains everything.",
+            "Ignore historical conditions.",
+            "Investigate real contexts and other explanations separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Constructed experiments have limited scope.",
+            "Historical and social conditions may matter.",
+            "Transfer requires its own investigations."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From individual to social identity",
+            "paragraphs": [
+              "Social identity refers to how group membership may become part of understanding who we are. Social categorization means that people in a situation may be perceived as group members rather than solely as individuals.",
+              "Which group becomes important depends on the situation. The same person may identify with a school class in one context and a sports club in another. Membership alone does not determine how that person will act."
+            ]
+          },
+          {
+            "title": "What do minimal-group experiments investigate?",
+            "paragraphs": [
+              "In minimal-group research, participants are categorized using a limited or arbitrary criterion. Researchers can then examine whether categorization influences the allocation of benefits to members of one's own and other groups.",
+              "Such experiments make it possible to investigate categorization without assuming longstanding conflict. They do not show that every group develops hostility or that every difference between groups is due to social identity."
+            ]
+          },
+          {
+            "title": "From experimental groups to everyday life",
+            "paragraphs": [
+              "In real communities, several factors interact, such as group norms, history, power relations and practical interests. Field studies can examine these factors but must distinguish self-selected group membership from effects of the situation.",
+              "Analyze a fictional collaboration in which two groups receive a shared goal. Describe what researchers could record to investigate changing group identification and why a single choice cannot characterize an individual's attitudes."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Both perspectives can help describe differences in actions and judgments among people, but organize explanatory questions differently.",
+        "difference": "The Five-Factor Model describes relatively stable trait dimensions. Social identity theory examines how group categories and identification may influence actions in particular contexts.",
+        "synthesis": "A researcher can examine whether group assignment changes judgments even among participants with similar trait profiles. This distinguishes possible situational contributions from patterns of individual differences.",
+        "question": "Two people with similar trait profiles evaluate a statement differently when placed in different groups. What could be investigated next?",
+        "model_answer": "Investigate whether group membership actually changes through random assignment and whether judgments follow the change. Trait profiles alone do not explain the situational effect, and one observation cannot determine the mechanism."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Random teams",
+        "stages": [
+          {
+            "evidence": "Participants are assigned to two fictional teams before an anonymous points task.",
+            "prompt": "What provides the best basis for comparison?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Let friends choose teams.",
+                "feedback": "Prior relationships may influence allocation."
+              },
+              {
+                "label": "Use random assignment and a control condition.",
+                "feedback": "The role of categorization can then be studied more systematically."
+              },
+              {
+                "label": "Give one team more points in advance.",
+                "feedback": "Resource differences become an alternative explanation."
+              }
+            ]
+          },
+          {
+            "evidence": "Several participants give their own group slightly more points.",
+            "prompt": "What is a justified interpretation?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Everyone is hostile toward the other group.",
+                "feedback": "An allocation difference does not establish individual hostility."
+              },
+              {
+                "label": "Personality is the entire explanation.",
+                "feedback": "The group condition may also matter."
+              },
+              {
+                "label": "The pattern may support a context-dependent categorization effect.",
+                "feedback": "The finding must be bounded to the task and tested against alternatives."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which communities and norms mattered in the situation?",
+          "What might have been different if group membership had not been made salient?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Researchers randomly assign participants to two teams and study how they allocate points. What can the result illuminate?",
+          "options": [
+            "Whether the particular group categorization influences allocation.",
+            "Whether all members of each team have the same personality.",
+            "Whether every real conflict is caused by this one mechanism."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Whether the particular group categorization influences allocation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the particular group categorization influences allocation.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the particular group categorization influences allocation."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_grupper_critical_01",
+          "prompt": "A group difference in point allocation is clear in a laboratory experiment. What should be investigated before using it to explain a societal conflict?",
+          "options": [
+            "Whether laboratory participants liked their own group on average, as sufficient proof.",
+            "The role of historical, institutional and situational conditions in the particular conflict.",
+            "Whether the same group pattern can be assigned to every individual in the conflict."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Transfer from a limited experiment to a complex conflict requires separate documentation.",
+            "Transfer from a limited experiment to a complex conflict requires separate documentation.",
+            "Reconsider the limitation of the investigation. Transfer from a limited experiment to a complex conflict requires separate documentation."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Grief and adaptation over time",
+      "goal": "Understand the dual process model without treating grief as a mandatory sequence of stages.",
+      "case": "A fictional person alternates between remembering a deceased friend and attending to daily routines. Some days longing is central, other days practical tasks.",
+      "questions": [
+        {
+          "prompt": "Which perspective fits the dual process model?",
+          "options": [
+            "Grief must always follow five specific stages.",
+            "Attention may alternate between loss and everyday life.",
+            "Practical tasks show grief is over."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The model does not require a fixed sequence of stages.",
+            "Oscillation between loss and restoration orientation is central.",
+            "Practical functioning does not establish that longing has disappeared."
+          ]
+        },
+        {
+          "prompt": "What can we infer from the person laughing one day?",
+          "options": [
+            "The person is not grieving.",
+            "The person is definitely concealing grief.",
+            "One observation does not reveal the person's entire experience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Joy and grief may occur during the same period of life.",
+            "An outward expression does not establish hidden feelings.",
+            "A single observation offers limited information."
+          ]
+        },
+        {
+          "prompt": "How should the model be applied in teaching?",
+          "options": [
+            "As a perspective on variation, not a deadline.",
+            "As a requirement that everyone respond identically.",
+            "As a test determining someone's grief stage."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The model describes a possible process, not an obligation.",
+            "Grief responses vary.",
+            "The model is not such a diagnostic test."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Grief as change, not a fixed calendar",
+            "paragraphs": [
+              "Grief can involve longing, memories, practical changes and shifting emotional responses. Historical stage models have influenced how grief is discussed but should not be understood as a mandatory sequence for everyone who is bereaved.",
+              "Kübler-Ross's work began with conversations connected to death and loss. Recognizing some reactions in many accounts does not establish that everyone goes through the same stages in the same way."
+            ]
+          },
+          {
+            "title": "The two orientations of the dual process model",
+            "paragraphs": [
+              "Stroebe and Schut describe loss orientation, in which attention may focus on memories and longing, and restoration orientation, in which changed roles and everyday tasks take center stage.",
+              "The model allows attention to oscillate between orientations. A fictional person may focus on memories one day and practical activities another. This is not necessarily movement from an earlier to a later stage of grief."
+            ]
+          },
+          {
+            "title": "How can the model be investigated?",
+            "paragraphs": [
+              "A researcher can follow participants over time and examine changes in attention, activities and reported experiences. Interpretation must also consider the relationship, circumstances of the loss and cultural context.",
+              "The model is a theoretical framework, not a rule for how someone should grieve. In a teaching example, we can discuss alternative explanations without ranking grief, assigning a diagnosis or prescribing individual treatment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Both perspectives investigate how people relate to significant adversity over time. Both require caution about generalizing one trajectory to everyone.",
+        "difference": "The dual process model describes oscillation between loss-oriented and restoration-oriented activities. Resilience research examines adaptation in relation to defined risks, time periods and protective factors.",
+        "synthesis": "Researchers can investigate how practical resources and social support relate to opportunities for different activities after a loss. Good functioning in one domain does not rule out longing or difficulties in another.",
+        "question": "A fictional person returns to work and simultaneously experiences intense longing. Are these observations incompatible with the models?",
+        "model_answer": "No. The dual process model allows oscillation between loss and restoration orientation, and resilience research distinguishes different adaptation domains. One observation does not provide a complete assessment."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Two sides of everyday life",
+        "stages": [
+          {
+            "evidence": "An invented diary describes alternating memories and practical tasks after a loss.",
+            "prompt": "How should the material be analyzed?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigate loss and restoration orientation.",
+                "feedback": "This applies the dual process model without imposing a grief calendar."
+              },
+              {
+                "label": "Place each day in a mandatory stage.",
+                "feedback": "The model does not describe a required sequence."
+              },
+              {
+                "label": "Use employment as a measure of absence of grief.",
+                "feedback": "Functioning and longing can coexist."
+              }
+            ]
+          },
+          {
+            "evidence": "Another fictional participant has a different activity pattern but also describes longing.",
+            "prompt": "What should the student do?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Conclude that the person grieves incorrectly.",
+                "feedback": "There is no universal trajectory everyone must follow."
+              },
+              {
+                "label": "Investigate relationship, circumstances and variation without ranking.",
+                "feedback": "This respects the model's limitations and differing conditions."
+              },
+              {
+                "label": "Give both the same diagnosis.",
+                "feedback": "Diary entries provide no basis for clinical classification."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which different aspects of everyday life am I describing, without ranking them?",
+          "Which practical and relational conditions might matter for the variation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "In a fictional story, a bereaved person alternates between remembering the deceased and managing practical tasks. Which understanding fits?",
+          "options": [
+            "Practical tasks show grief is finished.",
+            "Oscillation between loss orientation and restoration may be part of adaptation.",
+            "Adaptation must follow a fixed, universal sequence of stages."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Oscillation between loss orientation and restoration may be part of adaptation.",
+            "Correct. Oscillation between loss orientation and restoration may be part of adaptation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Oscillation between loss orientation and restoration may be part of adaptation."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sorg_critical_01",
+          "prompt": "A study measures grief at only one time point and describes everyone as following one sequence of stages. Which objection is most relevant?",
+          "options": [
+            "A larger group at the same time point would alone establish individual trajectories.",
+            "A fixed sequence is necessary to compare participants scientifically.",
+            "One measurement cannot map oscillation or development; repeated observations are needed."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. The dual process perspective allows variation over time that a cross-sectional study cannot reveal.",
+            "Reconsider the limitation of the investigation. The dual process perspective allows variation over time that a cross-sectional study cannot reveal.",
+            "The dual process perspective allows variation over time that a cross-sectional study cannot reveal."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Therapeutic alliance and collaboration",
+      "goal": "Distinguish relationships, goals and tasks from claims about demonstrated treatment effectiveness.",
+      "case": "In fictional research data, clients report on cooperation with their therapists and changes during treatment.",
+      "questions": [
+        {
+          "prompt": "Which aspects are central to the concept of alliance?",
+          "options": [
+            "Only the furnishing of the room.",
+            "Only the number of sessions.",
+            "Collaboration on goals, tasks and relational bond."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The room alone does not describe the alliance.",
+            "The number of contacts does not show how collaboration is experienced.",
+            "Goals, tasks and relationship are components of Bordin's model."
+          ]
+        },
+        {
+          "prompt": "What does an association between alliance and outcome not prove?",
+          "options": [
+            "That the alliance alone caused the change.",
+            "That researchers can describe covariation.",
+            "That the association can be investigated further."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Covariation alone does not establish causality.",
+            "Covariation can be described in the data.",
+            "Alternative explanations can be investigated."
+          ]
+        },
+        {
+          "prompt": "What do we need to understand a particular client's experience?",
+          "options": [
+            "Only a picture of the therapy room.",
+            "Relevant information about collaboration and the client's own experience.",
+            "An assumption that all clients experience the same thing."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A room photograph provides no insight into relational experience.",
+            "The client's perspective is relevant to understanding the particular collaboration.",
+            "Experiences vary and cannot be assumed identical."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Collaboration in a professional relationship",
+            "paragraphs": [
+              "Therapeutic alliance describes the quality of collaboration in treatment. Rogers's emphasis on empathy and acceptance and Bordin's description of the working alliance are related perspectives, but the concepts should not be treated as identical.",
+              "Bordin distinguishes agreement on goals, agreement on tasks and the relational bond. A friendly conversation alone is therefore not necessarily the same as effective collaboration on what treatment aims to achieve."
+            ]
+          },
+          {
+            "title": "Different perspectives on alliance",
+            "paragraphs": [
+              "Client, therapist and independent observer may describe a session differently. Alliance research must specify who assesses it, when the assessment occurs and which aspects of collaboration the instrument attempts to measure.",
+              "In a fictional case both parties may agree on a goal but disagree on the working method. This illustrates why goals and tasks are analytically distinct and why observing the room itself cannot establish how collaboration is experienced."
+            ]
+          },
+          {
+            "title": "Association is not a complete causal explanation",
+            "paragraphs": [
+              "Flückiger and colleagues' research synthesis investigated the association between alliance and treatment outcomes. Positive covariation may be consistent with collaboration mattering, but also with early improvement influencing later alliance ratings.",
+              "An academic task is to propose measurements at several time points and discuss alternative explanations. The teaching material should not be used to assess a real therapist or client from a brief observation or to choose personal treatment."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Both perspectives are relevant to psychotherapy research and can be investigated through patient experiences, collaboration and treatment outcomes.",
+        "difference": "Cognitive therapy describes particular models and treatment methods. Therapeutic alliance describes collaboration on goals, tasks and relationship across therapeutic approaches.",
+        "synthesis": "A study may investigate whether collaboration on tasks relates to participation in a particular treatment program. This is an interaction hypothesis, not proof that alliance or method alone explains the outcome.",
+        "question": "Alliance scores and treatment outcomes improve simultaneously. How can the researcher investigate possible causal directions?",
+        "model_answer": "Measure alliance and outcomes repeatedly, examine whether change in one precedes the other, and consider early improvement and other explanations. Temporal order alone is also insufficient to prove causality."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Collaborating in treatment",
+        "stages": [
+          {
+            "evidence": "In fictional data, clients and therapists agree on goals but disagree about tasks.",
+            "prompt": "What should be measured?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Only how pleasant the conversation was.",
+                "feedback": "Bond, goals and tasks are different alliance dimensions."
+              },
+              {
+                "label": "Only the therapist's assessment.",
+                "feedback": "The client's perspective may provide different relevant information."
+              },
+              {
+                "label": "Goals, tasks and relationship from several perspectives.",
+                "feedback": "This provides a differentiated basis for studying collaboration."
+              }
+            ]
+          },
+          {
+            "evidence": "Alliance scores rise after early improvement in the study.",
+            "prompt": "What cannot be established?",
+            "best": 0,
+            "options": [
+              {
+                "label": "That the alliance alone caused the improvement.",
+                "feedback": "Early improvement can influence alliance; the mechanism requires separate investigation."
+              },
+              {
+                "label": "That measurements were taken in a particular order.",
+                "feedback": "The temporal order is specified, but does not prove causality."
+              },
+              {
+                "label": "That participants reported changes.",
+                "feedback": "This is stated in the fictional data."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "How can I distinguish agreement on goals, tasks and relationship?",
+          "What information is missing if I know only one party's assessment of collaboration?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "A study finds that good collaboration on goals and tasks is associated with later improvement. What is a justified conclusion?",
+          "options": [
+            "Collaboration is proven to be the only effective factor.",
+            "Improvement shows that all participants experienced the same relationship quality.",
+            "The association is relevant but does not establish causal direction on its own."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. The association is relevant but does not establish causal direction on its own.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The association is relevant but does not establish causal direction on its own.",
+            "Correct. The association is relevant but does not establish causal direction on its own. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_allianse_critical_01",
+          "prompt": "Clients experiencing good collaboration also report early improvement. Which analysis challenges the claim that alliance alone produced improvement?",
+          "options": [
+            "Investigate whether early improvement may influence alliance, and control relevant common explanatory factors.",
+            "Measure alliance at the end and treat temporal order as settled.",
+            "Retain only clients who improved and compare their alliance scores."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Both reverse causality and common causes may explain the association.",
+            "Reconsider the limitation of the investigation. Both reverse causality and common causes may explain the association.",
+            "Reconsider the limitation of the investigation. Both reverse causality and common causes may explain the association."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "History of diagnosis and classification",
+      "goal": "Distinguish historical categories, inter-rater agreement and validity.",
+      "case": "Two fictional researchers compare diagnostic manuals from different periods. They find changes in terminology and assessment requirements.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the comparison document?",
+          "options": [
+            "How categories and criteria have changed.",
+            "That old diagnoses were always correct.",
+            "That categories have immutable biological boundaries."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The manuals are dated sources documenting changes in classification.",
+            "Historical use is not evidence of validity.",
+            "A category alone does not establish biological boundaries."
+          ]
+        },
+        {
+          "prompt": "Two raters use the same category. What does this primarily show?",
+          "options": [
+            "That the category has been biologically proven.",
+            "That the raters agree in this instance.",
+            "That no further investigation is needed."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Agreement is not itself biological evidence.",
+            "Agreement and validity are different questions.",
+            "Interpretation and validity require independent assessment."
+          ]
+        },
+        {
+          "prompt": "What can a short knowledge quiz be used for here?",
+          "options": [
+            "Making a diagnosis.",
+            "Classifying a fellow student.",
+            "Assessing understanding of the history of classification."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A knowledge quiz is not a clinical assessment.",
+            "The task concerns academic knowledge, not categorizing people.",
+            "The quiz can assess conceptual understanding."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From the course of illness to shared classification",
+            "paragraphs": [
+              "A classification organizes descriptions of phenomena according to a set of criteria. In the history of psychiatry, Kraepelin emphasized patterns of symptoms and the course of illness. Later manuals such as the DSM and ICD have provided professionals with standardized terminology and more explicit requirements for clinical assessment.",
+              "A shared terminology can facilitate comparisons of statistics and research, but this does not mean the categories are immutable. Changes between editions also demonstrate the importance of knowledge, institutions and professional priorities."
+            ]
+          },
+          {
+            "title": "Two distinct questions of quality",
+            "paragraphs": [
+              "Reliability in classification concerns, among other things, whether different raters arrive at the same category with the same available information. Validity poses a different question: how well justified are the category and the inferences drawn from it?",
+              "Imagine a fictional manual with clear criteria that all raters follow. They may agree on classification even if it poorly distinguishes different underlying mechanisms. Agreement alone therefore does not determine the scientific validity of a category."
+            ]
+          },
+          {
+            "title": "Historical comparison without anachronisms",
+            "paragraphs": [
+              "When studying older records or manuals, researchers must examine which concepts were available at the time. The same word may have had different meanings, and different words may have described partly overlapping experiences.",
+              "Compare two fictional editions of a manual by describing which requirements have changed and what information would be needed for a professional assessment. The task concerns classification systems, not diagnosing real people."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Both fields investigate how systematic assessments can provide a justified and comparable basis for knowledge. Both need to distinguish agreement from validity.",
+        "difference": "Classification organizes clinical categories and decision criteria. Psychometrics investigates the quality of measurements and the interpretation of scores. A category is not the same as a measured dimension.",
+        "synthesis": "Psychometric studies can clarify how consistently an instrument used in clinical assessment functions. The validity of classification also requires its own clinical and scientific arguments.",
+        "question": "Two raters select the same category after using a questionnaire. What can we conclude about agreement and validity, respectively?",
+        "model_answer": "Agreement demonstrates concordance in this case, not necessarily high reliability in a larger sample. Validity requires independent support for the interpretation; the brief example does not provide grounds for a clinical diagnosis either."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Manuals from two periods",
+        "stages": [
+          {
+            "evidence": "Two historical manuals use the same category name but different assessment requirements.",
+            "prompt": "How should the material be compared?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Combine all records bearing the same name.",
+                "feedback": "The same name may have different historical meanings."
+              },
+              {
+                "label": "Date the editions and compare definitions before interpreting figures.",
+                "feedback": "This avoids treating different classification criteria as equivalent."
+              },
+              {
+                "label": "Reclassify all historical individuals.",
+                "feedback": "The material may lack necessary clinical information."
+              }
+            ]
+          },
+          {
+            "evidence": "Two raters follow the same manual and often agree.",
+            "prompt": "What is needed to investigate validity?",
+            "best": 2,
+            "options": [
+              {
+                "label": "More printed copies of the manual.",
+                "feedback": "Availability says nothing about the validity of the category."
+              },
+              {
+                "label": "Only even greater agreement.",
+                "feedback": "Reliability and validity are distinct requirements."
+              },
+              {
+                "label": "Independent evidence for the meaning and use of the categories.",
+                "feedback": "This sheds light on validity beyond agreement between raters."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which descriptions are observations, and which are categories or concepts?",
+          "What would a qualified assessment require beyond this note?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "Two professionals apply the same classification criterion and reach the same result. What has been directly examined?",
+          "options": [
+            "Inter-rater agreement in the particular situation.",
+            "The full clinical validity of the criterion.",
+            "That the category has remained unchanged throughout history."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Inter-rater agreement in the particular situation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Inter-rater agreement in the particular situation.",
+            "This option draws a conclusion not sufficiently supported by the example. Inter-rater agreement in the particular situation."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_klassifikasjon_critical_01",
+          "prompt": "A new set of criteria increases agreement between raters. What question remains before interpreting the criteria as more valid?",
+          "options": [
+            "Whether the raters can achieve even greater agreement without further investigation.",
+            "Whether the category provides relevant and well-supported information for its intended use.",
+            "Whether the new category has the same name as the previous one."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Inter-rater agreement and validity are distinct properties of a classification.",
+            "Inter-rater agreement and validity are distinct properties of a classification.",
+            "Reconsider the limitation of the investigation. Inter-rater agreement and validity are distinct properties of a classification."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Psychoanalysis and interpretation",
+      "goal": "Distinguish historical hypotheses from evidence of treatment effectiveness.",
+      "case": "A fictional group of professionals reads a historical case narrative and a more recent study of psychodynamic treatment.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the case narrative contribute?",
+          "options": [
+            "Universal proof of causation.",
+            "Insight into how a historical interpretation was developed.",
+            "A definitive conclusion about all patients."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A single narrative cannot establish a universal cause.",
+            "Case material can illuminate interpretations and hypotheses.",
+            "Its scope is limited to the material and its context."
+          ]
+        },
+        {
+          "prompt": "A recent treatment study finds positive results. What does not automatically follow?",
+          "options": [
+            "That the study can be assessed methodologically.",
+            "That the treatment can be investigated further.",
+            "That all of Freud's historical theories have been confirmed."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Methodological assessment remains relevant.",
+            "Further research can illuminate the effects of treatment.",
+            "Treatment effectiveness and historical explanatory models must be evaluated separately."
+          ]
+        },
+        {
+          "prompt": "How can the two sources be compared?",
+          "options": [
+            "Distinguish historical significance, method and what each source supports.",
+            "Treat them as the same experiment.",
+            "Choose the narrative because it is more persuasive."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The distinct purposes and methods of the sources must be preserved.",
+            "A case narrative and a treatment study are different types of material.",
+            "The persuasiveness of a narrative does not replace critical evaluation of sources."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "A historical departure from surface explanations",
+            "paragraphs": [
+              "Psychoanalysis emerged at the intersection of clinical observations and interpretations of experiences that were not necessarily accessible to conscious reflection. Breuer and Freud described cases in which they sought to connect symptoms to earlier experiences. Freud later developed theories concerning, among other things, dreams and unconscious conflicts.",
+              "It is important to distinguish the significance of a historical tradition for psychology from whether its individual hypotheses have empirical support. An interesting interpretation of a narrative is not automatically a demonstration of the cause of a symptom."
+            ]
+          },
+          {
+            "title": "Cases as a basis for knowledge",
+            "paragraphs": [
+              "A clinical case can provide details about development, interaction and possible relationships that are easily lost in statistical summaries. At the same time, it is difficult to distinguish observation, the therapist's interpretation and alternative explanations when the material is selected and lacks comparison conditions.",
+              "Breuer and Freud themselves described limitations on publishing clinical observations in order to protect patients' identities. This illustrates a real tension between privacy protection and the possibility of independent verification."
+            ]
+          },
+          {
+            "title": "Interpretation and treatment effectiveness are different questions",
+            "paragraphs": [
+              "Modern psychodynamic psychotherapy can be investigated through clinical trials and systematic research reviews. Even if a treatment program produces better outcomes under specific conditions, this does not establish that Freud's historical theory of dreams or any particular conflict mechanism is correct.",
+              "Start with a fictional narrative that allows several interpretations. Describe the observations supporting each interpretation and what might count against it. The exercise concerns critical application of theory, not analysis of a real person's unconscious motives."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Both traditions investigate processes that cannot readily be observed directly. They challenge the idea that people's explicit accounts exhaust all explanations of behavior.",
+        "difference": "Psychoanalytic theory uses, among other things, clinical interpretation and hypotheses about unconscious conflicts. Cognitive psychology investigates specific processes such as attention and memory through testable tasks.",
+        "synthesis": "An interpretation can inspire a concrete research question about which information is remembered or overlooked. This requires independent operationalization, and a cognitive finding about memory does not prove a psychoanalytic conflict mechanism.",
+        "question": "A fictional participant does not remember a detail from a narrative. How can we distinguish an interpretation about conflict from a hypothesis about limited attention?",
+        "model_answer": "A researcher can vary attentional demands and measure later retrieval. A conflict interpretation must generate its own testable predictions and be evaluated against alternatives. Failure to remember alone does not establish which explanation is correct."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Interpretation or test?",
+        "stages": [
+          {
+            "evidence": "Two psychology students propose different conflict interpretations of a historical case narrative.",
+            "prompt": "How should the proposals be evaluated?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguish observation from interpretation and ask for alternatives.",
+                "feedback": "This makes the basis for each interpretation clearer."
+              },
+              {
+                "label": "Choose the most dramatic explanation.",
+                "feedback": "A compelling narrative does not provide stronger empirical evidence."
+              },
+              {
+                "label": "Treat disagreement as confirmation of both.",
+                "feedback": "Explanations must be open to challenge by relevant observations."
+              }
+            ]
+          },
+          {
+            "evidence": "A modern study finds improvement following psychodynamic treatment.",
+            "prompt": "What can the result not confirm on its own?",
+            "best": 1,
+            "options": [
+              {
+                "label": "That the study investigated treatment outcomes.",
+                "feedback": "The outcome was what the study measured."
+              },
+              {
+                "label": "That a particular historical conflict mechanism is correct.",
+                "feedback": "Treatment effectiveness and mechanism are separate research questions."
+              },
+              {
+                "label": "That historical and modern works can be compared.",
+                "feedback": "Comparison is possible when the types of evidence are kept distinct."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which interpretations are possible without treating hidden motives as established facts?",
+          "What kind of information might count against an interpretation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "A historical case presents an interpretation, while a more recent trial measures a treatment outcome. How should the sources be compared?",
+          "options": [
+            "Treat both as identical forms of effectiveness studies.",
+            "Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness.",
+            "Use the more recent result as confirmation of the entire historical theory."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness.",
+            "Correct. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_psykoanalyse_critical_01",
+          "prompt": "A modern study finds improvement with a treatment historically associated with psychoanalysis. What is a precise critical assessment of the evidence?",
+          "options": [
+            "The result confirms the historical theory if the name of the treatment has been retained.",
+            "Historical cases can replace the control condition in the modern study.",
+            "The result can shed light on the treatment studied, but historical theoretical claims require their own tests."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions.",
+            "Reconsider the limitation of the investigation. Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions.",
+            "Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Personality traits and measurement models",
+      "goal": "Understand continuous trait dimensions and the limitations of individual measurements.",
+      "case": "In a fictional research project, questionnaire responses from different samples are analyzed. Researchers compare patterns of traits.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What does the Five-Factor Model describe?",
+          "options": [
+            "Five mutually exclusive types of people.",
+            "Five clinical diagnoses.",
+            "Five continuous trait dimensions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Traits are dimensions, not fixed types.",
+            "The model is not a diagnostic manual.",
+            "A person can occupy different positions along several dimensions."
+          ]
+        },
+        {
+          "prompt": "What is a relevant methodological question?",
+          "options": [
+            "Whether the patterns recur across languages and samples.",
+            "Whether everyone receives the same score.",
+            "Whether a single score can replace all other information."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Replication and measurement quality are relevant to the scope of the model.",
+            "Individual differences are part of what is being investigated.",
+            "A score does not capture every aspect of a person."
+          ]
+        },
+        {
+          "prompt": "What does a high trait score not necessarily imply?",
+          "options": [
+            "That it belongs to a dimension.",
+            "That we know what the person will do in every situation.",
+            "That the measurement must be interpreted in light of the method."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The trait score is described along a dimension.",
+            "Situational and other factors matter for specific actions.",
+            "The measurement method must always inform interpretation."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Personality as dimensions",
+            "paragraphs": [
+              "The Five-Factor Model organizes descriptions of personality along five broad dimensions: extraversion, agreeableness, conscientiousness, neuroticism and openness. These dimensions describe variation among people, not five separate types. A person may, for example, be described as sociable in some contexts and reserved in others.",
+              "A trait is a statistical summary of patterns across observations. It is neither a direct measurement of an internal organ nor an exhaustive explanation of who a person is."
+            ]
+          },
+          {
+            "title": "How trait structure is investigated",
+            "paragraphs": [
+              "Factor analysis examines covariation among many descriptions or questionnaire responses. Researchers assess whether a smaller number of dimensions can reproduce the response pattern. They must also investigate measurement reliability, validity and whether the structure recurs in other samples.",
+              "Self-reports and reports from others can provide different information. A study must therefore clarify who described the behavior, which situations the questions concern and how the results were calculated."
+            ]
+          },
+          {
+            "title": "Description is not destiny",
+            "paragraphs": [
+              "HEXACO represents an alternative organization of personality traits. The fact that different models can describe partly overlapping patterns illustrates why researchers must evaluate models against data rather than treat one classification as a set of naturally given categories.",
+              "In a fictional case, the learner should distinguish a description of recurring behavior from an explanation of one particular action. Personality scores are not diagnoses and provide no basis for ranking people."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives can illuminate variation in actions and judgments. They need not be incompatible even though they prioritize different levels of explanation.",
+        "difference": "The Five-Factor Model describes individual differences along relatively stable dimensions. Social identity theory investigates how identification with groups can influence judgments in particular contexts.",
+        "synthesis": "A person may display a relatively stable pattern of social activity while group norms influence behavior in one particular situation. The interaction between traits and group membership can be investigated empirically.",
+        "question": "How could a study investigate whether changes in group membership affect cooperation independently of participants' trait profiles?",
+        "model_answer": "Measure traits using a well-justified instrument, vary the group condition and compare measures of cooperation. It is also necessary to investigate whether participants actually identify with the group."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Traits across samples",
+        "stages": [
+          {
+            "evidence": "A questionnaire yields five factors in one language but a different structure in another.",
+            "prompt": "How should the difference be investigated?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Force both datasets into five categories.",
+                "feedback": "This could conceal genuine measurement differences."
+              },
+              {
+                "label": "Rank the groups by personality quality.",
+                "feedback": "Trait dimensions are not a scale of human worth."
+              },
+              {
+                "label": "Investigate translation, measurement invariance and alternative structures.",
+                "feedback": "This helps establish whether the scores have comparable meanings."
+              }
+            ]
+          },
+          {
+            "evidence": "A person scores high on extraversion but participates little in one meeting.",
+            "prompt": "What can reasonably be said?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Traits and specific situational behavior are not identical.",
+                "feedback": "A statistical pattern does not necessarily predict every action."
+              },
+              {
+                "label": "The trait model has been disproven.",
+                "feedback": "A single observation does not determine the validity of the model."
+              },
+              {
+                "label": "The person is concealing their true personality.",
+                "feedback": "There is no basis for such an interpretation of motives."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Is this an isolated event or a recurring pattern across situations?",
+          "Which situational factors could explain the variation without using a personality label?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "A person receives a high score on a trait dimension in a questionnaire. What is a defensible interpretation?",
+          "options": [
+            "The score shows which fixed personality type the person always belongs to.",
+            "The score determines how the person will react in all situations.",
+            "The score describes a measured trait, not a certain prediction of every action."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. The score describes a measured trait, not a certain prediction of every action.",
+            "This option draws a conclusion not sufficiently supported by the example. The score describes a measured trait, not a certain prediction of every action.",
+            "Correct. The score describes a measured trait, not a certain prediction of every action. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_trekk_critical_01",
+          "prompt": "A trait measure predicts an action in one sample but not in another. What is an academically relevant follow-up?",
+          "options": [
+            "Investigate the comparability of the measure, context and uncertainty in both samples.",
+            "Combine the samples and assume that the average applies to every individual.",
+            "Reject all trait models because one result varies."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Differences may reflect both measurement conditions and the situation; limited findings require further testing.",
+            "Reconsider the limitation of the investigation. Differences may reflect both measurement conditions and the situation; limited findings require further testing.",
+            "Reconsider the limitation of the investigation. Differences may reflect both measurement conditions and the situation; limited findings require further testing."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Perception, expectation and context",
+      "goal": "Compare possible explanations of how context influences sensory impressions.",
+      "case": "In a fictional experiment, the same ambiguous figure is presented in two different visual settings.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the researchers investigate?",
+          "options": [
+            "Whether visual context influences how the figure is perceived.",
+            "Whether the participants have a particular mental disorder.",
+            "Whether all sensory impressions are unreliable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Context can be varied systematically while the figure is held constant.",
+            "A perceptual task does not provide a basis for clinical assessment.",
+            "A limited experiment cannot justify such a general claim."
+          ]
+        },
+        {
+          "prompt": "If expectation influences the response, what question remains open?",
+          "options": [
+            "Whether anyone responded to the task.",
+            "Whether alternative theories can also explain the result.",
+            "Whether the experiment included a figure."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Responses can be recorded directly.",
+            "Several theories may be consistent with the same result.",
+            "The figure is part of the experimental design."
+          ]
+        },
+        {
+          "prompt": "What does an optical illusion not tell us on its own?",
+          "options": [
+            "How a particular figure was perceived.",
+            "That perception can be investigated.",
+            "How a person generally understands reality."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The specific impression can be described.",
+            "The task can be used for focused research.",
+            "A single illusion provides no basis for a general assessment of a person."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Sensation, information and interpretation",
+            "paragraphs": [
+              "Perception concerns how the surroundings become accessible through the senses and action. An ambiguous figure may be perceived differently even though its visible lines remain unchanged. This illustrates the difference between a physical stimulus and a perceptual experience.",
+              "Helmholtz emphasized the importance of interpretation under uncertainty. Gibson, by contrast, investigated how information in the environment can be directly accessible through active exploration. These perspectives offer different explanations of how people orient themselves."
+            ]
+          },
+          {
+            "title": "Expectation and predictive models",
+            "paragraphs": [
+              "Predictive models propose that expectations play a role in processing sensory information. When information differs from an expectation, the model can describe a signal relevant to further processing. However, such an account must be translated into concrete hypotheses.",
+              "In a classroom experiment, two groups may see the same ambiguous figure after different contextual cues. A difference in their responses can demonstrate the importance of context, but it does not by itself establish which mechanism in the nervous system explains the result."
+            ]
+          },
+          {
+            "title": "How can competing explanations be distinguished?",
+            "paragraphs": [
+              "Gibson's approach emphasizes information in the interaction between person and environment. Research designs can therefore vary both the available sensory information and opportunities for active exploration. Other experiments vary expectations and measure responses to particular stimuli.",
+              "The review by Walsh and colleagues discusses whether neurophysiological findings distinguish predictive models from other explanations. Formulate two possible explanations for the same observation and describe what additional information could help distinguish them."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Both perspectives investigate how information is used in ongoing activities. Attention and task conditions may matter for both kinds of processes.",
+        "difference": "Theories of perception examine how sensory information gives rise to or provides access to perceptions of the surroundings. Working memory models examine temporarily available information that is maintained and processed during tasks.",
+        "synthesis": "An experiment can investigate whether a visual impression is perceived differently when the participant simultaneously has to keep other information available. The difference can illuminate an interaction without making perception and working memory the same concept.",
+        "question": "A participant recognizes a figure immediately but cannot describe it after a brief distraction. Which processes may have contributed?",
+        "model_answer": "The first response may shed light on perception, whereas the later task also requires retention and retrieval. Control distraction, exposure and response demands before attributing the difference to a mechanism."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The ambiguous figure",
+        "stages": [
+          {
+            "evidence": "The same figure is shown after two contextual images and elicits different descriptions.",
+            "prompt": "How do you isolate the contextual condition?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Also change the size of the figure.",
+                "feedback": "The physical stimulus and context become confounded."
+              },
+              {
+                "label": "Keep the figure identical and vary the context systematically.",
+                "feedback": "This makes the response difference more informative about context."
+              },
+              {
+                "label": "Let participants read one another's responses.",
+                "feedback": "Social influence then becomes another possible explanation."
+              }
+            ]
+          },
+          {
+            "evidence": "A brain measurement shows a stronger response to an unexpected image.",
+            "prompt": "Which follow-up is most informative?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Declare all predictive processing proven.",
+                "feedback": "A difference in response has several possible explanations."
+              },
+              {
+                "label": "Reject all neural measurements.",
+                "feedback": "They can be relevant when evaluated against alternatives."
+              },
+              {
+                "label": "Derive different predictions for expectation, adaptation and attention.",
+                "feedback": "This allows competing explanations of the mechanism to be compared empirically."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What was available to the senses, and what was an interpretation of the impression?",
+          "How could a different context produce a different perception?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "An identical figure is perceived differently when the background changes. What can this investigate?",
+          "options": [
+            "How visual context influences interpretation of the figure.",
+            "Whether participants generally perceive reality incorrectly.",
+            "Whether one theory of perception has been definitively confirmed without further controls."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. How visual context influences interpretation of the figure. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. How visual context influences interpretation of the figure.",
+            "This option draws a conclusion not sufficiently supported by the example. How visual context influences interpretation of the figure."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_persepsjon_critical_01",
+          "prompt": "Two models of perception explain the same illusion. Which experiment offers the best opportunity to distinguish them?",
+          "options": [
+            "Repeat the illusion where both models make the same prediction.",
+            "Introduce a new context condition in which the models predict different patterns of perception.",
+            "Ask participants to choose which model they prefer."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Models can be distinguished empirically when they make different testable predictions.",
+            "Models can be distinguished empirically when they make different testable predictions.",
+            "Reconsider the limitation of the investigation. Models can be distinguished empirically when they make different testable predictions."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}

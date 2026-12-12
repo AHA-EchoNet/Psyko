@@ -1,0 +1,1669 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_reference_supports",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "reference_links": [
+        {
+          "title": "History of nosology and the rise of DSM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "supports": "Muhtasari wa kihistoria wa Kraepelin na maendeleo ya uainishaji wa magonjwa ya akili; si ushahidi wa kila mpaka wa kihistoria wa utambuzi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "American Psychiatric Association – DSM History",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "supports": "Chanzo cha msingi cha taasisi kuhusu DSM-I ya 1952 na marekebisho yaliyofuata; historia imeandikwa kwa mtazamo wa mchapishaji.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – ICD History",
+          "url": "https://www.who.int/standards/classifications/classification-of-diseases",
+          "supports": "Inaandika historia ya kimataifa, ikiwemo kupitishwa kwa ICD-11 mwaka 2019 na kuanza kutumika mwaka 2022; haithibitishi hali ya utekelezaji katika kila nchi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2024) – Clinical Descriptions and Diagnostic Requirements for ICD-11",
+          "url": "https://www.who.int/publications/b/68103",
+          "supports": "Mwongozo mkuu wa kitabibu wa utambuzi wa kitaalamu na masharti ya tathmini, si msingi wa utambuzi katika programu.",
+          "canonical_claim_ids": [
+            "fti-06",
+            "fti-07"
+          ],
+          "canonical_source_ids": [
+            "src-who-icd11-cddr"
+          ]
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "Chanzo cha marejeo cha uhalali wa vipimo, haki na tafsiri yenye uwajibikaji ya vipimo, si mwongozo wa utambuzi.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "reference_links": [
+        {
+          "title": "Freud Museum – historisk grunnlegger og museumsarkiv",
+          "url": "https://www.freud.org.uk/about-us/",
+          "supports": "Utambulisho wa kihistoria na urithi wa taaluma; si ufanisi wa kitabibu.",
+          "canonical_claim_ids": [
+            "fti-08"
+          ],
+          "canonical_source_ids": [
+            "src-freud-museum-about"
+          ]
+        },
+        {
+          "title": "Library of Congress – Die Traumdeutung (1900-utgave)",
+          "url": "https://www.loc.gov/item/77450592/",
+          "supports": "Bibliografia na historia ya uchapishaji wa kazi ya awali; haithibitishi uhalali wa modeli.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Freud Museum – fagkritisk undervisningsopplegg",
+          "url": "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+          "supports": "Inaeleza kwa nini umuhimu wa kihistoria, hali ya utafiti na mipaka vinapaswa kutathminiwa kando.",
+          "canonical_claim_ids": [
+            "fti-09"
+          ],
+          "canonical_source_ids": [
+            "src-freud-legacy"
+          ]
+        },
+        {
+          "title": "Library of Congress – Freuds forsknings- og publikasjonskronologi",
+          "url": "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "supports": "Ratiba ya kumbukumbu za msingi inaandika Breuer/Freud mwaka 1895, matumizi ya istilahi mwaka 1896 na Die Traumdeutung 1899–1900; si ushahidi wa ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Library of Congress – Breuer og Freud, Studien über Hysterie (1895)",
+          "url": "https://www.loc.gov/item/76454571/",
+          "supports": "Toleo la kwanza lililowekwa kidijitali lenye visa vya kitabibu; ushahidi wa kibibliografia na kihistoria, si jaribio lililodhibitiwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Leichsenring mfl. (2023) – psykodynamisk psykoterapi, umbrella review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "supports": "Leichsenring na wenzake (2023), maandishi kamili ya wazi: mapitio ya mapitio yenye tathmini za GRADE za tiba ya saikodinamiki kwa watu wazima wenye matatizo fulani ya akili. Yanajumuisha majaribio ya zamani au dhaifu na makundi tofauti ya utambuzi; hayathibitishi michakato ya kihistoria ya Freud.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Breuer og Freud (1895) – Studien über Hysterie, originalt forord (transkripsjon)",
+          "url": "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+          "supports": "Dibaji ya awali inaeleza kazi iliyotangulia ya 1893, visa kutoka huduma binafsi, wasiwasi wa kutambulika kwa wagonjwa na matokeo kwa uteuzi wa visa; inaonyesha mipaka ya uteuzi, si uhalali wa kisababishi wa nadharia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Sigmund Freud Edition – Breuer og Freud (1895), originalutgavens forord",
+          "url": "https://www.freudedition.net/werke/vorwort/druckschrift-24",
+          "supports": "Toleo la kitaaluma linalotegemea chapa ya awali ya 1895, dibaji kur. III–IV: linaandika huduma binafsi kama chanzo cha visa, uteuzi wa kulinda utambulisho wa wagonjwa na kukiri kwa waandishi kwamba ushahidi ulikuwa mdogo. Si ushahidi wa sababu au ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "reference_links": [
+        {
+          "title": "Watson (1913) – Psychology as the Behaviorist Views It",
+          "url": "https://doi.org/10.1037/h0074428",
+          "supports": "Maandishi ya msingi kuhusu utafiti wa tabia unaotegemea mambo yanayoonekana; tarehe ya uchapishaji na mkabala wa kitabia wa awali.",
+          "canonical_claim_ids": [
+            "fti-10"
+          ],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Harvard – B. F. Skinners operante forskning",
+          "url": "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "supports": "Hali za kimajaribio za kujifunza, uimarishaji, kurekodi tabia na muktadha wa kihistoria.",
+          "canonical_claim_ids": [
+            "fti-11",
+            "fti-12"
+          ],
+          "canonical_source_ids": [
+            "src-harvard-skinner"
+          ]
+        },
+        {
+          "title": "B. F. Skinner Foundation – Science and Human Behavior (1953)",
+          "url": "https://www.bfskinner.org/publications/books/",
+          "supports": "Uthibitisho wa kibibliografia wa kitabu kikuu cha mtafiti, si ushahidi huru wa ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "reference_links": [
+        {
+          "title": "William James (1890) – The Principles of Psychology, historisk originaltekst",
+          "url": "https://psychclassics.yorku.ca/James/Principles/",
+          "supports": "Msingi wa kihistoria wa maelezo ya James kuhusu uzoefu wa ndani na mkondo wa ufahamu. Si jaribio la kisasa la neurofiziolojia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baars (2005) – Global Workspace Theory of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "supports": "Baars anaeleza maendeleo ya nadharia yake kuanzia kitabu cha 1988 na utabiri kuhusu upatikanaji wa taarifa kwa ufahamu. Mapitio ya kinadharia pekee hayathibitishi uhalali wa jumla.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Naccache (2001) – Towards a Cognitive Neuroscience of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "supports": "Mapitio ya kinadharia na kiempiria ya nafasi ya kazi ya kimataifa ya neva na upatikanaji wa taarifa zinazoweza kuripotiwa kwa ufahamu; si hitimisho kuhusu aina zote za uzoefu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Changeux (2011) – Experimental and Theoretical Approaches to Conscious Processing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "supports": "Mapitio ya mbinu za kufunika vichocheo, mahusiano ya neurofiziolojia na tafsiri pinzani za upatikanaji wa taarifa kwa ufahamu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stanford Encyclopedia – Consciousness, canonical fagverksanker",
+          "url": "https://plato.stanford.edu/entries/consciousness/",
+          "supports": "Chanzo cha marejeo cha kutofautisha mitazamo na kutambua mifumo pinzani ya dhana; hakithibitishi nadharia moja.",
+          "canonical_claim_ids": [
+            "fti-04",
+            "fti-24"
+          ],
+          "canonical_source_ids": [
+            "src-sep-consciousness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "reference_links": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy – Cognitive Science",
+          "url": "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "supports": "Mabadiliko ya kihistoria kuelekea utambuzi, uwakilishi wa kiakili, majaribio na upimaji wa modeli.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Salk Library – Neisser, Cognitive Psychology (1967)",
+          "url": "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239",
+          "supports": "Nyaraka za kibibliografia za kazi kuu ya Neisser; si ushahidi wa ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "reference_links": [
+        {
+          "title": "APA Dictionary – humanistisk perspektiv (Maslow og Rogers)",
+          "url": "https://dictionary.apa.org/humanistic-perspective",
+          "supports": "Inaeleza dhana za kibinadamu kuhusu uzoefu, uhuru wa kuchagua na ukuaji, na kuwaunganisha Maslow na Rogers na mapokeo hayo. Fasili ya taaluma, si ushahidi wa ufanisi wa kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Carl Rogers (1957) – The Necessary and Sufficient Conditions of Therapeutic Personality Change",
+          "url": "https://doi.org/10.1037/h0045357",
+          "supports": "Makala ya awali kuhusu dhahania ya Rogers juu ya kuelewa hisia za mwingine, kukubalika bila masharti na uhusiano wa kitiba; dai la kihistoria la kinadharia, si ushahidi wa mwisho wa ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Abraham Maslow (1943) – A Theory of Human Motivation",
+          "url": "https://doi.org/10.1037/h0054346",
+          "supports": "Chapisho la msingi la nadharia ya motisha ya Maslow. Mwaka na kazi vinaweza kuthibitishwa; mpangilio wa mahitaji unaotumika kwa wote au ufanisi wa kitabibu hautokani na bibliografia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "APA Handbook of Humanistic and Existential Psychology (2026)",
+          "url": "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology",
+          "supports": "Inaandika uwanja hai wa utafiti wenye mitazamo ya kihistoria, kinadharia, kitaamuli na kimatumizi; uchapishaji hauthibitishi usahihi wa dhahania zote za kibinadamu.",
+          "canonical_claim_ids": [
+            "fti-16"
+          ],
+          "canonical_source_ids": [
+            "src-apa-humanistic-handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "reference_links": [
+        {
+          "title": "McCrae og John (1992) – An Introduction to the Five-Factor Model and Its Applications",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "supports": "Makala iliyopitiwa na wataalamu wenza kuhusu vipimo vitano vipana, muundo wa sifa, uchanganuzi wa vipengele na upeo wa kinadharia; inaeleza vipimo, si aina tano za utu.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pubmed-ffm"
+          ]
+        },
+        {
+          "title": "Widiger og Crego (2019) – The Five Factor Model of Personality Structure: An Update",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "supports": "Taarifa mpya iliyopitiwa na wataalamu wenza kuhusu maeneo matano ya sifa na tofauti zake ndogo. Inaunga mkono modeli ya vipimo endelevu, si utambuzi wa kitabibu au uwekaji wa lebo kwa watu.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pmc-ffm"
+          ]
+        },
+        {
+          "title": "Ashton og Lee (2007) – HEXACO som alternativ til femfaktormodellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18453460/",
+          "supports": "Mjadala uliopitiwa na wataalamu wenza kuhusu muundo wa modeli ya vipengele sita na faida zake zinazopendekezwa za maelezo; unaonyesha mbadala unaofaa, si kwamba HEXACO daima ndiyo bora.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "reference_links": [
+        {
+          "title": "Spearman (1904) – General Intelligence, Objectively Determined and Measured",
+          "url": "https://www.jstor.org/stable/1412107",
+          "supports": "Utafiti wa awali wa mabadiliko yanayohusiana na tafsiri ya kipengele cha jumla. Utendaji unaohusiana kitakwimu hauonyeshi maelezo moja kamili ya uwezo wa binadamu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach (1951) – Coefficient Alpha and the Internal Structure of Tests",
+          "url": "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "supports": "Rekodi ya chapisho la awali kuhusu mgawo wa alfa na muundo wa ndani wa kipimo. Mgawo pekee hauthibitishi uhalali wa dhana.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach og Meehl (1955) – Construct Validity in Psychological Tests",
+          "url": "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "supports": "Maandishi ya msingi ya kihistoria yanayofafanua uhalali wa dhana kama hoja inayotegemea aina kadhaa za ushahidi, si kigezo kimoja cha kukubalika.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing (2014) – kanonisk kilde",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "Viwango vya marejeo vya elimu kuhusu uhalali, haki, upatikanaji na uwajibikaji katika kutafsiri vipimo.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "reference_links": [
+        {
+          "title": "Gross (1998) – The Emerging Field of Emotion Regulation",
+          "url": "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "supports": "Mapitio ya kihistoria yanayotambulisha hatua tano za udhibiti wa modeli ya mchakato. Muunganiko wa kinadharia si kipimo cha jumla cha modeli.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (1998) – Antecedent- and Response-Focused Emotion Regulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "supports": "Jaribio la awali la maabara lenye washiriki 120, hisia za kuchukizwa zilizochochewa na filamu, na vipimo vya taarifa binafsi, uchunguzi na fiziolojia. Haliwezi kuhamishwa moja kwa moja kwa hisia zote.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (2002) – Emotion Regulation: Affective, Cognitive, and Social Consequences",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "supports": "Mapitio ya utafiti kuhusu kutathmini upya na kuzuia usemi wa hisia na matokeo yanayowezekana kwa uzoefu, tabia na utendaji wa kijamii; si ufanisi wa matibabu ya kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Neuroscience – Emotions and the Brain (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10917/",
+          "supports": "Chanzo cha marejeo cha elimu kuhusu hisia kama mwingiliano wa mifumo kadhaa ya neva, uzoefu wa ndani na miitikio ya mwili; si uthibitisho maalumu wa modeli ya Gross.",
+          "canonical_claim_ids": [
+            "fti-19"
+          ],
+          "canonical_source_ids": [
+            "src-ncbi-emotions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "reference_links": [
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty: Heuristics and Biases",
+          "url": "https://doi.org/10.1126/science.185.4157.1124",
+          "supports": "Makala ya msingi kuhusu urahisi wa kukumbuka mifano, kufanana na mfano wa kawaida na thamani ya kuanzia katika hukumu chini ya kutokuwa na uhakika; matokeo yanahusu kazi za kimajaribio zilizofafanuliwa.",
+          "canonical_claim_ids": [
+            "kfa-13"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Berthet (2021) – The Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "Mapitio na tafiti za kiempiria za matatizo ya uthabiti na mazingira katika vipimo vya upendeleo wa mtu binafsi; zinaunga mkono tahadhari katika kutoa makisio ya binafsi kutokana na kazi moja.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        },
+        {
+          "title": "Tversky og Kahneman (1981) – The Framing of Decisions and the Psychology of Choice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "supports": "Makala ya msingi kuhusu namna ya kuwasilisha chaguo na mabadiliko ya mapendeleo; inaonyesha uhusiano wa kinadharia wa mfano wa kudhaniwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gigerenzer og Gaissmaier (2011) – Heuristic Decision Making",
+          "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+          "supports": "Mapitio yaliyopitiwa na wataalamu wenza kuhusu njia za mkato zinazofaa mazingira na urazini unaolingana na mazingira kama programu mbadala ya utafiti; hayathibitishi ubora wa jumla.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "reference_links": [
+        {
+          "title": "Baddeley og Hitch (1974) – Working Memory",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "supports": "Sura ya awali yenye majaribio ya mahitaji ya kumbukumbu ya wakati mmoja, kufikiri kwa mantiki na kuelewa lugha; muhtasari unapatikana, maandishi kamili hayajakaguliwa upya.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2000) – The Episodic Buffer: A New Component of Working Memory?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "supports": "Pendekezo la kihistoria la kipengele cha nne na kuunganisha taarifa katika kumbukumbu tendaji; upanuzi wa modeli, si uthibitisho wa mwisho.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2012) – Working Memory: Theories, Models, and Controversies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "supports": "Mapitio ya mtazamo wa vipengele vingi na modeli mbadala, pamoja na mipaka ya kutumia kazi za maabara katika maisha ya kila siku.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Attention System of the Human Brain: 20 Years After – kanonisk fagverk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/",
+          "supports": "Msingi wa marejeo wa mwingiliano wa umakini, udhibiti na kumbukumbu tendaji, si uthibitisho maalumu wa modeli ya Baddeley na Hitch.",
+          "canonical_claim_ids": [
+            "kfa-07"
+          ],
+          "canonical_source_ids": [
+            "src-attention-system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "reference_links": [
+        {
+          "title": "Gibson (1979) – The Ecological Approach to Visual Perception, historisk bibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "supports": "Mapitio ya kihistoria yaliyopitiwa na wataalamu wenza kuhusu nadharia ya kimazingira ya Gibson na kitabu cha 1979, pamoja na ukosoaji wa modeli za uwakilishi. Si kitabu kamili cha awali.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Walsh mfl. (2020) – Evaluating the Neurophysiological Evidence for Predictive Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "supports": "Mapitio ya marejeo ya mbinu yaliyopitiwa na wataalamu wenza yanayojadili Helmholtz, utabiri wa neva na modeli mbadala.",
+          "canonical_claim_ids": [
+            "kfa-02"
+          ],
+          "canonical_source_ids": [
+            "src-predictive-perception"
+          ]
+        },
+        {
+          "title": "How Visual Spatial Attention Alters Perception – kanonisk review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "supports": "Inaandika jinsi umakini katika kazi maalumu unavyoweza kuathiri utambuzi wa kuona bila kupima mchakato wa jumla wa makisio.",
+          "canonical_claim_ids": [
+            "kfa-01",
+            "kfa-05"
+          ],
+          "canonical_source_ids": [
+            "src-attention-perception"
+          ]
+        },
+        {
+          "title": "Stanford Encyclopedia – Perception and mental representations",
+          "url": "https://plato.stanford.edu/entries/perception-problem/",
+          "supports": "Muktadha wa kifalsafa na wa dhana wa utambuzi wa hisi na uwakilishi wa kiakili, si uthibitisho wa kimajaribio.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "reference_links": [
+        {
+          "title": "Heider (1958) – The Psychology of Interpersonal Relations",
+          "url": "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "supports": "Kazi ya awali yenye sura za kihistoria kuhusu sababu, matendo, nia na hali; katalogi inaandika kitabu, si athari za kiempiria za baadaye.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty",
+          "url": "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "supports": "Makala ya msingi kuhusu hukumu chini ya kutokuwa na uhakika; inahusishwa na maelezo ya njia za mkato pekee, si maisha yote ya kila siku.",
+          "canonical_claim_ids": [
+            "kfa-17"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Heuristic Decision Making in Medicine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "supports": "Mapitio ya marejeo kuhusu njia za mkato na urazini unaolingana na mazingira, yanayoonyesha kwamba kurahisisha hakumaanishi lazima kukosea.",
+          "canonical_claim_ids": [
+            "kfa-10"
+          ],
+          "canonical_source_ids": [
+            "src-heuristics"
+          ]
+        },
+        {
+          "title": "A Review and Analysis of Habit in Understanding Behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "supports": "Utafiti wa marejeo kuhusu kurudia, mazingira na mahusiano ya kichocheo na mwitikio; unaunga mkono uchambuzi wa tabia bila kuwaainisha watu.",
+          "canonical_claim_ids": [
+            "kfa-17",
+            "kfa-18"
+          ],
+          "canonical_source_ids": [
+            "src-habit-review"
+          ]
+        },
+        {
+          "title": "Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "Ukosoaji wa mbinu kuhusu uthabiti wa vipimo na kutoa hitimisho pana kupita kiasi kutoka matokeo ya kipimo kimoja kuhusu tofauti thabiti za watu.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "reference_links": [
+        {
+          "title": "Folkman, Lazarus mfl. (1986) – Dynamics of a Stressful Encounter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "supports": "Utafiti wa msingi unaochunguza mahusiano kati ya tathmini ya msingi, nafasi za kukabiliana na hali zinazohisiwa, mikakati ya kukabiliana na matokeo. Unaunga mkono tathmini ya msongo katika modeli ya mwingiliano ndani ya mipaka ya mpangilio wa utafiti.",
+          "canonical_claim_ids": [
+            "kfa-26"
+          ],
+          "canonical_source_ids": [
+            "src-stress-appraisal"
+          ]
+        },
+        {
+          "title": "WHO – Stress (helseinformasjon)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+          "supports": "Utangulizi wa kitaalamu wa miitikio ya kimwili na kisaikolojia ya msongo na tofauti za watu. Ukurasa wa WHO hauthibitishi mchakato mmoja maalumu wa kinadharia.",
+          "canonical_claim_ids": [
+            "kfa-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-stress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "reference_links": [
+        {
+          "title": "Early Childhood Attachment Stability and Change – metaanalyse (2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "supports": "Opie na wenzake: chapisho la mtandaoni la 2020, katika juzuu ya jarida ya 2021. Uchanganuzi-jumuishi wa vipimo vinavyotegemea Hali Isiyozoeleka katika utoto wa mapema (uthabiti wa salama/isiyo salama r = 0.28; kappa ya makundi manne = 0.23), wenye dalili za upendeleo wa uchapishaji. Hauwezi kutumiwa kumwainisha mtu kutoka tukio moja.",
+          "canonical_claim_ids": [
+            "uol-04",
+            "uol-05",
+            "uol-06"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-early-meta"
+          ]
+        },
+        {
+          "title": "Pinquart, Feussner og Ahnert (2013) – Meta-analytic Evidence for Stability in Attachments",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+          "supports": "Uchanganuzi-jumuishi kutoka utotoni hadi mwanzo wa utu uzima (takriban vipimo 21,000 vya kushikamana), unaoonyesha uthabiti wa wastani na tofauti kubwa za muda na mazingira; si utabiri wa maisha ya mtu.",
+          "canonical_claim_ids": [
+            "uol-05",
+            "uol-26"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-lifespan-meta"
+          ]
+        },
+        {
+          "title": "Rosmalen mfl. (2015) – opprinnelsen til Ainsworths Strange Situation",
+          "url": "https://doi.org/10.1002/jhbs.21729",
+          "supports": "Makala ya kihistoria kuhusu maendeleo ya zana, vitangulizi vyake na mazingira ya utafiti; inaongezea uchanganuzi-jumuishi wa uthabiti lakini si utambuzi binafsi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome – Bowlby, The Nature of the Child's Tie to his Mother (1958)",
+          "url": "https://wellcomecollection.org/works/ebjjsja2",
+          "supports": "Rekodi ya kihistoria ya maktaba ya makala ya awali ya Bowlby; bibliografia, si ushahidi wa muda mrefu wa athari.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – Attachment, exploration and separation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "supports": "Chapisho la awali la utafiti wa uchunguzi unaohusiana na Hali Isiyozoeleka (Child Development 41:49–67); rekodi inathibitisha mapokeo ya mbinu, si matumizi ya utambuzi wa kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Blehar, Waters og Wall – Patterns of Attachment",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+          "supports": "Mchapishaji anaeleza uchunguzi, mbinu na uchambuzi wa utafiti wa Baltimore. Mchapishaji wa sasa anataja 1979, bibliografia nyingine 1978; tofauti ya tarehe, si tafiti mbili tofauti za awali.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958), The Nature of the Child's Tie to His Mother – PubMed originalbibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+          "supports": "Chapisho la awali la 1958, Int J Psychoanal 39(5):350–373; hakuna muhtasari PubMed. Maandishi yana dhana ya mlezi na vipengele vitano vya tabia vya kudhaniwa, si utambuzi binafsi au jaribio la nasibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970), Child Development originalutgave hos JSTOR",
+          "url": "https://www.jstor.org/stable/1127388",
+          "supports": "Bibliografia ya awali ya JSTOR na nakala ya makala: N = 56, sampuli ndogo 23 + 33, vipindi vinane; uthabiti ulichunguzwa kwa sampuli ndogo za 4/8/14. Data za kihistoria zilihusu watoto weupe wa tabaka la kati pekee.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – full originalartikkel s. 49–67, lesbar reproduksjon",
+          "url": "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "supports": "Nakala ya kurasa 20 kutoka upande wa tatu ya chapa ya awali ya JSTOR, Child Development 41:49–67; namba za kurasa, Jedwali 1 na michoro zilikaguliwa dhidi ya PubMed/JSTOR. Uk. 53: watoto 56/23 + 33; uk. 54: uchunguzi wa pamoja wa visa 4 na alama za marudio kwa 8; uk. 56: alama za kijamii kwa 14 na mwongozo uliohifadhiwa NAPS 00762; kur. 64–65: tahadhari kuhusu kutafsiri vipimo vifupi na kupima nguvu ya kushikamana. Nakala haijahifadhiwa na mchapishaji na mwongozo wa NAPS haujasomwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Bell og Stayton (1969) – ERIC ED056742, opprinnelig forskningsmanuskript",
+          "url": "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+          "supports": "Hati ya utafiti ya kurasa 38 ya Julai 1969, skani ya ERIC ya kurasa 39 za PDF yenye jalada tofauti. Mbinu na vigezo vya uainishaji (kur. zilizochapishwa 4–8) vinaeleza A/B/C, makundi madogo manane na data za uchunguzi wa nyumbani kwa watoto 23 tu kati ya 56; mjadala (kur. 26–27) unakataa kupanga watoto kwa nguvu ya kushikamana. Si NAPS 00762 wala si lazima iwe sawa na sura iliyohaririwa ya 1971.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome Collection – Bowlbys arkivkopi av Ainsworth, Bell og Staytons manuskript, ca. 1969",
+          "url": "https://wellcomecollection.org/works/r7t3nned",
+          "supports": "Katalogi huru ya kumbukumbu ya rasimu za hati katika nyaraka za Bowlby PP/BOW/J.1/13 za takriban 1969. Toleo la Wellcome halijakaguliwa ukurasa kwa ukurasa; katalogi inatoa ushahidi tofauti wa kuwapo kwa rasimu pekee.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Routledge – Patterns of Attachment, 2015 Classic Edition med appendiks I–III",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+          "supports": "Maelezo ya kitabu ya mchapishaji yanaandika viambatisho vya maagizo kwa mama, usimbaji wa marudio na alama za tabia ya kijamii. Orodha ya yaliyomo ya 2015 inaviweka katika kur. zilizochapishwa 316, 319 na 336. Kitabu kamili hakijapitiwa na ulinganifu na NAPS 00762 haujakaguliwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment, 2015 – kontrollert bokutdrag og innholdsfortegnelse",
+          "url": "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "PDF ya kurasa 148 kwenye tovuti ya upande wa tatu Mindsplain ina maelezo ya viambatisho vipya katika dibaji ya 2015, orodha ya yaliyomo na taarifa kwamba viambatisho I–III vinahusu utaratibu na usimbaji. Haina kurasa zilizochapishwa 316–355 za viambatisho na haiwezi kuthibitisha kanuni maalumu za usimbaji.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment (2015 Classic Edition) – originalforord fra 1978 og nytt forord, faktisk lest",
+          "url": "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "Dondoo la kurasa 148 kutoka upande wa tatu lenye dibaji nzima ya 1978 (kur. xxxvii–xlvi) na dibaji ya 2015. Ukaguzi wa moja kwa moja wa kurasa xli (hakuna jaribio la nasibu wala udhibiti wa mpangilio), xliii–xliv (tahadhari kwa tamaduni tofauti; sampuli 106 na aina tatu za uchambuzi/usimbaji), na uk. x wa dibaji ya 2015 (mizani ya uchunguzi wa nyumbani iliyochapishwa tena). Sura 2/3 na viambatisho I–III hazijasomwa; NAPS 00762 haijalinganishwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Everett Waters (2002) – The Ainsworth Strange Situation, kodingsveiledning og klassifikasjon",
+          "url": "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+          "supports": "PDF ya kurasa 18 kwenye tovuti ya utafiti ya Chuo Kikuu cha Stony Brook. Uk. 1 unahusisha maelezo ya usimbaji na Ainsworth na wenzake (1978), ukiyatofautisha na maoni na matriki ya ufanano ya Waters (2002). Uk. 1: mizani minne ya pointi saba ya kukutana tena, video, makubaliano ya wataalamu na kurekebisha utaratibu kulingana na dhiki ya mtoto. Uk. 11: ushahidi wa tabia unaoelekeza kwenye hitimisho moja na uwezekano wa kutouainisha. Uk. 14: kundi D liko wazi nje ya mfumo wa awali. Hati si NAPS 00762.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958) – full 24-siders originaltrykk-reproduksjon, International Journal of Psycho-Analysis",
+          "url": "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf",
+          "supports": "Nakala ya chapa ya awali ya The Nature of the Child's Tie to His Mother, 39:350–373, iliyokaguliwa kibibliografia dhidi ya PubMed na Wellcome. Uk. 350 tanbihi 2 inafafanua mama kama mlezi halisi; kur. 350–351 zinaeleza nadharia nne pinzani na vipengele vitano vya tabia vya kudhaniwa; kur. 365–366 zinasema mkabala wa etholojia bado ni dhahania isiyopimwa; uk. 370 unafafanua monotropia kama maelezo, si sababu. Hati kamili inapatikana, kurasa muhimu zimekaguliwa kwa kuona; hakuna utafiti tofauti wa kitakwimu au uthibitishaji kamili huru wa mbinu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "reference_links": [
+        {
+          "title": "Bandura, Ross og Ross (1961) – Transmission of Aggression Through Imitation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "supports": "Utafiti wa msingi wa uchunguzi na kuiga kwa watoto katika jaribio lenye upeo mdogo. Unaandika historia ya utafiti wa mifano ya tabia, si athari za moja kwa moja katika kila mazingira ya shule na familia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bandura (1977) – Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+          "supports": "Makala ya awali kuhusu imani katika uwezo binafsi kama mchakato wa kinadharia. Uchapishaji pekee hauthibitishi utabiri au sababu kwa kila tendo la mtu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "reference_links": [
+        {
+          "title": "Deci (1971) – Effects of Externally Mediated Rewards on Intrinsic Motivation",
+          "url": "https://doi.org/10.1037/h0030644",
+          "supports": "Utafiti wa awali wenye majaribio mawili ya maabara na utafiti mmoja katika mazingira halisi kuhusu zawadi na hamu ya kazi. Matokeo yanahusu hali maalumu na hayathibitishi kwamba zawadi zote hupunguza motisha.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Deci og Ryan (2000) – The 'What' and 'Why' of Goal Pursuits",
+          "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+          "supports": "Maandishi muhimu ya kihistoria kuhusu uhuru wa kuchagua, uwezo na kuwa sehemu ya jamii, pamoja na tofauti kati ya aina za udhibiti wa nje. Dhana za modeli hazitoi zenyewe ushahidi wa kisababishi kwa kila mazingira ya elimu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ryan og Deci (2020) – Intrinsic and Extrinsic Motivation",
+          "url": "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "supports": "Mapitio yanayoeleza kwa nini motisha ya nje inaweza kuwa ya kujitawala kwa viwango tofauti na jinsi msaada wa uhuru wa kuchagua unavyofanya kazi katika elimu. Muhtasari wa kinadharia, si jaribio moja la matokeo.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Student Motivation and Associated Outcomes – metaanalyse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+          "supports": "Uchanganuzi-jumuishi wa aina za motisha ya wanafunzi na mahusiano yake na mafanikio, kuendelea kujitahidi na ustawi. Mahusiano ya uchunguzi hayapaswi kusomwa kama maelezo ya jumla ya kisababishi kwa mtu.",
+          "canonical_claim_ids": [
+            "uol-13"
+          ],
+          "canonical_source_ids": [
+            "src-student-motivation"
+          ]
+        },
+        {
+          "title": "Pathways to Student Motivation – forskningsoversikt",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35330866/",
+          "supports": "Chanzo cha mahusiano kati ya msaada wa uhuru wa kuchagua, uwezo, kuwa sehemu ya jamii na motisha shuleni. Hoja inahusu mazingira ya elimu, si kipimo cha jumla cha thamani au uwezo wa wanafunzi.",
+          "canonical_claim_ids": [
+            "uol-14"
+          ],
+          "canonical_source_ids": [
+            "src-motivation-pathways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "reference_links": [
+        {
+          "title": "Ebbinghaus (1885) – Über das Gedächtnis",
+          "url": "https://www.loc.gov/item/e11000616/",
+          "supports": "Toleo la awali linathibitisha kwamba Ebbinghaus alifanya kumbukumbu kuwa mada ya uchunguzi wa kimajaribio. Mbinu zake za kihistoria hazipimi moja kwa moja ufundishaji wa kisasa darasani.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Roediger og Karpicke (2006) – Test-Enhanced Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "supports": "Utafiti wa msingi unaolinganisha vipimo vya kujikumbusha na kusoma tena nyenzo za kujifunza kwa vipindi tofauti vya uhifadhi. Athari ya jaribio ina mipaka ya nyenzo na hali maalumu za kipimo.",
+          "canonical_claim_ids": [
+            "uol-10"
+          ],
+          "canonical_source_ids": [
+            "src-retrieval-practice"
+          ]
+        },
+        {
+          "title": "Cepeda mfl. (2006) – Distributed Practice in Verbal Recall Tasks",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "supports": "Muunganiko wa kitakwimu wa mazoezi yaliyotenganishwa kwa muda katika kazi za kumbukumbu ya maneno, pamoja na umuhimu wa nafasi kati ya vipindi na muda unaokusudiwa wa uhifadhi. Hauamuru nafasi moja bora kwa maarifa yote.",
+          "canonical_claim_ids": [
+            "uol-11"
+          ],
+          "canonical_source_ids": [
+            "src-spacing"
+          ]
+        },
+        {
+          "title": "Karpicke og Roediger (2008) – The Critical Importance of Retrieval for Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+          "supports": "Jaribio la kujikumbusha msamiati wa lugha ya kigeni na uhifadhi baada ya muda. Linaonyesha matokeo maalumu ya kujifunza, si kwamba kila jaribio au chemsha bongo katika kila hali huboresha kujifunza.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "reference_links": [
+        {
+          "title": "Erikson (1968) – Identity: Youth and Crisis",
+          "url": "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "supports": "Nyaraka za kibibliografia za kazi ya awali kuhusu utambulisho na ukuaji wa kisaikolojia na kijamii; rekodi ya kitabu haithibitishi matumizi ya jumla ya kiempiria.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Development and Validation of Ego-Identity Status",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "supports": "Utafiti wa awali wa 1966 unaotambulisha modeli ya hali za utambulisho. Muundo wa sampuli na mbinu ya mahojiano lazima uzingatiwe wakati wa kutoa hitimisho pana.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Abstract og designinformasjon hos APA",
+          "url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "supports": "Muhtasari uliosajiliwa wa chapisho la awali unaeleza wanafunzi 86 wa kiume, mahojiano na vipimo vilivyochunguzwa. Si msingi wa utambuzi wa mtu kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Branje mfl. (2021) – Dynamics of Identity Development in Adolescence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34820948/",
+          "supports": "Muunganiko wa marejeo wa elimu kuhusu kukomaa, uthabiti, mabadiliko, mahusiano na mipito ya maisha, pamoja na mipaka ya utabiri binafsi.",
+          "canonical_claim_ids": [
+            "uol-22",
+            "uol-23",
+            "uol-25"
+          ],
+          "canonical_source_ids": [
+            "src-identity-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "reference_links": [
+        {
+          "title": "Tajfel, Billig, Bundy og Flament (1971) – Social Categorization and Intergroup Behaviour",
+          "url": "https://doi.org/10.1002/ejsp.2420010202",
+          "supports": "Tafiti za awali za uainishaji na kupendelea kundi la mtu katika kazi za ugawaji katika makundi yaliyoundwa kwa vigezo vidogo. Kitangulizi cha kihistoria, si ushahidi wa kila dai la baadaye la nadharia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "Mapitio yaliyopitiwa na wataalamu wenza kuhusu kanuni, utambulisho wa kundi na ushawishi wa kijamii, pamoja na mambo ya kimazingira yanayobadili athari. Hayaungi mkono fikra za jumla kuhusu watu binafsi.",
+          "canonical_claim_ids": [
+            "sns-01"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Sherif mfl. (1954/1961) – Intergroup Conflict and Cooperation, forskningsdesign",
+          "url": "https://www.yorku.ca/pclassic/Sherif/chap2.htm",
+          "supports": "Kazi ya msingi iliyowekwa kidijitali ya migogoro kati ya makundi, ushirikiano na malengo pinzani; inaandika programu tofauti ya uchambuzi, si matokeo ya kila kundi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "konformitet",
+      "reference_links": [
+        {
+          "title": "Solomon Asch (1956) – Studies of Independence and Conformity",
+          "url": "https://doi.org/10.1037/h0093718",
+          "supports": "Majaribio ya awali ya shinikizo la kundi na majibu katika hali maalumu za maabara. Kurudia tafiti, matumizi katika tamaduni nyingine na mazingira ya kisasa ya mtandao yanahitaji maandiko tofauti.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "Mapitio yanayolinganisha utambulisho wa kijamii na ushawishi wa kanuni na taarifa, yakijadili kutotambulishwa na mazingira. Yanaunga mkono utambulisho wa kundi kama jambo linalobadili athari, si utii wa jumla.",
+          "canonical_claim_ids": [
+            "sns-06"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Bond og Smith (1996) – Culture and Conformity, metaanalyse",
+          "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+          "supports": "Uchanganuzi-jumuishi wa tafiti 133 za aina ya Asch katika nchi 17 unaochunguza tofauti za wakati na utamaduni; tafiti zinahusu kazi maalumu, si viwango vya jumla vya mtu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "reference_links": [
+        {
+          "title": "Weiss (1973) – Loneliness, NLM Catalog",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "supports": "Nyaraka za kibibliografia za kazi ya awali kuhusu kutengwa kihisia na kijamii; katalogi si utafiti mpya wa sababu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baumeister og Leary (1995) – The Need to Belong",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "supports": "Mapitio ya awali ya utafiti wa mahusiano chanya ya kudumu kama motisha ya binadamu; muunganiko wenye mipaka ya kinadharia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Social Connection",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "supports": "Chanzo cha marejeo cha fasili za upweke unaohisiwa, kutengwa kijamii kunakopimika na ubora wa mahusiano ya kijamii.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26"
+          ],
+          "canonical_source_ids": [
+            "src-who-social-connection"
+          ]
+        },
+        {
+          "title": "WHO – Commission on Social Connection",
+          "url": "https://www.who.int/publications/b/79027",
+          "supports": "Ripoti ya marejeo kuhusu mahusiano ya kijamii katika afya ya umma; tathmini ya uingiliaji si utambuzi wa mtu.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26",
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-who-commission"
+          ]
+        },
+        {
+          "title": "Loneliness Interventions – Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/",
+          "supports": "Mapitio ya uingiliaji na vipimo, yenye tofauti za athari na mbinu; hayathibitishi moja kwa moja ufanisi wa kila mahali pa kukutana.",
+          "canonical_claim_ids": [
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-loneliness-interventions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "reference_links": [
+        {
+          "title": "Goffman (1963) – Stigma: Notes on the Management of Spoiled Identity",
+          "url": "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "supports": "Nyaraka za kibibliografia za kitabu cha awali cha 1963 kuhusu utambulisho wa kijamii na kushughulikia kushushwa thamani; katalogi pekee haithibitishi kiwango cha sasa cha unyanyapaa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Link og Phelan (2001) – Conceptualizing Stigma",
+          "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "supports": "Mapitio ya kinadharia yaliyopitiwa na wataalamu wenza yanayofafanua vipengele vya unyanyapaa na umuhimu wa mamlaka ya kijamii; muunganiko, si jaribio moja lililodhibitiwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Mental Illness Stigma: Concepts, Consequences and Initiatives – World Psychiatry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "supports": "Chanzo cha marejeo cha elimu kuhusu unyanyapaa, ubaguzi na viwango vya uchambuzi; kinafafanua upeo wa nadharia, si sifa za watu waliotajwa.",
+          "canonical_claim_ids": [
+            "sns-19"
+          ],
+          "canonical_source_ids": [
+            "src-stigma-framework"
+          ]
+        },
+        {
+          "title": "Structural Stigma and Health Inequalities – Social Science & Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27977256/",
+          "supports": "Mapitio ya jinsi sheria, kanuni na mpangilio wa taasisi vinavyoweza kuchangia unyanyapaa wa kimuundo. Uhusiano wa kimuundo si ushahidi wa nia ya mtu.",
+          "canonical_claim_ids": [
+            "sns-22"
+          ],
+          "canonical_source_ids": [
+            "src-structural-stigma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "Chapisho la awali la Septemba 1944 kuhusu miitikio mikali ya huzuni ya kufiwa, lililopitiwa kibibliografia; uchunguzi wa kihistoria wa kitabibu, si utafiti wa kisasa wa kundi linalowakilisha jamii.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements of Immediate and Mid-Term Mass Trauma Intervention",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Muunganiko wa kihistoria wa kanuni tano za ufuatiliaji wa kisaikolojia na kijamii baada ya kiwewe kikubwa; msingi wake ni makubaliano ya wataalamu, si hakikisho la ufanisi wa jumla.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Chanzo cha marejeo cha athari za wakati mmoja za migogoro kwa jamii, hali za maisha, afya ya akili na huduma.",
+          "canonical_claim_ids": [
+            "tkr-13"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Utøya 22. juli, tredje intervjurunde",
+          "url": "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "supports": "Utafiti wa muda mrefu wa Norway wa marejeo unaoangazia tofauti za miitikio, msaada na huduma bila kuwapa watu waliotajwa utambuzi wa kitabibu.",
+          "canonical_claim_ids": [
+            "tkr-14"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-utoya3"
+          ]
+        },
+        {
+          "title": "22. juli-senteret – mandat",
+          "url": "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "supports": "Jukumu la marejeo la kuweka nyaraka, kukumbuka na kuelimisha, lililotofautishwa wazi na tathmini ya kisaikolojia.",
+          "canonical_claim_ids": [
+            "tkr-15"
+          ],
+          "canonical_source_ids": [
+            "src-22july-mandate"
+          ]
+        },
+        {
+          "title": "Kollektiv traumeforskning – flernivå meta-syntese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41255188/",
+          "supports": "Mapitio ya karibuni ya marejeo ya mitazamo ya mahusiano, binafsi na kijamii-kitamaduni, si kipimo cha hatari ya mtu.",
+          "canonical_claim_ids": [
+            "tkr-23"
+          ],
+          "canonical_source_ids": [
+            "src-collective-resilience-meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resiliens",
+      "reference_links": [
+        {
+          "title": "Ann S. Masten (2001) – Ordinary Magic: Resilience Processes in Development",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "supports": "Makala ya kihistoria kuhusu mifumo ya ukuaji inayolinda na ustahimilivu kama michakato ya kawaida ya kukabiliana na hali, si nguvu ya maadili au kutoweza kushindwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Zalta mfl. (2021) – Social Support and Self-Reported PTSD Symptoms: Meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+          "supports": "Uchanganuzi-jumuishi wa mahusiano kati ya msaada wa kijamii na dalili za PTSD zilizoripotiwa na watu wazima waliokabiliwa na kiwewe; utofauti na mipangilio ya tafiti huweka mipaka kwa hitimisho la sababu na la mtu binafsi.",
+          "canonical_claim_ids": [
+            "tkr-20",
+            "tkr-24"
+          ],
+          "canonical_source_ids": [
+            "src-social-support-meta"
+          ]
+        },
+        {
+          "title": "Werner og Smith (1982) – Vulnerable, but Invincible",
+          "url": "https://wellcomecollection.org/works/wxaez2sy",
+          "supports": "Rekodi ya kibibliografia ya kitabu cha Werner na Smith cha 1982 cha McGraw-Hill kuhusu watoto na vijana wa Kauai. Kitabu hicho hakipaswi kutajwa kwa ufuatiliaji wa umri wa miaka 32. Mbinu na matokeo kamili bado hayajapitiwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1989) – dokumentert opptrykk av 1982-boken",
+          "url": "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+          "supports": "Katalogi ya chuo kikuu CiNii inatambua Adams, Bannister, Cox (1989), ISBN 0937431036, kama chapa mpya ya toleo la McGraw-Hill la 1982. Werner mwenyewe anataja miaka yote miwili katika marejeo ya makala yake ya 1997 ya Acta Paediatrica. Si utafiti mpya wa umri wa miaka 32; mbinu na matokeo kamili ya chapa mpya hayajakaguliwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Masten (2018) – Resilience Theory and Research on Children and Families",
+          "url": "https://doi.org/10.1111/jftr.12255",
+          "supports": "Muunganiko wa kihistoria uliopitiwa na wataalamu wenza wa ustahimilivu kama kukabiliana na hali ndani ya mifumo, si sifa moja dhahiri ya mtu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Australian Institute of Family Studies – Kauai Longitudinal Study",
+          "url": "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+          "supports": "Muhtasari wa umma wa utafiti kutoka Australia unaotambua Kauai Longitudinal Study ya 1955, kundi lake la watu 698 na mpangilio wa muda mrefu; unaandika historia ya utafiti, si athari za kisababishi za mambo yanayolinda.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – High-Risk Children in Young Adulthood, oppfølging til 32 år",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+          "supports": "Makala ya awali katika American Journal of Orthopsychiatry, 59:72–81. Ilichapishwa Januari 1989; muhtasari wa mchapishaji kuhusu kundi la Kauai la 1955 na mabadiliko ya mahusiano ya hatari na ulinzi kwa umri na jinsia. Hakuna uingiliaji wa kisababishi uliorekodiwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – Risk, resilience, and recovery – Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "supports": "Werner (1993), Development and Psychopathology 5:503–515 (metadata za mchapishaji na nakala inayosomeka ya maandishi ya awali): kundi la awali 698, hatari kubwa 201, njia za ustahimilivu 72, ufuatiliaji wa utu uzima kwa makundi 88/90/80%. Kur. 508–510 zinaeleza uchambuzi wa njia kwa vigezo fiche; kur. 513–514 zinaweka mipaka kuhusu uingiliaji ambao haukutathminiwa na matumizi katika tamaduni nyingine. Ufuatiliaji wa utu uzima na michoro vinaelekezwa kwa Werner na Smith (1992), si kitabu cha 1982; hakuna ushahidi wa athari ya jaribio la nasibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1982) – originalutgaven hos Google Books",
+          "url": "https://books.google.com/books?id=1YqZAAAAIAAJ",
+          "supports": "Ukaguzi huru wa bibliografia wa kichwa kamili, waandishi wote wawili, McGraw-Hill 1982, kurasa 229 na muhtasari mdogo wa yaliyomo. Hautoi ufikiaji wa sehemu nzima ya mbinu au majedwali ya awali.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – lesbar reproduksjon av originaltrykket",
+          "url": "https://www.scribd.com/document/799482252/Werner-1993",
+          "supports": "Nakala ya upande wa tatu ya kurasa zilizochapishwa 503–515, iliyolinganishwa na taarifa za kibibliografia za Cambridge. Kur. 508–510 zinaeleza uchambuzi wa njia fiche; kur. 513–514 zina tahadhari za mwandishi kuhusu athari za uingiliaji na matumizi katika tamaduni nyingine. Nakala haijathibitishwa na mchapishaji.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1992) – Overcoming the Odds, Cornell University Press",
+          "url": "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+          "supports": "Rekodi ya awali ya mchapishaji ya kitabu tofauti cha Werner na Smith cha 1992, inayoeleza watu 505 katika uchunguzi wa utu uzima. Mchapishaji anaorodhesha toleo la wazi lakini viambatisho kamili vya mbinu na michoro havijachunguzwa; N = 505 isichukuliwe moja kwa moja kuwa idadi ya jumla ya waliobaki.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "US National Library of Medicine – katalogomtale av Overcoming the Odds (1992)",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+          "supports": "Katalogi ya NLM inaeleza watu wazima 505 na kutaja 614 kama waliozaliwa, tofauti na 698 katika makala ya Werner ya 1993. Tofauti haijaelezwa kimetodolojia. Katalogi si uundaji huru wa hesabu ya waliopotea katika ufuatiliaji.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Lohmöller (1989) – Latent Variable Path Modeling with Partial Least Squares",
+          "url": "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+          "supports": "Maelezo ya Springer ya familia ya mbinu za PLS za Lohmöller. Werner (1993, uk. 508) anamnukuu Lohmöller (1984) kwa uchambuzi wa njia wenye vigezo fiche; kitabu hiki cha baadaye cha mbinu kinaonyesha muktadha wa kihistoria wa PLS, si utaratibu halisi wa makadirio au migawo ya Kauai.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – Children of the Garden Island, Scientific American",
+          "url": "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "supports": "Taarifa ya wakati huo ya utafiti wa Kauai na Emmy E. Werner katika Scientific American 260(4), kur. 106–111. Ukaguzi wa moja kwa moja kwa kuona wa nakala ya kurasa sita katika UNC Wilmington: uk. 106 unatofautisha mimba 2,203 na watoto waliozaliwa 1,963 wa 1954–1956 na kundi la watoto 698 wa 1955; uk. 110 unaripoti kupatikana kwa wanakundi 545 na 62 kati ya 72 wenye ustahimilivu wa hatari kubwa. Si hesabu iliyokaguliwa ya waliopotea wala kiambatisho cha 1992.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner, Bierman mfl. (1968) – tiårsoppfølging i Pediatrics",
+          "url": "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT",
+          "supports": "Muhtasari uliochapishwa awali na AAP, Pediatrics 42(1):112–127, unaeleza watoto 866 katika uchambuzi uliounganisha waliozaliwa 1955 na sampuli tofauti ya 1956. Data zilizosajiliwa, tathmini za walimu, vipimo, uchunguzi wa kisaikolojia na tathmini za mazingira zilitumika. Makala kamili haijakaguliwa; 866 si ukubwa wa kundi la 1955 (698).",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "reference_links": [
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Mapitio ya awali ya kanuni yaliyopitiwa na wataalamu wenza kuhusu usalama, utulivu, imani katika uwezo, mahusiano na matumaini; makubaliano na muunganiko, si jaribio moja la nasibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO mfl. (2011) – Psychological First Aid: Guide for Field Workers",
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "supports": "Mwongozo wa vitendo wa marejeo wa kusikiliza bila shinikizo, mahitaji halisi na msaada wa kijamii na wa vitendo. Si tiba ya kisaikolojia.",
+          "canonical_claim_ids": [
+            "tkr-08"
+          ],
+          "canonical_source_ids": [
+            "src-who-pfa"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Muktadha wa marejeo wa mgogoro kuhusu ulinzi wa kimwili, msaada wa vitendo na msaada wa viwango mbalimbali, si tathmini ya mtu.",
+          "canonical_claim_ids": [
+            "tkr-07",
+            "tkr-16"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Early Outreach to Survivors of 22 July 2011",
+          "url": "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/",
+          "supports": "Uchunguzi wa marejeo wa Norway wa msaada uliowafikia watu kwa kweli na mahitaji yasiyotimizwa baada ya mgogoro; si hakikisho la ufanisi kwa wote.",
+          "canonical_claim_ids": [
+            "tkr-09"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-outreach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "reference_links": [
+        {
+          "title": "Evan Stark (2007) – Coercive Control",
+          "url": "https://academic.oup.com/book/54159",
+          "supports": "Kitabu cha awali cha Oxford University Press kuhusu udhibiti wa kulazimisha kama mfumo wa kuzuia uhuru wa kutenda, kutenga na kutishia. Si kanuni ya ushahidi au utambuzi kwa mtu binafsi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "NKVTS – Fortsettelsesvold etter samlivsbrudd",
+          "url": "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "supports": "Utafiti wa karibuni wa marejeo wa Norway kuhusu matatizo na ubora wa maisha baada ya kutengana rasmi, bila kutoa hitimisho kwa kila kuvunjika kwa uhusiano.",
+          "canonical_claim_ids": [
+            "tkr-05"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-continuing-violence"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Chanzo cha marejeo cha kuelewa jinsi vitisho, hali za kijamii na huduma zenye mipaka zinavyoweza kuongeza matatizo na kupunguza usalama.",
+          "canonical_claim_ids": [
+            "tkr-04",
+            "tkr-21"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Traumer og posttraumatisk stresslidelse",
+          "url": "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/",
+          "supports": "Chanzo cha marejeo kinachoeleza kwamba miitikio isiyo maalumu pekee haithibitishi kukabiliwa na tukio au utambuzi wa kitabibu.",
+          "canonical_claim_ids": [
+            "tkr-06"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "reference_links": [
+        {
+          "title": "Kübler-Ross (1969) – On Death and Dying, historisk bakgrunn",
+          "url": "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "supports": "Taarifa ya kihistoria kuhusu kazi ya awali na mahojiano ya wagonjwa waliokuwa karibu kufa; mahojiano hayathibitishi hatua kama kanuni ya jumla.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (1999) – Dual Process Model of Coping with Bereavement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "supports": "Chapisho la awali la modeli ya michakato miwili: kupishana kati ya kuelekea hasara na kuelekea kujenga maisha upya. Pendekezo la kinadharia, si utaratibu wa jumla wa matibabu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (2010) – Dual Process Model: A Decade On",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "supports": "Taarifa mpya ya kitaaluma kuhusu maendeleo ya nadharia, changamoto za kiempiria na hitaji la vipimo makini zaidi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Grief and Bereavement: A Global Perspective",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+          "supports": "Chanzo cha marejeo cha elimu kuhusu tofauti za kitamaduni, huzuni ya kufiwa na huzuni inayoendelea. Kinaunga mkono mipaka ya matumizi ya jumla na tofauti kati ya huzuni ya kawaida na hali za kitabibu.",
+          "canonical_claim_ids": [
+            "tkr-10"
+          ],
+          "canonical_source_ids": [
+            "src-grief-global-review"
+          ]
+        },
+        {
+          "title": "Stroebe mfl. – Cautioning Health-Care Professionals on Stages of Grief",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/",
+          "supports": "Ukosoaji wa kihistoria na kimetodolojia wa mtazamo maarufu wa hatua za huzuni zinazofuatana kwa mstari; si ushahidi wa mlolongo mmoja mbadala.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "reference_links": [
+        {
+          "title": "Beck, Rush, Shaw og Emery (1979) – Cognitive Therapy of Depression",
+          "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "supports": "Nyaraka za kibibliografia za mchapishaji za toleo la awali la 1979 na mapokeo ya tiba ya kiutambuzi; katalogi pekee haithibitishi ukubwa wa athari za tiba.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – veiledet eBehandling basert på kognitiv atferdsterapi",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "Maelezo yenye mamlaka ya programu halisi ya matibabu nchini Norway yenye rufaa na ufuatiliaji wa mtaalamu. Hayathibitishi kwamba zana ya kujisaidia katika History Go ni matibabu.",
+          "canonical_claim_ids": [
+            "phi-07"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Cuijpers mfl. (2023) – CBT for depresjon, metaanalyse av 409 studier",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "supports": "Cuijpers na wenzake (2023), maandishi kamili katika World Psychiatry: majaribio 409 ya nasibu, ulinganisho 518, washiriki 52,702. Tiba ya kiutambuzi-tabia dhidi ya udhibiti g = 0.79 (I² = 85%), kundi lenye hatari ndogo ya upendeleo g = 0.60, baada ya marekebisho ya upendeleo wa uchapishaji g = 0.47; dhidi ya tiba nyingine g = 0.06 na hakuna tofauti thabiti katika uchambuzi mwingi wa unyeti. Hakuna dai la ufanisi wa jumla kwa utambuzi mwingine au History Go.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – Thinking and Depression I: Idiosyncratic Content and Cognitive Distortions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "supports": "Makala ya awali inaandika maendeleo ya nadharia na uchapishaji wa 1963; bibliografia pekee si jaribio la nasibu au ushahidi wa ufanisi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Kovacs, Rush, Beck og Hollon (1981) – kontrollert oppfølging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+          "supports": "Kovacs na wenzake (1981), ulinganisho uliodhibitiwa wa wiki 12 wa tiba ya kiutambuzi na imipramine kwa wagonjwa 44 wazima wa nje wenye unyogovu; ufuatiliaji wa mwaka mmoja katika mazingira ya kawaida kwa 35 waliokamilisha utaratibu. Dalili za unyogovu zilizoripotiwa na wagonjwa zilikuwa chini kwa kiwango muhimu kitakwimu katika kundi la tiba ya kiutambuzi, lakini tofauti nyingine hazikuwa muhimu. Matumizi ya jumla yana mipaka.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Albert Ellis (1958) – Rational Psychotherapy",
+          "url": "https://doi.org/10.1080/00221309.1958.9710170",
+          "supports": "Makala ya awali katika Journal of General Psychology, 59:35–49, inaonyesha mapokeo huru ya tiba ya kimantiki ya Ellis; kuwapo kihistoria si ushahidi wa ufanisi wa tiba.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963), Thinking and Depression I – JAMA Psychiatry originalpublikasjon",
+          "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+          "supports": "Chapisho la awali la jarida na DOI ya Beck (1963). Ukurasa wa mchapishaji pekee hautoi mbinu kamili; chapa ya awali pia ilichunguzwa kupitia nakala iliyotambuliwa ya upande wa tatu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – originaltrykk, lesbar tredjepartsreproduksjon",
+          "url": "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+          "supports": "Nakala ya makala ya awali katika Archives of General Psychiatry 9:324–333; uk. 325 kuhusu wagonjwa 50 wenye unyogovu na 31 wa kulinganisha; kur. 332–333 kuhusu mipaka ya mbinu iliyotambuliwa na mwandishi, hitimisho na dhahania ya sababu. Nakala kutoka upande wa tatu, bibliografia imekaguliwa dhidi ya JAMA.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Kovacs, Beck, Weissenburger og Hollon (1981) – Differential effects of cognitive therapy and pharmacotherapy on depressive symptoms",
+          "url": "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+          "supports": "Muhtasari wa awali wa Elsevier, Journal of Affective Disorders 3(3):221–229, DOI 10.1016/0165-0327(81)90024-0. Wagonjwa 35 wa nje wenye unyogovu; uchambuzi wa paneli wenye mahusiano ya muda yanayovukana wa mabadiliko ya dalili katika wiki 1–4; mabadiliko ya kukata tamaa/dhana ya nafsi/hali ya hisia kwa kawaida yalitangulia mabadiliko ya kimwili na motisha katika tiba ya kiutambuzi. Waandishi wanaomba udhibiti wa placebo au orodha ya kusubiri ili kutambua umaalumu wa tiba. Makala kamili, matriki za modeli na ulinganifu wa washiriki havijakaguliwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs og Hollon (1977) – full originalartikkel om CBT versus imipramin",
+          "url": "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "supports": "Skani ya kurasa 21 ya chapa ya awali, Cognitive Therapy and Research 1(1):17–37, DOI 10.1007/BF01173502; kurasa muhimu zimekaguliwa kwa kuona: uk. 17 (N = 41; 19/22), kur. 22–25 (110 walitathminiwa; ugawaji ulitegemea upatikanaji wa wataalamu; watathmini walijua matibabu; mawasiliano yasiyo sawa), kur. 25–27 (walioacha 1 dhidi ya 8 na uchambuzi), kur. 32–35 (ukosoaji wa waandishi wenyewe na uwezekano wa kuchanganywa kwa athari na mawasiliano). N = 41 haijathibitishwa kuwa sawa na N = 44 ya Kovacs 1981. Hakuna uthibitisho wa kisababishi wa mchakato maalumu wa utambuzi. Ukaguzi zaidi wa kur. 24–27: mpango wa kipimo cha imipramine na kupunguza katika wiki mbili za mwisho, wastani wa vikao 15.3 kwa waliokamilisha tiba ya kiutambuzi, mwongozo/usimamizi/rekodi na wasiwasi wa waandishi kuhusu kupunguza kipimo uk. 27. Si uthibitisho wa athari halisi ya kisababishi ya kipimo.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs, Weissenburger og Hollon (1982) – håpløshet og selvoppfatning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7091401/",
+          "supports": "Muhtasari wa awali katika American Journal of Psychiatry 139(7):862–866, DOI 10.1176/ajp.139.7.862, PMID 7091401. N = 35 wagonjwa wenye unyogovu wa upande mmoja bila saikosi kwa takriban wiki 11: tiba ya kiutambuzi dhidi ya imipramine; nafuu kubwa zaidi ya kukata tamaa na nafuu pana zaidi ya dhana ya nafsi katika kundi la tiba ya kiutambuzi. Ufikiaji wa maandishi kamili una vizuizi. N = 35 isilinganishwe na sampuli mbili za N = 35 za tafiti za 1981 au 32 waliokamilisha 1977 bila kiungo kamili cha washiriki.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "reference_links": [
+        {
+          "title": "Gaustad sykehus – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "supports": "Historia ya taasisi yenye tarehe kuhusu mipango, Herman Wedel Major, Heinrich Ernst Schirmer na kufunguliwa mwaka 1855.",
+          "canonical_claim_ids": [
+            "phi-19"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-gaustad"
+          ]
+        },
+        {
+          "title": "Dikemark psykiatriske sykehusmuseum – Oslo universitetssykehus",
+          "url": "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "supports": "Nyaraka za makumbusho ya taasisi yenyewe kuhusu maisha hospitalini tangu 1905, kazi, sehemu za kutengwa na historia ya matibabu.",
+          "canonical_claim_ids": [
+            "phi-20"
+          ],
+          "canonical_source_ids": [
+            "src-ous-dikemark"
+          ]
+        },
+        {
+          "title": "Psykiatrisk avdeling, Vinderen – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "supports": "Muhtasari wa kihistoria wa kliniki iliyofunguliwa 1926 na uhamisho wa ufundishaji wa chuo kikuu kutoka Gaustad.",
+          "canonical_claim_ids": [
+            "phi-21"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-vinderen"
+          ]
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Mwongozo wa kikanuni wa mpangilio unaomweka mtu katikati, unaotegemea haki na jamii. Haithibitishi athari ya kisababishi ya mageuzi maalumu nchini Norway.",
+          "canonical_claim_ids": [
+            "phi-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        },
+        {
+          "title": "Psykisk helsevernloven – kanonisk rettskilde",
+          "url": "https://lovdata.no/dokument/NL/lov/1999-07-02-62",
+          "supports": "Sheria inayotofautisha ulinzi wa kisasa wa kisheria na udhibiti wa kulazimisha dhidi ya desturi za kihistoria. Si tathmini ya kisheria ya mtu.",
+          "canonical_claim_ids": [
+            "phi-16"
+          ],
+          "canonical_source_ids": [
+            "src-phvl-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "reference_links": [
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "Makala ya awali katika Science kuhusu kwa nini maelezo ya kitabibu yanapaswa kujumuisha vipengele vya kibayolojia, kisaikolojia na kijamii. Mfumo wa kinadharia, si modeli moja ya kisababishi iliyopimwa kwa wote.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Mwongozo wa kikanuni wa huduma za afya ya akili zinazomweka mtu katikati na zinazotegemea haki. Unaunga mkono muktadha wa huduma na jamii, si uthibitishaji wa kiempiria wa modeli ya Engel yenyewe.",
+          "canonical_claim_ids": [
+            "phi-03"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "reference_links": [
+        {
+          "title": "Peplau (1952) – Interpersonal Relations in Nursing",
+          "url": "https://archive.org/details/interpersonalrel00pepl",
+          "supports": "Rekodi ya kibibliografia ya toleo la awali la 1952; nadharia ya uhusiano wa uuguzi, si ushahidi wa ufanisi wa jumla wa kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "Makala ya awali inayotetea uelewa wa kibayolojia, kisaikolojia na kijamii; mfumo wa kinadharia, si utaratibu wa matibabu uliothibitishwa kwa wote.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Mwongozo wa kikanuni wa haki na huduma, si utafiti unaothibitisha ufanisi wa kila uingiliaji wa eneo.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "Maelezo ya marejeo ya tathmini, matibabu na uratibu katika njia ya kitaifa ya huduma; kusudi na mchakato, si matokeo yaliyohakikishwa.",
+          "canonical_claim_ids": [
+            "phi-06"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "Kazi ya awali ya kihistoria ya uchunguzi wa huzuni kali ya kufiwa; si msingi unaowakilisha njia zote za migogoro.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gerald Caplan (1964) – Principles of Preventive Psychiatry",
+          "url": "https://wellcomecollection.org/works/mzxhk64x",
+          "supports": "Rekodi ya maktaba inayoonyesha toleo la 1964 na mapokeo ya tiba ya kinga ya magonjwa ya akili ya Caplan; hoja kamili ya kitabu cha awali haijathibitishwa kwa kina.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Muunganiko na makubaliano ya wataalamu kuhusu msaada katika matatizo makubwa ya pamoja; si ushahidi wa nasibu kwa kila programu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Mental Health Crisis Services",
+          "url": "https://www.who.int/publications/i/item/9789240025721",
+          "supports": "Maelezo ya marejeo ya kikanuni ya huduma za mgogoro zinazomweka mtu katikati na zinazotegemea haki; si upangaji wa kipaumbele wa mtu binafsi.",
+          "canonical_claim_ids": [
+            "phi-23"
+          ],
+          "canonical_source_ids": [
+            "src-who-crisis"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "Njia ya kitaifa ya marejeo ya huduma inayohusisha uratibu na ufuatiliaji unaoendelea; msingi wa kikanuni wa mfumo.",
+          "canonical_claim_ids": [
+            "phi-24"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "reference_links": [
+        {
+          "title": "Talcott Parsons (1951) – Illness and the Role of the Physician",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "supports": "Chapisho la kihistoria la uchambuzi wa majukumu ya kisosholojia, si modeli inayoeleza kila uzoefu halisi wa mgonjwa.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Charles, Gafni og Whelan (1997) – Shared Decision-Making",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "supports": "Kazi ya awali ya dhana ya kufanya maamuzi kwa pamoja, inayotokana na mazingira ya jumla ya maamuzi ya kitabibu, si jaribio la matokeo ya tiba ya kisaikolojia.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Mfumo wa kikanuni wa haki kwa huduma zinazomweka mtu katikati; si ushahidi kwamba ushiriki ulitokea kwa kweli.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – Hjelp og behandling ved psykiske problemer",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+          "supports": "Taarifa za marejeo za Norway kwa wagonjwa kuhusu taarifa, chaguo na ushiriki; hakuna dai la ufanisi wa tiba uliopatikana.",
+          "canonical_claim_ids": [
+            "phi-10"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-hjelp"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Medvirkning i behandlingsplan",
+          "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne",
+          "supports": "Kiashiria cha marejeo cha ushirikiano uliorekodiwa katika mipango ya matibabu; si kipimo cha moja kwa moja cha mamlaka ya maamuzi anayohisi mgonjwa.",
+          "canonical_claim_ids": [
+            "phi-12"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-medvirkning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "reference_links": [
+        {
+          "title": "Carl Rogers (1957) – Necessary and Sufficient Conditions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "supports": "Chapisho la awali la muundo wa Rogers wa masharti ya mahusiano; dhahania ya kinadharia, si hakikisho la jumla la ufanisi wa kitabibu.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Edward Bordin (1979) – Working Alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "supports": "Makala ya awali yenye malengo, kazi na uhusiano kama vipengele vya modeli; yenyewe si ushahidi wa kisababishi wa jaribio.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Flückiger mfl. (2018) – The Alliance in Adult Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "supports": "Uchanganuzi-jumuishi wa tafiti huru 295 na zaidi ya wagonjwa 30,000; uhusiano chanya wa kitakwimu, pamoja na maswali kuhusu mwelekeo wa kisababishi.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – eBehandling",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "Taarifa za marejeo kuhusu tiba ya mtandaoni inayoongozwa na mtaalamu na ufuatiliaji wake; inaonyesha aina ya huduma, si athari maalumu ya muungano.",
+          "canonical_claim_ids": [
+            "phi-15"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – første samtale i nasjonalt pasientforløp",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten",
+          "supports": "Mwongozo wa kitaifa wa marejeo kuhusu matarajio ya mawasiliano na ushirikiano; si kipimo cha moja kwa moja cha muungano.",
+          "canonical_claim_ids": [
+            "phi-14"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-utredning"
+          ]
+        }
+      ]
+    }
+  ]
+}

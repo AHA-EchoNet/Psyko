@@ -1,0 +1,740 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Uainishaji wa utambuzi wa kitabibu – Kraepelin, DSM na ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emil Kraepelin; Chama cha Madaktari wa Magonjwa ya Akili cha Marekani; Shirika la Afya Duniani",
+      "example": "Mfano wa kujifunza: Darasa linalinganisha majedwali ya yaliyomo katika miongozo miwili ya kubuniwa ya utambuzi wa kitabibu kutoka vipindi tofauti. Wanafunzi wanachunguza jinsi majina na masharti yanavyoweza kubadilika bila kuwapa utambuzi wa kitabibu watu waliotajwa katika mifano.",
+      "example_secondary": "Mfano wa kujifunza: Kisa cha kubuniwa kinaeleza dalili chache lakini hakina taarifa kuhusu muda wake, ukali na uwezo wa kufanya shughuli za kila siku. Wanafunzi wanatambua nyaraka zinazokosekana na kueleza kwa nini hata kundi linaloonekana kufaa haliwezi kuthibitishwa.",
+      "contrast": "Upimaji wa kisaikolojia unachunguza, pamoja na mambo mengine, uhalali wa vipimo na uwezekano wa kuvitafsiri kwa haki. Uainishaji wa kitabibu ni mfumo wa makundi na masharti ya kufanya maamuzi. Kwa hiyo alama za vipimo na makundi ya utambuzi wa kitabibu si kitu kimoja cha kisayansi.",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Uchanganuzi wa kisaikolojia",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Josef Breuer na Sigmund Freud; mapokeo ya baadaye ya uchanganuzi wa kisaikolojia na saikodinamiki",
+      "example": "Mfano wa kujifunza: Mwanafunzi anaingiwa na wasiwasi kabla ya mtihani wa mdomo. Mkabala wa saikodinamiki unauliza hali hiyo inamkumbusha nini na ni matarajio gani kuhusu mahusiano yanayoamshwa.",
+      "example_secondary": "Mfano wa kujifunza: Mtafiti anasoma maelezo ya kisa cha kihistoria kisichotaja utambulisho wa mgonjwa kutoka mwanzo wa uchanganuzi wa kisaikolojia. Anatofautisha kauli za mgonjwa na tafsiri za baadaye za mchambuzi. Kundi linajadili madai yanayoweza kupimwa kwa kujitegemea.",
+      "contrast": "Uchanganuzi wa kisaikolojia unachunguza, miongoni mwa mambo mengine, migogoro isiyo katika ufahamu kupitia mazungumzo ya kitabibu na tafsiri. Saikolojia ya utambuzi hupima modeli zenye upeo maalumu zaidi za kumbukumbu na umakini kwa kazi zinazopimika. Tafsiri ya kisa na utabiri wa majaribio hutoa aina tofauti za ushahidi; hakuna inayothibitisha peke yake maelezo ya jumla kwa kila mtu.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Mkabala wa kitabia na kujifunza kupitia matokeo",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John B. Watson na B. F. Skinner",
+      "example": "Mfano wa kujifunza: Arifa inakatiza usomaji. Uchambuzi wa kitabia unachunguza kinachotokea mara moja kabla na baada ya kufungua simu.",
+      "example_secondary": "Mfano wa kujifunza: Katika kazi ya kujifunza iliyodhibitiwa, sauti isiyopendeza hukoma mshiriki anapofanya tendo fulani. Wanafunzi wanachunguza kama kuongezeka kwa marudio ya tendo hilo kunaonyesha uimarishaji hasi na kwa nini huo si adhabu.",
+      "contrast": "Mkabala wa kitabia wa kujifunza kupitia matokeo unachunguza jinsi matokeo ya tendo yanavyobadili uwezekano wa kurudiwa kwake. Nadharia ya kujifunza kijamii inachunguza pia kujifunza kwa kuwatazama wengine kabla ya mtu mwenyewe kupata matokeo hayo. Majaribio ya uimarishaji na kuiga hupima michakato tofauti ambayo inaweza kuendana.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Ufahamu – kutoka kwa James hadi nafasi ya kazi ya kimataifa ya akili",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "William James; Bernard J. Baars; Stanislas Dehaene na Jean-Pierre Changeux",
+      "example": "Mfano wa kujifunza: Mtafiti anaonyesha neno kwa muda mfupi sana kiasi kwamba baadhi ya washiriki wanalitambua na wengine hawalitambui. Wanafunzi wanatofautisha kichocheo, utendaji uliopimwa, taarifa za washiriki na hitimisho linalowezekana kuhusu upatikanaji wa taarifa.",
+      "example_secondary": "Mfano wa kujifunza: Maabara mbili za kubuniwa zinarekodi, mtawalia, mibofyo ya kitufe na EEG wakati wa kazi ileile. Darasa linachunguza kila kipimo kinaweza kuonyesha nini, vyanzo vya makosa na kwa nini hakuna kipimo kimoja kinachotatua suala la uzoefu wa ndani.",
+      "contrast": "Saikolojia ya utambuzi huchunguza uwakilishi wa kiakili, kumbukumbu na uchakataji wa taarifa hata michakato isipotolewa katika taarifa ya ufahamu. Nadharia ya nafasi ya kazi ya kimataifa ya akili inauliza swali mahususi zaidi: taarifa hupatikana kwa matumizi yaliyoratibiwa na kutolewa katika taarifa ya ufahamu chini ya hali gani? Nadharia pinzani za ufahamu zinaweza kutafsiri matokeo yaleyale ya neva kwa njia tofauti.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Saikolojia ya utambuzi",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Ulric Neisser na watafiti wa mabadiliko kuelekea saikolojia ya utambuzi",
+      "example": "Mfano wa kujifunza: Watu wawili wanakumbuka maelezo tofauti ya mhadhara uleule. Mahitaji ya umakini na hali za kukumbuka hubadilishwa katika kazi iliyodhibitiwa.",
+      "example_secondary": "Mfano wa kujifunza: Makundi mawili ya majaribio yanakumbuka maneno kutoka orodha ileile, lakini kundi moja tu linafanya kazi ya kuvuruga umakini kati ya kujifunza na kipimo. Wanafunzi wanatofautisha matokeo yaliyoonekana na nadharia pinzani za kumbukumbu.",
+      "contrast": "Mkabala wa kitabia huchunguza mahusiano kati ya hali zinazoonekana na matendo. Saikolojia ya utambuzi hupima pia modeli za uchakataji wa kiakili kupitia vipimo kama muda wa kuitikia na makosa ya kumbukumbu. Mwelekeo katika vipimo hivi visivyo vya moja kwa moja unaweza kuendana na modeli kadhaa na hautoi njia ya kusoma mawazo moja kwa moja.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Saikolojia ya kibinadamu",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl Rogers na Abraham Maslow",
+      "example": "Mfano wa kujifunza: Mwanafunzi anachagua kati ya kozi yenye uhakika wa mustakabali na somo analolipenda sana. Swali ni jinsi anavyopata uzoefu wa uchaguzi huo na kuueleza.",
+      "example_secondary": "Mfano wa kujifunza: Wanafunzi wawili wanalinganisha masharti sita yaliyopendekezwa na Rogers kwa mabadiliko ya kitiba na nadharia ya mahitaji ya Maslow. Wanaunda dhahania zinazopimika na kutambua mambo ambayo maandishi ya kihistoria hayathibitishi.",
+      "contrast": "Mkabala wa kitabia huchunguza jinsi hali za kujifunza na matokeo yanavyobadili matendo. Modeli za kibinadamu huchunguza pia maana ya binafsi, hisia ya kuwa na uchaguzi na mahusiano. Masharti ya kitiba ya Rogers na kanuni za kujifunza za Skinner hujibu maswali tofauti yanayohitaji vipimo vya kiempiria vinavyofaa.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modeli ya vipengele vitano vya utu (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Lewis Goldberg, Paul Costa na Robert McCrae",
+      "example": "Mfano wa kujifunza: Mtafiti analinganisha taarifa binafsi kwa muda na kuzingatia makosa ya kipimo badala ya kuwagawa watu katika aina maalumu.",
+      "example_secondary": "Mfano wa kujifunza: Mwanafunzi yuleyule anapata alama tofauti za uwajibikaji na mpangilio katika tathmini binafsi na tathmini ya mwalimu. Darasa linajadili makosa ya kipimo, tofauti za mazingira na kwa nini wasifu wa sifa za utu si utambuzi wa kitabibu.",
+      "contrast": "Modeli ya vipengele vitano inaeleza tofauti za sifa za utu ambazo ni thabiti kwa kiasi. Nadharia ya utambulisho wa kijamii inachunguza jinsi uanachama na uainishaji wa makundi vinavyoweza kuathiri maamuzi hata sifa za watu zinapofanana. HEXACO ni muundo mbadala wa sifa za utu, si aina ya nadharia ya utambulisho wa kijamii.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Upimaji wa kisaikolojia – kutoka kupima akili hadi uhalali wa dhana",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Charles Spearman; Lee J. Cronbach; Paul E. Meehl",
+      "example": "Mfano wa kujifunza: Shule inataka kutumia dodoso jipya la umakini kwa ajili ya udahili. Wanafunzi wanachunguza kwanza kama maswali yanatoa alama thabiti, kisha kama alama zinahusiana na kazi husika, na hatimaye kama lugha na marekebisho ya mazingira ya kupimwa yanaweza kufanya matumizi hayo yasiwe ya haki.",
+      "example_secondary": "Mfano wa kujifunza: Dodoso mbili za kudhaniwa zina uthabiti wa ndani ulio juu kwa kiwango sawa, lakini moja tu ina uhusiano ulioandikwa na dhana inayokusudiwa kupimwa. Darasa linaeleza kwa nini uthabiti wa alama na uhalali wa kipimo vinapaswa kutathminiwa tofauti.",
+      "contrast": "Modeli ya vipengele vitano inaeleza muundo wa vipimo vya utu; utafiti wa uhalali wa vipimo unauliza kama zana maalumu zinaunga mkono tafsiri zinazodhaniwa na modeli hiyo. Modeli ya kitakwimu ya tofauti za watu si sawa na kipimo kilichothibitishwa kuwa halali.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Udhibiti wa hisia – modeli ya mchakato ya Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "James J. Gross; tafiti za baadaye zikiwemo za Oliver P. John",
+      "example": "Mfano wa kujifunza: Wanafunzi wawili wanapokea maoni magumu kuyasikia. Mmoja anajaribu kuficha sura yake ya hisia; mwingine anafikiria kama ukosoaji unaweza kueleweka kama ushauri halisi. Darasa linatofautisha tabia inayoonekana, hisia inayopatikana na mabadiliko yanayowezekana ya tafsiri.",
+      "example_secondary": "Mfano wa kujifunza: Mtafiti anataka kulinganisha mikakati miwili baada ya kipande cha filamu kisichotarajiwa. Wanafunzi wanabuni jaribio rahisi la kudhaniwa lenye maagizo tofauti, taarifa binafsi zisizotaja majina na uchunguzi wa sura za uso. Wanaeleza kwa nini kipimo kimoja hakiwezi kuonyesha mchakato mzima wa hisia.",
+      "contrast": "Nadharia ya tathmini ya Lazarus inachunguza jinsi mahitaji na uwezekano wa kukabiliana na hali vinavyotafsiriwa wakati wa msongo. Modeli ya mchakato ya Gross inalenga wakati mkakati wa udhibiti unapotumiwa katika mwitikio wa hisia unaoendelea. Tathmini na udhibiti vinaweza kuathiriana, lakini si dhana zinazofanana.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Njia za mkato za kufikiri na upendeleo wa kiutambuzi",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Amos Tversky na Daniel Kahneman",
+      "example": "Mfano wa kujifunza: Makundi mawili yaliyoundwa kwa nasibu yanapokea maelezo tofauti ya uamuzi uleule: moja linasisitiza faida zinazowezekana na jingine hasara. Watafiti wanalinganisha mgawanyo wa majibu bila kufanya utambuzi kuhusu uwezo wa mtu binafsi wa kufanya maamuzi.",
+      "example_secondary": "Mfano wa kujifunza: Jaribio jingine hubadilisha thamani ya namba iliyochaguliwa kwa nasibu kabla ya washiriki kukadiria kiasi kisichojulikana. Watafiti wanachunguza athari ya namba ya kuanzia tofauti na athari ya namna ya kuwasilisha chaguo, na kulinganisha kazi hizo na nadharia za njia za mkato zinazofaa mazingira.",
+      "contrast": "Utafiti wa njia za mkato unachunguza kanuni zinazorahisisha maamuzi ya mtu; urazini unaolingana na mazingira unauliza ni mazingira gani yanazifanya kanuni hizo zifanye kazi vizuri. Nadharia ya utambulisho wa kijamii inachunguza athari za uanachama na kanuni za kundi kwenye maamuzi hayohayo. Athari ya namba ya kuanzia haithibitishi yenyewe utambulisho wa kundi.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Kumbukumbu tendaji – Baddeley na Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Alan Baddeley na Graham Hitch; baadaye Alan Baddeley",
+      "example": "Mfano wa kujifunza: Mwanafunzi anajaribu kufuatilia maelezo ya mdomo huku akikumbuka mfululizo wa namba. Darasa linalinganisha hali hiyo na kuchora ramani rahisi wakati wa maelezo na kujadili jinsi mahitaji tofauti ya taarifa yanavyoweza kushindania rasilimali za kiakili.",
+      "example_secondary": "Mfano wa kujifunza: Katika mpangilio wa maabara wa kudhaniwa, wanafunzi wanatatua kazi ya kufikiri kwa mantiki wakiwa na kazi ya kumbukumbu ya wakati mmoja au bila kazi hiyo. Kabla ya kutafsiri muda wa kukamilisha na makosa, wanaainisha maagizo, mpangilio wa kazi, athari za mazoezi na hitimisho linaloruhusiwa na data.",
+      "contrast": "Utafiti wa kumbukumbu na urejeshaji unachunguza jinsi maarifa yanavyohifadhiwa na kukumbukwa katika vipimo vya baadaye. Modeli ya kumbukumbu tendaji huchunguza badala yake uwezo wenye kikomo wa kuchakata taarifa sasa. Utendaji duni wakati umakini umegawanyika si moja kwa moja matokeo kuhusu kumbukumbu ya muda mrefu.",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Utambuzi wa hisi – Gibson, matarajio na uchakataji wa kitabiri",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann von Helmholtz; James J. Gibson; watafiti wa kisasa wa uchakataji wa kitabiri wakiwemo Andy Clark",
+      "example": "Mfano wa kujifunza: Picha inaonyesha kitu chini ya mwanga usio wa kawaida. Wanafunzi wanalinganisha jinsi mazingira, uzoefu wa awali na mwanga vinavyoweza kuathiri maumbo wanayoripoti kuyaona, wakitofautisha utendaji wa kazi na dhana kuhusu sifa binafsi.",
+      "example_secondary": "Mfano wa kujifunza: Wanafunzi wanabuni jaribio lenye mifumo ya sauti au mwanga inayotarajiwa na isiyotarajiwa. Wanaainisha mapema utabiri wa modeli ya kitabiri, kile modeli rahisi ya kuzoea inaweza kueleza na vipimo vinavyoweza kutofautisha dhahania.",
+      "contrast": "Modeli ya kumbukumbu tendaji inachunguza kinachoweza kudumishwa na kubadilishwa wakati wa kufikiri. Nadharia za utambuzi wa hisi zinachunguza jinsi taarifa za hisi zinavyotumiwa kujenga au kupata uelewa wa mazingira; hisia hiyo haihitaji kuhifadhiwa kwa ufahamu katika kumbukumbu tendaji.",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Saikolojia ya kila siku – Heider, njia za mkato na mazoea",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Fritz Heider; Amos Tversky na Daniel Kahneman; Gerd Gigerenzer; watafiti wa mazoea na mazingira",
+      "example": "Mfano wa kujifunza: Mtu anachelewa kufika kwenye tukio la kubuniwa. Wanafunzi wanalinganisha dai kwamba hajali na dhahania kuhusu usafiri, mabadiliko ya saa za kazi na taarifa alizopewa, kisha wanapendekeza uchunguzi unaoweza kutofautisha maelezo hayo.",
+      "example_secondary": "Mfano wa kujifunza: Makundi mawili shuleni yanaanzisha taratibu tofauti za kutenganisha taka. Darasa linachunguza kama upatikanaji wa vyombo, kurudia tendo au taarifa kuhusu chaguo ndivyo vinavyoeleza tabia vizuri zaidi, badala ya kuyapa makundi sifa za kudumu za utu.",
+      "contrast": "Utafiti wa njia za mkato unachunguza kanuni rahisi za hukumu na maamuzi. Mapokeo ya Heider kuhusu uhusishaji wa sababu yanauliza jinsi tunavyoeleza sababu za matendo; utafiti wa mazoea unachunguza kurudia tendo mbele ya ishara thabiti za mazingira. Makisio kuhusu nia na mazoea ya kiotomatiki yanahitaji ushahidi na mipangilio tofauti ya majaribio.",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Msongo na tathmini ya kiutambuzi",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Richard Lazarus na Susan Folkman",
+      "example": "Mfano wa kujifunza: Washiriki wawili wanapewa kazi ileile yenye mahitaji makubwa lakini taarifa tofauti kuhusu msaada unaopatikana.",
+      "example_secondary": "Mfano wa kujifunza: Utafiti wa shajara unafuatilia jinsi mtu yuleyule anavyotathmini mahitaji, msaada na nafasi za kutenda katika hali tofauti za masomo. Mahusiano kati ya tathmini na msongo ulioripotiwa yanatafsiriwa bila kudhani moja kwa moja kuwa moja linasababisha jingine.",
+      "contrast": "Modeli ya tathmini ya Lazarus na Folkman inachunguza jinsi mahitaji na uwezekano wa kukabiliana na hali vinavyotafsiriwa katika hali maalumu. Utafiti wa ustahimilivu hufuatilia tofauti za msaada na kukabiliana na changamoto maishani. Mitazamo yote lazima izingatie matatizo halisi; tathmini si kipimo cha lawama au nguvu binafsi.",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Nadharia ya uhusiano wa kushikamana",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John Bowlby (uhusiano wa kushikamana kama nadharia ya ukuaji) na Mary Ainsworth (uchunguzi wa mazingira ya kawaida na Hali Isiyozoeleka)",
+      "example": "Mfano wa kujifunza: Watafiti wanachambua uchunguzi wa kutengana kwa muda mfupi na kukutana tena kwa utaratibu uliosanifishwa, lakini hawatoi hitimisho kuhusu historia ya malezi ya mtoto mmoja kutokana na kikao kimoja.",
+      "example_secondary": "Mfano wa kujifunza: Darasa la mbinu za utafiti linalinganisha uainishaji wa Hali Isiyozoeleka uliosanifishwa na kipimo huru cha ufuatiliaji baadaye utotoni. Wanafunzi wanazingatia uthabiti wa kundi, upendeleo wa uchapishaji na kwa nini mustakabali wa mtoto binafsi hauwezi kutabiriwa kutokana na data hizo pekee.",
+      "contrast": "Nadharia ya uhusiano wa kushikamana inachunguza jinsi watoto wanavyotafuta ukaribu na usalama wakati wa dhiki na kujenga matarajio katika mahusiano. Nadharia ya kujifunza kijamii huchunguza pia jinsi watoto wanavyojifunza kwa kuwatazama watu wazima. Miitikio ya kutengana na uigaji ulioonekana ni data tofauti; hakuna inayotoa peke yake utambuzi wa kitabibu.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Kujifunza kijamii na imani katika uwezo binafsi",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Albert Bandura",
+      "example": "Mfano wa kujifunza: Mwanafunzi mpya anamtazama mwanafunzi mwenzake akitatua tatizo gumu kabla ya kulijaribu mwenyewe.",
+      "example_secondary": "Mfano wa kujifunza: Katika makundi mawili ya kujifunza, mwanafunzi mwenzake anaonyesha njia ileile ya kutatua tatizo, lakini hali ya washiriki kufanya kazi wenyewe inatofautiana. Darasa linatofautisha kujifunza kwa kutazama na taarifa binafsi kuhusu imani katika uwezo binafsi.",
+      "contrast": "Mkabala wa kitabia wa kujifunza kupitia matokeo unachunguza mabadiliko yanayofuata matokeo ya matendo ya mtu mwenyewe. Nadharia ya Bandura inachunguza pia kujifunza kutoka kwa mfano kabla ya uimarishaji wa moja kwa moja; imani katika uwezo binafsi ni matarajio ya kuweza kufanya kazi maalumu. Majaribio ya kuiga, ya uimarishaji na vipimo vya imani katika uwezo binafsi hujibu maswali tofauti.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Nadharia ya kujitawala",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Edward L. Deci na Richard M. Ryan",
+      "example": "Mfano wa kujifunza: Wanafunzi wawili wanatatua tatizo lilelile la hisabati. Mmoja anafanya hivyo kuepuka kukemewa, mwingine kwa sababu somo ni muhimu kwa lengo alilolichagua mwenyewe. Darasa linajadili kwa nini wote wanaweza kuwa na motisha ya nje lakini kutofautiana katika kiwango cha kujitawala.",
+      "example_secondary": "Mfano wa kujifunza: Mwalimu anatoa kazi ileile ngumu kwa madarasa mawili. Moja linapewa sababu ya kazi, nafasi ya kuchagua na msaada halisi wa kujenga uwezo; jingine linapewa alama na adhabu za makosa pekee. Wanafunzi wanajadili michakato inayotabiriwa na nadharia na uchunguzi unaohitajika kuipima.",
+      "contrast": "Nadharia ya Bandura kuhusu imani katika uwezo binafsi inasisitiza matarajio ya kuweza kufanya matendo maalumu na inahusiana na kujifunza kwa kutazama. Nadharia ya kujitawala inachunguza pia ubora wa motisha na uzoefu wa uhuru wa kuchagua na kuwa sehemu ya jamii. Dhana hizo zinaingiliana lakini hazifanani.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Kumbukumbu, kukumbuka bila msaada na mazoezi yenye nafasi",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann Ebbinghaus; Henry L. Roediger III na Jeffrey D. Karpicke; Nicholas J. Cepeda na wenzake",
+      "example": "Mfano wa kujifunza: Makundi mawili yanasoma maudhui yaleyale ya historia. Moja linasoma maandishi mara tatu; jingine linasoma mara moja kisha linajaribu kukumbuka hoja kuu bila kuyaangalia. Darasa linalinganisha kukumbuka mara moja na baada ya muda.",
+      "example_secondary": "Mfano wa kujifunza: Wanafunzi wanajifunza maneno machache ya lugha ya kigeni. Kundi moja linafanya mazoezi yote siku moja; jingine linagawa muda sawa wa mazoezi kwa siku kadhaa. Kabla ya kipimo cha baadaye, makundi yote yanaeleza kiwango cha kujiamini. Mpangilio unatofautisha uhifadhi halisi na hisia ya kumudu somo pamoja na utendaji wa haraka.",
+      "contrast": "Nadharia ya kujitawala huchunguza kwa nini mwanafunzi anashiriki na kuhisi umiliki wa kujifunza. Utafiti wa kumbukumbu kuhusu urejeshaji na mazoezi yaliyotenganishwa kwa muda unachunguza jinsi taarifa zinavyokumbukwa baada ya mazoezi. Motisha na kumbukumbu huathiriana lakini zinawakilisha viwango tofauti vya maelezo.",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Ukuaji wa utambulisho – Erikson na Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erik H. Erikson; James E. Marcia; tafiti za baadaye za muda mrefu kuhusu utambulisho",
+      "example": "Mfano wa kujifunza: Kijana wa kubuniwa anabadilisha kozi baada ya kukutana na jumuiya tofauti za kitaaluma. Wanafunzi wanatofautisha kuchunguza uwezekano na kujifunga kwa uchaguzi bila kumwita mtu huyo mkomavu au asiye mkomavu.",
+      "example_secondary": "Mfano wa kujifunza: Mahojiano mawili ya kudhaniwa yanaonyesha uchaguzi uleule wa kazi lakini sababu tofauti. Wanafunzi wanachunguza wanachojua hasa kuhusu uchunguzi wa chaguo na kujifunga kwa uchaguzi, na kwa nini mazungumzo moja hayawezi kuthibitisha hali ya kudumu ya utambulisho.",
+      "contrast": "Nadharia ya utambulisho wa kijamii inahusu athari za uanachama wa kundi na michakato kati ya makundi katika kujielewa. Kazi za Erikson na Marcia zinalenga zaidi uchunguzi wa binafsi, kujifunga kwa maamuzi na ukuaji kwa muda. Zinaweza kumweleza mtu yuleyule katika viwango tofauti bila kuwa sawa.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Nadharia ya utambulisho wa kijamii",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Henri Tajfel na John Turner",
+      "example": "Mfano wa kujifunza: Makundi mawili ya wanafunzi yaliyoundwa kwa nasibu yanatathmini mapendekezo yaleyale chini ya majina tofauti ya makundi.",
+      "example_secondary": "Mfano wa kujifunza: Darasa linapewa majina mawili ya makundi kwa nasibu na kugawa pointi kwa wapokeaji wasiotambulishwa. Wanafunzi wanazingatia kama mgawanyo unaunga mkono athari ya kundi lililoundwa kwa kigezo kidogo bila kuhitimisha kwamba migogoro halisi ya makundi daima ina sababu ileile.",
+      "contrast": "Nadharia ya Sherif ya migogoro kutokana na maslahi halisi inachunguza jinsi ushindani na malengo ya pamoja yanavyoathiri makundi, ilhali nadharia ya utambulisho wa kijamii inachunguza pia uainishaji bila ushindani wa rasilimali. Modeli ya vipengele vitano inayolinganishwa hapa inahusu sifa za mtu na haitabiri peke yake mabadiliko ya hukumu baada ya kuingizwa katika kundi.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Kufuata kundi na ushawishi wa kijamii",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Solomon Asch na wanasaikolojia wa kijamii wa baadaye",
+      "example": "Mfano wa kujifunza: Mshiriki anasikia watu kadhaa wakitoa jibu lilelile ambalo ni wazi si sahihi kabla ya zamu yake.",
+      "example_secondary": "Mfano wa kujifunza: Zoezi la kurudia utafiti linalinganisha majibu ya kazi rahisi ya kulinganisha mistari wakati wengi wanajibu kwa sauti au bila kutambulishwa. Wanafunzi wanachunguza muundo wa kundi na mpangilio wa vipimo badala ya kuhesabu asilimia ya jumla ya utii.",
+      "contrast": "Majaribio ya aina ya Asch hupima kama majibu maalumu hubadilika chini ya shinikizo la kundi, kwa mfano wengi wanapokubaliana kuhusu jibu lisilo sahihi. Nadharia ya utambulisho wa kijamii inachunguza jinsi kujitambulisha na kundi kunavyoweza kufanya kanuni zake ziwe na maana. Kufuata wengi hakuthibitishi moja kwa moja utambulisho imara wa kundi.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Upweke na hisia ya kuwa sehemu ya jamii – Weiss, Baumeister na Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Robert S. Weiss; Roy F. Baumeister; Mark R. Leary; Tume ya WHO kuhusu Mahusiano ya Kijamii",
+      "example": "Mfano wa kujifunza: Wanafunzi wawili wa kubuniwa wana idadi sawa ya watu wanaowafahamu lakini wanaeleza viwango tofauti sana vya msaada. Darasa linatofautisha idadi ya mawasiliano na ukaribu wa mahusiano pamoja na matakwa binafsi, na kuzingatia maswali yanayohitajika kabla ya kueleza upweke.",
+      "example_secondary": "Mfano wa kujifunza: Manispaa ya kubuniwa inafungua mahali pa kukutana na kutangaza mafanikio kwa sababu watu wengi wanatembelea. Wanafunzi wanapendekeza jinsi ya kupima ushiriki halisi, ushiriki wa hiari, upweke na hisia ya kuwa sehemu ya jamii kwa muda bila kuchanganya viashiria.",
+      "contrast": "Nadharia ya utambulisho wa kijamii huchunguza jinsi uanachama na ulinganisho wa kijamii vinavyoathiri kujitambua na mahusiano kati ya makundi. Nadharia ya upweke inahusu moja kwa moja zaidi ubora wa mahusiano, ukaribu na tofauti kati ya mawasiliano ya kijamii na uzoefu wa ndani. Kuwa mwanachama wa kundi hakumaanishi moja kwa moja kutokuwa mpweke.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Unyanyapaa – Goffman, Link na Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erving Goffman; Bruce G. Link na Jo C. Phelan",
+      "example": "Mfano wa kujifunza: Makala mbili za magazeti zinaeleza mpango uleule wa msaada kwa lugha tofauti. Wanafunzi wanachunguza makundi, dhana zilizochukuliwa kuwa za kweli na mahusiano ya mamlaka yaliyotamkwa bila kutoa hitimisho kuhusu afya ya watu wanaozungumziwa.",
+      "example_secondary": "Mfano wa kujifunza: Jengo la umma linatumia fomu ya kielektroniki ambayo baadhi ya wageni hawawezi kuifikia. Kundi linatofautisha uwezekano wa kutengwa kutokana na muundo wa taasisi, mtazamo wa mfanyakazi na uzoefu wa mtu, na kuuliza ushahidi unaoweza kuthibitisha kila dai.",
+      "contrast": "Nadharia ya utambulisho wa kijamii inachunguza jinsi uanachama na ulinganisho kati ya makundi vinavyoweza kuathiri hukumu. Nadharia ya unyanyapaa inachambua pia kushushwa thamani kijamii, tofauti za hadhi, ubaguzi na mamlaka ya taasisi. Kutofautisha makundi hakumaanishi moja kwa moja unyanyapaa.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Migogoro ya pamoja – kutoka kwa Lindemann hadi utafiti wa 22 Julai",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Stevan E. Hobfoll na wenzake; watafiti wa NKVTS waliofuatilia manusura wa Utøya",
+      "example": "Mfano wa kujifunza: Darasa linachunguza jinsi Kituo cha 22 Julai kinavyowasilisha matukio yaliyorekodiwa na jinsi NKVTS ilivyochunguza miitikio tofauti ya baadaye. Wanafunzi wanaunda ratiba tofauti za tukio na historia ya utafiti bila kukisia hali ya afya ya manusura mahususi.",
+      "example_secondary": "Mfano wa kujifunza: Manispaa ya kubuniwa inapoteza uwezo wa kufikia shule, usafiri wa umma na huduma za afya baada ya janga. Wanafunzi wanatofautisha viwango vya kimali, kijamii na binafsi vya sababu na kujadili kwa nini mpango wa msaada hauwezi kutathminiwa kwa idadi ya washiriki pekee.",
+      "contrast": "Utafiti wa ustahimilivu unauliza jinsi mambo yanayolinda na kukabiliana na changamoto yanavyoweza kuchunguzwa kwa muda. Utafiti wa migogoro ya pamoja unauliza pia jinsi matukio yanavyovuruga huduma, maisha ya umma na makundi tofauti ya watu. Ustahimilivu si kipimo cha maadili ya walioathiriwa na matatizo.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Ustahimilivu na mambo yanayolinda",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emmy E. Werner na Ruth S. Smith (tafiti za muda mrefu za Kauai); Ann S. Masten (mifumo ya ukuaji)",
+      "example": "Mfano wa kujifunza: Utafiti unafuatilia jinsi mazingira ya shule na msaada wa watu wazima vinavyohusiana na ukuaji baada ya tukio gumu.",
+      "example_secondary": "Mfano wa kujifunza: Katika utafiti wa shule wa muda mrefu wa kudhaniwa, matatizo na upatikanaji wa msaada wa watu wazima hufuatiliwa. Wanafunzi wanatofautisha matokeo ya ukuaji na vipimo vya dalili za PTSD zilizoripotiwa na watu wazima na kujadili mambo yanayoweza kuchanganya uchambuzi.",
+      "contrast": "Modeli ya tathmini ya msongo huchunguza mahitaji na nafasi za kutenda katika hali maalumu. Tafiti za ustahimilivu hufuatilia mabadiliko na mambo yanayolinda kwa miaka mingi. Hata mahusiano ya kitakwimu ya muda mrefu hayathibitishi moja kwa moja sababu za ukuaji wa mtu au kutoa utabiri wa mustakabali wake.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Usalama baada ya mgogoro – Hobfoll na huduma ya kwanza ya kisaikolojia",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Stevan E. Hobfoll, Patricia Watson na wenzake; WHO, War Trauma Foundation na World Vision International",
+      "example": "Mfano wa kujifunza: Kituo cha uokoaji cha kubuniwa kina walinzi na milango iliyofungwa lakini taarifa zisizoeleweka kuhusu mahali familia zilipopelekwa. Wanafunzi wanatofautisha ulinzi wa kimwili, mtiririko halisi wa taarifa na imani inayohisiwa, wakizingatia data zinazohitajika.",
+      "example_secondary": "Mfano wa kujifunza: Manispaa inaandika kwamba karibu kila mtu katika mpango wa dharura wa kubuniwa alipokea simu. Darasa linaandaa maswali tofauti kuhusu mawasiliano, msaada wa vitendo, rufaa na mahitaji yasiyotimizwa bila kuchukulia kiwango kikubwa cha mawasiliano kama ushahidi wa ufuatiliaji bora.",
+      "contrast": "Utafiti wa migogoro ya pamoja unaeleza jinsi matukio yanavyoathiri viwango tofauti kwa nyakati tofauti. Mtazamo wa usalama unachunguza kwa upeo mdogo zaidi ni hali gani za ulinzi na msaada zinazofanya hali iweze kudhibitiwa na kama huduma zinahisiwa kuwa za kutegemewa.",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Vurugu na matatizo – udhibiti wa kulazimisha na kukabiliwa kwa muda mrefu",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Evan Stark; Kituo cha Norway cha Tafiti za Vurugu na Msongo wa Kiwewe (NKVTS)",
+      "example": "Mfano wa kujifunza: Muhtasari miwili ya kubuniwa ya utafiti wa kisa cha kubuniwa inataja, mtawalia, tukio moja la kimwili na vitendo kadhaa vinavyodaiwa kuwa vya kudhibiti kwa muda. Wanafunzi wanatofautisha kilichorekodiwa na vyanzo, kinachobishaniwa na maswali tofauti ambayo mifumo ya afya na sheria inapaswa kuchunguza.",
+      "example_secondary": "Mfano wa kujifunza: Huduma ya msaada ya kubuniwa inarekodi kwamba mtu amehama na kudhani matatizo yamekwisha. Darasa linachunguza kwa nini huduma zinapaswa pia kuchunguza upatikanaji halisi wa taarifa, ulinzi, makazi na msaada zaidi bila kutoa hitimisho la utambuzi wa kitabibu.",
+      "contrast": "Modeli ya tathmini ya msongo inachambua jinsi matatizo yanavyotafsiriwa na kukabiliwa. Mtazamo wa vurugu unaozingatia mifumo ya vitendo unachunguza pia matendo halisi, wajibu, vitisho, udhibiti wa rasilimali na hali zinazoweza kuendeleza hatari. Tathmini ya uwezo wa kukabiliana haiwezi kuchukua nafasi ya kurekodi kinachotokea.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Huzuni ya kufiwa – kutoka modeli za hatua hadi modeli ya michakato miwili",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Elisabeth Kübler-Ross; Margaret Stroebe na Henk Schut",
+      "example": "Mfano wa kujifunza: Baada ya kifo, mtu anataka kuangalia picha lakini pia anahitaji kulipa bili na kupanga taratibu mpya za maisha. Wanafunzi wanatumia modeli kueleza aina hizo mbili za kazi na kwa nini umakini unaweza kubadilika kati yake kwa kawaida.",
+      "example_secondary": "Mfano wa kujifunza: Mwalimu anakuta bango linalodai kila aliyefiwa lazima apitie hatua tano kwa mpangilio maalumu. Wanafunzi wanalinganisha dai hilo na kitabu cha kihistoria cha 1969 na utafiti wa tofauti za miitikio, kisha wanapendekeza maandishi sahihi zaidi ya elimu.",
+      "contrast": "Utafiti wa ustahimilivu unachunguza tofauti za kukabiliana na matatizo na hali zinazolinda kwa muda. Modeli ya michakato miwili inaeleza jinsi mahitaji ya kila siku na miitikio ya kupoteza mtu vinavyoweza kupishana baada ya kifo. Kufanya shughuli za kila siku vizuri hakuthibitishi kutokuwapo kwa huzuni.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Tiba ya kiutambuzi na tiba ya kiutambuzi-tabia",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Aaron T. Beck (utafiti wa kiutambuzi kuhusu unyogovu) na Albert Ellis (mapokeo tofauti ya tiba ya kimantiki na kihisia); Beck, Rush, Shaw na Emery (1979)",
+      "example": "Mfano wa kujifunza: Mwanafunzi anapima maelezo mbadala ya hali moja maalumu ya masomo bila kutoa hitimisho la utambuzi wa kitabibu.",
+      "example_secondary": "Mfano wa kujifunza: Zoezi la mbinu za utafiti linalinganisha tafiti mbili zilizochapishwa za unyogovu zenye ugawaji kwa nasibu na makundi tofauti ya udhibiti. Wanafunzi wanachunguza jinsi hatari ya upendeleo na matibabu ya kulinganisha yanavyoathiri makadirio ya athari katika uchanganuzi-jumuishi, bila kutoa ushauri wa matibabu.",
+      "contrast": "Tiba za saikodinamiki zinachunguza mifumo ya mahusiano na uchakataji wa hisia, miongoni mwa mambo mengine; tiba ya kiutambuzi-tabia mara nyingi hutumia mbinu zilizopangwa za utambuzi na tabia. Zote zina utafiti wa matokeo ya kitabibu, lakini athari ya tiba haithibitishi maelezo yote ya uchanganuzi wa kisaikolojia wala modeli nzima ya sababu ya Beck.",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Historia ya taasisi za tiba ya magonjwa ya akili – Gaustad, Dikemark na Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Herman Wedel Major; Heinrich Ernst Schirmer; Victor Nordan; madaktari, wagonjwa na mamlaka za afya za baadaye",
+      "example": "Mfano wa kujifunza: Darasa linalinganisha ramani ya jengo la kihistoria la hospitali ya magonjwa ya akili na huduma ya manispaa ya kubuniwa. Wanafunzi wanachunguza kazi tofauti za mahali, upatikanaji, wajibu na ushiriki wa wagonjwa, wakitofautisha malengo ya kisheria na desturi zilizorekodiwa.",
+      "example_secondary": "Mfano wa kujifunza: Maelezo mawili ya makumbusho ya kubuniwa yanaonyesha hospitali ya kihistoria kama mahali pa matibabu pekee au udhibiti pekee. Wanafunzi wanatumia tarehe, ramani za majengo, vyanzo kuhusu kazi na matibabu na simulizi zinazowezekana za wagonjwa ili kuunda maelezo sahihi zaidi yenye kuzingatia pande mbalimbali.",
+      "contrast": "Modeli ya kibayolojia, kisaikolojia na kijamii ni mfumo wa kueleza mwingiliano wa hali za aina hizo tatu. Historia ya taasisi inauliza badala yake ni mamlaka, taaluma, majengo na sheria gani zilizopanga matibabu katika vipindi tofauti. Mfumo mmoja hauandiki ushahidi wa mwingine moja kwa moja.",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modeli ya kibayolojia, kisaikolojia na kijamii",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "George L. Engel",
+      "example": "Mfano wa kujifunza: Mtafiti anachunguza jinsi mifumo ya usingizi, hali za kazi na msaada wa kijamii vinavyoweza kuathiri tatizo lilelile lililoripotiwa.",
+      "example_secondary": "Mfano wa kujifunza: Mipangilio miwili ya utafiti wa tatizo lilelile la usingizi inalinganishwa: mmoja unarekodi fiziolojia pekee, mwingine unapima pia saa za kazi na matatizo ya kijamii. Darasa linajadili vigezo vinavyoweza kupimwa na kwa nini mfumo pekee hauwezi kuthibitisha uhusiano wa sababu.",
+      "contrast": "Saikolojia ya kibinadamu inasisitiza uzoefu wa ndani, uhuru wa kuchagua na maana. Modeli ya Engel inawataka watafiti wapime hali mahususi za kibayolojia, kisaikolojia na kijamii katika uhusiano wao. Zote zinapanua uelewa mwembamba wa ugonjwa, lakini upana huo pekee hauthibitishi athari za sababu bila tafiti maalumu.",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Matibabu na utunzaji – kutoka mahusiano ya uuguzi hadi huduma zilizoratibiwa",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hildegard E. Peplau; George L. Engel; WHO na mamlaka za afya za Norway",
+      "example": "Mfano wa kujifunza: Katika njia ya kubuniwa ya huduma kwa wagonjwa wa nje, mashauriano yaliyokamilishwa yanarekodiwa lakini ufuatiliaji wa manispaa haufanyiki baada ya mgonjwa kuruhusiwa kuondoka. Darasa linatumia data za kudhaniwa kutofautisha mbinu ya tiba, utunzaji, mgawanyo wa wajibu na mwendelezo halisi.",
+      "example_secondary": "Mfano wa kujifunza: Maelezo mawili ya hospitali ya kubuniwa kutoka miongo tofauti yanaeleza kazi ileile ya uuguzi kwa lugha tofauti kuhusu mamlaka na ushirikiano. Wanafunzi wanatofautisha maadili ya kitaaluma ya kihistoria na data kuhusu uzoefu wa wagonjwa.",
+      "contrast": "Historia ya taasisi inachambua majengo, kanuni, taaluma na mamlaka katika huduma za afya ya akili. Utafiti wa matibabu na utunzaji unachunguza pia msaada uliotolewa, mwendelezo na uzoefu wa wagonjwa. Maandishi ya sheria za kihistoria na mipango ya taasisi hayathibitishi kwamba njia ya huduma ilifanya kazi.",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Uingiliaji kati wakati wa mgogoro – kutoka Lindemann na Caplan hadi huduma za kisasa",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Gerald Caplan; Stevan E. Hobfoll na wenzake; WHO",
+      "example": "Mfano wa kujifunza: Manispaa ya kubuniwa inaripoti kwamba asilimia 90 ya mawasiliano ya kuwafikia watu yalikamilishwa baada ya tukio. Wanafunzi wanatambua data tofauti zinazohitajika kuhusu msaada wa vitendo, ufuatiliaji zaidi na mahitaji yasiyotimizwa kabla ya kutathmini huduma.",
+      "example_secondary": "Mfano wa kujifunza: Nyaraka mbili za kubuniwa za mgogoro zina ratiba tofauti: moja ya tukio na nyingine ya huduma za msaada. Wanafunzi wanazilinganisha kuonyesha kwa nini nyaraka za kihistoria za tukio pekee hazielezi miitikio ya watu binafsi.",
+      "contrast": "Mtazamo wa usalama unachunguza usalama wa kimwili, usalama unaohisiwa, taarifa na msaada halisi baada ya mgogoro. Historia ya uingiliaji kati wakati wa mgogoro inauliza pia nani anawajibika na jinsi mawasiliano ya awali yanavyofuatiliwa na huduma kwa muda. Kanuni ya usalama peke yake si mwongozo wa kitabibu wala ushahidi wa ufanisi wa huduma.",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Wajibu na ushiriki wa mgonjwa – kutoka nafasi ya mgonjwa hadi maamuzi ya pamoja",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Talcott Parsons; Cathy Charles, Amiram Gafni na Tim Whelan; harakati za wagonjwa na watumiaji wa huduma",
+      "example": "Mfano wa kujifunza: Rekodi ya kitabibu ya kubuniwa inasema mgonjwa alipewa taarifa lakini hairekodi njia mbadala wala malengo binafsi. Wanafunzi wanaunda maswali yanayotofautisha kutoa taarifa na kufanya maamuzi kwa pamoja bila kuamua matibabu yanayopaswa kuchaguliwa.",
+      "example_secondary": "Mfano wa kujifunza: Darasa linapokea mahojiano mawili ya kubuniwa ya wagonjwa kutoka aina ileile ya huduma wenye uzoefu tofauti wa kusikilizwa. Wanafunzi wanajadili uteuzi wa sampuli, lugha na mazingira kabla ya kutathmini kama mahojiano yanaweza kutumiwa kutoa hitimisho la jumla.",
+      "contrast": "Utafiti wa utunzaji unachunguza vitendo, mpangilio na mwendelezo wa huduma. Utafiti wa nafasi ya mgonjwa unauliza nani anapata taarifa inayoeleweka na ushawishi wa kweli katika maamuzi, pamoja na vipimo kutoka mtazamo wa mgonjwa. Kurekodi mpango wa matibabu hakutoshi kuthibitisha ushiriki halisi.",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Muungano wa kitiba – Rogers, Bordin na uhusiano katika tiba",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl R. Rogers; Edward S. Bordin; Christoph Flückiger na wenzake",
+      "example": "Mfano wa kujifunza: Mazungumzo ya kubuniwa yanaonyesha mteja na mtaalamu wa tiba wanaokubaliana kuhusu lengo lakini kutokubaliana kuhusu jinsi ya kulifikia. Wanafunzi wanatumia vipengele vitatu vya Bordin kueleza tofauti bila kukisia matokeo ya tiba.",
+      "example_secondary": "Mfano wa kujifunza: Njia mbili za kubuniwa za tiba ya kidijitali zina vikao vya muda sawa lakini zinatofautiana kwa upatikanaji wa nafasi ya faragha na ufuatiliaji kati ya vikao. Darasa linapendekeza vipimo tofauti vya faragha, upatikanaji, muungano wa kitiba na ufanisi katika utafiti wa kudhaniwa.",
+      "contrast": "Tiba ya kiutambuzi inaeleza mbinu maalumu za tiba na kuchunguza athari zake katika tafiti za matokeo. Muungano wa kitiba unahusu ushirikiano kuhusu malengo, kazi na mahusiano katika mikabala tofauti ya tiba. Uhusiano wa kitakwimu kati ya muungano na matokeo hauthibitishi kwamba mahusiano yalisababisha nafuu; athari inaweza pia kwenda upande wa pili.",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

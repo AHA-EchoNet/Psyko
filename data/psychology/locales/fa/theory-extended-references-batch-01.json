@@ -1,0 +1,1669 @@
+{
+  "locale": "fa",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_reference_supports",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "reference_links": [
+        {
+          "title": "History of nosology and the rise of DSM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "supports": "مرور تاریخی کرپلین و تحول طبقه‌بندی روان‌پزشکی؛ اعتبار همه مرزهای تشخیصی تاریخی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "American Psychiatric Association – DSM History",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "supports": "منبع اولیه نهادی درباره DSM-I سال ۱۹۵۲ و بازنگری‌ها؛ تاریخ از دید ناشر بیان می‌شود.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – ICD History",
+          "url": "https://www.who.int/standards/classifications/classification-of-diseases",
+          "supports": "تاریخ بین‌المللی، تصویب ICD-11 در ۲۰۱۹ و اجرا در ۲۰۲۲ را مستند می‌کند؛ وضعیت اجرای ملی را تعیین نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2024) – Clinical Descriptions and Diagnostic Requirements for ICD-11",
+          "url": "https://www.who.int/publications/b/68103",
+          "supports": "راهنمای بالینی مرجع برای تشخیص حرفه‌ای و الزامات ارزیابی، نه مبنای تشخیص در برنامه.",
+          "canonical_claim_ids": [
+            "fti-06",
+            "fti-07"
+          ],
+          "canonical_source_ids": [
+            "src-who-icd11-cddr"
+          ]
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "مرجع اعتبار سنجش، انصاف و تفسیر مسئولانه آزمون، نه راهنمای تشخیص.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "reference_links": [
+        {
+          "title": "Freud Museum – historisk grunnlegger og museumsarkiv",
+          "url": "https://www.freud.org.uk/about-us/",
+          "supports": "هویت تاریخی و میراث رشته؛ نه اثربخشی بالینی.",
+          "canonical_claim_ids": [
+            "fti-08"
+          ],
+          "canonical_source_ids": [
+            "src-freud-museum-about"
+          ]
+        },
+        {
+          "title": "Library of Congress – Die Traumdeutung (1900-utgave)",
+          "url": "https://www.loc.gov/item/77450592/",
+          "supports": "کتاب‌شناسی و تاریخ انتشار اثر اصلی؛ اعتبار مدل را بررسی نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Freud Museum – fagkritisk undervisningsopplegg",
+          "url": "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+          "supports": "توضیح می‌دهد چرا اهمیت تاریخی، وضعیت پژوهش و محدودیت‌ها باید جداگانه ارزیابی شوند.",
+          "canonical_claim_ids": [
+            "fti-09"
+          ],
+          "canonical_source_ids": [
+            "src-freud-legacy"
+          ]
+        },
+        {
+          "title": "Library of Congress – Freuds forsknings- og publikasjonskronologi",
+          "url": "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "supports": "خط زمانی آرشیو اولیه برویر و فروید در ۱۸۹۵، کاربرد اصطلاح در ۱۸۹۶ و Die Traumdeutung در ۱۸۹۹–۱۹۰۰ را مستند می‌کند؛ نه شاهد اثربخشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Library of Congress – Breuer og Freud, Studien über Hysterie (1895)",
+          "url": "https://www.loc.gov/item/76454571/",
+          "supports": "نسخه دیجیتال چاپ نخست با موارد بالینی؛ شاهد کتاب‌شناختی و تاریخی، نه کارآزمایی کنترل‌شده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Leichsenring mfl. (2023) – psykodynamisk psykoterapi, umbrella review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "supports": "Leichsenring و همکاران (۲۰۲۳)، متن کامل آزاد: مرور مرورها با ارزیابی GRADE روان‌درمانی روان‌پویشی در بزرگسالان با اختلالات مشخص. شامل کارآزمایی‌های قدیمی یا ضعیف و گروه‌های متفاوت تشخیصی است؛ سازوکار تاریخی فروید را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Breuer og Freud (1895) – Studien über Hysterie, originalt forord (transkripsjon)",
+          "url": "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+          "supports": "مقدمه اصلی پیش‌درآمد ۱۸۹۳، موارد کار خصوصی، نگرانی شناسایی بیماران و اثر آن بر گزینش را شرح می‌دهد؛ محدودیت انتخاب را نشان می‌دهد، نه اعتبار علّی نظریه.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Sigmund Freud Edition – Breuer og Freud (1895), originalutgavens forord",
+          "url": "https://www.freudedition.net/werke/vorwort/druckschrift-24",
+          "supports": "نسخه علمی بر پایه چاپ اصلی ۱۸۹۵، مقدمه ص. III–IV: منشأ موارد در کار خصوصی، گزینش برای حفظ هویت بیماران و اذعان نویسندگان به محدودیت شواهد. نه اثبات علیت یا اثربخشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "reference_links": [
+        {
+          "title": "Watson (1913) – Psychology as the Behaviorist Views It",
+          "url": "https://doi.org/10.1037/h0074428",
+          "supports": "متن اولیه پژوهش عینی رفتار؛ تاریخ انتشار و رفتارگرایی اولیه.",
+          "canonical_claim_ids": [
+            "fti-10"
+          ],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Harvard – B. F. Skinners operante forskning",
+          "url": "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "supports": "شرایط آزمایشی یادگیری، تقویت، ثبت رفتار و زمینه تاریخی.",
+          "canonical_claim_ids": [
+            "fti-11",
+            "fti-12"
+          ],
+          "canonical_source_ids": [
+            "src-harvard-skinner"
+          ]
+        },
+        {
+          "title": "B. F. Skinner Foundation – Science and Human Behavior (1953)",
+          "url": "https://www.bfskinner.org/publications/books/",
+          "supports": "تأیید کتاب‌شناختی اثر اصلی پژوهشگر، نه شاهد مستقل اثربخشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "reference_links": [
+        {
+          "title": "William James (1890) – The Principles of Psychology, historisk originaltekst",
+          "url": "https://psychclassics.yorku.ca/James/Principles/",
+          "supports": "پایه تاریخی شرح جیمز از تجربه ذهنی و جریان آگاهی. آزمایش عصب‌فیزیولوژیک معاصر نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baars (2005) – Global Workspace Theory of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "supports": "بارز تحول نظریه از کتاب ۱۹۸۸ و پیش‌بینی‌های دسترسی آگاهانه را شرح می‌دهد. مرور نظری به‌تنهایی اعتبار جهانی را اثبات نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Naccache (2001) – Towards a Cognitive Neuroscience of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "supports": "مرور نظری و تجربی فضای کاری عصبی جهانی و دسترسی آگاهانه قابل گزارش، نه نتیجه درباره همه شکل‌های تجربه.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Changeux (2011) – Experimental and Theoretical Approaches to Conscious Processing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "supports": "مرور روش‌های پوشانش، همبسته‌های عصب‌فیزیولوژیک و تفسیرهای رقیب دسترسی آگاهانه.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stanford Encyclopedia – Consciousness, canonical fagverksanker",
+          "url": "https://plato.stanford.edu/entries/consciousness/",
+          "supports": "مرجع تمایز دیدگاه‌ها و شناخت چارچوب‌های رقیب؛ یک نظریه را تأیید نمی‌کند.",
+          "canonical_claim_ids": [
+            "fti-04",
+            "fti-24"
+          ],
+          "canonical_source_ids": [
+            "src-sep-consciousness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "reference_links": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy – Cognitive Science",
+          "url": "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "supports": "انقلاب شناختی تاریخی، بازنمایی ذهنی، آزمایش و آزمون مدل.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Salk Library – Neisser, Cognitive Psychology (1967)",
+          "url": "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239",
+          "supports": "مستندات کتاب‌شناختی اثر اصلی نایسر؛ نه شواهد اثربخشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "reference_links": [
+        {
+          "title": "APA Dictionary – humanistisk perspektiv (Maslow og Rogers)",
+          "url": "https://dictionary.apa.org/humanistic-perspective",
+          "supports": "فرض‌های انسان‌گرایانه درباره تجربه، آزادی انتخاب و رشد را توصیف و مزلو و راجرز را در آن سنت جای می‌دهد. تعریف رشته، نه شاهد اثربخشی بالینی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Carl Rogers (1957) – The Necessary and Sufficient Conditions of Therapeutic Personality Change",
+          "url": "https://doi.org/10.1037/h0045357",
+          "supports": "مقاله اصلی فرضیه راجرز درباره همدلی، پذیرش مثبت نامشروط و رابطه درمانی؛ گزاره نظری تاریخی نه اثبات نهایی اثربخشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Abraham Maslow (1943) – A Theory of Human Motivation",
+          "url": "https://doi.org/10.1037/h0054346",
+          "supports": "انتشار اولیه نظریه انگیزش مزلو. سال و اثر قابل تأییدند؛ سلسله‌مراتب جهانی نیازها یا اثربخشی بالینی از کتاب‌شناسی نتیجه نمی‌شود.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "APA Handbook of Humanistic and Existential Psychology (2026)",
+          "url": "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology",
+          "supports": "حوزه پژوهشی فعال با دیدگاه‌های تاریخی، نظری، کیفی و کاربردی را مستند می‌کند؛ انتشار، صحت همه فرضیه‌های انسان‌گرا را اثبات نمی‌کند.",
+          "canonical_claim_ids": [
+            "fti-16"
+          ],
+          "canonical_source_ids": [
+            "src-apa-humanistic-handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "reference_links": [
+        {
+          "title": "McCrae og John (1992) – An Introduction to the Five-Factor Model and Its Applications",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "supports": "مقاله داوری‌شده درباره پنج بعد گسترده، ساختار صفات، تحلیل عاملی و دامنه نظری؛ ابعاد را شرح می‌دهد نه پنج تیپ شخصیت.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pubmed-ffm"
+          ]
+        },
+        {
+          "title": "Widiger og Crego (2019) – The Five Factor Model of Personality Structure: An Update",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "supports": "به‌روزرسانی داوری‌شده پنج حوزه صفات و جزئیات آنها. مدل بُعدی را پشتیبانی می‌کند، نه تشخیص یا برچسب‌زنی فردی.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pmc-ffm"
+          ]
+        },
+        {
+          "title": "Ashton og Lee (2007) – HEXACO som alternativ til femfaktormodellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18453460/",
+          "supports": "بحث داوری‌شده ساختار مدل شش عاملی و مزیت‌های تبیینی پیشنهادی آن؛ وجود جایگزین مرتبط را نشان می‌دهد، نه برتری همیشگی HEXACO.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "reference_links": [
+        {
+          "title": "Spearman (1904) – General Intelligence, Objectively Determined and Measured",
+          "url": "https://www.jstor.org/stable/1412107",
+          "supports": "مطالعه اصلی هم‌تغییری و تفسیر عامل عمومی. عملکردهای همبسته توضیح جامع توانایی انسانی را ثابت نمی‌کنند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach (1951) – Coefficient Alpha and the Internal Structure of Tests",
+          "url": "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "supports": "رکورد انتشار اصلی ضریب آلفا و ساختار درونی آزمون. ضریب به‌تنهایی اعتبار سازه را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach og Meehl (1955) – Construct Validity in Psychological Tests",
+          "url": "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "supports": "متن اولیه تاریخی که اعتبار سازه را استدلال مبتنی بر انواع شواهد، نه یک معیار پذیرش، روشن می‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing (2014) – kanonisk kilde",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "استانداردهای مرجع اعتبار، انصاف، دسترس‌پذیری و مسئولیت تفسیر آزمون.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "reference_links": [
+        {
+          "title": "Gross (1998) – The Emerging Field of Emotion Regulation",
+          "url": "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "supports": "مرور تاریخی معرفی پنج نقطه تنظیم مدل فرایندی. ترکیب نظری آزمون جهانی مدل نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (1998) – Antecedent- and Response-Focused Emotion Regulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "supports": "آزمایش اصلی آزمایشگاهی با ۱۲۰ شرکت‌کننده، انزجار القاشده با فیلم و سنجه‌های خودگزارشی، مشاهده‌ای و فیزیولوژیک. خودکار به همه هیجان‌ها تعمیم نمی‌یابد.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (2002) – Emotion Regulation: Affective, Cognitive, and Social Consequences",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "supports": "مرور ارزیابی مجدد و سرکوب بیان و پیامدهای احتمالی تجربه، رفتار و عملکرد اجتماعی؛ نه اثربخشی درمان بالینی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Neuroscience – Emotions and the Brain (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10917/",
+          "supports": "مرجع آموزشی هیجان به‌عنوان تعامل چند نظام عصبی، تجربه ذهنی و پاسخ جسمی؛ اعتبار خاص مدل گروس را اثبات نمی‌کند.",
+          "canonical_claim_ids": [
+            "fti-19"
+          ],
+          "canonical_source_ids": [
+            "src-ncbi-emotions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "reference_links": [
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty: Heuristics and Biases",
+          "url": "https://doi.org/10.1126/science.185.4157.1124",
+          "supports": "مقاله اولیه دسترس‌پذیری، بازنمایندگی و لنگراندازی در قضاوت زیر عدم قطعیت؛ یافته‌ها به تکالیف مشخص مربوط‌اند.",
+          "canonical_claim_ids": [
+            "kfa-13"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Berthet (2021) – The Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "مرور و مطالعات تجربی مشکلات پایایی و زمینه در سنجش سوگیری فردی؛ از احتیاط در استنباط فردی از تکلیف واحد پشتیبانی می‌کند.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        },
+        {
+          "title": "Tversky og Kahneman (1981) – The Framing of Decisions and the Psychology of Choice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "supports": "مقاله اولیه چارچوب‌بندی و تغییر ترجیح با شیوه ارائه تصمیم؛ پیوند نظری با مثال فرضی را نشان می‌دهد.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gigerenzer og Gaissmaier (2011) – Heuristic Decision Making",
+          "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+          "supports": "مرور داوری‌شده میانبرهای سازگارانه و عقلانیت بوم‌شناختی به‌عنوان برنامه جایگزین؛ قاعده برتری کلی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "reference_links": [
+        {
+          "title": "Baddeley og Hitch (1974) – Working Memory",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "supports": "فصل اصلی شامل آزمایش نیازهای هم‌زمان حافظه، استدلال و فهم زبان؛ خلاصه در دسترس است، متن کامل دوباره بررسی نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2000) – The Episodic Buffer: A New Component of Working Memory?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "supports": "پیشنهاد تاریخی مؤلفه چهارم و ادغام اطلاعات در حافظه کاری؛ توسعه مدل نه اثبات نهایی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2012) – Working Memory: Theories, Models, and Controversies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "supports": "مرور دیدگاه چندمؤلفه‌ای و مدل‌های جایگزین، از جمله محدودیت انتقال تکالیف آزمایشگاه به زندگی روزمره.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Attention System of the Human Brain: 20 Years After – kanonisk fagverk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/",
+          "supports": "مرجع تعامل توجه، کنترل و حافظه کاری، نه اعتبارسنجی خاص مدل بدلی و هیچ.",
+          "canonical_claim_ids": [
+            "kfa-07"
+          ],
+          "canonical_source_ids": [
+            "src-attention-system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "reference_links": [
+        {
+          "title": "Gibson (1979) – The Ecological Approach to Visual Perception, historisk bibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "supports": "مرور تاریخی داوری‌شده نظریه بوم‌شناختی گیبسون و کتاب ۱۹۷۹، از جمله نقد مدل بازنمایی. متن کامل کتاب اصلی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Walsh mfl. (2020) – Evaluating the Neurophysiological Evidence for Predictive Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "supports": "مرور روش‌شناختی داوری‌شده درباره هلمهولتز، پیش‌بینی عصبی و مدل‌های جایگزین.",
+          "canonical_claim_ids": [
+            "kfa-02"
+          ],
+          "canonical_source_ids": [
+            "src-predictive-perception"
+          ]
+        },
+        {
+          "title": "How Visual Spatial Attention Alters Perception – kanonisk review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "supports": "نشان می‌دهد توجه در تکالیف خاص چگونه بر ادراک دیداری اثر دارد، بدون آزمون سازوکار استنباط جهانی.",
+          "canonical_claim_ids": [
+            "kfa-01",
+            "kfa-05"
+          ],
+          "canonical_source_ids": [
+            "src-attention-perception"
+          ]
+        },
+        {
+          "title": "Stanford Encyclopedia – Perception and mental representations",
+          "url": "https://plato.stanford.edu/entries/perception-problem/",
+          "supports": "زمینه فلسفی و مفهومی ادراک و بازنمایی ذهنی، نه شاهد آزمایشی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "reference_links": [
+        {
+          "title": "Heider (1958) – The Psychology of Interpersonal Relations",
+          "url": "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "supports": "اثر اصلی با فصل‌های تاریخی علت، عمل، قصد و موقعیت؛ فهرست کتاب را مستند می‌کند نه اثرهای تجربی بعدی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty",
+          "url": "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "supports": "مقاله اولیه قضاوت زیر عدم قطعیت؛ به توضیح میانبر مربوط است نه کل زندگی روزمره.",
+          "canonical_claim_ids": [
+            "kfa-17"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Heuristic Decision Making in Medicine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "supports": "مرور مرجع میانبر و عقلانیت بوم‌شناختی؛ ساده‌سازی الزاماً خطا نیست.",
+          "canonical_claim_ids": [
+            "kfa-10"
+          ],
+          "canonical_source_ids": [
+            "src-heuristics"
+          ]
+        },
+        {
+          "title": "A Review and Analysis of Habit in Understanding Behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "supports": "پژوهش مرجع تکرار، زمینه و رابطه محرک‌پاسخ؛ تحلیل رفتار را بدون طبقه‌بندی افراد پشتیبانی می‌کند.",
+          "canonical_claim_ids": [
+            "kfa-17",
+            "kfa-18"
+          ],
+          "canonical_source_ids": [
+            "src-habit-review"
+          ]
+        },
+        {
+          "title": "Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "نقد روش‌شناختی پایایی و تعمیم بیش از حد نتیجه منفرد آزمون به تفاوت پایدار فردی.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "reference_links": [
+        {
+          "title": "Folkman, Lazarus mfl. (1986) – Dynamics of a Stressful Encounter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "supports": "مطالعه اولیه روابط ارزیابی نخستین، امکانات مقابله ادراک‌شده، راهبرد مقابله و پیامد. ارزیابی تبادلی استرس را در حدود طرح پشتیبانی می‌کند.",
+          "canonical_claim_ids": [
+            "kfa-26"
+          ],
+          "canonical_source_ids": [
+            "src-stress-appraisal"
+          ]
+        },
+        {
+          "title": "WHO – Stress (helseinformasjon)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+          "supports": "مقدمه حرفه‌ای پاسخ جسمی و روانی استرس و تفاوت فردی. صفحه سازمان جهانی بهداشت سازوکار نظری خاص را ثابت نمی‌کند.",
+          "canonical_claim_ids": [
+            "kfa-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-stress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "reference_links": [
+        {
+          "title": "Early Childhood Attachment Stability and Change – metaanalyse (2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "supports": "Opie و همکاران: انتشار آنلاین ۲۰۲۰ و جلد ۲۰۲۱. فراتحلیل سنجه‌های موقعیت ناآشنا در اوایل کودکی (ثبات ایمن/ناایمن r = 0.28؛ کاپای چهار دسته = 0.23)، با نشانه سوگیری انتشار. فرد را نمی‌توان از رخداد منفرد طبقه‌بندی کرد.",
+          "canonical_claim_ids": [
+            "uol-04",
+            "uol-05",
+            "uol-06"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-early-meta"
+          ]
+        },
+        {
+          "title": "Pinquart, Feussner og Ahnert (2013) – Meta-analytic Evidence for Stability in Attachments",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+          "supports": "فراتحلیل کودکی تا اوایل بزرگسالی (حدود ۲۱٬۰۰۰ سنجش دلبستگی) با ثبات متوسط و تفاوت زمانی و زمینه‌ای چشمگیر؛ نه پیش‌بینی سرنوشت فرد.",
+          "canonical_claim_ids": [
+            "uol-05",
+            "uol-26"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-lifespan-meta"
+          ]
+        },
+        {
+          "title": "Rosmalen mfl. (2015) – opprinnelsen til Ainsworths Strange Situation",
+          "url": "https://doi.org/10.1002/jhbs.21729",
+          "supports": "مقاله تاریخی توسعه ابزار، پیشینه و زمینه پژوهش؛ مکمل فراتحلیل ثبات است، نه مبنای تشخیص فردی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome – Bowlby, The Nature of the Child's Tie to his Mother (1958)",
+          "url": "https://wellcomecollection.org/works/ebjjsja2",
+          "supports": "رکورد آرشیوی تاریخی مقاله اصلی بالبی؛ کتاب‌شناسی، نه شواهد طولی اثر.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – Attachment, exploration and separation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "supports": "انتشار اصلی پژوهش مشاهده‌ای موقعیت ناآشنا (Child Development 41:49–67)؛ سنت روش را مستند می‌کند، نه کاربرد تشخیصی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Blehar, Waters og Wall – Patterns of Attachment",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+          "supports": "ناشر مشاهده‌ها، روش و تحلیل مطالعه بالتیمور را شرح می‌دهد. ناشر فعلی ۱۹۷۹ و منابع دیگر ۱۹۷۸ را ذکر می‌کنند؛ تفاوت تاریخ، نه دو مطالعه اصلی متفاوت.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958), The Nature of the Child's Tie to His Mother – PubMed originalbibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+          "supports": "انتشار اصلی ۱۹۵۸، Int J Psychoanal 39(5):350–373؛ بدون چکیده در PubMed. متن مفهوم مراقب و پنج مؤلفه فرضی رفتار را ارائه می‌دهد، نه تشخیص فردی یا کارآزمایی تصادفی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970), Child Development originalutgave hos JSTOR",
+          "url": "https://www.jstor.org/stable/1127388",
+          "supports": "کتاب‌شناسی JSTOR و نسخه مقاله اصلی: N = 56، زیرنمونه‌های 23 + 33، هشت بخش؛ پایایی در زیرنمونه‌های ۴، ۸ و ۱۴. داده تاریخی محدود به کودکان سفیدپوست طبقه متوسط.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – full originalartikkel s. 49–67, lesbar reproduksjon",
+          "url": "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "supports": "نسخه ۲۰ صفحه‌ای شخص ثالث از چاپ اصلی JSTOR، Child Development 41:49–67؛ صفحه‌بندی، جدول ۱ و شکل‌ها با PubMed/JSTOR تطبیق داده شده‌اند. ص. ۵۳: ۵۶ کودک/۲۳+۳۳؛ ص. ۵۴: مشاهده مشترک ۴ و فراوانی ۸؛ ص. ۵۶: نمره اجتماعی ۱۴ و راهنمای روش و کدگذاری NAPS 00762؛ ص. ۶۴–۶۵: هشدار تفسیر آزمون کوتاه و کمی‌سازی قدرت دلبستگی. نسخه نزد ناشر نیست و راهنمای NAPS خوانده نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Bell og Stayton (1969) – ERIC ED056742, opprinnelig forskningsmanuskript",
+          "url": "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+          "supports": "دست‌نوشته ۳۸ صفحه‌ای ژوئیه ۱۹۶۹، اسکن ERIC با ۳۹ صفحه PDF و جلد جداگانه. روش و معیارهای دسته‌بندی (ص. چاپی ۴–۸) گروه‌های A/B/C، هشت زیرگروه و مشاهده خانگی فقط ۲۳ نفر از ۵۶ کودک را توضیح می‌دهند؛ بحث (ص. ۲۶–۲۷) رتبه‌بندی بر اساس قدرت دلبستگی را رد می‌کند. سند NAPS 00762 نیست و لزوماً با فصل بازنگری‌شده ۱۹۷۱ یکی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome Collection – Bowlbys arkivkopi av Ainsworth, Bell og Staytons manuskript, ca. 1969",
+          "url": "https://wellcomecollection.org/works/r7t3nned",
+          "supports": "فهرست آرشیوی مستقل پیش‌نویس‌های مجموعه بالبی PP/BOW/J.1/13 حدود ۱۹۶۹. نسخه Wellcome صفحه‌به‌صفحه بررسی نشده؛ فهرست فقط منشأ مستقلی برای وجود پیش‌نویس‌هاست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Routledge – Patterns of Attachment, 2015 Classic Edition med appendiks I–III",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+          "supports": "شرح کتاب ناشر پیوست دستور مادر، کدگذاری فراوانی و نمره رفتار اجتماعی را مستند می‌کند. فهرست ۲۰۱۵ آنها را در ص. چاپی ۳۱۶، ۳۱۹ و ۳۳۶ قرار می‌دهد. کتاب کامل بررسی نشده و تطابق با NAPS 00762 تأیید نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment, 2015 – kontrollert bokutdrag og innholdsfortegnelse",
+          "url": "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "PDF با ۱۴۸ صفحه در وب‌سایت شخص ثالث Mindsplain شامل توضیح پیوست‌های تازه در مقدمه ۲۰۱۵، فهرست مطالب و اشاره به روش و کدگذاری پیوست‌های I–III است. صفحات چاپی ۳۱۶–۳۵۵ را ندارد و نمی‌تواند قواعد مشخص کدگذاری را پشتیبانی کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment (2015 Classic Edition) – originalforord fra 1978 og nytt forord, faktisk lest",
+          "url": "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "گزیده ۱۴۸ صفحه‌ای شخص ثالث شامل مقدمه کامل ۱۹۷۸ (ص. xxxvii–xlvi) و مقدمه ۲۰۱۵. بررسی مستقیم ص. xli (نبود تصادفی‌سازی و کنترل ترتیب)، xliii–xliv (احتیاط فرهنگی، نمونه کلی ۱۰۶ و سه نوع تحلیل/کدگذاری) و ص. x مقدمه ۲۰۱۵ (بازنشر مقیاس خانگی). فصل‌های ۲/۳ و پیوست‌های I–III خوانده نشده و NAPS 00762 مقایسه نشده است.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Everett Waters (2002) – The Ainsworth Strange Situation, kodingsveiledning og klassifikasjon",
+          "url": "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+          "supports": "PDF هجده صفحه‌ای در وبگاه پژوهشی دانشگاه استونی بروک. ص. ۱ شرح کدگذاری را به اینسورث و همکاران (۱۹۷۸) نسبت می‌دهد و از توضیح و ماتریس شباهت واترز (۲۰۰۲) جدا می‌کند. ص. ۱: چهار مقیاس هفت‌درجه‌ای دیدار دوباره، ویدئو، توافق متخصصان و سازگاری با پریشانی کودک؛ ص. ۱۱: همگرایی شواهد رفتاری و امکان طبقه‌بندی نکردن؛ ص. ۱۴: گروه D صریحاً بیرون نظام اصلی. سند NAPS 00762 نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958) – full 24-siders originaltrykk-reproduksjon, International Journal of Psycho-Analysis",
+          "url": "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf",
+          "supports": "نسخه چاپ اصلی The Nature of the Child's Tie to His Mother، 39:350–373، با PubMed و Wellcome از نظر کتاب‌شناختی تطبیق شده. ص. ۳۵۰ پانوشت ۲: مادر یعنی مراقب واقعی؛ ص. ۳۵۰–۳۵۱: چهار نظریه رقیب و پنج مؤلفه رفتاری فرضی؛ ص. ۳۶۵–۳۶۶: دیدگاه کردارشناختی فرضیه آزمون‌نشده است؛ ص. ۳۷۰: تک‌محوری توصیفی نه تبیین علّی. متن کامل موجود و صفحات کلیدی بصری بررسی شده؛ بدون مطالعه کمی جداگانه یا اعتبارسنجی کامل مستقل.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "reference_links": [
+        {
+          "title": "Bandura, Ross og Ross (1961) – Transmission of Aggression Through Imitation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "supports": "مطالعه اولیه مشاهده و تقلید کودکان در آزمایش محدود. تاریخ الگوبرداری را مستند می‌کند، نه اثر خودکار در همه زمینه‌های مدرسه و خانواده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bandura (1977) – Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+          "supports": "مقاله اصلی خودکارآمدی به‌عنوان سازوکار نظری. انتشار به‌تنهایی پیش‌بینی یا علیت هر عمل فردی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "reference_links": [
+        {
+          "title": "Deci (1971) – Effects of Externally Mediated Rewards on Intrinsic Motivation",
+          "url": "https://doi.org/10.1037/h0030644",
+          "supports": "مطالعه اصلی شامل دو آزمایش آزمایشگاهی و یک مطالعه میدانی درباره پاداش و علاقه به تکلیف. نتایج خاص شرایط‌اند و نشان نمی‌دهند همه پاداش‌ها انگیزش را تضعیف می‌کنند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Deci og Ryan (2000) – The 'What' and 'Why' of Goal Pursuits",
+          "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+          "supports": "متن تاریخی محوری درباره خودمختاری، شایستگی و تعلق و تفاوت انواع تنظیم بیرونی. مفروضات مدل به‌تنهایی شاهد علّی همه موقعیت‌های آموزشی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ryan og Deci (2020) – Intrinsic and Extrinsic Motivation",
+          "url": "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "supports": "مرور توضیح می‌دهد چرا انگیزش بیرونی درجات خودتعیین‌گری دارد و حمایت خودمختاری در آموزش چگونه عمل می‌کند. دیدگاه نظری، نه کارآزمایی واحد پیامد.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Student Motivation and Associated Outcomes – metaanalyse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+          "supports": "فراتحلیل انواع انگیزش دانش‌آموزان و ارتباط با پیشرفت، پشتکار و بهزیستی. همبستگی مشاهده‌ای توضیح علّی جهانی فردی نیست.",
+          "canonical_claim_ids": [
+            "uol-13"
+          ],
+          "canonical_source_ids": [
+            "src-student-motivation"
+          ]
+        },
+        {
+          "title": "Pathways to Student Motivation – forskningsoversikt",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35330866/",
+          "supports": "منبع روابط حمایت خودمختاری، شایستگی، تعلق و انگیزش مدرسه. مربوط به زمینه آموزشی است، نه ارزش یا توان بالقوه کلی دانش‌آموز.",
+          "canonical_claim_ids": [
+            "uol-14"
+          ],
+          "canonical_source_ids": [
+            "src-motivation-pathways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "reference_links": [
+        {
+          "title": "Ebbinghaus (1885) – Über das Gedächtnis",
+          "url": "https://www.loc.gov/item/e11000616/",
+          "supports": "چاپ اصلی نشان می‌دهد ابینگهاوس حافظه را موضوع آزمایش قرار داد. روش تاریخی مستقیماً آموزش مدرن را نمی‌آزماید.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Roediger og Karpicke (2006) – Test-Enhanced Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "supports": "مطالعه اولیه مقایسه آزمون بازیابی و بازخوانی در فاصله‌های متفاوت نگهداری. اثر محدود به مواد و شرایط سنجش تعریف‌شده است.",
+          "canonical_claim_ids": [
+            "uol-10"
+          ],
+          "canonical_source_ids": [
+            "src-retrieval-practice"
+          ]
+        },
+        {
+          "title": "Cepeda mfl. (2006) – Distributed Practice in Verbal Recall Tasks",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "supports": "ترکیب کمی تمرین فاصله‌دار در تکالیف حافظه کلامی، شامل اهمیت فاصله جلسات و مدت نگهداری هدف. فاصله بهینه واحد برای همه دانش تجویز نمی‌کند.",
+          "canonical_claim_ids": [
+            "uol-11"
+          ],
+          "canonical_source_ids": [
+            "src-spacing"
+          ]
+        },
+        {
+          "title": "Karpicke og Roediger (2008) – The Critical Importance of Retrieval for Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+          "supports": "آزمایش بازیابی واژگان خارجی و نگهداری تأخیری. پیامد یادگیری مشخص را نشان می‌دهد، نه سود همه آزمون‌ها در همه شرایط.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "reference_links": [
+        {
+          "title": "Erikson (1968) – Identity: Youth and Crisis",
+          "url": "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "supports": "مستندات کتاب‌شناختی اثر اصلی هویت و رشد روانی‌اجتماعی؛ رکورد، جهان‌شمولی تجربی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Development and Validation of Ego-Identity Status",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "supports": "مطالعه اصلی ۱۹۶۶ معرفی مدل وضعیت هویت. ترکیب نمونه و روش مصاحبه در تعمیم باید لحاظ شود.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Abstract og designinformasjon hos APA",
+          "url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "supports": "چکیده ثبت‌شده انتشار اصلی ۸۶ دانشجوی مرد، مصاحبه و سنجه‌ها را شرح می‌دهد. مبنای تشخیص فردی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Branje mfl. (2021) – Dynamics of Identity Development in Adolescence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34820948/",
+          "supports": "ترکیب آموزشی مرجع بلوغ، ثبات، تغییر، رابطه و گذار زندگی، با محدودیت پیش‌بینی فردی.",
+          "canonical_claim_ids": [
+            "uol-22",
+            "uol-23",
+            "uol-25"
+          ],
+          "canonical_source_ids": [
+            "src-identity-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "reference_links": [
+        {
+          "title": "Tajfel, Billig, Bundy og Flament (1971) – Social Categorization and Intergroup Behaviour",
+          "url": "https://doi.org/10.1002/ejsp.2420010202",
+          "supports": "مطالعات اصلی دسته‌بندی و ترجیح درون‌گروه در تکالیف تخصیص گروه حداقلی. پیشینه تاریخی، نه شاهد همه ادعاهای بعدی نظریه.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "مرور داوری‌شده هنجارها، همانندسازی و نفوذ اجتماعی، همراه تعدیل‌گرهای زمینه‌ای. کلیشه فردی را توجیه نمی‌کند.",
+          "canonical_claim_ids": [
+            "sns-01"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Sherif mfl. (1954/1961) – Intergroup Conflict and Cooperation, forskningsdesign",
+          "url": "https://www.yorku.ca/pclassic/Sherif/chap2.htm",
+          "supports": "اثر اولیه دیجیتال‌شده تعارض، همکاری و اهداف رقیب بین‌گروهی؛ برنامه تحلیلی مستقل را مستند می‌کند، نه نتیجه همه گروه‌ها.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "konformitet",
+      "reference_links": [
+        {
+          "title": "Solomon Asch (1956) – Studies of Independence and Conformity",
+          "url": "https://doi.org/10.1037/h0093718",
+          "supports": "آزمایش‌های اصلی فشار گروه و پاسخ در شرایط مشخص آزمایشگاه. بازآزمایی، تعمیم فرهنگی و زمینه دیجیتال مدرن به منابع جداگانه نیاز دارند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "مرور مقایسه هویت اجتماعی با نفوذ هنجاری و اطلاعاتی و بحث گمنامی و زمینه. همانندسازی را به‌عنوان تعدیل‌گر پشتیبانی می‌کند، نه اطاعت همگانی.",
+          "canonical_claim_ids": [
+            "sns-06"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Bond og Smith (1996) – Culture and Conformity, metaanalyse",
+          "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+          "supports": "فراتحلیل ۱۳۳ مطالعه نوع اش از ۱۷ کشور درباره تفاوت زمانی و فرهنگی؛ تکالیف مشخص، نه نرخ جهانی فردی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "reference_links": [
+        {
+          "title": "Weiss (1973) – Loneliness, NLM Catalog",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "supports": "مستندات کتاب‌شناختی اثر اصلی انزوای عاطفی و اجتماعی؛ فهرست مطالعه علّی تازه نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baumeister og Leary (1995) – The Need to Belong",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "supports": "مرور اصلی پژوهش روابط مثبت پایدار به‌عنوان انگیزه انسانی؛ ترکیب با محدودیت نظری.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Social Connection",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "supports": "مرجع تعریف تنهایی ذهنی، انزوای اجتماعی عینی و کیفیت پیوند اجتماعی.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26"
+          ],
+          "canonical_source_ids": [
+            "src-who-social-connection"
+          ]
+        },
+        {
+          "title": "WHO – Commission on Social Connection",
+          "url": "https://www.who.int/publications/b/79027",
+          "supports": "گزارش مرجع پیوند اجتماعی در سلامت عمومی؛ ارزیابی مداخله تشخیص فردی نیست.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26",
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-who-commission"
+          ]
+        },
+        {
+          "title": "Loneliness Interventions – Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/",
+          "supports": "مرور مداخله و سنجه با تنوع اثر و روش؛ اثربخشی همه مکان‌های ملاقات را خودکار ثابت نمی‌کند.",
+          "canonical_claim_ids": [
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-loneliness-interventions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "reference_links": [
+        {
+          "title": "Goffman (1963) – Stigma: Notes on the Management of Spoiled Identity",
+          "url": "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "supports": "مستندات کتاب‌شناختی اثر ۱۹۶۳ درباره هویت اجتماعی و مدیریت بی‌اعتباری؛ فهرست شیوع فعلی را تعیین نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Link og Phelan (2001) – Conceptualizing Stigma",
+          "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "supports": "مرور نظری داوری‌شده درباره مؤلفه‌های انگ و اهمیت قدرت اجتماعی؛ ترکیب است، نه یک آزمایش کنترل‌شده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Mental Illness Stigma: Concepts, Consequences and Initiatives – World Psychiatry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "supports": "مرجع آموزشی انگ، تبعیض و سطوح تحلیل؛ دامنه نظری را تعریف می‌کند نه صفات افراد مشخص.",
+          "canonical_claim_ids": [
+            "sns-19"
+          ],
+          "canonical_source_ids": [
+            "src-stigma-framework"
+          ]
+        },
+        {
+          "title": "Structural Stigma and Health Inequalities – Social Science & Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27977256/",
+          "supports": "مرور چگونگی سهم قوانین، هنجارها و سازمان‌دهی در انگ ساختاری. رابطه ساختاری قصد فرد را اثبات نمی‌کند.",
+          "canonical_claim_ids": [
+            "sns-22"
+          ],
+          "canonical_source_ids": [
+            "src-structural-stigma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "انتشار اصلی سپتامبر ۱۹۴۴ درباره سوگ حاد، بررسی‌شده کتاب‌شناختی؛ مشاهده تاریخی بالینی، نه مطالعه همگروهی معاصر نماینده جمعیت.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements of Immediate and Mid-Term Mass Trauma Intervention",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "ترکیب تاریخی پنج اصل پیگیری روانی‌اجتماعی پس از آسیب جمعی؛ اجماع متخصصان، نه تضمین اثربخشی جهانی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "مرجع اثر هم‌زمان بحران بر جامعه، شرایط زندگی، سلامت روان و خدمات.",
+          "canonical_claim_ids": [
+            "tkr-13"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Utøya 22. juli, tredje intervjurunde",
+          "url": "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "supports": "پژوهش طولی مرجع نروژ درباره تفاوت واکنش، حمایت و خدمات، بدون تشخیص افراد مشخص.",
+          "canonical_claim_ids": [
+            "tkr-14"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-utoya3"
+          ]
+        },
+        {
+          "title": "22. juli-senteret – mandat",
+          "url": "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "supports": "مأموریت مرجع مستندسازی، یادآوری و آموزش که صریحاً از ارزیابی روان‌شناختی متمایز است.",
+          "canonical_claim_ids": [
+            "tkr-15"
+          ],
+          "canonical_source_ids": [
+            "src-22july-mandate"
+          ]
+        },
+        {
+          "title": "Kollektiv traumeforskning – flernivå meta-syntese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41255188/",
+          "supports": "مرور مرجع جدید دیدگاه‌های رابطه‌ای، فردی و اجتماعی‌فرهنگی، نه سنجه خطر فردی.",
+          "canonical_claim_ids": [
+            "tkr-23"
+          ],
+          "canonical_source_ids": [
+            "src-collective-resilience-meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resiliens",
+      "reference_links": [
+        {
+          "title": "Ann S. Masten (2001) – Ordinary Magic: Resilience Processes in Development",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "supports": "مقاله تاریخی نظام‌های محافظتی رشد و تاب‌آوری به‌عنوان فرایندهای سازگاری معمول، نه قوت اخلاقی یا آسیب‌ناپذیری.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Zalta mfl. (2021) – Social Support and Self-Reported PTSD Symptoms: Meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+          "supports": "فراتحلیل رابطه حمایت اجتماعی و نشانه‌های خودگزارش‌شده PTSD در بزرگسالان مواجه با آسیب؛ ناهمگونی و طرح مطالعه استنتاج علّی و فردی را محدود می‌کند.",
+          "canonical_claim_ids": [
+            "tkr-20",
+            "tkr-24"
+          ],
+          "canonical_source_ids": [
+            "src-social-support-meta"
+          ]
+        },
+        {
+          "title": "Werner og Smith (1982) – Vulnerable, but Invincible",
+          "url": "https://wellcomecollection.org/works/wxaez2sy",
+          "supports": "رکورد کتاب‌شناختی کتاب ورنر و اسمیت درباره کودکان و نوجوانان کائوآی، McGraw-Hill ۱۹۸۲. نباید برای پیگیری تا ۳۲ سالگی ذکر شود. متن کامل روش و یافته هنوز مرور نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1989) – dokumentert opptrykk av 1982-boken",
+          "url": "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+          "supports": "فهرست دانشگاهی CiNii نسخه Adams, Bannister, Cox (۱۹۸۹)، ISBN 0937431036، را تجدید چاپ McGraw-Hill سال ۱۹۸۲ می‌داند. ورنر هر دو سال را در مقاله ۱۹۹۷ Acta Paediatrica ذکر می‌کند. مطالعه تازه ۳۲ سالگی نیست؛ روش و یافته کامل تجدید چاپ تأیید نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Masten (2018) – Resilience Theory and Research on Children and Families",
+          "url": "https://doi.org/10.1111/jftr.12255",
+          "supports": "ترکیب تاریخی داوری‌شده تاب‌آوری به‌عنوان سازگاری در نظام‌ها، نه صفت فردی یگانه.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Australian Institute of Family Studies – Kauai Longitudinal Study",
+          "url": "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+          "supports": "مرور عمومی استرالیایی پژوهش که Kauai Longitudinal Study سال ۱۹۵۵، همگروه ۶۹۸ و طرح طولی را مشخص می‌کند؛ تاریخ را مستند می‌کند، نه اثر علّی عوامل محافظتی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – High-Risk Children in Young Adulthood, oppfølging til 32 år",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+          "supports": "مقاله اصلی American Journal of Orthopsychiatry، 59:72–81، ژانویه ۱۹۸۹؛ چکیده ناشر درباره همگروه ۱۹۵۵ و تغییر روابط خطر و حفاظت با سن و جنس. مداخله علّی مستند نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – Risk, resilience, and recovery – Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "supports": "ورنر (۱۹۹۳)، Development and Psychopathology 5:503–515 (فراداده ناشر و نسخه خوانای اصل): همگروه ۶۹۸، خطر بالا ۲۰۱، مسیر تاب‌آور ۷۲، پیگیری زیرگروه بزرگسالی ۸۸/۹۰/۸۰٪. ص. ۵۰۸–۵۱۰ تحلیل مسیر نهفته، ص. ۵۱۳–۵۱۴ احتیاط درباره مداخلات ارزیابی‌نشده و تعمیم فرهنگی. پیگیری و نمودارها به ورنر و اسمیت ۱۹۹۲ ارجاع دارند، نه کتاب ۱۹۸۲؛ نه شاهد اثر تصادفی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1982) – originalutgaven hos Google Books",
+          "url": "https://books.google.com/books?id=1YqZAAAAIAAJ",
+          "supports": "تأیید مستقل کتاب‌شناسی عنوان کامل، دو نویسنده، McGraw-Hill ۱۹۸۲، ۲۲۹ صفحه و پیش‌نمایش محدود. روش کامل و جدول اصلی را در دسترس نمی‌گذارد.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – lesbar reproduksjon av originaltrykket",
+          "url": "https://www.scribd.com/document/799482252/Werner-1993",
+          "supports": "نسخه شخص ثالث ص. چاپی ۵۰۳–۵۱۵، تطبیق‌یافته با کتاب‌شناسی Cambridge. ص. ۵۰۸–۵۱۰ تحلیل مسیر نهفته و ص. ۵۱۳–۵۱۴ احتیاط درباره مداخله و انتقال فرهنگی. نسخه تأییدشده ناشر نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1992) – Overcoming the Odds, Cornell University Press",
+          "url": "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+          "supports": "رکورد اصلی ناشر کتاب مستقل ورنر و اسمیت ۱۹۹۲ درباره ۵۰۵ فرد در بررسی بزرگسالی. ناشر نسخه آزاد را ذکر می‌کند اما پیوست روش و نمودار کامل بررسی نشده؛ N = 505 خودکار نرخ نگهداری کلی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "US National Library of Medicine – katalogomtale av Overcoming the Odds (1992)",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+          "supports": "فهرست NLM ۵۰۵ بزرگسال و ۶۱۴ تولد ذکر می‌کند، خلاف ۶۹۸ در مقاله ورنر ۱۹۹۳. تفاوت هنوز روش‌شناختی توضیح داده نشده. فهرست بازسازی مستقل ریزش همگروه نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Lohmöller (1989) – Latent Variable Path Modeling with Partial Least Squares",
+          "url": "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+          "supports": "معرفی Springer از خانواده روش‌های PLS لومولر. ورنر (۱۹۹۳، ص. ۵۰۸) برای تحلیل مسیر نهفته به Lohmöller (1984) ارجاع می‌دهد؛ کتاب روش‌شناختی بعدی زمینه تاریخی را می‌دهد، نه برآوردگر یا ضرایب واقعی کائوآی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – Children of the Garden Island, Scientific American",
+          "url": "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "supports": "گزارش معاصر امی ورنر در Scientific American 260(4)، ص. ۱۰۶–۱۱۱. بررسی بصری نسخه شش صفحه‌ای UNC Wilmington: ص. ۱۰۶ بارداری ۲٬۲۰۳ و تولد ۱٬۹۶۳ در ۱۹۵۴–۱۹۵۶ را از همگروه ۶۹۸ سال ۱۹۵۵ جدا می‌کند؛ ص. ۱۱۰ یافتن ۵۴۵ عضو و ۶۲ نفر از ۷۲ تاب‌آور پرخطر. حسابرسی ریزش یا پیوست ۱۹۹۲ نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner, Bierman mfl. (1968) – tiårsoppfølging i Pediatrics",
+          "url": "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT",
+          "supports": "چکیده اصلی AAP، Pediatrics 42(1):112–127، تعداد ۸۶۶ کودک در تحلیل ترکیبی تولد ۱۹۵۵ و نمونه مستقل ۱۹۵۶ را شرح می‌دهد. داده ثبت‌شده، ارزیابی معلم، آزمون، معاینه روان‌شناختی و ارزیابی محیطی استفاده شد. متن کامل تأیید نشده؛ ۸۶۶ اندازه همگروه ۱۹۵۵ (۶۹۸) نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "reference_links": [
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "ترکیب اصلی داوری‌شده اصول امنیت، آرام‌سازی، کارآمدی، پیوند اجتماعی و امید؛ اجماع و مرور نه یک کارآزمایی تصادفی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO mfl. (2011) – Psychological First Aid: Guide for Field Workers",
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "supports": "راهنمای عملی مرجع گوش دادن بدون فشار، نیازهای ملموس و کمک اجتماعی و عملی. روان‌درمانی نیست.",
+          "canonical_claim_ids": [
+            "tkr-08"
+          ],
+          "canonical_source_ids": [
+            "src-who-pfa"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "زمینه مرجع بحران برای حفاظت جسمی، کمک عملی و حمایت چندسطحی، نه ارزیابی فرد.",
+          "canonical_claim_ids": [
+            "tkr-07",
+            "tkr-16"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Early Outreach to Survivors of 22 July 2011",
+          "url": "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/",
+          "supports": "مطالعه مرجع نروژ کمک پیش‌دستانه واقعی و نیاز برآورده‌نشده پس از بحران؛ تضمین اثربخشی برای همه نیست.",
+          "canonical_claim_ids": [
+            "tkr-09"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-outreach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "reference_links": [
+        {
+          "title": "Evan Stark (2007) – Coercive Control",
+          "url": "https://academic.oup.com/book/54159",
+          "supports": "کتاب اصلی Oxford University Press درباره کنترل اجباری به‌عنوان الگوی محدودیت آزادی عمل، انزوا و تهدید. قاعده اثبات یا تشخیص فردی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "NKVTS – Fortsettelsesvold etter samlivsbrudd",
+          "url": "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "supports": "مطالعه جدید مرجع نروژ درباره دشواری و کیفیت زندگی پس از جدایی رسمی، بدون تعمیم به همه جدایی‌ها.",
+          "canonical_claim_ids": [
+            "tkr-05"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-continuing-violence"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "مرجع فهم چگونگی افزایش دشواری و کاهش امنیت بر اثر تهدید، شرایط اجتماعی و محدودیت خدمات.",
+          "canonical_claim_ids": [
+            "tkr-04",
+            "tkr-21"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Traumer og posttraumatisk stresslidelse",
+          "url": "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/",
+          "supports": "مرجع توضیح اینکه واکنش غیراختصاصی به‌تنهایی مواجهه یا تشخیص بالینی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [
+            "tkr-06"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "reference_links": [
+        {
+          "title": "Kübler-Ross (1969) – On Death and Dying, historisk bakgrunn",
+          "url": "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "supports": "شرح تاریخی اثر اصلی و مصاحبه بیماران پایان زندگی؛ مراحل را هنجار جهانی ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (1999) – Dual Process Model of Coping with Bereavement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "supports": "انتشار اصلی مدل دوگانه: نوسان میان جهت‌گیری به فقدان و بازسازی. پیشنهاد نظری نه پروتکل درمان جهانی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (2010) – Dual Process Model: A Decade On",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "supports": "به‌روزرسانی علمی تحول نظری، چالش تجربی و نیاز به آزمون دقیق‌تر.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Grief and Bereavement: A Global Perspective",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+          "supports": "مرجع آموزشی تفاوت فرهنگی، سوگ و سوگ طولانی. محدودیت تعمیم و تمایز سوگ عادی از وضعیت بالینی را پشتیبانی می‌کند.",
+          "canonical_claim_ids": [
+            "tkr-10"
+          ],
+          "canonical_source_ids": [
+            "src-grief-global-review"
+          ]
+        },
+        {
+          "title": "Stroebe mfl. – Cautioning Health-Care Professionals on Stages of Grief",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/",
+          "supports": "نقد تاریخی و روش‌شناختی برداشت خطی عامه‌پسند مراحل سوگ، نه شاهد توالی جایگزین واحد.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "reference_links": [
+        {
+          "title": "Beck, Rush, Shaw og Emery (1979) – Cognitive Therapy of Depression",
+          "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "supports": "مستندات کتاب‌شناختی ناشر چاپ اصلی ۱۹۷۹ و سنت درمان شناختی؛ فهرست به‌تنهایی اندازه اثر درمان را تعیین نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – veiledet eBehandling basert på kognitiv atferdsterapi",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "شرح مرجع برنامه واقعی درمان نروژ با ارجاع و پیگیری درمانگر. ثابت نمی‌کند ابزار خودیاری History Go درمان است.",
+          "canonical_claim_ids": [
+            "phi-07"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Cuijpers mfl. (2023) – CBT for depresjon, metaanalyse av 409 studier",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "supports": "Cuijpers و همکاران (۲۰۲۳)، متن کامل World Psychiatry: ۴۰۹ کارآزمایی تصادفی، ۵۱۸ مقایسه، ۵۲٬۷۰۲ شرکت‌کننده. CBT در برابر کنترل g = 0.79 (I² = 85%)، زیرگروه خطر کم سوگیری g = 0.60، پس از اصلاح سوگیری انتشار g = 0.47؛ در برابر روان‌درمانی دیگر g = 0.06 و نبود تفاوت مقاوم در بیشتر تحلیل‌های حساسیت. نه ادعای اثربخشی عمومی دیگر تشخیص‌ها یا History Go.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – Thinking and Depression I: Idiosyncratic Content and Cognitive Distortions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "supports": "مقاله اصلی توسعه نظری و انتشار ۱۹۶۳ را مستند می‌کند؛ کتاب‌شناسی به‌تنهایی کارآزمایی تصادفی یا شاهد اثربخشی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Kovacs, Rush, Beck og Hollon (1981) – kontrollert oppfølging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+          "supports": "کواچ و همکاران (۱۹۸۱)، مقایسه کنترل‌شده ۱۲ هفته درمان شناختی و ایمی‌پرامین در ۴۴ بزرگسال افسرده سرپایی؛ پیگیری طبیعی یک‌ساله ۳۵ تکمیل‌کننده. نشانه خودگزارشی افسردگی در گروه شناختی به‌طور معنادار کمتر بود، ولی دیگر تفاوت‌های بین‌گروهی معنادار نبودند. تعمیم محدود.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Albert Ellis (1958) – Rational Psychotherapy",
+          "url": "https://doi.org/10.1080/00221309.1958.9710170",
+          "supports": "مقاله اصلی Journal of General Psychology، 59:35–49، سنت مستقل درمان عقلانی الیس را مستند می‌کند؛ وجود تاریخی اثربخشی را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963), Thinking and Depression I – JAMA Psychiatry originalpublikasjon",
+          "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+          "supports": "انتشار اصلی مجله و DOI بک (۱۹۶۳). صفحه ناشر به‌تنهایی روش کامل ندارد؛ چاپ اصلی از طریق نسخه شخص ثالث مشخص نیز بررسی شده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – originaltrykk, lesbar tredjepartsreproduksjon",
+          "url": "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+          "supports": "نسخه مقاله اصلی Archives of General Psychiatry 9:324–333؛ ص. ۳۲۵ درباره ۵۰ بیمار افسرده و ۳۱ مقایسه‌ای؛ ص. ۳۳۲–۳۳۳ درباره محدودیت روش‌شناختی مورد اذعان نویسنده، نتیجه و فرضیه علّی. نسخه شخص ثالث و کتاب‌شناسی تطبیق‌شده با JAMA.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Kovacs, Beck, Weissenburger og Hollon (1981) – Differential effects of cognitive therapy and pharmacotherapy on depressive symptoms",
+          "url": "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+          "supports": "چکیده اصلی Elsevier، Journal of Affective Disorders 3(3):221–229، DOI 10.1016/0165-0327(81)90024-0. سی‌وپنج بیمار افسرده سرپایی؛ تحلیل پانل تأخیر متقاطع تغییر نشانه در هفته ۱–۴؛ تغییر ناامیدی، خودپنداره و خلق عموماً پیش از نشانه‌های جسمانی و انگیزشی در درمان شناختی. نویسندگان کنترل دارونما یا فهرست انتظار برای تعیین اختصاصی بودن درمان می‌خواهند. متن کامل، ماتریس مدل و همپوشانی شرکت‌کنندگان تأیید نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs og Hollon (1977) – full originalartikkel om CBT versus imipramin",
+          "url": "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "supports": "اسکن ۲۱ صفحه‌ای چاپ اصلی Cognitive Therapy and Research 1(1):17–37، DOI 10.1007/BF01173502؛ صفحات کلیدی بصری بررسی شده: ص. ۱۷ (N = 41؛ 19/22)، ص. ۲۲–۲۵ (۱۱۰ ارزیابی‌شده، تخصیص محدود به دسترسی درمانگر، ارزیاب غیرکور، تماس نابرابر)، ص. ۲۵–۲۷ (ریزش ۱ در برابر ۸ و تحلیل)، ص. ۳۲–۳۵ (خودانتقادی و مخدوش‌کنندگی احتمالی تماس). N=41 تاریخی با N=44 کواچ ۱۹۸۱ یکسان تأیید نشده. اثبات علّی سازوکار شناختی نیست. بررسی بیشتر ص. ۲۴–۲۷: برنامه دوز و کاهش ایمی‌پرامین در دو هفته آخر، میانگین ۱۵٫۳ جلسه شناختی تکمیل‌کنندگان، راهنما/نظارت/ثبت و نگرانی نویسندگان درباره کاهش دوز در ص. ۲۷. اثر علّی واقعی دوز را ثابت نمی‌کند.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs, Weissenburger og Hollon (1982) – håpløshet og selvoppfatning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7091401/",
+          "supports": "چکیده اصلی American Journal of Psychiatry 139(7):862–866، DOI 10.1176/ajp.139.7.862، PMID 7091401. N = 35 بیمار افسردگی تک‌قطبی غیرروان‌پریش حدود ۱۱ هفته: شناختی در برابر ایمی‌پرامین؛ بهبود بیشتر ناامیدی و گسترده‌تر خودپنداره در گروه شناختی. دسترسی کامل محدود. بدون پیوند مستند کامل شرکت‌کنندگان N=35 را با دو نمونه ۳۵ نفری ۱۹۸۱ یا ۳۲ تکمیل‌کننده ۱۹۷۷ یکی ندانید.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "reference_links": [
+        {
+          "title": "Gaustad sykehus – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "supports": "تاریخ نهادی تاریخ‌دار برنامه‌ریزی، هرمان ودل ماژور، هاینریش ارنست شیرمر و افتتاح ۱۸۵۵.",
+          "canonical_claim_ids": [
+            "phi-19"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-gaustad"
+          ]
+        },
+        {
+          "title": "Dikemark psykiatriske sykehusmuseum – Oslo universitetssykehus",
+          "url": "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "supports": "مستندات موزه خود نهاد درباره زندگی بیمارستان از ۱۹۰۵، کار، محل انزوا و تاریخ درمان.",
+          "canonical_claim_ids": [
+            "phi-20"
+          ],
+          "canonical_source_ids": [
+            "src-ous-dikemark"
+          ]
+        },
+        {
+          "title": "Psykiatrisk avdeling, Vinderen – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "supports": "مرور تاریخی کلینیک افتتاح‌شده در ۱۹۲۶ و انتقال آموزش دانشگاهی از گاوستاد.",
+          "canonical_claim_ids": [
+            "phi-21"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-vinderen"
+          ]
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "راهنمای هنجاری سازمان‌دهی شخص‌محور، مبتنی بر حقوق و جامعه‌محور. اثر علّی اصلاح خاص نروژ را ثابت نمی‌کند.",
+          "canonical_claim_ids": [
+            "phi-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        },
+        {
+          "title": "Psykisk helsevernloven – kanonisk rettskilde",
+          "url": "https://lovdata.no/dokument/NL/lov/1999-07-02-62",
+          "supports": "قانون متمایزکننده تضمین حقوقی جدید و تنظیم اجبار از عمل تاریخی. ارزیابی حقوقی فردی نیست.",
+          "canonical_claim_ids": [
+            "phi-16"
+          ],
+          "canonical_source_ids": [
+            "src-phvl-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "reference_links": [
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "مقاله اصلی Science درباره ضرورت لحاظ ابعاد زیستی، روانی و اجتماعی در توضیح پزشکی. چارچوب نظری، نه مدل علّی جهانی آزموده‌شده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "راهنمای هنجاری خدمات سلامت روان شخص‌محور و مبتنی بر حقوق. زمینه خدمات و جامعه را پشتیبانی می‌کند نه اعتبارسنجی تجربی خود مدل انگل.",
+          "canonical_claim_ids": [
+            "phi-03"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "reference_links": [
+        {
+          "title": "Peplau (1952) – Interpersonal Relations in Nursing",
+          "url": "https://archive.org/details/interpersonalrel00pepl",
+          "supports": "رکورد کتاب‌شناختی چاپ اصلی ۱۹۵۲؛ نظریه رابطه پرستاری، نه شاهد اثربخشی بالینی عمومی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "مقاله اصلی در دفاع از فهم زیستی‌روانی‌اجتماعی؛ چارچوب نظری نه پروتکل درمانی معتبر جهانی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "راهنمای هنجاری حقوق و خدمات، نه مطالعه اثربخشی همه مداخلات محلی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "شرح مرجع ارزیابی، درمان و هماهنگی در مسیر ملی مراقبت؛ هدف و فرایند نه پیامد تضمین‌شده.",
+          "canonical_claim_ids": [
+            "phi-06"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "اثر مشاهده‌ای تاریخی اصلی سوگ حاد؛ نماینده همه مسیرهای بحران نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gerald Caplan (1964) – Principles of Preventive Psychiatry",
+          "url": "https://wellcomecollection.org/works/mzxhk64x",
+          "supports": "رکورد کتابخانه مؤید چاپ ۱۹۶۴ و سنت روان‌پزشکی پیشگیرانه کاپلان؛ استدلال کامل کتاب به تفصیل بررسی نشده.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "ترکیب و اجماع متخصصان حمایت در دشواری جمعی؛ نه شواهد تصادفی برای همه برنامه‌ها.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Mental Health Crisis Services",
+          "url": "https://www.who.int/publications/i/item/9789240025721",
+          "supports": "شرح هنجاری مرجع خدمات بحران شخص‌محور و مبتنی بر حقوق؛ نه تریاژ فردی.",
+          "canonical_claim_ids": [
+            "phi-23"
+          ],
+          "canonical_source_ids": [
+            "src-who-crisis"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "مسیر ملی مرجع مراقبت همراه هماهنگی و پیگیری؛ مبنای هنجاری نظام.",
+          "canonical_claim_ids": [
+            "phi-24"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "reference_links": [
+        {
+          "title": "Talcott Parsons (1951) – Illness and the Role of the Physician",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "supports": "انتشار تاریخی تحلیل جامعه‌شناختی نقش‌ها، نه مدل توضیح همه تجربه‌های واقعی بیمار.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Charles, Gafni og Whelan (1997) – Shared Decision-Making",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "supports": "اثر مفهومی اصلی تصمیم مشترک، از زمینه عمومی تصمیم پزشکی نه کارآزمایی پیامد روان‌درمانی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "چارچوب هنجاری مبتنی بر حقوق برای خدمات شخص‌محور؛ نه شاهد مشارکت واقعی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – Hjelp og behandling ved psykiske problemer",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+          "supports": "اطلاعات مرجع نروژی بیمار درباره اطلاع‌رسانی، انتخاب و مشارکت؛ بدون ادعای اثربخشی درمان حاصل‌شده.",
+          "canonical_claim_ids": [
+            "phi-10"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-hjelp"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Medvirkning i behandlingsplan",
+          "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne",
+          "supports": "شاخص مرجع همکاری ثبت‌شده در برنامه درمان؛ نه سنجه مستقیم اختیار تصمیم تجربه‌شده بیمار.",
+          "canonical_claim_ids": [
+            "phi-12"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-medvirkning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "reference_links": [
+        {
+          "title": "Carl Rogers (1957) – Necessary and Sufficient Conditions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "supports": "انتشار اصلی صورت‌بندی شرایط رابطه‌ای راجرز؛ فرضیه نظری نه تضمین اثربخشی بالینی جهانی.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Edward Bordin (1979) – Working Alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "supports": "مقاله اصلی هدف، تکلیف و پیوند را مؤلفه مدل معرفی می‌کند؛ به‌تنهایی شاهد آزمایشی علّی نیست.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Flückiger mfl. (2018) – The Alliance in Adult Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "supports": "فراتحلیل ۲۹۵ مطالعه مستقل و بیش از ۳۰٬۰۰۰ بیمار؛ همبستگی مثبت همراه پرسش درباره جهت علیت.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – eBehandling",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "اطلاعات مرجع درمان آنلاین هدایت‌شده با پیگیری حرفه‌ای؛ نوع خدمت نه اثر خاص اتحاد.",
+          "canonical_claim_ids": [
+            "phi-15"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – første samtale i nasjonalt pasientforløp",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten",
+          "supports": "راهنمای ملی مرجع انتظارات ارتباط و همکاری؛ نه سنجه مستقیم اتحاد.",
+          "canonical_claim_ids": [
+            "phi-14"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-utredning"
+          ]
+        }
+      ]
+    }
+  ]
+}

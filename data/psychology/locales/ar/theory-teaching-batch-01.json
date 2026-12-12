@@ -1,0 +1,74 @@
+{
+  "locale": "ar",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "التصنيف التشخيصي – كريبلين وDSM وICD",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "طوّر كريبلين التصنيف النفسي في القرن التاسع عشر. ظهر DSM عام 1952، واعتمدت منظمة الصحة العالمية ICD-11 عام 2019 ونشرت المتطلبات التشخيصية السريرية عام 2024.",
+        "idea": "يوفر دليل التشخيص للمهنيين المؤهلين لغة مشتركة للحالات والأعراض. وقد تغيرت الفئات والمتطلبات مع تطور البحث وتنظيم الرعاية الصحية.",
+        "method": "يدرس المؤرخون طبعات الأدلة المختلفة وكيفية تعريف الفئات. ويميز الباحثون بين اتفاق المقيمين وصلاحية الفئات نفسها.",
+        "limit": "دليل التشخيص ليس وصفاً نهائياً لبيولوجيا الإنسان. ولا يكفي اختبار قصير أو صورة أو ملاحظة لإثبات تشخيص سريري.",
+        "featured_reference_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103"
+        ]
+      }
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "التحليل النفسي",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "نشر بروير وفرويد دراسات في الهستيريا عام 1895. ونحو عام 1900 طوّر فرويد التحليل النفسي إلى تقليد نظري وعلاجي مستقل.",
+        "idea": "نشأ التحليل النفسي من محاولات فهم الأعراض من خلال روايات المرضى وتجاربهم وفرضيات الصراعات اللاواعية. وقد أثر كثيراً في تاريخ علم النفس، رغم الجدل حول كثير من تفسيرات فرويد المحددة.",
+        "method": "اعتمد فرويد وبروير تاريخياً على المحادثات السريرية ودراسات الحالة والتفسير. وتُدرس العلاجات الدينامية النفسية اللاحقة بطرق أخرى منها دراسات العلاج. ويجب تقييم النظريات التاريخية وفعالية العلاجات الحديثة كلٌّ على حدة.",
+        "limit": "قد تقدم دراسات الحالة رؤى مفيدة، لكنها لا تثبت وحدها أسباباً عامة للصعوبات النفسية. ولا تؤكد أبحاث العلاج الدينامي النفسي الحديث تلقائياً نظريات فرويد حول الأحلام أو الجنس أو اللاوعي.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/76454571/",
+          "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+        ]
+      }
+    },
+    {
+      "id": "behaviorisme",
+      "title": "السلوكية والتعلم الإجرائي",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "قدّم جون ب. واتسون برنامجه السلوكي عام 1913. وطوّر ب. ف. سكينر التعلم الإجرائي بالتجارب السلوكية المنهجية ونشر كتاب Science and Human Behavior عام 1953.",
+        "idea": "تدرس السلوكية العلاقات بين المواقف والأفعال والنتائج. وفقاً لسكينر، قد يزيد التعزيز احتمال حدوث فعل؛ والتعزيز السلبي ليس عقاباً.",
+        "method": "يغير الباحثون ظروف التعلم في بيئات مضبوطة، ويحصون الأفعال القابلة للملاحظة ويفحصون تكرار الآثار. ويجب اختبار النتائج خارج المختبر بشكل منفصل.",
+        "limit": "لا تفسر تجارب التعلم وحدها الخبرات الذاتية أو الظروف البيولوجية أو السياق الاجتماعي. ولا يمكن تعميم تغير السلوك في وضع واحد على كل شخص.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "الوعي – من جيمس إلى مساحة العمل العالمية",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "وصف ويليام جيمس تدفق الخبرة عام 1890. وصاغ برنارد بارز نموذج مساحة العمل العالمية عام 1988؛ ودرس ديهان وزملاؤه بين عامي 2001 و2011 تقريباً كيفية إتاحة المعلومات للوعي.",
+        "idea": "قد يعالج الدماغ المعلومات دون أن نتمكن من الإبلاغ عنها. وتسعى نظرية مساحة العمل العالمية إلى تفسير متى تصبح المعلومات متاحة لمهام متعددة وللإبلاغ الواعي.",
+        "method": "في تجارب المنبهات القصيرة جداً أو المحجوبة، يقارن الباحثون ما يذكر المشاركون أنهم رأوه باستجاباتهم ونشاط الدماغ. وتستخدم الفروق لاختبار فرضيات محددة.",
+        "limit": "ما نستطيع الإبلاغ عنه لا يمثل بالضرورة كل ما نختبره. ولا يوجد اليوم قياس دماغي واحد أو نظرية واحدة تقدم تفسيراً كاملاً للوعي يحظى بقبول عام.",
+        "featured_reference_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
+    }
+  ]
+}

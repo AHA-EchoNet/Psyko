@@ -1,0 +1,508 @@
+{
+  "locale": "pt",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 15,
+    "total": 26
+  },
+  "description": "Fenómenos psicológicos, padrões cognitivos e conceitos de autoajuda para o Psyko.",
+  "safety_note": "Este conteúdo destina-se à autoajuda, à psicoeducação e à reflexão. Não substitui os cuidados de saúde.",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "Catastrofização",
+      "category": "kognitivt_monster",
+      "short": "Quando a mente salta diretamente para o pior desfecho possível.",
+      "description": "A catastrofização pode assemelhar-se a um alarme mental, em que um possível problema é rapidamente interpretado como uma crise iminente. A incerteza pode ser interpretada como perigo, mesmo quando o desfecho é desconhecido.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "tankelesing",
+      "title": "Leitura de pensamentos",
+      "category": "kognitivt_monster",
+      "short": "Presumir o que os outros pensam sem provas claras.",
+      "description": "A leitura de pensamentos pode estar associada à insegurança social, quando preenche as lacunas sobre o pensamento dos outros com as suas próprias suposições. Pode ser útil distinguir o que foi realmente dito da sua interpretação.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "Pensamento tudo ou nada",
+      "category": "kognitivt_monster",
+      "short": "Interpretar algo como um sucesso absoluto ou um fracasso total.",
+      "description": "Este padrão pode assemelhar-se a avaliações a preto e branco, sem nuances. Pequenos erros podem então parecer provas de que tudo falhou.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "Sobregeneralização",
+      "category": "kognitivt_monster",
+      "short": "Transformar um acontecimento numa regra de «sempre» ou «nunca».",
+      "description": "A sobregeneralização pode indicar que se atribui demasiado poder explicativo a experiências isoladas. Pode ser útil procurar exceções.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "negativt_filter",
+      "title": "Filtro negativo",
+      "category": "kognitivt_monster",
+      "short": "Concentrar toda a atenção nos sinais negativos e excluir as nuances.",
+      "description": "O filtro negativo pode assemelhar-se a uma atenção seletiva que desvaloriza o que corre bem. Pode estar associado ao stress, à autocrítica ou à vigilância prolongada.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "Pensamentos de obrigação",
+      "category": "kognitivt_monster",
+      "short": "Quando regras internas se tornam exigências rígidas sem atender ao contexto.",
+      "description": "Este padrão pode refletir padrões de exigência inflexíveis. Pode ser útil avaliar se essas exigências o ajudam a avançar ou o mantêm bloqueado.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "Raciocínio emocional",
+      "category": "kognitivt_monster",
+      "short": "Interpretar uma emoção como prova de um facto.",
+      "description": "As emoções são sinais, não respostas definitivas. O raciocínio emocional pode confundir a ativação corporal com a avaliação da realidade.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "personalisering",
+      "title": "Personalização",
+      "category": "kognitivt_monster",
+      "short": "Assumir demasiada responsabilidade pelas reações dos outros.",
+      "description": "A personalização pode levar a interpretar acontecimentos neutros como se fossem causados por si. Pode estar associada a um sentimento excessivo de responsabilidade.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "Previsão negativa",
+      "category": "kognitivt_monster",
+      "short": "Presumir um futuro negativo como se já estivesse determinado.",
+      "description": "A previsão negativa pode assemelhar-se a um julgamento antecipado: prepara-se para falhar antes de experimentar a situação.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "Viés de confirmação",
+      "category": "bias",
+      "short": "Procurar indícios que sustentam aquilo em que já acredita.",
+      "description": "O viés de confirmação pode levar a ignorar provas em contrário. Pode ser útil examinar evidências a favor e contra a sua interpretação.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "Viés de negatividade",
+      "category": "bias",
+      "short": "Dar mais peso aos acontecimentos negativos do que aos positivos.",
+      "description": "Este viés pode refletir uma prioridade atribuída à avaliação de ameaças em vez da aprendizagem. Pode estar associado a uma ativação prolongada.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "Heurística da disponibilidade",
+      "category": "bias",
+      "short": "Considerar mais provável aquilo de que se lembra facilmente.",
+      "description": "Memórias marcantes podem dominar as avaliações. Pode ser útil examinar a frequência de base: com que frequência isto acontece realmente?",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "Dissonância cognitiva",
+      "category": "mestring",
+      "short": "Quando pensamentos, escolhas e valores não são compatíveis.",
+      "description": "A dissonância pode ser sentida como uma tensão interior. A autorreflexão pode ajudar a reconsiderar ações ou interpretações com maior honestidade.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "ruminasjon",
+      "title": "Ruminação",
+      "category": "kognitivt_monster",
+      "short": "Pensamentos repetitivos que andam em círculos sem resolver o problema.",
+      "description": "A ruminação pode assemelhar-se a uma repetição mental do mesmo tema que não conduz à ação. Um diário de ruminação pode ajudar a observar este padrão ao longo do tempo.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "Reforço do evitamento",
+      "category": "mestring",
+      "short": "Quando o evitamento proporciona alívio imediato, mas cria restrições a longo prazo.",
+      "description": "Este padrão pode envolver reforço negativo: o desconforto diminui no momento, mas o medo pode persistir ou aumentar. Pode ser útil explorar pequenos passos seguros e adequados em direção à situação temida.",
+      "appears_when": [
+        "incerteza",
+        "pressão mental elevada",
+        "pouca clareza sobre a situação"
+      ],
+      "common_signs": [
+        "O padrão surge automaticamente no quotidiano.",
+        "Pode tornar-se difícil distinguir um sinal da sua interpretação."
+      ],
+      "helpful_questions": [
+        "O que é observação e o que é interpretação?",
+        "O que poderá ser útil explorar em pequena escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considere o padrão como informação com a qual pode aprender. Pequenos exercícios podem alterar a sua experiência ao longo do tempo."
+    }
+  ]
+}
