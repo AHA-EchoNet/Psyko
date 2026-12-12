@@ -36,6 +36,28 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
     assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
+    // A mounted shell is not enough: verify the actual public catalog content.
+    const sections=[
+      ['phenomena','[data-phenomenon-id]',26],
+      ['practice','[data-tool-id]',16],
+      ['theories','[data-theory-id]',35],
+      ['academy','[data-academy-module]',35]
+    ];
+    for(const [nav,selector,count] of sections){
+      await page.locator('[data-psych-nav="'+nav+'"]').click();
+      assert.equal(await page.locator(selector).count(),count,nav+' must display its catalog');
+    }
+    for(const [id,selector,count] of [
+      ['exercises','[data-exercise-id]',10],
+      ['paths','[data-path-id]',6]
+    ]){
+      await page.locator('[data-psych-nav="home"]').click();
+      await page.locator('[data-workspace-id="'+id+'"]').click();
+      assert.equal(await page.locator(selector).count(),count);
+    }
+    await page.locator('[data-psych-nav="home"]').click();
+    await page.locator('.psychology-room-hero-secondary').click();
+    assert.equal(await page.locator('[data-test-id]').count(),9);
     await page.locator('[data-psych-nav="profile"]').click();
     const form=page.locator('#psychologyPrivateBackupExport');
     await form.locator('[name=password]').fill('synthetic-release-password');
@@ -58,6 +80,45 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     const fullEnvelope=JSON.parse(await readFile(await fullDownload.path(),'utf8'));
     assert.equal(fullEnvelope.format,'psykorom-full-encrypted-archive-v1');
     assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert.deepEqual(external,[]);
+    // Simulate 404, malformed JSON, wrong schema and an empty catalog.
+    const broken=await browser.newPage(options);
+    try{
+      const failures={
+        'psychology_phenomena.json':{status:404,body:'not found'},
+        'cbt_tools.json':{status:200,body:'not JSON'},
+        'psychology_theories.json':{status:200,body:'{"wrong":[]}'},
+        'psykoakademiet.json':{status:200,body:'{"modules":[]}'}
+      };
+      let fail=true;
+      const runtimeErrors=[];
+      broken.on('pageerror',e=>runtimeErrors.push(String(e)));
+      await broken.route('**/data/psychology/*.json',route=>{
+        const name=new URL(route.request().url()).pathname.split('/').pop();
+        const failure=fail&&failures[name];
+        return failure?route.fulfill({...failure,contentType:'application/json'}):route.continue();
+      });
+      await broken.goto(url);
+      await broken.locator('#psychologyRoomTitle').waitFor({state:'visible'});
+      const storage=await broken.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+      for(const [nav,selector] of sections){
+        await broken.locator('[data-psych-nav="'+nav+'"]').click();
+        assert.equal(await broken.locator(selector).count(),0);
+        assert.ok(await broken.locator('[data-catalog-retry]').isVisible());
+        assert.match(await broken.locator('[role="alert"]').innerText(),/kunne ikke lastes/);
+        assert.doesNotMatch(await broken.locator('#psykorom-content').innerText(),/0 av 0/);
+      }
+      fail=false;
+      await broken.locator('[data-catalog-retry]').click();
+      await broken.locator('[data-academy-module]').first().waitFor();
+      for(const [nav,selector,count] of sections){
+        await broken.locator('[data-psych-nav="'+nav+'"]').click();
+        assert.equal(await broken.locator(selector).count(),count);
+        assert.equal(await broken.locator('[data-catalog-retry]').count(),0);
+      }
+      assert.equal(await broken.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),storage);
+      assert.deepEqual(runtimeErrors,[]);
+    }finally{await broken.close();}
+
    }finally{await browser.close();}
   }
  }finally{await new Promise(resolve=>server.close(resolve));}

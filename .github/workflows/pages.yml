@@ -66,8 +66,30 @@ jobs:
           fetch 'js/psychologyRoom.js' /tmp/psyko-room.js
           fetch 'js/psychologyPrivateBackup.js' /tmp/psyko-backup.js
           fetch 'css/psychologyRoom.css' /tmp/psyko-room.css
-          fetch 'data/psychology/psykoakademiet.json' /tmp/psyko-academy.json
+          fetch 'css/standalone.css' /tmp/psyko-standalone.css
+          test -s /tmp/psyko-standalone.css
+          for catalog in psychology_tests psychology_exercises module_text_config psychology_phenomena cbt_tools psychology_paths psychology_theories psykoakademiet; do
+            fetch "data/psychology/$catalog.json" "/tmp/psyko-$catalog.json"
+          done
           node --check /tmp/psyko-room.js
           node --check /tmp/psyko-backup.js
           test -s /tmp/psyko-room.css
-          node -e 'const d=JSON.parse(require("fs").readFileSync("/tmp/psyko-academy.json","utf8")); if(!Array.isArray(d.modules)||!d.modules.length)process.exit(1)'
+          node <<'NODE'
+          const fs = require('node:fs');
+          const catalogs = {
+            psychology_tests: ['tests', 9],
+            psychology_exercises: ['exercises', 10],
+            module_text_config: ['terms', 7],
+            psychology_phenomena: ['phenomena', 26],
+            cbt_tools: ['tools', 16],
+            psychology_paths: ['paths', 6],
+            psychology_theories: ['theories', 35],
+            psykoakademiet: ['modules', 35]
+          };
+          for (const [file, [key, minimum]] of Object.entries(catalogs)) {
+            const data = JSON.parse(fs.readFileSync('/tmp/psyko-' + file + '.json', 'utf8'));
+            if (!Array.isArray(data[key]) || data[key].length < minimum)
+              throw Error(file + ': incomplete or invalid public catalog');
+            console.log(file + ': ' + data[key].length);
+          }
+          NODE
