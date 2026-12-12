@@ -918,7 +918,7 @@ for (const [name,engine,options] of [
    assert.match(await page.locator('[data-journey-edit="4"]').innerText(),/Stemmer svært godt/);
    await page.locator('[data-journey-save]').click();
    const result=await page.evaluate(()=>JSON.parse(localStorage.getItem('hg_psychology_sessions_v1')).at(-1));
-   assert.equal(result.test_revision,3);
+   assert.equal(result.test_revision,4);
    assert.equal(result.response_items[4].value,5);
    assert.equal(result.dimensions,undefined);
    assert.equal(await page.locator('[data-journey-phenomenon]').count(),1);
