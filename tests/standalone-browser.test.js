@@ -249,6 +249,26 @@ for(const [name,engine,options] of [
    await page.locator('#knowledge-query').fill('tanke eller fakta');
    await page.locator('#knowledge-kind').selectOption('tool');
    assert.ok(await page.locator('[data-knowledge-open="tool:tanke_fakta_v1"]').isVisible());
+   // Direct original-entry links must return to the same local search, not the general list.
+   for(const [queryText,kind,id] of [
+     ['tanke eller fakta','tool','tanke_fakta_v1'],
+     ['katastrofetanke','phenomenon','katastrofetanke'],
+     ['tilknytning','theory','tilknytning'],
+     ['Forklar utvikling og læring','academy','laring']
+   ]){
+     await page.locator('#knowledge-query').fill(queryText);
+     await page.locator('#knowledge-kind').selectOption(kind);
+     const key=kind+':'+id;
+     await page.locator('[data-knowledge-open="'+key+'"]').click();
+     await page.locator('[data-psych-back="knowledge-result"]').click();
+     assert.equal(await page.locator('#knowledge-query').inputValue(),queryText);
+     assert.equal(await page.locator('#knowledge-kind').inputValue(),kind);
+     assert.ok(await page.locator('[data-knowledge-open="'+key+'"]').isVisible());
+   }
+   await page.locator('[data-psych-nav="home"]').click();
+   await page.locator('[data-open-knowledge]').click();
+   assert.equal(await page.locator('#knowledge-query').inputValue(),'','a new search starts empty');
+
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),beforeKnowledge);
    await page.locator('[data-psych-nav="home"]').click();
    await page.locator('[data-psych-action="library"]').click();
