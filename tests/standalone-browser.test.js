@@ -539,7 +539,9 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('[data-map-inspector]').innerText(),/Synthetic paper boat/);
    await page.locator('[data-psych-back^="theme:"]').click();
    assert.equal(await page.locator('.theme-stages [aria-current="step"]').getAttribute('data-theme-stage'),'synthesis');
-   assert.match(await page.locator('.theme-focus').innerText(),/Synthetic paper boat/);
+   assert.equal(await page.locator('#theme-note').inputValue(),await page.evaluate(()=>window.PsychologyRoom.getWorkbenchEntries()[0].id));
+   assert.match(await page.locator('.theme-focus .theme-field').first().innerText(),/Synthetic paper boat/);
+   assert.equal(await page.locator('.theme-compare-grid').count(),0,'comparison is transient');
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),joinedThemeSnapshot);
    await page.locator('[data-theme-map]').click();
    await page.locator('[data-psych-map-drag]').first().focus();
