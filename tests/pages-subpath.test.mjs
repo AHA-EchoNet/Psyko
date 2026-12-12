@@ -109,6 +109,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         assert.ok(await broken.locator('[data-catalog-retry]').isVisible());
         assert.match(await broken.locator('[role="alert"]').innerText(),/kunne ikke lastes/);
         assert.doesNotMatch(await broken.locator('#psykorom-content').innerText(),/0 av 0/);
+        assert.equal(await broken.locator('#psyko-directory-query').count(),0,'no search controls for unavailable catalog');
       }
       fail=false;
       await broken.locator('[data-catalog-retry]').click();
@@ -117,6 +118,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         await broken.locator('[data-psych-nav="'+nav+'"]').click();
         assert.equal(await broken.locator(selector).count(),count);
         assert.equal(await broken.locator('[data-catalog-retry]').count(),0);
+        if(nav==='phenomena'||nav==='theories') assert.ok(await broken.locator('#psyko-directory-query').isVisible(),'search returns after successful retry');
       }
       assert.equal(await broken.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),storage);
       assert.deepEqual(runtimeErrors,[]);
