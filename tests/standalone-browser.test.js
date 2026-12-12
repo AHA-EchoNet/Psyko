@@ -235,8 +235,8 @@ for(const [name,engine,options] of [
    for(const m of transferModules){
     await page.locator('#tutor-module').selectOption(m.id);
     await page.locator('[data-tutor-mode="critical"]').click();
-    const q=m.critical_questions[0];
-    assert.match(await page.locator('[data-tutor-question-count]').innerText(),/1 av 1/);
+    for(const [index,q] of m.critical_questions.entries()){
+    assert.equal(await page.locator('[data-tutor-question-count]').innerText(),'Spørsmål '+(index+1)+' av '+m.critical_questions.length);
     assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),q.prompt);
     assert.ok(await page.locator('[data-tutor-next-question]').isDisabled());
     await page.locator('input[name="tutor_answer"][value="'+((q.correct+1)%3)+'"]').check();
@@ -245,12 +245,13 @@ for(const [name,engine,options] of [
     assert.match(await page.locator('[data-tutor-feedback]').innerText(),/^Riktig/);
     await page.locator('[data-tutor-next-question]').click();
     assert.equal(await page.locator('input[name="tutor_answer"]:checked').count(),0);
+    }
    }
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),transferBefore);
 
    const practiceProfile=await page.evaluate(()=>window.PsychologyRoom.getAcademyCompetencyProfile());
    assert.equal(practiceProfile.levels.find(l=>l.mode==='transfer').practiced,70);
-   assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,35);
+   assert.equal(practiceProfile.levels.find(l=>l.mode==='critical').practiced,59);
    assert.equal(practiceProfile.areas.filter(a=>a.mastered).length,0);
    assert.equal(practiceProfile.advanced.earned,0);
    await page.locator('[data-psych-back="academy"]').click();

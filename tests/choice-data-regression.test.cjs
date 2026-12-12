@@ -205,8 +205,8 @@ test('critical analysis covers all 35 modules without changing original or appli
  const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
  assert.equal(a.modules.length,35);
  for(const m of a.modules){
-  assert.equal(m.critical_questions.length,1);
-  const q=m.critical_questions[0];
+  assert.ok([1,3].includes(m.critical_questions.length));
+  for(const q of m.critical_questions){
   assert.equal(q.source_module_id,m.id);
   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
   assert.ok(![...m.questions,...m.transfer_questions].some(old=>old.prompt===q.prompt||old.id===q.id));
@@ -219,7 +219,10 @@ test('critical analysis covers all 35 modules without changing original or appli
   assert.ok(q.feedback.every(x=>typeof x==='string'&&x.trim()));
   assert.equal(q.editorial_state,'draft_not_independently_reviewed');
   positions[q.correct]++;
+  }
  }
+ assert.equal(ids.size,59);
+ assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,12);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 

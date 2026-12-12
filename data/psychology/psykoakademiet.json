@@ -185,6 +185,40 @@
           ],
           "source_module_id": "metode",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_02",
+          "prompt": "En forsker validerer en konsentrasjonstest ved å sammenligne den med en ny versjon av samme test. Hvilket tillegg vil gi mer uavhengig evidens?",
+          "options": [
+            "Sammenligne med andre relevante mål og undersøke hva testen bør skille seg fra.",
+            "Gjenta sammenligningen med flere kopier av samme test.",
+            "Bruke høy intern konsistens som eneste mål på validitet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uavhengige indikatorer og forventede forskjeller kan styrke konstruktvaliditeten.",
+            "Nesten identiske instrumenter kan dele de samme feilkildene.",
+            "Intern konsistens gjelder ikke alene gyldigheten av tolkningen."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_03",
+          "prompt": "En test er validert for å kartlegge læringsbehov i undervisning. En arbeidsgiver ønsker å bruke den til ansettelse. Hvilken innvending veier tyngst?",
+          "options": [
+            "Tidligere dokumentasjon kan overføres dersom testens ordlyd beholdes.",
+            "Den nye bruken og målgruppen trenger egen validitetsevidens.",
+            "Bare grenseverdien for skåren trenger å justeres."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lik ordlyd garanterer ikke gyldighet for et nytt formål.",
+            "Validitet gjelder den konkrete tolkningen og bruken av skåren.",
+            "En endret grenseverdi løser ikke spørsmålet om hva testen måler."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -369,6 +403,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. Når startverdi og kvalitetsinformasjon varierer samtidig, kan de ikke uten videre skilles som forklaringer.",
             "Vurder begrensningen i undersøkelsen på nytt. Når startverdi og kvalitetsinformasjon varierer samtidig, kan de ikke uten videre skilles som forklaringer.",
             "Når startverdi og kvalitetsinformasjon varierer samtidig, kan de ikke uten videre skilles som forklaringer."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_02",
+          "prompt": "Et ankerforsøk viser en gjennomsnittseffekt, men en del deltakere påvirkes ikke i forventet retning. Hvordan bør resultatet rapporteres?",
+          "options": [
+            "Utelate avvikende svar for å få en renere effekt.",
+            "Tolke gjennomsnittet som en presis prognose for hver deltaker.",
+            "Rapportere både gjennomsnittseffekten og variasjonen mellom deltakere."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Selektiv utelatelse kan fordreie estimatet.",
+            "Gruppedata fastslår ikke den enkelte deltakers respons.",
+            "En gjennomsnittseffekt kan være forenlig med betydelig individuell variasjon."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_03",
+          "prompt": "En enkel beslutningsregel gir raskere og like presise valg i ett miljø, men flere feil i et annet. Hvilken konklusjon er best begrunnet?",
+          "options": [
+            "Vurdere regelens egnethet i forhold til informasjonsstrukturen i hvert miljø.",
+            "Forkaste regelen i begge miljøer fordi den ikke alltid virker.",
+            "Slå sammen miljøene og anta at samme mekanisme forklarer alle resultatene."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Adaptive heuristikker vurderes mot oppgaven og miljøets signaler.",
+            "Feil i én kontekst utelukker ikke nytte i en annen.",
+            "Et samlet gjennomsnitt kan skjule kontekstavhengige forskjeller."
           ],
           "source_module_id": "kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
@@ -558,6 +626,40 @@
           ],
           "source_module_id": "laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_02",
+          "prompt": "To grupper øver like lenge. Gjenhentingsgruppen gjør det svakere straks etter øving, men bedre en uke senere. Hvordan vurderes påstanden om at metoden er dårligere?",
+          "options": [
+            "Velge første måling som eneste gyldige læringsmål.",
+            "Skille umiddelbar prestasjon fra langtidsbevaring og vurdere begge målingene.",
+            "Utelate første måling fordi den går imot den senere effekten."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Umiddelbar flyt er ikke nødvendigvis varig kunnskap.",
+            "De to måletidspunktene belyser ulike sider av læring.",
+            "Begge utfallene er relevante og bør rapporteres."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_03",
+          "prompt": "Et forsøk finner bedre langtidsresultater ved fordelt øving av ordpar. En skole vil generalisere resultatet til alle praktiske ferdigheter. Hva trengs?",
+          "options": [
+            "Bruke ordparresultatet som universelt optimalt øvingsintervall.",
+            "Øke antallet ordpar og anta at generaliserbarheten dermed er etablert.",
+            "Undersøke overføring til andre oppgavetyper, intervaller og læringsmål."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ett avgrenset forsøk etablerer ikke en universell regel.",
+            "Større utvalg av samme oppgavetype tester ikke nye ferdigheter.",
+            "Effekten må vurderes mot hva som læres og når det måles."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -740,6 +842,40 @@
             "Vurder begrensningen i undersøkelsen på nytt. En kontrollert variasjon gjør det lettere å skille sosial påvirkning fra oppgavevansker.",
             "En kontrollert variasjon gjør det lettere å skille sosial påvirkning fra oppgavevansker.",
             "Vurder begrensningen i undersøkelsen på nytt. En kontrollert variasjon gjør det lettere å skille sosial påvirkning fra oppgavevansker."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_02",
+          "prompt": "Et flertall påvirker både offentlige og anonyme svar. En forsker hevder at normativ påvirkning dermed er utelukket. Hva er den beste innvendingen?",
+          "options": [
+            "Anonymitet kan redusere offentlig press, men utelukker ikke internaliserte normer eller andre mekanismer.",
+            "Anonyme svar beviser alltid at informativ påvirkning er eneste årsak.",
+            "Offentlige svar er uten faglig verdi når anonyme svar finnes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "De to påvirkningsformene kan opptre samtidig; opplegget gir ikke et entydig motivmål.",
+            "Anonymitet etablerer ikke alene hvilken mekanisme som virker.",
+            "Sammenligningen kan gi informasjon om situasjonsbetinget påvirkning."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_03",
+          "prompt": "En undersøkelse finner mindre konformitet i en ny gruppe enn i et eldre forsøk. Oppgavene og deltakerutvalgene er ulike. Hvordan undersøkes en mulig tidsendring?",
+          "options": [
+            "Tilskrive forskjellen tidsperioden uten å kontrollere oppgavene.",
+            "Bruke sammenlignbare oppgaver og utvalg og vurdere andre samtidige forskjeller.",
+            "Tolke den nye gruppens resultat som et mål på hele samfunnets selvstendighet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Oppgavetype kan påvirke konformitetsmålet.",
+            "Tidsperiode er sammenblandet med flere mulige forklaringer i sammenligningen.",
+            "Et avgrenset utvalg og forsøk støtter ikke en slik samfunnsdiagnose."
           ],
           "source_module_id": "sosial",
           "editorial_state": "draft_not_independently_reviewed"
@@ -927,6 +1063,40 @@
           ],
           "source_module_id": "krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_02",
+          "prompt": "En studie definerer god tilpasning som skoleresultater alene, men har også data om søvn og relasjoner. Hvilken forbedring er mest relevant?",
+          "options": [
+            "Slå alle utfall sammen uten å begrunne vektingen.",
+            "Bruke gode karakterer som dokumentasjon på at belastningen er opphørt.",
+            "Beskrive tilpasning på flere avgrensede områder og undersøke om forløpene er ulike."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En ubegrunnet totalskår kan skjule forskjellige utviklingsmønstre.",
+            "Skoleprestasjon utelukker ikke vansker på andre områder.",
+            "Resiliens kan variere mellom livsområder og må defineres tydelig."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_03",
+          "prompt": "Deltakere med de største opprinnelige belastningene faller oftere fra en langtidsstudie. Hvilken risiko skaper dette?",
+          "options": [
+            "De observerte forløpene kan overvurdere gunstig tilpasning dersom frafallet er selektivt.",
+            "Frafallet påvirker bare utvalgsstørrelsen, aldri resultatmønsteret.",
+            "De gjenværende deltakerne kan uten videre representere alle berørte."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Selektivt frafall kan endre sammensetningen av utvalget over tid.",
+            "Frafall kan gi systematisk skjevhet, ikke bare lavere presisjon.",
+            "Representativitet må undersøkes når bestemte grupper faller fra."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1107,6 +1277,40 @@
             "Flere forklaringsnivåer krever konkrete hypoteser, ikke forhåndsbestemt vekting eller én totalforklaring.",
             "Vurder begrensningen i undersøkelsen på nytt. Flere forklaringsnivåer krever konkrete hypoteser, ikke forhåndsbestemt vekting eller én totalforklaring.",
             "Vurder begrensningen i undersøkelsen på nytt. Flere forklaringsnivåer krever konkrete hypoteser, ikke forhåndsbestemt vekting eller én totalforklaring."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_02",
+          "prompt": "En studie finner sterk sammenheng mellom arbeidstid og søvn, men måler begge variablene samtidig. Hvilket utsagn er forsvarlig?",
+          "options": [
+            "Arbeidstiden er dokumentert som årsak til hver deltakers søvnvansker.",
+            "Sammenhengen kan danne grunnlag for hypoteser om årsaksretning som krever ytterligere undersøkelser.",
+            "Søvn kan utelukkes som mulig påvirkning på arbeidstiden."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En gruppesammenheng fastsetter ikke individuelle årsaker.",
+            "Tverrsnittsdata avgjør ikke alene tidsrekkefølge eller alternative årsaker.",
+            "Målingen viser ikke hvilken variabel som kom først."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_03",
+          "prompt": "To modeller forklarer samme søvnmønster. Den ene vektlegger skiftarbeid, den andre samspill mellom skiftarbeid og bekymringer. Hva kan skille modellene?",
+          "options": [
+            "Velge modellen med flest forklaringsnivåer uavhengig av data.",
+            "Måle bare søvn på nytt uten informasjon om arbeidstid eller bekymringer.",
+            "Undersøke om sammenhengen mellom skiftarbeid og søvn varierer med bekymringsnivå under sammenlignbare betingelser."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flere nivåer gjør ikke en modell automatisk mer treffende.",
+            "Utfallet alene skiller ikke de foreslåtte forklaringene.",
+            "En hypotese om samspill kan testes ved å undersøke betingede sammenhenger."
           ],
           "source_module_id": "helse",
           "editorial_state": "draft_not_independently_reviewed"
@@ -1310,6 +1514,40 @@
           ],
           "source_module_id": "fordypning_atferd",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_02",
+          "prompt": "En forsøksleder omtaler en poengbelønning som forsterkning, men den aktuelle handlingen blir sjeldnere. Hvilken vurdering er mest presis?",
+          "options": [
+            "Undersøke om poengtilførselen faktisk bidro til nedgangen; funksjonen avgjøres av handlingens endring.",
+            "Beholde betegnelsen forsterkning fordi hensikten var å belønne.",
+            "Klassifisere alle tilførte konsekvenser som positiv forsterkning."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Konsekvensens funksjon må vurderes ut fra observert atferdsendring og betingelser.",
+            "Forsøkslederens hensikt avgjør ikke funksjonen.",
+            "Tilførsel beskriver formen; retningen på atferdsendringen må også undersøkes."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_03",
+          "prompt": "En handling øker etter innføring av en konsekvens. Samtidig ble instruksjonene tydeligere. Hvilken kontroll vil styrke en funksjonell analyse?",
+          "options": [
+            "Måle bare hvor fornøyd forsøkslederen er med resultatet.",
+            "Holde instruksjonene stabile og undersøke om atferdsendringen gjentas når konsekvensbetingelsen varieres.",
+            "Tilskrive hele økningen konsekvensen fordi den ble registrert sist."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tilfredshet viser ikke hvilken betingelse påvirket atferden.",
+            "Kontrollert variasjon kan bidra til å skille konsekvensen fra instruksjonseffekten.",
+            "Tidsmessig nærhet er ikke alene tilstrekkelig årsaksbevis."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1510,6 +1748,40 @@
           ],
           "source_module_id": "fordypning_arbeidsminne",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_02",
+          "prompt": "En modell for arbeidsminne og en generell oppmerksomhetsmodell forklarer samme resultater i en dobbeltoppgave. Hva er et informativt neste steg?",
+          "options": [
+            "Gjenta kun den oppgaven begge modellene allerede forklarer.",
+            "Velge modellen med flest navngitte komponenter.",
+            "Utlede ulike forutsigelser fra modellene og teste dem med oppgaver som varierer minnekrav og oppmerksomhetskrav."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Replikasjon kan styrke funnet uten å skille modellene.",
+            "Antall komponenter avgjør ikke empirisk forklaringskraft.",
+            "En modelltest blir mer informativ når teoriene forutsier ulike mønstre."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_03",
+          "prompt": "En deltaker presterer svakt i en verbal minneoppgave på et mindre kjent språk. Hva bør forskeren gjøre før skåren tolkes som et minneproblem?",
+          "options": [
+            "Undersøke språkforståelse og sammenligne med relevante alternative oppgaver.",
+            "Tolke én skåre som et direkte mål på en svekket minnekomponent.",
+            "Fjerne språkvariabelen fra analysen fordi testen heter en minneoppgave."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Oppgaveprestasjon påvirkes av flere prosesser enn den teoretiske komponenten.",
+            "En enkelt skåre gir ikke en entydig årsaksforklaring.",
+            "Testens navn utelukker ikke utilsiktede språkkrav."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1706,6 +1978,40 @@
             "Like handlinger kan ha ulike begrunnelser; betingelser og mål må holdes fra hverandre.",
             "Vurder begrensningen i undersøkelsen på nytt. Like handlinger kan ha ulike begrunnelser; betingelser og mål må holdes fra hverandre.",
             "Vurder begrensningen i undersøkelsen på nytt. Like handlinger kan ha ulike begrunnelser; betingelser og mål må holdes fra hverandre."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_02",
+          "prompt": "En studie måler autonomi ved å telle hvor mange valgmuligheter elevene får. Hva er den viktigste begrensningen?",
+          "options": [
+            "Autonomi kan bare måles ved å fjerne alle undervisningsrammer.",
+            "Antall valg er ikke nødvendigvis det samme som opplevd eierskap til handlingen.",
+            "Mange valg dokumenterer automatisk høy indre motivasjon."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tydelig struktur kan være forenlig med autonomi.",
+            "Autonomi gjelder opplevd selvbestemmelse; valgmengde er en mulig miljøindikator.",
+            "Valgmuligheter og motivasjonskvalitet er forskjellige konstrukt."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_03",
+          "prompt": "Et frivillig spørreskjema finner at elever som opplever støtte også rapporterer høyere motivasjon. Hvilken videre undersøkelse vil styrke en årsakshypotese?",
+          "options": [
+            "Tolke sammenhengen som tilstrekkelig bevis for at støtten virker likt for alle.",
+            "Bruke karakterer som eneste erstatning for motivasjonsmålet.",
+            "Variere en konkret støttebetingelse under sammenlignbare forhold og måle motivasjonen over tid."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Selvseleksjon og andre forhold kan påvirke sammenhengen.",
+            "Karakterer er ikke et direkte mål på motivasjonens kvalitet.",
+            "Et kontrollert opplegg kan bidra til å skille støttevirkning fra alternative forklaringer."
           ],
           "source_module_id": "fordypning_motivasjon",
           "editorial_state": "draft_not_independently_reviewed"
@@ -1909,6 +2215,40 @@
           ],
           "source_module_id": "fordypning_grupper",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_02",
+          "prompt": "En minimalgruppestudie finner forskjeller i poengfordeling. Forskerne vil vite om effekten skyldes gruppeetiketten eller deltakernes tidligere bekjentskap. Hva styrker designet?",
+          "options": [
+            "Fordele deltakere tilfeldig og kontrollere eller kartlegge tidligere bekjentskap.",
+            "La deltakerne velge gruppe selv og ignorere tidligere relasjoner.",
+            "Tolke all poengforskjell som dokumentert gruppefiendtlighet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tilfeldig kategorisering og kontroll av relasjoner kan redusere alternative forklaringer.",
+            "Selvvalgte grupper kan skille seg systematisk fra hverandre.",
+            "Poengfordeling måler ikke nødvendigvis fiendtlighet."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_03",
+          "prompt": "En studie finner mer samarbeid når to lag får et felles mål. Hva trengs for å undersøke om endret gruppeidentifikasjon bidro til effekten?",
+          "options": [
+            "Bruke samarbeidet alene som bevis for en ny felles identitet.",
+            "Måle identifikasjon og samarbeid særskilt og undersøke alternative forklaringer som praktiske insentiver.",
+            "Anta at tidligere gruppetilhørighet har forsvunnet hos alle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Samhandling kan endres uten at identifikasjonen gjør det.",
+            "Separate mål og alternative forklaringer trengs for en mekanismehypotese.",
+            "Flere gruppetilhørigheter kan eksistere samtidig."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -2108,6 +2448,40 @@
           ],
           "source_module_id": "fordypning_sorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_02",
+          "prompt": "En forsker finner at deltakere på én måledag er mer opptatt av praktiske oppgaver enn savn. Kan dette vise at de har forlatt en tapsorientert fase?",
+          "options": [
+            "Ja, praktiske oppgaver dokumenterer at en tidligere fase er avsluttet.",
+            "Ja, dersom de praktiske aktivitetene forekommer hos flertallet.",
+            "Nei, undersøkelsen trenger gjentatte målinger for å kartlegge mulig veksling mellom orienteringer."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Praktiske oppgaver utelukker ikke senere tapsorientering.",
+            "Gruppemønsteret etablerer ikke individuell faserekkefølge.",
+            "Dobbelprosessmodellen åpner for veksling; ett tidspunkt viser ikke et forløp."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_03",
+          "prompt": "To grupper etterlatte beskriver ulike sorgforløp. Gruppene skiller seg også i tapsomstendigheter og kulturelle rammer. Hva er forsvarlig analyse?",
+          "options": [
+            "Undersøke kontekstforskjellene og individuelle forløp før forskjellene knyttes til én teoretisk mekanisme.",
+            "Rangere gruppene etter hvor riktig de sørger.",
+            "Forklare alle forskjeller med én fast fasemodell uten å undersøke omstendighetene."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tapsomstendigheter og kulturell kontekst er relevante mulige forklaringer.",
+            "Sorgmodeller er ikke moralske normer for hvordan mennesker skal sørge.",
+            "En fasemodell alene avgjør ikke hva som forklarer variasjonen."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -2304,6 +2678,40 @@
             "Både omvendt årsaksretning og felles årsaker kan forklare sammenhengen.",
             "Vurder begrensningen i undersøkelsen på nytt. Både omvendt årsaksretning og felles årsaker kan forklare sammenhengen.",
             "Vurder begrensningen i undersøkelsen på nytt. Både omvendt årsaksretning og felles årsaker kan forklare sammenhengen."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_02",
+          "prompt": "En terapeut og en klient vurderer samarbeidet svært ulikt. Hvordan bør forskeren behandle vurderingene?",
+          "options": [
+            "Bruke terapeutens vurdering som automatisk fasit.",
+            "Bevare dem som separate perspektiver og undersøke hvilke sider av alliansen de måler.",
+            "Regne ut et gjennomsnitt og anta at uenigheten dermed er forklart."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Profesjonell rolle garanterer ikke at terapeutens vurdering beskriver klientens erfaring.",
+            "Vurdererperspektiv og alliansens dimensjoner er egne forskningsspørsmål.",
+            "Et gjennomsnitt kan skjule uenighetens karakter."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_03",
+          "prompt": "Et allianseinstrument måler bare hvor vennlig samtalen oppleves. Forskerne vil undersøke Bordins arbeidsallianse. Hva bør instrumentet suppleres med?",
+          "options": [
+            "Flere varianter av samme spørsmål om vennlighet som eneste tillegg.",
+            "Behandlingsutfall som erstatning for alle samarbeidsindikatorer.",
+            "Indikatorer på enighet om behandlingsmål og arbeidsoppgaver."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Flere liknende spørsmål dekker ikke nødvendigvis andre dimensjoner.",
+            "Utfall og samarbeid er forskjellige konstrukt.",
+            "Bordins modell omfatter bånd, mål og oppgaver som ulike sider."
           ],
           "source_module_id": "fordypning_allianse",
           "editorial_state": "draft_not_independently_reviewed"
