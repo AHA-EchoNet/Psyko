@@ -2695,13 +2695,50 @@
       </section>`;
     };
     const names=["Forstå","Utforsk","Mitt Psyko"];
+    // A read-only preview of connections explicitly chosen by the user.
+    // No note text, group labels or inferred associations appear on the landing screen.
+    const renderPersonal = () => {
+      const points = getInnerMapPositions();
+      const links = getInnerMapLinks();
+      const notes = getWorkbenchEntries();
+      const themes = getInnerMapGroups();
+      const assignments = getInnerMapAssignments();
+      const byId = new Map(points.map(p=>[p.id,p]));
+      const colors = ["#e5b4cd","#c4b4e7","#9ac5bd","#d8c292","#b1c8e8","#e0a3a3"];
+      const color = id => colors[themes.findIndex(group=>group.id===assignments[id])] || "#d9c9df";
+      const mapArt = points.length ? links.map(link=>{
+        const from=byId.get(link.from),to=byId.get(link.to);
+        return from&&to?`<line x1="${from.x*280}" y1="${from.y*170}" x2="${to.x*280}" y2="${to.y*170}" stroke="#d8b5d4" stroke-opacity=".65" stroke-width="1.5"/>`:"";
+      }).join("")+points.map(p=>`<circle cx="${p.x*280}" cy="${p.y*170}" r="5" fill="${color(p.id)}" stroke="#fff" stroke-opacity=".4"/>`).join("") : '<ellipse cx="140" cy="85" rx="82" ry="48" fill="none" stroke="#d9b8d5" stroke-opacity=".22" transform="rotate(-20 140 85)"/><ellipse cx="140" cy="85" rx="82" ry="48" fill="none" stroke="#d9b8d5" stroke-opacity=".22" transform="rotate(45 140 85)"/><circle cx="140" cy="85" r="16" fill="none" stroke="#e5b4cd" stroke-opacity=".7"/>';
+      const counts=[notes.length,points.length,getLifeHistory().length,getDevelopmentGoals().filter(goal=>goal.status==="active").length];
+      const labels=["Refleksjoner","Valgte kartpunkter","Livshendelser","Aktive mål"];
+      return `<section class="psyko-personal-hub" aria-label="Mitt personlige univers">
+        <div class="psyko-personal-stage">
+          <svg class="psyko-personal-graph" aria-hidden="true" viewBox="0 0 280 170">${mapArt}</svg>
+          <div class="psyko-personal-copy"><p class="psyko-activity-index">MINE VALGTE FORBINDELSER</p><h3>${points.length?"Ditt indre kart":"Begynn med en refleksjon"}</h3><p>${points.length?`${points.length} kartpunkter · ${links.length} forbindelser du selv har valgt.`:"Kartet får form når du selv velger refleksjoner og forbindelser."}</p><button type="button" class="psyko-activity-start" data-personal-action="${points.length?"inner-map":"workbench"}">${points.length?"Utforsk kartet":"Ny refleksjon"} →</button></div>
+        </div>
+        <div class="psyko-personal-stats" aria-label="Lokale aktivitetstall">${counts.map((value,i)=>`<div><strong data-personal-stat="${i}">${value}</strong><span>${labels[i]}</span></div>`).join("")}</div>
+        <div class="psyko-personal-destinations">${groups[2].items.map(renderTile).join("")}</div>
+        <div class="psyko-personal-actions" aria-label="Fortsett eget arbeid">
+          <button type="button" data-personal-action="themes">${navigationIcon("paths")}<span>Mine temaløp <small>${themes.length} valgte grupper</small></span><span aria-hidden="true">→</span></button>
+          <button type="button" data-personal-action="archive">${navigationIcon("library")}<span>Refleksjonsarkiv</span><span aria-hidden="true">→</span></button>
+          <button type="button" data-personal-action="followups">${navigationIcon("journal")}<span>Ta opp igjen en tråd</span><span aria-hidden="true">→</span></button>
+        </div>
+        <p class="psyko-disclaimer">Kun lokale, selvvalgte opplysninger. Aktivitetstallene er ikke en vurdering av psykisk helse. Selve refleksjonsteksten vises først når du åpner den.</p>
+      </section>`;
+    };
+
     const safety='<p class="psyko-disclaimer">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>';
     const firstError = Object.keys(dataCache?.errors || {})[0];
-    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><section class="psyko-stage"><div class="psyko-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="psyko-stage-copy"><p>PSYKO / DITT UNIVERS</p><h2>Forstå<br>mennesket.</h2><p>Utforsk psykologi, tanker og sammenhenger.</p><button type="button" data-psyko-room="0">Oppdag kunnskapsuniverset →</button></div></section><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${navigationIcon(["knowledge","relationships","map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${navigationIcon("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():`<div class="psyko-room-directory">${groups[room].items.map(renderTile).join("")}</div>`}${safety}</div>`)));
+    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><section class="psyko-stage"><div class="psyko-art" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="psyko-stage-copy"><p>PSYKO / DITT UNIVERS</p><h2>Forstå<br>mennesket.</h2><p>Utforsk psykologi, tanker og sammenhenger.</p><button type="button" data-psyko-room="0">Oppdag kunnskapsuniverset →</button></div></section><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${navigationIcon(["knowledge","relationships","map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${navigationIcon("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
     document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>renderHome(Number(button.dataset.psykoRoom))));
     document.querySelectorAll("[data-activity-select]").forEach(button=>button.addEventListener("click",()=>renderHome(1,Number(button.dataset.activitySelect),true)));
     if (room===1 && focusActivity) document.querySelector("[data-activity-heading]")?.focus({preventScroll:true});
     const actions={workbench:renderWorkbench,tests:renderTestList,phenomena:()=>renderPhenomenaList(),theories:renderTheoryList,academy:renderAcademy,library:renderResearchLibrary,knowledge:renderKnowledge,lab:renderLaboratory,relationships:renderRelationships,tools:renderToolsList,exercises:renderExerciseList,paths:renderPathsList,journal:renderJournal,profile:renderProfile,"inner-map":renderInnerMap,life:()=>renderLifeHistory(),development:()=>renderDevelopment()};
+    const personalActions={workbench:renderWorkbench,"inner-map":renderInnerMap,themes:renderThemeJourneys,archive:renderReflectionArchive,followups:renderReflectionFollowUps};
+    document.querySelectorAll("[data-personal-action]").forEach(button=>{
+      const action=personalActions[button.dataset.personalAction];if(action)button.addEventListener("click",()=>action());
+    });
     document.querySelectorAll("[data-workspace-id]").forEach(button=>{
       const action=actions[button.dataset.workspaceId];if(action)button.addEventListener("click",()=>action());
     });
