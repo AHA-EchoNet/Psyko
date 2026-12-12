@@ -35,3 +35,21 @@ test('wording change invalidates old construct assessment',()=>{
  const b=clone(bank);b.tests[0].questions[0].text='Jeg kjenner spenning når jeg sitter helt i ro.';
  assert.ok(inspectSemantic(b,catalog).errors.some(e=>e.includes('stale editorial construct')));
 });
+
+test('all current related pairs have a valid editorial rationale',()=>{
+ const {inspectPairReview}=require('../scripts/reflection-semantic.cjs');
+ const audit=require('../data/psychology/reflection_pair_review.json');
+ const result=inspectSemantic(bank,catalog);
+ assert.equal(audit.reviewed_before.length,40);
+ assert.equal(audit.reviewed_before.filter(p=>p.decision==='resolved_by_revision').length,8);
+ assert.equal(result.related.length,33);
+ assert.deepEqual(inspectPairReview(result,audit),[]);
+});
+test('pair review becomes invalid when wording or rationale changes',()=>{
+ const {inspectPairReview}=require('../scripts/reflection-semantic.cjs');
+ const audit=require('../data/psychology/reflection_pair_review.json');
+ const result=inspectSemantic(bank,catalog);
+ for(const mutate of [a=>a.current.pop(),a=>a.current[0].text_fingerprints[0]='wrong',a=>a.current[0].rationale='',a=>a.current.push(a.current[0])]){
+  const copy=clone(audit);mutate(copy);assert.ok(inspectPairReview(result,copy).length);
+ }
+});
