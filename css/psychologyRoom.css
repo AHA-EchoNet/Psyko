@@ -1605,3 +1605,9 @@
 .psychology-room-test-insight form[hidden] { display: none; }
 .psychology-room-test-insight [data-test-insight-status] { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .psychology-room-test-insight [data-test-insight-status] p { width: 100%; }
+
+.psychology-room-test-history-list { display: grid; gap: 12px; }
+.psychology-room-test-history-list label { display: flex; gap: 10px; align-items: center; min-height: 44px; }
+.psychology-room-test-history select { display: block; width: 100%; min-height: 44px; margin-top: 6px; }
+.psychology-room-test-history [data-test-history-result]:not([hidden]) { display: grid; gap: 12px; }
+.psychology-room-test-history [data-test-history-result][hidden] { display: none; }
