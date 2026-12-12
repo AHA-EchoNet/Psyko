@@ -11,7 +11,7 @@ test('all reflection items are versioned, labeled and free of clinical cutoffs',
  const ids = bank.tests.flatMap(t=>t.questions.map(q=>q.id));
  assert.equal(ids.length,45); assert.equal(new Set(ids).size,45);
  for(const t of bank.tests){
-  assert.ok([2,3].includes(t.revision)); assert.equal(t.reflection_prompts.length,2);
+  assert.ok([2,3,4].includes(t.revision)); assert.equal(t.reflection_prompts.length,2);
   assert.match(t.reference_period,/14/); assert.equal(t.result_rules,undefined);
   for(const q of t.questions){assert.ok(t.dimensions.some(d=>d.id===q.dimension)); assert.ok(!q.reverse);}
  }
