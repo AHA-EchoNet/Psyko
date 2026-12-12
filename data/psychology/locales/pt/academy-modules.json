@@ -2837,6 +2837,372 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tilknytning",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "tilknytning",
+      "title": "Apego e exploração segura",
+      "goal": "Distinguir conceitos de pesquisa sobre relações de tipos fixos de personalidade.",
+      "case": "Em um exemplo pedagógico fictício, observam-se a exploração das crianças e seu contato com um cuidador familiar em um ambiente padronizado.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qual é uma questão central da teoria do apego?",
+          "options": [
+            "Qual tipo imutável de personalidade a criança possui.",
+            "Como a segurança e a exploração se relacionam no vínculo.",
+            "Se apenas os pais biológicos podem proporcionar segurança."
+          ],
+          "correct": 1,
+          "feedback": [
+            "O apego é compreendido em termos relacionais, não como um tipo fixo.",
+            "O vínculo com o cuidador pode oferecer uma base segura para a exploração.",
+            "A teoria não exige um cuidador com determinado vínculo biológico."
+          ]
+        },
+        {
+          "prompt": "O que é a Situação Estranha neste material?",
+          "options": [
+            "Um manual diagnóstico.",
+            "Uma avaliação abrangente de uma família.",
+            "Um método padronizado de pesquisa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "O método não é um sistema de classificação diagnóstica.",
+            "Uma observação limitada não abrange toda a família.",
+            "O procedimento é utilizado para estudar a separação e o reencontro."
+          ]
+        },
+        {
+          "prompt": "O que deve ser considerado ao interpretar os resultados?",
+          "options": [
+            "Idade, cultura, situação e experiências posteriores.",
+            "Apenas uma expressão observada.",
+            "A suposição de que o desenvolvimento não pode mudar."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Os resultados precisam ser compreendidos em seu contexto social e de desenvolvimento.",
+            "Uma única ação fornece evidências limitadas.",
+            "Os padrões de apego podem mudar ao longo do desenvolvimento."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "O apego como processo relacional",
+            "paragraphs": [
+              "Bowlby descreveu o apego em termos da interação entre o comportamento de busca de proximidade da criança e a resposta do cuidador. O conceito diz respeito não apenas à proximidade física, mas também à maneira como um vínculo pode contribuir para a segurança da criança e para a exploração do ambiente.",
+              "Uma criança que explora uma sala desconhecida e depois retorna ao cuidador pode oferecer aos pesquisadores uma oportunidade de estudar a interação entre exploração e proximidade. Uma única observação, contudo, não constitui uma descrição completa do vínculo."
+            ]
+          },
+          {
+            "title": "Observação sistemática em vez de classificação da personalidade",
+            "paragraphs": [
+              "A Situação Estranha de Ainsworth foi desenvolvida como um procedimento padronizado de observação que envolve episódios de presença, separação e reencontro. Os pesquisadores registraram, entre outros aspectos, como o comportamento das crianças se organizava em relação ao cuidador.",
+              "As categorias descrevem padrões observados em condições específicas. O procedimento não é um ensaio randomizado de tratamento, e os padrões não constituem uma escala de valor humano. O contexto cultural também precisa ser considerado."
+            ]
+          },
+          {
+            "title": "Desenvolvimento, estabilidade e mudança",
+            "paragraphs": [
+              "A pesquisa longitudinal sobre apego examina tanto a continuidade quanto a mudança. É necessário distinguir a maneira como um vínculo é estudado, os fatores que podem alterar as condições de cuidado e o grau de estabilidade dos padrões observados em diferentes amostras.",
+              "Em um caso fictício, o estudante pode sugerir o que deveria ser observado em vários momentos e como situações diferentes poderiam influenciar o comportamento da criança. O exercício pedagógico não oferece base para classificar crianças, adultos ou cuidadores reais."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Ambas as teorias investigam o desenvolvimento por meio da interação com outras pessoas. As experiências com cuidadores podem ser relevantes tanto para as expectativas relacionais quanto para os comportamentos aprendidos.",
+        "difference": "A teoria do apego investiga, entre outros processos, a busca de proximidade e a exploração segura. A aprendizagem social examina a observação de modelos, a realização de ações e as expectativas de domínio de tarefas.",
+        "synthesis": "Um cuidador pode tanto proporcionar segurança em ambientes desconhecidos quanto demonstrar como realizar uma tarefa. Essas funções podem contribuir de maneiras diferentes, mas precisam ser medidas separadamente.",
+        "question": "Uma criança se aproxima de um brinquedo novo após observar um adulto utilizá-lo. Quais informações permitiriam distinguir a aprendizagem por observação de uma hipótese sobre exploração segura?",
+        "model_answer": "Investigue separadamente os efeitos da demonstração e da disponibilidade do cuidador, utilizando observações eticamente apropriadas. Uma única situação de brincadeira não permite classificar o apego da criança."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Observação e vínculos",
+        "stages": [
+          {
+            "evidence": "Observações fictícias descrevem a exploração e o reencontro em um ambiente padronizado.",
+            "prompt": "O que o estudante deve analisar?",
+            "best": 0,
+            "options": [
+              {
+                "label": "A interação entre as ações da criança e a disponibilidade do cuidador.",
+                "feedback": "Isso situa o apego como um processo relacional."
+              },
+              {
+                "label": "Utilizar o sorriso da criança como única medida.",
+                "feedback": "Uma única expressão não constitui uma observação abrangente de um vínculo."
+              },
+              {
+                "label": "Hierarquizar os cuidadores do melhor ao pior.",
+                "feedback": "O procedimento não fornece uma avaliação abrangente dos cuidados."
+              }
+            ]
+          },
+          {
+            "evidence": "Observações posteriores mostram um padrão diferente após mudanças no ambiente.",
+            "prompt": "Como a mudança deve ser interpretada?",
+            "best": 1,
+            "options": [
+              {
+                "label": "O padrão inicial era necessariamente falso.",
+                "feedback": "Os padrões observados podem mudar com o desenvolvimento e as circunstâncias."
+              },
+              {
+                "label": "Investigar o contexto, a mensuração e o curso do desenvolvimento.",
+                "feedback": "Isso reconhece tanto a continuidade quanto a mudança sem rotulação permanente."
+              },
+              {
+                "label": "A criança precisa agora receber um diagnóstico.",
+                "feedback": "O procedimento não é um instrumento de diagnóstico clínico."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais condições relacionais de segurança e exploração podem ser descritas concretamente?",
+          "Quais informações faltam para descrevermos um padrão relacional ao longo do tempo?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tilknytning_transfer_01",
+          "prompt": "Um pesquisador observa como crianças exploram em diferentes situações relacionais. A que a interpretação deve se limitar?",
+          "options": [
+            "A um tipo imutável de personalidade de cada criança.",
+            "Ao vínculo, à idade, à situação e a outras experiências pertinentes.",
+            "A um prognóstico certo para todos os vínculos posteriores."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso considerar o vínculo, a idade, a situação e outras experiências pertinentes.",
+            "Correto. É preciso considerar o vínculo, a idade, a situação e outras experiências pertinentes. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso considerar o vínculo, a idade, a situação e outras experiências pertinentes."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tilknytning_critical_01",
+          "prompt": "Um método de observação desenvolvido em determinado contexto cultural será utilizado em outro. O que precisa ser investigado antes de comparar os resultados?",
+          "options": [
+            "Se instruções idênticas, por si sós, garantem significados equivalentes.",
+            "Se todas as crianças apresentam o mesmo comportamento exploratório nos dois contextos.",
+            "Se a situação e os critérios de observação têm significados comparáveis nos dois contextos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidere os limites da investigação. A padronização é útil, mas idade, cultura e situação podem influenciar a interpretação.",
+            "Reconsidere os limites da investigação. A padronização é útil, mas idade, cultura e situação podem influenciar a interpretação.",
+            "A padronização é útil, mas idade, cultura e situação podem influenciar a interpretação."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_ensomhet",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "ensomhet_sosial_tilhorighet",
+      "title": "Solidão, redes e pertencimento",
+      "goal": "Distinguir a experiência subjetiva dos vínculos sociais do tamanho observável da rede.",
+      "case": "Um estudo fictício compara as descrições dos próprios participantes sobre seus vínculos sociais com o número de contatos registrados.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qual é a diferença entre as duas medidas?",
+          "options": [
+            "Elas sempre medem exatamente a mesma coisa.",
+            "O número de contatos gera automaticamente um diagnóstico.",
+            "A solidão autorrelatada e o tamanho da rede descrevem aspectos diferentes da vida social."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Elas podem estar relacionadas sem serem idênticas.",
+            "O tamanho da rede não constitui informação diagnóstica.",
+            "A experiência subjetiva e o tamanho observável da rede precisam ser distinguidos."
+          ]
+        },
+        {
+          "prompt": "O que podemos saber sobre uma pessoa sentada sozinha?",
+          "options": [
+            "Sem informações adicionais, não podemos saber com certeza se a pessoa se sente solitária.",
+            "Que a pessoa necessariamente sente solidão.",
+            "Que a pessoa não deseja ter vínculos."
+          ],
+          "correct": 0,
+          "feedback": [
+            "O tempo passado sozinho não revela, por si só, a experiência subjetiva.",
+            "Estar sozinho não é o mesmo que sentir solidão.",
+            "Desejos e necessidades não podem ser inferidos apenas pela observação."
+          ]
+        },
+        {
+          "prompt": "Um estudo encontra uma associação entre apoio social e saúde. O que ainda precisa ser feito?",
+          "options": [
+            "Supor que uma intervenção funciona para todos.",
+            "Investigar explicações alternativas e os efeitos de intervenções específicas.",
+            "Utilizar os números da rede como escore de saúde."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uma associação não estabelece a eficácia universal de uma intervenção.",
+            "A eficácia de intervenções exige investigação própria.",
+            "Os números da rede não podem ser utilizados aqui como indicador individual de saúde."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "O pertencimento tem várias dimensões",
+            "paragraphs": [
+              "Weiss distinguiu a solidão emocional, relacionada à percepção de falta de proximidade afetiva, da solidão social, relacionada à falta de integração em uma comunidade. Essa distinção permite formular perguntas mais precisas sobre quais tipos de vínculo são vivenciados como significativos.",
+              "O isolamento social, por sua vez, diz respeito a aspectos observáveis dos vínculos sociais. Uma pessoa pode ter muitos contatos e ainda assim carecer de relações íntimas e de confiança. Outra pessoa pode optar por passar algum tempo sozinha sem vivenciar solidão."
+            ]
+          },
+          {
+            "title": "O que estamos realmente medindo?",
+            "paragraphs": [
+              "Os pesquisadores podem avaliar a quantidade de contatos, a frequência de interações sociais, o apoio percebido e a solidão subjetiva por meio de métodos diferentes. Essas medidas podem estar relacionadas, mas não são intercambiáveis e não devem ser combinadas sem fundamentação científica.",
+              "Em um exemplo hipotético, um grupo passa a ter acesso a um espaço comunitário de convivência. Se a frequência aumenta, isso demonstra uma mudança na participação, mas não necessariamente no sentimento de pertencimento. São necessárias medidas separadas para investigar esse sentimento."
+            ]
+          },
+          {
+            "title": "Das redes aos vínculos significativos",
+            "paragraphs": [
+              "Baumeister e Leary sintetizaram pesquisas sobre a necessidade de pertencimento. Essa perspectiva pode ser utilizada para formular perguntas sobre a duração e a qualidade dos vínculos, enquanto os pesquisadores também precisam considerar diferentes desejos, circunstâncias de vida e expectativas culturais.",
+              "Sugira como um programa social fictício poderia ser avaliado utilizando tanto medidas da rede quanto os relatos dos próprios participantes. Evite inferir solidão pela aparência, pelo número de amigos ou por uma única observação de uma pessoa."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas as perspectivas investigam as relações das pessoas com comunidades sociais e por que os vínculos podem ter importância psicológica.",
+        "difference": "A teoria da identidade social examina, entre outros temas, o pertencimento grupal e a autocategorização. A pesquisa sobre solidão examina a falta subjetiva de vínculos desejados, que não equivale ao número de contatos ou de grupos dos quais alguém participa.",
+        "synthesis": "Uma comunidade pode proporcionar a uma pessoa forte identificação grupal sem satisfazer sua necessidade de relações íntimas e de confiança. A pesquisa pode investigar a identificação grupal, as redes e a proximidade percebida como dimensões separadas.",
+        "question": "Um participante se identifica fortemente com um clube esportivo, mas relata solidão. Por que isso não representa uma contradição entre as teorias?",
+        "model_answer": "A identificação com um grupo não indica automaticamente satisfação com vínculos próximos. Investigue o que o participante sente que está faltando, em vez de supor que o pertencimento a um grupo exclui a solidão."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "O espaço comunitário de convivência",
+        "stages": [
+          {
+            "evidence": "Um espaço comunitário fictício relata aumento da participação, mas não investigou a qualidade dos vínculos.",
+            "prompt": "De quais medidas a avaliação necessita?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Apenas do número de contatos registrados.",
+                "feedback": "O tamanho da rede, por si só, não revela como os vínculos são vivenciados."
+              },
+              {
+                "label": "Apenas do número de eventos.",
+                "feedback": "A abrangência do programa não documenta o pertencimento subjetivo."
+              },
+              {
+                "label": "De medidas separadas de participação, redes e pertencimento percebido.",
+                "feedback": "Isso distingue o contato observável da experiência subjetiva."
+              }
+            ]
+          },
+          {
+            "evidence": "A participação aumenta, mas a solidão média permanece inalterada.",
+            "prompt": "Qual é a melhor maneira de relatar isso?",
+            "best": 0,
+            "options": [
+              {
+                "label": "A participação aumentou; não foi demonstrada uma mudança na solidão.",
+                "feedback": "Isso distingue os resultados e permite investigar a variação individual."
+              },
+              {
+                "label": "A intervenção eliminou a solidão.",
+                "feedback": "A participação não substitui uma medida de solidão."
+              },
+              {
+                "label": "Ninguém se beneficiou do programa.",
+                "feedback": "A média não revela como cada participante vivenciou o programa."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qual é a diferença entre contato, pertencimento e intimidade na descrição?",
+          "Quais experiências não podem ser inferidas apenas pelo número de vínculos sociais?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_ensomhet_transfer_01",
+          "prompt": "Duas pessoas têm o mesmo número de contatos sociais, mas descrevem níveis diferentes de intimidade. O que o exemplo demonstra?",
+          "options": [
+            "Redes de tamanho igual implicam níveis iguais de solidão percebida.",
+            "A intimidade pode ser inferida com certeza a partir do número de contatos.",
+            "O tamanho da rede e a experiência subjetiva dos vínculos sociais devem ser investigados separadamente."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. O tamanho da rede e a experiência subjetiva dos vínculos sociais devem ser investigados separadamente.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. O tamanho da rede e a experiência subjetiva dos vínculos sociais devem ser investigados separadamente.",
+            "Correto. O tamanho da rede e a experiência subjetiva dos vínculos sociais devem ser investigados separadamente. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_ensomhet_critical_01",
+          "prompt": "Uma intervenção aumenta o número de encontros sociais, mas não mede a conexão percebida. Qual conclusão é mais bem sustentada?",
+          "options": [
+            "A atividade de encontros sociais aumentou; determinar se a solidão percebida mudou exige uma medida pertinente e separada.",
+            "A solidão necessariamente diminuiu na mesma proporção em que os encontros aumentaram.",
+            "A intervenção não funcionou porque a solidão percebida não foi medida."
+          ],
+          "correct": 0,
+          "feedback": [
+            "O contato observável e a solidão subjetiva precisam ser investigados separadamente.",
+            "Reconsidere os limites da investigação. O contato observável e a solidão subjetiva precisam ser investigados separadamente.",
+            "Reconsidere os limites da investigação. O contato observável e a solidão subjetiva precisam ser investigados separadamente."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
