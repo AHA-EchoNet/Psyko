@@ -612,7 +612,7 @@
           "text": "Jeg opplever at ting jeg gjør har mindre mening enn før.",
           "dimension": "mening",
           "follow_up": {
-            "low": "Hva har opplevdes meningsfullt de siste to ukene?",
+            "low": "Hva har vært meningsfullt for deg de siste to ukene?",
             "mixed": "I hvilke aktiviteter varierer opplevelsen av mening?",
             "high": "Hvilke aktiviteter oppleves annerledes enn før, og på hvilken måte?"
           }
