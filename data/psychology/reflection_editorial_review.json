@@ -4,12 +4,12 @@
   "themes": [
     {
       "id": "stressprofil_kort_v1",
-      "revision": 3,
-      "fingerprint": "48d7db75b736e98f",
+      "revision": 4,
+      "fingerprint": "158b6caa80d448d3",
       "question_ids": [
         {
-          "id": "stress_01_v2",
-          "fingerprint": "43e860707d154a8d"
+          "id": "stress_01_v4",
+          "fingerprint": "68f908b435a513a2"
         },
         {
           "id": "stress_02_v2",
@@ -28,8 +28,8 @@
           "fingerprint": "a9b1346ff804bdeb"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller kroppslig spenning, oppgaveopptatthet, ansvar og hvile. Spørsmål om pauser skal ikke forutsette at hvile alltid er mulig.",
+      "status": "editorial_review",
+      "rationale": "Skiller kroppslig spenning, oppgaveopptatthet, ansvar og hvile. Spørsmål om pauser skal ikke forutsette at hvile alltid er mulig. Hovedspørsmålet om opplevd press ved samtidige krav er avgrenset etter gjennomgang av overlappende temaer i 11.0.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
@@ -80,8 +80,8 @@
     },
     {
       "id": "sosial_energi_kort_v1",
-      "revision": 3,
-      "fingerprint": "857bf36df282ce36",
+      "revision": 4,
+      "fingerprint": "0ebd35babc3fc907",
       "question_ids": [
         {
           "id": "sosial_01",
@@ -92,8 +92,8 @@
           "fingerprint": "478423e0be2fc699"
         },
         {
-          "id": "sosial_03",
-          "fingerprint": "6deefeeea9737cb5"
+          "id": "sosial_03_v4",
+          "fingerprint": "de397b9bea45596d"
         },
         {
           "id": "sosial_04_v2",
@@ -104,8 +104,8 @@
           "fingerprint": "ea89e6fd71395975"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller sosial energi, kapasitet, selvutfoldelse og tilhørighet. Behov for alenetid behandles som normal variasjon.",
+      "status": "editorial_review",
+      "rationale": "Skiller sosial energi, kapasitet, selvutfoldelse og tilhørighet. Behov for alenetid behandles som normal variasjon. Hovedspørsmålet om personlig rytme mellom sosial kontakt og alenetid, uten negativ vurdering er avgrenset etter gjennomgang av overlappende temaer i 11.0.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
@@ -232,16 +232,16 @@
     },
     {
       "id": "oppmerksomhetsvansker_kort_v1",
-      "revision": 3,
-      "fingerprint": "9ef071b8d993ea9f",
+      "revision": 4,
+      "fingerprint": "4b90952047119d77",
       "question_ids": [
         {
           "id": "oppmerksomhet_01",
           "fingerprint": "14125d6f9e44767b"
         },
         {
-          "id": "oppmerksomhet_02",
-          "fingerprint": "b72d2e9721182f58"
+          "id": "oppmerksomhet_02_v4",
+          "fingerprint": "d67fa4370794286c"
         },
         {
           "id": "oppmerksomhet_03",
@@ -256,8 +256,8 @@
           "fingerprint": "80c45c1cbf87155f"
         }
       ],
-      "status": "editorial_baseline",
-      "rationale": "Skiller konsentrasjon, oppgavestart, avbrytelser, rastløshet og oppgavebytte. Ingen slutning om ADHD.",
+      "status": "editorial_review",
+      "rationale": "Skiller konsentrasjon, oppgavestart, avbrytelser, rastløshet og oppgavebytte. Ingen slutning om ADHD. Hovedspørsmålet om velge første trinn i en oppgave med flere ledd er avgrenset etter gjennomgang av overlappende temaer i 11.0.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
@@ -308,8 +308,8 @@
     },
     {
       "id": "relasjonsmonster_kort_v1",
-      "revision": 3,
-      "fingerprint": "4cb796e6683c99b6",
+      "revision": 4,
+      "fingerprint": "4bb7a0a0961a2eda",
       "question_ids": [
         {
           "id": "relasjon_01",
@@ -324,8 +324,8 @@
           "fingerprint": "e44bfbb2a4a25de2"
         },
         {
-          "id": "relasjon_04",
-          "fingerprint": "1d42d5bfb518194c"
+          "id": "relasjon_04_v4",
+          "fingerprint": "fd6db22748393a8b"
         },
         {
           "id": "relasjon_05_v2",
@@ -333,7 +333,7 @@
         }
       ],
       "status": "editorial_review",
-      "rationale": "Skiller grenser, sårbarhet, konflikt, tilhørighet og uttrykte behov. Trygghet går foran forventning om å konfrontere andre. Oppfølgingen er presisert etter begreps- og likhetskontroll.",
+      "rationale": "Skiller grenser, sårbarhet, konflikt, tilhørighet og uttrykte behov. Trygghet går foran forventning om å konfrontere andre. Oppfølgingen er presisert etter begreps- og likhetskontroll. Hovedspørsmålet om opplevd balanse mellom egne og andres behov over tid er avgrenset etter gjennomgang av overlappende temaer i 11.0.",
       "criteria": {
         "clear_construct": true,
         "distinct_value": true,
