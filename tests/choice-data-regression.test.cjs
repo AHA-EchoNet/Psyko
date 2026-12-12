@@ -78,3 +78,54 @@ test('chapter mastery requires all modules and an up-to-date perfect exam', () =
   const reflections=passes.map(p=>({...p,type:'journal'}));
   assert.equal(mastery(program,exams,all,reflections).filter(a=>a.mastered).length,0);
 });
+
+test('program competency unlocks only for all six distinct mastered areas', () => {
+  const vm=require('node:vm');
+  const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+  const start=source.indexOf('  function academyProgramCompetency(');
+  const end=source.indexOf('  function getAcademyProgramCompetency(',start);
+  assert.ok(start>=0 && end>start);
+  const calculate=vm.runInNewContext(source.slice(start,end)+'\nacademyProgramCompetency');
+  const chapters=read('psykoakademiet').study_program.chapters;
+  const all=chapters.map(c=>({chapter:c.chapter,total:c.module_ids.length,count:c.module_ids.length,passed:true,mastered:true}));
+  const full=calculate(all);
+  assert.equal(full.eligible,true);assert.equal(full.earned,6);assert.equal(full.modules,35);
+  for(let n=0;n<6;n++){
+    const rows=all.map((a,i)=>({...a,passed:i<n,mastered:i<n}));
+    const state=calculate(rows);
+    assert.equal(state.eligible,false);assert.equal(state.earned,n);
+  }
+  assert.equal(calculate(all.slice(1)).eligible,false);
+  assert.equal(calculate([...all.slice(1),all[1]]).eligible,false);
+  assert.equal(calculate(all.map((a,i)=>i===0?{...a,count:a.total-1}:a)).eligible,false);
+  assert.equal(calculate(all.map((a,i)=>i===0?{...a,passed:false}:a)).eligible,false);
+  assert.equal(calculate(null).eligible,false);
+});
+
+test('advanced badges require current perfect study and all linked modules', () => {
+  const vm=require('node:vm');
+  const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+  const start=source.indexOf('  function advancedStudySignature(');
+  const end=source.indexOf('  function getAcademyAdvancedMastery(',start);
+  assert.ok(start>=0 && end>start);
+  const api=vm.runInNewContext(source.slice(start,end)+'\n({advancedStudySignature,academyAdvancedMastery})');
+  const academy=read('psykoakademiet');
+  const projects=academy.advanced_studies;
+  const all=new Set(academy.modules.map(m=>m.id));
+  const passes=projects.map(p=>({type:'academy_advanced_pass',source_id:p.id,study_signature:api.advancedStudySignature(p),score:p.tasks.length,total:p.tasks.length}));
+  const count=(completed,records)=>api.academyAdvancedMastery(projects,completed,records).filter(m=>m.mastered).length;
+  assert.equal(projects.length,12);
+  assert.equal(count(all,passes),12);
+  assert.equal(count(new Set(),passes),0);
+  assert.equal(count(all,[]),0);
+  for(let i=0;i<projects.length;i++){
+    assert.equal(count(all,passes.filter((_,n)=>n!==i)),11);
+    assert.equal(count(all,passes.map((p,n)=>n===i?{...p,study_signature:'stale'}:p)),11);
+    assert.equal(count(all,passes.map((p,n)=>n===i?{...p,score:p.total-1}:p)),11);
+    const partial=new Set(all);partial.delete(projects[i].module_ids[0]);
+    assert.equal(api.academyAdvancedMastery(projects,partial,passes)[i].mastered,false);
+  }
+  assert.equal(count(all,passes.map(p=>({...p,type:'journal'}))),0);
+  const revised=projects.map((p,i)=>i===0?{...p,scenario:p.scenario+' revised'}:p);
+  assert.equal(api.academyAdvancedMastery(revised,all,passes)[0].passed,false);
+});
