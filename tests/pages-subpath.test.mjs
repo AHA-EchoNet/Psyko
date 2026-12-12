@@ -98,6 +98,43 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     assert.equal(await page.locator('.psychology-room-theory-detail h3').innerText(),originalCatalog.theories.find(t=>t.id===currentId).title);
     assert.equal(await privateSnapshot(),beforeLanguage);
 
+
+    // Check translated phenomenon cards, language direction, and original action links.
+    const originalPhenomena=JSON.parse(await readFile(resolve(root,'data/psychology/psychology_phenomena.json'),'utf8')).phenomena;
+    await page.locator('[data-psych-nav="phenomena"]').click();
+    for(const code of languages){
+      await page.locator('#psyko-language-select').selectOption(code);
+      const frame=page.locator('[data-phenomenon-locale="'+code+'"]');
+      await frame.waitFor();
+      assert.equal(await frame.getAttribute('dir'),['ar','fa','ur'].includes(code)?'rtl':'ltr');
+      const files=code==='en'?['psychology_phenomena.json']:['phenomena-batch-01.json','phenomena-batch-02.json'];
+      const rows=(await Promise.all(files.map(async f=>JSON.parse(await readFile(resolve(root,'data/psychology/locales/'+code+'/'+f),'utf8')).phenomena))).flat();
+      const translations=new Map(rows.map(t=>[t.id,t]));
+      const cards=await frame.locator('[data-phenomenon-id]').evaluateAll(items=>items.map(item=>[item.dataset.phenomenonId,item.querySelector('strong').textContent]));
+      assert.equal(cards.length,26);
+      for(const [id,title] of cards)assert.equal(title,translations.get(id).title);
+      const original=originalPhenomena[0],translated=translations.get(original.id);
+      await frame.locator('[data-phenomenon-id="'+original.id+'"]').click();
+      const detail=frame.locator('[data-localized-phenomenon-id="'+original.id+'"]');
+      await detail.waitFor();
+      assert.equal(await detail.locator('h3').first().innerText(),translated.title);
+      assert.equal(await detail.locator('.psychology-room-lead').innerText(),translated.short);
+      assert.ok((await detail.innerText()).includes(translated.description));
+      const actionIds=await detail.locator('[data-psych-related-id]').evaluateAll(items=>items.map(item=>item.dataset.psychRelatedId));
+      assert.deepEqual(actionIds.sort(),[...original.related_tools,...original.related_exercises,...original.related_tests].sort());
+      assert.equal(await privateSnapshot(),beforeLanguage);
+      await page.locator('[data-psych-nav="phenomena"]').click();
+      await frame.locator('[data-phenomenon-id]').first().waitFor();
+    }
+    await page.locator('[data-phenomenon-locale="es"] [data-phenomenon-id]').first().click();
+    const phenomenonId=await page.locator('[data-phenomenon-locale="es"] [data-localized-phenomenon-id]').getAttribute('data-localized-phenomenon-id');
+    await page.locator('#psyko-language-select').selectOption('ur');
+    await page.locator('[data-phenomenon-locale="ur"] [data-localized-phenomenon-id="'+phenomenonId+'"]').waitFor();
+    await page.locator('#psyko-language-select').selectOption('nb');
+    assert.equal(await page.locator('[data-phenomenon-locale]').count(),0);
+    assert.equal(await page.locator('.psychology-room-phenomenon-detail h3').first().innerText(),originalPhenomena.find(t=>t.id===phenomenonId).title);
+    assert.equal(await privateSnapshot(),beforeLanguage);
+
     for(const [id,selector,count] of [
       ['exercises','[data-exercise-id]',10],
       ['paths','[data-path-id]',6]
@@ -148,6 +185,17 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       await localeFailure.locator('[data-psych-nav="theories"]').click();
       await localeFailure.locator('[data-theory-locale="es"]').waitFor();
       assert.equal(await localeFailure.locator('[data-theory-id]').count(),35);
+
+      await localeFailure.route('**/locales/es/phenomena-batch-02.json',route=>route.fulfill({status:404,body:'not found'}));
+      await localeFailure.locator('[data-psych-nav="phenomena"]').click();
+      await localeFailure.locator('[data-phenomenon-locale-error="es"]').waitFor();
+      assert.equal(await localeFailure.locator('[data-phenomenon-id]').count(),26);
+      assert.equal(await localeFailure.locator('[data-phenomenon-locale]').count(),0);
+      await localeFailure.unroute('**/locales/es/phenomena-batch-02.json');
+      await localeFailure.locator('[data-psych-nav="phenomena"]').click();
+      await localeFailure.locator('[data-phenomenon-locale="es"]').waitFor();
+      assert.equal(await localeFailure.locator('[data-phenomenon-id]').count(),26);
+
     }finally{await localeFailure.close();}
 
     // Simulate 404, malformed JSON, wrong schema and an empty catalog.
