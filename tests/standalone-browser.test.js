@@ -476,6 +476,18 @@ for(const [name,engine,options] of [
    assert.equal(targetedPlan.length,4);
    assert.equal(new Set(targetedPlan.map(x=>x.id)).size,4);
    await page.locator('[data-psych-back="academy"]').click();
+   const application=page.locator('[data-learning-application]').first();
+   assert.equal(await application.getAttribute('data-learning-application'),targetedPlan[0].id);
+   await application.click();
+   assert.equal(await page.locator('#tutor-module').inputValue(),targetedPlan[0].id);
+   assert.equal(await page.locator('[data-tutor-mode="transfer"]').getAttribute('aria-pressed'),'true');
+   const reviewQuestion=require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id===targetedPlan[0].id).transfer_questions[0];
+   assert.equal(await page.locator('#tutor-content fieldset legend').innerText(),reviewQuestion.prompt);
+   await page.locator('input[name="tutor_answer"][value="'+reviewQuestion.correct+'"]').check();
+   assert.match(await page.locator('[data-tutor-feedback]').innerText(),/^Riktig/);
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),examBefore);
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.locator('[data-learning-application]').first().getAttribute('data-learning-application'),targetedPlan[0].id);
    const nextReview=page.locator('[data-learning-kind="review"]').first();
    assert.equal(await nextReview.getAttribute('data-learning-id'),targetedPlan[0].id);
    await nextReview.click();
