@@ -279,3 +279,25 @@ test('five distinct spaced questions per module preserve legacy completion and v
   assert.equal(api.academySpacedReview([revised],rows,previous)[0].stage,2,m.id);
  }
 });
+
+test('topic profile resolves only canonical curriculum links and separates practice from completion',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyTopicProfile('),end=source.indexOf('  function getAcademyTopicProfile(',start);
+ const profile=vm.runInNewContext(source.slice(start,end)+'\nacademyTopicProfile');
+ const a=read('psykoakademiet'),theories=read('psychology_theories').theories,phenomena=read('psychology_phenomena').phenomena;
+ const m=a.modules[0],q=m.questions[0],success=new Set([JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct])]);
+ const rows=profile(a.modules,theories,phenomena,new Set([m.id]),[{id:m.id,stage:2,total:5}],success);
+ assert.equal(rows.length,35);
+ assert.equal(new Set(rows.map(r=>r.theory?.id)).size,35);
+ assert.equal(rows.filter(r=>r.theory).length,35);
+ assert.equal(rows.filter(r=>r.phenomenon).length,9);
+ assert.equal(rows.filter(r=>r.completed).length,1);
+ assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),169);
+ assert.equal(rows[0].levels[0].practiced,1);
+ assert.equal(rows[0].reviewStage,2);
+ assert.equal(rows[0].reviewTotal,5);
+ const missing=profile([{...m,theory:'unknown',phenomenon:'unknown'}],theories,phenomena,new Set(),[],new Set());
+ assert.equal(missing[0].theory,null);
+ assert.equal(missing[0].phenomenon,null);
+ assert.equal(missing[0].completed,false);
+});

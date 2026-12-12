@@ -2331,6 +2331,24 @@
   function getAcademyCompetencyProfile(){
     return academyCompetencyProfile(dataCache?.academyModules||[],getAcademyMastery(),getAcademyAdvancedMastery(),getAcademySpacedReview(),academyPracticeSuccess);
   }
+  function academyTopicProfile(modules,theories,phenomena,completed,spaced,success){
+    const theoryIndex=new Map(theories.map(t=>[t.id,t])),phenomenonIndex=new Map(phenomena.map(p=>[p.id,p])),reviewIndex=new Map(spaced.map(r=>[r.id,r]));
+    return modules.map(m=>{
+      const theory=theoryIndex.get(m.theory),phenomenon=phenomenonIndex.get(m.phenomenon),review=reviewIndex.get(m.id);
+      const levels=[["recall","questions"],["transfer","transfer_questions"],["critical","critical_questions"]].map(([mode,field])=>{
+        const qs=Array.isArray(m[field])?m[field]:[];
+        return {mode,available:qs.length,practiced:qs.filter((q,i)=>success.has(JSON.stringify([mode,m.id,i,q.prompt,q.options,q.correct]))).length};
+      });
+      return {id:m.id,chapter:m.chapter,title:m.title,theory:theory?{id:theory.id,title:theory.title}:null,phenomenon:phenomenon?{id:phenomenon.id,title:phenomenon.title}:null,completed:completed.has(m.id),levels,reviewStage:review?.stage??0,reviewTotal:review?.total??0};
+    });
+  }
+  function getAcademyTopicProfile(){
+    return academyTopicProfile(dataCache?.academyModules||[],dataCache?.theories||[],dataCache?.phenomena||[],academyCompleted(),getAcademySpacedReview(),academyPracticeSuccess);
+  }
+  function renderAcademyTopicProfile(){
+    const topics=getAcademyTopicProfile(),chapters=dataCache?.academyStudy?.chapters||[];
+    return `<section class="psychology-room-section" data-topic-profile><h4>Min faglige emneprofil</h4><p>Fagmoduler og tilhørende teorier fra akademiets pensum. Bare registrerte fagresultater vises; dette er ikke en vurdering av personlighet eller helse.</p><p data-topic-count>${topics.filter(t=>t.completed).length} av ${topics.length} fagmoduler fullført</p><label>Vis faglig progresjon<select data-topic-filter><option value="all">Alle emner</option><option value="completed">Fullførte moduler</option><option value="remaining">Ikke fullførte moduler</option></select></label><p data-topic-visible role="status">${topics.length} av ${topics.length} emner</p>${chapters.map(c=>`<details data-topic-chapter="${escapeHtml(c.chapter)}"><summary>${escapeHtml(c.title)} · ${topics.filter(t=>t.chapter===c.chapter&&t.completed).length}/${topics.filter(t=>t.chapter===c.chapter).length} moduler</summary><div class="academy-grid">${topics.filter(t=>t.chapter===c.chapter).map(t=>`<article class="psychology-room-list-item" data-topic-id="${escapeHtml(t.id)}" data-topic-completed="${t.completed}"><strong>${escapeHtml(t.title)}</strong><span>${t.completed?"Modul fullført":"Modul ikke fullført"}</span>${t.theory?`<span>Teori eller fagperspektiv: ${escapeHtml(t.theory.title)}</span><button type="button" class="psychology-room-back" data-topic-theory="${escapeHtml(t.theory.id)}">Les teori →</button>`:""}${t.phenomenon?`<span>Tilknyttet fenomen: ${escapeHtml(t.phenomenon.title)}</span>`:""}<span>Fri øving i denne økten: ${t.levels.reduce((n,l)=>n+l.practiced,0)}/${t.levels.reduce((n,l)=>n+l.available,0)} oppgaver</span><span>Repetisjon: ${t.reviewTotal?t.reviewStage+"/"+t.reviewTotal+" trinn":"Ikke planlagt"}</span><button type="button" class="psychology-room-back" data-topic-open="${escapeHtml(t.id)}">Åpne fagmodul →</button></article>`).join("")}</div></details>`).join("")}<p class="psychology-room-muted">Frivillig øving nullstilles ved ny innlasting. Private refleksjoner og personlige egenskaper brukes ikke.</p></section>`;
+  }
   function renderAcademyCompetencyProfile(){
     const p=getAcademyCompetencyProfile();
     return `<section class="psychology-room-section" data-competency-profile><h4>Min faglige kompetanseprofil</h4><p>Lokalt registrert studieprogresjon, ikke formell kvalifikasjon. Frivillig øving og beståtte fagkrav vises hver for seg.</p><h5>Øvingsnivåer i denne økten</h5><p>Antall forskjellige oppgaver besvart riktig i fri øving. Nullstilles ved ny innlasting; sier ikke hvor mye du kan.</p><div class="academy-grid">${p.levels.map(l=>`<article class="psychology-room-list-item" data-profile-level="${l.mode}"><strong>${escapeHtml(l.title)}</strong><span data-profile-level-count>${l.practiced} av ${l.available} oppgaver</span><progress aria-label="${escapeHtml(l.title)}: riktig besvarte øvingsoppgaver" max="${l.available||1}" value="${l.practiced}"></progress></article>`).join("")}</div><h5>Registrerte fagresultater</h5><p data-profile-advanced>${p.advanced.earned} av ${p.advanced.total} fordypningsmerker</p><p data-profile-review>${p.review.done} av ${p.review.total} repetisjonstrinn for fullførte moduler</p><details data-profile-areas><summary>Vis progresjon i de seks fagområdene</summary><div class="academy-grid">${p.areas.map(a=>`<article class="psychology-room-list-item" data-profile-area="${escapeHtml(a.chapter)}"><strong>${escapeHtml(a.title)}</strong><span>${a.modules} av ${a.moduleTotal} moduler · ${a.passed?"Prøve bestått":"Prøve ikke bestått"}</span><span>${a.mastered?"Kompetansemerke oppnådd":"Under arbeid"}</span><span>${a.reviewStages} av ${a.reviewTotal} repetisjonstrinn</span></article>`).join("")}</div></details><p class="psychology-room-muted">Øvingssvar og fritekst lagres ikke. Øvingsaktiviteten endrer ikke kravene til kompetansemerker.</p></section>`;
@@ -2456,7 +2474,7 @@
       ${next?`<button type="button" class="psychology-room-primary" data-academy-continue="${escapeHtml(next.id)}">Fortsett: ${escapeHtml(next.title)} →</button>`:""}
       <p class="psychology-room-muted psyko-academy-privacy">Fullførte moduler og beståtte kapittelprøver lagres lokalt, ikke individuelle svar. Beståtte fordypningsstudier lagres på samme måte. Læringshistorikken inngår i komplett kryptert arkiv.</p></section>
       ${studySummary.recent.length?`<section class="psyko-study-history"><h4>Sist registrerte fagmoduler</h4><div>${studySummary.recent.map(m=>`<button type="button" class="psychology-room-back" data-study-review="${escapeHtml(m.id)}"><span aria-hidden="true">✓</span><strong>${escapeHtml(m.title)}</strong><span>Repeter →</span></button>`).join("")}</div></section>`:""}
-      ${renderAcademyLearningPlan()}${renderAcademySpacedReview()}${renderAcademyCompetencyProfile()}${renderAcademyMasterySummary()}${renderAcademyProgramCompetency(getAcademyMastery())}<h4 class="psyko-academy-area-heading">Velg fagområde</h4>
+      ${renderAcademyLearningPlan()}${renderAcademySpacedReview()}${renderAcademyCompetencyProfile()}${renderAcademyTopicProfile()}${renderAcademyMasterySummary()}${renderAcademyProgramCompetency(getAcademyMastery())}<h4 class="psyko-academy-area-heading">Velg fagområde</h4>
       <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
@@ -2468,6 +2486,26 @@
       <section class="academy-directory" aria-label="Finn en fagmodul"><h4>Finn en fagmodul</h4><div class="research-filters"><label>Fagområde<select id="academy-chapter-filter"><option value="">Alle seks fagområder</option>${(dataCache?.theoryChapters||[]).map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.title)}</option>`).join("")}</select></label><label>Progresjon<select id="academy-status-filter"><option value="">Alle moduler</option><option value="remaining">Ikke fullført</option><option value="completed">Fullført</option></select></label></div><p data-academy-filter-count role="status"></p>
       <section class="academy-grid psyko-academy-module-list" aria-label="Fagmoduler">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section><p data-academy-empty hidden>Ingen moduler samsvarer med filteret.</p></section></div>`));
     bindBack();
+    document.querySelectorAll("[data-topic-open]").forEach(button=>button.addEventListener("click",()=>{
+      const m=findById(modules,button.dataset.topicOpen);if(m)renderAcademyModule(m,"academy");
+    }));
+    document.querySelectorAll("[data-topic-theory]").forEach(button=>button.addEventListener("click",()=>{
+      const theory=findById(dataCache?.theories||[],button.dataset.topicTheory);if(theory)renderTheoryDetail(theory,"academy");
+    }));
+    document.querySelector("[data-topic-filter]")?.addEventListener("change",event=>{
+      const mode=event.target.value;
+      let visible=0,total=0;
+      document.querySelectorAll("[data-topic-chapter]").forEach(section=>{
+        let count=0;
+        section.querySelectorAll("[data-topic-id]").forEach(row=>{
+          total++;
+          const show=mode==="all"||(mode==="completed"?row.dataset.topicCompleted==="true":row.dataset.topicCompleted==="false");
+          row.hidden=!show;if(show){visible++;count++;}
+        });
+        section.hidden=count===0;
+      });
+      document.querySelector("[data-topic-visible]").textContent=visible+" av "+total+" emner";
+    });
     document.querySelectorAll("[data-learning-kind]").forEach(button=>button.addEventListener("click",()=>{
       const id=button.dataset.learningId;
       if(button.dataset.learningKind==="exam"){
@@ -4679,6 +4717,7 @@
     getAcademyLearningPlan,
     getAcademySpacedReview,
     getAcademyCompetencyProfile,
+    getAcademyTopicProfile,
     getAcademyAdvancedMastery,
     getPathProgress,
     getToolCompletions,
