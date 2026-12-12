@@ -131,7 +131,26 @@
           "Hva har jeg faktisk observert, og hva har jeg bare sluttet meg til?",
           "Hvilke andre observasjoner ville utfordret min første tolkning?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "Et instrument gir nesten identiske resultater ved to målinger, men fanger kanskje opp lesefart fremfor oppmerksomhet. Hva bør forskeren undersøke?",
+          "options": [
+            "Om instrumentet måler det som er relevant for formålet, selv om det er stabilt.",
+            "Om gjentakelsen alene beviser at oppmerksomhet måles.",
+            "Om en tredje identisk måling gjør validitetsspørsmålet overflødig."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Om instrumentet måler det som er relevant for formålet, selv om det er stabilt. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om instrumentet måler det som er relevant for formålet, selv om det er stabilt.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om instrumentet måler det som er relevant for formålet, selv om det er stabilt."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "kognisjon",
@@ -263,7 +282,26 @@
           "Hvilken første opplysning kan ha påvirket vurderingen min?",
           "Hvordan ville jeg vurdert samme situasjon med et annet utgangspunkt?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "To grupper anslår prisen på samme brukte sykkel etter å ha sett ulike tilfeldige tall. Hva kan forskjellen i anslag undersøke?",
+          "options": [
+            "Om den ene gruppen har en varig svakhet i tenkning.",
+            "Om startverdier påvirker vurderinger i denne oppgaven.",
+            "Om deltakerne alltid bør ignorere all tidligere informasjon."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om startverdier påvirker vurderinger i denne oppgaven.",
+            "Riktig. Om startverdier påvirker vurderinger i denne oppgaven. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om startverdier påvirker vurderinger i denne oppgaven."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "laring",
@@ -394,7 +432,26 @@
           "Hva kan jeg gjengi uten å se på det jeg nettopp leste?",
           "Hva ville skille en opplevelse av å forstå fra det jeg faktisk husker senere?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "To elever svarer like godt rett etter en undervisningstime. Hvordan undersøkes mer varig læring?",
+          "options": [
+            "Ved å måle bare hvor fornøyde de var med timen.",
+            "Ved å anta at like umiddelbare svar betyr lik langtidslæring.",
+            "Gjennom en ny gjenhentingsoppgave etter et tidsintervall."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Gjennom en ny gjenhentingsoppgave etter et tidsintervall.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Gjennom en ny gjenhentingsoppgave etter et tidsintervall.",
+            "Riktig. Gjennom en ny gjenhentingsoppgave etter et tidsintervall. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "sosial",
@@ -524,7 +581,26 @@
           "Hva var min egen vurdering før jeg fikk vite hva andre mente?",
           "Hvilke forhold kunne påvirket svaret mitt uten at min private mening endret seg?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "En elev velger et annet svar når klassen får se flertallets valg. Hvilken sammenligning er mest informativ?",
+          "options": [
+            "Samme oppgave med og uten synlig flertallssvar.",
+            "Ulike oppgaver i ulike klasser uten kontroll av betingelsene.",
+            "En vurdering av elevens personlighet ut fra det ene svaret."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Samme oppgave med og uten synlig flertallssvar. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samme oppgave med og uten synlig flertallssvar.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samme oppgave med og uten synlig flertallssvar."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "krise",
@@ -653,7 +729,26 @@
           "Hvilke faktiske ressurser og betingelser har endret seg?",
           "Hvilke ulike sider ved hverdagen vil jeg skille mellom når jeg beskriver endring?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "To nabolag opplever samme flom, men har ulik tilgang til transport og støtte. Hva er en forsvarlig hypotese?",
+          "options": [
+            "Samme hendelse gir nødvendigvis samme forløp.",
+            "Ressurser og relasjoner kan bidra til ulike tilpasningsforløp.",
+            "Ulik tilpasning viser alene forskjeller i personlig styrke."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Ressurser og relasjoner kan bidra til ulike tilpasningsforløp.",
+            "Riktig. Ressurser og relasjoner kan bidra til ulike tilpasningsforløp. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Ressurser og relasjoner kan bidra til ulike tilpasningsforløp."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "helse",
@@ -781,7 +876,26 @@
           "Hvilke kroppslige, psykologiske og sosiale forhold er relevante å holde atskilt?",
           "Hva vet jeg ikke om samspillet mellom forholdene?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "Et forskningsprosjekt om søvnvansker finner både arbeidskrav og fysiologiske forskjeller. Hvordan brukes den biopsykososiale modellen?",
+          "options": [
+            "Gi alle nivåene nøyaktig samme årsaksvekt.",
+            "Velg ett nivå og se bort fra de andre.",
+            "Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd.",
+            "Riktig. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_atferd",
@@ -926,7 +1040,26 @@
           "Hvilke observerbare hendelser kom før og etter en handling?",
           "Har handlingen faktisk endret hyppighet, eller antar jeg det?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "En maskin avgir en ubehagelig lyd som stopper når en knapp trykkes. Knappetrykk blir hyppigere. Hvilket begrep passer?",
+          "options": [
+            "Negativ forsterkning.",
+            "Positiv straff.",
+            "Utslokking av knappetrykk."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Negativ forsterkning. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Negativ forsterkning.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Negativ forsterkning."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_arbeidsminne",
@@ -1071,7 +1204,26 @@
           "Hvilke samtidige oppgaver krevde oppmerksomhet?",
           "Hvordan kan jeg skille vanskelighet i øyeblikket fra senere hukommelse?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "En deltaker husker færre ord mens vedkommende samtidig utfører en annen minneoppgave. Hva kan forskeren undersøke?",
+          "options": [
+            "Om deltakeren har en generelt lav intelligens.",
+            "Om oppgavene konkurrerer om begrensede arbeidsminneressurser.",
+            "Om det observerte mønsteret alene beviser én bestemt modell."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om oppgavene konkurrerer om begrensede arbeidsminneressurser.",
+            "Riktig. Om oppgavene konkurrerer om begrensede arbeidsminneressurser. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om oppgavene konkurrerer om begrensede arbeidsminneressurser."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_motivasjon",
@@ -1215,7 +1367,26 @@
           "Hva var viktig med oppgaven, uavhengig av om den var interessant?",
           "Hvilken betydning kan valgfrihet, støtte og opplevd kompetanse ha hatt?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "To elever øver like mye; én synes oppgaven er interessant, den andre vil oppnå en premie. Hva illustrerer dette?",
+          "options": [
+            "Lik øving viser at motivasjonen er identisk.",
+            "En premie utelukker alltid interesse for oppgaven.",
+            "Lik atferd kan ha forskjellige motivasjonsgrunnlag."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Lik atferd kan ha forskjellige motivasjonsgrunnlag.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Lik atferd kan ha forskjellige motivasjonsgrunnlag.",
+            "Riktig. Lik atferd kan ha forskjellige motivasjonsgrunnlag. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_grupper",
@@ -1360,7 +1531,26 @@
           "Hvilke fellesskap og normer var relevante i situasjonen?",
           "Hva kunne vært annerledes hvis gruppetilhørigheten ikke var gjort viktig?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Forskere fordeler deltakere tilfeldig i to lag og undersøker hvordan de fordeler poeng. Hva kan resultatet belyse?",
+          "options": [
+            "Om den aktuelle gruppekategoriseringen påvirker fordelingen.",
+            "Om alle medlemmer av hvert lag har samme personlighet.",
+            "Om enhver virkelig konflikt skyldes denne ene mekanismen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Om den aktuelle gruppekategoriseringen påvirker fordelingen. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om den aktuelle gruppekategoriseringen påvirker fordelingen.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om den aktuelle gruppekategoriseringen påvirker fordelingen."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_sorg",
@@ -1504,7 +1694,26 @@
           "Hvilke ulike sider av hverdagen beskriver jeg, uten å rangere dem?",
           "Hvilke praktiske og relasjonelle betingelser kan ha betydning for variasjonen?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "I en fiktiv fortelling veksler en sørgende mellom å minnes den døde og ordne praktiske oppgaver. Hvilken forståelse passer?",
+          "options": [
+            "Praktiske oppgaver viser at sorgen er ferdig.",
+            "Veksling mellom tapsorientering og gjenoppbygging kan inngå i tilpasningen.",
+            "Tilpasningen må følge en fast, universell faserekke."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Veksling mellom tapsorientering og gjenoppbygging kan inngå i tilpasningen.",
+            "Riktig. Veksling mellom tapsorientering og gjenoppbygging kan inngå i tilpasningen. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Veksling mellom tapsorientering og gjenoppbygging kan inngå i tilpasningen."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_allianse",
@@ -1648,7 +1857,26 @@
           "Hvordan kan jeg skille enighet om mål, arbeidsoppgaver og relasjon?",
           "Hvilke opplysninger mangler hvis jeg bare kjenner én parts vurdering av samarbeidet?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "En studie finner at godt samarbeid om mål og oppgaver henger sammen med senere bedring. Hva er en forsvarlig slutning?",
+          "options": [
+            "Samarbeidet er dermed bevist å være eneste virksomme faktor.",
+            "Bedring viser at alle deltakere opplevde samme relasjonskvalitet.",
+            "Sammenhengen er relevant, men fastslår ikke alene årsaksretningen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen.",
+            "Riktig. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_klassifikasjon",
@@ -1794,7 +2022,26 @@
           "Hvilke beskrivelser er observasjoner, og hvilke er kategorier eller begreper?",
           "Hva ville en kvalifisert vurdering kreve utover dette notatet?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "To fagpersoner anvender samme klassifikasjonskriterium og kommer til samme resultat. Hva er undersøkt direkte?",
+          "options": [
+            "Vurdererenighet i den aktuelle situasjonen.",
+            "Kriteriets fulle kliniske validitet.",
+            "At kategorien er uendret gjennom historien."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Vurdererenighet i den aktuelle situasjonen. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Vurdererenighet i den aktuelle situasjonen.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Vurdererenighet i den aktuelle situasjonen."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_psykoanalyse",
@@ -1939,7 +2186,26 @@
           "Hvilke fortolkninger er mulige uten å anta skjulte motiver som fakta?",
           "Hva slags informasjon kunne tale imot en fortolkning?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "Et historisk kasus presenterer en fortolkning, mens et nyere forsøk måler et behandlingsutfall. Hvordan sammenlignes kildene?",
+          "options": [
+            "Behandle begge som identiske former for effektstudier.",
+            "Skill fortolkningens historiske betydning fra forsøksdesign og empirisk effektgrunnlag.",
+            "Bruk det nyere resultatet som bekreftelse på hele den historiske teorien."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Skill fortolkningens historiske betydning fra forsøksdesign og empirisk effektgrunnlag.",
+            "Riktig. Skill fortolkningens historiske betydning fra forsøksdesign og empirisk effektgrunnlag. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Skill fortolkningens historiske betydning fra forsøksdesign og empirisk effektgrunnlag."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_trekk",
@@ -2083,7 +2349,26 @@
           "Er dette en enkelthendelse eller et gjentatt mønster på tvers av situasjoner?",
           "Hvilke situasjonsforhold kan forklare variasjonen uten å bruke en personlighetsetikett?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "En person får høy skår på en trekkdimensjon i et spørreskjema. Hva er en forsvarlig tolkning?",
+          "options": [
+            "Skåren viser hvilken fast personlighetstype personen alltid tilhører.",
+            "Skåren fastslår hvordan personen vil reagere i alle situasjoner.",
+            "Skåren beskriver et målt trekk, ikke en sikker forutsigelse av enhver handling."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Skåren beskriver et målt trekk, ikke en sikker forutsigelse av enhver handling.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Skåren beskriver et målt trekk, ikke en sikker forutsigelse av enhver handling.",
+            "Riktig. Skåren beskriver et målt trekk, ikke en sikker forutsigelse av enhver handling. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_persepsjon",
@@ -2228,7 +2513,26 @@
           "Hva var tilgjengelig for sansene, og hva var en tolkning av inntrykket?",
           "Hvordan kunne endret kontekst gi en annen oppfatning?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "En identisk figur oppfattes ulikt når bakgrunnen endres. Hva kan dette undersøke?",
+          "options": [
+            "Hvordan visuell kontekst påvirker fortolkningen av figuren.",
+            "Om deltakerne generelt oppfatter virkeligheten feil.",
+            "Om én persepsjonsteori er endelig bekreftet uten videre kontroll."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Hvordan visuell kontekst påvirker fortolkningen av figuren. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan visuell kontekst påvirker fortolkningen av figuren.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan visuell kontekst påvirker fortolkningen av figuren."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_tilknytning",
@@ -2373,7 +2677,26 @@
           "Hvilke relasjonelle betingelser for trygghet og utforskning kan beskrives konkret?",
           "Hva mangler før man kan si noe om et relasjonsmønster over tid?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tilknytning_transfer_01",
+          "prompt": "En forsker observerer hvordan barn utforsker i ulike relasjonelle situasjoner. Hva bør tolkningen avgrenses til?",
+          "options": [
+            "En uforanderlig personlighetstype hos hvert barn.",
+            "Relasjon, alder, situasjon og øvrige relevante erfaringer.",
+            "En sikker prognose for alle senere relasjoner."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Relasjon, alder, situasjon og øvrige relevante erfaringer.",
+            "Riktig. Relasjon, alder, situasjon og øvrige relevante erfaringer. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Relasjon, alder, situasjon og øvrige relevante erfaringer."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_ensomhet",
@@ -2518,7 +2841,26 @@
           "Hva er forskjellen mellom kontakt, tilhørighet og fortrolighet i beskrivelsen?",
           "Hvilke erfaringer kan ikke utledes bare fra antallet sosiale forbindelser?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_ensomhet_transfer_01",
+          "prompt": "To personer har like mange sosiale kontakter, men beskriver ulik grad av fortrolighet. Hva viser eksemplet?",
+          "options": [
+            "Like store nettverk innebærer lik opplevd ensomhet.",
+            "Fortrolighet kan utledes sikkert fra antallet kontakter.",
+            "Nettverksstørrelse og subjektiv sosial forbindelse bør undersøkes separat."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Nettverksstørrelse og subjektiv sosial forbindelse bør undersøkes separat.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Nettverksstørrelse og subjektiv sosial forbindelse bør undersøkes separat.",
+            "Riktig. Nettverksstørrelse og subjektiv sosial forbindelse bør undersøkes separat. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_krisetrygghet",
@@ -2662,7 +3004,26 @@
           "Hvilke faktiske forhold, tilgjengelige ressurser og opplevelser bør holdes atskilt?",
           "Hvilke praktiske betingelser er fortsatt uavklarte i beskrivelsen?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_krisetrygghet_transfer_01",
+          "prompt": "En organisasjon åpner et støttetilbud, men vet ikke hvem som faktisk får tilgang. Hva bør evalueres?",
+          "options": [
+            "Tilgang, faktisk beskyttelse og opplevd trygghet som ulike forhold.",
+            "Bare at tilbudet er opprettet.",
+            "Bare antallet annonser om tilbudet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Tilgang, faktisk beskyttelse og opplevd trygghet som ulike forhold. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Tilgang, faktisk beskyttelse og opplevd trygghet som ulike forhold.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Tilgang, faktisk beskyttelse og opplevd trygghet som ulike forhold."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_medvirkning",
@@ -2806,7 +3167,26 @@
           "Hva var forskjellen mellom å få informasjon og å få reell innflytelse?",
           "Hvilke alternativer og mål ble faktisk diskutert?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_medvirkning_transfer_01",
+          "prompt": "Et sykehus gir skriftlig informasjon før et valg. Hva trengs for å undersøke medvirkning utover dette?",
+          "options": [
+            "Bare en bekreftelse på at informasjonsarket ble trykket.",
+            "Opplysninger om faktisk deltakelse og hvordan pasienten erfarte sin innflytelse.",
+            "En antakelse om at informasjon automatisk gir innflytelse."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Opplysninger om faktisk deltakelse og hvordan pasienten erfarte sin innflytelse.",
+            "Riktig. Opplysninger om faktisk deltakelse og hvordan pasienten erfarte sin innflytelse. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Opplysninger om faktisk deltakelse og hvordan pasienten erfarte sin innflytelse."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_bevissthet",
@@ -2952,7 +3332,26 @@
           "Hva er forskjellen mellom å oppleve, rapportere og handle på informasjon?",
           "Hvilke av disse prosessene har jeg faktisk opplysninger om?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "En deltaker reagerer på et stimulus uten senere å kunne rapportere det. Hva kan forskeren konkludere?",
+          "options": [
+            "Manglende rapport beviser fullstendig fravær av bearbeiding.",
+            "Reaksjonen beviser hvilken opplevelse deltakeren hadde.",
+            "Bearbeiding og rapport må skilles; funnet avgjør ikke alene subjektiv erfaring."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Bearbeiding og rapport må skilles; funnet avgjør ikke alene subjektiv erfaring.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Bearbeiding og rapport må skilles; funnet avgjør ikke alene subjektiv erfaring.",
+            "Riktig. Bearbeiding og rapport må skilles; funnet avgjør ikke alene subjektiv erfaring. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_kognisjon",
@@ -3095,7 +3494,26 @@
           "Hvilke forskjellige mentale prosesser kunne være relevante for en oppgave?",
           "Hvilken observasjon kunne skille to konkurrerende forklaringer?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "To prosessmodeller forklarer samme reaksjonstidsdata like godt. Hva er et informativt neste forsøk?",
+          "options": [
+            "En oppgave der modellene gir forskjellige testbare prediksjoner.",
+            "Gjenta bare oppgaven der modellene gir identiske prediksjoner.",
+            "Velg modellen som har det mest kjente navnet."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. En oppgave der modellene gir forskjellige testbare prediksjoner. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. En oppgave der modellene gir forskjellige testbare prediksjoner.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. En oppgave der modellene gir forskjellige testbare prediksjoner."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_humanisme",
@@ -3239,7 +3657,26 @@
           "Hvordan kan mening og opplevd respekt beskrives med egne ord?",
           "Hva ville være forskjellen mellom rapportert mening og observerbar deltakelse?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_humanisme_transfer_01",
+          "prompt": "Et kurs beskriver Maslows behovsmodell som en historisk innflytelsesrik teori. Hvilken presisering er viktig?",
+          "options": [
+            "Alle mennesker må oppfylle hvert trinn i nøyaktig samme orden.",
+            "Modellen er ikke en universelt dokumentert fast rekkefølge for alle mennesker.",
+            "Teoriens historiske innflytelse beviser at den gjelder universelt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Modellen er ikke en universelt dokumentert fast rekkefølge for alle mennesker.",
+            "Riktig. Modellen er ikke en universelt dokumentert fast rekkefølge for alle mennesker. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Modellen er ikke en universelt dokumentert fast rekkefølge for alle mennesker."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_emosjoner",
@@ -3383,7 +3820,26 @@
           "Hva er forskjellen mellom opplevd følelse og synlig uttrykk?",
           "Hvilke forhold endret seg før følelsen eller uttrykket eventuelt endret seg?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_emosjoner_transfer_01",
+          "prompt": "I et forsøk instrueres én gruppe til å tolke en situasjon annerledes, en annen til å skjule ansiktsuttrykk. Hva skilles?",
+          "options": [
+            "Fravær av følelse og tilstedeværelse av følelse.",
+            "To sikre mål på identisk subjektiv opplevelse.",
+            "Endring av tolkning og regulering av uttrykk."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Endring av tolkning og regulering av uttrykk.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Endring av tolkning og regulering av uttrykk.",
+            "Riktig. Endring av tolkning og regulering av uttrykk. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_attribusjon",
@@ -3528,7 +3984,26 @@
           "Hvilke forklaringer tilskrev jeg hendelsen, og hvilke opplysninger hadde jeg?",
           "Hvilke situasjonsforklaringer kunne jeg undersøke før jeg konkluderer om motiv?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_attribusjon_transfer_01",
+          "prompt": "En observatør får vite at en forsinket kollega manglet transport. Hva kan en endring i observatørens vurdering belyse?",
+          "options": [
+            "Hvordan situasjonsinformasjon påvirker årsaksforklaringen.",
+            "Kollegaens faktiske motiv med sikkerhet.",
+            "Om observatøren har én uforanderlig forklaringsstil."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Hvordan situasjonsinformasjon påvirker årsaksforklaringen. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan situasjonsinformasjon påvirker årsaksforklaringen.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan situasjonsinformasjon påvirker årsaksforklaringen."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_stress",
@@ -3671,7 +4146,26 @@
           "Hva var de faktiske kravene, og hvilke ressurser var tilgjengelige?",
           "Hvordan kan jeg skille endrede betingelser fra endret vurdering av dem?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stress_transfer_01",
+          "prompt": "To fiktive arbeidstakere møter samme frist, men har ulike ressurser. Hva belyser vurderingsmodellen?",
+          "options": [
+            "At krav utenfor personen er irrelevante.",
+            "Samspillet mellom krav, situasjonsvurdering og mestringsmuligheter.",
+            "At rapportert stress alene fastslår ansvar for belastningen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samspillet mellom krav, situasjonsvurdering og mestringsmuligheter.",
+            "Riktig. Samspillet mellom krav, situasjonsvurdering og mestringsmuligheter. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samspillet mellom krav, situasjonsvurdering og mestringsmuligheter."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_sosial_laring",
@@ -3814,7 +4308,26 @@
           "Hva ble observert hos andre, og hva ble prøvd selv?",
           "Hvordan skiller jeg utførelse fra forventning om å mestre oppgaven?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sosial_laring_transfer_01",
+          "prompt": "En elev ser en medelev demonstrere en oppgave, men tviler på egen evne til å utføre den. Hvilket skille er sentralt?",
+          "options": [
+            "Å observere er det samme som å være sikker på egen mestring.",
+            "Lav mestringstro beviser at ingenting er lært.",
+            "Observasjonslæring og forventning om egen mestring er ulike forhold."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Observasjonslæring og forventning om egen mestring er ulike forhold.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Observasjonslæring og forventning om egen mestring er ulike forhold.",
+            "Riktig. Observasjonslæring og forventning om egen mestring er ulike forhold. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_identitet",
@@ -3959,7 +4472,26 @@
           "Hvilket konkret livsområde gjelder utforskningen eller valget?",
           "Hva er fortsatt åpent, uten at jeg trenger å definere hele identiteten min?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_identitet_transfer_01",
+          "prompt": "En langtidsstudie undersøker skiftende utdanningsvalg og verdier. Hvorfor er flere måletidspunkter nyttige?",
+          "options": [
+            "De kan belyse utforskning, forpliktelse og endring over tid.",
+            "De gjør det mulig å gi hver deltaker en fast identitetstype.",
+            "De gjør alternative forklaringer overflødige."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. De kan belyse utforskning, forpliktelse og endring over tid. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. De kan belyse utforskning, forpliktelse og endring over tid.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. De kan belyse utforskning, forpliktelse og endring over tid."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_stigma",
@@ -4104,7 +4636,26 @@
           "Hvilke ord, regler eller beslutninger kan beskrives uten å gjette på andres motiv?",
           "Hva er forskjellen mellom en holdning og en faktisk begrensning av muligheter?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stigma_transfer_01",
+          "prompt": "En tjeneste har formelt like regler, men registreringer viser systematiske forskjeller i faktisk adgang. Hva bør undersøkes?",
+          "options": [
+            "Bare om reglene er formulert likt.",
+            "Sammenhengen mellom regler, samhandling og dokumentert praksis.",
+            "Om enhver ulikhet skyldes én bestemt persons motiv."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen mellom regler, samhandling og dokumentert praksis.",
+            "Riktig. Sammenhengen mellom regler, samhandling og dokumentert praksis. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen mellom regler, samhandling og dokumentert praksis."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_kollektiv_krise",
@@ -4250,7 +4801,26 @@
           "Hvilke forhold gjelder individet, fellesskapet eller tjenestene?",
           "Hva blir usynlig dersom ulike erfaringer slås sammen til én forklaring?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_transfer_01",
+          "prompt": "Etter en fiktiv naturhendelse slutter flere deltakere å svare på oppfølgingsundersøkelsen. Hva bør forskerne vurdere?",
+          "options": [
+            "At alle som ikke svarer har samme erfaring som dem som svarer.",
+            "At den felles hendelsen gjør utvalgets sammensetning uviktig.",
+            "Om frafallet påvirker representativiteten og tolkningen av utviklingen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om frafallet påvirker representativiteten og tolkningen av utviklingen.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om frafallet påvirker representativiteten og tolkningen av utviklingen.",
+            "Riktig. Om frafallet påvirker representativiteten og tolkningen av utviklingen. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_tvangskontroll",
@@ -4395,7 +4965,26 @@
           "Hva er dokumenterte handlinger, og hva er beskrivelser av reaksjoner?",
           "Hvilke opplysninger om faktisk sikkerhet og handlefrihet mangler?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tvangskontroll_transfer_01",
+          "prompt": "I et fiktivt forskningsmateriale finnes flere dokumenterte begrensninger av en persons handlefrihet over tid. Hva kan mønsteranalysen belyse?",
+          "options": [
+            "Hvordan gjentatte handlinger og vilkår kan begrense handlefrihet.",
+            "En juridisk avgjørelse uten ytterligere vurdering.",
+            "En klinisk diagnose basert på hendelseslisten alene."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Hvordan gjentatte handlinger og vilkår kan begrense handlefrihet. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan gjentatte handlinger og vilkår kan begrense handlefrihet.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Hvordan gjentatte handlinger og vilkår kan begrense handlefrihet."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_kognitiv_terapi",
@@ -4541,7 +5130,26 @@
           "Hva er forskjellen mellom en situasjon, en fortolkning og en observert reaksjon?",
           "Hva kan ikke fastslås om årsak eller behandlingseffekt fra dette notatet?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_01",
+          "prompt": "En studie finner bedring etter en kognitivt orientert behandling. Hva må til for å undersøke hvorfor endringen skjedde?",
+          "options": [
+            "Anta at endrede tanker nødvendigvis var eneste årsak.",
+            "Egne prosesshypoteser og data som kan skille mulige mekanismer.",
+            "Bruk det positive utfallet som bevis på enhver modellpåstand."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Egne prosesshypoteser og data som kan skille mulige mekanismer.",
+            "Riktig. Egne prosesshypoteser og data som kan skille mulige mekanismer. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Egne prosesshypoteser og data som kan skille mulige mekanismer."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_institusjoner",
@@ -4686,7 +5294,26 @@
           "Hvilke opplysninger beskriver et formelt system, og hvilke beskriver faktisk praksis?",
           "Hvilke andre kilder ville vært nødvendige før en historisk eller institusjonell konklusjon?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_institusjoner_transfer_01",
+          "prompt": "Et arkiv inneholder en plantegning av en eldre institusjon. Hvilken kildebruk er forsvarlig?",
+          "options": [
+            "Utled pasientenes subjektive erfaring direkte fra plantegningen.",
+            "Anta at alle institusjoner hadde identisk praksis.",
+            "Sammenhold romutformingen med samtidige kilder om praksis og erfaringer."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhold romutformingen med samtidige kilder om praksis og erfaringer.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhold romutformingen med samtidige kilder om praksis og erfaringer.",
+            "Riktig. Sammenhold romutformingen med samtidige kilder om praksis og erfaringer. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_omsorg",
@@ -4831,7 +5458,26 @@
           "Hva var planlagt hjelp, og hva ble faktisk gjennomført?",
           "Hvordan kan erfart omsorg og dokumentert kontinuitet beskrives hver for seg?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_omsorg_transfer_01",
+          "prompt": "En ny retningslinje anbefaler sammenhengende oppfølging. Hva må undersøkes for å vurdere om kontinuiteten faktisk er bedre?",
+          "options": [
+            "Dokumentert praksis, relevante utfall og pasienterfaringer.",
+            "Bare at retningslinjen inneholder en anbefaling.",
+            "Bare at antallet planlagte konsultasjoner er høyere."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Riktig. Dokumentert praksis, relevante utfall og pasienterfaringer. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Dokumentert praksis, relevante utfall og pasienterfaringer.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Dokumentert praksis, relevante utfall og pasienterfaringer."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     },
     {
       "id": "fordypning_kriseintervensjon",
@@ -4977,7 +5623,26 @@
           "Hva er forskjellen mellom registrert kontakt, tilgang og videre oppfølging?",
           "Hvilke utfall mangler dersom man vil vurdere om et tilbud fungerte?"
         ]
-      }
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_transfer_01",
+          "prompt": "Et krisetilbud registrerer mange første kontakter. Hva må undersøkes før man konkluderer om virkningen?",
+          "options": [
+            "At antall kontakter alene viser at alle behov er dekket.",
+            "Faktisk hjelp, oppfølging og relevante utfall.",
+            "At enhver som tok kontakt fikk samme virkning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Faktisk hjelp, oppfølging og relevante utfall.",
+            "Riktig. Faktisk hjelp, oppfølging og relevante utfall. Dette anvender prinsippet fra modulens læringsmål.",
+            "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Faktisk hjelp, oppfølging og relevante utfall."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ],
   "chapter_exams": [
