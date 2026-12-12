@@ -149,6 +149,23 @@
           ],
           "source_module_id": "metode",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_transfer_02",
+          "prompt": "Et motivasjonsskjema skal brukes i to elevgrupper som behersker undervisningsspråket ulikt. Hva bør undersøkes før skårene sammenlignes?",
+          "options": [
+            "Om språkkravene påvirker skårene på måter som ikke gjelder motivasjonen.",
+            "Om gruppene har like mange elever, som eneste validitetskontroll.",
+            "Om gjennomsnittsskårene er like, som tilstrekkelig bevis på rettferdig måling."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Språk og oppgaveformat kan påvirke indikatorene. Sammenligningen må ha støtte for den aktuelle tolkningen.",
+            "Vurder skillet i fagmodulen på nytt. Språk og oppgaveformat kan påvirke indikatorene. Sammenligningen må ha støtte for den aktuelle tolkningen.",
+            "Vurder skillet i fagmodulen på nytt. Språk og oppgaveformat kan påvirke indikatorene. Sammenligningen må ha støtte for den aktuelle tolkningen."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -316,6 +333,23 @@
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om startverdier påvirker vurderinger i denne oppgaven.",
             "Riktig. Om startverdier påvirker vurderinger i denne oppgaven. Dette anvender prinsippet fra modulens læringsmål.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Om startverdier påvirker vurderinger i denne oppgaven."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_transfer_02",
+          "prompt": "Et nyhetsinnslag om en sjelden hendelse gjør det lett å komme på lignende hendelser. Hvilken mekanisme kan påvirke et etterfølgende risikoanslag?",
+          "options": [
+            "Ankring, fordi enhver nylig opplysning nødvendigvis er en numerisk startverdi.",
+            "Tilgjengelighetsheuristikken, dersom lett gjenhenting får betydning for anslaget.",
+            "Representativitet, fordi enhver erindring er en vurdering av kategorilikhet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Tilgjengelighet gjelder hvor lett eksempler hentes fram. Et påvirket anslag må undersøkes, ikke bare forutsettes.",
+            "Tilgjengelighet gjelder hvor lett eksempler hentes fram. Et påvirket anslag må undersøkes, ikke bare forutsettes.",
+            "Vurder skillet i fagmodulen på nytt. Tilgjengelighet gjelder hvor lett eksempler hentes fram. Et påvirket anslag må undersøkes, ikke bare forutsettes."
           ],
           "source_module_id": "kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
@@ -488,6 +522,23 @@
           ],
           "source_module_id": "laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_transfer_02",
+          "prompt": "En student fordeler seks like lange øvingsøkter på flere dager. En annen samler dem på én dag. Hva varierer studentene?",
+          "options": [
+            "Mengden øving, selv om de har samme totale øvingstid.",
+            "Gjenhentingsmetoden, uavhengig av hva de gjør i øktene.",
+            "Fordelingen av øvingstid, forutsatt at innhold og samlet tid er like."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Fordelt øving gjelder tidsorganiseringen. Gjenhenting er en egen egenskap ved øvingsmetoden.",
+            "Vurder skillet i fagmodulen på nytt. Fordelt øving gjelder tidsorganiseringen. Gjenhenting er en egen egenskap ved øvingsmetoden.",
+            "Fordelt øving gjelder tidsorganiseringen. Gjenhenting er en egen egenskap ved øvingsmetoden."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -653,6 +704,23 @@
             "Riktig. Samme oppgave med og uten synlig flertallssvar. Dette anvender prinsippet fra modulens læringsmål.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samme oppgave med og uten synlig flertallssvar.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Samme oppgave med og uten synlig flertallssvar."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_transfer_02",
+          "prompt": "I en fiktiv gruppesituasjon er en deltaker usikker på svaret og bruker andres vurderinger som informasjon. Hvilken forklaring er særlig relevant?",
+          "options": [
+            "Informativ påvirkning, uten at normativ påvirkning dermed er utelukket.",
+            "Normativ påvirkning som eneste mulig forklaring, siden andre er til stede.",
+            "Lydighet mot autoritet, selv om ingen har gitt en ordre."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Informativ påvirkning handler om å bruke andres vurderinger som informasjon. Flere motiver kan virke samtidig.",
+            "Vurder skillet i fagmodulen på nytt. Informativ påvirkning handler om å bruke andres vurderinger som informasjon. Flere motiver kan virke samtidig.",
+            "Vurder skillet i fagmodulen på nytt. Informativ påvirkning handler om å bruke andres vurderinger som informasjon. Flere motiver kan virke samtidig."
           ],
           "source_module_id": "sosial",
           "editorial_state": "draft_not_independently_reviewed"
@@ -823,6 +891,23 @@
           ],
           "source_module_id": "krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_transfer_02",
+          "prompt": "En ungdom fungerer godt på skolen etter en stor belastning, men strever med søvn. Hvordan beskrives dette i et resiliensperspektiv?",
+          "options": [
+            "God skolefungering viser at tilpasningen er god på alle områder.",
+            "Tilpasningen kan variere mellom områder og må undersøkes over tid.",
+            "Søvnvanskene utelukker enhver tilpasning på andre områder."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Resiliens er ikke en samlet rangering av personen; belastning, utfall og tidsrom må avgrenses.",
+            "Resiliens er ikke en samlet rangering av personen; belastning, utfall og tidsrom må avgrenses.",
+            "Vurder skillet i fagmodulen på nytt. Resiliens er ikke en samlet rangering av personen; belastning, utfall og tidsrom må avgrenses."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -986,6 +1071,23 @@
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd.",
             "Riktig. Undersøk flere forklaringsnivåer uten å fastsette individuelle årsaker på forhånd. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_transfer_02",
+          "prompt": "En studie av søvn registrerer arbeidstid, bekymringer og kroppslige prosesser. Hva er en forsvarlig bruk av modellen før analysen?",
+          "options": [
+            "Anta at hvert nivå forklarer nøyaktig en tredel av variasjonen.",
+            "Tolke registreringen alene som dokumentasjon på tre separate årsaker.",
+            "Formulere avgrensede hypoteser om forholdene uten å tildele dem en fast årsaksvekt."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Modellen strukturerer spørsmål på flere nivåer, men bestemmer ikke på forhånd årsaksvekter.",
+            "Vurder skillet i fagmodulen på nytt. Modellen strukturerer spørsmål på flere nivåer, men bestemmer ikke på forhånd årsaksvekter.",
+            "Modellen strukturerer spørsmål på flere nivåer, men bestemmer ikke på forhånd årsaksvekter."
           ],
           "source_module_id": "helse",
           "editorial_state": "draft_not_independently_reviewed"
@@ -1172,6 +1274,23 @@
           ],
           "source_module_id": "fordypning_atferd",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_transfer_02",
+          "prompt": "I et fiktivt forsøk tilføres poeng etter en handling, og handlingen blir mindre vanlig. Hvordan beskrives konsekvensen i operant analyse?",
+          "options": [
+            "Som en mulig straffende konsekvens; funksjonen avhenger av den observerte nedgangen.",
+            "Som positiv forsterkning fordi poeng tilføres.",
+            "Som negativ forsterkning fordi handlingen blir mindre vanlig."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Forsterkning øker handlingens forekomst, mens straff reduserer den. Tilført stimulus er ikke alene nok til å kalle noe forsterkning.",
+            "Vurder skillet i fagmodulen på nytt. Forsterkning øker handlingens forekomst, mens straff reduserer den. Tilført stimulus er ikke alene nok til å kalle noe forsterkning.",
+            "Vurder skillet i fagmodulen på nytt. Forsterkning øker handlingens forekomst, mens straff reduserer den. Tilført stimulus er ikke alene nok til å kalle noe forsterkning."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1355,6 +1474,23 @@
           ],
           "source_module_id": "fordypning_arbeidsminne",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_transfer_02",
+          "prompt": "En deltaker opprettholder språkprestasjonen under en dobbeltoppgave, men husker færre tall. Hva bør forskeren ta med i analysen?",
+          "options": [
+            "Bare språkoppgaven, fordi den er uendret.",
+            "Begge oppgavene, fordi deltakerne kan ha prioritert språk på bekostning av tall.",
+            "Bare totalskåren, fordi fordelingen mellom oppgavene ikke har betydning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Prestasjon i begge oppgaver er viktig for å vurdere ressursfordeling og alternative forklaringer.",
+            "Prestasjon i begge oppgaver er viktig for å vurdere ressursfordeling og alternative forklaringer.",
+            "Vurder skillet i fagmodulen på nytt. Prestasjon i begge oppgaver er viktig for å vurdere ressursfordeling og alternative forklaringer."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1534,6 +1670,23 @@
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Lik atferd kan ha forskjellige motivasjonsgrunnlag.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Lik atferd kan ha forskjellige motivasjonsgrunnlag.",
             "Riktig. Lik atferd kan ha forskjellige motivasjonsgrunnlag. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_transfer_02",
+          "prompt": "En elev øver på en lite spennende oppgave fordi eleven selv ser verdien av den. Hva illustrerer dette?",
+          "options": [
+            "All aktivitet som ikke er morsom må være styrt av ytre press.",
+            "Selvbestemmelse betyr at aktiviteten er indre motivert i alle tilfeller.",
+            "Ytre motivasjon kan være mer selvbestemt når aktiviteten oppleves meningsfull."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Selvbestemmelsesteori skiller mellom ulike former for ytre motivasjon og interesse for selve aktiviteten.",
+            "Vurder skillet i fagmodulen på nytt. Selvbestemmelsesteori skiller mellom ulike former for ytre motivasjon og interesse for selve aktiviteten.",
+            "Selvbestemmelsesteori skiller mellom ulike former for ytre motivasjon og interesse for selve aktiviteten."
           ],
           "source_module_id": "fordypning_motivasjon",
           "editorial_state": "draft_not_independently_reviewed"
@@ -1720,6 +1873,23 @@
           ],
           "source_module_id": "fordypning_grupper",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_transfer_02",
+          "prompt": "En person legger vekt på idrettslaget i én situasjon og skoleklassen i en annen. Hva illustrerer dette?",
+          "options": [
+            "Hvilken gruppetilhørighet som er relevant, kan avhenge av konteksten.",
+            "Bare én av gruppetilhørighetene kan være en del av personens identitet.",
+            "Gruppemedlemskap avgjør alltid personens konkrete handlinger."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sosial identitet er situasjonsavhengig, og medlemskap alene fastslår ikke hvordan noen handler.",
+            "Vurder skillet i fagmodulen på nytt. Sosial identitet er situasjonsavhengig, og medlemskap alene fastslår ikke hvordan noen handler.",
+            "Vurder skillet i fagmodulen på nytt. Sosial identitet er situasjonsavhengig, og medlemskap alene fastslår ikke hvordan noen handler."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1902,6 +2072,23 @@
           ],
           "source_module_id": "fordypning_sorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_transfer_02",
+          "prompt": "En fiktiv etterlatt bruker dagen på å ordne nye praktiske rutiner. Hvordan kan dette beskrives i dobbelprosessmodellen?",
+          "options": [
+            "Som siste stadium i en obligatorisk sorgrekkefølge.",
+            "Som gjenoppbyggingsorientering, uten at tapsorienteringen dermed er avsluttet.",
+            "Som bevis på at personen har sluttet å oppleve savn."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Praktiske endringer kan inngå i gjenoppbyggingsorientering, og orienteringene kan veksle.",
+            "Praktiske endringer kan inngå i gjenoppbyggingsorientering, og orienteringene kan veksle.",
+            "Vurder skillet i fagmodulen på nytt. Praktiske endringer kan inngå i gjenoppbyggingsorientering, og orienteringene kan veksle."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2081,6 +2268,23 @@
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen.",
             "Dette alternativet trekker en slutning som ikke er tilstrekkelig underbygget i eksemplet. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen.",
             "Riktig. Sammenhengen er relevant, men fastslår ikke alene årsaksretningen. Dette anvender prinsippet fra modulens læringsmål."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_transfer_02",
+          "prompt": "I et fiktivt behandlingsforløp er partene enige om ønsket mål, men uenige om arbeidsformen. Hvilket skille belyses?",
+          "options": [
+            "Enighet om mål dokumenterer også enighet om oppgaver.",
+            "Et vennlig relasjonelt bånd gjør uenighet om oppgaver faglig irrelevant.",
+            "Enighet om mål og enighet om oppgaver er forskjellige sider ved alliansen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vurder skillet i fagmodulen på nytt. Bordins modell skiller mål, oppgaver og relasjonelt bånd. De kan vurderes separat.",
+            "Vurder skillet i fagmodulen på nytt. Bordins modell skiller mål, oppgaver og relasjonelt bånd. De kan vurderes separat.",
+            "Bordins modell skiller mål, oppgaver og relasjonelt bånd. De kan vurderes separat."
           ],
           "source_module_id": "fordypning_allianse",
           "editorial_state": "draft_not_independently_reviewed"
