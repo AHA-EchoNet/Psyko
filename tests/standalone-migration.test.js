@@ -296,9 +296,15 @@ test('workspace identity covers every destination and clears on returning home',
    assert.equal(node.hidden,true);assert.equal(title.textContent,'');assert.equal(icon.innerHTML,'');
  }
  assert.equal(seen.size,17);
- const home=source.slice(source.indexOf('  function renderHome('),source.indexOf('  function renderTestList('));
- const ids=[...home.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
- assert.deepEqual(ids.sort(),Object.keys(api.WORKSPACE_TITLES).sort());
+ const homeStart=source.indexOf('  function renderHome(');
+ const previewStart=source.indexOf('  function renderRoomPreview(');
+ const nextStart=source.indexOf('  function renderTestList(');
+ assert.ok(homeStart>=0 && previewStart>homeStart && nextStart>previewStart);
+ const idsIn=section=>[...section.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]).sort();
+ const expected=Object.keys(api.WORKSPACE_TITLES).sort();
+ assert.deepEqual(idsIn(source.slice(homeStart,previewStart)),expected,'directory exposes all 17 unique workspaces');
+ assert.deepEqual(idsIn(source.slice(previewStart,nextStart)),expected.filter(id=>id!=='tests'),'room preview exposes its 16 unique destinations');
+ assert.ok(source.slice(previewStart,nextStart).includes('data-room-directory'),'preview retains access to full directory');
  const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
  assert.ok(routes.length>=41);assert.ok(routes.every(m=>m[2]==='home'||Object.hasOwn(api.WORKSPACE_TITLES,m[2])));
 });
