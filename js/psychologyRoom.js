@@ -2817,15 +2817,19 @@
       .slice().reverse();
   }
 
+  function isHistoricalResponseItem(item) {
+    const labels = ["Stemmer ikke","Stemmer litt","Stemmer delvis","Stemmer godt","Stemmer svært godt"];
+    return item && typeof item.id === "string" && typeof item.text === "string" &&
+      item.text.trim() && Number.isInteger(item.value) && item.value >= 1 && item.value <= 5 &&
+      item.label === labels[item.value-1];
+  }
+
   function comparableReflectionItems(first,second) {
     if (!first || !second || first.id === second.id || first.source_id !== second.source_id ||
         first.test_revision !== second.test_revision || !Number.isInteger(first.test_revision) ||
-        first.test_revision < 2 || first.reference_period !== second.reference_period ||
+        first.test_revision < 2 || typeof first.reference_period !== "string" || !first.reference_period.trim() || first.reference_period !== second.reference_period ||
         !Array.isArray(first.response_items) || !Array.isArray(second.response_items)) return [];
-    const valid = item => item && typeof item.id === "string" && typeof item.text === "string" &&
-      item.text.trim() && Number.isInteger(item.value) && item.value >= 1 && item.value <= 5 &&
-      typeof item.label === "string" && item.label.trim();
-    const unique = items => items.every(valid) && new Set(items.map(item => item.id)).size === items.length;
+    const unique = items => items.every(isHistoricalResponseItem) && new Set(items.map(item => item.id)).size === items.length;
     if (!unique(first.response_items) || !unique(second.response_items)) return [];
     return first.response_items.flatMap(a => {
       const b = second.response_items.find(item => item.id === a.id && item.text === a.text);
@@ -2840,7 +2844,7 @@
     const shown = entries.filter(entry => !sourceId || entry.source_id === sourceId);
     const date = entry => typeof entry.created_at === "string" && Number.isFinite(Date.parse(entry.created_at)) ? entry.created_at.slice(0,10) : "Ukjent dato";
     const selected = new Set();
-    setContent(shell(`${backButton("profile")}<section class="psychology-room-section psychology-room-test-history"><h3>Mine refleksjoner over tid</h3><p>Åpne tidligere svar eller velg to økter fra samme tema. Svarene beskriver ulike perioder, ikke hvor godt du har utviklet deg.</p><label>Velg tema<select data-test-history-filter><option value="">Alle temaer</option>${groups.map(([id,title])=>`<option value="${escapeHtml(id)}" ${id===sourceId?"selected":""}>${escapeHtml(title)}</option>`).join("")}</select></label><div class="psychology-room-test-history-list">${shown.map((entry,i)=>`<article class="psychology-room-insight"><strong>${escapeHtml(entry.title)}</strong><p>${escapeHtml(date(entry))} · versjon ${Number.isInteger(entry.test_revision)?escapeHtml(entry.test_revision):"1"}</p>${Array.isArray(entry.response_items)&&entry.test_revision>=2?`<label><input type="checkbox" data-test-history-select="${i}"> Velg for sammenligning</label><details><summary>Se egne svar</summary>${renderReflectionAnswers(entry)}</details><button type="button" class="psychology-room-back" data-test-history-reopen="${i}">Utforsk svarene igjen →</button>`:`<p>Historisk resultat fra tidligere poengmodell. Kan ikke sammenlignes direkte.</p><p>${escapeHtml(entry.result_text||"")}</p>`}</article>`).join("")||"<p>Ingen lagrede refleksjoner i dette temaet.</p>"}</div><div class="psychology-room-journey-actions"><button type="button" class="psychology-room-back" data-test-history-reset>Nullstill valg</button><button type="button" class="psychology-room-primary" data-test-history-compare disabled>Sammenlign to økter</button></div><div data-test-history-message role="status" aria-live="polite"></div><section data-test-history-result hidden></section></section>`));
+    setContent(shell(`${backButton("profile")}<section class="psychology-room-section psychology-room-test-history"><h3>Mine refleksjoner over tid</h3><p>Åpne tidligere svar eller velg to økter fra samme tema. Svarene beskriver ulike perioder, ikke hvor godt du har utviklet deg.</p><label>Velg tema<select data-test-history-filter><option value="">Alle temaer</option>${groups.map(([id,title])=>`<option value="${escapeHtml(id)}" ${id===sourceId?"selected":""}>${escapeHtml(title)}</option>`).join("")}</select></label><div class="psychology-room-test-history-list">${shown.map((entry,i)=>`<article class="psychology-room-insight"><strong>${escapeHtml(entry.title)}</strong><p>${escapeHtml(date(entry))} · versjon ${Number.isInteger(entry.test_revision)?escapeHtml(entry.test_revision):"1"}</p>${Array.isArray(entry.response_items)&&entry.response_items.length&&entry.response_items.every(isHistoricalResponseItem)&&entry.test_revision>=2?`<label><input type="checkbox" data-test-history-select="${i}"> Velg for sammenligning</label><details><summary>Se egne svar</summary>${renderReflectionAnswers(entry)}</details><button type="button" class="psychology-room-back" data-test-history-reopen="${i}">Utforsk svarene igjen →</button>`:`<p>Historisk resultat fra tidligere poengmodell. Kan ikke sammenlignes direkte.</p><p>${escapeHtml(entry.result_text||"")}</p>`}</article>`).join("")||"<p>Ingen lagrede refleksjoner i dette temaet.</p>"}</div><div class="psychology-room-journey-actions"><button type="button" class="psychology-room-back" data-test-history-reset>Nullstill valg</button><button type="button" class="psychology-room-primary" data-test-history-compare disabled>Sammenlign to økter</button></div><div data-test-history-message role="status" aria-live="polite"></div><section data-test-history-result hidden></section></section>`));
     bindBack();
     const checks=Array.from(document.querySelectorAll("[data-test-history-select]"));
     const compare=document.querySelector("[data-test-history-compare]");
