@@ -453,15 +453,34 @@ for(const [name,engine,options] of [
    await page.locator('[data-open-study]').click();
    assert.match(await page.locator('[data-study-progress]').innerText(),/1 av 35/);
    assert.equal(await page.locator('[data-study-chapter]').count(),6);
+   const chapterData=require('../data/psychology/psykoakademiet.json').study_program.chapters;
+   const chapterStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   for(const chapter of chapterData){
+     const section=page.locator('[data-study-chapter="'+chapter.chapter+'"]');
+     const details=section.locator('details').first();
+     await details.locator(':scope > summary').click();
+     const form=section.locator('[data-chapter-choice]');
+     assert.equal(await form.locator('textarea[required]').count(),0);
+     assert.equal(await form.locator('textarea').inputValue(),'');
+     assert.equal(await form.locator('input[type="radio"]').count(),3);
+     await form.locator('input[value="'+((chapter.reflection_choice.correct+1)%3)+'"]').check();
+     await form.locator('button[type="submit"]').click();
+     assert.match(await form.locator('[data-chapter-feedback]').innerText(),/Best begrunnede svar/);
+     await form.locator('input[value="'+chapter.reflection_choice.correct+'"]').check();
+     await form.locator('button[type="submit"]').click();
+     assert.match(await form.locator('[data-chapter-feedback]').innerText(),/^Riktig/);
+     await details.locator(':scope > summary').click();
+   }
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),chapterStorage);
    assert.equal(await page.locator('[data-study-next]').getAttribute('data-study-next'),'fordypning_klassifikasjon');
    const first=page.locator('[data-study-chapter]').first();
    assert.match(await first.locator('[data-study-chapter-progress]').innerText(),/1 av 9/);
-   await first.locator('summary').click();
+   await first.locator('summary').first().click();
    assert.equal(await first.locator('[data-study-module]').count(),9);
    await page.locator('[data-study-next]').click();
    assert.match(await page.locator('.academy-lesson h3').innerText(),/Diagnosehistorie/);
    await page.locator('[data-psych-back="study"]').click();
-   await page.locator('[data-study-chapter]').first().locator('summary').click();
+   await page.locator('[data-study-chapter]').first().locator('summary').first().click();
    await page.locator('[data-study-exam]').first().click();
    assert.equal(await page.locator('[data-exam-question]').count(),9);
    await page.locator('[data-psych-back="study"]').click();
