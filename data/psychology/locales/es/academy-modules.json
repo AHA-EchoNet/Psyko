@@ -1,0 +1,345 @@
+{
+  "locale": "es",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "La psicología como ciencia",
+      "goal": "Distinguir la medición, la teoría y las conclusiones válidas.",
+      "case": "Una escuela utiliza un nuevo cuestionario. Los estudiantes dan respuestas aproximadamente iguales en dos ocasiones, pero nadie ha examinado si el cuestionario mide realmente lo que la escuela pretende medir.",
+      "questions": [
+        {
+          "prompt": "¿Qué nos indican principalmente unas respuestas consistentes?",
+          "options": [
+            "La medición puede ser fiable.",
+            "El cuestionario tiene validez diagnóstica.",
+            "Todos los estudiantes tienen las mismas características."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La estabilidad es una forma de fiabilidad.",
+            "La validez requiere sus propias pruebas.",
+            "Unas propiedades de medición similares no significan que las personas sean iguales."
+          ]
+        },
+        {
+          "prompt": "¿Qué debería investigarse a continuación?",
+          "options": [
+            "Solo la rapidez con que responden los estudiantes.",
+            "Si la interpretación de la puntuación es válida para el propósito previsto.",
+            "Si todas las puntuaciones son altas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La rapidez no demuestra por sí sola la validez.",
+            "La validez se refiere a la justificación de la interpretación y del uso.",
+            "Las puntuaciones altas no prueban que se esté midiendo el constructo previsto."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "De la característica a la medición",
+            "paragraphs": [
+              "Los constructos psicológicos, como la concentración y la motivación, no pueden observarse directamente en una persona. Por ello, los investigadores seleccionan indicadores observables, como las respuestas a determinadas tareas. Una puntuación es el resultado de esta operacionalización, no la característica en sí. Dos instrumentos diferentes pueden destacar distintos aspectos de un mismo constructo.",
+              "Una distinción importante es la que existe entre la fiabilidad, relativa a la consistencia, y la validez, relativa al grado en que las pruebas respaldan una interpretación y un uso concretos. Una puntuación estable no es necesariamente una puntuación pertinente."
+            ]
+          },
+          {
+            "title": "¿Cómo se evalúa una medición?",
+            "paragraphs": [
+              "Imagina dos termómetros que siempre marcan cinco grados de más. Pueden producir resultados consistentes, pero la discrepancia hace que las mediciones sean engañosas. Esta analogía ilustra por qué la estabilidad no basta; además, los constructos psicológicos son más complejos que la temperatura.",
+              "Cronbach y Meehl vincularon la validez de constructo con la teoría y las relaciones esperadas. Considera con qué otras medidas debería relacionarse un cuestionario de concentración, de cuáles debería distinguirse y cómo el idioma y el formato de las tareas podrían afectar a las respuestas."
+            ]
+          },
+          {
+            "title": "Interpretar críticamente el resultado",
+            "paragraphs": [
+              "En el ejemplo ficticio de la escuela, un cuestionario que produce respuestas consistentes es solo un primer paso. Es necesario justificar su propósito, examinar posibles fuentes de error y evaluar su equidad para los grupos que lo utilizan.",
+              "Formula una afirmación que el resultado podría respaldar y otra que requiera más información. Delimitar lo que realmente nos dicen los datos de medición es una competencia académica importante."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Ambas perspectivas utilizan mediciones sistemáticas para investigar características que no pueden observarse directamente. Un patrón entre múltiples respuestas puede proporcionar una base para una descripción teórica.",
+        "difference": "El modelo de los cinco grandes factores propone cinco amplias dimensiones de rasgos. La psicometría pregunta si un instrumento concreto respalda realmente esa interpretación para el propósito y la muestra pertinentes.",
+        "synthesis": "Un modelo de rasgos puede generar hipótesis sobre qué preguntas deberían covariar. La investigación de la validez puede cuestionar el modelo si no se encuentran esas relaciones o si el instrumento mide algo distinto de lo previsto.",
+        "question": "Un nuevo cuestionario de personalidad produce respuestas muy consistentes. ¿Por qué eso no demuestra por sí solo que mida las dimensiones del modelo de los cinco grandes factores?",
+        "model_answer": "La consistencia se refiere a la fiabilidad. También se necesitan pruebas de la estructura de los rasgos, de las relaciones con otras medidas pertinentes y de la justificación de la interpretación para el uso previsto."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Poner a prueba un cuestionario",
+        "stages": [
+          {
+            "evidence": "La escuela encuentra puntuaciones estables en una prueba destinada a la selección.",
+            "prompt": "¿Qué debería investigarse primero?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Evaluar a más estudiantes.",
+                "feedback": "Una muestra mayor puede mejorar la precisión, pero no establece qué miden las puntuaciones."
+              },
+              {
+                "label": "Examinar la validez y la equidad para el propósito previsto.",
+                "feedback": "Esto vincula la evaluación con la interpretación y el uso efectivos de las puntuaciones."
+              },
+              {
+                "label": "Utilizar las puntuaciones porque son estables.",
+                "feedback": "La estabilidad por sí sola no establece la validez de una decisión de selección."
+              }
+            ]
+          },
+          {
+            "evidence": "Las puntuaciones covarían con la velocidad de lectura, pero se pretende medir la concentración.",
+            "prompt": "¿Cómo procederías?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tratar la velocidad de lectura y la concentración como equivalentes.",
+                "feedback": "La covariación no convierte dos constructos en uno solo."
+              },
+              {
+                "label": "Rechazar toda medición psicológica.",
+                "feedback": "Un instrumento deficiente no invalida todos los métodos de medición."
+              },
+              {
+                "label": "Investigar si la capacidad lectora afecta involuntariamente a la medición.",
+                "feedback": "Esto proporciona una hipótesis específica de validez que puede investigarse mediante tareas alternativas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué he observado realmente y qué me he limitado a inferir?",
+          "¿Qué otras observaciones podrían cuestionar mi interpretación inicial?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "Un instrumento produce resultados casi idénticos en dos ocasiones, pero quizá mida la velocidad de lectura en lugar de la atención. ¿Qué debería investigar el investigador?",
+          "options": [
+            "Si el instrumento mide lo pertinente para su propósito, aunque sea estable.",
+            "Si la repetición por sí sola demuestra que se está midiendo la atención.",
+            "Si una tercera medición idéntica hace innecesaria la cuestión de la validez."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Hay que investigar si el instrumento mide lo pertinente para su propósito, aunque sea estable. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que investigar si el instrumento mide lo pertinente para su propósito, aunque sea estable.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que investigar si el instrumento mide lo pertinente para su propósito, aunque sea estable."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "Un cuestionario de concentración presenta una elevada correlación test-retest. Las puntuaciones también se correlacionan estrechamente con la velocidad de lectura. ¿Cuál es el mejor paso siguiente?",
+          "options": [
+            "Aumentar el número de repeticiones sin investigar qué representa la puntuación.",
+            "Investigar si la puntuación distingue la concentración de la capacidad lectora utilizando medidas independientes de ambas.",
+            "Excluir a todos los participantes con baja velocidad de lectura e interpretar la estabilidad como validez."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera los límites de la investigación. La estabilidad no basta: deben investigarse explicaciones alternativas sobre lo que capta la medida.",
+            "La estabilidad no basta: deben investigarse explicaciones alternativas sobre lo que capta la medida.",
+            "Reconsidera los límites de la investigación. La estabilidad no basta: deben investigarse explicaciones alternativas sobre lo que capta la medida."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Pensamiento y toma de decisiones",
+      "goal": "Comprender las heurísticas sin etiquetar a las personas como irracionales.",
+      "case": "Dos grupos evalúan la misma oferta, pero reciben valores iniciales de referencia diferentes. Sus valoraciones medias difieren.",
+      "questions": [
+        {
+          "prompt": "¿Cuál es una hipótesis pertinente?",
+          "options": [
+            "Todos los participantes carecen de lógica.",
+            "El valor inicial puede influir en la valoración.",
+            "La oferta tiene que ser objetivamente diferente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un efecto observado en un grupo no establece esto sobre los individuos.",
+            "Un posible efecto de anclaje puede investigarse experimentalmente.",
+            "La oferta es idéntica; varía el valor de referencia."
+          ]
+        },
+        {
+          "prompt": "¿Cómo debería evaluarse científicamente una heurística?",
+          "options": [
+            "Siempre como un error.",
+            "Solo a partir del resultado de una persona.",
+            "A la luz de la tarea, la información y el entorno de decisión."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una regla sencilla también puede ser útil.",
+            "Un único resultado ofrece pruebas limitadas.",
+            "El contexto es decisivo para determinar si la regla funciona."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Juicio en condiciones de incertidumbre",
+            "paragraphs": [
+              "Una heurística es un procedimiento simplificado que permite emitir juicios sin disponer de información completa. La disponibilidad significa que la información fácil de recordar puede recibir un peso considerable. La representatividad se refiere a la semejanza con una categoría mental, mientras que el anclaje describe cómo un valor inicial puede influir en las estimaciones posteriores.",
+              "Estos procedimientos no son necesariamente deficientes. Una regla sencilla puede ser adecuada cuando la información es limitada y el entorno proporciona indicios pertinentes."
+            ]
+          },
+          {
+            "title": "Del ejemplo al experimento",
+            "paragraphs": [
+              "En este módulo, dos grupos reciben valores iniciales diferentes. Si la tarea y las demás condiciones son idénticas, una diferencia sistemática puede respaldar una hipótesis de anclaje. La asignación aleatoria puede reducir el riesgo de que los grupos ya fueran distintos antes del experimento.",
+              "Un solo experimento no establece cuánto dura un efecto ni si se transfiere a otras decisiones. Los investigadores deben especificar la base de comparación y el modelo normativo."
+            ]
+          },
+          {
+            "title": "Evaluar el entorno de decisión",
+            "paragraphs": [
+              "El trabajo de Tversky y Kahneman esclarece desviaciones sistemáticas en tareas específicas. La investigación sobre heurísticas adaptativas también pregunta cuándo una regla sencilla funciona bien en su entorno. Por tanto, ambas perspectivas pueden investigar aspectos diferentes de la misma decisión.",
+              "Describe una situación en la que un juicio rápido pueda ser útil y otra en la que debería examinarse más información. Evita inferir la capacidad de juicio de una persona concreta a partir de datos grupales."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas perspectivas investigan cómo los juicios reciben la influencia de factores que van más allá de la información objetiva de la tarea. Admiten cambios en las respuestas dependientes del contexto.",
+        "difference": "La investigación sobre heurísticas examina reglas simplificadas de juicio, como el anclaje. La teoría de la identidad social investiga la importancia de la categorización grupal, la identificación y las normas.",
+        "synthesis": "En un experimento diseñado, un valor inicial puede afectar a una estimación mientras que la pertenencia grupal influye en la credibilidad percibida de la información. Su interacción es una hipótesis, no una explicación establecida.",
+        "question": "¿Cómo podría un investigador distinguir el efecto de un ancla numérica del efecto de información presentada como procedente del propio grupo?",
+        "model_answer": "Varía de forma independiente el ancla numérica y la pertenencia grupal del emisor. Compara las respuestas en todas las combinaciones; no supongas que una misma diferencia se explica por ambas teorías."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "El ancla en la oferta",
+        "stages": [
+          {
+            "evidence": "Dos grupos reciben información idéntica sobre un producto, pero precios iniciales sugeridos diferentes.",
+            "prompt": "¿Cómo se puede aislar el efecto de anclaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Asignar aleatoriamente los precios iniciales y mantener constante el resto de la información.",
+                "feedback": "Las diferencias resultan más informativas sobre el efecto del precio inicial."
+              },
+              {
+                "label": "Permitir que los participantes elijan el precio inicial.",
+                "feedback": "Las creencias previas sobre los precios podrían influir en la composición de los grupos."
+              },
+              {
+                "label": "Dar a los expertos el precio inicial más alto.",
+                "feedback": "La experiencia y la condición de anclaje quedarían confundidas."
+              }
+            ]
+          },
+          {
+            "evidence": "Los expertos muestran una menor diferencia de precios entre las condiciones de anclaje que los principiantes.",
+            "prompt": "¿Qué debería investigarse a continuación?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Calificar a los principiantes de irracionales.",
+                "feedback": "Un patrón grupal en una tarea no establece un rasgo individual."
+              },
+              {
+                "label": "Investigar el conocimiento previo y el entorno de decisión.",
+                "feedback": "Esto puede aclarar cuándo las heurísticas son más o menos útiles."
+              },
+              {
+                "label": "Concluir que los expertos nunca reciben esa influencia.",
+                "feedback": "El resultado no puede generalizarse a todas las tareas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué información inicial podría haber influido en mi juicio?",
+          "¿Cómo evaluaría la misma situación desde otro punto de partida?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Dos grupos estiman el precio de la misma bicicleta usada después de ver números aleatorios diferentes. ¿Qué permite investigar la diferencia entre las estimaciones?",
+          "options": [
+            "Si uno de los grupos tiene una dificultad de razonamiento duradera.",
+            "Si los valores iniciales influyen en los juicios en esta tarea.",
+            "Si los participantes deberían ignorar siempre toda la información previa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de si los valores iniciales influyen en los juicios en esta tarea.",
+            "Correcto. Se trata de si los valores iniciales influyen en los juicios en esta tarea. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de si los valores iniciales influyen en los juicios en esta tarea."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "Un experimento de anclaje encuentra estimaciones de precios diferentes entre dos grupos. Los grupos también recibieron información diferente sobre la calidad del producto. ¿Cómo puede investigarse mejor el efecto de anclaje?",
+          "options": [
+            "Mantener ambas diferencias e interpretar la media como un efecto puro de anclaje.",
+            "Excluir a los participantes que afirman después del experimento que la información sobre la calidad influyó en ellos.",
+            "Variar el número inicial manteniendo idéntica la información sobre la calidad y asignando aleatoriamente a los participantes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera los límites de la investigación. Cuando los valores iniciales y la información sobre la calidad varían conjuntamente, no resulta fácil distinguirlos como explicaciones.",
+            "Reconsidera los límites de la investigación. Cuando los valores iniciales y la información sobre la calidad varían conjuntamente, no resulta fácil distinguirlos como explicaciones.",
+            "Cuando los valores iniciales y la información sobre la calidad varían conjuntamente, no resulta fácil distinguirlos como explicaciones."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}
