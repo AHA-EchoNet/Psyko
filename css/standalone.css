@@ -654,3 +654,17 @@ button { cursor: pointer; }
 .psyko-academy-chapters progress{width:100%;height:8px;accent-color:#e5bf84;}
 @media(max-width:650px){.psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-room-v2 .psyko-knowledge-map{grid-template-columns:minmax(0,1fr);}}
 @media(max-width:400px){.psyko-academy-chapters{grid-template-columns:minmax(0,1fr);}}
+
+/* Default room launcher: no redundant welcome banner, four large touch destinations. */
+.psyko-home-v2{gap:clamp(16px,3dvh,32px);max-width:1080px;margin:0 auto;}
+.psyko-home-top{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.psyko-home-top h2{font-size:clamp(24px,3vw,36px);margin:0;letter-spacing:-.035em;}
+.psyko-home-v2 .psyko-home-top [data-room-directory]{min-height:44px;margin:0;font-size:14px;}
+.psyko-home-v2 .psyko-portals{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,3vw,32px);}
+.psyko-home-v2 .psyko-portals button{min-height:0;gap:8px;}
+.psyko-home-v2 .psyko-portals button>span{height:clamp(90px,17dvh,190px);border-radius:20px;}
+.psyko-home-v2 .psyko-portals svg{width:clamp(44px,8vw,90px);height:clamp(44px,8vw,90px);}
+.psyko-home-v2 .psyko-portals strong{font-size:clamp(18px,2.5vw,26px);}
+.psyko-home-v2 .psyko-portals small{font-size:clamp(13px,1.6vw,16px);}
+@media(min-width:820px) and (orientation:landscape){.psyko-home-v2 .psyko-portals button>span{height:clamp(110px,20dvh,190px);}}
+@media(max-width:380px){.psyko-home-top{flex-wrap:wrap;}.psyko-home-v2 .psyko-portals{gap:12px;}.psyko-home-v2 .psyko-portals strong{font-size:16px;}}

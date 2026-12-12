@@ -296,7 +296,8 @@ test('workspace identity covers every destination and clears on returning home',
    assert.equal(node.hidden,true);assert.equal(title.textContent,'');assert.equal(icon.innerHTML,'');
  }
  assert.equal(seen.size,17);
- const home=source.slice(source.indexOf('  function renderHome('),source.indexOf('  function renderRoomPreview('));
+ assert.ok(source.includes('function renderHome() { renderRoomPreview(); }'));
+ const home=source.slice(source.indexOf('  function renderFunctionDirectory('),source.indexOf('  function renderRoomPreview('));
  const preview=source.slice(source.indexOf('  function renderRoomPreview('),source.indexOf('  function renderTestList('));
  const previewIds=[...preview.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
  assert.equal(previewIds.length,16);
