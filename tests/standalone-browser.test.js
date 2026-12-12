@@ -627,6 +627,34 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-study-areas]').innerText(),'0 / 6');
    assert.equal(await page.locator('[data-study-review]').count(),1);
    assert.equal(await page.locator('[data-study-review]').getAttribute('data-study-review'),'metode');
+   // Synthetic timestamps: one eligible repetition, with no modification to original module completion.
+   const originalReviewSessions=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.evaluate(()=>{
+     const key=window.PsychologyRoom.storageKeys.sessions;
+     const rows=JSON.parse(localStorage.getItem(key));
+     rows.find(e=>e.type==='academy_lesson'&&e.source_id==='metode').created_at=new Date(Date.now()-2*86400000).toISOString();
+     localStorage.setItem(key,JSON.stringify(rows));
+   });
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
+   assert.equal(await page.locator('[data-spaced-module="metode"]').count(),1);
+   await page.locator('[data-spaced-module="metode"]').click();
+   assert.equal(await page.locator('[data-tutor-mode="transfer"]').getAttribute('aria-pressed'),'true');
+   assert.ok(await page.locator('[data-spaced-save]').isDisabled());
+   const spacedQuestion=require('../data/psychology/psykoakademiet.json').modules.find(m=>m.id==='metode').transfer_questions[0];
+   await page.locator('input[name="tutor_answer"][value="'+((spacedQuestion.correct+1)%3)+'"]').check();
+   assert.ok(await page.locator('[data-spaced-save]').isDisabled());
+   await page.locator('input[name="tutor_answer"][value="'+spacedQuestion.correct+'"]').check();
+   await page.locator('[data-spaced-save]').click();
+   assert.match(await page.locator('[data-spaced-result]').innerText(),/lagret/);
+   assert.equal(await page.locator('[data-spaced-save]').count(),0);
+   assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademySpacedReview().find(p=>p.id==='metode').stage),1);
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)).filter(e=>e.type==='academy_spaced_review').length),1);
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.locator('[data-spaced-module="metode"]').count(),0);
+   await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),originalReviewSessions);
+   await page.reload();
+   await page.locator('[data-psych-nav="academy"]').click();
    const summaryStorage=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-study-review]').click();
    assert.ok(await page.locator('[data-academy-reading]').isVisible());
