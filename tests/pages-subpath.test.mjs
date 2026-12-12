@@ -52,6 +52,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       ['paths','[data-path-id]',6]
     ]){
       await page.locator('[data-psych-nav="home"]').click();
+      await page.locator('[data-psyko-room="reflect"]').click();
       await page.locator('[data-workspace-id="'+id+'"]').click();
       assert.equal(await page.locator(selector).count(),count);
     }
