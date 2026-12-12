@@ -11,7 +11,7 @@ test('all reflection items are versioned, labeled and free of clinical cutoffs',
  const ids = bank.tests.flatMap(t=>t.questions.map(q=>q.id));
  assert.equal(ids.length,45); assert.equal(new Set(ids).size,45);
  for(const t of bank.tests){
-  assert.equal(t.revision,2); assert.equal(t.reflection_prompts.length,2);
+  assert.ok([2,3].includes(t.revision)); assert.equal(t.reflection_prompts.length,2);
   assert.match(t.reference_period,/14/); assert.equal(t.result_rules,undefined);
   for(const q of t.questions){assert.ok(t.dimensions.some(d=>d.id===q.dimension)); assert.ok(!q.reverse);}
  }
@@ -21,7 +21,7 @@ for(const t of bank.tests){
   function form(v){return {elements:Object.fromEntries(t.questions.map(q=>[q.id,{value:v}]))};}
   for(let v=1;v<=5;v++){
    const out=record(t,form(String(v)));
-   assert.equal(out.test_revision,2); assert.equal(out.response_items.length,5);
+   assert.equal(out.test_revision,t.revision); assert.equal(out.response_items.length,5);
    assert.equal(out.dimensions,undefined); assert.equal(out.top_score,undefined);
    for(let i=0;i<5;i++){const q=out.response_items[i];assert.equal(q.text,t.questions[i].text);assert.equal(q.value,v);assert.equal(q.label,t.scale.labels[v]);assert.equal(out.answers[q.id],v);}
   }
@@ -146,4 +146,11 @@ test('historical comparison uses only identical wording and compatible revision,
    assert.equal(historyFns.comparableReflectionItems(a,changed).length,4);
   }
  }
+});
+
+test('whole editorial bank has no duplicate prompts and revised IDs match dialogue links',()=>{
+ const all=bank.tests.flatMap(t=>[...t.questions.flatMap(q=>[q.text,...Object.values(q.follow_up)]),...t.reflection_prompts,...t.dialogue_pairs.flatMap(p=>Object.values(p.prompts))]);
+ assert.equal(all.length,279);assert.equal(new Set(all).size,279);
+ assert.equal(bank.tests.flatMap(t=>t.questions).filter(q=>q.id.endsWith('_v3')).length,9);
+ for(const t of bank.tests)for(const p of t.dialogue_pairs)assert.ok(p.question_ids.every(id=>t.questions.some(q=>q.id===id)));
 });
