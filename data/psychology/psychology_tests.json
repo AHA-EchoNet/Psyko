@@ -36,13 +36,13 @@
       ],
       "questions": [
         {
-          "id": "stress_01_v2",
-          "text": "Jeg kjenner meg anspent i situasjoner der det ikke er noe jeg må gjøre.",
+          "id": "stress_01_v4",
+          "text": "Jeg føler meg presset når flere oppgaver krever oppmerksomheten min samtidig.",
           "dimension": "stress",
           "follow_up": {
-            "low": "Tenk på en situasjon uten krav. Hvordan kjentes kroppen da?",
-            "mixed": "Når merker du forskjell på spenning og ro?",
-            "high": "I hvilke situasjoner merker du spenning selv uten krav?"
+            "low": "Hvordan prioriterer du når flere oppgaver krever oppmerksomhet?",
+            "mixed": "Hvilke kombinasjoner av oppgaver oppleves mer krevende enn andre?",
+            "high": "Hvilke samtidige krav opplever du som vanskeligst å prioritere?"
           }
         },
         {
@@ -86,7 +86,7 @@
           }
         }
       ],
-      "revision": 3,
+      "revision": 4,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "Tenk på en nylig situasjon: hvilke krav var reelle, og hvilke opplevde du selv?",
@@ -99,15 +99,15 @@
       "dialogue_pairs": [
         {
           "id": "stressprofil_kort_v1_dialogue_1",
-          "title": "Spenning og hvile",
+          "title": "Arbeidspress og hvile",
           "question_ids": [
-            "stress_01_v2",
+            "stress_01_v4",
             "stress_05_v2"
           ],
           "prompts": {
-            "equal": "Tenk på en nylig pause. Hvordan kjentes kroppen før og etter?",
-            "first": "Hva kan skille perioder med spenning fra pausene som likevel gir overskudd?",
-            "second": "Hva påvirker om du blir uthvilt, utover hvordan kroppen kjennes før pausen?"
+            "equal": "Hvordan påvirker mengden samtidige krav opplevelsen av pausene dine, hvis den gjør det?",
+            "first": "Hva kjennetegner pausene som gir deg overskudd på dager med mange samtidige krav?",
+            "second": "Hva kan påvirke hvilen på dager uten mange samtidige krav?"
           }
         },
         {
@@ -326,13 +326,13 @@
           }
         },
         {
-          "id": "sosial_03",
-          "text": "Jeg sier ja til mer sosialt enn jeg egentlig har kapasitet til.",
-          "dimension": "grenser",
+          "id": "sosial_03_v4",
+          "text": "Etter sosialt samvær trenger jeg tid alene før jeg ønsker å treffe andre igjen.",
+          "dimension": "sosial_energi",
           "follow_up": {
-            "low": "Hva tar du hensyn til når du svarer på en invitasjon?",
-            "mixed": "Hva påvirker om du sier ja eller nei til en invitasjon?",
-            "high": "Hva gjør det vanskelig å si nei når du allerede har nok å gjøre?"
+            "low": "Hvordan opplever du overgangen mellom to sosiale aktiviteter?",
+            "mixed": "Hva avgjør hvor mye tid alene du ønsker etter samvær?",
+            "high": "Hvordan ser en god periode med alenetid ut for deg?"
           }
         },
         {
@@ -356,11 +356,11 @@
           }
         }
       ],
-      "revision": 3,
+      "revision": 4,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "Hva er forskjellen mellom sosial kontakt du velger selv og kontakt du føler deg forpliktet til?",
-        "Hva trenger du for å kunne velge både kontakt og alenetid?"
+        "Hvordan ønsker du å veksle mellom sosial kontakt og tid for deg selv?"
       ],
       "learning_links": {
         "phenomenon_id": "sosial_sammenligning",
@@ -395,15 +395,15 @@
         },
         {
           "id": "sosial_energi_kort_v1_dialogue_3",
-          "title": "Kapasitet og autentisitet",
+          "title": "Alenetid og selvutfoldelse",
           "question_ids": [
-            "sosial_03",
+            "sosial_03_v4",
             "sosial_04_v2"
           ],
           "prompts": {
-            "equal": "I hvilke relasjoner kan du både være deg selv og velge hvor mye du deltar?",
-            "first": "Hva gjør at du sier ja selv i relasjoner der du føler at du kan være deg selv?",
-            "second": "Hva gjør at du holder tilbake deler av deg selv, selv når du kan velge hvor mye du deltar?"
+            "equal": "Hvordan varierer behovet for alenetid med hvor fritt du kan uttrykke deg sammen med andre?",
+            "first": "Hvordan kan du ta vare på behovet for alenetid også etter samvær der du kan være deg selv?",
+            "second": "Hva påvirker hvor fritt du uttrykker deg når behovet for alenetid er lite?"
           }
         }
       ]
@@ -834,7 +834,7 @@
       "title": "Oppmerksomhetsvansker",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort refleksjonstest om konsentrasjon, avbrytelser, indre uro og oppgavestart.",
+      "description": "En kort refleksjonstest om konsentrasjon, avbrytelser, indre uro og planlegging.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -852,8 +852,8 @@
           "label": "Konsentrasjon"
         },
         {
-          "id": "oppgavestart",
-          "label": "Oppgavestart"
+          "id": "planlegging",
+          "label": "Planlegging"
         },
         {
           "id": "avbrytbarhet",
@@ -876,13 +876,13 @@
           }
         },
         {
-          "id": "oppmerksomhet_02",
-          "text": "Det er vanskelig å starte på oppgaver selv når jeg vet hva som skal gjøres.",
-          "dimension": "oppgavestart",
+          "id": "oppmerksomhet_02_v4",
+          "text": "Når en oppgave har flere trinn, har jeg vanskelig for å velge hvilket trinn jeg skal begynne med.",
+          "dimension": "planlegging",
           "follow_up": {
-            "low": "Hva kjennetegner måten du begynner på oppgaver?",
-            "mixed": "Hva skiller oppgaver du starter raskt fra dem du utsetter?",
-            "high": "Hvilken del av oppstarten er vanskeligst når du vet hva du skal gjøre?"
+            "low": "Hvordan finner du et naturlig første trinn i en oppgave?",
+            "mixed": "Hvilke typer oppgaver er det enklest å dele inn i trinn?",
+            "high": "Hva gjør det vanskelig å velge hvor du skal begynne i en konkret oppgave?"
           }
         },
         {
@@ -916,7 +916,7 @@
           }
         }
       ],
-      "revision": 3,
+      "revision": 4,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "I hvilke situasjoner er det lettest og vanskeligst å holde oppmerksomheten?",
@@ -942,15 +942,15 @@
         },
         {
           "id": "oppmerksomhetsvansker_kort_v1_dialogue_2",
-          "title": "Å begynne og å fullføre",
+          "title": "Rekkefølge og fullføring",
           "question_ids": [
-            "oppmerksomhet_02",
+            "oppmerksomhet_02_v4",
             "oppmerksomhet_05_v3"
           ],
           "prompts": {
-            "equal": "Hva kjennetegner oppgaver som det er lett å både begynne på og fullføre?",
-            "first": "Hva kan gjøre det lettere å fortsette en oppgave enn å begynne på den?",
-            "second": "Hva trekker deg videre til andre oppgaver selv når oppstarten går lett?"
+            "equal": "Hvordan påvirker rekkefølgen du velger muligheten til å fullføre en oppgave?",
+            "first": "Hva bidrar til at du fullfører selv når det første trinnet er vanskelig å velge?",
+            "second": "Hva kan trekke deg over til andre oppgaver selv når rekkefølgen er tydelig?"
           }
         },
         {
@@ -1112,7 +1112,7 @@
       "title": "Relasjonsmønster",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort refleksjonstest om grenser, trygghet, tilhørighet og konfliktmønstre.",
+      "description": "En kort refleksjonstest om grenser, trygghet, gjensidighet og konfliktmønstre.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -1138,8 +1138,8 @@
           "label": "Konflikt"
         },
         {
-          "id": "tilhorighet",
-          "label": "Tilhørighet"
+          "id": "gjensidighet",
+          "label": "Gjensidighet"
         }
       ],
       "questions": [
@@ -1174,13 +1174,13 @@
           }
         },
         {
-          "id": "relasjon_04",
-          "text": "Jeg kan føle meg utenfor selv i relasjoner som betyr mye for meg.",
-          "dimension": "tilhorighet",
+          "id": "relasjon_04_v4",
+          "text": "Jeg opplever at mine behov får mindre plass enn den andres i nære relasjoner.",
+          "dimension": "gjensidighet",
           "follow_up": {
-            "low": "Hva kjennetegner samvær med mennesker som betyr mye for deg?",
-            "mixed": "Når varierer opplevelsen av tilhørighet i en relasjon?",
-            "high": "Hva savner du i situasjonene der du føler deg utenfor?"
+            "low": "Hvordan fordeler dere oppmerksomheten mellom det som er viktig for hver av dere?",
+            "mixed": "I hvilke situasjoner endrer balansen mellom deres behov seg?",
+            "high": "Hvilke av dine behov får mindre plass i en konkret relasjon?"
           }
         },
         {
@@ -1194,7 +1194,7 @@
           }
         }
       ],
-      "revision": 3,
+      "revision": 4,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "I hvilke relasjoner opplever du trygghet til å uttrykke egne behov?",
@@ -1220,15 +1220,15 @@
         },
         {
           "id": "relasjonsmonster_kort_v1_dialogue_2",
-          "title": "Sårbarhet og tilhørighet",
+          "title": "Sårbarhet og gjensidighet",
           "question_ids": [
             "relasjon_02_v3",
-            "relasjon_04"
+            "relasjon_04_v4"
           ],
           "prompts": {
-            "equal": "Hva kjennetegner en relasjon der du både kan fortelle om vanskelige ting og kjenne tilhørighet?",
-            "first": "Hva gir deg en følelse av tilhørighet selv om det er usikkert hvordan sårbarhet blir mottatt?",
-            "second": "Hva kan påvirke tilhørigheten selv når det er trygt å fortelle om noe vanskelig?"
+            "equal": "Hvordan henger muligheten til å snakke om noe vanskelig sammen med plassen egne behov får i relasjonen?",
+            "first": "Hva gjør at begge kan få plass til sine behov selv når personlige samtaler er usikre?",
+            "second": "Hva kan skape ubalanse i en relasjon der det ellers går greit å snakke om vanskelige ting?"
           }
         },
         {
