@@ -668,3 +668,6 @@ button { cursor: pointer; }
 .psyko-home-v2 .psyko-portals small{font-size:clamp(13px,1.6vw,16px);}
 @media(min-width:820px) and (orientation:landscape){.psyko-home-v2 .psyko-portals button>span{height:clamp(110px,20dvh,190px);}}
 @media(max-width:380px){.psyko-home-top{flex-wrap:wrap;}.psyko-home-v2 .psyko-portals{gap:12px;}.psyko-home-v2 .psyko-portals strong{font-size:16px;}}
+
+/* An empty or discarded workbench draft must not expose the discard action. */
+.psykorom-app [data-workbench-discard][hidden] { display:none !important; }
