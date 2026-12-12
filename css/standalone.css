@@ -508,3 +508,16 @@ button { cursor: pointer; }
 .psyko-guided-lesson [data-quiz-question] label:has(input:checked) { outline:2px solid #83e0d6; background:#20374a; }
 .psyko-guided-lesson [data-quiz-question] [data-academy-feedback]:not(:empty) { padding:14px 0; font-size:17px; }
 .psyko-guided-lesson #academy-quiz button { min-height:48px; }
+
+/* Chapter exams and research projects: guided answer collection, full review. */
+.psyko-paged-questions [data-exam-question][hidden],.psyko-paged-questions [data-advanced-task][hidden],.psyko-paged-questions button[hidden] { display:none!important; }
+.psyko-question-pager { display:grid; gap:8px; }
+.psyko-question-pager p { margin:0; color:var(--psyche-muted); font-size:15px; }
+.psyko-question-pager progress { width:100%; height:8px; accent-color:#83e0d6; }
+.psyko-question-pager button { justify-self:start; }
+.psyko-question-nav { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+.psyko-paged-questions button { min-height:44px; }
+.psyko-paged-questions button:disabled { opacity:.45; }
+.psyko-paged-questions legend { font-size:clamp(19px,2.6vw,25px); line-height:1.4; }
+.psyko-paged-questions fieldset label { min-height:48px; line-height:1.4; }
+.psyko-paged-questions fieldset label:has(input:checked) { outline:2px solid #83e0d6; border-radius:8px; }
