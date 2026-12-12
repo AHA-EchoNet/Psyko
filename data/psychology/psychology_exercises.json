@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "kind": "history_go_psychology_exercises",
   "safety_note": "Dette er selvrefleksjon og psykoedukasjon. Det er ikke behandling, helsehjelp eller diagnose.",
   "exercises": [
@@ -13,15 +13,35 @@
       "steps": [
         {
           "id": "pust_01",
-          "text": "Sett begge føtter i gulvet og legg merke til hvor kroppen har kontakt med underlaget."
+          "text": "Hvor merker du kontakten med underlaget?",
+          "choices": [
+            "Føttene",
+            "Setet eller ryggen",
+            "Flere steder",
+            "Merker lite",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "pust_02",
-          "text": "Pust rolig inn og ut fem ganger uten å prøve å prestere øvelsen."
+          "text": "Prøv fem rolige pust i ditt eget tempo. Hvordan gikk det?",
+          "choices": [
+            "Jeg prøvde alle fem",
+            "Jeg prøvde noen",
+            "Jeg valgte en pause",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "pust_03",
-          "text": "Skriv én setning: Akkurat nå merker jeg ..."
+          "text": "Hva legger du merke til akkurat nå?",
+          "choices": [
+            "Mer ro",
+            "Omtrent som før",
+            "Mer uro",
+            "Noe annet",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -39,15 +59,36 @@
       "steps": [
         {
           "id": "fakta_01",
-          "text": "Skriv tanken slik den dukker opp, uten å pynte på den."
+          "text": "Hvilken type tanke vil du undersøke?",
+          "choices": [
+            "Jeg gjør alltid feil",
+            "Andre vurderer meg negativt",
+            "Noe kommer til å gå galt",
+            "En annen tanke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "fakta_02",
-          "text": "Skriv hva som faktisk er observert, konkret og etterprøvbart."
+          "text": "Hva er faktisk observert i situasjonen?",
+          "choices": [
+            "Noe konkret ble sagt eller gjort",
+            "Jeg har sett en konkret hendelse",
+            "Jeg har mest en antakelse",
+            "Jeg er usikker på hva jeg vet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "fakta_03",
-          "text": "Skriv én mildere og mer presis versjon av tanken."
+          "text": "Hvilken formulering skiller best mellom observasjon og tolkning?",
+          "choices": [
+            "Jeg vet noe, men ikke hele forklaringen",
+            "Det jeg føler, beviser hva andre mener",
+            "Én hendelse forteller hvordan alt vil gå",
+            "Jeg vil undersøke mer før jeg konkluderer",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -65,15 +106,36 @@
       "steps": [
         {
           "id": "ansvar_01",
-          "text": "Skriv én ting du føler ansvar for akkurat nå."
+          "text": "Hva gjelder ansvaret du tenker på?",
+          "choices": [
+            "Mine egne handlinger",
+            "En felles oppgave",
+            "En annens handlinger",
+            "En situasjon jeg ikke styrer",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "ansvar_02",
-          "text": "Skriv hva du faktisk kan gjøre med dette i dag."
+          "text": "Hva kan du faktisk påvirke i dag?",
+          "choices": [
+            "En egen beslutning",
+            "En samtale eller forespørsel",
+            "En avgrenset oppgave",
+            "Lite eller ingenting akkurat nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "ansvar_03",
-          "text": "Skriv hva som ikke er ditt ansvar, selv om det føles slik."
+          "text": "Hva kan ligge utenfor ditt ansvar?",
+          "choices": [
+            "Andres valg",
+            "Andres reaksjoner",
+            "Hendelser jeg ikke kan kontrollere",
+            "Jeg er usikker på grensen",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -91,15 +153,36 @@
       "steps": [
         {
           "id": "venn_01",
-          "text": "Skriv den harde setningen du sier til deg selv."
+          "text": "Hvilken type selvkritikk kjenner du igjen?",
+          "choices": [
+            "Jeg burde prestert bedre",
+            "Jeg er ikke god nok",
+            "Jeg har skuffet noen",
+            "Jeg kjenner ikke igjen disse",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "venn_02",
-          "text": "Forestill deg at en venn sier det samme om seg selv."
+          "text": "Hvordan ville du møtt en venn i samme situasjon?",
+          "choices": [
+            "Lyttet først",
+            "Spurt hva som skjedde",
+            "Anerkjent det vanskelige",
+            "Hjulpet med et konkret neste steg",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "venn_03",
-          "text": "Skriv hva du ville svart vennen, kort og konkret."
+          "text": "Hvilken respons kan du også bruke overfor deg selv?",
+          "choices": [
+            "Jeg kan lære uten å dømme meg selv",
+            "Jeg trenger ikke løse alt nå",
+            "En feil er ikke hele meg",
+            "Jeg vil undersøke saken før jeg vurderer meg selv",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -117,15 +200,36 @@
       "steps": [
         {
           "id": "behov_01",
-          "text": "Skriv hva dagen krever av deg."
+          "text": "Hva tar mest plass i dagen?",
+          "choices": [
+            "Arbeid eller studier",
+            "Praktiske gjøremål",
+            "Relasjoner eller omsorg",
+            "Uforutsigbarhet",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "behov_02",
-          "text": "Skriv hva du selv trenger for å tåle dagen bedre."
+          "text": "Hva trenger du mest akkurat nå?",
+          "choices": [
+            "Hvile eller mat",
+            "Kontakt med andre",
+            "Oversikt og struktur",
+            "Tid eller ro for meg selv",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "behov_03",
-          "text": "Velg én liten handling som støtter dette behovet."
+          "text": "Hvilken liten handling passer behovet?",
+          "choices": [
+            "Ta en pause eller spise",
+            "Ta kontakt med noen",
+            "Velge én prioritert oppgave",
+            "Sette av litt tid alene",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -143,15 +247,36 @@
       "steps": [
         {
           "id": "urokart_01",
-          "text": "Skriv hva kroppen varsler akkurat nå."
+          "text": "Hvor merker du eventuell uro?",
+          "choices": [
+            "Bryst eller pust",
+            "Mage",
+            "Muskler eller rastløshet",
+            "Lite eller ingen kroppslig uro",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "urokart_02",
-          "text": "Skriv hva tankene prøver å forutse."
+          "text": "Hva handler bekymringen mest om?",
+          "choices": [
+            "Noe som kan skje",
+            "Hva andre tenker",
+            "Å miste oversikt eller kontroll",
+            "Jeg vet ikke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "urokart_03",
-          "text": "Skriv én ting du faktisk kan gjøre i dag."
+          "text": "Hva kan være et håndterbart neste steg?",
+          "choices": [
+            "Undersøke ett konkret faktum",
+            "Gjøre én praktisk ting",
+            "Ta en rolig pause",
+            "Be om støtte",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -169,15 +294,36 @@
       "steps": [
         {
           "id": "sovnlogg_01",
-          "text": "Skriv når du la deg og omtrent når du sovnet."
+          "text": "Hvordan opplevde du innsovningen?",
+          "choices": [
+            "Kort tid",
+            "Omtrent en halvtime",
+            "Lengre tid",
+            "Husker ikke",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "sovnlogg_02",
-          "text": "Skriv hva som tok mest plass i hodet før søvn."
+          "text": "Hva tok mest plass før du sovnet?",
+          "choices": [
+            "Planlegging eller bekymring",
+            "Skjerm eller aktivitet",
+            "Kroppslig uro",
+            "Lite eller ingenting",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "sovnlogg_03",
-          "text": "Skriv én liten endring du kan teste i kveld."
+          "text": "Hva kan du prøve i kveld?",
+          "choices": [
+            "Roligere overgang til leggetid",
+            "Mindre skjerm eller lys",
+            "Samme oppståtid",
+            "Ingen endring akkurat nå",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -195,15 +341,36 @@
       "steps": [
         {
           "id": "oppgavestart_01",
-          "text": "Skriv oppgaven du utsetter."
+          "text": "Hvilken type oppgave utsetter du?",
+          "choices": [
+            "Praktisk oppgave",
+            "Arbeid eller studier",
+            "Samtale eller kontakt",
+            "En annen oppgave",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "oppgavestart_02",
-          "text": "Skriv den minste synlige handlingen som teller som start."
+          "text": "Hva kan være den minste synlige starten?",
+          "choices": [
+            "Åpne det jeg trenger",
+            "Finne fram utstyr",
+            "Lese første avsnitt",
+            "Gjøre én enkel del",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "oppgavestart_03",
-          "text": "Sett en tidsramme på fem minutter."
+          "text": "Hvordan vil du avgrense forsøket?",
+          "choices": [
+            "Fem minutter",
+            "Kortere enn fem minutter",
+            "Én liten handling",
+            "Utsette bevisst til et passende tidspunkt",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -221,15 +388,38 @@
       "steps": [
         {
           "id": "folelsesnavn_01",
-          "text": "Skriv følelsen med ett ord."
+          "text": "Hvilken følelse er nærmest det du merker?",
+          "choices": [
+            "Glede eller ro",
+            "Tristhet",
+            "Frykt eller uro",
+            "Sinne eller frustrasjon",
+            "Blandet eller uklart",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "folelsesnavn_02",
-          "text": "Skriv impulsen følelsen gir deg."
+          "text": "Hvilken impuls følger med?",
+          "choices": [
+            "Søke kontakt",
+            "Trekke meg unna",
+            "Handle med en gang",
+            "Vente eller observere",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "folelsesnavn_03",
-          "text": "Skriv behovet som kan ligge under."
+          "text": "Hvilket behov kan være relevant?",
+          "choices": [
+            "Trygghet",
+            "Hvile",
+            "Tilhørighet",
+            "Respekt eller grenser",
+            "Jeg vet ikke",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {
@@ -247,15 +437,36 @@
       "steps": [
         {
           "id": "grense_01",
-          "text": "Skriv hva du ikke har kapasitet til."
+          "text": "Hva ønsker du å sette en grense for?",
+          "choices": [
+            "Tidsbruk",
+            "Arbeidsmengde",
+            "Måten noen snakker til meg på",
+            "En annen forespørsel",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "grense_02",
-          "text": "Skriv hva du faktisk kan tilby."
+          "text": "Hva kan du tilby i stedet, hvis du ønsker det?",
+          "choices": [
+            "Et annet tidspunkt",
+            "En mindre oppgave",
+            "En rolig samtale",
+            "Ingenting akkurat nå",
+            "Ønsker ikke å svare"
+          ]
         },
         {
           "id": "grense_03",
-          "text": "Formuler dette som én rolig setning."
+          "text": "Hvilken grensesetning passer best?",
+          "choices": [
+            "Jeg har ikke kapasitet til dette nå",
+            "Jeg kan bidra med en mindre del",
+            "Jeg vil gjerne snakke når vi begge har tid",
+            "Nei takk, det passer ikke",
+            "Ønsker ikke å svare"
+          ]
         }
       ],
       "reward": {

@@ -1,0 +1,7 @@
+# Psyko 4.1 — personlige temaløp
+
+Temaløpet er en lesebeskyttet visning av en temagruppe brukeren selv har opprettet og tildelt refleksjoner i Mitt indre kart. Fire fritt valgbare deler: erfaring, perspektiver, oppfølging og syntese. Én refleksjon vises av gangen, og brukeren kan vende tilbake til samme del fra Tankeverkstedet, fagkoblinger og akademiet. Faglige koblinger og ny forståelse kommer fra brukerens eksisterende notater. Ingen progresjonsskår, diagnose, automatisk kategorisering, ny lagringsnøkkel, nye arkivfelter eller automatisk deling. Nye oppfølginger og fagkoblinger lagres kun ved allerede eksisterende eksplisitte handlinger. Brukeren styrer gruppemedlemskap i Mitt indre kart. Foreløpig støttes opptil seks grupper (eksisterende grense), ikke nye temaløp uavhengig av kartet. Valgt del er navigasjonstilstand, ikke permanent lagret. Ingen AHA AI-kall fra temaløpet. Syntetisk Chromium/WebKit-regresjon lagt til; CI og fysisk iPad-test gjenstår. Bygget på #42; samkjøring med nyere main og sikkerhetskopikontroll må skje før produksjon.
+
+## Arkivkompatibilitet ved oppdatering
+
+Eldre åpne faner kan kjøre gammel standardeksport som utelater nye fagkoblinger. Det kan ikke korrigeres i allerede lastet kode. Oppdateringsadvarsel vises før fagkoblinger og ved eksport. Testen dokumenterer begrensningen eksplisitt, og kontrollerer at eldre import av nye v2-arkiver avvises uten endringer i lagringen. Bruk nyeste Psyko for eksport og gjenoppretting; behold eksisterende sikkerhetskopier. Faktisk innlogget kontohvelv er ikke testet i denne kjøringen.

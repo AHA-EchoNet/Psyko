@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "scope": "Redaksjonell vurdering av 40 tidligere flaggede par og nye par etter revisjon. Ikke klinisk eller uavhengig validering.",
+  "baseline_commit": "91f595141a65d08c2a0efb9848c82b82c140d470",
+  "reviewed_before": [
+    {
+      "first": "stress_01_v2",
+      "second": "angstpreg_01",
+      "decision": "resolved_by_revision",
+      "rationale": "Begge undersøkte aktivering når omgivelsene ikke tilsier uro; stressspørsmålet er erstattet med samtidige krav."
+    },
+    {
+      "first": "stress_01_v2",
+      "second": "angstpreg_02",
+      "decision": "resolved_by_revision",
+      "rationale": "Uro uten krav og reaksjon ved oppgaver kunne skilles, men det nye stressspørsmålet måler opplevd kravtrykk direkte."
+    },
+    {
+      "first": "stress_01_v2",
+      "second": "oppmerksomhet_04",
+      "decision": "resolved_by_revision",
+      "rationale": "Stressspenning og rastløshet under fordypning kunne skilles ved situasjon, men stressspørsmålet er nå erstattet."
+    },
+    {
+      "first": "stress_01_v2",
+      "second": "affekt_03_v2",
+      "decision": "resolved_by_revision",
+      "rationale": "Spenning uten krav og tid til nedregulering var ulike; stressspørsmålet er nå erstattet."
+    },
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_01",
+      "decision": "retain_distinct",
+      "rationale": "Oppgaveopptatthet om uferdige oppgaver er et bestemt tankeinnhold; vedvarende fokus gjelder utholdenheten i oppmerksomheten."
+    },
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_03",
+      "decision": "retain_distinct",
+      "rationale": "Uferdige oppgaver er et bestemt mentalt innhold, mens distraksjon gjelder avbrytelse fra flere slags stimuli."
+    },
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Tankene kan forstyrre uten at en faktisk skifter oppgave; oppgavebytte beskriver handlingen."
+    },
+    {
+      "first": "stress_04_v2",
+      "second": "stress_05_v2",
+      "decision": "retain_distinct",
+      "rationale": "Tankene under hvile er en prosess; opplevd restitusjon er utfallet av pausen."
+    },
+    {
+      "first": "stress_04_v2",
+      "second": "sovn_04_v2",
+      "decision": "retain_distinct",
+      "rationale": "Tanker om krav under hvile er forskjellig fra tretthet etter nattesøvn."
+    },
+    {
+      "first": "stress_05_v2",
+      "second": "sovn_04_v2",
+      "decision": "retain_distinct",
+      "rationale": "Restitusjon etter en pause og tretthet etter en natt er ulike tids- og situasjonsrammer."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "grubling_02_v2",
+      "decision": "retain_distinct",
+      "rationale": "Gjentatt uløst bekymring er ikke det samme som videre analyse etter tilstrekkelig beslutningsgrunnlag."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "angstpreg_04",
+      "decision": "retain_distinct",
+      "rationale": "Tilbakevendende bekymring uten løsning er forskjellig fra forventning om fremtidige problemer."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "sovn_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Gjentatt uløst bekymring kan oppstå når som helst; leggetidsspørsmålet gjelder tanker i en bestemt søvnsituasjon."
+    },
+    {
+      "first": "grubling_02_v2",
+      "second": "angstpreg_04",
+      "decision": "retain_distinct",
+      "rationale": "Videre beslutningsanalyse og forventning om negative utfall gjelder ulike kognitive prosesser."
+    },
+    {
+      "first": "grubling_02_v2",
+      "second": "sovn_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Beslutningsanalyse etter nok informasjon er forskjellig fra tankeaktivitet ved leggetid."
+    },
+    {
+      "first": "grubling_04_v2",
+      "second": "grubling_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Mangel på alternative forklaringer er forskjellig fra å konkludere før hendelsen er undersøkt."
+    },
+    {
+      "first": "sosial_02_v2",
+      "second": "sosial_03",
+      "decision": "resolved_by_revision",
+      "rationale": "Å avslutte pågående samvær og å akseptere invitasjoner er ulike stadier, men invitasjonsspørsmålet er erstattet med behov for alenetid."
+    },
+    {
+      "first": "sosial_02_v2",
+      "second": "relasjon_01",
+      "decision": "retain_distinct",
+      "rationale": "Avslutte pågående sosialt samvær og si ja når en grense trengs er ulike handlinger."
+    },
+    {
+      "first": "sosial_03",
+      "second": "relasjon_01",
+      "decision": "resolved_by_revision",
+      "rationale": "Å si ja utover kapasitet og å si ja mot egne behov ligger for nær hverandre; sosialspørsmålet er erstattet."
+    },
+    {
+      "first": "sosial_04_v2",
+      "second": "relasjon_02_v3",
+      "decision": "retain_distinct",
+      "rationale": "Å holde tilbake sider ved seg selv av frykt for avvisning er en handling; usikkerhet ved betroelse gjelder forventning til respons."
+    },
+    {
+      "first": "sosial_04_v2",
+      "second": "relasjon_05_v2",
+      "decision": "retain_distinct",
+      "rationale": "Selvutfoldelse av hensyn til aksept og å unnlate å uttrykke et konkret behov er ulike former for tilbakeholdelse."
+    },
+    {
+      "first": "sosial_05_v3",
+      "second": "relasjon_04",
+      "decision": "resolved_by_revision",
+      "rationale": "Utenforskap i ønsket fellesskap og i betydningsfulle relasjoner ligger for nær hverandre; relasjonsspørsmålet er erstattet med gjensidighet."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "angstpreg_02",
+      "decision": "retain_distinct",
+      "rationale": "Kroppslig uro i vanligvis trygge situasjoner skiller seg fra reaksjon når en tenker på oppgaver."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "oppmerksomhet_04",
+      "decision": "retain_distinct",
+      "rationale": "Uro i vanligvis trygge situasjoner er ikke avgrenset til fordypning; rastløshet ved én oppgave er situasjonsspesifikk."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "affekt_03_v2",
+      "decision": "retain_distinct",
+      "rationale": "Uro i trygge situasjoner og tiden det tar før spenningen avtar etter en sterk følelse måler ulike faser."
+    },
+    {
+      "first": "angstpreg_02",
+      "second": "oppmerksomhet_04",
+      "decision": "retain_distinct",
+      "rationale": "Reaksjon ved tanken på oppgaver gjelder forventning; rastløshet under arbeid gjelder gjennomføring."
+    },
+    {
+      "first": "angstpreg_02",
+      "second": "affekt_03_v2",
+      "decision": "retain_distinct",
+      "rationale": "Kroppsreaksjon i forkant av oppgaver og nedregulering etter en sterk følelse er forskjellige tidsfaser."
+    },
+    {
+      "first": "angstpreg_03",
+      "second": "angstpreg_05_v2",
+      "decision": "retain_distinct",
+      "rationale": "Velge bort en aktivitet før deltakelse og avbryte en påbegynt aktivitet beskriver ulike handlinger."
+    },
+    {
+      "first": "angstpreg_04",
+      "second": "sovn_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Forventning om negative utfall og tanker ved leggetid har ulikt innhold og situasjon."
+    },
+    {
+      "first": "depressiv_02",
+      "second": "oppmerksomhet_02",
+      "decision": "resolved_by_revision",
+      "rationale": "Vansker med oppgavestart var for like; oppmerksomhetsspørsmålet er erstattet med valg av rekkefølge."
+    },
+    {
+      "first": "sovn_01",
+      "second": "sovn_02_v2",
+      "decision": "retain_distinct",
+      "rationale": "Første innsovning og innsovning etter nattlig oppvåkning er ulike deler av natten."
+    },
+    {
+      "first": "sovn_01",
+      "second": "sovn_03_v3",
+      "decision": "retain_distinct",
+      "rationale": "Innsovningstid og å holde en passende leggetid gjelder henholdsvis søvnstart og rytme."
+    },
+    {
+      "first": "sovn_02_v2",
+      "second": "sovn_03_v3",
+      "decision": "retain_distinct",
+      "rationale": "Å sovne igjen etter oppvåkning og å holde leggetid gjelder ulike søvnforløp."
+    },
+    {
+      "first": "oppmerksomhet_01",
+      "second": "oppmerksomhet_03",
+      "decision": "retain_distinct",
+      "rationale": "Vedvarende fokus handler om utholdenhet; distraksjon gjelder avbrytelser fra stimuli."
+    },
+    {
+      "first": "oppmerksomhet_01",
+      "second": "oppmerksomhet_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Å miste tråden er forskjellig fra å faktisk skifte oppgave før planlagt fullføring."
+    },
+    {
+      "first": "oppmerksomhet_03",
+      "second": "oppmerksomhet_05_v3",
+      "decision": "retain_distinct",
+      "rationale": "Distraksjon kan skje uten oppgavebytte, og oppgavebytte kan skje uten ytre avbrytelse."
+    },
+    {
+      "first": "oppmerksomhet_04",
+      "second": "affekt_03_v2",
+      "decision": "retain_distinct",
+      "rationale": "Rastløshet under fordypning og kroppslig spenning etter en sterk følelsesreaksjon har ulike kontekster og tidsfaser."
+    },
+    {
+      "first": "affekt_01_v3",
+      "second": "affekt_04_v2",
+      "decision": "retain_distinct",
+      "rationale": "Rask økning i følelsesstyrke er forskjellig fra hvor lenge en konflikt påvirker humøret."
+    },
+    {
+      "first": "affekt_02_v2",
+      "second": "affekt_05_v2",
+      "decision": "retain_distinct",
+      "rationale": "Ord før konsekvensvurdering og beslutninger som senere ønskes utsatt er forskjellige handlingsformer."
+    },
+    {
+      "first": "relasjon_02_v3",
+      "second": "relasjon_05_v2",
+      "decision": "retain_distinct",
+      "rationale": "Usikkerhet om mottakelse av personlig betroelse er forskjellig fra faktisk tilbakeholdelse av behov."
+    }
+  ],
+  "new_pairs": [
+    {
+      "first": "sosial_01",
+      "second": "sosial_03_v4",
+      "decision": "retain_distinct",
+      "rationale": "Opplevd energi fra samvær og behov for tid alene etterpå kan eksistere samtidig. Ingen av svarretningene er et problem i seg selv."
+    }
+  ],
+  "current": [
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_01",
+      "text_fingerprints": [
+        "948f48ef66e8ef33",
+        "14125d6f9e44767b"
+      ],
+      "rationale": "Oppgaveopptatthet om uferdige oppgaver er et bestemt tankeinnhold; vedvarende fokus gjelder utholdenheten i oppmerksomheten."
+    },
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_03",
+      "text_fingerprints": [
+        "948f48ef66e8ef33",
+        "5db720e901634737"
+      ],
+      "rationale": "Uferdige oppgaver er et bestemt mentalt innhold, mens distraksjon gjelder avbrytelse fra flere slags stimuli."
+    },
+    {
+      "first": "stress_02_v2",
+      "second": "oppmerksomhet_05_v3",
+      "text_fingerprints": [
+        "948f48ef66e8ef33",
+        "80c45c1cbf87155f"
+      ],
+      "rationale": "Tankene kan forstyrre uten at en faktisk skifter oppgave; oppgavebytte beskriver handlingen."
+    },
+    {
+      "first": "stress_04_v2",
+      "second": "stress_05_v2",
+      "text_fingerprints": [
+        "b41c9772783f4db0",
+        "a9b1346ff804bdeb"
+      ],
+      "rationale": "Tankene under hvile er en prosess; opplevd restitusjon er utfallet av pausen."
+    },
+    {
+      "first": "stress_04_v2",
+      "second": "sovn_04_v2",
+      "text_fingerprints": [
+        "b41c9772783f4db0",
+        "a588187127949114"
+      ],
+      "rationale": "Tanker om krav under hvile er forskjellig fra tretthet etter nattesøvn."
+    },
+    {
+      "first": "stress_05_v2",
+      "second": "sovn_04_v2",
+      "text_fingerprints": [
+        "a9b1346ff804bdeb",
+        "a588187127949114"
+      ],
+      "rationale": "Restitusjon etter en pause og tretthet etter en natt er ulike tids- og situasjonsrammer."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "grubling_02_v2",
+      "text_fingerprints": [
+        "8d983ec6732bc634",
+        "f13d16c9a3c4a8b0"
+      ],
+      "rationale": "Gjentatt uløst bekymring er ikke det samme som videre analyse etter tilstrekkelig beslutningsgrunnlag."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "angstpreg_04",
+      "text_fingerprints": [
+        "8d983ec6732bc634",
+        "d5068539d932f540"
+      ],
+      "rationale": "Tilbakevendende bekymring uten løsning er forskjellig fra forventning om fremtidige problemer."
+    },
+    {
+      "first": "grubling_01_v2",
+      "second": "sovn_05_v3",
+      "text_fingerprints": [
+        "8d983ec6732bc634",
+        "ade02d74e4ca9b51"
+      ],
+      "rationale": "Gjentatt uløst bekymring kan oppstå når som helst; leggetidsspørsmålet gjelder tanker i en bestemt søvnsituasjon."
+    },
+    {
+      "first": "grubling_02_v2",
+      "second": "angstpreg_04",
+      "text_fingerprints": [
+        "f13d16c9a3c4a8b0",
+        "d5068539d932f540"
+      ],
+      "rationale": "Videre beslutningsanalyse og forventning om negative utfall gjelder ulike kognitive prosesser."
+    },
+    {
+      "first": "grubling_02_v2",
+      "second": "sovn_05_v3",
+      "text_fingerprints": [
+        "f13d16c9a3c4a8b0",
+        "ade02d74e4ca9b51"
+      ],
+      "rationale": "Beslutningsanalyse etter nok informasjon er forskjellig fra tankeaktivitet ved leggetid."
+    },
+    {
+      "first": "grubling_04_v2",
+      "second": "grubling_05_v3",
+      "text_fingerprints": [
+        "d60463acd543ff76",
+        "b95f1d95e78989b3"
+      ],
+      "rationale": "Mangel på alternative forklaringer er forskjellig fra å konkludere før hendelsen er undersøkt."
+    },
+    {
+      "first": "sosial_01",
+      "second": "sosial_03_v4",
+      "text_fingerprints": [
+        "faae84398121bd4e",
+        "de397b9bea45596d"
+      ],
+      "rationale": "Opplevd energi fra samvær og behov for tid alene etterpå kan eksistere samtidig. Ingen av svarretningene er et problem i seg selv."
+    },
+    {
+      "first": "sosial_02_v2",
+      "second": "relasjon_01",
+      "text_fingerprints": [
+        "478423e0be2fc699",
+        "40375ad3f4877275"
+      ],
+      "rationale": "Avslutte pågående sosialt samvær og si ja når en grense trengs er ulike handlinger."
+    },
+    {
+      "first": "sosial_04_v2",
+      "second": "relasjon_02_v3",
+      "text_fingerprints": [
+        "859844ec159f78c7",
+        "91beef00553c8671"
+      ],
+      "rationale": "Å holde tilbake sider ved seg selv av frykt for avvisning er en handling; usikkerhet ved betroelse gjelder forventning til respons."
+    },
+    {
+      "first": "sosial_04_v2",
+      "second": "relasjon_05_v2",
+      "text_fingerprints": [
+        "859844ec159f78c7",
+        "fd1728a78406f392"
+      ],
+      "rationale": "Selvutfoldelse av hensyn til aksept og å unnlate å uttrykke et konkret behov er ulike former for tilbakeholdelse."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "angstpreg_02",
+      "text_fingerprints": [
+        "345f21ca05bf00e1",
+        "ba4a315882717ec0"
+      ],
+      "rationale": "Kroppslig uro i vanligvis trygge situasjoner skiller seg fra reaksjon når en tenker på oppgaver."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "oppmerksomhet_04",
+      "text_fingerprints": [
+        "345f21ca05bf00e1",
+        "017e5fe2077a4fd3"
+      ],
+      "rationale": "Uro i vanligvis trygge situasjoner er ikke avgrenset til fordypning; rastløshet ved én oppgave er situasjonsspesifikk."
+    },
+    {
+      "first": "angstpreg_01",
+      "second": "affekt_03_v2",
+      "text_fingerprints": [
+        "345f21ca05bf00e1",
+        "5bb7308e76d74e25"
+      ],
+      "rationale": "Uro i trygge situasjoner og tiden det tar før spenningen avtar etter en sterk følelse måler ulike faser."
+    },
+    {
+      "first": "angstpreg_02",
+      "second": "oppmerksomhet_04",
+      "text_fingerprints": [
+        "ba4a315882717ec0",
+        "017e5fe2077a4fd3"
+      ],
+      "rationale": "Reaksjon ved tanken på oppgaver gjelder forventning; rastløshet under arbeid gjelder gjennomføring."
+    },
+    {
+      "first": "angstpreg_02",
+      "second": "affekt_03_v2",
+      "text_fingerprints": [
+        "ba4a315882717ec0",
+        "5bb7308e76d74e25"
+      ],
+      "rationale": "Kroppsreaksjon i forkant av oppgaver og nedregulering etter en sterk følelse er forskjellige tidsfaser."
+    },
+    {
+      "first": "angstpreg_03",
+      "second": "angstpreg_05_v2",
+      "text_fingerprints": [
+        "f3a3e8a9638e4e57",
+        "bc817e1721618057"
+      ],
+      "rationale": "Velge bort en aktivitet før deltakelse og avbryte en påbegynt aktivitet beskriver ulike handlinger."
+    },
+    {
+      "first": "angstpreg_04",
+      "second": "sovn_05_v3",
+      "text_fingerprints": [
+        "d5068539d932f540",
+        "ade02d74e4ca9b51"
+      ],
+      "rationale": "Forventning om negative utfall og tanker ved leggetid har ulikt innhold og situasjon."
+    },
+    {
+      "first": "sovn_01",
+      "second": "sovn_02_v2",
+      "text_fingerprints": [
+        "2af7035e850bbf16",
+        "3771ceb251cc21bb"
+      ],
+      "rationale": "Første innsovning og innsovning etter nattlig oppvåkning er ulike deler av natten."
+    },
+    {
+      "first": "sovn_01",
+      "second": "sovn_03_v3",
+      "text_fingerprints": [
+        "2af7035e850bbf16",
+        "a8702fc850410ed8"
+      ],
+      "rationale": "Innsovningstid og å holde en passende leggetid gjelder henholdsvis søvnstart og rytme."
+    },
+    {
+      "first": "sovn_02_v2",
+      "second": "sovn_03_v3",
+      "text_fingerprints": [
+        "3771ceb251cc21bb",
+        "a8702fc850410ed8"
+      ],
+      "rationale": "Å sovne igjen etter oppvåkning og å holde leggetid gjelder ulike søvnforløp."
+    },
+    {
+      "first": "oppmerksomhet_01",
+      "second": "oppmerksomhet_03",
+      "text_fingerprints": [
+        "14125d6f9e44767b",
+        "5db720e901634737"
+      ],
+      "rationale": "Vedvarende fokus handler om utholdenhet; distraksjon gjelder avbrytelser fra stimuli."
+    },
+    {
+      "first": "oppmerksomhet_01",
+      "second": "oppmerksomhet_05_v3",
+      "text_fingerprints": [
+        "14125d6f9e44767b",
+        "80c45c1cbf87155f"
+      ],
+      "rationale": "Å miste tråden er forskjellig fra å faktisk skifte oppgave før planlagt fullføring."
+    },
+    {
+      "first": "oppmerksomhet_03",
+      "second": "oppmerksomhet_05_v3",
+      "text_fingerprints": [
+        "5db720e901634737",
+        "80c45c1cbf87155f"
+      ],
+      "rationale": "Distraksjon kan skje uten oppgavebytte, og oppgavebytte kan skje uten ytre avbrytelse."
+    },
+    {
+      "first": "oppmerksomhet_04",
+      "second": "affekt_03_v2",
+      "text_fingerprints": [
+        "017e5fe2077a4fd3",
+        "5bb7308e76d74e25"
+      ],
+      "rationale": "Rastløshet under fordypning og kroppslig spenning etter en sterk følelsesreaksjon har ulike kontekster og tidsfaser."
+    },
+    {
+      "first": "affekt_01_v3",
+      "second": "affekt_04_v2",
+      "text_fingerprints": [
+        "63238c8a2a748b6b",
+        "30ac771091542d06"
+      ],
+      "rationale": "Rask økning i følelsesstyrke er forskjellig fra hvor lenge en konflikt påvirker humøret."
+    },
+    {
+      "first": "affekt_02_v2",
+      "second": "affekt_05_v2",
+      "text_fingerprints": [
+        "b197b3ddd3b815b4",
+        "7f72366e3748e9be"
+      ],
+      "rationale": "Ord før konsekvensvurdering og beslutninger som senere ønskes utsatt er forskjellige handlingsformer."
+    },
+    {
+      "first": "relasjon_02_v3",
+      "second": "relasjon_05_v2",
+      "text_fingerprints": [
+        "91beef00553c8671",
+        "fd1728a78406f392"
+      ],
+      "rationale": "Usikkerhet om mottakelse av personlig betroelse er forskjellig fra faktisk tilbakeholdelse av behov."
+    }
+  ]
+}

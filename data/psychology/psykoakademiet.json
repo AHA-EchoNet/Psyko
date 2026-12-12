@@ -124,6 +124,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva har jeg faktisk observert, og hva har jeg bare sluttet meg til?",
+          "Hvilke andre observasjoner ville utfordret min første tolkning?"
+        ]
       }
     },
     {
@@ -249,6 +256,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilken første opplysning kan ha påvirket vurderingen min?",
+          "Hvordan ville jeg vurdert samme situasjon med et annet utgangspunkt?"
+        ]
       }
     },
     {
@@ -373,6 +387,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva kan jeg gjengi uten å se på det jeg nettopp leste?",
+          "Hva ville skille en opplevelse av å forstå fra det jeg faktisk husker senere?"
+        ]
       }
     },
     {
@@ -496,6 +517,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var min egen vurdering før jeg fikk vite hva andre mente?",
+          "Hvilke forhold kunne påvirket svaret mitt uten at min private mening endret seg?"
+        ]
       }
     },
     {
@@ -618,6 +646,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke faktiske ressurser og betingelser har endret seg?",
+          "Hvilke ulike sider ved hverdagen vil jeg skille mellom når jeg beskriver endring?"
+        ]
       }
     },
     {
@@ -738,6 +773,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke kroppslige, psykologiske og sosiale forhold er relevante å holde atskilt?",
+          "Hva vet jeg ikke om samspillet mellom forholdene?"
         ]
       }
     },
@@ -877,6 +919,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke observerbare hendelser kom før og etter en handling?",
+          "Har handlingen faktisk endret hyppighet, eller antar jeg det?"
+        ]
       }
     },
     {
@@ -1015,6 +1064,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke samtidige oppgaver krevde oppmerksomhet?",
+          "Hvordan kan jeg skille vanskelighet i øyeblikket fra senere hukommelse?"
+        ]
       }
     },
     {
@@ -1151,6 +1207,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var viktig med oppgaven, uavhengig av om den var interessant?",
+          "Hvilken betydning kan valgfrihet, støtte og opplevd kompetanse ha hatt?"
         ]
       }
     },
@@ -1290,6 +1353,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke fellesskap og normer var relevante i situasjonen?",
+          "Hva kunne vært annerledes hvis gruppetilhørigheten ikke var gjort viktig?"
+        ]
       }
     },
     {
@@ -1427,6 +1497,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke ulike sider av hverdagen beskriver jeg, uten å rangere dem?",
+          "Hvilke praktiske og relasjonelle betingelser kan ha betydning for variasjonen?"
+        ]
       }
     },
     {
@@ -1563,6 +1640,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvordan kan jeg skille enighet om mål, arbeidsoppgaver og relasjon?",
+          "Hvilke opplysninger mangler hvis jeg bare kjenner én parts vurdering av samarbeidet?"
         ]
       }
     },
@@ -1703,6 +1787,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke beskrivelser er observasjoner, og hvilke er kategorier eller begreper?",
+          "Hva ville en kvalifisert vurdering kreve utover dette notatet?"
+        ]
       }
     },
     {
@@ -1841,6 +1932,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke fortolkninger er mulige uten å anta skjulte motiver som fakta?",
+          "Hva slags informasjon kunne tale imot en fortolkning?"
+        ]
       }
     },
     {
@@ -1977,6 +2075,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Er dette en enkelthendelse eller et gjentatt mønster på tvers av situasjoner?",
+          "Hvilke situasjonsforhold kan forklare variasjonen uten å bruke en personlighetsetikett?"
         ]
       }
     },
@@ -2116,6 +2221,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var tilgjengelig for sansene, og hva var en tolkning av inntrykket?",
+          "Hvordan kunne endret kontekst gi en annen oppfatning?"
+        ]
       }
     },
     {
@@ -2253,6 +2365,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke relasjonelle betingelser for trygghet og utforskning kan beskrives konkret?",
+          "Hva mangler før man kan si noe om et relasjonsmønster over tid?"
         ]
       }
     },
@@ -2392,6 +2511,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom kontakt, tilhørighet og fortrolighet i beskrivelsen?",
+          "Hvilke erfaringer kan ikke utledes bare fra antallet sosiale forbindelser?"
+        ]
       }
     },
     {
@@ -2529,6 +2655,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke faktiske forhold, tilgjengelige ressurser og opplevelser bør holdes atskilt?",
+          "Hvilke praktiske betingelser er fortsatt uavklarte i beskrivelsen?"
+        ]
       }
     },
     {
@@ -2665,6 +2798,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var forskjellen mellom å få informasjon og å få reell innflytelse?",
+          "Hvilke alternativer og mål ble faktisk diskutert?"
         ]
       }
     },
@@ -2805,6 +2945,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom å oppleve, rapportere og handle på informasjon?",
+          "Hvilke av disse prosessene har jeg faktisk opplysninger om?"
+        ]
       }
     },
     {
@@ -2940,6 +3087,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forskjellige mentale prosesser kunne være relevante for en oppgave?",
+          "Hvilken observasjon kunne skille to konkurrerende forklaringer?"
         ]
       }
     },
@@ -3078,6 +3232,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvordan kan mening og opplevd respekt beskrives med egne ord?",
+          "Hva ville være forskjellen mellom rapportert mening og observerbar deltakelse?"
+        ]
       }
     },
     {
@@ -3214,6 +3375,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom opplevd følelse og synlig uttrykk?",
+          "Hvilke forhold endret seg før følelsen eller uttrykket eventuelt endret seg?"
         ]
       }
     },
@@ -3353,6 +3521,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forklaringer tilskrev jeg hendelsen, og hvilke opplysninger hadde jeg?",
+          "Hvilke situasjonsforklaringer kunne jeg undersøke før jeg konkluderer om motiv?"
+        ]
       }
     },
     {
@@ -3489,6 +3664,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var de faktiske kravene, og hvilke ressurser var tilgjengelige?",
+          "Hvordan kan jeg skille endrede betingelser fra endret vurdering av dem?"
+        ]
       }
     },
     {
@@ -3624,6 +3806,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva ble observert hos andre, og hva ble prøvd selv?",
+          "Hvordan skiller jeg utførelse fra forventning om å mestre oppgaven?"
         ]
       }
     },
@@ -3763,6 +3952,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilket konkret livsområde gjelder utforskningen eller valget?",
+          "Hva er fortsatt åpent, uten at jeg trenger å definere hele identiteten min?"
+        ]
       }
     },
     {
@@ -3900,6 +4096,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke ord, regler eller beslutninger kan beskrives uten å gjette på andres motiv?",
+          "Hva er forskjellen mellom en holdning og en faktisk begrensning av muligheter?"
         ]
       }
     },
@@ -4040,6 +4243,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke forhold gjelder individet, fellesskapet eller tjenestene?",
+          "Hva blir usynlig dersom ulike erfaringer slås sammen til én forklaring?"
+        ]
       }
     },
     {
@@ -4177,6 +4387,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er dokumenterte handlinger, og hva er beskrivelser av reaksjoner?",
+          "Hvilke opplysninger om faktisk sikkerhet og handlefrihet mangler?"
         ]
       }
     },
@@ -4317,6 +4534,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom en situasjon, en fortolkning og en observert reaksjon?",
+          "Hva kan ikke fastslås om årsak eller behandlingseffekt fra dette notatet?"
+        ]
       }
     },
     {
@@ -4454,6 +4678,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hvilke opplysninger beskriver et formelt system, og hvilke beskriver faktisk praksis?",
+          "Hvilke andre kilder ville vært nødvendige før en historisk eller institusjonell konklusjon?"
         ]
       }
     },
@@ -4593,6 +4824,13 @@
             ]
           }
         ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva var planlagt hjelp, og hva ble faktisk gjennomført?",
+          "Hvordan kan erfart omsorg og dokumentert kontinuitet beskrives hver for seg?"
+        ]
       }
     },
     {
@@ -4731,6 +4969,13 @@
               }
             ]
           }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Hva er forskjellen mellom registrert kontakt, tilgang og videre oppfølging?",
+          "Hvilke utfall mangler dersom man vil vurdere om et tilbud fungerte?"
         ]
       }
     }
@@ -5331,7 +5576,17 @@
         ],
         "reflection": "Velg en oppdiktet observasjon og forklar hvordan to fagtradisjoner ville undersøke den. Skill mellom observasjon, fortolkning og etterprøvbar hypotese.",
         "exam_id": "exam_fagtradisjoner-teori-og-sinnet",
-        "order": 1
+        "order": 1,
+        "reflection_choice": {
+          "prompt": "En elev velger stadig samme oppgave. Hvordan kan to fagtradisjoner undersøke observasjonen?",
+          "options": [
+            "Registrer valget, formuler ulike hypoteser om konsekvenser og opplevd mening, og undersøk hva som støtter dem.",
+            "Bruk elevens valg som tilstrekkelig dokumentasjon på ett bestemt motiv.",
+            "Velg den teorien som beskriver eleven mest overbevisende uten å prøve alternative forklaringer."
+          ],
+          "correct": 0,
+          "feedback": "Observasjonen må skilles fra fortolkningene. Alternative hypoteser må kunne undersøkes."
+        }
       },
       {
         "chapter": "kognisjon-folelser-og-atferd",
@@ -5351,7 +5606,17 @@
         ],
         "reflection": "Lag et fiktivt forsøksoppsett der to ulike fortolkninger av en hendelse gir ulike forventninger til atferd. Beskriv en relevant kontrollbetingelse.",
         "exam_id": "exam_kognisjon-folelser-og-atferd",
-        "order": 2
+        "order": 2,
+        "reflection_choice": {
+          "prompt": "Hvordan kan et forsøk undersøke om ulike fortolkninger av samme hendelse påvirker forventninger til atferd?",
+          "options": [
+            "Sammenlign forskjellige hendelser og forskjellige fortolkninger uten kontroll.",
+            "Bruk samme hendelse, varier fortolkningen systematisk og inkluder en sammenlignbar kontrollbetingelse.",
+            "Be deltakerne beskrive forventningene etter forsøket uten å registrere betingelsene."
+          ],
+          "correct": 1,
+          "feedback": "Ved å holde hendelsen konstant og variere fortolkningen kan man bedre skille effekten fra andre forskjeller."
+        }
       },
       {
         "chapter": "utvikling-oppvekst-og-laring",
@@ -5371,7 +5636,17 @@
         ],
         "reflection": "Planlegg et oppdiktet undervisningsopplegg. Forklar hvordan du ville målt ferdighet, senere retensjon og motivasjon separat, uten å klassifisere elevene som typer.",
         "exam_id": "exam_utvikling-oppvekst-og-laring",
-        "order": 3
+        "order": 3,
+        "reflection_choice": {
+          "prompt": "Hvilke mål skiller ferdighet, retensjon og motivasjon i et undervisningsforsøk?",
+          "options": [
+            "Bruk én tilfredshetsskår til å vurdere alle tre.",
+            "Mål prestasjonen rett etter undervisningen og bruk den også som motivasjonsmål.",
+            "Mål selvstendig utførelse, gjenhenting etter et tidsintervall og motivasjon separat."
+          ],
+          "correct": 2,
+          "feedback": "De tre utfallene er ulike og trenger egne indikatorer. Ingen av dem gir grunnlag for faste personetiketter."
+        }
       },
       {
         "chapter": "sosialpsykologi-normalitet-og-stigma",
@@ -5390,7 +5665,17 @@
         ],
         "reflection": "Beskriv et fiktivt fellesskap der noen deltar sjeldnere enn andre. Foreslå data som kan skille gruppenormer, tilgangsbarrierer og subjektive erfaringer.",
         "exam_id": "exam_sosialpsykologi-normalitet-og-stigma",
-        "order": 4
+        "order": 4,
+        "reflection_choice": {
+          "prompt": "Noen deltar sjeldnere i et fellesskap. Hvilke data skiller gruppenormer, adgang og subjektive erfaringer?",
+          "options": [
+            "Kartlegg normer, faktiske adgangsvilkår og deltakernes opplevelser separat.",
+            "Bruk antall besøk som direkte mål på både tilhørighet og adgang.",
+            "Undersøk bare erfaringene til de hyppigste deltakerne."
+          ],
+          "correct": 0,
+          "feedback": "Deltakelse alene viser ikke hvilke barrierer eller erfaringer som ligger bak. Separate mål reduserer sammenblanding."
+        }
       },
       {
         "chapter": "traume-krise-resiliens-og-omsorg",
@@ -5410,7 +5695,17 @@
         ],
         "reflection": "Skisser en evaluering av hjelpetilbud etter en oppdiktet naturhendelse. Skill faktisk tilgang, opplevd trygghet og utvikling over tid; oppgaven er ikke en individuell helsevurdering.",
         "exam_id": "exam_traume-krise-resiliens-og-omsorg",
-        "order": 5
+        "order": 5,
+        "reflection_choice": {
+          "prompt": "Hvordan bør et hjelpetilbud etter en fiktiv naturhendelse evalueres?",
+          "options": [
+            "Bruk antall åpne tjenester som eneste mål på trygghet.",
+            "Undersøk faktisk tilgang, opplevd trygghet og utvikling på flere tidspunkter separat.",
+            "Bruk gjennomsnittlig stress etter hendelsen til å fastslå alle innbyggernes behov."
+          ],
+          "correct": 1,
+          "feedback": "Tilgang, trygghet og endring over tid må holdes atskilt. Resultatene er ikke en individuell helsevurdering."
+        }
       },
       {
         "chapter": "psykisk-helse-institusjoner-og-behandling",
@@ -5432,7 +5727,17 @@
         ],
         "reflection": "Sammenlign to fiktive tjenesteforløp. Beskriv hvilke opplysninger som trengs om behandling, medvirkning, relasjon og faktisk oppfølging, uten å gi individuelle behandlingsråd.",
         "exam_id": "exam_psykisk-helse-institusjoner-og-behandling",
-        "order": 6
+        "order": 6,
+        "reflection_choice": {
+          "prompt": "Hvilket datagrunnlag gir en faglig sammenligning av to fiktive tjenesteforløp?",
+          "options": [
+            "Sammenlign antall planlagte konsultasjoner og anta at de er gjennomført.",
+            "Bruk sluttresultatet alene til å vurdere både relasjon og medvirkning.",
+            "Registrer behandling, opplevd medvirkning, samarbeidsrelasjon og faktisk oppfølging separat."
+          ],
+          "correct": 2,
+          "feedback": "Planlagt og gjennomført hjelp kan avvike. Flere informasjonskilder trengs for å sammenligne forløpene uten individuelle behandlingsråd."
+        }
       }
     ]
   },
@@ -5451,15 +5756,39 @@
       "tasks": [
         {
           "prompt": "Hva skiller reliabilitet, validitet og vurdererenighet i dette eksemplet?",
-          "criterion": "En sterk analyse forklarer at stabilitet og enighet er forskjellige former for konsistens, mens gyldigheten av tolkningen krever egne belegg."
+          "criterion": "En sterk analyse forklarer at stabilitet og enighet er forskjellige former for konsistens, mens gyldigheten av tolkningen krever egne belegg.",
+          "options": [
+            "Stabilitet og vurdererenighet gjelder konsistens; validitet gjelder hvor godt tolkningen er underbygget.",
+            "Stabilitet over tid dokumenterer validitet; vurdererenighet dokumenterer generaliserbarhet.",
+            "Vurdererenighet dokumenterer validitet, mens stabilitet bare gjelder skårenes gjennomsnitt."
+          ],
+          "correct": 0,
+          "feedback": "En sterk analyse forklarer at stabilitet og enighet er forskjellige former for konsistens, mens gyldigheten av tolkningen krever egne belegg.",
+          "choice_prompt": "Hva skiller reliabilitet, validitet og vurdererenighet i dette eksemplet?"
         },
         {
           "prompt": "Hvordan kan en alternativ måling undersøke om språkkravet påvirker resultatet?",
-          "criterion": "Beskriv en sammenligning med like faglige krav og forskjellig språkbelastning; vurder om målene faktisk dekker samme konstrukt og om gruppene kan sammenlignes."
+          "criterion": "Beskriv en sammenligning med like faglige krav og forskjellig språkbelastning; vurder om målene faktisk dekker samme konstrukt og om gruppene kan sammenlignes.",
+          "options": [
+            "Sammenlign to oppgaver som varierer både i språk og faglig vanskelighetsgrad.",
+            "Sammenlign like faglige oppgaver med ulik språkbelastning og undersøk om de måler samme konstrukt.",
+            "Gjenta samme skjema med samme språkkrav flere ganger."
+          ],
+          "correct": 1,
+          "feedback": "Beskriv en sammenligning med like faglige krav og forskjellig språkbelastning; vurder om målene faktisk dekker samme konstrukt og om gruppene kan sammenlignes.",
+          "choice_prompt": "Hvordan kan en alternativ måling undersøke om språkkravet påvirker resultatet?"
         },
         {
           "prompt": "Hvilke slutninger bør skolen unngå?",
-          "criterion": "Avgrens konklusjonen til måleegenskaper og ikke til elevenes menneskeverd, diagnoser eller generelle evner."
+          "criterion": "Avgrens konklusjonen til måleegenskaper og ikke til elevenes menneskeverd, diagnoser eller generelle evner.",
+          "options": [
+            "Bruk stabiliteten til å konkludere om elevenes generelle evner.",
+            "Bruk vurdererenigheten som grunnlag for individuell diagnostisk klassifikasjon.",
+            "Avgrens resultatet til måleegenskapene og behovet for ytterligere undersøkelser."
+          ],
+          "correct": 2,
+          "feedback": "Avgrens konklusjonen til måleegenskaper og ikke til elevenes menneskeverd, diagnoser eller generelle evner.",
+          "choice_prompt": "Hvilke slutninger bør skolen unngå?"
         }
       ],
       "model": "To stabile målinger kan gjenta samme systematiske skjevhet. Vurdererenighet kan dessuten være høy når et kriterium følges konsekvent, selv om kriteriet har begrenset gyldighet. Et forsøk med alternative, språklig sammenlignbare oppgaver og relevante eksterne mål kan belyse om skåren er egnet til formålet. Ingen av disse opplysningene alene rettferdiggjør individuell klassifikasjon."
@@ -5481,15 +5810,39 @@
       "tasks": [
         {
           "prompt": "Formuler to alternative forklaringer med tydelig teoriforankring.",
-          "criterion": "Skill funksjonelle konsekvenser, forventninger og subjektiv mening; unngå å behandle en historisk fortolkning som et dokumentert motiv."
+          "criterion": "Skill funksjonelle konsekvenser, forventninger og subjektiv mening; unngå å behandle en historisk fortolkning som et dokumentert motiv.",
+          "options": [
+            "Begge forklaringer må bygge på at belønningen fortsatt finnes.",
+            "En forklaring kan vektlegge lærte konsekvenser og forventninger, en annen opplevd mening.",
+            "Deltakerens rapport om mening fastslår alene hvilken læringsmekanisme som virker."
+          ],
+          "correct": 1,
+          "feedback": "Skill funksjonelle konsekvenser, forventninger og subjektiv mening; unngå å behandle en historisk fortolkning som et dokumentert motiv.",
+          "choice_prompt": "Hvilket par forklaringer har tydelig teoretisk forankring?"
         },
         {
           "prompt": "Hva slags observasjon ville kunne svekke hver hypotese?",
-          "criterion": "Angi ulike forutsigelser ved endret konsekvens, endrede oppgavebetingelser eller systematisk undersøkelse av deltakerens erfaring."
+          "criterion": "Angi ulike forutsigelser ved endret konsekvens, endrede oppgavebetingelser eller systematisk undersøkelse av deltakerens erfaring.",
+          "options": [
+            "Registrer flere valg i den uendrede situasjonen uten å skille hypotesenes prediksjoner.",
+            "Bruk bare rapporten om mening til å avvise alle konsekvensbaserte forklaringer.",
+            "Undersøk om valg endres når konsekvenser eller oppgavebetingelser endres, og undersøk opplevd mening separat."
+          ],
+          "correct": 2,
+          "feedback": "Angi ulike forutsigelser ved endret konsekvens, endrede oppgavebetingelser eller systematisk undersøkelse av deltakerens erfaring.",
+          "choice_prompt": "Hva slags observasjon ville kunne svekke hver hypotese?"
         },
         {
           "prompt": "Hvorfor er rapportering og observerbar handling ikke tilstrekkelig til å avgjøre alle spørsmål om bevissthet?",
-          "criterion": "Skill rapport, informasjonsbearbeiding og subjektiv erfaring; vis hva målene ikke kan avgjøre."
+          "criterion": "Skill rapport, informasjonsbearbeiding og subjektiv erfaring; vis hva målene ikke kan avgjøre.",
+          "options": [
+            "Rapport og handling gir ulike indikatorer, men avgjør ikke alene forholdet til subjektiv erfaring.",
+            "En presis verbal rapport er tilstrekkelig til å måle all bevisst informasjonsbearbeiding.",
+            "Observerbar handling alene skiller automatisk bevisste fra ubevisste prosesser."
+          ],
+          "correct": 0,
+          "feedback": "Skill rapport, informasjonsbearbeiding og subjektiv erfaring; vis hva målene ikke kan avgjøre.",
+          "choice_prompt": "Hvorfor er rapportering og observerbar handling ikke tilstrekkelig til å avgjøre alle spørsmål om bevissthet?"
         }
       ],
       "model": "Atferdsanalyse kan undersøke tidligere og nåværende konsekvensbetingelser, mens kognitive modeller kan undersøke forventninger og oppgavekrav. Humanistiske begreper kan gi spørsmål om opplevd mening. Disse forklaringene er ikke nødvendigvis gjensidig utelukkende. En rapport om mening dokumenterer ikke alle mekanismer, og fravær av en ny belønning beviser ikke at tidligere læring er irrelevant."
@@ -5508,15 +5861,39 @@
       "tasks": [
         {
           "prompt": "Hvordan skilles kontekstsignal, tallanker og samtidig minnekrav?",
-          "criterion": "Foreslå uavhengig variasjon av betingelsene og sammenlignbare stimuli."
+          "criterion": "Foreslå uavhengig variasjon av betingelsene og sammenlignbare stimuli.",
+          "options": [
+            "Endre alle tre betingelsene samtidig og sammenlign totalskåren.",
+            "Hold kontekst og anker knyttet til hverandre og varier bare minnekravet.",
+            "Varier kontekstsignal, anker og minnekrav uavhengig med sammenlignbare stimuli."
+          ],
+          "correct": 2,
+          "feedback": "Foreslå uavhengig variasjon av betingelsene og sammenlignbare stimuli.",
+          "choice_prompt": "Hvordan skilles kontekstsignal, tallanker og samtidig minnekrav?"
         },
         {
           "prompt": "Hvilke mål trengs for å fange opp avveining mellom oppgavene?",
-          "criterion": "Mål nøyaktighet og tidsbruk i begge oppgavene; ikke tolk uendret hovedprestasjon som fravær av kostnad."
+          "criterion": "Mål nøyaktighet og tidsbruk i begge oppgavene; ikke tolk uendret hovedprestasjon som fravær av kostnad.",
+          "options": [
+            "Mål nøyaktighet og tidsbruk i både hovedoppgaven og minneoppgaven.",
+            "Mål bare hovedoppgavens nøyaktighet, siden den er studiens primære utfall.",
+            "Mål bare hvor raskt deltakerne svarer på minneoppgaven."
+          ],
+          "correct": 0,
+          "feedback": "Mål nøyaktighet og tidsbruk i begge oppgavene; ikke tolk uendret hovedprestasjon som fravær av kostnad.",
+          "choice_prompt": "Hvilke mål trengs for å fange opp avveining mellom oppgavene?"
         },
         {
           "prompt": "Hva ville en forskjell mellom betingelsene ikke bevise?",
-          "criterion": "En god besvarelse avgrenser resultatet til forsøket og unngår å erklære én mental mekanisme eller generell irrasjonalitet som bevist."
+          "criterion": "En god besvarelse avgrenser resultatet til forsøket og unngår å erklære én mental mekanisme eller generell irrasjonalitet som bevist.",
+          "options": [
+            "Forskjellen viser at én felles mekanisme forklarer alle tre betingelsene.",
+            "Forskjellen kan vise en effekt i forsøket, men ikke alene bevise én bestemt mekanisme eller generell irrasjonalitet.",
+            "Forskjellen dokumenterer at deltakerne er generelt irrasjonelle utenfor forsøket."
+          ],
+          "correct": 1,
+          "feedback": "En god besvarelse avgrenser resultatet til forsøket og unngår å erklære én mental mekanisme eller generell irrasjonalitet som bevist.",
+          "choice_prompt": "Hva ville en forskjell mellom betingelsene ikke bevise?"
         }
       ],
       "model": "Et faktorielt opplegg kan variere kontekst, anker og minnebelastning separat. Både bildebeskrivelser og mengdeanslag bør registreres, sammen med prestasjonen i minneoppgaven. Eventuelle samspill kan undersøkes, men må ikke uten videre tilskrives én persepsjonsteori eller én begrensning i arbeidsminnet."
@@ -5535,15 +5912,39 @@
       "tasks": [
         {
           "prompt": "Skill observatørens attribusjon fra deltakernes stressvurdering.",
-          "criterion": "Den ene gjelder tilskrevet årsak til atferd, den andre gjelder hva som står på spill og hvilke ressurser som oppfattes tilgjengelige."
+          "criterion": "Den ene gjelder tilskrevet årsak til atferd, den andre gjelder hva som står på spill og hvilke ressurser som oppfattes tilgjengelige.",
+          "options": [
+            "Attribusjon gjelder tilskrevet årsak; stressvurdering gjelder hva som står på spill og opplevde ressurser.",
+            "Attribusjon og stressvurdering er to navn på samme vurdering av en tidsfrist.",
+            "Attribusjon gjelder bare faktiske ressurser, mens stressvurdering gjelder observatørens personforklaring."
+          ],
+          "correct": 0,
+          "feedback": "Den ene gjelder tilskrevet årsak til atferd, den andre gjelder hva som står på spill og hvilke ressurser som oppfattes tilgjengelige.",
+          "choice_prompt": "Hva skiller observatørens attribusjon fra deltakernes stressvurdering?"
         },
         {
           "prompt": "Hvordan undersøkes følelsesuttrykk og opplevelse uten å likestille dem?",
-          "criterion": "Registrer deltakernes rapporter og observerbare uttrykk separat; vurder situasjonen og eventuelle reguleringsinstruksjoner."
+          "criterion": "Registrer deltakernes rapporter og observerbare uttrykk separat; vurder situasjonen og eventuelle reguleringsinstruksjoner.",
+          "options": [
+            "Bruk observerbart uttrykk som direkte mål på deltakernes følelser.",
+            "Registrer selvrapport og observerbart uttrykk separat og ta hensyn til situasjonen.",
+            "Erstatt observasjonene med selvrapport, fordi uttrykk ikke kan gi relevant informasjon."
+          ],
+          "correct": 1,
+          "feedback": "Registrer deltakernes rapporter og observerbare uttrykk separat; vurder situasjonen og eventuelle reguleringsinstruksjoner.",
+          "choice_prompt": "Hvordan undersøkes følelsesuttrykk og opplevelse uten å likestille dem?"
         },
         {
           "prompt": "Hvordan unngår du å gjøre organisatoriske krav til individuelle feil?",
-          "criterion": "Dokumenter faktiske krav og ressurser, og avgrens slutninger om personlige motiver."
+          "criterion": "Dokumenter faktiske krav og ressurser, og avgrens slutninger om personlige motiver.",
+          "options": [
+            "Sammenlign forsinkelse alene og bruk forskjellen som mål på innsats.",
+            "Bruk observatørenes personvurderinger som erstatning for informasjon om arbeidsvilkår.",
+            "Dokumenter krav og ressurser før du vurderer forklaringer knyttet til personene."
+          ],
+          "correct": 2,
+          "feedback": "Dokumenter faktiske krav og ressurser, og avgrens slutninger om personlige motiver.",
+          "choice_prompt": "Hvordan unngår du å gjøre organisatoriske krav til individuelle feil?"
         }
       ],
       "model": "Opplysninger om ekstra ressurser kan endre vurderingen av situasjonen. Observatørens forklaring på forsinkelsen er derimot ikke nødvendigvis den faktiske årsaken. Selvrapportert følelse, uttrykk og arbeidsbetingelser må behandles som forskjellige datakilder. Samtidig endring kan gi hypoteser om samspill, men ikke fastslå én årsak."
@@ -5562,15 +5963,39 @@
       "tasks": [
         {
           "prompt": "Hvordan kan de tre undervisningselementene undersøkes separat?",
-          "criterion": "Varier elementene systematisk med sammenlignbart materiale, tid og utgangsnivå; vurder gjennomførbarhet."
+          "criterion": "Varier elementene systematisk med sammenlignbart materiale, tid og utgangsnivå; vurder gjennomførbarhet.",
+          "options": [
+            "Sammenlign hele kurspakken med ingen undervisning og tilskriv effekten demonstrasjon.",
+            "Varier de tre elementene systematisk med sammenlignbar tid, materiale og utgangsnivå.",
+            "La deltakerne velge ulike kurspakker uten å undersøke forskjeller i utgangsnivå."
+          ],
+          "correct": 1,
+          "feedback": "Varier elementene systematisk med sammenlignbart materiale, tid og utgangsnivå; vurder gjennomførbarhet.",
+          "choice_prompt": "Hvordan kan de tre undervisningselementene undersøkes separat?"
         },
         {
           "prompt": "Hvilke mål skiller ferdighet, varig læring og motivasjon?",
-          "criterion": "Registrer selvstendig utførelse, utsatt gjenhenting og begrunnede motivasjonsmål separat."
+          "criterion": "Registrer selvstendig utførelse, utsatt gjenhenting og begrunnede motivasjonsmål separat.",
+          "options": [
+            "Bruk umiddelbar prestasjon som felles mål på varig læring og motivasjon.",
+            "Bruk deltakernes tilfredshet som eneste mål på ferdighet og læring.",
+            "Mål selvstendig utførelse, utsatt gjenhenting og motivasjon separat."
+          ],
+          "correct": 2,
+          "feedback": "Registrer selvstendig utførelse, utsatt gjenhenting og begrunnede motivasjonsmål separat.",
+          "choice_prompt": "Hvilke mål skiller ferdighet, varig læring og motivasjon?"
         },
         {
           "prompt": "Hvordan tolkes et godt resultat med fortsatt lav mestringstro?",
-          "criterion": "Skill forventning om å mestre en konkret oppgave fra faktisk prestasjon; ikke bruk resultatet som generell personvurdering."
+          "criterion": "Skill forventning om å mestre en konkret oppgave fra faktisk prestasjon; ikke bruk resultatet som generell personvurdering.",
+          "options": [
+            "God prestasjon og lav forventning om å mestre kan opptre samtidig; vurder dem separat.",
+            "God prestasjon viser at mestringstroen egentlig er høy.",
+            "Lav mestringstro gjør den observerte prestasjonen faglig ugyldig."
+          ],
+          "correct": 0,
+          "feedback": "Skill forventning om å mestre en konkret oppgave fra faktisk prestasjon; ikke bruk resultatet som generell personvurdering.",
+          "choice_prompt": "Hvordan tolkes et godt resultat med fortsatt lav mestringstro?"
         }
       ],
       "model": "Demonstrasjon kan påvirke tilegnelse av en fremgangsmåte, gjenhenting kan undersøkes gjennom senere retensjon, og valgfrihet kan påvirke opplevd eierskap. Et samlet godt resultat viser ikke hvilken komponent som var avgjørende. En kombinasjon av kontrollerte sammenligninger og separate utfall gjør forklaringene mer etterprøvbare."
@@ -5590,15 +6015,39 @@
       "tasks": [
         {
           "prompt": "Hvordan avgrenser du relasjonelle observasjoner og identitetsprosesser?",
-          "criterion": "Beskriv hvilke relasjoner, livsområder og tidspunkter dataene gjelder, uten faste personetiketter."
+          "criterion": "Beskriv hvilke relasjoner, livsområder og tidspunkter dataene gjelder, uten faste personetiketter.",
+          "options": [
+            "Bruk tidlige relasjonsbeskrivelser til å gi deltakerne faste identitetstyper.",
+            "Slå sammen alle livsområder til én stabil identitetsskår uten å skille tidspunkter.",
+            "Avgrens observasjonene til konkrete relasjoner, livsområder og tidspunkter."
+          ],
+          "correct": 2,
+          "feedback": "Beskriv hvilke relasjoner, livsområder og tidspunkter dataene gjelder, uten faste personetiketter.",
+          "choice_prompt": "Hvordan avgrenser du relasjonelle observasjoner og identitetsprosesser?"
         },
         {
           "prompt": "Hvordan kan gruppeidentifikasjon og observasjonslæring skilles fra personlig forpliktelse?",
-          "criterion": "Bruk egne mål på identifikasjon, observert læring og utforskning eller forpliktelse."
+          "criterion": "Bruk egne mål på identifikasjon, observert læring og utforskning eller forpliktelse.",
+          "options": [
+            "Mål identifikasjon, observert læring og utforskning eller forpliktelse separat.",
+            "Bruk gruppemedlemskap som direkte mål på personlig forpliktelse.",
+            "Bruk utdanningsvalget som felles mål på identifikasjon og observasjonslæring."
+          ],
+          "correct": 0,
+          "feedback": "Bruk egne mål på identifikasjon, observert læring og utforskning eller forpliktelse.",
+          "choice_prompt": "Hvordan kan gruppeidentifikasjon og observasjonslæring skilles fra personlig forpliktelse?"
         },
         {
           "prompt": "Hva kan frafall og endrede livsvilkår bety for resultatet?",
-          "criterion": "Vurder representativitet, alternative forklaringer og tidsrekkefølge; ingen enkel sammenheng gir individuell prognose."
+          "criterion": "Vurder representativitet, alternative forklaringer og tidsrekkefølge; ingen enkel sammenheng gir individuell prognose.",
+          "options": [
+            "Bruk bare dem som fullfører og anta at frafall er tilfeldig.",
+            "Undersøk hvem som faller fra, endrede vilkår og tidsrekkefølgen før konklusjoner.",
+            "Tolk ethvert endret utdanningsvalg som en direkte følge av gruppetilhørighet."
+          ],
+          "correct": 1,
+          "feedback": "Vurder representativitet, alternative forklaringer og tidsrekkefølge; ingen enkel sammenheng gir individuell prognose.",
+          "choice_prompt": "Hva kan frafall og endrede livsvilkår bety for resultatet?"
         }
       ],
       "model": "En endring i gruppetilhørighet kan sammenfalle med nye modeller å lære av og med utforskning av utdanningsvalg. Det gjør ikke begrepene identiske. Et longitudinelt opplegg må holde de ulike målene atskilt, undersøke hvem som faller fra og vurdere hvorvidt andre livsendringer kan forklare mønstrene."
@@ -5617,15 +6066,39 @@
       "tasks": [
         {
           "prompt": "Formuler hypoteser som skiller flertallspress fra gruppetilhørighet.",
-          "criterion": "Angi separate prediksjoner og et mulig samspill mellom svarbetingelse og identifikasjon."
+          "criterion": "Angi separate prediksjoner og et mulig samspill mellom svarbetingelse og identifikasjon.",
+          "options": [
+            "Forutsi separate effekter av offentlighet og gruppetilhørighet, samt mulig samspill.",
+            "Bruk bare offentlige svar fra egen gruppe og tilskriv resultatet flertallspress.",
+            "Slå sammen offentlighet og gruppetilhørighet til én variabel uten separate prediksjoner."
+          ],
+          "correct": 0,
+          "feedback": "Angi separate prediksjoner og et mulig samspill mellom svarbetingelse og identifikasjon.",
+          "choice_prompt": "Hvilke hypoteser skiller flertallspress fra gruppetilhørighet?"
         },
         {
           "prompt": "Hvordan kan individuelle trekk inngå uten å bli en altforklarende faktor?",
-          "criterion": "Bruk et relevant måleinstrument og analyser trekk som en egen variabel; ikke trekk slutninger om personlighet fra ett svar."
+          "criterion": "Bruk et relevant måleinstrument og analyser trekk som en egen variabel; ikke trekk slutninger om personlighet fra ett svar.",
+          "options": [
+            "Utled et stabilt personlighetstrekk fra ett avvikende svar.",
+            "Bruk et relevant trekkmål og analyser det som egen variabel.",
+            "Erstatt svarbetingelse og gruppeidentifikasjon med én generell personlighetsskår."
+          ],
+          "correct": 1,
+          "feedback": "Bruk et relevant måleinstrument og analyser trekk som en egen variabel; ikke trekk slutninger om personlighet fra ett svar.",
+          "choice_prompt": "Hvordan kan individuelle trekk inngå uten å bli en altforklarende faktor?"
         },
         {
           "prompt": "Hvordan kan du undersøke om deltakerne faktisk identifiserte seg med gruppen?",
-          "criterion": "Beskriv en egen måling av opplevd tilhørighet og vurder om manipulasjonen virket som planlagt."
+          "criterion": "Beskriv en egen måling av opplevd tilhørighet og vurder om manipulasjonen virket som planlagt.",
+          "options": [
+            "Anta at alle identifiserer seg med gruppen de ble tildelt.",
+            "Bruk enighet med flertallet som eneste mål på identifikasjon.",
+            "Mål opplevd tilhørighet separat og kontroller om gruppebetingelsen virket."
+          ],
+          "correct": 2,
+          "feedback": "Beskriv en egen måling av opplevd tilhørighet og vurder om manipulasjonen virket som planlagt.",
+          "choice_prompt": "Hvordan kan du undersøke om deltakerne faktisk identifiserte seg med gruppen?"
         }
       ],
       "model": "Et kontrollert opplegg kan variere svarenes offentlighet og gruppens identitet uavhengig. En forskjell kan gi støtte til en situasjonseffekt, men det er nødvendig å undersøke gruppeidentifikasjon og privat overbevisning før bestemte mekanismer tilskrives resultatet. Trekkdata kan supplere, ikke erstatte, analysen av situasjonen."
@@ -5645,15 +6118,39 @@
       "tasks": [
         {
           "prompt": "Hvordan skilles nettverk, subjektiv ensomhet og adgang til tilbudet?",
-          "criterion": "Definer egne indikatorer for kontakt, erfaring og institusjonell tilgang."
+          "criterion": "Definer egne indikatorer for kontakt, erfaring og institusjonell tilgang.",
+          "options": [
+            "Bruk antall kontakter som direkte mål på både ensomhet og adgang.",
+            "Mål kontakt, subjektiv erfaring og faktisk institusjonell tilgang som ulike forhold.",
+            "Mål registrerte medlemmer og anta at dette også beskriver dem som ikke fikk adgang."
+          ],
+          "correct": 1,
+          "feedback": "Definer egne indikatorer for kontakt, erfaring og institusjonell tilgang.",
+          "choice_prompt": "Hvordan skilles nettverk, subjektiv ensomhet og adgang til tilbudet?"
         },
         {
           "prompt": "Hvordan kan en studie undersøke strukturelle hindringer?",
-          "criterion": "Sammenhold regler og registrerte beslutninger med erfaringer; vurder alternative forklaringer og hvem som ikke blir registrert."
+          "criterion": "Sammenhold regler og registrerte beslutninger med erfaringer; vurder alternative forklaringer og hvem som ikke blir registrert.",
+          "options": [
+            "Undersøk bare tilfredshet blant registrerte medlemmer.",
+            "Sammenlign medlemstall uten å undersøke registreringsreglene.",
+            "Sammenhold regler, beslutninger og erfaringer, også fra dem som ikke blir registrert."
+          ],
+          "correct": 2,
+          "feedback": "Sammenhold regler og registrerte beslutninger med erfaringer; vurder alternative forklaringer og hvem som ikke blir registrert.",
+          "choice_prompt": "Hvordan kan en studie undersøke strukturelle hindringer?"
         },
         {
           "prompt": "Hvilken rolle kan medvirkning spille i evalueringen?",
-          "criterion": "Inkluder berørtes erfaringer og påvirkning på beslutninger; ikke anta at deltakelse er det samme som innflytelse."
+          "criterion": "Inkluder berørtes erfaringer og påvirkning på beslutninger; ikke anta at deltakelse er det samme som innflytelse.",
+          "options": [
+            "Inkluder berørtes erfaringer og vurder deres faktiske påvirkning på beslutninger.",
+            "Tell møtedeltakere og bruk det som tilstrekkelig mål på innflytelse.",
+            "La organisasjonens ledelse alene avgjøre hvordan brukernes erfaringer skal forstås."
+          ],
+          "correct": 0,
+          "feedback": "Inkluder berørtes erfaringer og påvirkning på beslutninger; ikke anta at deltakelse er det samme som innflytelse.",
+          "choice_prompt": "Hvilken rolle kan medvirkning spille i evalueringen?"
         }
       ],
       "model": "Et tilbud kan gi økt kontakt uten at alle opplever nærhet. En regel kan samtidig påvirke hvem som får adgang, også uten negative uttalelser. Forskeren bør undersøke registreringsbarrieren og deltakernes erfaringer separat, og være oppmerksom på at de som ikke får adgang kan mangle i datamaterialet."
@@ -5673,15 +6170,39 @@
       "tasks": [
         {
           "prompt": "Definer relevante utfall på individ-, gruppe- og tjenestenivå.",
-          "criterion": "Velg separate indikatorer for tilpasning, tilgang, trygghet og tjenestestatus; angi tidsrom."
+          "criterion": "Velg separate indikatorer for tilpasning, tilgang, trygghet og tjenestestatus; angi tidsrom.",
+          "options": [
+            "Bruk gjenåpnede tjenester som eneste indikator på individuell tilpasning.",
+            "Bruk gjennomsnittlig individuell belastning som direkte mål på tjenestekontinuitet.",
+            "Bruk separate tidsavgrensede indikatorer for tilpasning, tilgang, trygghet og tjenestestatus."
+          ],
+          "correct": 2,
+          "feedback": "Velg separate indikatorer for tilpasning, tilgang, trygghet og tjenestestatus; angi tidsrom.",
+          "choice_prompt": "Hvilken måte å definere utfall på skiller individ-, gruppe- og tjenestenivå?"
         },
         {
           "prompt": "Hvordan kan sorgperspektivet bidra uten å pålegge et fast forløp?",
-          "criterion": "Drøft veksling mellom tap og praktisk gjenoppbygging, og skill dette fra bredere tilpasningsmål."
+          "criterion": "Drøft veksling mellom tap og praktisk gjenoppbygging, og skill dette fra bredere tilpasningsmål.",
+          "options": [
+            "Undersøk veksling mellom tap og gjenoppbygging uten å forvente en bestemt rekkefølge.",
+            "Vurder alle innbyggere etter samme faste sorgfaser.",
+            "Bruk mindre praktiske problemer som tilstrekkelig bevis på avsluttet sorg."
+          ],
+          "correct": 0,
+          "feedback": "Drøft veksling mellom tap og praktisk gjenoppbygging, og skill dette fra bredere tilpasningsmål.",
+          "choice_prompt": "Hvordan kan sorgperspektivet bidra uten å pålegge et fast forløp?"
         },
         {
           "prompt": "Hvordan vurderes seleksjon og frafall?",
-          "criterion": "Beskriv hvem som ikke nås, om dette kan henge sammen med belastning, og hvordan usikkerheten rapporteres."
+          "criterion": "Beskriv hvem som ikke nås, om dette kan henge sammen med belastning, og hvordan usikkerheten rapporteres.",
+          "options": [
+            "Anta at dem som ikke svarer, har samme erfaringer som dem som svarer.",
+            "Kartlegg hvem studien ikke når, mulig sammenheng med belastning og rapporter usikkerheten.",
+            "Bruk bare fullstendige svar og utelat informasjon om frafallet."
+          ],
+          "correct": 1,
+          "feedback": "Beskriv hvem som ikke nås, om dette kan henge sammen med belastning, og hvordan usikkerheten rapporteres.",
+          "choice_prompt": "Hvordan vurderes seleksjon og frafall?"
         }
       ],
       "model": "Gjenåpnede tjenester er et organisatorisk utfall. Individuelle erfaringer må undersøkes på egne premisser, og tilpasning i ett livsområde utelukker ikke vanskeligheter i et annet. Dobbelprosessmodellen kan belyse forskjellige orienteringer etter tap uten å kreve samme reaksjonsmønster. Frafall må undersøkes før funn generaliseres."
@@ -5700,15 +6221,39 @@
       "tasks": [
         {
           "prompt": "Hvilke kunnskapsnivåer må holdes atskilt?",
-          "criterion": "Skill opplevd belastning, dokumenterte handlinger, reell sikkerhet og tjenestetilgang; ikke bruk reaksjoner som bevis for ansvar."
+          "criterion": "Skill opplevd belastning, dokumenterte handlinger, reell sikkerhet og tjenestetilgang; ikke bruk reaksjoner som bevis for ansvar.",
+          "options": [
+            "Skill opplevd belastning, dokumenterte handlinger, faktisk sikkerhet og tjenestetilgang.",
+            "Bruk redusert stress som direkte bevis på faktisk sikkerhet.",
+            "Bruk følelsesreaksjoner til å fastslå ansvar for dokumenterte og udokumenterte hendelser."
+          ],
+          "correct": 0,
+          "feedback": "Skill opplevd belastning, dokumenterte handlinger, reell sikkerhet og tjenestetilgang; ikke bruk reaksjoner som bevis for ansvar.",
+          "choice_prompt": "Hvilke kunnskapsnivåer må holdes atskilt?"
         },
         {
           "prompt": "Hvordan kan evalueringen avdekke mangler i oppfølgingen?",
-          "criterion": "Beskriv sikre, etisk forsvarlige måter å kartlegge tilgjengelighet og kontinuitet på uten å kreve personlige avsløringer."
+          "criterion": "Beskriv sikre, etisk forsvarlige måter å kartlegge tilgjengelighet og kontinuitet på uten å kreve personlige avsløringer.",
+          "options": [
+            "Be alle deltakere beskrive private hendelser som vilkår for å vurdere tjenesten.",
+            "Kartlegg tilgjengelighet og kontinuitet på trygge måter uten å kreve personlige avsløringer.",
+            "Bruk bare stressmålet og anta at det viser hvor tilgjengelig oppfølgingen er."
+          ],
+          "correct": 1,
+          "feedback": "Beskriv sikre, etisk forsvarlige måter å kartlegge tilgjengelighet og kontinuitet på uten å kreve personlige avsløringer.",
+          "choice_prompt": "Hvordan kan evalueringen avdekke mangler i oppfølgingen?"
         },
         {
           "prompt": "Hvilken konklusjon er faglig og etisk forsvarlig?",
-          "criterion": "Rapporter stressendringen og kunnskapshullene; unngå kliniske eller juridiske avgjørelser basert på undervisningsmaterialet."
+          "criterion": "Rapporter stressendringen og kunnskapshullene; unngå kliniske eller juridiske avgjørelser basert på undervisningsmaterialet.",
+          "options": [
+            "Konkluder at praktisk støtte har sikret alle deltakerne mot videre risiko.",
+            "Bruk endret stressnivå til å avgjøre kliniske eller juridiske spørsmål.",
+            "Rapporter redusert selvrapportert stress sammen med manglende informasjon om sikkerhet og tilgang."
+          ],
+          "correct": 2,
+          "feedback": "Rapporter stressendringen og kunnskapshullene; unngå kliniske eller juridiske avgjørelser basert på undervisningsmaterialet.",
+          "choice_prompt": "Hvilken konklusjon er faglig og etisk forsvarlig?"
         }
       ],
       "model": "Lavere rapportert stress er et avgrenset resultat. Det dokumenterer ikke at skadelige handlinger har opphørt eller at faktisk trygghet er oppnådd. Evalueringen trenger egne mål på tilgang og oppfølging, og skal ikke flytte ansvar til den utsattes reaksjoner. Fiktive data kan ikke brukes som individuell sikkerhetsvurdering."
@@ -5728,15 +6273,39 @@
       "tasks": [
         {
           "prompt": "Skill behandlingsutfall fra påstander om mekanismer.",
-          "criterion": "Definer hvilke utfall studien undersøker, og hvilke egne hypoteser som trengs om prosessene."
+          "criterion": "Definer hvilke utfall studien undersøker, og hvilke egne hypoteser som trengs om prosessene.",
+          "options": [
+            "Anta at endret tankeinnhold alene forklarer all bedring.",
+            "Definer bedring som utfall og undersøk mulige endringsprosesser med egne hypoteser.",
+            "Bruk bedring i begge grupper som bevis på en identisk virkningsmekanisme."
+          ],
+          "correct": 1,
+          "feedback": "Definer hvilke utfall studien undersøker, og hvilke egne hypoteser som trengs om prosessene.",
+          "choice_prompt": "Hvordan skilles behandlingsutfall fra påstander om mekanismer?"
         },
         {
           "prompt": "Hvordan kan alliansens mulige rolle undersøkes?",
-          "criterion": "Mål mål, oppgaver og relasjon gjentatte ganger; vurder om tidlig bedring kan påvirke senere alliansevurderinger."
+          "criterion": "Mål mål, oppgaver og relasjon gjentatte ganger; vurder om tidlig bedring kan påvirke senere alliansevurderinger.",
+          "options": [
+            "Mål allianse bare etter behandlingen og tolk sammenheng som årsak.",
+            "Bruk sluttskår for bedring som direkte mål på alliansekvalitet.",
+            "Mål mål, oppgaver og relasjon gjentatte ganger, og vurder om tidlig bedring påvirker alliansen."
+          ],
+          "correct": 2,
+          "feedback": "Mål mål, oppgaver og relasjon gjentatte ganger; vurder om tidlig bedring kan påvirke senere alliansevurderinger.",
+          "choice_prompt": "Hvordan kan alliansens mulige rolle undersøkes?"
         },
         {
           "prompt": "Hvordan påvirker frafall og sammenligningsbetingelser tolkningen?",
-          "criterion": "Undersøk hvem som mangler i dataene, utgangspunkt og design; unngå å erklære like effekter uten egnet sammenligning."
+          "criterion": "Undersøk hvem som mangler i dataene, utgangspunkt og design; unngå å erklære like effekter uten egnet sammenligning.",
+          "options": [
+            "Undersøk frafall, utgangspunkt og design før du sammenligner effekter.",
+            "Erklær metodene like effektive fordi begge grupper bedres.",
+            "Se bort fra ulikt frafall når gjennomsnittet blant fullførere er likt."
+          ],
+          "correct": 0,
+          "feedback": "Undersøk hvem som mangler i dataene, utgangspunkt og design; unngå å erklære like effekter uten egnet sammenligning.",
+          "choice_prompt": "Hvordan påvirker frafall og sammenligningsbetingelser tolkningen?"
         }
       ],
       "model": "Bedring i begge grupper viser ikke automatisk at metodene er like effektive, og heller ikke at de virker gjennom samme mekanisme. Endring i samarbeid eller tankeinnhold kan undersøkes som mulige prosesser, men tidsrekkefølge og alternative forklaringer må vurderes. Biopsykososiale spørsmål kan utvide analysen, uten å erstatte et presist forskningsdesign."
@@ -5756,15 +6325,39 @@
       "tasks": [
         {
           "prompt": "Hvordan skiller du historiske kilder fra moderne evaluering?",
-          "criterion": "Dater og vurder kildenes formål; skill planlagt organisering, normative anbefalinger og observerte utfall."
+          "criterion": "Dater og vurder kildenes formål; skill planlagt organisering, normative anbefalinger og observerte utfall.",
+          "options": [
+            "Bruk eldre reglementer som direkte bevis på hvordan moderne tjenester fungerer.",
+            "Behandle historiske planer og nyere erfaringer som samme type effektmåling.",
+            "Dater kildene og skill planlagt organisering, normative krav og observerte utfall."
+          ],
+          "correct": 2,
+          "feedback": "Dater og vurder kildenes formål; skill planlagt organisering, normative anbefalinger og observerte utfall.",
+          "choice_prompt": "Hvordan skiller du historiske kilder fra moderne evaluering?"
         },
         {
           "prompt": "Hvilke data er nødvendige for å undersøke kontinuitet og medvirkning?",
-          "criterion": "Undersøk faktiske overganger, ansvarsavklaring, forståelig informasjon og erfart innflytelse separat."
+          "criterion": "Undersøk faktiske overganger, ansvarsavklaring, forståelig informasjon og erfart innflytelse separat.",
+          "options": [
+            "Undersøk faktiske overganger, ansvarsavklaring, forståelig informasjon og erfart innflytelse separat.",
+            "Bruk antall formelle tjenesteplaner som mål på alle overgangers kvalitet.",
+            "Bruk informasjon om tilbudet som tilstrekkelig mål på medvirkning."
+          ],
+          "correct": 0,
+          "feedback": "Undersøk faktiske overganger, ansvarsavklaring, forståelig informasjon og erfart innflytelse separat.",
+          "choice_prompt": "Hvilke data er nødvendige for å undersøke kontinuitet og medvirkning?"
         },
         {
           "prompt": "Hva bør en faglig syntese unngå?",
-          "criterion": "Unngå å generalisere én fortelling til alle institusjoner, eller bruke formelle planer som bevis på kvalitet og virkning."
+          "criterion": "Unngå å generalisere én fortelling til alle institusjoner, eller bruke formelle planer som bevis på kvalitet og virkning.",
+          "options": [
+            "Bruk én detaljert fortelling til å beskrive alle institusjoner.",
+            "Unngå å generalisere enkelthistorier eller behandle formelle planer som dokumentert kvalitet.",
+            "Bruk eksistensen av en formell plan som tilstrekkelig bevis på ønsket virkning."
+          ],
+          "correct": 1,
+          "feedback": "Unngå å generalisere én fortelling til alle institusjoner, eller bruke formelle planer som bevis på kvalitet og virkning.",
+          "choice_prompt": "Hva bør en faglig syntese unngå?"
         }
       ],
       "model": "Historiske kilder kan dokumentere organisatoriske idealer, men ikke alene den erfarte omsorgen. Moderne retningslinjer kan beskrive anbefalt praksis, mens tjenestedata og brukerperspektiver kan belyse hva som faktisk skjedde. En god syntese viser hvordan ulike kilder bidrar med forskjellig kunnskap og hvor dokumentasjonen fortsatt er utilstrekkelig."

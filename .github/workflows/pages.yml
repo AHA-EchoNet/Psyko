@@ -49,6 +49,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/configure-pages@v5
       - name: Deploy verified app
         id: deployment
@@ -66,8 +72,55 @@ jobs:
           fetch 'js/psychologyRoom.js' /tmp/psyko-room.js
           fetch 'js/psychologyPrivateBackup.js' /tmp/psyko-backup.js
           fetch 'css/psychologyRoom.css' /tmp/psyko-room.css
-          fetch 'data/psychology/psykoakademiet.json' /tmp/psyko-academy.json
+          fetch 'css/standalone.css' /tmp/psyko-standalone.css
+          test -s /tmp/psyko-standalone.css
+          for catalog in psychology_tests psychology_exercises module_text_config psychology_phenomena cbt_tools psychology_paths psychology_theories psykoakademiet; do
+            fetch "data/psychology/$catalog.json" "/tmp/psyko-$catalog.json"
+          done
           node --check /tmp/psyko-room.js
           node --check /tmp/psyko-backup.js
           test -s /tmp/psyko-room.css
-          node -e 'const d=JSON.parse(require("fs").readFileSync("/tmp/psyko-academy.json","utf8")); if(!Array.isArray(d.modules)||!d.modules.length)process.exit(1)'
+          node <<'NODE'
+          const fs = require('node:fs');
+          const catalogs = {
+            psychology_tests: ['tests', 9],
+            psychology_exercises: ['exercises', 10],
+            module_text_config: ['terms', 7],
+            psychology_phenomena: ['phenomena', 26],
+            cbt_tools: ['tools', 16],
+            psychology_paths: ['paths', 6],
+            psychology_theories: ['theories', 35],
+            psykoakademiet: ['modules', 35]
+          };
+          for (const [file, [key, minimum]] of Object.entries(catalogs)) {
+            const data = JSON.parse(fs.readFileSync('/tmp/psyko-' + file + '.json', 'utf8'));
+            if (!Array.isArray(data[key]) || data[key].length < minimum)
+              throw Error(file + ': incomplete or invalid public catalog');
+            console.log(file + ': ' + data[key].length);
+          }
+          NODE
+      - name: Verify deployed files match this exact release
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          base="${PAGE_URL%/}/"
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          node --input-type=module -e 'import {publicFiles} from "./scripts/stage-pages.mjs"; console.log(publicFiles.join("\n"))' > "$work/files"
+          while IFS= read -r file; do
+            if [ "$file" = index.html ]; then url="$base"; else url="$base$file"; fi
+            verified=no
+            for attempt in 1 2 3 4 5 6; do
+              if curl --fail --silent --show-error --location --max-time 30 -H 'Cache-Control: no-cache' "$url" -o "$work/live" && cmp -s "$file" "$work/live"; then
+                verified=yes
+                break
+              fi
+              if [ "$attempt" -lt 6 ]; then sleep 10; fi
+            done
+            if [ "$verified" != yes ]; then
+              echo "::error file=$file::Published file differs from the tested release or is inaccessible"
+              exit 1
+            fi
+            printf 'Verified exact release: %s\n' "$file"
+          done < "$work/files"

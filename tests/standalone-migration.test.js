@@ -219,3 +219,147 @@ test('all academy modules have the authored content needed by the local learning
  assert.equal(d.modules.length,35);
  for(const m of d.modules){assert.ok(m.lesson.sections.length&&m.comparison.target_theory&&m.practice.stages.length&&m.questions.length);assert.ok(d.advanced_studies.some(p=>p.module_ids.includes(m.id)));assert.ok(d.modules.some(n=>n.theory===m.comparison.target_theory));}
 });
+
+
+test('reflection lenses contain two distinct questions for every academy theory',()=>{
+ const d=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ assert.equal(d.modules.length,35);
+ const questions=d.modules.flatMap(m=>{assert.equal(m.reflection_lens.editorial_state,'draft_not_independently_reviewed');assert.equal(m.reflection_lens.questions.length,2);return m.reflection_lens.questions;});
+ assert.equal(new Set(questions).size,70);assert.ok(questions.every(q=>q.length>25&&q.endsWith('?')));
+});
+
+
+// The cloud vault only accepts the original outer envelope. Verify the encrypted
+// payload version separately so older clients reject rather than drop new links.
+async function readSyntheticPayload(file){
+ const env=JSON.parse(file.text);
+ const base=await webcrypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);
+ const key=await webcrypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:Buffer.from(env.salt,'base64'),iterations:env.iterations},base,{name:'AES-GCM',length:256},false,['decrypt']);
+ const bytes=await webcrypto.subtle.decrypt({name:'AES-GCM',iv:Buffer.from(env.iv,'base64'),additionalData:new TextEncoder().encode(env.format)},key,Buffer.from(env.data,'base64'));
+ return JSON.parse(new TextDecoder().decode(bytes));
+}
+test('theory links survive both encrypted formats, with unchanged vault envelope and versioned payload',async()=>{
+ const notes=[{...fixtures[5][0],theory_ids:['stressvurdering','future_theory'],follow_ups:[{id:'f',tried:'Synthetic follow-up'}]}];
+ const source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+ const file=await api.exportEncrypted(source,password);
+ const envelope=JSON.parse(file.text);
+ assert.equal(envelope.format,api.format);assert.equal(envelope.version,1);
+ assert.deepEqual(Object.keys(envelope).sort(),['cipher','data','format','iterations','iv','kdf','salt','version']);
+ assert.ok(!file.text.includes('stressvurdering'));
+ assert.equal((await readSyntheticPayload(file)).format,'history-go-psychology-content-v2');
+ const dest=storage();await api.restoreEncrypted(dest,file.text,password);
+ assert.deepEqual(JSON.parse(dest.getItem(NOTE)),notes);
+ const full=await api.exportFullEncrypted(source,password);
+ assert.equal(JSON.parse(full.text).format,api.fullFormat);
+ assert.equal((await readSyntheticPayload(full)).format,'psykorom-full-content-v2');
+ const fullDest=storage();await api.restoreFullEncrypted(fullDest,full.text,password);
+ assert.deepEqual(JSON.parse(fullDest.getItem(NOTE)),notes);
+ for(const key of keys.filter(k=>k!==NOTE))assert.deepEqual(JSON.parse(fullDest.getItem(key)),JSON.parse(raw[key]));
+ assert.equal(source.getItem(NOTE),JSON.stringify(notes));
+ const old=await api.exportEncrypted(storage(raw),password);
+ assert.equal((await readSyntheticPayload(old)).format,'history-go-psychology-content-v1');
+ const oldFull=await api.exportFullEncrypted(storage(raw),password);
+ assert.equal((await readSyntheticPayload(oldFull)).format,api.fullFormat);
+});
+test('malformed theory links fail closed for both exports',async()=>{
+ for(const ids of [null,[],['stressvurdering','stressvurdering'],['<script>'],['constructor','x y'],Array(65).fill('x')]){
+  const notes=[{...fixtures[5][0],theory_ids:ids}],source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+  await assert.rejects(api.exportEncrypted(source,password),e=>e.code==='invalid_backup');
+  await assert.rejects(api.exportFullEncrypted(source,password),e=>e.code==='invalid_backup');
+  assert.equal(source.getItem(NOTE),JSON.stringify(notes));
+ }
+});
+test('linked archive restoration rolls back quota failure and never overwrites',async()=>{
+ const notes=[{...fixtures[5][0],theory_ids:['stressvurdering']}],source=storage({...raw,[NOTE]:JSON.stringify(notes)});
+ const file=await api.exportEncrypted(source,password),dest=storage();
+ const set=dest.setItem;dest.setItem=(k,v)=>{if(k===MAP)throw Error('synthetic quota');set(k,v);};
+ await assert.rejects(api.restoreEncrypted(dest,file.text,password),e=>e.code==='storage_failed');
+ assert.equal(dest.getItem(NOTE),null);assert.equal(dest.getItem(MAP),null);
+ const occupied=storage({[NOTE]:raw[NOTE]});
+ await assert.rejects(api.restoreEncrypted(occupied,file.text,password),e=>e.code==='archive_not_empty');
+ assert.equal(occupied.getItem(NOTE),raw[NOTE]);
+});
+
+test('workspace identity covers every destination and clears on returning home',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const setup=source.slice(source.indexOf('  let activeSection ='),source.indexOf('  function readJson'));
+ const mark=source.slice(source.indexOf('  function workspaceMark('),source.indexOf('  function mountApp('));
+ const update=source.slice(source.indexOf('  function setActiveSection('),source.indexOf('  function setContent('));
+ const api=new Function(setup+mark+update+'return {WORKSPACE_TITLES,setActiveSection,updateWorkspaceIdentity,workspaceMark};')();
+ const title={textContent:''},icon={innerHTML:''};
+ const node={hidden:true,querySelector:s=>s.includes('title')?title:icon},overlay={querySelector:()=>node};
+ const seen=new Set();
+ for(const [id,label] of Object.entries(api.WORKSPACE_TITLES)){
+   api.setActiveSection('home',id);api.updateWorkspaceIdentity(overlay);
+   assert.equal(node.hidden,false);assert.equal(title.textContent,label);assert.equal(icon.innerHTML,api.workspaceMark(id));seen.add(icon.innerHTML);
+   api.setActiveSection('home','home');api.updateWorkspaceIdentity(overlay);
+   assert.equal(node.hidden,true);assert.equal(title.textContent,'');assert.equal(icon.innerHTML,'');
+ }
+ assert.equal(seen.size,17);
+ assert.ok(source.includes('function renderHome() { renderRoomPreview(); }'));
+ const home=source.slice(source.indexOf('  function renderFunctionDirectory('),source.indexOf('  function renderRoomPreview('));
+ const preview=source.slice(source.indexOf('  function renderRoomPreview('),source.indexOf('  function renderTestList('));
+ const previewIds=[...preview.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(previewIds.length,16);
+ assert.equal(new Set(previewIds).size,16);
+ assert.deepEqual([...previewIds,'tests'].sort(),Object.keys(api.WORKSPACE_TITLES).sort());
+ assert.ok(preview.includes('data-workspace-id="tests"'));
+ const ids=[...home.matchAll(/\{id:"([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(ids.sort(),Object.keys(api.WORKSPACE_TITLES).sort());
+ const routes=[...source.matchAll(/setActiveSection\("([^"]+)", "([^"]+)"\);/g)];
+ assert.ok(routes.length>=41);assert.ok(routes.every(m=>m[2]==='home'||Object.hasOwn(api.WORKSPACE_TITLES,m[2])));
+});
+
+test('academy route follows authored chapter order and existing completion records',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyStudyRoute('),source.indexOf('  function renderAcademyStudy('));
+ const route=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyStudyRoute;')();
+ const ids=data.study_program.chapters.flatMap(ch=>ch.module_ids);
+ assert.equal(ids.length,35);assert.equal(new Set(ids).size,35);
+ for(let i=0;i<=ids.length;i++){
+   const state=route(data.study_program,data.modules,new Set(ids.slice(0,i)));
+   assert.equal(state.done,i);
+   assert.deepEqual(state.ordered.map(m=>m.id),ids);
+   assert.equal(state.next?.id||null,ids[i]||null);
+   assert.equal(state.chapters.reduce((sum,ch)=>sum+ch.done,0),i);
+ }
+ const partial=route({chapters:[{module_ids:[ids[0],ids[0],'missing']},{module_ids:[ids[0],ids[1]]}]},data.modules,new Set([ids[0],'unknown']));
+ assert.deepEqual(partial.ordered.map(m=>m.id),ids.slice(0,2));
+ assert.equal(partial.next.id,ids[1]);
+});
+
+test('guided mastery quiz repeats only unmastered questions for every module',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function createAcademyQuizState('),source.indexOf('  function bindGuidedAcademyQuiz('));
+ const make=new Function(helper+'return createAcademyQuizState;')();
+ for(const m of data.modules){
+   const q=m.questions,s=make(q);
+   assert.equal(s.advance(),false);assert.equal(s.answer(-1),null);
+   for(let i=0;i<q.length;i++){
+     assert.equal(s.snapshot().index,i);
+     assert.equal(s.answer(i===0?(q[i].correct+1)%q[i].options.length:q[i].correct).correct,i!==0);
+     assert.equal(s.answer(q[i].correct),null);assert.equal(s.advance(),true);
+   }
+   assert.equal(s.snapshot().index,0);assert.equal(s.snapshot().round,2);
+   assert.equal(s.snapshot().length,1);assert.equal(s.snapshot().mastered,q.length-1);
+   assert.equal(s.answer(q[0].correct).correct,true);assert.equal(s.snapshot().done,true);assert.equal(s.advance(),false);
+ }
+});
+
+test('academic overview derives progress without new storage or false exam completion',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function academyProgressSummary('),source.indexOf('  function renderAcademyStudy('));
+ const summary=new Function('const findById=(a,id)=>a.find(x=>x.id===id);'+helper+'return academyProgressSummary;')();
+ const ids=data.study_program.chapters.flatMap(c=>c.module_ids);
+ for(let i=0;i<=ids.length;i++){
+  const completed=new Set(ids.slice(0,i)),sessions=ids.slice(0,i).map(source_id=>({type:'academy_lesson',source_id}));
+  sessions.push({type:'reflection',source_id:ids[0]},{type:'academy_lesson',source_id:'unknown'});
+  const r=summary(data.study_program,data.modules,completed,sessions);
+  assert.equal(r.percent,Math.round(i*100/35));assert.equal(r.remaining,35-i);
+  assert.equal(r.completedChapters,data.study_program.chapters.filter(ch=>ch.module_ids.every(id=>completed.has(id))).length);
+  assert.equal(r.chapterCount,6);assert.deepEqual(r.recent.map(x=>x.id),ids.slice(0,i).reverse().slice(0,3));
+ }
+});

@@ -6,6 +6,13 @@
 
   const FORMAT = "history-go-psychology-encrypted-backup-v1";
   const CONTENT = "history-go-psychology-content-v1";
+  const CONTENT_LINKS = "history-go-psychology-content-v2";
+  const hasTheoryLinks = notes => Array.isArray(notes) && notes.some(n=>n && Object.prototype.hasOwnProperty.call(n,"theory_ids"));
+  function validTheoryIds(ids){
+    return Array.isArray(ids) && ids.length>0 && ids.length<=64 &&
+      ids.every(id=>typeof id==="string" && /^[a-z][a-z0-9_]{0,95}$/.test(id)) &&
+      new Set(ids).size===ids.length;
+  }
   const NOTE_KEY = "hg_psychology_workbench_v1";
   const MAP_KEY = "hg_psychology_inner_map_v1";
   const ITERATIONS = 310000;
@@ -69,7 +76,7 @@
     catch { throw failure("invalid_stored_data"); }
   }
 
-  function normalNote(entry) {
+  function normalNote(entry,allowLinks=false) {
     if (!entry || typeof entry !== "object" || Array.isArray(entry) ||
         typeof entry.id !== "string" || !entry.id ||
         entry.id.length > 129 || typeof entry.situation !== "string" ||
@@ -77,6 +84,10 @@
       throw failure("invalid_backup");
     }
     const normalized = { id: entry.id };
+    if(Object.prototype.hasOwnProperty.call(entry,"theory_ids")){
+      if(!allowLinks || !validTheoryIds(entry.theory_ids))throw failure("invalid_backup");
+      normalized.theory_ids=entry.theory_ids.slice();
+    }
     if (entry.created_at !== undefined) {
       if (typeof entry.created_at !== "string" || entry.created_at.length > 60) {
         throw failure("invalid_backup");
@@ -125,12 +136,12 @@
   }
 
   function validateContent(value) {
-    if (!value || value.format !== CONTENT || !Array.isArray(value.workbench) ||
+    if (!value || ![CONTENT,CONTENT_LINKS].includes(value.format) || !Array.isArray(value.workbench) ||
         value.workbench.length > 1500 || !value.inner_map ||
         typeof value.inner_map !== "object" || Array.isArray(value.inner_map)) {
       throw failure("invalid_backup");
     }
-    const notes = value.workbench.map(normalNote);
+    const notes = value.workbench.map(note=>normalNote(note,value.format===CONTENT_LINKS));
     const noteIds = new Set(notes.map((note) => note.id));
     if (noteIds.size !== notes.length) throw failure("invalid_backup");
     const map = value.inner_map;
@@ -188,7 +199,7 @@
       assignments[id] = rawAssignments[id];
     }
     return {
-      format: CONTENT, workbench: notes,
+      format: value.format, workbench: notes,
       inner_map: { version: 4, selected_ids: ids, links, layout, groups, assignments }
     };
   }
@@ -210,6 +221,7 @@
       workbench: readObject(storage, NOTE_KEY, []),
       inner_map: readObject(storage, MAP_KEY, { selected_ids: [] })
     };
+    if(hasTheoryLinks(raw.workbench))raw.format=CONTENT_LINKS;
     const data = validateContent(raw);
     const plaintext = new global.TextEncoder().encode(JSON.stringify(data));
     if (plaintext.length > MAX_PLAINTEXT) throw failure("too_large");
@@ -297,6 +309,7 @@
 
   // Separate format: the existing v1 note/map backup and AHA vault remain unchanged.
   const FULL_FORMAT = "psykorom-full-encrypted-archive-v1";
+  const FULL_CONTENT_LINKS = "psykorom-full-content-v2";
   const FULL_KEYS = Object.freeze([
     "hg_psychology_profile_v1", "hg_psychology_sessions_v1",
     "hg_psychology_insights_v1", "hg_psychology_path_progress_v1",
@@ -319,7 +332,7 @@
   const nonnegative = x => typeof x === "number" && Number.isFinite(x) && x >= 0;
   const scoreRecord = x => record(x) && Object.values(x).every(nonnegative);
   function validateFull(value) {
-    requireValid(record(value) && value.format === FULL_FORMAT && record(value.stores));
+    requireValid(record(value) && [FULL_FORMAT,FULL_CONTENT_LINKS].includes(value.format) && record(value.stores));
     const stores = value.stores;
     requireValid(Object.keys(stores).length === FULL_KEYS.length &&
       FULL_KEYS.every(key => Object.prototype.hasOwnProperty.call(stores, key)));
@@ -375,7 +388,7 @@
       }
     }
     // Reuse the original strict note/map validation without dropping raw fields.
-    validateContent({format: CONTENT, workbench: notes === null ? [] : notes,
+    validateContent({format: value.format===FULL_CONTENT_LINKS?CONTENT_LINKS:CONTENT, workbench: notes === null ? [] : notes,
       inner_map: map === null ? {selected_ids: []} : map});
     return stores;
   }
@@ -392,7 +405,7 @@
       if (value === null) throw failure("invalid_stored_data");
       return [k, value];
     }));
-    const payload = {format: FULL_FORMAT, stores};
+    const payload = {format:hasTheoryLinks(stores[NOTE_KEY])?FULL_CONTENT_LINKS:FULL_FORMAT, stores};
     validateFull(payload);
     const plaintext = new global.TextEncoder().encode(JSON.stringify(payload));
     if (plaintext.length > MAX_PLAINTEXT) throw failure("too_large");
