@@ -496,3 +496,15 @@ button { cursor: pointer; }
 .psyko-lesson-nav button { min-height:48px; }
 .psyko-lesson-nav button:disabled { opacity:.45; }
 @media(max-width:380px){.psyko-lesson-phases{grid-template-columns:repeat(3,minmax(0,1fr));}}
+
+/* Guided mastery quiz: show a single question and retain its feedback until next. */
+.psyko-guided-lesson [data-quiz-question][hidden],.psyko-guided-lesson #academy-quiz button[hidden] { display:none!important; }
+.psyko-quiz-progress { display:grid; gap:7px; }
+.psyko-quiz-progress p,.psyko-guided-lesson [data-quiz-round] { margin:0; color:var(--psyche-muted); font-size:15px; }
+.psyko-quiz-progress progress { width:100%; height:8px; accent-color:#83e0d6; }
+.psyko-guided-lesson [data-quiz-question] { border:0; background:transparent; padding:0; margin:0; }
+.psyko-guided-lesson [data-quiz-question] legend { font-size:clamp(21px,3vw,28px); line-height:1.35; margin-bottom:14px; }
+.psyko-guided-lesson [data-quiz-question] label { min-height:52px; font-size:16px; line-height:1.5; }
+.psyko-guided-lesson [data-quiz-question] label:has(input:checked) { outline:2px solid #83e0d6; background:#20374a; }
+.psyko-guided-lesson [data-quiz-question] [data-academy-feedback]:not(:empty) { padding:14px 0; font-size:17px; }
+.psyko-guided-lesson #academy-quiz button { min-height:48px; }
