@@ -5391,6 +5391,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tvangskontroll",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "vold_belastning_tvangskontroll",
+      "title": "Violence, autonomie et adversité prolongée",
+      "goal": "Comprendre l’importance des schémas documentés et distinguer la recherche des évaluations cliniques et juridiques.",
+      "case": "Un groupe de recherche fictif examine des récits de menaces répétées, d’isolement et de changements dans l’accès au soutien avant et après la fin d’une relation.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut éclairer l’étude de configurations répétées ?",
+          "options": [
+            "Que les épreuves cessent toujours à la fin d’une relation.",
+            "Comment des actes répétés peuvent restreindre l’autonomie au fil du temps.",
+            "Qu’une seule réaction prouve que tous les événements se sont produits."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les épreuves peuvent se poursuivre après la fin d’une relation.",
+            "Les configurations répétées et leur évolution temporelle sont pertinentes ici.",
+            "Les réactions seules ne documentent pas des événements précis."
+          ]
+        },
+        {
+          "prompt": "Quelles informations sont pertinentes pour la recherche ?",
+          "options": [
+            "Uniquement des suppositions sur des motivations cachées.",
+            "Uniquement un instantané des émotions.",
+            "Les événements documentés, la sécurité, les conditions de vie et l’accès à l’aide."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les motivations ne doivent pas être déduites d’une étiquette.",
+            "Une observation isolée ne rend pas compte d’une configuration durable.",
+            "Plusieurs sources peuvent éclairer les épreuves et les conditions de protection."
+          ]
+        },
+        {
+          "prompt": "Quelle est une limite importante du concept enseigné ici ?",
+          "options": [
+            "Il ne remplace ni l’évaluation juridique, ni l’évaluation clinique, ni la protection.",
+            "Il fournit un verdict définitif dans chaque situation.",
+            "Il établit automatiquement un diagnostic."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les concepts scientifiques, l’évaluation des preuves et l’aide remplissent des fonctions différentes.",
+            "Un modèle général ne détermine pas l’issue d’un cas particulier.",
+            "L’évaluation clinique nécessite d’autres éléments probants."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Les épreuves comme configuration inscrite dans le temps",
+            "paragraphs": [
+              "Le contrôle coercitif constitue une perspective sur les actes de contrôle répétés et les restrictions de la liberté d’action d’autrui. Il met l’accent sur les liens entre les événements, l’accès aux ressources et la capacité de faire des choix autonomes, plutôt que sur les seules blessures visibles isolées.",
+              "Les travaux conceptuels de Stark associent analyses empiriques et théoriques. Il importe de distinguer la responsabilité des actes nuisibles des réactions de la personne touchée, lesquelles peuvent varier considérablement selon les personnes et les situations."
+            ]
+          },
+          {
+            "title": "Documentation et conditions de sécurité",
+            "paragraphs": [
+              "Une étude peut examiner séparément les événements documentés au fil du temps, l’évolution de la sécurité effective et l’accès au soutien. Les recherches sur les violences après la séparation étudient pourquoi la fin officielle d’une relation ne signifie pas nécessairement que les épreuves ont réellement cessé.",
+              "Les réactions psychologiques seules ne permettent pas d’établir quels événements une personne a vécus. Les données de recherche doivent être évaluées à la lumière de la qualité des sources, de l’ordre temporel et des explications alternatives."
+            ]
+          },
+          {
+            "title": "De la description individuelle à la perspective des services",
+            "paragraphs": [
+              "Dans un cas fictif de service d’aide, les chercheurs peuvent examiner si l’aide est effectivement accessible, si les ressources nécessaires sont disponibles et si l’autonomie de la personne touchée est protégée. Un contact enregistré avec un service n’équivaut pas à une sécurité documentée.",
+              "Décrivez les informations dont un chercheur a besoin pour évaluer un tel service de soutien. Ce matériel pédagogique ne doit pas remplacer l’évaluation de la sécurité, les investigations ni l’appréciation juridique des preuves dans des situations réelles."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Les deux perspectives portent sur les épreuves et les possibilités d’action et permettent d’étudier l’importance des conditions extérieures.",
+        "difference": "Le modèle d’évaluation cognitive du stress examine notamment la perception des exigences et des ressources. La perspective du contrôle coercitif analyse les configurations documentées d’actes nuisibles et de restrictions, ainsi que la responsabilité des personnes qui les commettent.",
+        "synthesis": "La recherche peut étudier comment les changements dans l’accès effectif au soutien et aux ressources sont liés aux possibilités d’action perçues. Les changements du vécu ne peuvent jamais remplacer une évaluation de la sécurité effective ou de la responsabilité.",
+        "question": "L’évaluation d’un service fictif montre qu’un participant rapporte moins de stress. Cela documente-t-il la cessation des actes de contrôle ?",
+        "model_answer": "Non. La tension ressentie et les actes documentés doivent être étudiés séparément. La sécurité effective et l’accès au soutien constituent des questions distinctes ; les mesures psychologiques ne tranchent ni la responsabilité ni les questions juridiques."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Épreuves et documentation",
+        "stages": [
+          {
+            "evidence": "Une évaluation fictive de service examine les actes de contrôle rapportés et l’accès au soutien avant et après la fin d’une relation.",
+            "prompt": "Quels éléments doivent rester analytiquement distincts ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Uniquement le degré de détresse visible.",
+                "feedback": "La détresse visible peut avoir de nombreuses explications et ne documente pas les actes."
+              },
+              {
+                "label": "Les actes documentés, la sécurité effective et la tension ressentie.",
+                "feedback": "Cela préserve la distinction entre conditions extérieures, vécu et responsabilité."
+              },
+              {
+                "label": "Si la personne présente la réaction correcte.",
+                "feedback": "Il n’existe aucune réaction obligatoire permettant d’établir si des épreuves ont eu lieu."
+              }
+            ]
+          },
+          {
+            "evidence": "Après un certain temps, moins de stress est rapporté, mais les informations sur la sécurité restent incomplètes.",
+            "prompt": "Quelle conclusion est scientifiquement défendable ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Les actes de contrôle ont définitivement cessé.",
+                "feedback": "La diminution du stress ne suffit pas à établir un changement de la sécurité effective."
+              },
+              {
+                "label": "Les témoignages antérieurs de la personne étaient donc inexacts.",
+                "feedback": "Une modification de la tension ne réfute pas les expériences ou événements antérieurs."
+              },
+              {
+                "label": "Signaler la modification du stress et préciser que la sécurité effective reste à établir.",
+                "feedback": "Cela distingue les résultats de la documentation et évite les conclusions cliniques ou juridiques."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quels éléments sont des actes documentés et lesquels décrivent des réactions ?",
+          "Quelles informations sur la sécurité effective et l’autonomie manquent ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tvangskontroll_transfer_01",
+          "prompt": "Un dossier de recherche fictif contient plusieurs restrictions documentées de l’autonomie d’une personne au fil du temps. Que peut éclairer l’analyse de ces configurations ?",
+          "options": [
+            "Comment des actes et des conditions répétés peuvent restreindre l’autonomie.",
+            "Une décision juridique sans autre évaluation.",
+            "Un diagnostic clinique fondé uniquement sur la liste des événements."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. L’analyse éclaire la manière dont des actes et des conditions répétés peuvent restreindre l’autonomie. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit d’étudier comment des actes et des conditions répétés peuvent restreindre l’autonomie.",
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit d’étudier comment des actes et des conditions répétés peuvent restreindre l’autonomie."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tvangskontroll_critical_01",
+          "prompt": "Une étude ne dispose que de relevés d’événements isolés et souhaite examiner des restrictions durables de l’autonomie. Que lui manque-t-il particulièrement ?",
+          "options": [
+            "Davantage de relevés isolés sans ordre temporel ni contexte.",
+            "Des informations sur les configurations au fil du temps, le contexte, les conséquences et l’accès au soutien.",
+            "Une évaluation de la personnalité fondée sur la catégorie attribuée aux événements."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. L’analyse des configurations exige des données temporelles et contextuelles ; elle ne tranche pas les questions cliniques ou juridiques.",
+            "L’analyse des configurations exige des données temporelles et contextuelles ; elle ne tranche pas les questions cliniques ou juridiques.",
+            "Reconsidérez les limites de l’étude. L’analyse des configurations exige des données temporelles et contextuelles ; elle ne tranche pas les questions cliniques ou juridiques."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognitiv_terapi",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kognitiv_terapi",
+      "title": "Thérapie cognitive : modèle, méthode et efficacité",
+      "goal": "Distinguer les modèles explicatifs cognitifs, les méthodes cliniques et les données probantes sur l’efficacité.",
+      "case": "Un groupe de recherche fictif compare une description de la thérapie cognitive avec une étude de traitement et une synthèse de recherches.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Qu’étudie le modèle cognitif ?",
+          "options": [
+            "Uniquement la physiologie, sans lien avec le comportement.",
+            "Un type fixe de personnalité.",
+            "Les relations entre interprétations, pensées, émotions et actions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le modèle porte sur plusieurs processus interdépendants.",
+            "Il ne classe pas les personnes en types.",
+            "L’interaction entre ces processus est centrale."
+          ]
+        },
+        {
+          "prompt": "De quoi faut-il tenir compte pour évaluer l’efficacité ?",
+          "options": [
+            "De la question de recherche, de la méthode et du groupe de comparaison.",
+            "Uniquement du nom du traitement.",
+            "De l’hypothèse que tout le monde réagit de manière identique."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les études d’efficacité doivent être interprétées en fonction de leur protocole et de leurs participants.",
+            "Le nom d’une méthode ne renseigne pas sur l’ampleur de son effet.",
+            "Les résultats peuvent varier selon les situations et les groupes."
+          ]
+        },
+        {
+          "prompt": "Que ne prouve pas, à lui seul, un résultat thérapeutique positif ?",
+          "options": [
+            "Que le résultat peut être étudié.",
+            "Que les changements de pensées étaient l’unique cause de l’amélioration.",
+            "Que la méthode de l’étude est pertinente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le résultat est précisément un élément que l’étude peut relever.",
+            "L’efficacité et les mécanismes d’action constituent des questions de recherche distinctes.",
+            "La méthode importe pour l’interprétation."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Des observations cliniques au modèle",
+            "paragraphs": [
+              "Les premières recherches cliniques de Beck ont décrit le contenu des pensées de patients souffrant de dépression et proposé des relations entre les évaluations de soi, les interprétations et les émotions. Ellis a développé une tradition distincte dans laquelle l’interprétation et l’évaluation des événements occupaient une place centrale.",
+              "Un modèle cognitif offre une manière de formuler des mécanismes possibles. Il n’implique pas que les émotions difficiles résultent toujours de pensées erronées ni que les facteurs biologiques et sociaux puissent être omis de l’analyse scientifique."
+            ]
+          },
+          {
+            "title": "La différence entre modèle et méthode",
+            "paragraphs": [
+              "Les thérapies cognitivo-comportementales regroupent différentes méthodes thérapeutiques comportant des éléments cognitifs et comportementaux. Un exemple pédagogique fictif peut illustrer plusieurs interprétations d’une situation sans demander aux apprenants de déterminer le traitement nécessaire à une personne réelle.",
+              "Une étude observationnelle historique du contenu des pensées répond à des questions différentes de celles d’un essai répartissant les participants entre plusieurs conditions thérapeutiques. Ce dernier peut étudier des différences de résultats, mais n’explique pas nécessairement leur mécanisme sous-jacent."
+            ]
+          },
+          {
+            "title": "Que peut démontrer la recherche sur les traitements ?",
+            "paragraphs": [
+              "Des revues systématiques, telles que l’analyse des TCC pour la dépression de Cuijpers et ses collègues, synthétisent des essais menés dans différentes conditions. Comprendre les résultats exige notamment de tenir compte du groupe de comparaison, des variations entre études et du risque de biais.",
+              "Une amélioration après le traitement ne prouve pas en elle-même que les changements de pensées ont précédé ceux des émotions. Formulez une question de recherche sur l’ordre temporel de ces changements et distinguez-la de la question de l’efficacité globale du traitement."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://doi.org/10.1080/00221309.1958.9710170",
+          "https://www.sciencedirect.com/science/article/pii/0165032781900240"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykoanalyse",
+        "shared": "Les deux traditions ont développé des modèles explicatifs et des méthodes thérapeutiques susceptibles d’être étudiés scientifiquement. Les traitements cognitifs et psychodynamiques contemporains disposent de leurs propres programmes de recherche empirique.",
+        "difference": "La thérapie cognitive étudie notamment les interprétations, le contenu des pensées et le comportement. Les traditions psychodynamiques examinent notamment les configurations relationnelles et le traitement des émotions. Les théories historiques de Freud ne se confondent pas avec les traitements psychodynamiques contemporains.",
+        "synthesis": "Une étude thérapeutique peut examiner les résultats des deux approches, tandis que les études de mécanismes doivent mesurer les changements dans les processus proposés par chaque modèle. Une efficacité comparable n’implique pas des mécanismes identiques.",
+        "question": "Deux groupes de traitement présentent une amélioration comparable. Le chercheur a-t-il ainsi confirmé les deux modèles causaux, cognitif et psychanalytique ?",
+        "model_answer": "Non. Le résultat concerne les effets mesurés dans les conditions de l’étude. La mise à l’épreuve des mécanismes exige des mesures distinctes, un ordre temporel et la prise en compte des explications concurrentes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Efficacité ou mécanisme ?",
+        "stages": [
+          {
+            "evidence": "Un essai contrôlé fictif observe de meilleurs résultats dans un groupe recevant un traitement cognitif que dans le groupe témoin.",
+            "prompt": "Quelle question reste ouverte ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Si le mécanisme cognitif proposé explique le changement.",
+                "feedback": "Un effet sur un résultat ne prouve pas automatiquement le mécanisme théorique."
+              },
+              {
+                "label": "Si l’étude comportait un groupe témoin.",
+                "feedback": "La condition témoin est déjà précisée dans le protocole fictif."
+              },
+              {
+                "label": "Si le traitement est identique à toutes les autres thérapies.",
+                "feedback": "Cette question ne découle pas de manière pertinente du résultat."
+              }
+            ]
+          },
+          {
+            "evidence": "Le contenu des pensées et l’humeur changent approximativement au même moment.",
+            "prompt": "Comment approfondir l’étude du mécanisme ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Supposer que les pensées ont nécessairement changé en premier.",
+                "feedback": "Des mesures simultanées n’établissent pas cet ordre temporel."
+              },
+              {
+                "label": "Mesurer les deux processus à plusieurs reprises et envisager des explications alternatives.",
+                "feedback": "Cela peut éclairer l’ordre temporel sans prouver à lui seul la causalité."
+              },
+              {
+                "label": "Déclarer inutile toute recherche sur l’efficacité.",
+                "feedback": "La recherche sur les mécanismes et celle sur l’efficacité répondent à des questions pertinentes différentes."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelle est la différence entre une situation, une interprétation et une réponse observée ?",
+          "Qu’est-ce que cette note ne permet pas d’établir sur la causalité ou l’efficacité thérapeutique ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_01",
+          "prompt": "Une étude observe une amélioration après un traitement d’orientation cognitive. Que faut-il pour étudier pourquoi le changement s’est produit ?",
+          "options": [
+            "Supposer que les changements de pensées en étaient nécessairement l’unique cause.",
+            "Des hypothèses précises sur les processus et des données permettant de départager les mécanismes possibles.",
+            "Utiliser le résultat positif comme preuve de toutes les affirmations du modèle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il faut des hypothèses précises sur les processus et des données permettant de départager les mécanismes possibles.",
+            "Exact. Il faut des hypothèses précises sur les processus et des données permettant de départager les mécanismes possibles. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il faut des hypothèses précises sur les processus et des données permettant de départager les mécanismes possibles."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_critical_01",
+          "prompt": "Deux traitements produisent des résultats comparables dans un essai contrôlé, mais leurs théories décrivent des mécanismes d’action différents. Que faut-il approfondir ?",
+          "options": [
+            "Retenir le mécanisme du traitement développé en premier.",
+            "Conclure que les deux théories décrivent nécessairement exactement le même mécanisme.",
+            "Des mesures de processus et des prédictions permettant de départager les mécanismes, avec des conditions de contrôle pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Des résultats thérapeutiques comparables ne permettent pas nécessairement de départager des mécanismes explicatifs concurrents.",
+            "Reconsidérez les limites de l’étude. Des résultats thérapeutiques comparables ne permettent pas nécessairement de départager des mécanismes explicatifs concurrents.",
+            "Des résultats thérapeutiques comparables ne permettent pas nécessairement de départager des mécanismes explicatifs concurrents."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
