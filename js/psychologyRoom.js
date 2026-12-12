@@ -2299,6 +2299,7 @@
     setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail" data-lesson-root>
       <div class="psychology-room-eyebrow">PSYKOAKADEMIET · ${module.level==="advanced"?"FORDYPNING":"GRUNNMODUL"}</div><h3>${escapeHtml(module.title)}</h3>
       <p>${escapeHtml(module.goal)}</p>
+      ${renderChapterIllustration(module.chapter)}
       <div class="psyko-lesson-navigation" data-lesson-navigation>
         <div class="psyko-lesson-top"><button type="button" class="psychology-room-primary" data-lesson-mode aria-pressed="false">Start fagreise →</button><span data-lesson-position aria-live="polite" hidden></span></div>
         <div data-lesson-controls hidden><progress data-lesson-progress aria-label="Posisjon i fagreisen" max="1" value="1"></progress><div class="psyko-lesson-controls"><button type="button" data-lesson-prev>← Forrige</button><label>Gå til steg<select data-lesson-select></select></label><button type="button" data-lesson-next>Neste →</button></div></div>
@@ -2634,7 +2635,7 @@
       '<div class="psychology-room-kicker">Psykoteori · ' + escapeHtml(chapter?.title || "Psykologi") + '</div>' +
       '<h3>' + escapeHtml(theory.title) + '</h3><p class="psychology-room-muted">' +
       escapeHtml(theory.founders || "") + ' · ' + escapeHtml(reading.period || theory.period || "") + '</p>' +
-      information + comparisonHtml + phenomenaHtml + sourcesHtml +
+      renderChapterIllustration(theory.chapter_id) + information + comparisonHtml + phenomenaHtml + sourcesHtml +
       '<section class="psychology-room-theory-source"><h4>Fordypning i psykologifagverket</h4>' +
       '<p>Kortet er en innføring. Les hele fagkapittelet for forskning, historikk og kildegrunnlag.</p>' +
       '<div class="psychology-room-theory-links"><a class="psychology-room-fagverk-link" href="' +
@@ -3043,6 +3044,38 @@
     });
   }
 
+
+  // Editorial vectors: symbolic chapter identities, not evidence or clinical models.
+  function renderChapterIllustration(id) {
+    const illustrations={
+      "fagtradisjoner-teori-og-sinnet":["#cbb8ef","<circle cx='160' cy='72' r='36'/><circle cx='116' cy='72' r='36'/><circle cx='204' cy='72' r='36'/><path d='M68 125h184' stroke-dasharray='3 7'/>"],
+      "kognisjon-folelser-og-atferd":["#9ddbd1","<path d='M80 105L160 30L240 105Z'/><circle cx='80' cy='105' r='20'/><circle cx='160' cy='30' r='20'/><circle cx='240' cy='105' r='20'/><circle cx='160' cy='80' r='12'/>"],
+      "utvikling-oppvekst-og-laring":["#e2c391","<path d='M55 115Q100 115 100 88T160 65T225 35H265'/><circle cx='55' cy='115' r='10'/><circle cx='100' cy='88' r='13'/><circle cx='160' cy='65' r='16'/><circle cx='225' cy='35' r='19'/>"],
+      "sosialpsykologi-normalitet-og-stigma":["#e5b4cd","<path d='M80 40L160 115L240 40M80 40H240M80 40L75 115H245L240 40'/><circle cx='80' cy='40' r='18'/><circle cx='240' cy='40' r='18'/><circle cx='160' cy='115' r='18'/><circle cx='75' cy='115' r='10'/><circle cx='245' cy='115' r='10'/>"],
+      "traume-krise-resiliens-og-omsorg":["#adc8ed","<path d='M45 92Q85 20 125 92T205 92T275 92'/><path d='M45 112Q85 40 125 112T205 112T275 112' opacity='.35'/><path d='M45 60H275M45 125H275' stroke-dasharray='4 7' opacity='.35'/>"],
+      "psykisk-helse-institusjoner-og-behandling":["#b8d7a4","<path d='M80 115V65L160 28L240 65V115Z'/><path d='M125 115V80H195V115M145 49H175M160 34V64'/><circle cx='160' cy='80' r='10'/>"]
+    };
+    if(!Object.hasOwn(illustrations,id))return "";
+    const [color,art]=illustrations[id];
+    return `<div class="psyko-chapter-art" data-chapter-art="${id}" style="--psyko-art-color:${color}" aria-hidden="true"><svg viewBox="0 0 320 150" focusable="false"><g class="psyko-art-orbit" fill="none" stroke="currentColor" stroke-width="1" opacity=".2"><ellipse cx="160" cy="75" rx="125" ry="56"/><ellipse cx="160" cy="75" rx="105" ry="45" transform="rotate(-14 160 75)"/></g><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${art}</g></svg></div>`;
+  }
+
+  // These diagrams summarize the existing phenomenon entries; they are schematic,
+  // not measurements, causal claims, or assessments of the person viewing them.
+  function renderPhenomenonIllustration(id) {
+    const diagrams={
+      tankelesing:{labels:["Det som ble sagt","Min tolkning"],caption:"En tolkning er ikke det samme som det som faktisk ble sagt.",art:"<rect x='30' y='32' width='100' height='56' rx='14'/><path d='M48 88v12l18-12M57 52h46M57 66h33'/><path d='M145 60h30' stroke-dasharray='4 5'/><ellipse cx='240' cy='60' rx='50' ry='30'/><text x='240' y='69' text-anchor='middle' fill='currentColor' stroke='none' font-size='26'>?</text>"},
+      alt_eller_ingenting_tenkning:{labels:["Total fiasko","Full suksess"],caption:"Mellom ytterpunktene finnes nyanser som lett kan falle bort.",art:"<path d='M42 62H278' opacity='.45'/><circle cx='42' cy='62' r='17' fill='currentColor'/><circle cx='278' cy='62' r='17' fill='currentColor'/><circle cx='101' cy='62' r='7' opacity='.5'/><circle cx='160' cy='62' r='7' opacity='.5'/><circle cx='219' cy='62' r='7' opacity='.5'/>"},
+      bekreftelsesbias:{labels:["Tegn som støtter","Tegn som utfordrer"],caption:"Se etter både støtte og motbevis, ikke bare det som passer med den første tolkningen.",art:"<circle cx='80' cy='58' r='40'/><path d='M60 58l12 12 26-28' stroke-width='4'/><circle cx='240' cy='58' r='40' stroke-dasharray='5 5'/><path d='M230 47l20 22m0-22-20 22'/><path d='M130 58h60' opacity='.4'/>"},
+      ruminasjon:{labels:["Samme tema","Mulig neste steg"],caption:"Grubling kan gjenta det samme temaet uten at det fører til problemløsning.",art:"<path d='M105 22a40 40 0 1 1-29 12m0 0v18m0-18h18'/><path d='M160 64h100m-14-12 14 12-14 12' stroke-dasharray='5 5'/><circle cx='274' cy='64' r='10'/>"},
+      spotlight_effekten:{labels:["Min opplevelse","Andres oppmerksomhet"],caption:"Opplevelsen av å bli lagt merke til kan være sterkere enn oppmerksomheten andre faktisk gir.",art:"<path d='M48 12L17 106H143L112 12Z' fill='currentColor' opacity='.15'/><circle cx='80' cy='60' r='15'/><circle cx='210' cy='38' r='13'/><circle cx='260' cy='64' r='13'/><circle cx='195' cy='90' r='13'/><path d='M210 38l-18-15m68 41 18 3m-83 23-8 18' opacity='.65'/>"},
+      arbeidsminne:{labels:["Informasjon i øyeblikket","Ytre støtte"],caption:"Arbeidsminnet holder og bruker informasjon i øyeblikket. Ytre støtte kan avlaste.",art:"<rect x='25' y='25' width='100' height='70' rx='16'/><circle cx='50' cy='60' r='9'/><circle cx='75' cy='60' r='9'/><circle cx='100' cy='60' r='9'/><path d='M140 60h40' stroke-dasharray='4 5'/><rect x='195' y='20' width='100' height='80' rx='10'/><path d='M215 42h60m-60 18h60m-60 18h40'/>"}
+    };
+    if(!Object.hasOwn(diagrams,id))return "";
+    const d=diagrams[id];
+    return `<figure class="psyko-phenomenon-art" data-phenomenon-art="${id}"><svg viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${d.art}</g></svg><div class="psyko-phenomenon-labels"><span>${escapeHtml(d.labels[0])}</span><span>${escapeHtml(d.labels[1])}</span></div><figcaption><small>Prinsippskisse</small> ${escapeHtml(d.caption)}</figcaption></figure>`;
+  }
+
   function renderPhenomenonDetail(item, context = null) {
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
@@ -3053,6 +3086,7 @@
       ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
       <p>${escapeHtml(item.description || "")}</p>
+      ${renderPhenomenonIllustration(item.id)}
       ${renderTags(item.appears_when)}
       ${renderLinkedList("Vanlige tegn", item.common_signs, [])}
       ${renderLinkedList("Spørsmål å undersøke", item.helpful_questions, [])}
