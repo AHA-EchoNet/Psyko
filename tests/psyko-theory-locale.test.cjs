@@ -38,3 +38,23 @@ test("load uses only local public URLs and recovers after failure",async()=>{
  const cached=await api.load("es",base,fetcher,"https://example.test/Psyko/");
  assert.equal(cached,result);
 });
+
+const phenomena=read("data/psychology/psychology_phenomena.json").phenomena;
+for(const code of api.codes)test("integrates 26 translated phenomena: "+code,()=>{
+ const before=JSON.stringify(phenomena);
+ const bundle=api.combinePhenomena(code,phenomena,api.phenomenonPaths(code).map(read));
+ assert.equal(bundle.byId.size,26);
+ for(const item of bundle.phenomena){
+  const original=phenomena.find(t=>t.id===item.id);
+  for(const k of ["related_tools","related_tests","related_exercises","category"])assert.deepEqual(item[k],original[k]);
+  assert.ok(item.description.trim());assert.ok(item.helpful_questions.length);
+ }
+ assert.equal(JSON.stringify(phenomena),before);
+});
+test("rejects missing and modified phenomenon records",()=>{
+ const files=api.phenomenonPaths("es").map(read);
+ assert.throws(()=>api.combinePhenomena("es",phenomena,files.slice(1)));
+ files[0].phenomena[0].related_tools=["unknown"];
+ assert.throws(()=>api.combinePhenomena("es",phenomena,files));
+ assert.deepEqual(api.phenomenonPaths("../es"),[]);
+});

@@ -324,7 +324,41 @@ function createApi(labels){
    cache.set(code,{base,promise});
    try{return await promise;}catch(e){if(cache.get(code)?.promise===promise)cache.delete(code);throw e;}
  }
- return {codes,paths,strings,combine,load};
+
+ const phenomenonLabels={"en":["Psychological phenomena","Search phenomena","Common signs","Questions to explore","Related tools and readings (Norwegian)"],"fr":["Phénomènes psychologiques","Rechercher des phénomènes","Signes fréquents","Questions à explorer","Outils et lectures associés (norvégien)"],"pt":["Fenómenos psicológicos","Pesquisar fenómenos","Sinais comuns","Questões a explorar","Ferramentas e leituras associadas (norueguês)"],"sw":["Matukio ya kisaikolojia","Tafuta matukio","Dalili za kawaida","Maswali ya kuchunguza","Zana na usomaji unaohusiana (Kinorwe)"],"ar":["الظواهر النفسية","البحث في الظواهر","علامات شائعة","أسئلة للاستكشاف","أدوات وقراءات مرتبطة (بالنرويجية)"],"fa":["پدیده‌های روان‌شناسی","جست‌وجوی پدیده‌ها","نشانه‌های رایج","پرسش‌هایی برای بررسی","ابزارها و مطالعهٔ مرتبط (نروژی)"],"ur":["نفسیاتی مظاہر","مظاہر تلاش کریں","عام نشانیاں","غور کرنے کے سوالات","متعلقہ اوزار اور مطالعہ (نارویجین)"],"ru":["Психологические явления","Поиск явлений","Распространённые признаки","Вопросы для исследования","Связанные инструменты и материалы (норвежский)"],"zh-Hans":["心理现象","搜索心理现象","常见表现","探索问题","相关工具和阅读材料（挪威语）"],"es":["Fenómenos psicológicos","Buscar fenómenos","Señales habituales","Preguntas para explorar","Herramientas y lecturas relacionadas (noruego)"]};
+ const phenomenonCache=new Map();
+ function phenomenonPaths(code){
+   if(!codes.includes(code))return [];
+   const p="data/psychology/locales/"+code+"/";
+   return code==="en"?[p+"psychology_phenomena.json"]:[p+"phenomena-batch-01.json",p+"phenomena-batch-02.json"];
+ }
+ function combinePhenomena(code,base,files){
+   if(!codes.includes(code)||!Array.isArray(base)||base.length!==26||new Set(base.map(t=>t.id)).size!==26||files.length!==phenomenonPaths(code).length)throw Error("Invalid phenomenon catalog");
+   if(files.some(f=>!Array.isArray(f.phenomena)||(code!=="en"&&f.locale!==code)||!nonempty(f.description)||!nonempty(f.safety_note)))throw Error("Invalid phenomenon file");
+   const all=files.flatMap(f=>f.phenomena);
+   if(all.length!==26||new Set(all.map(t=>t.id)).size!==26)throw Error("Incomplete phenomenon translations");
+   const map=new Map(all.map(t=>[t.id,t]));
+   const fields=["title","short","description","history_go_angle"],arrays=["appears_when","common_signs","helpful_questions"];
+   const phenomena=base.map(t=>{
+     const x=map.get(t.id);
+     if(!x||x.category!==t.category||!fields.every(k=>nonempty(x[k]))||!arrays.every(k=>Array.isArray(x[k])&&x[k].length===t[k].length&&x[k].every(nonempty))||!["related_tools","related_tests","related_exercises"].every(k=>equal(x[k],t[k])))throw Error("Phenomenon mismatch "+t.id);
+     return {...t,...Object.fromEntries([...fields,...arrays].map(k=>[k,x[k]]))};
+   });
+   const [title,search,signs,questions,related]=phenomenonLabels[code];
+   return {code,labels:{...strings(code),title,search,signs,questions,related},description:files[0].description,safety:files[0].safety_note,phenomena,byId:new Map(phenomena.map(t=>[t.id,t]))};
+ }
+ async function loadPhenomena(code,base,fetcher,root){
+   if(!codes.includes(code))return null;
+   const cached=phenomenonCache.get(code);if(cached?.base===base)return cached.promise;
+   const promise=Promise.all(phenomenonPaths(code).map(async p=>{
+     const response=await fetcher(root?new URL(p,root).href:p,{cache:"no-cache"});
+     if(!response.ok)throw Error("Phenomenon HTTP "+response.status);
+     return response.json();
+   })).then(files=>combinePhenomena(code,base,files));
+   phenomenonCache.set(code,{base,promise});
+   try{return await promise;}catch(e){if(phenomenonCache.get(code)?.promise===promise)phenomenonCache.delete(code);throw e;}
+ }
+ return {codes,paths,strings,combine,load,phenomenonPaths,combinePhenomena,loadPhenomena};
 }
 const api=createApi(labels);
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.PsykoTheoryLocale=api;

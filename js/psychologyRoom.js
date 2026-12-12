@@ -325,6 +325,7 @@
 
   function setContent(html) {
     theoryLocaleView = null;
+    phenomenonLocaleView = null;
     const overlay = mountApp();
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
@@ -3119,6 +3120,29 @@
 
   // Localized public theory views only. All other workspaces retain Norwegian.
   let theoryLocaleView = null;
+
+  let phenomenonLocaleView = null;
+  function requestPhenomenonLocale(view) {
+    const code=selectedTheoryLocale(), api=window.PsykoTheoryLocale;
+    if(code==="nb"||!api||dataCache?.errors?.phenomena||!api.strings(code))return;
+    api.loadPhenomena(code,dataCache.phenomena,fetch,dataRoot).then(bundle=>{
+      if(phenomenonLocaleView!==view||selectedTheoryLocale()!==code)return;
+      if(view.id)renderPhenomenonDetail(findById(dataCache.phenomena,view.id),view.context,bundle);
+      else renderPhenomenaList(view.fromWorkbench,bundle);
+    }).catch(()=>{
+      if(phenomenonLocaleView!==view||selectedTheoryLocale()!==code)return;
+      const host=document.getElementById("psykorom-content");
+      if(!host||host.querySelector("[data-phenomenon-locale-error]"))return;
+      const notice=document.createElement("p");notice.dataset.phenomenonLocaleError=code;
+      notice.lang=code;notice.dir=api.strings(code).dir;notice.setAttribute("role","status");
+      notice.textContent=api.strings(code).error;host.prepend(notice);
+    });
+  }
+  function phenomenonFrame(bundle,body){
+    if(!bundle)return body;
+    return '<div class="psyko-localized-theory" data-phenomenon-locale="'+escapeHtml(bundle.code)+'" lang="'+escapeHtml(bundle.code)+'" dir="'+bundle.labels.dir+'">'+body+'</div>';
+  }
+
   function selectedTheoryLocale() {
     return window.PsykoLocale?.getCurrent?.() || "nb";
   }
@@ -3145,7 +3169,13 @@
   }
   function refreshTheoryLocale() {
     const view = theoryLocaleView;
-    if (!view) return; // Never redraw a private reflection or other workspace.
+    if (!view) {
+      const p=phenomenonLocaleView;
+      if(!p)return; // Never redraw a private workspace.
+      if(p.id){const item=findById(dataCache?.phenomena||[],p.id);if(item)renderPhenomenonDetail(item,p.context);}
+      else renderPhenomenaList(p.fromWorkbench);
+      return;
+    }
     if (view.id) {
       const theory = findById(dataCache?.theories || [], view.id);
       if (theory) renderTheoryDetail(theory, view.returnTo);
@@ -3918,18 +3948,22 @@
     });
   }
 
-  function renderPhenomenaList(fromWorkbench = false) {
+  function renderPhenomenaList(fromWorkbench = false, bundle = null) {
+    if(bundle?.code!==selectedTheoryLocale())bundle=null;
+    const l=bundle?.labels;
     fromWorkbench = fromWorkbench === true;
     setActiveSection("phenomena", "phenomena");
-    const phenomena = dataCache?.phenomena || [];
-    const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
-    setContent(shell(`${backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>Fenomenleksikon</h3><p class="psychology-room-muted">Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.</p></section>${dataCache?.errors?.phenomena ? "" : directorySearch("Søk i fenomenene")}<section class="psychology-room-list psyko-compact-directory">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`));
+    const phenomena = bundle?.phenomena || dataCache?.phenomena || [];
+    const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next" lang="nb" dir="ltr"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
+    setContent(shell(phenomenonFrame(bundle,`${bundle?localizedBack(bundle,fromWorkbench?"workbench":"home"):backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>${escapeHtml(l?.title||"Fenomenleksikon")}</h3><p class="psychology-room-muted">${escapeHtml(bundle?.description||"Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.")}</p></section>${dataCache?.errors?.phenomena ? "" : directorySearch(l?.search||"Søk i fenomenene")}<section class="psychology-room-list psyko-compact-directory">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`)));
+    phenomenonLocaleView={id:null,fromWorkbench};
+    if(!bundle)requestPhenomenonLocale(phenomenonLocaleView);
     bindBack();
     bindDirectorySearch("[data-phenomenon-id]");
     document.querySelectorAll("[data-phenomenon-id]").forEach((button) => {
       button.addEventListener("click", () => {
         const item = findById(phenomena, button.dataset.phenomenonId);
-        if (item) renderPhenomenonDetail(item, fromWorkbench ? { type: "workbench" } : null);
+        if (item) renderPhenomenonDetail(findById(dataCache.phenomena,item.id), fromWorkbench ? { type: "workbench" } : null,bundle);
       });
     });
   }
@@ -3966,29 +4000,35 @@
     return `<figure class="psyko-phenomenon-art" data-phenomenon-art="${id}"><svg viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${d.art}</g></svg><div class="psyko-phenomenon-labels"><span>${escapeHtml(d.labels[0])}</span><span>${escapeHtml(d.labels[1])}</span></div><figcaption><small>Prinsippskisse</small> ${escapeHtml(d.caption)}</figcaption></figure>`;
   }
 
-  function renderPhenomenonDetail(item, context = null) {
+  function renderPhenomenonDetail(item, context = null, bundle = null) {
+    if(bundle?.code!==selectedTheoryLocale())bundle=null;
+    const original=findById(dataCache?.phenomena||[],item.id)||item;
+    item=bundle?.byId.get(original.id)||original;
+    const l=bundle?.labels;
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
     const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "phenomena");
-    setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
-      <div class="psychology-room-kicker">${escapeHtml(item.category || "fenomen")}</div>
+    setContent(shell(phenomenonFrame(bundle,`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail" data-localized-phenomenon-id="${escapeHtml(item.id)}">
+      <div class="psychology-room-kicker">${escapeHtml(l?.title||item.category||"fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
-      ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
+      ${context?.type === "workbench" ? '<p class="psychology-room-privacy" lang="nb" dir="ltr">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
       <p>${escapeHtml(item.description || "")}</p>
-      ${renderPhenomenonIllustration(item.id)}
+      ${bundle?`<div lang="nb" dir="ltr">${renderPhenomenonIllustration(item.id)}</div>`:renderPhenomenonIllustration(item.id)}
       ${renderTags(item.appears_when)}
-      ${renderLinkedList("Vanlige tegn", item.common_signs, [])}
-      ${renderLinkedList("Spørsmål å undersøke", item.helpful_questions, [])}
-      <section class="psychology-room-next"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
+      ${renderLinkedList(l?.signs||"Vanlige tegn", item.common_signs, [])}
+      ${renderLinkedList(l?.questions||"Spørsmål å undersøke", item.helpful_questions, [])}
+      ${bundle?`<h4>${escapeHtml(l.related)}</h4>`:""}<section class="psychology-room-next" lang="nb" dir="ltr"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
       ${renderRelatedActions("Prøv et refleksjonsverktøy", item.related_tools, dataCache?.tools || [], "tool")}
       ${renderRelatedActions("Prøv en kort øvelse", item.related_exercises, dataCache?.exercises || [], "exercise")}
       ${renderRelatedActions("Undersøk en innsjekk", item.related_tests, dataCache?.tests || [], "test")}
       </section>
       ${item.history_go_angle ? `<p class="psychology-room-guidance">${escapeHtml(item.history_go_angle)}</p>` : ""}
-      ${renderTheoryCrossLinks(item)}
-      ${dataCache?.phenomenaSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.phenomenaSafetyNote)}</p>` : ""}
-      </article>`));
+      <div lang="nb" dir="ltr">${renderTheoryCrossLinks(original)}</div>
+      ${(bundle?.safety||dataCache?.phenomenaSafetyNote) ? `<p class="psychology-room-safety-note">${escapeHtml(bundle?.safety||dataCache.phenomenaSafetyNote)}</p>` : ""}
+      </article>`)));
+    phenomenonLocaleView={id:original.id,context};
+    if(!bundle)requestPhenomenonLocale(phenomenonLocaleView);
     bindBack();
     document.querySelectorAll("[data-psych-related]").forEach((button) => {
       button.addEventListener("click", () => {
