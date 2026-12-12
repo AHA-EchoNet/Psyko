@@ -1,0 +1,175 @@
+{
+  "locale": "pt",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "A psicologia como ciência",
+      "goal": "Distinguir a mensuração, a teoria e as conclusões válidas.",
+      "case": "Uma escola utiliza um novo questionário. Os estudantes dão respostas aproximadamente iguais em duas ocasiões, mas ninguém examinou se o questionário realmente mede o que a escola pretende medir.",
+      "questions": [
+        {
+          "prompt": "O que respostas consistentes nos indicam principalmente?",
+          "options": [
+            "Que a medida pode ser fidedigna.",
+            "Que o questionário é válido para fins diagnósticos.",
+            "Que todos os estudantes têm as mesmas características."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A estabilidade é uma forma de fidedignidade.",
+            "A validade exige evidências próprias.",
+            "Propriedades de mensuração semelhantes não significam que as pessoas sejam iguais."
+          ]
+        },
+        {
+          "prompt": "O que deve ser investigado em seguida?",
+          "options": [
+            "Apenas a rapidez com que os estudantes respondem.",
+            "Se a interpretação do escore é válida para a finalidade pretendida.",
+            "Se todos os escores são altos."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A rapidez, por si só, não demonstra validade.",
+            "A validade diz respeito à fundamentação da interpretação e do uso.",
+            "Escores altos não provam que o construto pretendido está sendo medido."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Da característica à mensuração",
+            "paragraphs": [
+              "Construtos psicológicos, como concentração e motivação, não podem ser observados diretamente em uma pessoa. Por isso, pesquisadores selecionam indicadores observáveis, como respostas a tarefas. Um escore é o resultado dessa operacionalização, e não a própria característica. Dois instrumentos distintos podem enfatizar aspectos diferentes do mesmo construto.",
+              "Uma distinção importante é entre fidedignidade, que diz respeito à consistência, e validade, que diz respeito ao grau em que as evidências sustentam determinada interpretação e uso. Um escore estável não é necessariamente um escore pertinente."
+            ]
+          },
+          {
+            "title": "Como avaliar uma medida?",
+            "paragraphs": [
+              "Imagine dois termômetros que sempre indicam cinco graus a mais. Eles podem produzir resultados consistentes, mas a discrepância torna as medidas enganosas. Essa analogia ilustra por que a estabilidade, sozinha, é insuficiente; os construtos psicológicos também são mais complexos do que a temperatura.",
+              "Cronbach e Meehl relacionaram a validade de construto à teoria e às relações esperadas. Considere com quais outras medidas um questionário de concentração deveria se relacionar, de quais deveria se distinguir e como a linguagem e o formato das tarefas poderiam influenciar as respostas."
+            ]
+          },
+          {
+            "title": "Interprete o resultado de forma crítica",
+            "paragraphs": [
+              "No exemplo fictício da escola, um questionário que produz respostas consistentes é apenas um primeiro passo. É preciso justificar a finalidade pretendida, examinar possíveis fontes de erro e avaliar a equidade do instrumento para os grupos que o utilizam.",
+              "Formule uma afirmação que o resultado poderia sustentar e outra que exige mais informações. Delimitar o que os dados de mensuração realmente nos informam é uma competência científica importante."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Ambas as perspectivas utilizam medidas sistemáticas para investigar características que não podem ser observadas diretamente. Um padrão entre múltiplas respostas pode fornecer uma base para uma descrição teórica.",
+        "difference": "O Modelo dos Cinco Grandes Fatores propõe cinco dimensões amplas de traços. A psicometria investiga se determinado instrumento realmente sustenta essa interpretação para a finalidade e a amostra em questão.",
+        "synthesis": "Um modelo de traços pode gerar hipóteses sobre quais itens deveriam covariar. A pesquisa de validade pode questionar o modelo quando essas relações não são encontradas ou quando o instrumento mede algo diferente do pretendido.",
+        "question": "Um novo questionário de personalidade produz respostas muito consistentes. Por que isso, por si só, não prova que ele mede as dimensões do Modelo dos Cinco Grandes Fatores?",
+        "model_answer": "A consistência diz respeito à fidedignidade. Também são necessárias evidências sobre a estrutura dos traços, as relações com outras medidas pertinentes e a fundamentação da interpretação para o uso pretendido."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Colocando um questionário à prova",
+        "stages": [
+          {
+            "evidence": "A escola encontra escores estáveis em um teste destinado à seleção.",
+            "prompt": "O que deve ser investigado primeiro?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Aplicar o teste a mais estudantes.",
+                "feedback": "Uma amostra maior pode melhorar a precisão, mas não estabelece o que os escores medem."
+              },
+              {
+                "label": "Examinar a validade e a equidade para a finalidade pretendida.",
+                "feedback": "Isso vincula a avaliação à interpretação e ao uso efetivos dos escores."
+              },
+              {
+                "label": "Utilizar os escores porque são estáveis.",
+                "feedback": "A estabilidade, por si só, não estabelece a validade de uma decisão de seleção."
+              }
+            ]
+          },
+          {
+            "evidence": "Os escores covariam com a velocidade de leitura, mas a finalidade pretendida é medir a concentração.",
+            "prompt": "Como você procederia?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tratar a velocidade de leitura e a concentração como equivalentes.",
+                "feedback": "A covariação não torna dois construtos idênticos."
+              },
+              {
+                "label": "Rejeitar toda mensuração psicológica.",
+                "feedback": "Um instrumento inadequado não invalida todos os métodos de mensuração."
+              },
+              {
+                "label": "Investigar se a habilidade de leitura influencia involuntariamente a medida.",
+                "feedback": "Isso fornece uma hipótese específica de validade que pode ser investigada por meio de tarefas alternativas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "O que realmente observei e o que apenas inferi?",
+          "Quais outras observações poderiam questionar minha interpretação inicial?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "Um instrumento produz resultados quase idênticos em duas ocasiões, mas talvez avalie a velocidade de leitura em vez da atenção. O que o pesquisador deve investigar?",
+          "options": [
+            "Se o instrumento mede o que é pertinente para sua finalidade, apesar de ser estável.",
+            "Se a repetição, sozinha, prova que a atenção está sendo medida.",
+            "Se uma terceira medida idêntica torna desnecessária a questão da validade."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. É preciso investigar se o instrumento mede o que é pertinente para sua finalidade, apesar de ser estável. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar se o instrumento mede o que é pertinente para sua finalidade, apesar de ser estável.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso investigar se o instrumento mede o que é pertinente para sua finalidade, apesar de ser estável."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "Um questionário de concentração apresenta alta correlação teste-reteste. Os escores também se correlacionam fortemente com a velocidade de leitura. Qual é a melhor próxima etapa?",
+          "options": [
+            "Aumentar o número de repetições sem investigar o que o escore representa.",
+            "Investigar se o escore distingue concentração de habilidade de leitura utilizando medidas independentes de ambas.",
+            "Excluir todos os participantes com baixa velocidade de leitura e interpretar a estabilidade como validade."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. A estabilidade não basta: é preciso investigar explicações concorrentes sobre o que a medida avalia.",
+            "A estabilidade não basta: é preciso investigar explicações concorrentes sobre o que a medida avalia.",
+            "Reconsidere os limites da investigação. A estabilidade não basta: é preciso investigar explicações concorrentes sobre o que a medida avalia."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}
