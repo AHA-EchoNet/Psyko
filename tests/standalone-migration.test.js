@@ -321,3 +321,22 @@ test('academy route follows authored chapter order and existing completion recor
  assert.deepEqual(partial.ordered.map(m=>m.id),ids.slice(0,2));
  assert.equal(partial.next.id,ids[1]);
 });
+
+test('guided mastery quiz repeats only unmastered questions for every module',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const data=JSON.parse(fs.readFileSync('data/psychology/psykoakademiet.json','utf8'));
+ const helper=source.slice(source.indexOf('  function createAcademyQuizState('),source.indexOf('  function bindGuidedAcademyQuiz('));
+ const make=new Function(helper+'return createAcademyQuizState;')();
+ for(const m of data.modules){
+   const q=m.questions,s=make(q);
+   assert.equal(s.advance(),false);assert.equal(s.answer(-1),null);
+   for(let i=0;i<q.length;i++){
+     assert.equal(s.snapshot().index,i);
+     assert.equal(s.answer(i===0?(q[i].correct+1)%q[i].options.length:q[i].correct).correct,i!==0);
+     assert.equal(s.answer(q[i].correct),null);assert.equal(s.advance(),true);
+   }
+   assert.equal(s.snapshot().index,0);assert.equal(s.snapshot().round,2);
+   assert.equal(s.snapshot().length,1);assert.equal(s.snapshot().mastered,q.length-1);
+   assert.equal(s.answer(q[0].correct).correct,true);assert.equal(s.snapshot().done,true);assert.equal(s.advance(),false);
+ }
+});
