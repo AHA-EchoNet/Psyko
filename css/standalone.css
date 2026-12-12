@@ -464,3 +464,18 @@ button { cursor: pointer; }
 @media(max-width:360px) {
   .psykorom-app .psychology-room-footer button { font-size: 10.5px; }
 }
+
+/* Academy 8: a curriculum route, not another catalogue of text cards. */
+.psyko-study-route { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 24px; margin:24px 0; }
+.psyko-study-route button { display:flex; align-items:center; gap:14px; min-width:0; min-height:90px; padding:12px 8px; border:0; border-bottom:1px solid var(--psyche-border); color:var(--psyche-text); background:transparent; text-align:left; font:inherit; }
+.psyko-study-route button:hover,.psyko-study-route button[aria-current=step] { background:#19283c; border-radius:9px; }
+.psyko-study-route button[aria-current=step] .psyko-study-number { background:#244c50; color:#a7f1e5; border-color:#83e0d6; }
+.psyko-study-number { display:grid; place-items:center; flex:0 0 44px; width:44px; height:44px; border-radius:50%; border:1px solid #435879; color:#b9d4ff; font-weight:700; }
+.psyko-study-route button > span:last-child { display:grid; gap:7px; min-width:0; flex:1; overflow-wrap:anywhere; }
+.psyko-study-route strong { font-size:16px; line-height:1.3; }
+.psyko-study-route small { color:var(--psyche-muted); }
+.psyko-study-route progress { width:100%; height:6px; accent-color:#83e0d6; }
+.psykorom-app [data-study-chapter] { scroll-margin-top:20px; }
+.psykorom-app [data-study-completion] { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.psykorom-app [data-study-completion][hidden] { display:none!important; }
+@media(max-width:640px) { .psyko-study-route { grid-template-columns:minmax(0,1fr); } }
