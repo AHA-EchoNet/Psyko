@@ -419,3 +419,17 @@ button { cursor: pointer; }
 .psyko-lesson-guided>section h4,.psyko-lesson-guided>form h4{font-size:clamp(22px,3vw,32px);line-height:1.2;margin-top:0;}
 .psyko-lesson-guided>[hidden],.psyko-lesson-navigation [hidden]{display:none!important;}
 @media(max-width:520px){.psyko-lesson-controls{gap:8px;grid-template-columns:1fr 1fr;}.psyko-lesson-controls label{grid-column:1/-1;grid-row:1;}.psyko-lesson-controls button{grid-row:2;}}
+
+/* 2.7: lightweight, original vector graphics; no image requests or personal inference. */
+.psyko-chapter-art,.psyko-phenomenon-art{margin:20px 0;overflow:hidden;min-width:0;border-radius:20px;background:radial-gradient(ellipse at 50% 40%,#ffffff0e,transparent 70%),#20222e;color:var(--psyko-art-color,#9ddbd1);}
+.psyko-chapter-art{display:grid;place-items:center;min-height:100px;}
+.psyko-chapter-art svg{display:block;width:100%;max-width:440px;max-height:175px;}
+.psyko-phenomenon-art{padding:16px 18px;}
+.psyko-phenomenon-art svg{display:block;width:100%;max-width:480px;margin:auto;}
+.psyko-phenomenon-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:center;font-size:14px;font-weight:600;overflow-wrap:anywhere;}
+.psyko-phenomenon-art figcaption{max-width:65ch;margin:16px auto 0;color:#d8dce7;font-size:14px;line-height:1.55;}
+.psyko-phenomenon-art figcaption small{display:block;color:#b0bacb;margin-bottom:4px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;}
+.psyko-art-orbit{transform-origin:160px 75px;animation:psyko-orbit-reveal .6s ease-out both;}
+@keyframes psyko-orbit-reveal{from{opacity:0;transform:scale(.9);}to{opacity:.2;transform:scale(1);}}
+@media(prefers-reduced-motion:reduce){.psyko-art-orbit{animation:none;}}
+@media(max-width:480px){.psyko-chapter-art svg{max-height:120px;}.psyko-phenomenon-art{padding:12px;}.psyko-phenomenon-labels{font-size:13px;}}
