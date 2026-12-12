@@ -346,3 +346,26 @@ test('topic profile resolves only canonical curriculum links and separates pract
  assert.equal(status(exams,[{...pass(exams[0]),exam_signature:'bad'}])[0].passed,false);
  const incomplete=build(a.study_program,a.modules.map((m,i)=>i?m:{...m,questions:[]}));assert.equal(status(incomplete,[])[0].available,false);
  });
+
+test('competency atlas derives 24 badges and ten aggregate proofs only from valid current passes',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyLevelExams('),end=source.indexOf('  function getAcademyLevelStatus(',start);
+ const atlasStart=source.indexOf('  function academyCompetencyAtlas('),atlasEnd=source.indexOf('  function getAcademyCompetencyAtlas(',atlasStart);
+ const {build,status,atlas}=vm.runInNewContext(source.slice(start,end)+source.slice(atlasStart,atlasEnd)+'\n({build:academyLevelExams,status:academyLevelStatus,atlas:academyCompetencyAtlas})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ let state=atlas(status(exams,[]));
+ assert.equal(state.available,true);assert.equal(state.badges.length,24);assert.equal(state.areas.length,6);assert.equal(state.levels.length,4);assert.equal(state.earned,0);
+ assert.equal(new Set([...state.badges,...state.areas,...state.levels].map(r=>r.id)).size,34);
+ state=atlas(status(exams,exams.slice(0,4).map(pass)));
+ assert.equal(state.earned,4);assert.equal(state.areas.filter(r=>r.passed).length,1);assert.equal(state.levels.filter(r=>r.passed).length,0);
+ state=atlas(status(exams,exams.filter(e=>e.rank===1).map(pass)));
+ assert.equal(state.earned,6);assert.equal(state.areas.filter(r=>r.passed).length,0);assert.equal(state.levels.filter(r=>r.passed).length,1);
+ state=atlas(status(exams,exams.map(pass)));
+ assert.equal(state.earned,24);assert.equal(state.areas.filter(r=>r.passed).length,6);assert.equal(state.levels.filter(r=>r.passed).length,4);
+ const revised=exams.map((e,i)=>i===0?{...e,questions:[{...e.questions[0],prompt:'Revised question'},...e.questions.slice(1)]}:e);
+ state=atlas(status(revised,exams.map(pass)));assert.equal(state.earned,20);assert.equal(state.areas.filter(r=>r.passed).length,5);assert.equal(state.levels.filter(r=>r.passed).length,0);
+ assert.equal(atlas(status(exams,[]).slice(1)).available,false);
+ const duplicate=status(exams,[]);duplicate[1]=duplicate[0];assert.equal(atlas(duplicate).available,false);
+ state=atlas(status(exams,[]).map((r,i)=>i===1?{...r,available:true,unlocked:true,passed:true}:r));assert.equal(state.earned,0);
+});

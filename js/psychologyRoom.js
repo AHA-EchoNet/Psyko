@@ -388,6 +388,7 @@
         else if (target === "tutor") renderAcademyTutor();
         else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
+        else if (target === "competency-atlas") renderAcademyCompetencyAtlas();
         else if (target === "level-exams") renderAcademyLevelExams();
         else if (target === "academy") renderAcademy();
         else if (target === "theories") renderTheoryList();
@@ -2341,11 +2342,63 @@
   function getAcademyLevelStatus(){
     return academyLevelStatus(academyLevelExams(dataCache?.academyStudy,dataCache?.academyModules||[]),readJson(STORAGE_KEYS.sessions,[]));
   }
+
+  // Atlas awards are derived from current sequential level passes, never separately saved.
+  function academyCompetencyAtlas(rows){
+    const chapters=["fagtradisjoner-teori-og-sinnet","kognisjon-folelser-og-atferd","utvikling-oppvekst-og-laring","sosialpsykologi-normalitet-og-stigma","traume-krise-resiliens-og-omsorg","psykisk-helse-institusjoner-og-behandling"];
+    const levels=["recall","transfer","critical","comparison"];
+    const valid=Array.isArray(rows)&&rows.length===24&&new Set(rows.map(r=>r.id)).size===24&&chapters.every(ch=>levels.every((level,i)=>rows.filter(r=>r.chapter===ch&&r.level===level&&r.rank===i+1&&r.id==="level_exam_"+ch+"_"+level).length===1));
+    if(!valid)return {available:false,badges:[],areas:[],levels:[],earned:0,total:24};
+    const badges=chapters.flatMap((ch,areaIndex)=>levels.map((level,i)=>{
+      const r=rows.find(r=>r.chapter===ch&&r.level===level);
+      const passed=r.available===true&&r.unlocked===true&&r.passed===true&&r.total>0&&levels.slice(0,i).every(prev=>rows.some(p=>p.chapter===ch&&p.level===prev&&p.available===true&&p.unlocked===true&&p.passed===true&&p.total>0));
+      return {...r,areaIndex,passed};
+    }));
+    const areas=chapters.map((chapter,areaIndex)=>{
+      const members=badges.filter(r=>r.chapter===chapter),earned=members.filter(r=>r.passed).length;
+      return {id:"atlas_area_"+chapter,chapter,title:members[0].chapterTitle,areaIndex,earned,total:4,passed:earned===4};
+    });
+    const levelAwards=levels.map((level,i)=>{
+      const members=badges.filter(r=>r.level===level),earned=members.filter(r=>r.passed).length;
+      return {id:"atlas_level_"+level,level,rank:i+1,title:members[0].levelTitle,earned,total:6,passed:earned===6};
+    });
+    return {available:true,badges,areas,levels:levelAwards,earned:badges.filter(r=>r.passed).length,total:24};
+  }
+  function getAcademyCompetencyAtlas(){return academyCompetencyAtlas(getAcademyLevelStatus());}
+  // Original vector insignia; six area symbols and four numbered rank rings.
+  function academyAtlasInsignia(areaIndex,rank,passed){
+    const palette=["#475569","#0369a1","#0f766e","#7e22ce","#b45309","#9f1239"];
+    const symbols=[
+      '<path d="M21 28h22M21 35h22M24 21h16M25 42h14"/>',
+      '<circle cx="24" cy="26" r="4"/><circle cx="40" cy="26" r="4"/><circle cx="32" cy="40" r="4"/><path d="M28 26h8M26 30l4 6M38 30l-4 6"/>',
+      '<path d="M22 42l10-21 10 21M25 35h14"/><path d="M20 45h24"/>',
+      '<circle cx="23" cy="27" r="5"/><circle cx="41" cy="27" r="5"/><path d="M16 43c0-10 14-10 14 0M34 43c0-10 14-10 14 0M30 33h4"/>',
+      '<path d="M32 19l14 7v10c0 9-14 15-14 15S18 45 18 36V26z"/><path d="M25 35l5 5 10-12"/>',
+      '<path d="M32 20v24M20 32h24"/><circle cx="32" cy="32" r="13"/>'
+    ];
+    const color=passed?(palette[areaIndex]||"#334155"):"#64748b";
+    const symbol=symbols[areaIndex]||'<path d="M22 32l7 7 14-14"/>';
+    const rankText=Number.isInteger(rank)&&rank>=1&&rank<=4?String(rank):"✓";
+    return `<svg data-atlas-insignia aria-hidden="true" width="64" height="72" viewBox="0 0 64 72" xmlns="http://www.w3.org/2000/svg"><path d="M17 45l-2 23 17-8 17 8-2-23" fill="${color}" opacity=".65"/><circle cx="32" cy="31" r="28" fill="${color}"/><circle cx="32" cy="31" r="23" fill="none" stroke="white" stroke-width="1.5" opacity=".85"/><g fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${symbol}</g><circle cx="49" cy="52" r="12" fill="${color}" stroke="white" stroke-width="2"/><text x="49" y="56" fill="white" text-anchor="middle" font-size="12" font-weight="bold">${rankText}</text></svg>`;
+  }
+  function renderAcademyCompetencyAtlas(){
+    setActiveSection("academy","academy");
+    const atlas=getAcademyCompetencyAtlas();
+    const cert=(item,kind)=>`<article class="psychology-room-list-item" data-atlas-certificate="${escapeHtml(item.id)}" data-atlas-earned="${item.passed}">${academyAtlasInsignia(item.areaIndex??-1,item.rank,item.passed)}<strong>${escapeHtml(item.title)}</strong><span>${item.earned} av ${item.total} ${kind==="area"?"nivåer":"fagområder"} bestått</span><progress aria-label="${escapeHtml(item.title)}" max="${item.total}" value="${item.earned}"></progress>${item.passed?`<details data-atlas-proof><summary>Vis internt kompetansebevis</summary><h5>PsykoAkademiet · ${escapeHtml(item.title)}</h5><p>${kind==="area"?"Alle fire faglige nivåer i dette fagområdet er bestått.":"Dette nivået er bestått i alle seks fagområder."}</p><p>Lokalt, egenregistrert og ikke identitetsverifisert. Ikke en formell utdanning, grad eller klinisk kvalifikasjon.</p></details>`:"<span>Ikke oppnådd ennå</span>"}</article>`;
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-competency-atlas><h3>Kompetanseatlas</h3><p>Samle faglige merker ved å bestå nivåprøver. Bevisene beregnes fra gjeldende prøveresultater, ikke private refleksjoner. Tidligere kapittelbevis beholdes uendret.</p>${atlas.available?`<p data-atlas-count>${atlas.earned} av 24 nivåmerker</p><progress aria-label="Nivåmerker" max="24" value="${atlas.earned}"></progress><p data-atlas-area-count>${atlas.areas.filter(a=>a.passed).length} av 6 fagområdebevis</p><p data-atlas-level-count>${atlas.levels.filter(a=>a.passed).length} av 4 overordnede nivåbevis</p>`:"<p>Kompetanseatlaset er ikke tilgjengelig før alle seks fagområder har gyldige nivåprøver.</p>"}</section>${atlas.available?atlas.areas.map(a=>`<section class="psychology-room-section"><h4>${escapeHtml(a.title)}</h4><div class="academy-grid">${atlas.badges.filter(r=>r.chapter===a.chapter).map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-atlas-badge="${escapeHtml(r.id)}" data-atlas-earned="${r.passed}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(r.areaIndex,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.levelTitle)}</strong><span>${r.passed?"Oppnådd":r.unlocked?"Tilgjengelig":"Låst"}</span><span>${r.total} spørsmål${r.unlocked?" · Åpne prøve →":""}</span></button>`).join("")}</div></section>`).join("")+`<section class="psychology-room-section"><h4>Fagområdebevis</h4><div class="academy-grid">${atlas.areas.map(a=>cert(a,"area")).join("")}</div></section><section class="psychology-room-section"><h4>Overordnede nivåbevis</h4><div class="academy-grid">${atlas.levels.map(a=>cert(a,"level")).join("")}</div></section>`:""}`));
+    bindBack();
+    document.querySelectorAll("[data-atlas-badge]").forEach(button=>button.addEventListener("click",()=>{
+      const id=button.dataset.atlasBadge;
+      const exam=findById(academyLevelExams(dataCache?.academyStudy,dataCache?.academyModules||[]),id);
+      if(exam&&getAcademyLevelStatus().some(r=>r.id===id&&r.unlocked))renderAcademyExam(exam,"competency-atlas");
+    }));
+  }
+
   function renderAcademyLevelSummary(){
     const rows=getAcademyLevelStatus();
     if(!rows.length)return "";
     const earned=rows.filter(r=>r.passed).length;
-    return `<section class="psychology-room-section" data-level-certification><h4>Faglige nivåmerker</h4><p data-level-count>${earned} av ${rows.length} nivåmerker oppnådd</p><progress aria-label="Nivåmerker oppnådd" max="${rows.length}" value="${earned}"></progress><p>Fire nivåprøver per fagområde. Bestå alle oppgaver på ett nivå for å åpne neste. Dette er interne, lokale læringsmerker, ikke en formell kvalifikasjon. Tidligere kapittelmerker påvirkes ikke.</p><button type="button" class="psychology-room-primary" data-open-level-exams>Åpne nivåprøver →</button></section>`;
+    return `<section class="psychology-room-section" data-level-certification><h4>Faglige nivåmerker</h4><p data-level-count>${earned} av ${rows.length} nivåmerker oppnådd</p><progress aria-label="Nivåmerker oppnådd" max="${rows.length}" value="${earned}"></progress><p>Fire nivåprøver per fagområde. Bestå alle oppgaver på ett nivå for å åpne neste. Dette er interne, lokale læringsmerker, ikke en formell kvalifikasjon. Tidligere kapittelmerker påvirkes ikke.</p><button type="button" class="psychology-room-primary" data-open-level-exams>Åpne nivåprøver →</button><button type="button" class="psychology-room-back" data-open-competency-atlas>Åpne kompetanseatlas →</button></section>`;
   }
   function renderAcademyLevelExams(){
     setActiveSection("academy","academy");
@@ -2579,6 +2632,7 @@
     document.querySelectorAll("[data-study-review]").forEach(button=>button.addEventListener("click",()=>{const m=findById(modules,button.dataset.studyReview);if(m)renderAcademyModule(m,"academy");}));
     document.querySelector("[data-open-lab]")?.addEventListener("click", renderLaboratory);
     document.querySelector("[data-open-level-exams]")?.addEventListener("click",renderAcademyLevelExams);
+    document.querySelector("[data-open-competency-atlas]")?.addEventListener("click",renderAcademyCompetencyAtlas);
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
@@ -4769,6 +4823,7 @@
     getProfile,
     getAcademyMastery,
     getAcademyLevelStatus,
+    getAcademyCompetencyAtlas,
     getAcademyProgramCompetency,
     getAcademyLearningPlan,
     getAcademySpacedReview,

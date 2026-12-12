@@ -600,6 +600,40 @@ for(const [name,engine,options] of [
    await page.locator('[data-psych-back="academy"]').click();
    assert.match(await page.locator('[data-level-count]').innerText(),/^1 av 24/);
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
+   const atlasBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-open-competency-atlas]').click();
+   assert.equal(await page.locator('[data-atlas-badge]').count(),24);
+   assert.equal(await page.locator('[data-atlas-badge][data-atlas-earned="true"]').count(),1);
+   assert.equal(await page.locator('[data-atlas-certificate]').count(),10);
+   assert.equal(await page.locator('[data-atlas-proof]').count(),0);
+   assert.equal(await page.locator('[data-atlas-insignia]').count(),34);
+   assert.match(await page.locator('[data-atlas-count]').innerText(),/^1 av 24/);
+   assert.ok(await page.locator('[data-atlas-badge]').nth(2).isDisabled());
+   await page.locator('[data-atlas-badge]').nth(1).click();
+   assert.ok(await page.locator('#academy-exam-form').isVisible());
+   await page.locator('[data-psych-back="competency-atlas"]').click();
+   assert.ok(await page.locator('[data-competency-atlas]').isVisible());
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),atlasBefore);
+   // Seed all current level passes only for the isolated test, then verify the complete atlas.
+   await page.evaluate(data=>{
+    const key=window.PsychologyRoom.storageKeys.sessions,rows=JSON.parse(localStorage.getItem(key));
+    for(const ch of data.study_program.chapters)for(const [level,field] of [['recall','questions'],['transfer','transfer_questions'],['critical','critical_questions'],['comparison','comparison_questions']]){
+     const id='level_exam_'+ch.chapter+'_'+level;
+     if(rows.some(r=>r.source_id===id))continue;
+     const qs=ch.module_ids.flatMap(id=>data.modules.find(m=>m.id===id)[field].map(q=>[q.prompt,q.options,q.correct,id]));
+     rows.push({id:'test_'+id,type:'academy_exam_pass',source_id:id,title:'Test',reflection:'',insight_points:0,score:qs.length,total:qs.length,exam_signature:JSON.stringify(qs),created_at:'2026-01-01T00:00:00.000Z'});
+    }
+    localStorage.setItem(key,JSON.stringify(rows));
+   },academyData);
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-open-competency-atlas]').click();
+   assert.equal(await page.locator('[data-atlas-badge][data-atlas-earned="true"]').count(),24);
+   assert.equal(await page.locator('[data-atlas-certificate][data-atlas-earned="true"]').count(),10);
+   assert.equal(await page.locator('[data-atlas-proof]').count(),10);
+   await page.locator('[data-atlas-proof] summary').first().click();
+   assert.match(await page.locator('[data-atlas-proof]').first().innerText(),/ikke identitetsverifisert/);
+   await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-exams]').click();
 
    await page.evaluate(before=>{const key=window.PsychologyRoom.storageKeys.sessions;if(before===null)localStorage.removeItem(key);else localStorage.setItem(key,before);},examBefore);
