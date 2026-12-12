@@ -13,7 +13,11 @@ test('all practice steps and path days provide valid selectable answers', () => 
   const tools = read('cbt_tools').tools;
   const paths = read('psychology_paths').paths;
   for (const item of exercises) for (const step of item.steps) checkChoices(step.choices);
-  for (const item of tools) for (const step of item.steps) checkChoices(step.choices);
+  for (const item of tools) {
+    for (const step of item.steps) checkChoices(step.choices);
+    assert.equal(item.reflection_choices.length, item.reflection_questions.length);
+    for (const choices of item.reflection_choices) checkChoices(choices);
+  }
   for (const path of paths) for (const day of path.days) {
     assert.ok(day.choice_question.trim());
     checkChoices(day.choices);
@@ -35,4 +39,18 @@ test('advanced study questions have distinct choices, valid keys and explanation
   }
   const counts = [0, 1, 2].map(i => tasks.filter(t => t.correct === i).length);
   assert.ok(Math.max(...counts) - Math.min(...counts) <= 1);
+});
+
+test('each study chapter has an explained multiple-choice synthesis', () => {
+  const chapters = read('psykoakademiet').study_program.chapters;
+  assert.equal(chapters.length, 6);
+  for (const chapter of chapters) {
+    const task = chapter.reflection_choice;
+    assert.ok(task.prompt.trim() && task.feedback.trim());
+    assert.equal(task.options.length, 3);
+    assert.equal(new Set(task.options).size, 3);
+    assert.ok(task.options.every(v => typeof v === 'string' && v.trim()));
+    assert.ok(Number.isInteger(task.correct) && task.correct >= 0 && task.correct < 3);
+    assert.ok(chapter.reflection.trim());
+  }
 });

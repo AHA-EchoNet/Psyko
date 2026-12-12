@@ -5576,7 +5576,17 @@
         ],
         "reflection": "Velg en oppdiktet observasjon og forklar hvordan to fagtradisjoner ville undersøke den. Skill mellom observasjon, fortolkning og etterprøvbar hypotese.",
         "exam_id": "exam_fagtradisjoner-teori-og-sinnet",
-        "order": 1
+        "order": 1,
+        "reflection_choice": {
+          "prompt": "En elev velger stadig samme oppgave. Hvordan kan to fagtradisjoner undersøke observasjonen?",
+          "options": [
+            "Registrer valget, formuler ulike hypoteser om konsekvenser og opplevd mening, og undersøk hva som støtter dem.",
+            "Bruk elevens valg som tilstrekkelig dokumentasjon på ett bestemt motiv.",
+            "Velg den teorien som beskriver eleven mest overbevisende uten å prøve alternative forklaringer."
+          ],
+          "correct": 0,
+          "feedback": "Observasjonen må skilles fra fortolkningene. Alternative hypoteser må kunne undersøkes."
+        }
       },
       {
         "chapter": "kognisjon-folelser-og-atferd",
@@ -5596,7 +5606,17 @@
         ],
         "reflection": "Lag et fiktivt forsøksoppsett der to ulike fortolkninger av en hendelse gir ulike forventninger til atferd. Beskriv en relevant kontrollbetingelse.",
         "exam_id": "exam_kognisjon-folelser-og-atferd",
-        "order": 2
+        "order": 2,
+        "reflection_choice": {
+          "prompt": "Hvordan kan et forsøk undersøke om ulike fortolkninger av samme hendelse påvirker forventninger til atferd?",
+          "options": [
+            "Sammenlign forskjellige hendelser og forskjellige fortolkninger uten kontroll.",
+            "Bruk samme hendelse, varier fortolkningen systematisk og inkluder en sammenlignbar kontrollbetingelse.",
+            "Be deltakerne beskrive forventningene etter forsøket uten å registrere betingelsene."
+          ],
+          "correct": 1,
+          "feedback": "Ved å holde hendelsen konstant og variere fortolkningen kan man bedre skille effekten fra andre forskjeller."
+        }
       },
       {
         "chapter": "utvikling-oppvekst-og-laring",
@@ -5616,7 +5636,17 @@
         ],
         "reflection": "Planlegg et oppdiktet undervisningsopplegg. Forklar hvordan du ville målt ferdighet, senere retensjon og motivasjon separat, uten å klassifisere elevene som typer.",
         "exam_id": "exam_utvikling-oppvekst-og-laring",
-        "order": 3
+        "order": 3,
+        "reflection_choice": {
+          "prompt": "Hvilke mål skiller ferdighet, retensjon og motivasjon i et undervisningsforsøk?",
+          "options": [
+            "Bruk én tilfredshetsskår til å vurdere alle tre.",
+            "Mål prestasjonen rett etter undervisningen og bruk den også som motivasjonsmål.",
+            "Mål selvstendig utførelse, gjenhenting etter et tidsintervall og motivasjon separat."
+          ],
+          "correct": 2,
+          "feedback": "De tre utfallene er ulike og trenger egne indikatorer. Ingen av dem gir grunnlag for faste personetiketter."
+        }
       },
       {
         "chapter": "sosialpsykologi-normalitet-og-stigma",
@@ -5635,7 +5665,17 @@
         ],
         "reflection": "Beskriv et fiktivt fellesskap der noen deltar sjeldnere enn andre. Foreslå data som kan skille gruppenormer, tilgangsbarrierer og subjektive erfaringer.",
         "exam_id": "exam_sosialpsykologi-normalitet-og-stigma",
-        "order": 4
+        "order": 4,
+        "reflection_choice": {
+          "prompt": "Noen deltar sjeldnere i et fellesskap. Hvilke data skiller gruppenormer, adgang og subjektive erfaringer?",
+          "options": [
+            "Kartlegg normer, faktiske adgangsvilkår og deltakernes opplevelser separat.",
+            "Bruk antall besøk som direkte mål på både tilhørighet og adgang.",
+            "Undersøk bare erfaringene til de hyppigste deltakerne."
+          ],
+          "correct": 0,
+          "feedback": "Deltakelse alene viser ikke hvilke barrierer eller erfaringer som ligger bak. Separate mål reduserer sammenblanding."
+        }
       },
       {
         "chapter": "traume-krise-resiliens-og-omsorg",
@@ -5655,7 +5695,17 @@
         ],
         "reflection": "Skisser en evaluering av hjelpetilbud etter en oppdiktet naturhendelse. Skill faktisk tilgang, opplevd trygghet og utvikling over tid; oppgaven er ikke en individuell helsevurdering.",
         "exam_id": "exam_traume-krise-resiliens-og-omsorg",
-        "order": 5
+        "order": 5,
+        "reflection_choice": {
+          "prompt": "Hvordan bør et hjelpetilbud etter en fiktiv naturhendelse evalueres?",
+          "options": [
+            "Bruk antall åpne tjenester som eneste mål på trygghet.",
+            "Undersøk faktisk tilgang, opplevd trygghet og utvikling på flere tidspunkter separat.",
+            "Bruk gjennomsnittlig stress etter hendelsen til å fastslå alle innbyggernes behov."
+          ],
+          "correct": 1,
+          "feedback": "Tilgang, trygghet og endring over tid må holdes atskilt. Resultatene er ikke en individuell helsevurdering."
+        }
       },
       {
         "chapter": "psykisk-helse-institusjoner-og-behandling",
@@ -5677,7 +5727,17 @@
         ],
         "reflection": "Sammenlign to fiktive tjenesteforløp. Beskriv hvilke opplysninger som trengs om behandling, medvirkning, relasjon og faktisk oppfølging, uten å gi individuelle behandlingsråd.",
         "exam_id": "exam_psykisk-helse-institusjoner-og-behandling",
-        "order": 6
+        "order": 6,
+        "reflection_choice": {
+          "prompt": "Hvilket datagrunnlag gir en faglig sammenligning av to fiktive tjenesteforløp?",
+          "options": [
+            "Sammenlign antall planlagte konsultasjoner og anta at de er gjennomført.",
+            "Bruk sluttresultatet alene til å vurdere både relasjon og medvirkning.",
+            "Registrer behandling, opplevd medvirkning, samarbeidsrelasjon og faktisk oppfølging separat."
+          ],
+          "correct": 2,
+          "feedback": "Planlagt og gjennomført hjelp kan avvike. Flere informasjonskilder trengs for å sammenligne forløpene uten individuelle behandlingsråd."
+        }
       }
     ]
   },
