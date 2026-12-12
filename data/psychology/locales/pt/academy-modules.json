@@ -3567,6 +3567,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Consciência e espaço de trabalho global",
+      "goal": "Distinguir processamento de informações, relato consciente e explicação teórica.",
+      "case": "Em um experimento fictício, são utilizados símbolos mascarados apresentados brevemente. Os pesquisadores comparam impressões relatadas, desempenho na tarefa e atividade cerebral.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que o modelo do espaço de trabalho procura explicar?",
+          "options": [
+            "Quando as informações se tornam disponíveis para várias tarefas e para o relato.",
+            "Que toda atividade cerebral é consciente.",
+            "Que uma única medida cerebral explica toda experiência."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A disponibilidade das informações para várias tarefas é central ao modelo.",
+            "O processamento pode ocorrer sem consciência relatada.",
+            "Uma única medida não fornece uma teoria abrangente da consciência."
+          ]
+        },
+        {
+          "prompt": "Por que comparar vários tipos de medida?",
+          "options": [
+            "Para substituir os relatos dos participantes por suposições.",
+            "Para testar hipóteses específicas sobre a relação entre processamento e relato.",
+            "Para comprovar que todas as medidas são idênticas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Os relatos fazem parte do material de pesquisa.",
+            "Medidas diferentes podem esclarecer diferentes partes da hipótese.",
+            "As medidas podem divergir e precisam ser interpretadas separadamente."
+          ]
+        },
+        {
+          "prompt": "O que não decorre da ausência de relato sobre um símbolo?",
+          "options": [
+            "Que o relato pode ser investigado.",
+            "Que o experimento envolve uma tarefa específica.",
+            "Que toda experiência e todo processamento estavam certamente ausentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "O relato é uma variável de resultado pertinente.",
+            "O delineamento experimental tem alcance limitado.",
+            "A ausência de relato não constitui evidência conclusiva da ausência de toda experiência."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Experiência e acesso à informação",
+            "paragraphs": [
+              "William James descreveu a experiência consciente como um fluxo, e não como um conjunto de momentos isolados. Pesquisas posteriores distinguiram, entre outros aspectos, a experiência subjetiva da disponibilidade de informações para o relato, a memória e a ação. Essas questões se sobrepõem, mas não são necessariamente idênticas.",
+              "O espaço de trabalho global de Baars é um modelo no qual as informações podem tornar-se disponíveis para vários processos especializados. A variante neuronal investiga como essa disponibilidade pode estar relacionada à atividade em diferentes regiões cerebrais."
+            ]
+          },
+          {
+            "title": "Da teoria ao experimento",
+            "paragraphs": [
+              "Em um experimento de mascaramento, um estímulo visual breve pode ser apresentado junto a outros estímulos que reduzem sua detectabilidade. Os pesquisadores comparam relatos, desempenho nas tarefas e sinais neurais em diferentes condições, entre outras medidas.",
+              "A interpretação das diferenças exige distinguir sinais associados à própria experiência daqueles associados à atenção, à tomada de decisão e ao relato. Essa distinção é precisamente o que torna desafiadora a comparação entre teorias da consciência."
+            ]
+          },
+          {
+            "title": "O que um modelo não resolve",
+            "paragraphs": [
+              "O espaço de trabalho global descreve um possível mecanismo de acesso consciente. Mesmo que um modelo explique por que as informações podem ser utilizadas em várias tarefas, permanecem questões sobre como compreender a experiência subjetiva e como distinguir empiricamente modelos concorrentes.",
+              "Sugira duas explicações diferentes para a ausência de relato em um experimento fictício. A falta de resposta, por si só, não oferece base para determinar se uma pessoa real tem experiência consciente."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Ambas as perspectivas investigam o processamento de informações por meio de tarefas sistemáticas e modelos que precisam ser avaliados à luz de resultados observáveis.",
+        "difference": "A psicologia cognitiva investiga uma ampla variedade de processos, incluindo aqueles que não são relatados conscientemente. O espaço de trabalho global concentra-se mais especificamente em como as informações se tornam amplamente disponíveis para uso coordenado.",
+        "synthesis": "Um modelo de processos cognitivos pode gerar hipóteses sobre desempenho sem relato explícito. Uma teoria da consciência pode também examinar quando as informações se tornam disponíveis para várias tarefas; essa relação exige testes empíricos.",
+        "question": "Um participante apresenta uma pequena diferença de desempenho entre dois estímulos sem relatar tê-los visto. Qual é a distinção pertinente entre as perspectivas?",
+        "model_answer": "O desempenho pode fornecer informações sobre o processamento, enquanto a ausência de relato não estabelece, por si só, a ausência de experiência subjetiva. Investigue as exigências do relato, a atenção e modelos alternativos."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Um símbolo não relatado",
+        "stages": [
+          {
+            "evidence": "Em um experimento fictício, símbolos são apresentados brevemente; os participantes precisam selecionar uma resposta e relatar o que viram.",
+            "prompt": "Qual delineamento fornece as informações mais pertinentes?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Registrar apenas a atividade cerebral.",
+                "feedback": "Os sinais neurais precisam ser interpretados em relação à tarefa e às condições de relato."
+              },
+              {
+                "label": "Perguntar apenas se os participantes estavam concentrados.",
+                "feedback": "A concentração percebida não constitui medida abrangente do processamento de informações."
+              },
+              {
+                "label": "Comparar desempenho, relatos e sinais em diferentes condições.",
+                "feedback": "Isso fornece várias medidas empíricas que podem esclarecer modelos concorrentes."
+              }
+            ]
+          },
+          {
+            "evidence": "Alguns participantes escolhem corretamente com frequência superior ao acaso, mas não relatam ter visto o símbolo.",
+            "prompt": "Qual inferência é mais defensável?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Processamento e relato podem divergir; avalie as medidas e as explicações alternativas.",
+                "feedback": "O resultado pode ser informativo sem resolver todas as questões sobre a experiência subjetiva."
+              },
+              {
+                "label": "O espaço de trabalho global foi definitivamente refutado.",
+                "feedback": "Uma única tarefa não determina a validade de uma teoria inteira."
+              },
+              {
+                "label": "Os participantes não possuem nenhuma experiência consciente.",
+                "feedback": "A ausência de relato sobre um símbolo não sustenta essa conclusão."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Qual é a diferença entre vivenciar uma experiência, relatar uma informação e agir com base nela?",
+          "Sobre quais desses processos realmente disponho de informações?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "Um participante responde a um estímulo sem conseguir relatá-lo posteriormente. O que o pesquisador pode concluir?",
+          "options": [
+            "A ausência de relato comprova a ausência completa de processamento.",
+            "A resposta comprova qual experiência o participante teve.",
+            "Processamento e relato precisam ser distinguidos; o resultado isolado não resolve a questão da experiência subjetiva."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Processamento e relato precisam ser distinguidos; o resultado isolado não resolve a questão da experiência subjetiva.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. Processamento e relato precisam ser distinguidos; o resultado isolado não resolve a questão da experiência subjetiva.",
+            "Correto. Processamento e relato precisam ser distinguidos; o resultado isolado não resolve a questão da experiência subjetiva. Isso aplica o princípio do objetivo de aprendizagem do módulo."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_bevissthet_critical_01",
+          "prompt": "Um modelo prevê que o amplo compartilhamento de informações está associado ao relato. Um experimento mede apenas relatos verbais. Qual é uma limitação?",
+          "options": [
+            "A medida do relato, por si só, não distingue o processamento de informações, a experiência e a capacidade de relatar.",
+            "O relato verbal basta para resolver todas as questões sobre a consciência.",
+            "A ausência de relato torna irrelevantes as demais previsões do modelo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "São necessários vários tipos de medida para testar hipóteses específicas sobre processamento e relato.",
+            "Reconsidere os limites da investigação. São necessários vários tipos de medida para testar hipóteses específicas sobre processamento e relato.",
+            "Reconsidere os limites da investigação. São necessários vários tipos de medida para testar hipóteses específicas sobre processamento e relato."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Processos e modelos cognitivos",
+      "goal": "Avaliar como tarefas podem diferenciar modelos concorrentes de processos cognitivos.",
+      "case": "Dois modelos fictícios de reconhecimento de palavras preveem o mesmo tempo de reação em uma tarefa simples. Os pesquisadores planejam uma nova tarefa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "O que é uma representação mental neste material pedagógico?",
+          "options": [
+            "Um objeto físico diretamente visível no experimento.",
+            "Um conceito teórico utilizado para explicar processos mentais.",
+            "Uma categoria clínica."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uma representação não é diretamente observável como tal objeto.",
+            "Os modelos relacionam processos mentais a resultados observáveis.",
+            "Modelos cognitivos não constituem categorias diagnósticas."
+          ]
+        },
+        {
+          "prompt": "O que ajustes igualmente bons aos mesmos dados podem significar?",
+          "options": [
+            "Que ambos os modelos foram universalmente comprovados.",
+            "Que os dados não têm valor.",
+            "Que a tarefa ainda não permite distinguir os modelos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "O ajuste, por si só, não comprova validade universal.",
+            "Os dados podem sustentar ou restringir hipóteses mesmo quando várias se ajustam a eles.",
+            "Uma nova tarefa com previsões diferentes pode ser informativa."
+          ]
+        },
+        {
+          "prompt": "Como investigar o alcance de um modelo?",
+          "options": [
+            "Testar previsões específicas em outras tarefas e amostras.",
+            "Supor que um experimento abrange todo o pensamento.",
+            "Escolher o modelo com o nome mais convincente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Novas tarefas podem mostrar em quais condições a explicação se sustenta.",
+            "Um único resultado tem alcance limitado.",
+            "Nomes e atratividade não substituem a avaliação empírica."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Processos mentais como questões de pesquisa",
+            "paragraphs": [
+              "A psicologia cognitiva investiga como as pessoas percebem, lembram, compreendem a linguagem e resolvem problemas. O processamento de informações constitui um referencial para formular hipóteses sobre os processos entre uma situação e uma resposta observável, não uma afirmação de que as pessoas funcionam exatamente como computadores.",
+              "As representações mentais são construtos teóricos. Os pesquisadores podem investigá-las indiretamente derivando expectativas sobre as respostas, os erros ou os tempos de reação que um modelo prevê em diferentes condições de tarefa."
+            ]
+          },
+          {
+            "title": "Como comparar modelos de processos",
+            "paragraphs": [
+              "Em um experimento hipotético, dois grupos precisam encontrar uma letra entre outros símbolos. A tarefa pode variar mediante alterações no número de símbolos ou em sua semelhança. Diferenças no tempo de reação e na precisão podem fornecer informações sobre os processos exigidos pela tarefa.",
+              "Um modelo deve explicar várias características dos resultados, não apenas uma média. Se dois modelos preveem o mesmo resultado, é necessário desenvolver outra tarefa na qual produzam expectativas diferentes."
+            ]
+          },
+          {
+            "title": "Do laboratório à vida cotidiana",
+            "paragraphs": [
+              "A obra Cognitive Psychology, de Neisser, publicada em 1967, representa uma contribuição histórica importante para o campo. Desde então, teorias cognitivas se desenvolveram por meio de muitos programas de pesquisa; nenhum modelo isolado abrange todo o pensamento, a experiência ou a interação.",
+              "Descreva como um experimento fictício de memória poderia ser influenciado pela linguagem, pelo conhecimento prévio e pelas instruções da tarefa. Distinga o resultado de uma tarefa de afirmações mais amplas sobre as capacidades cognitivas gerais de uma pessoa."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Ambas as tradições buscam relações sistemáticas entre as condições das tarefas e as ações observáveis. Podem utilizar experimentos controlados como método.",
+        "difference": "O behaviorismo operante descreve, entre outros aspectos, mudanças no comportamento sob diferentes condições de consequência. A psicologia cognitiva também formula hipóteses sobre processos mentais intermediários, como expectativa, atenção e representação.",
+        "synthesis": "Um experimento de aprendizagem pode registrar a frequência com que uma ação é repetida enquanto o pesquisador testa um modelo das expectativas formadas pelo participante. As expectativas precisam ser medidas ou testadas independentemente.",
+        "question": "Dois modelos de aprendizagem preveem a mesma quantidade de respostas corretas. Como os pesquisadores podem distingui-los?",
+        "model_answer": "Derive previsões diferentes para novas condições, por exemplo, quando relações anteriormente aprendidas se modificam. Compare respostas, tempos de reação e padrões de erro onde os modelos geram expectativas diferentes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Dois modelos concorrentes",
+        "stages": [
+          {
+            "evidence": "Dois modelos fictícios de reconhecimento de palavras preveem o mesmo tempo médio de reação.",
+            "prompt": "Como os pesquisadores podem distingui-los?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Repetir a mesma comparação sem alterar nada.",
+                "feedback": "A replicação pode fortalecer o resultado, mas não distinguirá necessariamente os modelos."
+              },
+              {
+                "label": "Derivar previsões diferentes para novas tarefas e padrões de erro.",
+                "feedback": "Isso permite comparar os modelos em condições nas quais preveem resultados diferentes."
+              },
+              {
+                "label": "Escolher o modelo com mais conceitos.",
+                "feedback": "A complexidade não constitui evidência independente do poder explicativo."
+              }
+            ]
+          },
+          {
+            "evidence": "Em uma nova tarefa, o modelo A se ajusta melhor, mas ambos se ajustam à primeira tarefa.",
+            "prompt": "Como você relataria isso?",
+            "best": 2,
+            "options": [
+              {
+                "label": "O modelo B nunca é útil.",
+                "feedback": "O resultado limita seu poder explicativo na nova condição."
+              },
+              {
+                "label": "O modelo A descreve diretamente tudo o que acontece no cérebro.",
+                "feedback": "Um modelo de processos é uma explicação teórica, não uma observação direta de cada mecanismo."
+              },
+              {
+                "label": "O modelo A recebe sustentação relativamente maior na nova tarefa; são necessários testes adicionais.",
+                "feedback": "Isso expressa a evidência comparativa sem exagerar seu alcance."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quais processos mentais diferentes podem ser pertinentes a uma tarefa?",
+          "Qual observação poderia distinguir duas explicações concorrentes?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "Dois modelos de processos explicam igualmente bem os mesmos dados de tempo de reação. Qual seria um próximo experimento informativo?",
+          "options": [
+            "Uma tarefa na qual os modelos fazem previsões testáveis diferentes.",
+            "Apenas repetir a tarefa na qual os modelos fazem previsões idênticas.",
+            "Escolher o modelo com o nome mais conhecido."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correto. Uma tarefa na qual os modelos fazem previsões testáveis diferentes. Isso aplica o princípio do objetivo de aprendizagem do módulo.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso uma tarefa na qual os modelos fazem previsões testáveis diferentes.",
+            "Essa opção apresenta uma conclusão insuficientemente sustentada pelo exemplo. É preciso uma tarefa na qual os modelos fazem previsões testáveis diferentes."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognisjon_critical_01",
+          "prompt": "Um modelo de processos ajustado aos dados com muitos parâmetros livres apresenta melhor ajuste que um modelo mais simples. O que proporcionaria uma comparação mais sólida?",
+          "options": [
+            "Escolher o modelo mais flexível com base no ajuste ao mesmo conjunto de dados.",
+            "Testar previsões em novos dados não utilizados no ajuste, considerando a complexidade dos modelos.",
+            "Comparar apenas o número de conceitos utilizados pelos modelos."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidere os limites da investigação. Um bom ajuste, por si só, não demonstra que o modelo produz melhores previsões novas.",
+            "Um bom ajuste, por si só, não demonstra que o modelo produz melhores previsões novas.",
+            "Reconsidere os limites da investigação. Um bom ajuste, por si só, não demonstra que o modelo produz melhores previsões novas."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
