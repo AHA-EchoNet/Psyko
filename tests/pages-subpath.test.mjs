@@ -37,6 +37,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
     await page.locator('[data-psych-nav="profile"]').click();
+    await page.locator('[data-workspace-id="profile"]').click();
     const form=page.locator('#psychologyPrivateBackupExport');
     await form.locator('[name=password]').fill('synthetic-release-password');
     await form.locator('[name=confirm_password]').fill('synthetic-release-password');

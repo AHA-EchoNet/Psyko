@@ -279,3 +279,25 @@ test('linked archive restoration rolls back quota failure and never overwrites',
  await assert.rejects(api.restoreEncrypted(occupied,file.text,password),e=>e.code==='archive_not_empty');
  assert.equal(occupied.getItem(NOTE),raw[NOTE]);
 });
+
+test('Psyko Design 2.0 retains every feature in focused room navigation',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const css=fs.readFileSync('css/standalone.css','utf8');
+ const home=source.slice(source.indexOf('function renderHome(room'),source.indexOf('function renderTestList()'));
+ const ids=[...home.matchAll(/\{id:"([^"]+)",title:/g)].map(m=>m[1]);
+ assert.deepEqual(ids,['phenomena','theories','academy','library','knowledge','lab','workbench','relationships','tools','exercises','paths','journal','profile','inner-map','life','development']);
+ assert.equal(new Set(ids).size,16);
+ const nav=source.slice(source.indexOf('<nav class="psychology-room-footer"'),source.indexOf('</nav>'));
+ assert.deepEqual([...nav.matchAll(/data-psych-nav="([^"]+)"/g)].map(m=>m[1]),['home','practice','academy','profile']);
+ assert.ok(home.includes('groups[room].items.map(renderTile)'));
+ assert.ok(home.includes('psyko-knowledge-map'));
+ assert.ok(css.includes('.psyko-knowledge-center'));
+ assert.ok(home.includes('data-psyko-room="-1"'));
+ assert.ok(home.includes('data-workspace-id="tests"'));
+ assert.ok(home.includes('ukryptert i nettleseren'));
+ assert.ok(source.includes('practice: () => renderHome(1)'));
+ assert.ok(source.includes('profile: () => renderHome(2)'));
+ assert.ok(css.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
+ assert.ok(css.includes('height:100dvh'));
+ assert.ok(css.includes('overflow-y:auto'));
+});
