@@ -36,8 +36,9 @@ try{
    await page.goto(origin);
    await page.locator('.psyko-portals').waitFor({state:'visible'});
    const home=()=>page.locator('[data-psych-nav="home"]').click();
-   const capture=async(label)=>{
+   const capture=async(label,focusSelector=null)=>{
     await page.evaluate(async()=>{window.scrollTo(0,0);await document.fonts.ready;});
+    if(focusSelector) await page.locator(focusSelector).scrollIntoViewIfNeeded();
     const info=await page.evaluate(()=>{
      const box=el=>{const r=el.getBoundingClientRect();return {left:r.left,top:r.top,right:r.right,bottom:r.bottom,width:r.width,height:r.height};};
      const nav=document.querySelector('.psychology-room-footer');
@@ -54,6 +55,7 @@ try{
     screens.push({file,...info});
    };
    await capture('01-home');
+   await page.locator('[data-room-directory]').click();await capture('00-directory');await home();
    await page.locator('.psyko-portals [data-psyko-room="0"]').click();await capture('02-understand');
    await page.locator('[data-workspace-id="phenomena"]').click();await page.locator('[data-phenomenon-id="bekreftelsesbias"]').click();await capture('03-phenomenon');
    await home();await page.locator('.psyko-portals [data-psyko-room="1"]').click();await capture('04-explore');
@@ -68,7 +70,21 @@ try{
    assert.equal(await page.locator('.psyko-personal-graph circle').count(),3);
    await capture('07-personal-demo');
    await page.locator('[data-psych-nav="academy"]').click();await capture('08-academy');
+   await page.locator('[data-academy-chapter]').first().click();await capture('14-academy-module-list','[data-academy-module]:visible >> nth=0');
    await page.locator('[data-academy-continue]').click();await page.locator('[data-lesson-mode]').click();await capture('09-guided-lesson');
+   await page.locator('[data-psych-nav="profile"]').click();
+   await page.locator('[data-psych-overview-map]').click();
+   await page.locator('[data-map-panel="map"]').click();
+   await page.locator('[data-psych-map-drag="demo-a"]').focus();
+   assert.ok(await page.locator('[data-map-inspector]').isVisible());
+   await capture('10-inner-map');
+   await capture('12-map-selection','[data-map-inspector]');
+   await page.locator('[data-map-theme]').click();
+   await page.locator('.theme-stages [data-theme-stage="synthesis"]').click();
+   await page.locator('#theme-compare-note').selectOption('demo-b');
+   assert.equal(await page.locator('.theme-compare-grid article').count(),2);
+   await capture('11-theme-comparison');
+   await capture('13-comparison-result','.theme-compare-grid');
    assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
    manifest.devices.push({name,screens});
   }finally{await browser.close();}

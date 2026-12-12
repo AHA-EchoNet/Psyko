@@ -465,6 +465,13 @@ button { cursor: pointer; }
   .psykorom-app .psychology-room-footer button { font-size: 10.5px; }
 }
 
+/* Psyko 5.8: theme navigation and read-only comparison. */
+.theme-context-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}.theme-note-switch{margin:16px 0 22px;}.theme-note-controls{display:flex;align-items:center;gap:8px;}.theme-note-controls select{flex:1;min-width:0;width:auto;margin:8px 0;}.theme-note-controls button{min-width:44px;min-height:48px;}.theme-note-controls button:disabled{opacity:.45;cursor:default;}.theme-compare{border-top:1px solid var(--psyche-border);padding:22px 0;margin-top:24px;}.theme-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}.theme-compare-grid article{min-width:0;border-left:2px solid #637eac;padding-left:14px;overflow-wrap:anywhere;}.theme-compare-grid h5{color:var(--psyche-muted);}.theme-compare-grid .theme-field h5{color:var(--psyche-text);}.theme-compare-grid .theme-field p{font-size:15px;}
+@media(max-width:540px){.theme-compare-grid{grid-template-columns:minmax(0,1fr);gap:16px;}.theme-note-controls{gap:5px;}}
+
+/* Psyko 5.9: selected map node, retains the existing six tools. */
+.psyko-map-inspector{margin:12px 0;padding:16px;border-left:3px solid #89b1ff;background:var(--psyche-surface,transparent);overflow-wrap:anywhere;}.psyko-map-inspector[hidden]{display:none!important;}.psyko-map-inspector h4{margin:6px 0 12px;}.psyko-map-inspector small{color:var(--psyche-muted);font-size:12px;}.psyko-map-inspector-actions{display:flex;flex-wrap:wrap;gap:8px;}.psyko-map-inspector-actions button{min-height:44px;}.psychology-room-map-node[aria-pressed=true]{outline:3px solid #89b1ff;outline-offset:3px;}
+
 
 /* Guided reading mode: authored content remains accessible in full-view mode. */
 .psyko-lesson-navigation{display:grid;gap:12px;padding:14px 0;margin:14px 0 22px;border-block:1px solid #ad95754d;scroll-margin-top:12px;}
@@ -742,3 +749,20 @@ button { cursor: pointer; }
 
 /* An empty or discarded workbench draft must not expose the discard action. */
 .psykorom-app [data-workbench-discard][hidden] { display:none !important; }
+
+/* Psyko Academy: compact launcher; module content remains individually accessible. */
+.psyko-academy-hub .academy-intro{margin-bottom:12px;padding:clamp(12px,2vw,22px);}
+.psyko-academy-hub .academy-intro h3{margin:6px 0;font-size:clamp(24px,3vw,34px);}
+.psyko-academy-hub .academy-intro>p{margin:8px 0;}
+.psyko-academy-hub .psyko-study-summary{margin-block:10px;gap:10px;}
+.psyko-academy-hub .psyko-study-summary>div{padding:5px 0;}
+.psyko-academy-privacy{margin-top:12px;color:var(--psyche-muted);font-size:13px;}
+.psyko-academy-area-heading{margin:12px 0 0;font-size:18px;}
+.psyko-academy-hub .psyko-academy-chapters{margin:4px 0 14px;}
+.psyko-academy-hub .psyko-academy-chapters button{min-height:60px;padding:8px;}
+.psykorom-app .psyko-academy-hub .academy-entry-actions{margin:12px 0 18px;gap:6px;}
+.psykorom-app .psyko-academy-hub .academy-entry-actions>button{min-height:48px;padding:8px;gap:8px;font-size:14px;}
+.psyko-academy-hub .psyko-academy-module-list{margin-top:8px;align-content:start;}
+.psyko-academy-hub .academy-module{min-height:70px;padding:10px;}
+@media(min-width:700px){.psyko-academy-hub .academy-entry-actions{grid-template-columns:repeat(3,minmax(0,1fr));}.psyko-academy-hub .academy-entry-actions>[data-open-study]{grid-column:auto;}}
+@media(max-width:400px){.psyko-academy-hub .psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-academy-hub .psyko-academy-chapters button{grid-template-columns:auto minmax(0,1fr);}.psyko-academy-hub .psyko-academy-chapters small{grid-column:2;}.psyko-academy-hub .psyko-academy-chapters progress{grid-column:1/-1;}}
