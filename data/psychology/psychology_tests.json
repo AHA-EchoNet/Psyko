@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "kind": "history_go_psychology_tests",
   "safety_note": "Disse spørsmålene er laget for selvrefleksjon. De er ikke klinisk validerte og kan ikke brukes til å stille diagnose eller måle sykdomsgrad.",
   "tests": [
@@ -38,39 +38,105 @@
         {
           "id": "stress_01_v2",
           "text": "Jeg kjenner meg anspent i situasjoner der det ikke er noe jeg må gjøre.",
-          "dimension": "stress"
+          "dimension": "stress",
+          "follow_up": {
+            "low": "Tenk på en situasjon uten krav. Hvordan kjentes kroppen da?",
+            "mixed": "Når merker du forskjell på spenning og ro?",
+            "high": "I hvilke situasjoner merker du spenning selv uten krav?"
+          }
         },
         {
           "id": "stress_02_v2",
           "text": "Tanker om uferdige oppgaver forstyrrer det jeg holder på med.",
-          "dimension": "stress"
+          "dimension": "stress",
+          "follow_up": {
+            "low": "Hva hjelper deg å holde oppmerksomheten på det du gjør?",
+            "mixed": "Hvilke uferdige oppgaver er lette eller vanskelige å legge bort?",
+            "high": "Hvilke uferdige oppgaver dukker opp mens du gjør noe annet?"
+          }
         },
         {
-          "id": "stress_03",
-          "text": "Jeg føler ansvar for ting jeg egentlig ikke kan kontrollere.",
-          "dimension": "ansvarstrykk"
+          "id": "stress_03_v3",
+          "text": "Jeg føler ansvar for utfallet av situasjoner jeg ikke kan påvirke.",
+          "dimension": "ansvarstrykk",
+          "follow_up": {
+            "low": "Hvordan avgjør du hva du selv kan ta ansvar for?",
+            "mixed": "Hvilken situasjon har gjort det uklart hva som er ditt ansvar?",
+            "high": "Hvilket ansvar kjenner du på uten å kunne påvirke utfallet?"
+          }
         },
         {
           "id": "stress_04_v2",
           "text": "Jeg fortsetter å tenke på dagens krav når jeg forsøker å hvile.",
-          "dimension": "restitusjon"
+          "dimension": "restitusjon",
+          "follow_up": {
+            "low": "Hvordan ser overgangen fra dagens krav til fritid vanligvis ut?",
+            "mixed": "Hva skiller kveldene der du legger kravene bort fra dem der du ikke gjør det?",
+            "high": "Hvilke krav fortsetter å oppta tankene dine når du prøver å hvile?"
+          }
         },
         {
           "id": "stress_05_v2",
           "text": "Jeg har vanskelig for å kjenne meg uthvilt etter en pause.",
-          "dimension": "restitusjon"
+          "dimension": "restitusjon",
+          "follow_up": {
+            "low": "Tenk på en pause du tok nylig. Hvordan kjentes det etterpå?",
+            "mixed": "Hva er forskjellen mellom pauser som hjelper og pauser som ikke gjør det?",
+            "high": "Hva skjer i løpet av pausene der du ikke kjenner deg uthvilt?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Hvilke krav eller oppgaver tar mest plass akkurat nå?",
+        "Tenk på en nylig situasjon: hvilke krav var reelle, og hvilke opplevde du selv?",
         "Hvilke pauser gjør det lettere for deg å legge kravene til side?"
       ],
       "learning_links": {
         "phenomenon_id": "stressrespons",
         "theory_id": "stressvurdering"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "stressprofil_kort_v1_dialogue_1",
+          "title": "Spenning og hvile",
+          "question_ids": [
+            "stress_01_v2",
+            "stress_05_v2"
+          ],
+          "prompts": {
+            "equal": "Tenk på en nylig pause. Hvordan kjentes kroppen før og etter?",
+            "first": "Hva kan skille perioder med spenning fra pausene som likevel gir overskudd?",
+            "second": "Hva påvirker om du blir uthvilt, utover hvordan kroppen kjennes før pausen?"
+          }
+        },
+        {
+          "id": "stressprofil_kort_v1_dialogue_2",
+          "title": "Oppgaver og ansvar",
+          "question_ids": [
+            "stress_02_v2",
+            "stress_03_v3"
+          ],
+          "prompts": {
+            "equal": "Når handler tankene om uferdige oppgaver om eget ansvar, og når handler de om noe annet?",
+            "first": "Hva kan gjøre en uferdig oppgave vanskelig å legge bort, uten at det handler om ansvar?",
+            "second": "Hvilket ansvar kan oppta deg selv når du klarer å konsentrere deg om oppgaven foran deg?"
+          }
+        },
+        {
+          "id": "stressprofil_kort_v1_dialogue_3",
+          "title": "Tankero og restitusjon",
+          "question_ids": [
+            "stress_04_v2",
+            "stress_05_v2"
+          ],
+          "prompts": {
+            "equal": "Når du forsøker å hvile, hva legger du merke til ved tankene og energien din?",
+            "first": "Hva gjør det mulig å hente seg inn selv når dagens krav fremdeles opptar tankene?",
+            "second": "Hva kan påvirke hvilen selv når du ikke tenker så mye på dagens krav?"
+          }
+        }
+      ]
     },
     {
       "id": "grublingsprofil_kort_v1",
@@ -107,39 +173,105 @@
         {
           "id": "grubling_01_v2",
           "text": "Jeg vender tilbake til samme bekymring uten å komme nærmere en løsning.",
-          "dimension": "grubling"
+          "dimension": "grubling",
+          "follow_up": {
+            "low": "Hvordan vet du om det er nyttig å fortsette å tenke på en bekymring?",
+            "mixed": "Når fører bekymringene dine til løsninger, og når gjør de ikke det?",
+            "high": "Hvilket spørsmål forsøker du å løse når den samme bekymringen vender tilbake?"
+          }
         },
         {
           "id": "grubling_02_v2",
           "text": "Jeg fortsetter å analysere en situasjon selv når jeg har nok informasjon til å ta en beslutning.",
-          "dimension": "grubling"
+          "dimension": "grubling",
+          "follow_up": {
+            "low": "Hva legger du vekt på når du skal ta en beslutning?",
+            "mixed": "Hvilke beslutninger trenger mer tid enn andre?",
+            "high": "Hva håper du å finne ut ved å analysere situasjonen enda en gang?"
+          }
         },
         {
           "id": "grubling_03",
           "text": "Når noe går galt, retter jeg raskt kritikken mot meg selv.",
-          "dimension": "selvkritikk"
+          "dimension": "selvkritikk",
+          "follow_up": {
+            "low": "Hvordan snakker du til deg selv når noe går galt?",
+            "mixed": "Hvilke omstendigheter tar du med i vurderingen når noe går galt?",
+            "high": "Hva ville vært en rimelig fordeling av ansvaret i en konkret situasjon?"
+          }
         },
         {
           "id": "grubling_04_v2",
           "text": "Jeg har vanskelig for å finne alternative forklaringer når noe bekymrer meg.",
-          "dimension": "perspektivskifte"
+          "dimension": "perspektivskifte",
+          "follow_up": {
+            "low": "Hvilke ulike forklaringer vurderte du sist du var usikker?",
+            "mixed": "Hva gjør det lettere eller vanskeligere å se en annen forklaring?",
+            "high": "Hvilken annen forklaring kunne være mulig, uten at du trenger å tro på den?"
+          }
         },
         {
-          "id": "grubling_05_v2",
-          "text": "Jeg behandler negative antakelser som fakta selv når jeg mangler bevis.",
-          "dimension": "perspektivskifte"
+          "id": "grubling_05_v3",
+          "text": "Jeg trekker negative konklusjoner før jeg har undersøkt hva som faktisk skjedde.",
+          "dimension": "perspektivskifte",
+          "follow_up": {
+            "low": "Hvordan undersøker du en hendelse før du trekker en konklusjon?",
+            "mixed": "Når har det vært nyttig å undersøke en første tolkning nærmere?",
+            "high": "Tenk på en konkret hendelse: hva visste du da du trakk konklusjonen?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Hvilke tanker vender du tilbake til, og hva forsøker du å finne ut?",
+        "Hvilken tanke ville du undersøkt nærmere, hvis du kunne velge én?",
         "Hva kan du gjøre nå, selv om ikke alle spørsmål er avklart?"
       ],
       "learning_links": {
         "phenomenon_id": "ruminasjon",
         "theory_id": "kognitiv_terapi"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "grublingsprofil_kort_v1_dialogue_1",
+          "title": "Bekymring og beslutninger",
+          "question_ids": [
+            "grubling_01_v2",
+            "grubling_02_v2"
+          ],
+          "prompts": {
+            "equal": "Hvordan skiller du mellom å lete etter en løsning og å forberede en beslutning?",
+            "first": "Hva gjør en bekymring vanskelig å avslutte selv når beslutninger ellers er lettere å ta?",
+            "second": "Hvilke beslutninger analyserer du lenge uten at det nødvendigvis er den samme bekymringen som vender tilbake?"
+          }
+        },
+        {
+          "id": "grublingsprofil_kort_v1_dialogue_2",
+          "title": "Selvkritikk og antakelser",
+          "question_ids": [
+            "grubling_03",
+            "grubling_05_v3"
+          ],
+          "prompts": {
+            "equal": "Tenk på en konkret hendelse: hva skjedde, og hvordan vurderte du deg selv?",
+            "first": "Når kan selvkritikk oppstå selv om du skiller mellom antakelser og fakta?",
+            "second": "Hvilke negative antakelser handler om andre forhold enn deg selv?"
+          }
+        },
+        {
+          "id": "grublingsprofil_kort_v1_dialogue_3",
+          "title": "Alternative forklaringer og bevis",
+          "question_ids": [
+            "grubling_04_v2",
+            "grubling_05_v3"
+          ],
+          "prompts": {
+            "equal": "Hva skjer når du både undersøker en antakelse og prøver å finne andre forklaringer?",
+            "first": "Hva kan gjøre alternative forklaringer vanskelige å finne selv om du vet at en antakelse er usikker?",
+            "second": "Når du trekker en negativ konklusjon, hvilke andre forklaringer har du vurdert?"
+          }
+        }
+      ]
     },
     {
       "id": "sosial_energi_kort_v1",
@@ -176,39 +308,105 @@
         {
           "id": "sosial_01",
           "text": "Jeg får ofte energi av å være sammen med andre.",
-          "dimension": "sosial_energi"
+          "dimension": "sosial_energi",
+          "follow_up": {
+            "low": "Hvilke former for kontakt eller alenetid gir deg overskudd?",
+            "mixed": "Hva avgjør om sosialt samvær gir eller tar energi?",
+            "high": "Hvilke former for sosialt samvær gir deg mest energi?"
+          }
         },
         {
           "id": "sosial_02_v2",
           "text": "Jeg har vanskelig for å avslutte sosialt samvær når jeg trenger en pause.",
-          "dimension": "grenser"
+          "dimension": "grenser",
+          "follow_up": {
+            "low": "Hvordan merker du at du har fått nok sosialt samvær?",
+            "mixed": "Med hvem er det lettere eller vanskeligere å be om en pause?",
+            "high": "Hva gjør det vanskelig å avslutte samværet når du trenger en pause?"
+          }
         },
         {
           "id": "sosial_03",
           "text": "Jeg sier ja til mer sosialt enn jeg egentlig har kapasitet til.",
-          "dimension": "grenser"
+          "dimension": "grenser",
+          "follow_up": {
+            "low": "Hva tar du hensyn til når du svarer på en invitasjon?",
+            "mixed": "Hva påvirker om du sier ja eller nei til en invitasjon?",
+            "high": "Hva gjør det vanskelig å si nei når du allerede har nok å gjøre?"
+          }
         },
         {
           "id": "sosial_04_v2",
           "text": "Jeg holder tilbake sider ved meg selv av frykt for ikke å bli akseptert.",
-          "dimension": "tilhorighet"
+          "dimension": "tilhorighet",
+          "follow_up": {
+            "low": "Når opplever du at du kan uttrykke deg fritt?",
+            "mixed": "I hvilke relasjoner er det lettere eller vanskeligere å vise hvem du er?",
+            "high": "Hvilke sider av deg selv holder du tilbake, dersom du ønsker å utforske det?"
+          }
         },
         {
-          "id": "sosial_05",
-          "text": "Jeg kan føle meg alene selv når jeg er rundt mennesker.",
-          "dimension": "tilhorighet"
+          "id": "sosial_05_v3",
+          "text": "Jeg føler meg utenfor i samvær der jeg ønsker å høre til.",
+          "dimension": "tilhorighet",
+          "follow_up": {
+            "low": "Hva kjennetegner et fellesskap du ønsker å være del av?",
+            "mixed": "Hva varierer i opplevelsen av tilhørighet fra ett samvær til et annet?",
+            "high": "Hva var det ved et konkret samvær som gjorde at du følte deg utenfor?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Hvilke former for sosial kontakt gir deg energi, og hvilke tar energi?",
+        "Hva er forskjellen mellom sosial kontakt du velger selv og kontakt du føler deg forpliktet til?",
         "Hva trenger du for å kunne velge både kontakt og alenetid?"
       ],
       "learning_links": {
         "phenomenon_id": "sosial_sammenligning",
         "theory_id": "ensomhet_sosial_tilhorighet"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "sosial_energi_kort_v1_dialogue_1",
+          "title": "Sosial energi og pauser",
+          "question_ids": [
+            "sosial_01",
+            "sosial_02_v2"
+          ],
+          "prompts": {
+            "equal": "Hva kjennetegner samvær som både gir energi og gir rom for pauser?",
+            "first": "Hva gjør det lettere å avslutte et samvær du har hatt glede av?",
+            "second": "Hva kan gjøre det vanskelig å be om en pause i et samvær som ikke gir deg særlig overskudd?"
+          }
+        },
+        {
+          "id": "sosial_energi_kort_v1_dialogue_2",
+          "title": "Kontakt og tilhørighet",
+          "question_ids": [
+            "sosial_01",
+            "sosial_05_v3"
+          ],
+          "prompts": {
+            "equal": "Hvordan varierer sosial energi og følelsen av tilhørighet mellom ulike grupper?",
+            "first": "Hva kjennetegner samvær som gir deg overskudd og der du føler deg inkludert?",
+            "second": "Hva savner du i et fellesskap der du ønsker å høre til?"
+          }
+        },
+        {
+          "id": "sosial_energi_kort_v1_dialogue_3",
+          "title": "Kapasitet og autentisitet",
+          "question_ids": [
+            "sosial_03",
+            "sosial_04_v2"
+          ],
+          "prompts": {
+            "equal": "I hvilke relasjoner kan du både være deg selv og velge hvor mye du deltar?",
+            "first": "Hva gjør at du sier ja selv i relasjoner der du føler at du kan være deg selv?",
+            "second": "Hva gjør at du holder tilbake deler av deg selv, selv når du kan velge hvor mye du deltar?"
+          }
+        }
+      ]
     },
     {
       "id": "angstpreg_kort_v1",
@@ -249,39 +447,105 @@
         {
           "id": "angstpreg_01",
           "text": "Jeg kjenner uro i kroppen selv i situasjoner som vanligvis er trygge.",
-          "dimension": "uro"
+          "dimension": "uro",
+          "follow_up": {
+            "low": "Hvordan kjennes kroppen i en situasjon du opplever som trygg?",
+            "mixed": "Når er det lettere eller vanskeligere å kjenne seg trygg?",
+            "high": "Hva legger du merke til rundt deg når uroen oppstår i en ellers trygg situasjon?"
+          }
         },
         {
           "id": "angstpreg_02",
           "text": "Jeg merker hjertebank, spenning eller rastløshet når jeg tenker på hverdagsoppgaver.",
-          "dimension": "kroppslig_aktivering"
+          "dimension": "kroppslig_aktivering",
+          "follow_up": {
+            "low": "Hvordan merker du kroppens reaksjon på hverdagsoppgaver?",
+            "mixed": "Hvilke oppgaver gir forskjellige kroppslige reaksjoner?",
+            "high": "Hvilke oppgaver er du opptatt av når du merker kroppslig uro?"
+          }
         },
         {
           "id": "angstpreg_03",
           "text": "Jeg unngår situasjoner fordi jeg er redd for å miste kontroll eller bli overveldet.",
-          "dimension": "unngaelse"
+          "dimension": "unngaelse",
+          "follow_up": {
+            "low": "Hva hjelper deg å delta i situasjoner du ønsker å være i?",
+            "mixed": "Hva påvirker om du velger å delta eller trekke deg unna?",
+            "high": "Hva er du redd kan skje i en situasjon du velger bort?"
+          }
         },
         {
           "id": "angstpreg_04",
           "text": "Jeg bruker mye tid på å forutse hva som kan gå galt.",
-          "dimension": "bekymring"
+          "dimension": "bekymring",
+          "follow_up": {
+            "low": "Hvordan forbereder du deg når utfallet er usikkert?",
+            "mixed": "Når er det nyttig å forutse problemer, og når tar det mye tid?",
+            "high": "Hvilke mulige utfall bruker du mest tid på å tenke gjennom?"
+          }
         },
         {
           "id": "angstpreg_05_v2",
           "text": "Jeg avbryter aktiviteter jeg ønsker å gjennomføre når jeg blir urolig.",
-          "dimension": "unngaelse"
+          "dimension": "unngaelse",
+          "follow_up": {
+            "low": "Hva legger du merke til ved en aktivitet du har valgt å gjennomføre?",
+            "mixed": "Hva skiller aktiviteter du fortsetter med fra dem du avbryter?",
+            "high": "Hva skjer rett før du avbryter en aktivitet du ønsker å gjennomføre?"
+          }
         }
       ],
       "revision": 2,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "I hvilke situasjoner oppstår uroen, og hva gjør du da?",
+        "Hvis du har kjent uro i det siste, hva skjedde rett før den oppsto?",
         "Hva ønsker du å kunne gjøre selv når du kjenner uro?"
       ],
       "learning_links": {
         "phenomenon_id": "unngaelsesforsterkning",
         "theory_id": "behaviorisme"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "angstpreg_kort_v1_dialogue_1",
+          "title": "Kroppslig uro og forventning",
+          "question_ids": [
+            "angstpreg_01",
+            "angstpreg_04"
+          ],
+          "prompts": {
+            "equal": "Når opplever du kroppslig uro, og hvilke tanker om mulige utfall har du da, hvis noen?",
+            "first": "Hva legger du merke til når kroppen reagerer uten at du tenker særlig på hva som kan gå galt?",
+            "second": "Hva kjennetegner bekymringer som ikke ledsages av særlig kroppslig uro?"
+          }
+        },
+        {
+          "id": "angstpreg_kort_v1_dialogue_2",
+          "title": "Å unngå og å avbryte",
+          "question_ids": [
+            "angstpreg_03",
+            "angstpreg_05_v2"
+          ],
+          "prompts": {
+            "equal": "Hva skiller situasjoner du velger bort fra aktiviteter du først begynner med?",
+            "first": "Hva gjør det lettere å fortsette en aktivitet når du først har valgt å delta?",
+            "second": "Hva var annerledes enn forventet i en aktivitet du valgte å avbryte?"
+          }
+        },
+        {
+          "id": "angstpreg_kort_v1_dialogue_3",
+          "title": "Kroppsreaksjoner og deltakelse",
+          "question_ids": [
+            "angstpreg_02",
+            "angstpreg_03"
+          ],
+          "prompts": {
+            "equal": "Hva påvirker om du deltar i en aktivitet når kroppen reagerer på den?",
+            "first": "Hva hjelper deg å delta selv når hverdagsoppgaver utløser kroppslige reaksjoner?",
+            "second": "Hvilke forhold kan påvirke valget om å delta, også når kroppen kjennes rolig?"
+          }
+        }
+      ]
     },
     {
       "id": "depressivt_preg_kort_v1",
@@ -316,45 +580,115 @@
         {
           "id": "selvkritikk",
           "label": "Selvkritikk"
+        },
+        {
+          "id": "interesse",
+          "label": "Interesse"
         }
       ],
       "questions": [
         {
           "id": "depressiv_01",
           "text": "Jeg kjenner meg ofte tappet for energi, selv når dagen er lite krevende.",
-          "dimension": "energi"
+          "dimension": "energi",
+          "follow_up": {
+            "low": "Hvordan varierer energien din på dager med få og mange krav?",
+            "mixed": "Når varierer energien din mest i løpet av dagen?",
+            "high": "Når på dagen merker du at energien er lav selv uten store krav?"
+          }
         },
         {
           "id": "depressiv_02",
           "text": "Det er vanskelig å komme i gang med små oppgaver som vanligvis er enkle.",
-          "dimension": "initiativ"
+          "dimension": "initiativ",
+          "follow_up": {
+            "low": "Hva skjer når du begynner på en vanlig oppgave?",
+            "mixed": "Hvilke oppgaver er lettere eller vanskeligere å begynne på?",
+            "high": "Hva skjer mellom at du bestemmer deg for å gjøre noe og at du kommer i gang?"
+          }
         },
         {
           "id": "depressiv_03",
           "text": "Jeg opplever at ting jeg gjør har mindre mening enn før.",
-          "dimension": "mening"
+          "dimension": "mening",
+          "follow_up": {
+            "low": "Hva har opplevdes meningsfullt de siste to ukene?",
+            "mixed": "I hvilke aktiviteter varierer opplevelsen av mening?",
+            "high": "Hvilke aktiviteter oppleves annerledes enn før, og på hvilken måte?"
+          }
         },
         {
           "id": "depressiv_04_v2",
           "text": "Jeg klandrer meg selv hardt for små feil.",
-          "dimension": "selvkritikk"
+          "dimension": "selvkritikk",
+          "follow_up": {
+            "low": "Hvordan reagerer du når du gjør en liten feil?",
+            "mixed": "Hva påvirker hvor streng du blir mot deg selv?",
+            "high": "Hva sier du til deg selv etter en liten feil, og hva ville du sagt til en venn?"
+          }
         },
         {
-          "id": "depressiv_05_v2",
-          "text": "Jeg blir raskt sliten av aktiviteter jeg vanligvis har overskudd til.",
-          "dimension": "energi"
+          "id": "depressiv_05_v3",
+          "text": "Jeg har mindre lyst til å gjøre ting jeg vanligvis liker.",
+          "dimension": "interesse",
+          "follow_up": {
+            "low": "Hva har du hatt lyst til å gjøre i det siste?",
+            "mixed": "Hvilke interesser har fått mer eller mindre plass i hverdagen?",
+            "high": "Hvilken aktivitet har du mindre lyst til å gjøre nå, og hva har endret seg?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Når merker du endringer i energi, interesse eller mening?",
+        "Hva har endret seg i interessene dine, hvis noe, de siste to ukene?",
         "Hva gjør hverdagen litt lettere, og hvilken støtte kunne vært nyttig?"
       ],
       "learning_links": {
         "phenomenon_id": "negativt_filter",
         "theory_id": "biopsykososial_modell"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "depressivt_preg_kort_v1_dialogue_1",
+          "title": "Energi og mening",
+          "question_ids": [
+            "depressiv_01",
+            "depressiv_03"
+          ],
+          "prompts": {
+            "equal": "Tenk på en vanlig aktivitet. Hvordan opplever du energien og meningen ved den?",
+            "first": "Hva oppleves meningsfullt selv på dager med lite energi?",
+            "second": "Hvilke aktiviteter har du energi til, men opplever annerledes enn før?"
+          }
+        },
+        {
+          "id": "depressivt_preg_kort_v1_dialogue_2",
+          "title": "Oppstart og selvkritikk",
+          "question_ids": [
+            "depressiv_02",
+            "depressiv_04_v2"
+          ],
+          "prompts": {
+            "equal": "Hva sier du til deg selv når en oppgave er lett eller vanskelig å begynne på?",
+            "first": "Hva kan gjøre oppstart vanskelig selv uten særlig selvkritikk?",
+            "second": "I hvilke situasjoner blir du selvkritisk selv når du kommer i gang med oppgaven?"
+          }
+        },
+        {
+          "id": "depressivt_preg_kort_v1_dialogue_3",
+          "title": "Mening og interesse",
+          "question_ids": [
+            "depressiv_03",
+            "depressiv_05_v3"
+          ],
+          "prompts": {
+            "equal": "Hvilken forskjell merker du mellom lysten til å gjøre en aktivitet og meningen den har for deg?",
+            "first": "Finnes det aktiviteter du fortsatt har lyst til å gjøre, men som oppleves mindre meningsfulle?",
+            "second": "Finnes det aktiviteter som fortsatt er viktige for deg selv om lysten til å gjøre dem har blitt mindre?"
+          }
+        }
+      ]
     },
     {
       "id": "sovnrytme_kort_v1",
@@ -395,39 +729,105 @@
         {
           "id": "sovn_01",
           "text": "Det tar ofte lang tid før jeg sovner etter at jeg har lagt meg.",
-          "dimension": "innsovning"
+          "dimension": "innsovning",
+          "follow_up": {
+            "low": "Hvordan opplever du tiden mellom leggetid og innsovning?",
+            "mixed": "Hva varierer på kvelder med kort eller lang innsovning?",
+            "high": "Hva legger du merke til i tiden mellom leggetid og innsovning?"
+          }
         },
         {
           "id": "sovn_02_v2",
           "text": "Jeg har vanskelig for å sovne igjen etter at jeg har våknet om natten.",
-          "dimension": "nattlig_uro"
+          "dimension": "nattlig_uro",
+          "follow_up": {
+            "low": "Hva hjelper deg å sovne igjen hvis du våkner?",
+            "mixed": "Hvis du har våknet om natten, hva har variert fra natt til natt?",
+            "high": "Hva skjer når du våkner og ikke får sove igjen?"
+          }
         },
         {
-          "id": "sovn_03_v2",
-          "text": "Tidspunktet jeg legger meg varierer så mye at det er vanskelig å få en søvnrytme som fungerer for meg.",
-          "dimension": "dognrytme"
+          "id": "sovn_03_v3",
+          "text": "Det er vanskelig å holde en leggetid som passer til hverdagen min.",
+          "dimension": "dognrytme",
+          "follow_up": {
+            "low": "Hvilken leggetid passer til hverdagen din?",
+            "mixed": "Når passer leggetiden med planene dine, og når passer den dårlig?",
+            "high": "Hva gjør det vanskelig å legge seg på et tidspunkt som passer for deg?"
+          }
         },
         {
           "id": "sovn_04_v2",
           "text": "Jeg føler meg trøtt når jeg våkner, selv etter en natt med nok tid til søvn.",
-          "dimension": "restitusjon"
+          "dimension": "restitusjon",
+          "follow_up": {
+            "low": "Hva kjennetegner morgener der du føler deg uthvilt?",
+            "mixed": "Hva varierer mellom morgener med samme tid til søvn?",
+            "high": "Hva vet du om søvnen din natten før en morgen der du føler deg trøtt?"
+          }
         },
         {
-          "id": "sovn_05_v2",
-          "text": "Jeg ligger våken fordi tankene fortsetter etter at jeg har lagt meg.",
-          "dimension": "innsovning"
+          "id": "sovn_05_v3",
+          "text": "Jeg blir liggende og tenke på ting etter at jeg har lagt meg, selv om jeg ønsker å sove.",
+          "dimension": "innsovning",
+          "follow_up": {
+            "low": "Hva pleier du å tenke på når du legger deg, hvis noe?",
+            "mixed": "Hvilke tanker dukker opp på ulike kvelder?",
+            "high": "Hva handler tankene om når de fortsetter etter at du har lagt deg?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Hva legger du merke til ved innsovning, oppvåkninger og dagsform?",
+        "Hva har variert i søvnen din fra natt til natt?",
         "Hvilke forhold ser ut til å påvirke søvnen din?"
       ],
       "learning_links": {
         "phenomenon_id": "stressrespons",
         "theory_id": "biopsykososial_modell"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "sovnrytme_kort_v1_dialogue_1",
+          "title": "Innsovning og tanker",
+          "question_ids": [
+            "sovn_01",
+            "sovn_05_v3"
+          ],
+          "prompts": {
+            "equal": "Hva skjer i perioden før søvnen kommer, på kvelder med og uten mange tanker?",
+            "first": "Hva annet enn tanker kan spille inn når innsovningen tar tid?",
+            "second": "Hva kjennetegner kvelder der du har mange tanker, men likevel sovner forholdsvis raskt?"
+          }
+        },
+        {
+          "id": "sovnrytme_kort_v1_dialogue_2",
+          "title": "Oppvåkninger og dagsform",
+          "question_ids": [
+            "sovn_02_v2",
+            "sovn_04_v2"
+          ],
+          "prompts": {
+            "equal": "Hvordan varierer dagsformen etter netter med ulike oppvåkninger?",
+            "first": "Hva kjennetegner morgener der du likevel føler deg uthvilt etter en oppvåkning?",
+            "second": "Hva annet enn vansker med å sovne igjen kan ha betydning for trettheten om morgenen?"
+          }
+        },
+        {
+          "id": "sovnrytme_kort_v1_dialogue_3",
+          "title": "Døgnrytme og hvile",
+          "question_ids": [
+            "sovn_03_v3",
+            "sovn_04_v2"
+          ],
+          "prompts": {
+            "equal": "Hvordan passer leggetiden din med når du trenger å stå opp?",
+            "first": "Hva kan bidra til at du føler deg uthvilt selv når det er vanskelig å holde en passende leggetid?",
+            "second": "Hva kan påvirke trettheten om morgenen selv når leggetiden passer?"
+          }
+        }
+      ]
     },
     {
       "id": "oppmerksomhetsvansker_kort_v1",
@@ -468,39 +868,105 @@
         {
           "id": "oppmerksomhet_01",
           "text": "Jeg mister ofte tråden når jeg prøver å holde fokus over tid.",
-          "dimension": "konsentrasjon"
+          "dimension": "konsentrasjon",
+          "follow_up": {
+            "low": "I hvilke omgivelser merker du at du holder oppmerksomheten?",
+            "mixed": "Hvilke oppgaver er det lettere eller vanskeligere å konsentrere seg om?",
+            "high": "Hva skjer i øyeblikkene der du mister tråden?"
+          }
         },
         {
           "id": "oppmerksomhet_02",
           "text": "Det er vanskelig å starte på oppgaver selv når jeg vet hva som skal gjøres.",
-          "dimension": "oppgavestart"
+          "dimension": "oppgavestart",
+          "follow_up": {
+            "low": "Hva kjennetegner måten du begynner på oppgaver?",
+            "mixed": "Hva skiller oppgaver du starter raskt fra dem du utsetter?",
+            "high": "Hvilken del av oppstarten er vanskeligst når du vet hva du skal gjøre?"
+          }
         },
         {
           "id": "oppmerksomhet_03",
           "text": "Små lyder, varsler eller tanker avbryter meg lett.",
-          "dimension": "avbrytbarhet"
+          "dimension": "avbrytbarhet",
+          "follow_up": {
+            "low": "Hvordan tilrettelegger du for å holde oppmerksomheten?",
+            "mixed": "Hvilke avbrytelser er lette eller vanskelige å håndtere?",
+            "high": "Hva slags avbrytelse gjorde det sist vanskelig å fortsette?"
+          }
         },
         {
           "id": "oppmerksomhet_04",
           "text": "Jeg kjenner en indre rastløshet når jeg skal jobbe med én ting av gangen.",
-          "dimension": "indre_uro"
+          "dimension": "indre_uro",
+          "follow_up": {
+            "low": "Hva kjennetegner arbeid der du kan fordype deg i én ting?",
+            "mixed": "Hvordan varierer rastløsheten når du holder på med ulike oppgaver?",
+            "high": "Hva merker du i kroppen når du forsøker å jobbe videre med én oppgave?"
+          }
         },
         {
-          "id": "oppmerksomhet_05_v2",
-          "text": "Jeg bytter til en annen oppgave før jeg har fullført den jeg holder på med, selv når jeg ønsker å fullføre.",
-          "dimension": "konsentrasjon"
+          "id": "oppmerksomhet_05_v3",
+          "text": "Jeg skifter oppgave selv når jeg hadde tenkt å fullføre den jeg begynte på.",
+          "dimension": "konsentrasjon",
+          "follow_up": {
+            "low": "Hvordan avgjør du når det er på tide å bytte oppgave?",
+            "mixed": "Når er oppgavebytte nyttig, og når kommer det i veien?",
+            "high": "Hva trekker oppmerksomheten mot en annen oppgave før du er ferdig?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "I hvilke situasjoner er det lettest og vanskeligst å holde oppmerksomheten?",
-        "Hva hjelper deg å komme i gang eller vende tilbake til en oppgave?"
+        "Hva har du lagt merke til ved omgivelsene når en oppgave er lett å gjennomføre?"
       ],
       "learning_links": {
         "phenomenon_id": "arbeidsminne",
         "theory_id": "arbeidsminne_flerkomponent"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "oppmerksomhetsvansker_kort_v1_dialogue_1",
+          "title": "Fokus og avbrytelser",
+          "question_ids": [
+            "oppmerksomhet_01",
+            "oppmerksomhet_03"
+          ],
+          "prompts": {
+            "equal": "Hvordan skiller du mellom å miste tråden og å bli avbrutt av noe bestemt?",
+            "first": "Hva skjer når du mister tråden uten å merke noen tydelig avbrytelse?",
+            "second": "Hva hjelper deg å holde tråden når noe avbryter deg?"
+          }
+        },
+        {
+          "id": "oppmerksomhetsvansker_kort_v1_dialogue_2",
+          "title": "Å begynne og å fullføre",
+          "question_ids": [
+            "oppmerksomhet_02",
+            "oppmerksomhet_05_v3"
+          ],
+          "prompts": {
+            "equal": "Hva kjennetegner oppgaver som det er lett å både begynne på og fullføre?",
+            "first": "Hva kan gjøre det lettere å fortsette en oppgave enn å begynne på den?",
+            "second": "Hva trekker deg videre til andre oppgaver selv når oppstarten går lett?"
+          }
+        },
+        {
+          "id": "oppmerksomhetsvansker_kort_v1_dialogue_3",
+          "title": "Avbrytelser og rastløshet",
+          "question_ids": [
+            "oppmerksomhet_03",
+            "oppmerksomhet_04"
+          ],
+          "prompts": {
+            "equal": "Hvordan varierer avbrytelser og kroppslig uro med arbeidsmiljøet?",
+            "first": "Hvilke avbrytelser påvirker oppmerksomheten uten at du føler deg særlig rastløs?",
+            "second": "Hva merker du ved arbeid med én oppgave selv når omgivelsene ikke avbryter deg?"
+          }
+        }
+      ]
     },
     {
       "id": "affektregulering_kort_v1",
@@ -539,41 +1005,107 @@
       ],
       "questions": [
         {
-          "id": "affekt_01",
-          "text": "Følelser kan bli svært sterke på kort tid i krevende situasjoner.",
-          "dimension": "folelsesstyrke"
+          "id": "affekt_01_v3",
+          "text": "Jeg opplever at følelsene mine blir sterke i løpet av kort tid.",
+          "dimension": "folelsesstyrke",
+          "follow_up": {
+            "low": "Hvordan merker du at en følelse er i ferd med å endre seg?",
+            "mixed": "Hva varierer i hvor raskt følelsene dine endrer seg?",
+            "high": "Tenk på en nylig situasjon: hva skjedde rett før følelsen ble sterk?"
+          }
         },
         {
           "id": "affekt_02_v2",
           "text": "Når følelsene blir sterke, sier jeg ting før jeg har vurdert konsekvensene.",
-          "dimension": "impuls"
+          "dimension": "impuls",
+          "follow_up": {
+            "low": "Hva påvirker hvilke ord du velger når du er opprørt?",
+            "mixed": "Når rekker du å tenke deg om før du snakker, og når gjør du ikke det?",
+            "high": "Hva merker du rett før du sier noe du ikke har rukket å tenke gjennom?"
+          }
         },
         {
           "id": "affekt_03_v2",
           "text": "Det tar lang tid før den kroppslige spenningen avtar etter en sterk følelsesreaksjon.",
-          "dimension": "nedregulering"
+          "dimension": "nedregulering",
+          "follow_up": {
+            "low": "Hvordan merker du at en følelsesreaksjon er på vei over?",
+            "mixed": "Hva skiller reaksjoner som varer kort fra dem som varer lenge?",
+            "high": "Hva skjer i kroppen i tiden etter en sterk følelsesreaksjon?"
+          }
         },
         {
           "id": "affekt_04_v2",
           "text": "En konflikt fortsetter å påvirke humøret mitt lenge etter at den er over.",
-          "dimension": "etterreaksjon"
+          "dimension": "etterreaksjon",
+          "follow_up": {
+            "low": "Hvis du har vært i en konflikt, hvordan merker du at den er over?",
+            "mixed": "Hvilke konflikter påvirker humøret kort eller lenge?",
+            "high": "Hva ved konflikten fortsetter å oppta deg etter at den er over?"
+          }
         },
         {
           "id": "affekt_05_v2",
           "text": "Når jeg er opprørt, tar jeg beslutninger jeg senere skulle ønske jeg hadde ventet med.",
-          "dimension": "impuls"
+          "dimension": "impuls",
+          "follow_up": {
+            "low": "Hvordan avgjør du om en beslutning kan vente når du er opprørt?",
+            "mixed": "Hvilke beslutninger er det lettere eller vanskeligere å utsette?",
+            "high": "Hva ville du ønsket å ha tid til å vurdere før en slik beslutning?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
-        "Hva skjer før, under og etter en sterk følelsesreaksjon?",
+        "Tenk på en konkret følelsesreaksjon: hva skjedde først?",
         "Hva gir deg tid til å velge hvordan du vil reagere?"
       ],
       "learning_links": {
         "phenomenon_id": "affektregulering",
         "theory_id": "emosjonsregulering"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "affektregulering_kort_v1_dialogue_1",
+          "title": "Følelsesstyrke og ord",
+          "question_ids": [
+            "affekt_01_v3",
+            "affekt_02_v2"
+          ],
+          "prompts": {
+            "equal": "Hva skjer mellom en følelse og det du velger å si i ulike situasjoner?",
+            "first": "Hva hjelper deg å velge ordene dine selv når følelsene blir sterke?",
+            "second": "I hvilke situasjoner snakker du raskt uten at følelsene nødvendigvis er særlig sterke?"
+          }
+        },
+        {
+          "id": "affektregulering_kort_v1_dialogue_2",
+          "title": "Kropp og etterreaksjon",
+          "question_ids": [
+            "affekt_03_v2",
+            "affekt_04_v2"
+          ],
+          "prompts": {
+            "equal": "Hvordan varierer kroppslig spenning og humør i tiden etter en konflikt?",
+            "first": "Hva kan påvirke humøret annerledes enn den kroppslige spenningen etter en sterk følelse?",
+            "second": "Hva fortsetter å påvirke humøret etter at kroppslig spenning har avtatt?"
+          }
+        },
+        {
+          "id": "affektregulering_kort_v1_dialogue_3",
+          "title": "Ord og beslutninger",
+          "question_ids": [
+            "affekt_02_v2",
+            "affekt_05_v2"
+          ],
+          "prompts": {
+            "equal": "Hva skiller øyeblikket der du velger hva du sier fra øyeblikket der du tar en beslutning?",
+            "first": "Hva hjelper deg å vente med en beslutning selv om du snakker raskt?",
+            "second": "Hva kan gjøre det vanskelig å vente med en beslutning selv om du velger ordene dine omhyggelig?"
+          }
+        }
+      ]
     },
     {
       "id": "relasjonsmonster_kort_v1",
@@ -614,39 +1146,105 @@
         {
           "id": "relasjon_01",
           "text": "Jeg sier ofte ja når jeg egentlig trenger å sette en grense.",
-          "dimension": "grenser"
+          "dimension": "grenser",
+          "follow_up": {
+            "low": "Hvordan avgjør du om du vil si ja eller nei til noe?",
+            "mixed": "Med hvem er det lettere eller vanskeligere å si nei?",
+            "high": "Hva veier du opp mot egne behov når du sier ja selv om du trenger en grense?"
+          }
         },
         {
-          "id": "relasjon_02",
-          "text": "Jeg kjenner meg usikker på om jeg blir tatt imot når jeg viser sårbarhet.",
-          "dimension": "trygghet"
+          "id": "relasjon_02_v3",
+          "text": "Jeg er usikker på hvordan andre vil reagere når jeg forteller om noe som er vanskelig for meg.",
+          "dimension": "trygghet",
+          "follow_up": {
+            "low": "Hva kjennetegner en samtale der du kan snakke om vanskelige ting?",
+            "mixed": "Med hvem er det lettere eller vanskeligere å fortelle om noe personlig?",
+            "high": "Hva er du usikker på når du vurderer å fortelle om noe vanskelig?"
+          }
         },
         {
           "id": "relasjon_03",
           "text": "Små misforståelser utvikler seg lett til fastlåste konflikter.",
-          "dimension": "konflikt"
+          "dimension": "konflikt",
+          "follow_up": {
+            "low": "Hva skjer når dere har ulike oppfatninger av en hendelse?",
+            "mixed": "Hva skiller misforståelser som blir løst fra dem som blir fastlåste?",
+            "high": "Hva skjer i samtalen når en misforståelse begynner å bli vanskelig å løse?"
+          }
         },
         {
           "id": "relasjon_04",
           "text": "Jeg kan føle meg utenfor selv i relasjoner som betyr mye for meg.",
-          "dimension": "tilhorighet"
+          "dimension": "tilhorighet",
+          "follow_up": {
+            "low": "Hva kjennetegner samvær med mennesker som betyr mye for deg?",
+            "mixed": "Når varierer opplevelsen av tilhørighet i en relasjon?",
+            "high": "Hva savner du i situasjonene der du føler deg utenfor?"
+          }
         },
         {
           "id": "relasjon_05_v2",
           "text": "Jeg lar være å si fra om egne behov fordi jeg frykter hvordan den andre vil reagere.",
-          "dimension": "grenser"
+          "dimension": "grenser",
+          "follow_up": {
+            "low": "Hva gjør det trygt å uttrykke et behov?",
+            "mixed": "I hvilke samtaler er det lettere eller vanskeligere å si fra?",
+            "high": "Hva trenger du for å kunne uttrykke behov uten å utsette deg for en utrygg situasjon?"
+          }
         }
       ],
-      "revision": 2,
+      "revision": 3,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "I hvilke relasjoner opplever du trygghet til å uttrykke egne behov?",
-        "Hva ønsker du å gjøre annerledes i en konkret vanskelig samtale?"
+        "Hvilken samtale ville du eventuelt ønsket å forstå bedre?"
       ],
       "learning_links": {
         "phenomenon_id": "tankelesing",
         "theory_id": "tilknytning"
-      }
+      },
+      "dialogue_pairs": [
+        {
+          "id": "relasjonsmonster_kort_v1_dialogue_1",
+          "title": "Grenser og behov",
+          "question_ids": [
+            "relasjon_01",
+            "relasjon_05_v2"
+          ],
+          "prompts": {
+            "equal": "Hvilke samtaler belyser forholdet mellom å sette grenser og uttrykke egne behov?",
+            "first": "Hva kan gjøre det vanskelig å si nei, også når du ikke frykter reaksjonen på å uttrykke et behov?",
+            "second": "Hva kan gjøre det vanskelig å uttrykke behov selv når du klarer å si nei?"
+          }
+        },
+        {
+          "id": "relasjonsmonster_kort_v1_dialogue_2",
+          "title": "Sårbarhet og tilhørighet",
+          "question_ids": [
+            "relasjon_02_v3",
+            "relasjon_04"
+          ],
+          "prompts": {
+            "equal": "Hva kjennetegner en relasjon der du både kan fortelle om vanskelige ting og kjenne tilhørighet?",
+            "first": "Hva gir deg en følelse av tilhørighet selv om det er usikkert hvordan sårbarhet blir mottatt?",
+            "second": "Hva kan påvirke tilhørigheten selv når det er trygt å fortelle om noe vanskelig?"
+          }
+        },
+        {
+          "id": "relasjonsmonster_kort_v1_dialogue_3",
+          "title": "Konflikt og uttrykte behov",
+          "question_ids": [
+            "relasjon_03",
+            "relasjon_05_v2"
+          ],
+          "prompts": {
+            "equal": "Hva skjer med muligheten til å uttrykke behov når en samtale blir vanskelig?",
+            "first": "Hva hjelper deg å uttrykke behov selv når misforståelser blir fastlåste?",
+            "second": "Hva kan gjøre det vanskelig å uttrykke behov selv når misforståelser vanligvis blir løst?"
+          }
+        }
+      ]
     }
   ]
 }
