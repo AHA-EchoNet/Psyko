@@ -1376,6 +1376,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motivación y autodeterminación",
+      "goal": "Distinguir diferentes razones para actuar y examinar el papel del entorno de aprendizaje.",
+      "case": "Tres estudiantes ficticios realizan la misma tarea: uno por un premio, otra porque el tema le importa y otro porque teme las críticas.",
+      "questions": [
+        {
+          "prompt": "¿Qué ilustra la diferencia entre las razones de los estudiantes?",
+          "options": [
+            "Todos tienen exactamente la misma motivación.",
+            "Solo las recompensas externas pueden motivar.",
+            "Una misma acción puede tener distintas bases motivacionales."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Acciones idénticas no implican razones idénticas.",
+            "La motivación también puede relacionarse con el interés personal o la importancia percibida.",
+            "La teoría de la autodeterminación investiga, entre otras cosas, por qué se realizan las acciones."
+          ]
+        },
+        {
+          "prompt": "¿Con qué no equivale la autonomía?",
+          "options": [
+            "La ausencia de todas las reglas.",
+            "La posibilidad de experimentar una elección como propia.",
+            "Un aspecto pertinente de la motivación."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La autonomía puede existir dentro de estructuras claras.",
+            "La experiencia de autodeterminación es pertinente.",
+            "La autonomía es un concepto central de la teoría."
+          ]
+        },
+        {
+          "prompt": "¿Qué debe investigarse antes de extraer conclusiones sobre el efecto de un premio?",
+          "options": [
+            "Solo si el premio es caro.",
+            "La tarea, el entorno de aprendizaje y cómo se utiliza el premio.",
+            "Únicamente si los estudiantes pertenecen al mismo grupo de edad."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El precio por sí solo revela poco sobre la motivación.",
+            "El efecto de las recompensas debe comprenderse en su contexto.",
+            "La edad por sí sola no abarca las condiciones pertinentes."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "¿Por qué hacemos lo que hacemos?",
+            "paragraphs": [
+              "La teoría de la autodeterminación distingue la intensidad de la motivación de su calidad. Una persona puede trabajar intensamente por interés, porque considera significativa la tarea o porque espera una recompensa o una reacción negativa si no realiza el trabajo.",
+              "Por tanto, la motivación extrínseca no es una categoría uniforme. Una actividad que no resulta agradable en sí misma puede experimentarse como una elección propia si la persona reconoce su importancia."
+            ]
+          },
+          {
+            "title": "Tres necesidades en la teoría",
+            "paragraphs": [
+              "La autonomía se refiere a experimentar las acciones como propias; la competencia, a sentirse capaz de afrontar retos pertinentes; y la vinculación, a experimentar conexión con otras personas. La teoría de la autodeterminación investiga cómo las condiciones ambientales pueden satisfacer o frustrar estas necesidades.",
+              "Una estructura clara puede coexistir con la autonomía. En la educación, los docentes pueden explicar las razones de las exigencias y ofrecer margen de elección dentro de ciertos límites. La teoría no proporciona una receta automática que funcione por igual para todos los estudiantes."
+            ]
+          },
+          {
+            "title": "Investigar las diferencias entre estudiantes",
+            "paragraphs": [
+              "Los tres estudiantes ficticios completan la misma tarea por motivos diferentes. La calidad de la motivación no puede determinarse simplemente registrando que todos entregaron el trabajo. Los estudios también deben esclarecer cómo experimentan los estudiantes la tarea y el entorno.",
+              "La investigación sobre recompensas y satisfacción de necesidades abarca diferentes tareas, medidas y diseños. Distingue lo que un estudio controlado puede revelar sobre una condición concreta de lo que una encuesta puede revelar sobre asociaciones en la escuela."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Ambas perspectivas investigan por qué las personas pueden implicarse en una tarea y qué importancia pueden tener la experiencia y el entorno de aprendizaje.",
+        "difference": "La autoeficacia describe las expectativas de poder realizar una acción específica. La teoría de la autodeterminación investiga la calidad de la motivación, incluidas las experiencias de autonomía, competencia y vinculación.",
+        "synthesis": "Una estudiante puede creer que es capaz de realizar una tarea pero sentirse presionada a hacerlo. Otra puede experimentarla como una elección propia, pero dudar de sus capacidades. Las perspectivas ayudan a distinguir estas situaciones.",
+        "question": "¿Qué dos preguntas podrían ayudar a un investigador a distinguir la autoeficacia de la autonomía percibida?",
+        "model_answer": "Pregunta por separado si la persona espera dominar la tarea concreta y si siente como propia la decisión de realizarla. Ninguna respuesta mide por sí sola la otra dimensión."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "¿Elección o premio?",
+        "stages": [
+          {
+            "evidence": "Un curso introduce la posibilidad de elegir tema junto con un premio por participar.",
+            "prompt": "¿Cómo investigarías la calidad de la motivación?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Contar únicamente los trabajos entregados.",
+                "feedback": "Un mismo rendimiento puede tener razones subyacentes diferentes."
+              },
+              {
+                "label": "Preguntar solo si a los estudiantes les gusta el premio.",
+                "feedback": "Esto no mide la autodeterminación ni la competencia percibidas."
+              },
+              {
+                "label": "Variar por separado los premios y las opciones de elección; medir los motivos.",
+                "feedback": "Esto permite distinguir las condiciones motivacionales de la participación observable."
+              }
+            ]
+          },
+          {
+            "evidence": "La participación es alta en ambos grupos, pero los motivos difieren.",
+            "prompt": "¿Cómo debería interpretarse esto?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Una misma acción puede tener distintas bases motivacionales.",
+                "feedback": "La calidad de la motivación debe estudiarse junto con la cantidad de actividad."
+              },
+              {
+                "label": "Todos están motivados intrínsecamente.",
+                "feedback": "Una participación alta no revela la forma de motivación."
+              },
+              {
+                "label": "Los premios siempre son perjudiciales.",
+                "feedback": "El experimento no establece un efecto universal de las recompensas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué importaba de la tarea, independientemente de que fuera interesante?",
+          "¿Qué papel podrían haber desempeñado la elección, el apoyo y la competencia percibida?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "Dos estudiantes practican la misma cantidad de tiempo; uno considera interesante la tarea y el otro quiere conseguir un premio. ¿Qué ilustra esto?",
+          "options": [
+            "Una práctica igual demuestra una motivación idéntica.",
+            "Un premio siempre excluye el interés por la tarea.",
+            "Una conducta idéntica puede tener distintas bases motivacionales."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Una conducta idéntica puede tener distintas bases motivacionales.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Una conducta idéntica puede tener distintas bases motivacionales.",
+            "Correcto. Una conducta idéntica puede tener distintas bases motivacionales. Esto aplica el principio del objetivo de aprendizaje del módulo."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_motivasjon_critical_01",
+          "prompt": "Una escuela introduce simultáneamente premios y una mayor participación estudiantil en las decisiones. El interés aumenta. ¿Cómo podría el investigador distinguir las explicaciones?",
+          "options": [
+            "Variar por separado los premios y la participación en las decisiones, midiendo tanto el interés como la participación efectiva.",
+            "Atribuir el cambio a los premios porque son más fáciles de registrar.",
+            "Medir únicamente la participación y tratarla como una medida inequívoca de la motivación intrínseca."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Acciones idénticas pueden tener motivos diferentes; las condiciones y las medidas deben mantenerse diferenciadas.",
+            "Reconsidera los límites de la investigación. Acciones idénticas pueden tener motivos diferentes; las condiciones y las medidas deben mantenerse diferenciadas.",
+            "Reconsidera los límites de la investigación. Acciones idénticas pueden tener motivos diferentes; las condiciones y las medidas deben mantenerse diferenciadas."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Pertenencia a grupos y categorización social",
+      "goal": "Investigar la categorización sin extraer conclusiones generalizadas sobre los individuos.",
+      "case": "En un experimento ficticio, las personas participantes son asignadas aleatoriamente a dos grupos. Después distribuyen puntos entre integrantes anónimos de los grupos.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "¿Qué puede investigar este diseño?",
+          "options": [
+            "Si la categorización afecta a la distribución de puntos.",
+            "Si todos los integrantes del grupo tienen la misma personalidad.",
+            "Si necesariamente existe un conflicto de larga duración."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El diseño puede esclarecer la relación entre categorización y elecciones.",
+            "La pertenencia grupal no implica una personalidad idéntica.",
+            "Los grupos acaban de formarse; no se presupone un conflicto prolongado."
+          ]
+        },
+        {
+          "prompt": "¿Qué no establece un patrón grupal promedio?",
+          "options": [
+            "Que el patrón pueda investigarse más a fondo.",
+            "Que sepamos con certeza cómo actuará una persona participante concreta.",
+            "Que las condiciones experimentales sean pertinentes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Otras investigaciones pueden aportar información.",
+            "Un patrón grupal no determina la acción individual.",
+            "Las condiciones experimentales deben orientar la interpretación."
+          ]
+        },
+        {
+          "prompt": "¿Cómo puede evaluarse la transferencia a conflictos reales?",
+          "options": [
+            "Suponer que el laboratorio lo explica todo.",
+            "Ignorar las condiciones históricas.",
+            "Investigar por separado los contextos reales y otras explicaciones."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los experimentos diseñados tienen un alcance limitado.",
+            "Las condiciones históricas y sociales pueden ser importantes.",
+            "La transferencia requiere sus propias investigaciones."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Del individuo a la identidad social",
+            "paragraphs": [
+              "La identidad social se refiere a cómo la pertenencia grupal puede convertirse en parte de la comprensión de quiénes somos. La categorización social significa que, en una situación, las personas pueden percibirse como integrantes de grupos y no únicamente como individuos.",
+              "El grupo que adquiere importancia depende de la situación. Una misma persona puede identificarse con una clase escolar en un contexto y con un club deportivo en otro. La pertenencia por sí sola no determina cómo actuará esa persona."
+            ]
+          },
+          {
+            "title": "¿Qué investigan los experimentos de grupos mínimos?",
+            "paragraphs": [
+              "En la investigación de grupos mínimos, se categoriza a las personas participantes mediante un criterio limitado o arbitrario. Los investigadores pueden examinar después si la categorización influye en la asignación de beneficios a integrantes del propio grupo y de otros grupos.",
+              "Estos experimentos permiten investigar la categorización sin presuponer un conflicto prolongado. No demuestran que todos los grupos desarrollen hostilidad ni que todas las diferencias entre grupos se deban a la identidad social."
+            ]
+          },
+          {
+            "title": "De los grupos experimentales a la vida cotidiana",
+            "paragraphs": [
+              "En las comunidades reales interactúan varios factores, como las normas grupales, la historia, las relaciones de poder y los intereses prácticos. Los estudios de campo pueden examinar estos factores, pero deben distinguir la pertenencia grupal elegida por las personas de los efectos de la situación.",
+              "Analiza una colaboración ficticia en la que dos grupos reciben un objetivo común. Describe qué podrían registrar los investigadores para estudiar los cambios en la identificación grupal y por qué una sola elección no permite caracterizar las actitudes de un individuo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Ambas perspectivas pueden ayudar a describir diferencias en las acciones y los juicios de las personas, pero organizan de manera diferente las preguntas explicativas.",
+        "difference": "El modelo de los cinco grandes factores describe dimensiones de rasgos relativamente estables. La teoría de la identidad social examina cómo las categorías grupales y la identificación pueden influir en las acciones en contextos concretos.",
+        "synthesis": "Un investigador puede examinar si la asignación a grupos cambia los juicios incluso entre personas con perfiles de rasgos similares. Esto distingue posibles contribuciones situacionales de los patrones de diferencias individuales.",
+        "question": "Dos personas con perfiles de rasgos similares valoran una afirmación de forma diferente al ser asignadas a grupos distintos. ¿Qué podría investigarse después?",
+        "model_answer": "Investiga si la pertenencia grupal cambia realmente mediante la asignación aleatoria y si los juicios acompañan ese cambio. Los perfiles de rasgos por sí solos no explican el efecto situacional, y una observación no puede determinar el mecanismo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Equipos aleatorios",
+        "stages": [
+          {
+            "evidence": "Las personas participantes son asignadas a dos equipos ficticios antes de realizar una tarea anónima de distribución de puntos.",
+            "prompt": "¿Qué proporciona la mejor base de comparación?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Dejar que los amigos elijan los equipos.",
+                "feedback": "Las relaciones previas pueden influir en la distribución."
+              },
+              {
+                "label": "Utilizar la asignación aleatoria y una condición de control.",
+                "feedback": "Así puede estudiarse más sistemáticamente el papel de la categorización."
+              },
+              {
+                "label": "Dar de antemano más puntos a un equipo.",
+                "feedback": "Las diferencias de recursos se convierten en una explicación alternativa."
+              }
+            ]
+          },
+          {
+            "evidence": "Varias personas asignan ligeramente más puntos a su propio grupo.",
+            "prompt": "¿Qué interpretación está justificada?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Todos sienten hostilidad hacia el otro grupo.",
+                "feedback": "Una diferencia en la distribución no establece hostilidad individual."
+              },
+              {
+                "label": "La personalidad constituye toda la explicación.",
+                "feedback": "La condición grupal también puede ser importante."
+              },
+              {
+                "label": "El patrón puede respaldar un efecto de categorización dependiente del contexto.",
+                "feedback": "El resultado debe delimitarse a la tarea y contrastarse con explicaciones alternativas."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué comunidades y normas fueron importantes en la situación?",
+          "¿Qué podría haber sido diferente si no se hubiera destacado la pertenencia grupal?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Los investigadores asignan aleatoriamente a las personas participantes a dos equipos y estudian cómo distribuyen puntos. ¿Qué puede esclarecer el resultado?",
+          "options": [
+            "Si esa categorización grupal concreta influye en la distribución.",
+            "Si todos los integrantes de cada equipo tienen la misma personalidad.",
+            "Si todos los conflictos reales están causados por este único mecanismo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Se trata de si esa categorización grupal concreta influye en la distribución. Esto aplica el principio del objetivo de aprendizaje del módulo.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de si esa categorización grupal concreta influye en la distribución.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se trata de si esa categorización grupal concreta influye en la distribución."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_grupper_critical_01",
+          "prompt": "En un experimento de laboratorio se observa una clara diferencia grupal en la distribución de puntos. ¿Qué debe investigarse antes de utilizarla para explicar un conflicto social?",
+          "options": [
+            "Si en promedio las personas del laboratorio apreciaban a su propio grupo, como prueba suficiente.",
+            "El papel de las condiciones históricas, institucionales y situacionales en el conflicto concreto.",
+            "Si el mismo patrón grupal puede atribuirse a cada individuo del conflicto."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera los límites de la investigación. La transferencia de un experimento limitado a un conflicto complejo requiere documentación independiente.",
+            "La transferencia de un experimento limitado a un conflicto complejo requiere documentación independiente.",
+            "Reconsidera los límites de la investigación. La transferencia de un experimento limitado a un conflicto complejo requiere documentación independiente."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
