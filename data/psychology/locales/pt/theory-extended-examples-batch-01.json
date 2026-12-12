@@ -1,0 +1,740 @@
+{
+  "locale": "pt",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Classificação diagnóstica – Kraepelin, DSM e CID",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emil Kraepelin; Associação Americana de Psiquiatria; Organização Mundial da Saúde",
+      "example": "Cenário pedagógico: Uma turma compara os índices de dois manuais de diagnóstico fictícios de épocas diferentes. Os alunos examinam como as designações e os requisitos podem mudar, sem diagnosticar nenhuma das pessoas mencionadas nos exemplos.",
+      "example_secondary": "Cenário pedagógico: Um caso fictício descreve alguns sintomas, mas não fornece informações sobre duração, gravidade e funcionamento. Os alunos identificam a documentação em falta e explicam por que razão nem sequer uma categoria plausível pode ser estabelecida.",
+      "contrast": "A psicometria investiga, entre outros aspetos, se as medições são válidas e se podem ser interpretadas de forma justa. A classificação clínica é um sistema de categorias e critérios de decisão. Os resultados dos testes e as categorias diagnósticas não devem, portanto, ser tratados como o mesmo objeto científico.",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psicanálise",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Josef Breuer e Sigmund Freud; tradições psicanalíticas e psicodinâmicas posteriores",
+      "example": "Cenário pedagógico: Um estudante fica nervoso antes de um exame oral. Uma abordagem psicodinâmica pergunta o que a situação evoca e que expectativas relacionais são ativadas.",
+      "example_secondary": "Cenário pedagógico: Um investigador lê uma descrição histórica anonimizada de um caso dos primeiros anos da psicanálise e distingue as declarações do paciente das interpretações posteriores do analista. O grupo discute que afirmações podem ser testadas de forma independente.",
+      "contrast": "A psicanálise investiga, entre outros aspetos, conflitos inconscientes através de conversas clínicas e interpretação. A psicologia cognitiva testa modelos mais delimitados de memória e atenção em tarefas mensuráveis. A interpretação de casos e as previsões experimentais fornecem tipos diferentes de evidência; nenhuma estabelece por si só uma explicação universal.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Behaviorismo e aprendizagem operante",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John B. Watson e B. F. Skinner",
+      "example": "Cenário pedagógico: Uma notificação interrompe a leitura. Uma análise comportamental examina o que acontece imediatamente antes e depois de consultar o telemóvel.",
+      "example_secondary": "Cenário pedagógico: Numa tarefa de aprendizagem controlada, um som desagradável cessa quando o participante realiza uma ação específica. Os alunos analisam se um aumento da frequência da ação indica reforço negativo e por que razão não se trata de punição.",
+      "contrast": "O behaviorismo operante investiga como as consequências das ações alteram a probabilidade de estas se repetirem. A teoria da aprendizagem social também investiga a aprendizagem pela observação de outras pessoas, antes de o próprio observador experimentar as consequências. As experiências de reforço e imitação testam mecanismos distintos, mas potencialmente compatíveis.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Consciência – de James ao espaço de trabalho global",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "William James; Bernard J. Baars; Stanislas Dehaene e Jean-Pierre Changeux",
+      "example": "Cenário pedagógico: Um investigador apresenta uma palavra durante um intervalo tão breve que alguns participantes conseguem lê-la e outros não. Os alunos distinguem o estímulo, o desempenho medido, os relatos dos participantes e as conclusões possíveis sobre o acesso à informação.",
+      "example_secondary": "Cenário pedagógico: Dois laboratórios fictícios registam, respetivamente, pressões num botão e eletroencefalogramas durante a mesma tarefa. A turma examina o que cada medida pode revelar, as possíveis fontes de erro e por que razão nenhuma resolve por si só a questão da experiência subjetiva.",
+      "contrast": "A psicologia cognitiva investiga a representação, a memória e o processamento da informação mesmo quando os processos não são relatados conscientemente. A teoria do espaço de trabalho global coloca uma questão mais delimitada: em que condições se torna a informação disponível para utilização coordenada e relato consciente? Teorias concorrentes da consciência podem interpretar os mesmos resultados neuronais de formas diferentes.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psicologia cognitiva",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Ulric Neisser e investigadores ligados à revolução cognitiva",
+      "example": "Cenário pedagógico: Duas pessoas recordam pormenores diferentes da mesma aula. As exigências de atenção e as condições de evocação são manipuladas numa tarefa controlada.",
+      "example_secondary": "Cenário pedagógico: Dois grupos experimentais evocam palavras da mesma lista, mas apenas um realiza uma tarefa de distração entre a aprendizagem e o teste. Os alunos distinguem o resultado observado das teorias concorrentes da memória.",
+      "contrast": "O behaviorismo investiga relações entre condições observáveis e ações. A psicologia cognitiva testa também modelos de processamento mental através de medidas como os tempos de reação e os erros de memória. Um padrão nestas medidas indiretas pode ser compatível com vários modelos e não dá acesso direto aos pensamentos.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psicologia humanista",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl Rogers e Abraham Maslow",
+      "example": "Cenário pedagógico: Um estudante escolhe entre um percurso de estudos seguro e uma disciplina pela qual sente grande interesse. A questão é como vive e justifica essa escolha.",
+      "example_secondary": "Cenário pedagógico: Dois estudantes comparam as seis condições propostas por Rogers para a mudança terapêutica com a teoria das necessidades de Maslow. Formulam hipóteses testáveis e identificam o que os textos históricos não demonstram.",
+      "contrast": "O behaviorismo investiga como as condições de aprendizagem e as consequências alteram as ações. Os modelos humanistas investigam também o significado subjetivo, a escolha percebida e as relações. As condições terapêuticas propostas por Rogers e os princípios de aprendizagem de Skinner respondem, portanto, a perguntas diferentes, que exigem testes empíricos adequados.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modelo dos cinco fatores (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Lewis Goldberg, Paul Costa e Robert McCrae",
+      "example": "Cenário pedagógico: Um investigador compara autorrelatos ao longo do tempo e controla o erro de medição, em vez de distribuir as pessoas por tipos.",
+      "example_secondary": "Cenário pedagógico: O mesmo aluno recebe pontuações diferentes de conscienciosidade na autoavaliação e na avaliação do professor. A turma discute o erro de medição, as diferenças entre situações e por que razão um perfil de traços não é um diagnóstico.",
+      "contrast": "O modelo dos cinco fatores descreve diferenças relativamente estáveis em dimensões de traços. A teoria da identidade social investiga como a pertença e a categorização grupal podem influenciar juízos, mesmo quando os traços individuais são semelhantes. O HEXACO é uma estrutura alternativa dos traços, não uma variante da teoria da identidade social.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psicometria – da medição da inteligência à validade de construto",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Charles Spearman; Lee J. Cronbach; Paul E. Meehl",
+      "example": "Cenário pedagógico: Uma escola pretende utilizar um novo questionário de concentração para a admissão. Os alunos examinam primeiro se as perguntas produzem resultados estáveis, depois se estes estão efetivamente relacionados com a tarefa relevante e, por fim, se a língua e as adaptações podem tornar a utilização injusta.",
+      "example_secondary": "Cenário pedagógico: Dois questionários hipotéticos apresentam consistência interna igualmente elevada, mas apenas um tem relações documentadas com o construto que pretende investigar. A turma explica por que razão a estabilidade das pontuações e a validade do teste devem ser avaliadas separadamente.",
+      "contrast": "O modelo dos cinco fatores descreve uma estrutura de dimensões da personalidade; a investigação psicométrica da validade pergunta se instrumentos concretos sustentam as interpretações pressupostas pelo modelo de traços. Um modelo estatístico das diferenças individuais não equivale a um teste validado.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Regulação emocional – modelo processual de Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "James J. Gross; investigação posterior, incluindo Oliver P. John",
+      "example": "Cenário pedagógico: Dois alunos recebem comentários difíceis de ouvir. Um tenta esconder a expressão facial; o outro considera se a crítica pode ser entendida como um conselho concreto. A turma distingue o comportamento visível, a emoção sentida e possíveis mudanças na interpretação.",
+      "example_secondary": "Cenário pedagógico: Um investigador pretende comparar duas estratégias após um excerto de filme inesperado. Os alunos concebem uma experiência hipotética simples com instruções diferentes, autorrelatos anónimos e observações das expressões faciais, explicando por que razão uma única medida não revela todo o processo emocional.",
+      "contrast": "A teoria da avaliação cognitiva de Lazarus investiga como as exigências e as possibilidades de lidar com a situação são interpretadas sob stress. O modelo processual de Gross centra-se no momento em que uma estratégia de regulação é aplicada durante o desenrolar da resposta emocional. Avaliação e regulação podem interagir, mas não são conceitos teóricos idênticos.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heurísticas e vieses cognitivos",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Amos Tversky e Daniel Kahneman",
+      "example": "Cenário pedagógico: Dois grupos constituídos aleatoriamente recebem formulações diferentes da mesma decisão: uma destaca possíveis ganhos, a outra possíveis perdas. Os investigadores comparam as distribuições das respostas sem diagnosticar o julgamento individual.",
+      "example_secondary": "Cenário pedagógico: Outra experiência faz variar um valor numérico aleatório antes de os participantes estimarem uma quantidade desconhecida. Os investigadores estudam a ancoragem separadamente do enquadramento e comparam as tarefas com teorias das heurísticas adaptativas.",
+      "contrast": "A investigação sobre heurísticas estuda regras que simplificam os juízos individuais; a racionalidade ecológica pergunta em que ambientes essas regras funcionam bem. A teoria da identidade social investiga como a pertença e as normas grupais podem influenciar os mesmos juízos. Um efeito de ancoragem não demonstra por si só identificação com um grupo.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Memória de trabalho – Baddeley e Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Alan Baddeley e Graham Hitch; posteriormente, Alan Baddeley",
+      "example": "Cenário pedagógico: Um aluno tenta acompanhar uma explicação oral enquanto memoriza uma sequência de números. A turma compara esta situação com desenhar um mapa simples durante a explicação e discute como diferentes exigências de informação podem competir pelos recursos disponíveis.",
+      "example_secondary": "Cenário pedagógico: Num dispositivo laboratorial hipotético, os alunos resolvem uma tarefa de raciocínio com e sem uma tarefa de memória simultânea. Antes de interpretarem os tempos de execução e os erros, especificam as instruções, a ordem das tarefas, os efeitos da prática e as conclusões que os dados permitem.",
+      "contrast": "A investigação sobre memória e recuperação examina como os conhecimentos são retidos e recuperados em testes posteriores. O modelo da memória de trabalho investiga, em contrapartida, a capacidade limitada de processamento ativo no presente. Um desempenho fraco com a atenção dividida não constitui automaticamente um resultado sobre a memória a longo prazo.",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Perceção – Gibson, expectativas e processamento preditivo",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann von Helmholtz; James J. Gibson; investigadores contemporâneos do processamento preditivo, incluindo Andy Clark",
+      "example": "Cenário pedagógico: Uma fotografia mostra um objeto sob uma iluminação invulgar. Os alunos comparam a possível influência do contexto, da experiência anterior e da iluminação nas formas que relatam ver, distinguindo o desempenho na tarefa de suposições sobre características pessoais.",
+      "example_secondary": "Cenário pedagógico: Os estudantes concebem uma experiência com padrões sonoros ou luminosos esperados e inesperados. Especificam antecipadamente o que um modelo preditivo prevê, o que um modelo de adaptação mais simples poderia explicar e que medições permitiriam distinguir as hipóteses.",
+      "contrast": "O modelo da memória de trabalho investiga o que pode ser mantido e manipulado durante o pensamento. As teorias da perceção investigam como a informação sensorial é utilizada para construir ou recuperar uma compreensão do ambiente; essa impressão não precisa de ser conscientemente armazenada na memória de trabalho.",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Psicologia do quotidiano – Heider, heurísticas e hábitos",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Fritz Heider; Amos Tversky e Daniel Kahneman; Gerd Gigerenzer; investigadores dos hábitos e do contexto",
+      "example": "Cenário pedagógico: Uma pessoa chega atrasada a um evento fictício. Os alunos comparam a afirmação de que ela não se importa com hipóteses sobre o trajeto, alterações do horário de trabalho e as informações recebidas, propondo observações que permitam distinguir as explicações.",
+      "example_secondary": "Cenário pedagógico: Dois grupos escolares introduzem rotinas diferentes de separação de resíduos. A turma examina se a acessibilidade dos contentores, a repetição ou as informações sobre as opções explicam melhor o comportamento, em vez de atribuir características pessoais estáveis aos grupos.",
+      "contrast": "A investigação sobre heurísticas estuda regras simplificadoras de julgamento e decisão. A tradição da atribuição de Heider pergunta como explicamos as causas das ações, enquanto a investigação dos hábitos estuda a repetição na presença de sinais contextuais estáveis. Inferências sobre motivos e hábitos automáticos exigem evidências e desenhos experimentais diferentes.",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Stress e avaliação cognitiva",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Richard Lazarus e Susan Folkman",
+      "example": "Cenário pedagógico: Dois participantes recebem a mesma tarefa exigente, mas informações diferentes sobre o apoio disponível.",
+      "example_secondary": "Cenário pedagógico: Um estudo com diários acompanha como a mesma pessoa avalia as exigências, o apoio e as possibilidades de ação em diferentes situações de estudo. As associações entre a avaliação e o stress declarado são interpretadas sem inferir automaticamente causalidade.",
+      "contrast": "O modelo de avaliação de Lazarus e Folkman investiga como as exigências e as possibilidades de lidar com uma situação concreta são interpretadas. A investigação sobre resiliência acompanha a variação do apoio e da adaptação ao longo da vida. Ambas as perspetivas devem ser consideradas em conjunto com a adversidade real; a avaliação não mede culpa nem força pessoal.",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Teoria da vinculação",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John Bowlby (vinculação como teoria do desenvolvimento) e Mary Ainsworth (observações de campo e Situação Estranha)",
+      "example": "Cenário pedagógico: Investigadores analisam observações de uma separação breve e de um reencontro padronizados, sem tirar conclusões sobre o historial de cuidados de uma criança específica a partir de uma única sessão.",
+      "example_secondary": "Cenário pedagógico: Uma aula de metodologia compara uma classificação padronizada da Situação Estranha com uma medida independente obtida mais tarde na infância. Os alunos consideram a estabilidade ao nível do grupo, o viés de publicação e por que razão os dados não permitem prever isoladamente o futuro de uma criança.",
+      "contrast": "A teoria da vinculação investiga como as crianças procuram proximidade e segurança em situações de aflição e desenvolvem expectativas nas relações. A teoria da aprendizagem social investiga, entre outros aspetos, como aprendem observando adultos. As reações à separação e a imitação observada constituem dados diferentes; nenhuma permite, por si só, um diagnóstico.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Aprendizagem social e autoeficácia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Albert Bandura",
+      "example": "Cenário pedagógico: Um aluno recém-chegado observa um colega resolver um problema difícil antes de o tentar resolver sozinho.",
+      "example_secondary": "Cenário pedagógico: Em dois grupos de aprendizagem, um colega demonstra o mesmo método de resolução, mas varia a realização da tarefa pelos próprios participantes. A turma distingue a aprendizagem por observação da autoeficácia autorrelatada.",
+      "contrast": "O behaviorismo operante investiga alterações que se seguem às consequências das próprias ações. A teoria da aprendizagem social de Bandura investiga também a aprendizagem a partir de modelos antes do reforço direto; a autoeficácia é a expectativa de conseguir realizar uma tarefa específica. As experiências de imitação e de reforço e as medidas de autoeficácia respondem a perguntas distintas.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Teoria da autodeterminação",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Edward L. Deci e Richard M. Ryan",
+      "example": "Cenário pedagógico: Dois alunos resolvem o mesmo problema de matemática. Um procura evitar uma repreensão; o outro considera a disciplina importante para um objetivo que escolheu. A turma discute por que razão ambos podem ter motivação extrínseca, mas diferentes graus de autodeterminação.",
+      "example_secondary": "Cenário pedagógico: Um professor atribui a duas turmas a mesma tarefa difícil. Uma recebe uma explicação da sua relevância, oportunidades de escolha e apoio concreto ao desenvolvimento da competência; a outra recebe apenas pontos e penalizações por erros. Os alunos discutem os processos previstos pela teoria e as observações necessárias para os investigar.",
+      "contrast": "A teoria da autoeficácia de Bandura salienta as expectativas de conseguir realizar ações específicas e relaciona-se com a aprendizagem por observação. A teoria da autodeterminação investiga também a qualidade da motivação e as experiências de autonomia e pertença. Os conceitos sobrepõem-se, mas não são idênticos.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Memória, recuperação e prática espaçada",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann Ebbinghaus; Henry L. Roediger III e Jeffrey D. Karpicke; Nicholas J. Cepeda e colaboradores",
+      "example": "Cenário pedagógico: Dois grupos estudam o mesmo conteúdo histórico. Um lê o texto três vezes; o outro lê-o uma vez e tenta depois recuperar os pontos principais sem consultar o texto. A turma compara a evocação imediata e a evocação diferida.",
+      "example_secondary": "Cenário pedagógico: Os alunos aprendem um pequeno conjunto de palavras de uma língua estrangeira. Um grupo pratica tudo num dia; o outro distribui o mesmo tempo de prática por vários dias. Antes de um teste diferido, ambos indicam o seu grau de confiança. O desenho distingue a retenção real da perceção de domínio e do desempenho imediato.",
+      "contrast": "A teoria da autodeterminação investiga por que razão um aluno se envolve e sente que a aprendizagem lhe pertence. A investigação sobre recuperação e prática espaçada examina como a informação é recordada após a prática. Motivação e memória influenciam-se, mas representam níveis explicativos diferentes.",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Desenvolvimento da identidade – Erikson e Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erik H. Erikson; James E. Marcia; investigação longitudinal posterior sobre a identidade",
+      "example": "Cenário pedagógico: Um adolescente fictício muda de percurso de estudos após conhecer diferentes comunidades académicas. Os alunos distinguem a exploração de possibilidades do compromisso com uma escolha, sem classificar a pessoa como madura ou imatura.",
+      "example_secondary": "Cenário pedagógico: Duas entrevistas hipotéticas revelam a mesma escolha profissional, mas razões diferentes. Os estudantes examinam o que efetivamente sabem sobre exploração e compromisso e por que razão uma conversa não estabelece um estatuto identitário duradouro.",
+      "contrast": "A teoria da identidade social diz respeito aos efeitos da pertença grupal e dos processos intergrupais na compreensão de si. Os trabalhos de Erikson e Marcia centram-se mais na exploração pessoal, nos compromissos e no desenvolvimento ao longo do tempo. Podem esclarecer a situação de uma mesma pessoa a níveis diferentes sem serem idênticos.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Teoria da identidade social",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Henri Tajfel e John Turner",
+      "example": "Cenário pedagógico: Dois grupos de estudantes constituídos aleatoriamente avaliam as mesmas propostas sob diferentes designações de grupo.",
+      "example_secondary": "Cenário pedagógico: Uma turma recebe duas designações de grupo aleatórias e distribui pontos por destinatários anónimos. Os estudantes consideram se a distribuição sustenta um efeito de grupo mínimo, sem concluir que os conflitos reais entre grupos têm sempre a mesma causa.",
+      "contrast": "A teoria do conflito realista de Sherif investiga como a competição e os objetivos comuns afetam os grupos, enquanto a teoria da identidade social examina também a categorização sem conflitos por recursos. O modelo dos cinco fatores, comparado aqui, refere-se a traços individuais e não prevê por si só alterações de julgamento após a atribuição a um grupo.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Conformidade e influência social",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Solomon Asch e psicólogos sociais posteriores",
+      "example": "Cenário pedagógico: Um participante ouve várias pessoas darem a mesma resposta manifestamente incorreta antes de chegar a sua vez.",
+      "example_secondary": "Cenário pedagógico: Um exercício de replicação compara as respostas numa tarefa simples de comparação de linhas quando a maioria responde em voz alta ou anonimamente. Os estudantes examinam a composição dos grupos e o desenho das medições, em vez de calcularem uma percentagem universal de obediência.",
+      "contrast": "As experiências de conformidade do tipo Asch testam se respostas específicas se alteram sob pressão grupal, por exemplo, quando uma maioria unânime está errada. A teoria da identidade social investiga como a identificação com um grupo pode tornar as suas normas significativas. Seguir a maioria não demonstra automaticamente uma forte identidade grupal.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Solidão e pertença – Weiss, Baumeister e Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Robert S. Weiss; Roy F. Baumeister; Mark R. Leary; Comissão da OMS para a Conexão Social",
+      "example": "Cenário pedagógico: Dois estudantes fictícios têm o mesmo número de conhecidos, mas descrevem níveis de apoio muito diferentes. A turma distingue o número de contactos da proximidade relacional e dos desejos pessoais, considerando o que precisa de ser perguntado antes de caracterizar a solidão.",
+      "example_secondary": "Cenário pedagógico: Um município fictício abre um local de encontro e declara-o bem-sucedido porque recebe muitos visitantes. Os alunos propõem como medir ao longo do tempo a participação efetiva, o envolvimento voluntário, a solidão e a pertença, sem confundir os indicadores.",
+      "contrast": "A teoria da identidade social investiga como a pertença a grupos e a comparação social influenciam a perceção de si e as relações intergrupais. As teorias da solidão abordam mais diretamente a qualidade dos laços, a proximidade e a diferença entre contacto social e experiência subjetiva. Pertencer a um grupo não significa automaticamente ausência de solidão.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Estigma – Goffman, Link e Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erving Goffman; Bruce G. Link e Jo C. Phelan",
+      "example": "Cenário pedagógico: Dois artigos de jornal descrevem o mesmo programa de apoio utilizando linguagem diferente. Os alunos examinam as categorias, pressupostos e relações de poder expressos, sem concluir nada sobre a saúde das pessoas mencionadas.",
+      "example_secondary": "Cenário pedagógico: Um edifício público utiliza um formulário eletrónico a que alguns visitantes não conseguem aceder. O grupo distingue uma possível exclusão estrutural, a atitude de um funcionário e a experiência individual, perguntando que evidências poderiam sustentar cada afirmação.",
+      "contrast": "A teoria da identidade social investiga como a pertença e a comparação intergrupal podem influenciar os juízos. A teoria do estigma analisa ainda a desvalorização social, as diferenças de estatuto, a discriminação e o poder institucional. Um processo de diferenciação entre grupos não constitui automaticamente estigmatização.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Crises coletivas – de Lindemann à investigação sobre 22 de julho",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Stevan E. Hobfoll e colaboradores; investigadores do NKVTS que acompanharam sobreviventes de Utøya",
+      "example": "Cenário pedagógico: Uma turma examina como o Centro de 22 de Julho comunica os acontecimentos documentados e como o NKVTS estudou as diferentes reações posteriores. Os alunos constroem cronologias distintas dos acontecimentos e da investigação, sem inferir o estado de saúde de sobreviventes específicos.",
+      "example_secondary": "Cenário pedagógico: Um município fictício perde acesso a escolas, transportes públicos e serviços de saúde após uma catástrofe. Os alunos distinguem os níveis materiais, sociais e individuais de causalidade e discutem por que razão um programa de apoio não pode ser avaliado apenas pelo número de participantes.",
+      "contrast": "A investigação sobre resiliência pergunta como os fatores de proteção e a adaptação podem ser estudados ao longo do tempo. A investigação de crises coletivas pergunta ainda como os acontecimentos perturbam serviços, a vida pública e diferentes populações. A resiliência não é uma medida moral das pessoas afetadas pela adversidade.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Resiliência e fatores de proteção",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emmy E. Werner e Ruth S. Smith (estudos longitudinais de Kauai); Ann S. Masten (sistemas de desenvolvimento)",
+      "example": "Cenário pedagógico: Um estudo acompanha a forma como o ambiente escolar e o apoio de adultos covariam com o desenvolvimento após um acontecimento adverso.",
+      "example_secondary": "Cenário pedagógico: Num estudo escolar longitudinal hipotético, acompanham-se tanto a adversidade como o acesso ao apoio de adultos. Os estudantes distinguem os resultados do desenvolvimento das medidas de sintomas de perturbação de stress pós-traumático autorrelatados por adultos e discutem possíveis fatores de confundimento.",
+      "contrast": "O modelo de avaliação do stress examina as exigências e as possibilidades de ação numa situação específica. Os estudos de resiliência acompanham mudanças e fatores de proteção durante vários anos. Mesmo associações longitudinais não estabelecem automaticamente as causas do desenvolvimento de uma pessoa nem fornecem um prognóstico individual.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Segurança após uma crise – Hobfoll e primeiros socorros psicológicos",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Stevan E. Hobfoll, Patricia Watson e colaboradores; OMS, War Trauma Foundation e World Vision International",
+      "example": "Cenário pedagógico: Um centro de evacuação fictício tem guardas e portas fechadas, mas informações pouco claras sobre o destino das famílias. Os alunos distinguem a proteção física, o fluxo efetivo de informação e a confiança percebida, considerando os dados necessários.",
+      "example_secondary": "Cenário pedagógico: Um município documenta que quase todas as pessoas abrangidas por um programa de emergência fictício receberam um telefonema. A turma formula perguntas distintas sobre contacto, ajuda prática, encaminhamento e necessidades por satisfazer, sem tratar uma elevada taxa de contacto como prova de acompanhamento eficaz.",
+      "contrast": "A investigação de crises coletivas explica como os acontecimentos afetam diferentes níveis em momentos distintos. A perspetiva da segurança examina mais especificamente que condições de proteção e apoio tornam a situação gerível e se os serviços são percebidos como previsíveis.",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Violência e adversidade – controlo coercivo e exposição prolongada",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Evan Stark; Centro Norueguês de Estudos sobre Violência e Stress Traumático (NKVTS)",
+      "example": "Cenário pedagógico: Dois resumos fictícios de investigação sobre um caso inventado mencionam, respetivamente, um incidente físico e várias alegadas ações de controlo ao longo do tempo. Os alunos distinguem o que as fontes documentam, o que permanece contestado e as diferentes questões que os sistemas de saúde e justiça devem investigar.",
+      "example_secondary": "Cenário pedagógico: Um serviço de apoio fictício regista que uma pessoa mudou de residência e pressupõe que a adversidade terminou. A turma examina por que razão os serviços devem também investigar o acesso efetivo à informação, à proteção, à habitação e a apoio adicional, sem tirar conclusões diagnósticas.",
+      "contrast": "O modelo de avaliação do stress analisa como a adversidade é interpretada e enfrentada. A perspetiva da violência baseada em padrões investiga também ações concretas, responsabilidades, ameaças, controlo material e condições que podem perpetuar o perigo. Nenhuma avaliação das estratégias de adaptação substitui a documentação do que efetivamente acontece.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Luto – dos modelos de fases ao modelo de processo dual",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Elisabeth Kübler-Ross; Margaret Stroebe e Henk Schut",
+      "example": "Cenário pedagógico: Após uma morte, uma pessoa quer ver fotografias, mas também precisa de tratar de contas e organizar novas rotinas quotidianas. Os alunos utilizam o modelo para descrever os dois tipos de tarefas e explicar por que razão a atenção pode naturalmente alternar entre eles.",
+      "example_secondary": "Cenário pedagógico: Um professor encontra um cartaz que afirma que todas as pessoas em luto devem passar por cinco fases numa ordem fixa. Os alunos comparam a afirmação com o livro histórico de 1969 e a investigação sobre variabilidade, propondo depois um texto pedagógico mais rigoroso.",
+      "contrast": "A investigação sobre resiliência estuda diferenças de adaptação e circunstâncias protetoras ao longo do tempo perante a adversidade. O modelo de processo dual descreve como as exigências quotidianas e as reações à perda podem alternar após uma morte. Funcionar bem no quotidiano não demonstra ausência de luto.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Terapia cognitiva e terapia cognitivo-comportamental",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Aaron T. Beck (investigação cognitiva da depressão) e Albert Ellis (tradição racional-emotiva distinta); Beck, Rush, Shaw e Emery (1979)",
+      "example": "Cenário pedagógico: Um estudante testa explicações alternativas para uma situação de estudo específica, sem tirar conclusões diagnósticas.",
+      "example_secondary": "Cenário pedagógico: Um exercício de metodologia compara dois estudos aleatorizados publicados sobre depressão com grupos de controlo diferentes. Os alunos investigam como o risco de viés e os tratamentos de comparação influenciam as estimativas de efeito numa meta-análise, sem dar aconselhamento terapêutico.",
+      "contrast": "As terapias psicodinâmicas investigam, entre outros aspetos, padrões relacionais e processamento emocional; a terapia cognitivo-comportamental utiliza frequentemente métodos cognitivos e comportamentais estruturados. Ambas são objeto de investigação clínica de resultados, mas um efeito terapêutico não estabelece todas as explicações psicanalíticas nem o modelo causal cognitivo completo de Beck.",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "História institucional da psiquiatria – Gaustad, Dikemark e Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Herman Wedel Major; Heinrich Ernst Schirmer; Victor Nordan; psiquiatras, pacientes e autoridades de saúde posteriores",
+      "example": "Cenário pedagógico: Uma turma compara a planta de um asilo histórico com um serviço municipal fictício. Os alunos examinam as diferentes funções da localização, do acesso, da responsabilidade e da participação dos pacientes, distinguindo ideais jurídicos de práticas documentadas.",
+      "example_secondary": "Cenário pedagógico: Duas descrições museológicas fictícias apresentam um hospital histórico exclusivamente como local de tratamento ou exclusivamente como local de controlo. Os alunos utilizam datas, plantas, fontes sobre trabalho e tratamento e possíveis relatos de pacientes para elaborar uma descrição mais rigorosa e matizada.",
+      "contrast": "O modelo biopsicossocial é um quadro explicativo sobre as interações entre condições biológicas, psicológicas e sociais. A história institucional pergunta antes que autoridades, profissões, edifícios e regras jurídicas organizaram o tratamento em diferentes épocas. Um quadro não documenta automaticamente o outro.",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modelo biopsicossocial",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "George L. Engel",
+      "example": "Cenário pedagógico: Um investigador examina como os padrões de sono, as condições de trabalho e o apoio social podem influenciar o mesmo problema relatado.",
+      "example_secondary": "Cenário pedagógico: Comparam-se dois desenhos de investigação sobre a mesma dificuldade de sono relatada: um regista apenas a fisiologia; o outro mede também os horários de trabalho e a pressão social. A turma discute que variáveis podem ser testadas e por que razão o quadro teórico não estabelece por si só causalidade.",
+      "contrast": "A psicologia humanista salienta a experiência subjetiva, a autonomia e o significado. O modelo biopsicossocial de Engel pede que os investigadores meçam condições biológicas, psicológicas e sociais específicas em relação umas com as outras. Ambos alargam uma visão estreita da doença, mas essa amplitude não demonstra efeitos causais sem estudos próprios.",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Tratamento e cuidados – da relação de enfermagem aos serviços coordenados",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hildegard E. Peplau; George L. Engel; OMS e autoridades de saúde norueguesas",
+      "example": "Cenário pedagógico: Num percurso fictício de cuidados ambulatórios, registam-se as consultas realizadas, mas o acompanhamento municipal não ocorre após a alta. A turma utiliza dados hipotéticos do percurso para distinguir método terapêutico, cuidados, distribuição da responsabilidade e continuidade efetiva.",
+      "example_secondary": "Cenário pedagógico: Duas notas hospitalares fictícias de décadas diferentes descrevem a mesma tarefa de enfermagem utilizando linguagem distinta sobre autoridade e cooperação. Os estudantes distinguem os ideais profissionais históricos dos dados sobre as experiências dos pacientes.",
+      "contrast": "A história institucional analisa edifícios, regulamentos, profissões e autoridade nos serviços de saúde mental. A investigação sobre tratamento e cuidados examina também a ajuda efetivamente prestada, a continuidade e a experiência dos pacientes. Textos jurídicos históricos e planos organizacionais não provam que um percurso de cuidados tenha funcionado.",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Intervenção em crise – de Lindemann e Caplan aos serviços modernos",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Gerald Caplan; Stevan E. Hobfoll e colaboradores; OMS",
+      "example": "Cenário pedagógico: Um município fictício informa que 90% dos contactos proativos foram realizados após um acontecimento. Os alunos identificam os dados distintos necessários sobre ajuda prática, acompanhamento posterior e necessidades por satisfazer antes de avaliarem o serviço.",
+      "example_secondary": "Cenário pedagógico: Dois arquivos fictícios de crise contêm cronologias separadas: uma dos acontecimentos e outra dos serviços de apoio. Os alunos comparam-nas para demonstrar por que razão a documentação histórica de um acontecimento não descreve por si só as reações individuais.",
+      "contrast": "A perspetiva da segurança examina a proteção física, a segurança percebida, a informação e o apoio efetivo após uma crise. A história da intervenção em crise pergunta ainda quem é responsável e como os serviços dão continuidade ao contacto inicial. Um princípio de segurança isolado não constitui um protocolo clínico nem uma prova da eficácia do serviço.",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Papel do paciente e participação – do papel de doente às decisões partilhadas",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Talcott Parsons; Cathy Charles, Amiram Gafni e Tim Whelan; movimentos de pacientes e utentes",
+      "example": "Cenário pedagógico: Um registo clínico fictício declara que o paciente foi informado, mas não documenta alternativas nem objetivos pessoais. Os alunos elaboram perguntas que distinguem a prestação de informação da tomada de decisão partilhada, sem decidir que tratamento deve ser escolhido.",
+      "example_secondary": "Cenário pedagógico: A turma recebe duas entrevistas fictícias com pacientes do mesmo tipo de serviço, que tiveram experiências diferentes quanto a serem ouvidos. Os estudantes discutem a amostragem, a língua e o contexto antes de avaliarem se as entrevistas podem ser generalizadas.",
+      "contrast": "A investigação dos cuidados examina as ações dos serviços, a organização e a continuidade. A investigação sobre o papel do paciente pergunta quem recebe informação compreensível e exerce influência genuína sobre as decisões, incluindo medidas da perspetiva do paciente. Documentar um plano terapêutico não basta para estabelecer participação efetiva.",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Aliança terapêutica – Rogers, Bordin e a relação terapêutica",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl R. Rogers; Edward S. Bordin; Christoph Flückiger e colaboradores",
+      "example": "Cenário pedagógico: Uma conversa fictícia apresenta um cliente e um terapeuta que concordam quanto ao objetivo, mas discordam sobre como alcançá-lo. Os alunos utilizam as três componentes de Bordin para descrever a diferença sem inferir o resultado terapêutico.",
+      "example_secondary": "Cenário pedagógico: Dois percursos fictícios de terapia digital têm sessões de igual duração, mas diferem no acesso a um espaço privado e no acompanhamento entre sessões. A turma propõe medidas distintas de privacidade, acessibilidade, aliança e eficácia num estudo hipotético.",
+      "contrast": "A terapia cognitiva descreve métodos de tratamento específicos e examina os seus efeitos em estudos de resultados. A aliança terapêutica diz respeito à colaboração em torno dos objetivos, tarefas e vínculo, independentemente das abordagens terapêuticas. Uma associação entre aliança e resultado não prova que a relação tenha causado a melhoria; a influência também pode ocorrer no sentido inverso.",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
