@@ -2105,6 +2105,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "History of diagnosis and classification",
+      "goal": "Distinguish historical categories, inter-rater agreement and validity.",
+      "case": "Two fictional researchers compare diagnostic manuals from different periods. They find changes in terminology and assessment requirements.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the comparison document?",
+          "options": [
+            "How categories and criteria have changed.",
+            "That old diagnoses were always correct.",
+            "That categories have immutable biological boundaries."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The manuals are dated sources documenting changes in classification.",
+            "Historical use is not evidence of validity.",
+            "A category alone does not establish biological boundaries."
+          ]
+        },
+        {
+          "prompt": "Two raters use the same category. What does this primarily show?",
+          "options": [
+            "That the category has been biologically proven.",
+            "That the raters agree in this instance.",
+            "That no further investigation is needed."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Agreement is not itself biological evidence.",
+            "Agreement and validity are different questions.",
+            "Interpretation and validity require independent assessment."
+          ]
+        },
+        {
+          "prompt": "What can a short knowledge quiz be used for here?",
+          "options": [
+            "Making a diagnosis.",
+            "Classifying a fellow student.",
+            "Assessing understanding of the history of classification."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A knowledge quiz is not a clinical assessment.",
+            "The task concerns academic knowledge, not categorizing people.",
+            "The quiz can assess conceptual understanding."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "From the course of illness to shared classification",
+            "paragraphs": [
+              "A classification organizes descriptions of phenomena according to a set of criteria. In the history of psychiatry, Kraepelin emphasized patterns of symptoms and the course of illness. Later manuals such as the DSM and ICD have provided professionals with standardized terminology and more explicit requirements for clinical assessment.",
+              "A shared terminology can facilitate comparisons of statistics and research, but this does not mean the categories are immutable. Changes between editions also demonstrate the importance of knowledge, institutions and professional priorities."
+            ]
+          },
+          {
+            "title": "Two distinct questions of quality",
+            "paragraphs": [
+              "Reliability in classification concerns, among other things, whether different raters arrive at the same category with the same available information. Validity poses a different question: how well justified are the category and the inferences drawn from it?",
+              "Imagine a fictional manual with clear criteria that all raters follow. They may agree on classification even if it poorly distinguishes different underlying mechanisms. Agreement alone therefore does not determine the scientific validity of a category."
+            ]
+          },
+          {
+            "title": "Historical comparison without anachronisms",
+            "paragraphs": [
+              "When studying older records or manuals, researchers must examine which concepts were available at the time. The same word may have had different meanings, and different words may have described partly overlapping experiences.",
+              "Compare two fictional editions of a manual by describing which requirements have changed and what information would be needed for a professional assessment. The task concerns classification systems, not diagnosing real people."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Both fields investigate how systematic assessments can provide a justified and comparable basis for knowledge. Both need to distinguish agreement from validity.",
+        "difference": "Classification organizes clinical categories and decision criteria. Psychometrics investigates the quality of measurements and the interpretation of scores. A category is not the same as a measured dimension.",
+        "synthesis": "Psychometric studies can clarify how consistently an instrument used in clinical assessment functions. The validity of classification also requires its own clinical and scientific arguments.",
+        "question": "Two raters select the same category after using a questionnaire. What can we conclude about agreement and validity, respectively?",
+        "model_answer": "Agreement demonstrates concordance in this case, not necessarily high reliability in a larger sample. Validity requires independent support for the interpretation; the brief example does not provide grounds for a clinical diagnosis either."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Manuals from two periods",
+        "stages": [
+          {
+            "evidence": "Two historical manuals use the same category name but different assessment requirements.",
+            "prompt": "How should the material be compared?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Combine all records bearing the same name.",
+                "feedback": "The same name may have different historical meanings."
+              },
+              {
+                "label": "Date the editions and compare definitions before interpreting figures.",
+                "feedback": "This avoids treating different classification criteria as equivalent."
+              },
+              {
+                "label": "Reclassify all historical individuals.",
+                "feedback": "The material may lack necessary clinical information."
+              }
+            ]
+          },
+          {
+            "evidence": "Two raters follow the same manual and often agree.",
+            "prompt": "What is needed to investigate validity?",
+            "best": 2,
+            "options": [
+              {
+                "label": "More printed copies of the manual.",
+                "feedback": "Availability says nothing about the validity of the category."
+              },
+              {
+                "label": "Only even greater agreement.",
+                "feedback": "Reliability and validity are distinct requirements."
+              },
+              {
+                "label": "Independent evidence for the meaning and use of the categories.",
+                "feedback": "This sheds light on validity beyond agreement between raters."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which descriptions are observations, and which are categories or concepts?",
+          "What would a qualified assessment require beyond this note?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "Two professionals apply the same classification criterion and reach the same result. What has been directly examined?",
+          "options": [
+            "Inter-rater agreement in the particular situation.",
+            "The full clinical validity of the criterion.",
+            "That the category has remained unchanged throughout history."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Inter-rater agreement in the particular situation. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Inter-rater agreement in the particular situation.",
+            "This option draws a conclusion not sufficiently supported by the example. Inter-rater agreement in the particular situation."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_klassifikasjon_critical_01",
+          "prompt": "A new set of criteria increases agreement between raters. What question remains before interpreting the criteria as more valid?",
+          "options": [
+            "Whether the raters can achieve even greater agreement without further investigation.",
+            "Whether the category provides relevant and well-supported information for its intended use.",
+            "Whether the new category has the same name as the previous one."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Inter-rater agreement and validity are distinct properties of a classification.",
+            "Inter-rater agreement and validity are distinct properties of a classification.",
+            "Reconsider the limitation of the investigation. Inter-rater agreement and validity are distinct properties of a classification."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Psychoanalysis and interpretation",
+      "goal": "Distinguish historical hypotheses from evidence of treatment effectiveness.",
+      "case": "A fictional group of professionals reads a historical case narrative and a more recent study of psychodynamic treatment.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "What can the case narrative contribute?",
+          "options": [
+            "Universal proof of causation.",
+            "Insight into how a historical interpretation was developed.",
+            "A definitive conclusion about all patients."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A single narrative cannot establish a universal cause.",
+            "Case material can illuminate interpretations and hypotheses.",
+            "Its scope is limited to the material and its context."
+          ]
+        },
+        {
+          "prompt": "A recent treatment study finds positive results. What does not automatically follow?",
+          "options": [
+            "That the study can be assessed methodologically.",
+            "That the treatment can be investigated further.",
+            "That all of Freud's historical theories have been confirmed."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Methodological assessment remains relevant.",
+            "Further research can illuminate the effects of treatment.",
+            "Treatment effectiveness and historical explanatory models must be evaluated separately."
+          ]
+        },
+        {
+          "prompt": "How can the two sources be compared?",
+          "options": [
+            "Distinguish historical significance, method and what each source supports.",
+            "Treat them as the same experiment.",
+            "Choose the narrative because it is more persuasive."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The distinct purposes and methods of the sources must be preserved.",
+            "A case narrative and a treatment study are different types of material.",
+            "The persuasiveness of a narrative does not replace critical evaluation of sources."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "A historical departure from surface explanations",
+            "paragraphs": [
+              "Psychoanalysis emerged at the intersection of clinical observations and interpretations of experiences that were not necessarily accessible to conscious reflection. Breuer and Freud described cases in which they sought to connect symptoms to earlier experiences. Freud later developed theories concerning, among other things, dreams and unconscious conflicts.",
+              "It is important to distinguish the significance of a historical tradition for psychology from whether its individual hypotheses have empirical support. An interesting interpretation of a narrative is not automatically a demonstration of the cause of a symptom."
+            ]
+          },
+          {
+            "title": "Cases as a basis for knowledge",
+            "paragraphs": [
+              "A clinical case can provide details about development, interaction and possible relationships that are easily lost in statistical summaries. At the same time, it is difficult to distinguish observation, the therapist's interpretation and alternative explanations when the material is selected and lacks comparison conditions.",
+              "Breuer and Freud themselves described limitations on publishing clinical observations in order to protect patients' identities. This illustrates a real tension between privacy protection and the possibility of independent verification."
+            ]
+          },
+          {
+            "title": "Interpretation and treatment effectiveness are different questions",
+            "paragraphs": [
+              "Modern psychodynamic psychotherapy can be investigated through clinical trials and systematic research reviews. Even if a treatment program produces better outcomes under specific conditions, this does not establish that Freud's historical theory of dreams or any particular conflict mechanism is correct.",
+              "Start with a fictional narrative that allows several interpretations. Describe the observations supporting each interpretation and what might count against it. The exercise concerns critical application of theory, not analysis of a real person's unconscious motives."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Both traditions investigate processes that cannot readily be observed directly. They challenge the idea that people's explicit accounts exhaust all explanations of behavior.",
+        "difference": "Psychoanalytic theory uses, among other things, clinical interpretation and hypotheses about unconscious conflicts. Cognitive psychology investigates specific processes such as attention and memory through testable tasks.",
+        "synthesis": "An interpretation can inspire a concrete research question about which information is remembered or overlooked. This requires independent operationalization, and a cognitive finding about memory does not prove a psychoanalytic conflict mechanism.",
+        "question": "A fictional participant does not remember a detail from a narrative. How can we distinguish an interpretation about conflict from a hypothesis about limited attention?",
+        "model_answer": "A researcher can vary attentional demands and measure later retrieval. A conflict interpretation must generate its own testable predictions and be evaluated against alternatives. Failure to remember alone does not establish which explanation is correct."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Interpretation or test?",
+        "stages": [
+          {
+            "evidence": "Two psychology students propose different conflict interpretations of a historical case narrative.",
+            "prompt": "How should the proposals be evaluated?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguish observation from interpretation and ask for alternatives.",
+                "feedback": "This makes the basis for each interpretation clearer."
+              },
+              {
+                "label": "Choose the most dramatic explanation.",
+                "feedback": "A compelling narrative does not provide stronger empirical evidence."
+              },
+              {
+                "label": "Treat disagreement as confirmation of both.",
+                "feedback": "Explanations must be open to challenge by relevant observations."
+              }
+            ]
+          },
+          {
+            "evidence": "A modern study finds improvement following psychodynamic treatment.",
+            "prompt": "What can the result not confirm on its own?",
+            "best": 1,
+            "options": [
+              {
+                "label": "That the study investigated treatment outcomes.",
+                "feedback": "The outcome was what the study measured."
+              },
+              {
+                "label": "That a particular historical conflict mechanism is correct.",
+                "feedback": "Treatment effectiveness and mechanism are separate research questions."
+              },
+              {
+                "label": "That historical and modern works can be compared.",
+                "feedback": "Comparison is possible when the types of evidence are kept distinct."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which interpretations are possible without treating hidden motives as established facts?",
+          "What kind of information might count against an interpretation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "A historical case presents an interpretation, while a more recent trial measures a treatment outcome. How should the sources be compared?",
+          "options": [
+            "Treat both as identical forms of effectiveness studies.",
+            "Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness.",
+            "Use the more recent result as confirmation of the entire historical theory."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion not sufficiently supported by the example. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness.",
+            "Correct. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion not sufficiently supported by the example. Distinguish the historical significance of the interpretation from the trial design and empirical evidence of effectiveness."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_psykoanalyse_critical_01",
+          "prompt": "A modern study finds improvement with a treatment historically associated with psychoanalysis. What is a precise critical assessment of the evidence?",
+          "options": [
+            "The result confirms the historical theory if the name of the treatment has been retained.",
+            "Historical cases can replace the control condition in the modern study.",
+            "The result can shed light on the treatment studied, but historical theoretical claims require their own tests."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions.",
+            "Reconsider the limitation of the investigation. Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions.",
+            "Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
