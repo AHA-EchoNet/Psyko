@@ -243,19 +243,18 @@
         <header class="psychology-room-header">
           <div class="psychology-room-header-logo" aria-hidden="true"><img src="psyko-mark.svg" alt="" width="40" height="40"></div>
           <div class="psychology-room-header-copy">
-            <div class="psychology-room-kicker">AHA <span aria-hidden="true">/</span> Fagrom</div>
             <h1 id="psychologyRoomTitle">Psyko</h1>
           </div>
           <div class="psyko-current-workspace" data-current-workspace hidden><span class="psyko-current-mark" aria-hidden="true"></span><span class="psyko-current-title"></span></div>
         </header>
         <main class="psychology-room-content" id="psykorom-content"></main>
         <nav class="psychology-room-footer" aria-label="Navigasjon i Psyko">
-          <button type="button" data-psych-nav="home" aria-label="Hjem">${navigationIcon("home")}<span>Hjem</span></button>
-          <button type="button" data-psych-nav="phenomena" aria-label="Fenomener">${navigationIcon("phenomena")}<span>Fenomener</span></button>
-          <button type="button" data-psych-nav="practice" aria-label="Øvelser og verktøy">${navigationIcon("practice")}<span>Øvelser</span></button>
-          <button type="button" data-psych-nav="theories" aria-label="Psykoteori">${navigationIcon("theories")}<span>Teori</span></button>
-          <button type="button" data-psych-nav="academy" aria-label="PsykoAkademiet">${navigationIcon("academy")}<span>Akademi</span></button>
-          <button type="button" data-psych-nav="profile" aria-label="Min oversikt">${navigationIcon("profile")}<span>Oversikt</span></button>
+          <button type="button" data-psych-nav="home" aria-label="Hjem"><img class="psyko-nav-mark" src="psyko-mark.svg" alt="" width="28" height="28"><span>Hjem</span></button>
+          <button type="button" data-psych-nav="phenomena" aria-label="Fenomener"><span class="psyko-nav-mark" aria-hidden="true">${workspaceMark("phenomena")}</span><span>Fenomener</span></button>
+          <button type="button" data-psych-nav="practice" aria-label="Øvelser og verktøy"><span class="psyko-nav-mark" aria-hidden="true">${workspaceMark("tools")}</span><span>Verktøy</span></button>
+          <button type="button" data-psych-nav="theories" aria-label="Psykoteori"><span class="psyko-nav-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Teori</span></button>
+          <button type="button" data-psych-nav="academy" aria-label="PsykoAkademiet"><span class="psyko-nav-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Akademi</span></button>
+          <button type="button" data-psych-nav="profile" aria-label="Min oversikt"><span class="psyko-nav-mark" aria-hidden="true">${workspaceMark("profile")}</span><span>Oversikt</span></button>
         </nav>
       </div>
     `;
