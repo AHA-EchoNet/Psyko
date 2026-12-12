@@ -301,3 +301,18 @@ test('Psyko Design 2.0 retains every feature in focused room navigation',()=>{
  assert.ok(css.includes('height:100dvh'));
  assert.ok(css.includes('overflow-y:auto'));
 });
+
+test('Explore presents one activity at a time without changing reflection storage',()=>{
+ const source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const css=fs.readFileSync('css/standalone.css','utf8');
+ const view=source.slice(source.indexOf('const renderActivity ='),source.indexOf('const names=["Forstå"'));
+ assert.ok(view.includes('activities[selected]'));
+ assert.equal([...view.matchAll(/data-workspace-id=/g)].length,1);
+ assert.ok(view.includes('aria-pressed='));
+ assert.ok(view.includes('data-activity-heading'));
+ assert.ok(view.includes('selected===0?"disabled"'));
+ assert.ok(view.includes('selected===activities.length-1?"disabled"'));
+ assert.ok(!/localStorage|writeJson|saveProfile/.test(view));
+ assert.ok(css.includes('.psyko-activity-select button[aria-pressed="true"]'));
+ assert.ok(css.includes('.psyko-activity-stage'));
+});
