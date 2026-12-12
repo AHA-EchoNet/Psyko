@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "scope": "Redaksjonell grunnlinje fra PsykoTest 8.0; ikke uavhengig fagfellevurdering eller klinisk validering.",
+  "themes": [
+    {
+      "id": "stressprofil_kort_v1",
+      "revision": 3,
+      "fingerprint": "48d7db75b736e98f",
+      "question_ids": [
+        {
+          "id": "stress_01_v2",
+          "fingerprint": "43e860707d154a8d"
+        },
+        {
+          "id": "stress_02_v2",
+          "fingerprint": "948f48ef66e8ef33"
+        },
+        {
+          "id": "stress_03_v3",
+          "fingerprint": "6d672dce35680645"
+        },
+        {
+          "id": "stress_04_v2",
+          "fingerprint": "b41c9772783f4db0"
+        },
+        {
+          "id": "stress_05_v2",
+          "fingerprint": "a9b1346ff804bdeb"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller kroppslig spenning, oppgaveopptatthet, ansvar og hvile. Spørsmål om pauser skal ikke forutsette at hvile alltid er mulig.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "grublingsprofil_kort_v1",
+      "revision": 3,
+      "fingerprint": "130214400890644a",
+      "question_ids": [
+        {
+          "id": "grubling_01_v2",
+          "fingerprint": "8d983ec6732bc634"
+        },
+        {
+          "id": "grubling_02_v2",
+          "fingerprint": "f13d16c9a3c4a8b0"
+        },
+        {
+          "id": "grubling_03",
+          "fingerprint": "aac5effd293a1810"
+        },
+        {
+          "id": "grubling_04_v2",
+          "fingerprint": "d60463acd543ff76"
+        },
+        {
+          "id": "grubling_05_v3",
+          "fingerprint": "b95f1d95e78989b3"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller gjentatt bekymring, beslutningsprosesser, selvkritikk og etterprøving. Unngår å likestille bekymring med feilaktig tenkning.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "sosial_energi_kort_v1",
+      "revision": 3,
+      "fingerprint": "857bf36df282ce36",
+      "question_ids": [
+        {
+          "id": "sosial_01",
+          "fingerprint": "faae84398121bd4e"
+        },
+        {
+          "id": "sosial_02_v2",
+          "fingerprint": "478423e0be2fc699"
+        },
+        {
+          "id": "sosial_03",
+          "fingerprint": "6deefeeea9737cb5"
+        },
+        {
+          "id": "sosial_04_v2",
+          "fingerprint": "859844ec159f78c7"
+        },
+        {
+          "id": "sosial_05_v3",
+          "fingerprint": "ea89e6fd71395975"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller sosial energi, kapasitet, selvutfoldelse og tilhørighet. Behov for alenetid behandles som normal variasjon.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "angstpreg_kort_v1",
+      "revision": 2,
+      "fingerprint": "a6e9f069bb4a84a6",
+      "question_ids": [
+        {
+          "id": "angstpreg_01",
+          "fingerprint": "345f21ca05bf00e1"
+        },
+        {
+          "id": "angstpreg_02",
+          "fingerprint": "ba4a315882717ec0"
+        },
+        {
+          "id": "angstpreg_03",
+          "fingerprint": "f3a3e8a9638e4e57"
+        },
+        {
+          "id": "angstpreg_04",
+          "fingerprint": "d5068539d932f540"
+        },
+        {
+          "id": "angstpreg_05_v2",
+          "fingerprint": "bc817e1721618057"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller kroppslig uro, forventninger og valg om deltakelse. Unngåelse kan være en legitim reaksjon på utrygge situasjoner.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "depressivt_preg_kort_v1",
+      "revision": 3,
+      "fingerprint": "70af57ff8598adaf",
+      "question_ids": [
+        {
+          "id": "depressiv_01",
+          "fingerprint": "7df36d8758bf4deb"
+        },
+        {
+          "id": "depressiv_02",
+          "fingerprint": "f235983773e4866e"
+        },
+        {
+          "id": "depressiv_03",
+          "fingerprint": "87072fb3b5bab91b"
+        },
+        {
+          "id": "depressiv_04_v2",
+          "fingerprint": "a8f51f57a59e5b3a"
+        },
+        {
+          "id": "depressiv_05_v3",
+          "fingerprint": "81555ea661878fe5"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller energi, oppstart, mening, selvkritikk og interesse. Ingen svar tolkes som depresjonsdiagnose.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "sovnrytme_kort_v1",
+      "revision": 3,
+      "fingerprint": "9941911f0226ae65",
+      "question_ids": [
+        {
+          "id": "sovn_01",
+          "fingerprint": "2af7035e850bbf16"
+        },
+        {
+          "id": "sovn_02_v2",
+          "fingerprint": "3771ceb251cc21bb"
+        },
+        {
+          "id": "sovn_03_v3",
+          "fingerprint": "a8702fc850410ed8"
+        },
+        {
+          "id": "sovn_04_v2",
+          "fingerprint": "a588187127949114"
+        },
+        {
+          "id": "sovn_05_v3",
+          "fingerprint": "ade02d74e4ca9b51"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller innsovning, oppvåkninger, leggetid, dagsform og tanker. Søvnrytme vurderes i lys av egen hverdag.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "oppmerksomhetsvansker_kort_v1",
+      "revision": 3,
+      "fingerprint": "9ef071b8d993ea9f",
+      "question_ids": [
+        {
+          "id": "oppmerksomhet_01",
+          "fingerprint": "14125d6f9e44767b"
+        },
+        {
+          "id": "oppmerksomhet_02",
+          "fingerprint": "b72d2e9721182f58"
+        },
+        {
+          "id": "oppmerksomhet_03",
+          "fingerprint": "5db720e901634737"
+        },
+        {
+          "id": "oppmerksomhet_04",
+          "fingerprint": "017e5fe2077a4fd3"
+        },
+        {
+          "id": "oppmerksomhet_05_v3",
+          "fingerprint": "80c45c1cbf87155f"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller konsentrasjon, oppgavestart, avbrytelser, rastløshet og oppgavebytte. Ingen slutning om ADHD.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "affektregulering_kort_v1",
+      "revision": 3,
+      "fingerprint": "2cbaca7844d87358",
+      "question_ids": [
+        {
+          "id": "affekt_01_v3",
+          "fingerprint": "63238c8a2a748b6b"
+        },
+        {
+          "id": "affekt_02_v2",
+          "fingerprint": "b197b3ddd3b815b4"
+        },
+        {
+          "id": "affekt_03_v2",
+          "fingerprint": "5bb7308e76d74e25"
+        },
+        {
+          "id": "affekt_04_v2",
+          "fingerprint": "30ac771091542d06"
+        },
+        {
+          "id": "affekt_05_v2",
+          "fingerprint": "7f72366e3748e9be"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller følelsesstyrke, ord, kroppslig reaksjon, humør og beslutninger. Sterke følelser er ikke i seg selv et problem.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    },
+    {
+      "id": "relasjonsmonster_kort_v1",
+      "revision": 3,
+      "fingerprint": "5c753ba38d67f98e",
+      "question_ids": [
+        {
+          "id": "relasjon_01",
+          "fingerprint": "40375ad3f4877275"
+        },
+        {
+          "id": "relasjon_02_v3",
+          "fingerprint": "91beef00553c8671"
+        },
+        {
+          "id": "relasjon_03",
+          "fingerprint": "e44bfbb2a4a25de2"
+        },
+        {
+          "id": "relasjon_04",
+          "fingerprint": "1d42d5bfb518194c"
+        },
+        {
+          "id": "relasjon_05_v2",
+          "fingerprint": "fd1728a78406f392"
+        }
+      ],
+      "status": "editorial_baseline",
+      "rationale": "Skiller grenser, sårbarhet, konflikt, tilhørighet og uttrykte behov. Trygghet går foran forventning om å konfrontere andre.",
+      "criteria": {
+        "clear_construct": true,
+        "distinct_value": true,
+        "natural_language": true,
+        "neutral_assumptions": true,
+        "contextual_followup": true,
+        "non_diagnostic": true,
+        "version_integrity": true
+      }
+    }
+  ]
+}
