@@ -1,7 +1,7 @@
 name: Psyko design preview
 on:
   push:
-    branches: [feat/psyko-6-unified-academy-map]
+    branches: [design/psyko-guided-lessons-2-6, feat/psyko-6-unified-academy-map]
   workflow_dispatch:
 permissions:
   contents: read

@@ -34,8 +34,8 @@ try{
    page.on('pageerror',e=>errors.push(String(e)));
    await page.route(/^https?:\/\//,route=>{if(!route.request().url().startsWith(origin)){external.push(route.request().url());return route.abort();}return route.continue();});
    await page.goto(origin);
-   await page.locator('#psychologyRoomTitle').waitFor({state:'visible'});
-   const home=async()=>{await page.locator('[data-psych-nav="home"]').click();await page.locator('[data-open-room-preview]').click();await page.locator('.psyko-portals').waitFor({state:'visible'});};
+   await page.locator('.psyko-portals').waitFor({state:'visible'});
+   const home=()=>page.locator('[data-psych-nav="home"]').click();
    const capture=async(label)=>{
     await page.evaluate(async()=>{window.scrollTo(0,0);await document.fonts.ready;});
     const info=await page.evaluate(()=>{
@@ -53,9 +53,8 @@ try{
     await page.screenshot({path:resolve(output,file),animations:'disabled',fullPage:false});
     screens.push({file,...info});
    };
-   await capture('00-directory');
-   await home();
    await capture('01-home');
+   await page.locator('[data-room-directory]').click();await capture('00-directory');await home();
    await page.locator('.psyko-portals [data-psyko-room="0"]').click();await capture('02-understand');
    await page.locator('[data-workspace-id="phenomena"]').click();await page.locator('[data-phenomenon-id="bekreftelsesbias"]').click();await capture('03-phenomenon');
    await home();await page.locator('.psyko-portals [data-psyko-room="1"]').click();await capture('04-explore');
@@ -88,5 +87,5 @@ try{
  }
  await writeFile(resolve(output,'manifest.json'),JSON.stringify(manifest,null,2));
  console.log('Captured '+manifest.devices.reduce((n,d)=>n+d.screens.length,0)+' viewport screenshots.');
- for(const device of manifest.devices){const h=device.screens.find(s=>s.file.endsWith('-01-home.png'));console.log(device.name+': '+h.visiblePortals+'/'+h.portalCount+' home portals fully visible; '+h.documentHeight+'px document height.');}
+ for(const device of manifest.devices){const h=device.screens[0];console.log(device.name+': '+h.visiblePortals+'/'+h.portalCount+' home portals fully visible; '+h.documentHeight+'px document height.');}
 }finally{await new Promise(resolve=>server.close(resolve));}
