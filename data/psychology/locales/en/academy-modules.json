@@ -124,7 +124,892 @@
             ]
           }
         ]
-      }
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What have I actually observed, and what have I merely inferred?",
+          "Which other observations would challenge my initial interpretation?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "An instrument produces nearly identical results on two occasions, but may capture reading speed rather than attention. What should the researcher investigate?",
+          "options": [
+            "Whether the instrument measures what is relevant to its purpose, even though it is stable.",
+            "Whether repetition alone proves that attention is measured.",
+            "Whether a third identical measurement makes the validity question unnecessary."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. Whether the instrument measures what is relevant to its purpose, even though it is stable. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the instrument measures what is relevant to its purpose, even though it is stable.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether the instrument measures what is relevant to its purpose, even though it is stable."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "A concentration questionnaire has a high test–retest correlation. Scores also correlate closely with reading speed. Which next step is best?",
+          "options": [
+            "Increase the number of repetitions without investigating what the score represents.",
+            "Investigate whether the score distinguishes concentration from reading ability using independent measures of both.",
+            "Remove all participants with low reading speed and interpret stability as validity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Stability is not enough: competing explanations of what the measure captures must be investigated.",
+            "Stability is not enough: competing explanations of what the measure captures must be investigated.",
+            "Reconsider the limitation of the investigation. Stability is not enough: competing explanations of what the measure captures must be investigated."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Thinking and decision-making",
+      "goal": "Understand heuristics without labeling people as irrational.",
+      "case": "Two groups evaluate the same offer but receive different initial reference values. Their average evaluations differ.",
+      "questions": [
+        {
+          "prompt": "What is a relevant hypothesis?",
+          "options": [
+            "All participants lack logic.",
+            "The initial value may influence the evaluation.",
+            "The offer must be objectively different."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A group effect does not establish this about individuals.",
+            "A possible anchoring effect can be investigated experimentally.",
+            "The offer is identical; the reference value varies."
+          ]
+        },
+        {
+          "prompt": "How should a heuristic be evaluated scientifically?",
+          "options": [
+            "Always as an error.",
+            "From one person's result alone.",
+            "In light of the task, information and decision environment."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A simple rule may also be useful.",
+            "A single result offers limited evidence.",
+            "Context is crucial to whether the rule works."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Judgment under uncertainty",
+            "paragraphs": [
+              "A heuristic is a simplified procedure that makes judgment possible without complete information. Availability means that easily recalled information may receive considerable weight. Representativeness concerns resemblance to an imagined category, while anchoring describes how an initial value can shape later estimates.",
+              "Such procedures are not necessarily poor. A simple rule may be appropriate when information is limited and the environment supplies relevant cues."
+            ]
+          },
+          {
+            "title": "From example to experiment",
+            "paragraphs": [
+              "In this module, two groups receive different starting values. If the task and other conditions are identical, a systematic difference may support an anchoring hypothesis. Random assignment may reduce the risk that the groups already differed before the experiment.",
+              "A single experiment does not establish how long an effect lasts or whether it transfers to other decisions. Researchers must specify the basis for comparison and the normative model."
+            ]
+          },
+          {
+            "title": "Evaluate the decision environment",
+            "paragraphs": [
+              "Tversky and Kahneman's work illuminates systematic deviations in specific tasks. Adaptive-heuristic research also asks when a simple rule performs well in its environment. The perspectives can therefore investigate different aspects of the same decision.",
+              "Describe a situation in which rapid judgment may be useful and another in which more information should be examined. Avoid inferring a particular person's judgment ability from group data."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate how judgments are influenced by factors beyond the objective information in the task. They allow for context-dependent changes in responses.",
+        "difference": "Heuristic research examines simplified judgment rules, such as anchoring. Social identity theory investigates the significance of group categorization, identification and norms.",
+        "synthesis": "In a designed experiment, a starting value may affect an estimate while group membership affects the perceived credibility of information. Their interaction is a hypothesis, not an established explanation.",
+        "question": "How could a researcher distinguish the effect of a numerical anchor from the effect of information described as coming from one's own group?",
+        "model_answer": "Vary the numerical anchor and the sender's group membership independently. Compare responses across all combinations; do not assume one difference is explained by both theories."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "The anchor in the offer",
+        "stages": [
+          {
+            "evidence": "Two groups receive identical product information but different suggested starting prices.",
+            "prompt": "How can you isolate the anchoring effect?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Assign starting prices randomly and hold other information constant.",
+                "feedback": "Differences become more informative about the effect of the starting price."
+              },
+              {
+                "label": "Let participants choose the starting price.",
+                "feedback": "Prior price beliefs could influence group membership."
+              },
+              {
+                "label": "Give experts the higher starting price.",
+                "feedback": "Expertise and the anchor condition would then be confounded."
+              }
+            ]
+          },
+          {
+            "evidence": "Experts show a smaller price difference between anchor conditions than beginners.",
+            "prompt": "What should be investigated next?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Call the beginners irrational.",
+                "feedback": "A group pattern in one task does not establish an individual trait."
+              },
+              {
+                "label": "Investigate prior knowledge and the decision environment.",
+                "feedback": "This may clarify when heuristics are more or less useful."
+              },
+              {
+                "label": "Conclude that experts are never influenced.",
+                "feedback": "The finding cannot be generalized to every task."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What initial information might have influenced my judgment?",
+          "How would I evaluate the same situation from a different starting point?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Two groups estimate the price of the same used bicycle after seeing different random numbers. What can the difference in estimates investigate?",
+          "options": [
+            "Whether one group has a lasting weakness in thinking.",
+            "Whether starting values influence judgments in this task.",
+            "Whether participants should always ignore all prior information."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether starting values influence judgments in this task.",
+            "Correct. Whether starting values influence judgments in this task. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Whether starting values influence judgments in this task."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "An anchoring experiment finds different price estimates between two groups. The groups also received different information about product quality. How can the anchoring effect be investigated more effectively?",
+          "options": [
+            "Retain both differences and interpret the average as a pure anchoring effect.",
+            "Remove participants who report after the experiment that the quality information influenced them.",
+            "Vary the starting number while keeping quality information identical and assigning participants randomly."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. When starting values and quality information vary together, they cannot readily be distinguished as explanations.",
+            "Reconsider the limitation of the investigation. When starting values and quality information vary together, they cannot readily be distinguished as explanations.",
+            "When starting values and quality information vary together, they cannot readily be distinguished as explanations."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Development and learning",
+      "goal": "Distinguish perceived mastery from knowledge that can be retrieved later.",
+      "case": "Two students practise for the same amount of time. One rereads the text; the other tries to explain it without looking and distributes practice over several days.",
+      "questions": [
+        {
+          "prompt": "What is the most informative way to compare learning?",
+          "options": [
+            "Ask who finds the text familiar.",
+            "Test retrieval after a delay.",
+            "Count the pages in the text."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Recognition is not the same as durable learning.",
+            "A later test can show what is actually remembered.",
+            "Page count does not measure learning outcomes."
+          ]
+        },
+        {
+          "prompt": "What should we avoid concluding?",
+          "options": [
+            "One method always works best for everyone.",
+            "Task difficulty may influence the result.",
+            "Prior knowledge may play a role."
+          ],
+          "correct": 0,
+          "feedback": [
+            "No method is universally best.",
+            "Difficulty is a relevant condition.",
+            "Prior knowledge also influences the learning situation."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Recognition is not the same as knowing",
+            "paragraphs": [
+              "When you reread a text, it may feel more familiar. Retrieval makes a different demand: you must try to reconstruct knowledge without seeing the answer. Encoding, retention and retrieval are distinct aspects of memory.",
+              "A teaching design can therefore distinguish immediate fluency during learning from what a student can explain after a delay."
+            ]
+          },
+          {
+            "title": "Two ways to organize practice",
+            "paragraphs": [
+              "Retrieval practice may involve recalling main points and then checking them against the text. Distributed practice means organizing sessions over time rather than concentrating them into one session.",
+              "The fictional experiment compares reading and retrieval. To interpret results, groups should have comparable practice time, material and assessment conditions. A later test investigates a different outcome from a test immediately after practice."
+            ]
+          },
+          {
+            "title": "From experimental findings to learning situations",
+            "paragraphs": [
+              "Roediger and Karpicke studied retrieval at different delays, while Cepeda and colleagues synthesized research on distributed practice. Results must be interpreted in light of what was learned and when it was measured.",
+              "An academic task is to explain why good performance immediately after reading need not mean better long-term retention. There is no single optimal practice interval for all kinds of knowledge."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Both perspectives can illuminate learning, but they investigate different parts of the process. They can help formulate more precise questions about a teaching situation.",
+        "difference": "Retrieval research investigates how a form of practice affects later memory. Self-determination theory examines why students engage and how they experience autonomy, competence and relatedness, among other factors.",
+        "synthesis": "A teaching design can offer students a choice of tasks while using retrieval practice. It may affect motivation and retention through different processes; both outcomes require separate investigation.",
+        "question": "A class chooses its own practice tasks and also uses retrieval. It performs better later. What is missing to distinguish the explanations?",
+        "model_answer": "Compare practice method and freedom of choice independently, hold other conditions as similar as possible, and measure both motivation and later retrieval."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "What remains after practice?",
+        "stages": [
+          {
+            "evidence": "Two classes try different practice methods but have different levels of prior knowledge.",
+            "prompt": "How can the comparison be improved?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Measure only how much students like the method.",
+                "feedback": "Perceived fluency must not be confused with later memory."
+              },
+              {
+                "label": "Give the retrieval group twice as much time.",
+                "feedback": "Practice time could then explain a difference in outcome."
+              },
+              {
+                "label": "Balance prior knowledge, practice time and material.",
+                "feedback": "This makes the practice methods more meaningful to compare."
+              }
+            ]
+          },
+          {
+            "evidence": "Readers perform best immediately after practice; the retrieval group performs best after one week.",
+            "prompt": "What is the most precise conclusion?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguish immediate performance from delayed retention.",
+                "feedback": "The measurement times investigate different learning outcomes."
+              },
+              {
+                "label": "Use only the first test.",
+                "feedback": "This overlooks the goal of durable learning."
+              },
+              {
+                "label": "Make one week a universal interval.",
+                "feedback": "The study did not compare every interval and kind of knowledge."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What can I reproduce without looking at what I just read?",
+          "What would distinguish a feeling of understanding from what I actually remember later?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Two students answer equally well immediately after a lesson. How can more durable learning be investigated?",
+          "options": [
+            "Measure only how satisfied they were with the lesson.",
+            "Assume equal immediate responses mean equal long-term learning.",
+            "Use another retrieval task after a delay."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Use another retrieval task after a delay.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Use another retrieval task after a delay.",
+            "Correct. Use another retrieval task after a delay. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "One class performs better than another a week after instruction. The classes had different prior knowledge. Which design strengthens the comparison?",
+          "options": [
+            "Assess prior knowledge and compare learning methods under conditions as similar as possible, using delayed retrieval.",
+            "Compare only the final outcome because it was measured after a week.",
+            "Let the class with more prior knowledge choose the method and use satisfaction as a control measure."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Delayed measurement is relevant, but different starting points may still explain the difference.",
+            "Reconsider the limitation of the investigation. Delayed measurement is relevant, but different starting points may still explain the difference.",
+            "Reconsider the limitation of the investigation. Delayed measurement is relevant, but different starting points may still explain the difference."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "The individual in the group",
+      "goal": "Investigate social influence as a context-dependent phenomenon.",
+      "case": "A group answers a simple task aloud. One participant changes their answer after hearing the majority.",
+      "questions": [
+        {
+          "prompt": "What might this illustrate?",
+          "options": [
+            "A fixed personality type.",
+            "A definite diagnosis.",
+            "Social influence on a response."
+          ],
+          "correct": 2,
+          "feedback": [
+            "One situation does not establish personality.",
+            "This is not diagnostic information.",
+            "The behavior can be investigated as possible conformity."
+          ]
+        },
+        {
+          "prompt": "What makes a comparison more informative?",
+          "options": [
+            "Use the same task with and without group pressure.",
+            "Assume the same effect in all cultures.",
+            "Record only the majority's opinion."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A controlled comparison can clarify the significance of the situation.",
+            "Effects vary across contexts.",
+            "The majority's answer alone reveals little about its influence on the participant."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Social influence in context",
+            "paragraphs": [
+              "Conformity describes how a response or action can change in the presence of group norms. Someone may be uncertain about the correct answer or may wish to avoid standing out. An observable response does not necessarily reveal private beliefs.",
+              "The distinction between informational and normative influence offers two possible explanations. They can occur together, and a researcher cannot determine which applies merely by observing a changed answer."
+            ]
+          },
+          {
+            "title": "How is group pressure studied?",
+            "paragraphs": [
+              "Asch-style experiments compare responses when a participant faces a unanimous majority. A control condition without the same pressure provides a basis for assessing the role of the situation.",
+              "This experiment must be distinguished from broader questions about obedience and group membership. Bond and Smith's research synthesis examined variation across countries and periods in defined tasks, not every situation in which people influence each other."
+            ]
+          },
+          {
+            "title": "Interpret an action without labeling the person",
+            "paragraphs": [
+              "If a fictional participant changes an answer, there are several possible explanations: doubt about their own judgment, a wish to fit in, or a response to how the task is organized.",
+              "Propose a change in the experiment that might make one explanation more or less likely. Public and private responses could be compared, for example, but even such a difference does not fully explain an individual's motivation."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Both perspectives investigate social influence, especially how other people's responses and group norms can change a judgment.",
+        "difference": "Conformity research measures, among other things, response changes under majority pressure. Social identity theory asks what difference it makes when the group is seen as part of one's own self-understanding.",
+        "synthesis": "One hypothesis is that a majority has different influence depending on whether the participant identifies with the group. This connection requires a measure of identification and comparable influence conditions.",
+        "question": "A participant follows a majority. How could we investigate whether group membership or simply majority size contributed?",
+        "model_answer": "Vary group membership and majority size separately and record response changes. Following the majority alone does not establish which explanation fits."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Voices in the classroom",
+        "stages": [
+          {
+            "evidence": "One group answers publicly and another anonymously after the same majority response.",
+            "prompt": "Which data provide the strongest basis for interpretation?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Record only the majority's answer.",
+                "feedback": "This does not reveal whether participants changed their own answers."
+              },
+              {
+                "label": "Record individual responses and include a control without a majority.",
+                "feedback": "This illuminates influence and differences between response conditions."
+              },
+              {
+                "label": "Rank students' obedience as a personality trait.",
+                "feedback": "A short task cannot support that assessment."
+              }
+            ]
+          },
+          {
+            "evidence": "Public answers follow the majority more often than anonymous answers.",
+            "prompt": "How should this finding be interpreted?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Everyone privately believes the majority is correct.",
+                "feedback": "Private belief was not measured directly."
+              },
+              {
+                "label": "Anonymity removes all influence.",
+                "feedback": "The study shows a difference, not necessarily an absence of influence."
+              },
+              {
+                "label": "The response condition may influence conformity; motives require investigation.",
+                "feedback": "This is a bounded conclusion that allows alternative mechanisms."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "What was my own judgment before I learned what others thought?",
+          "What circumstances might have influenced my answer without changing my private opinion?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "A student chooses another answer when the class can see the majority's choice. Which comparison is most informative?",
+          "options": [
+            "The same task with and without a visible majority response.",
+            "Different tasks in different classes without controlling conditions.",
+            "An assessment of the student's personality based on that one answer."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correct. The same task with and without a visible majority response. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The same task with and without a visible majority response.",
+            "This option draws a conclusion that is not sufficiently supported by the example. The same task with and without a visible majority response."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Participants change answers more often when the majority is visible, but the visible-majority group received harder questions. What should the experiment change?",
+          "options": [
+            "Compare all changes without controlling task difficulty.",
+            "Keep questions and difficulty identical and vary whether the majority response is displayed.",
+            "Use only the visible-majority group and measure how confident participants felt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the limitation of the investigation. Controlled variation makes it easier to distinguish social influence from task difficulty.",
+            "Controlled variation makes it easier to distinguish social influence from task difficulty.",
+            "Reconsider the limitation of the investigation. Controlled variation makes it easier to distinguish social influence from task difficulty."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Adversity, support and resilience",
+      "goal": "Understand adaptation in interaction with relationships and surroundings.",
+      "case": "Two fictional people experience similar adversities but have very different support networks and practical resources.",
+      "questions": [
+        {
+          "prompt": "Which perspective fits best?",
+          "options": [
+            "Resilience is an unchangeable characteristic.",
+            "Adaptation may depend on resources, relationships and surroundings.",
+            "The two people will necessarily respond in the same way."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resilience is not a fixed ranking of people.",
+            "Resilience is understood in interaction with the person's circumstances.",
+            "Similar adversity does not imply identical adaptation."
+          ]
+        },
+        {
+          "prompt": "What can an observational study alone not establish with certainty?",
+          "options": [
+            "Whether researchers recorded support.",
+            "Whether participants had different experiences.",
+            "Whether one specific factor caused an individual outcome."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Support can be recorded.",
+            "Different experiences can be observed.",
+            "Association alone does not establish causation."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Adaptation in a particular context",
+            "paragraphs": [
+              "Resilience concerns processes of adaptation under significant adversity. The concept requires defining the adversity under investigation, the relevant period and what counts as adaptation.",
+              "A child may function well in one domain and struggle in another. Family, school and community resources form part of developmental conditions. The concept should not be used as a moral judgment of personal strength."
+            ]
+          },
+          {
+            "title": "Why follow development over time?",
+            "paragraphs": [
+              "Longitudinal studies such as the Kauai research can examine how developmental trajectories change. They may also reveal patterns linking childhood conditions, support and later outcomes. Researchers must clarify risk and outcome criteria.",
+              "Support and a particular outcome occurring together does not establish that support caused that outcome. Other conditions may influence both, and attrition can change which people are represented."
+            ]
+          },
+          {
+            "title": "From research to academic assessment",
+            "paragraphs": [
+              "In the fictional situation, two people face similar adversities but have different networks and practical resources. An academic analysis can examine differences in their circumstances without ranking the people.",
+              "Ask what information is missing to understand development over time. Do not use a brief description to predict an individual's trajectory or decide what assistance they need."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Both perspectives examine adversity in relation to resources, relationships and surroundings. Neither should be understood as a moral ranking of people.",
+        "difference": "Stress appraisal concerns how demands and possibilities for action are evaluated in a situation. Resilience research investigates adaptation under significant adversity, often over longer periods.",
+        "synthesis": "Repeated appraisals of demands and resources may be one possible explanation for differences in developmental trajectories. Researchers must also examine actual conditions and avoid assigning responsibility for adversity to the individual.",
+        "question": "A person reports greater coping possibilities after one week. Is this sufficient to conclude anything definitive about resilience?",
+        "model_answer": "No. It may illuminate current stress appraisal, but resilience requires defined criteria for adversity and adaptation and information about the trajectory over a relevant period."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Adaptation in two neighborhoods",
+        "stages": [
+          {
+            "evidence": "A fictional project follows families after a flood; access to transportation and school varies.",
+            "prompt": "How would you investigate resilience?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Define adversity, resources and outcomes at several time points.",
+                "feedback": "This investigates adaptation trajectories in context."
+              },
+              {
+                "label": "Use a single score for personal strength.",
+                "feedback": "That may overlook resources and different forms of adaptation."
+              },
+              {
+                "label": "Record only return to work.",
+                "feedback": "Employment is one possible outcome, not the whole picture."
+              }
+            ]
+          },
+          {
+            "evidence": "Families with support function better, but they also had greater financial resources before the flood.",
+            "prompt": "Which conclusion is justified?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Support explains the entire difference.",
+                "feedback": "Earlier resources may influence both support and functioning."
+              },
+              {
+                "label": "Report the association and investigate prior differences and attrition.",
+                "feedback": "This makes alternative explanations in observational data visible."
+              },
+              {
+                "label": "Support is therefore irrelevant.",
+                "feedback": "Confounding limits causal interpretation, not the relevance of the association."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which actual resources and conditions have changed?",
+          "Which different aspects of everyday life would I distinguish when describing change?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Two neighborhoods experience the same flood but have different access to transportation and support. What is a justified hypothesis?",
+          "options": [
+            "The same event necessarily produces the same trajectory.",
+            "Resources and relationships may contribute to different adaptation trajectories.",
+            "Different adaptation alone reveals differences in personal strength."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Resources and relationships may contribute to different adaptation trajectories.",
+            "Correct. Resources and relationships may contribute to different adaptation trajectories. This applies the principle from the module's learning goal.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Resources and relationships may contribute to different adaptation trajectories."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "After a natural event, people with good social support have better outcomes on average. What would strengthen a study of the role of support?",
+          "options": [
+            "Compare outcomes at one time point and attribute the entire difference to support.",
+            "Use number of acquaintances as the only measure of support and adaptation.",
+            "Assess support and outcomes over time, including earlier resources and adversity, and consider alternative explanations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the limitation of the investigation. An association can arise from several conditions; temporal order and relevant background factors are important.",
+            "Reconsider the limitation of the investigation. An association can arise from several conditions; temporal order and relevant background factors are important.",
+            "An association can arise from several conditions; temporal order and relevant background factors are important."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Mental health and psychological models",
+      "goal": "Understand different levels of explanation without conducting an individual assessment.",
+      "case": "A fictional person sleeps poorly during a period of heavy workload, irregular routines and little social support.",
+      "questions": [
+        {
+          "prompt": "Which question fits the biopsychosocial model?",
+          "options": [
+            "Which biological, psychological and social conditions can be investigated?",
+            "Which single factor must be the cause?",
+            "Which diagnosis automatically follows?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "The model opens several levels that require investigation.",
+            "The model does not specify a single ready-made cause.",
+            "Such a brief description cannot establish a diagnosis."
+          ]
+        },
+        {
+          "prompt": "What is a limitation of the model?",
+          "options": [
+            "It cannot be used to formulate research questions.",
+            "It does not specify how much each factor contributes in a particular situation.",
+            "It excludes social conditions."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The model can help formulate questions.",
+            "Specific explanations require their own investigations.",
+            "Social conditions are part of the model."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Three levels in the same question",
+            "paragraphs": [
+              "Engel's biopsychosocial model invites investigation of biological, psychological and social conditions together. Bodily processes, experiences and expectations, relationships and material circumstances offer different ways of studying a phenomenon.",
+              "The model is a framework for formulating questions. It does not automatically provide a causal explanation or imply that each level contributes equally in every situation."
+            ]
+          },
+          {
+            "title": "From a broad perspective to a testable hypothesis",
+            "paragraphs": [
+              "To investigate a specific question, researchers must define what to observe. In a fictional sleep example, this may include sleep patterns, reported worries and working hours. Variables must be measured in ways appropriate to the question.",
+              "A study can examine associations among these conditions. Establishing causal direction requires further justification and a suitable design. The relevance of several levels does not mean all are confirmed causes."
+            ]
+          },
+          {
+            "title": "Distinguish analysis from personal assessment",
+            "paragraphs": [
+              "The fictional person in the module sleeps poorly during demanding working conditions. Questions can be formulated at several levels, but the information does not support a diagnosis.",
+              "Propose a limited research hypothesis and describe what must be measured to investigate it. This is an exercise in applying a model, not assessing a real person's health or treatment needs."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Both perspectives allow investigation beyond a narrow description of symptoms. Experience and relationships may be relevant to understanding a person.",
+        "difference": "The biopsychosocial model organizes questions at biological, psychological and social levels. Humanistic psychology particularly emphasizes subjective experience, meaning and opportunities for development.",
+        "synthesis": "A project can examine sleep patterns, working conditions and experienced meaning in the same situation. Humanistic concepts can contribute precise questions about experience, while the biopsychosocial framework can organize several explanatory levels.",
+        "question": "A fictional service records improved sleep and greater perceived respect after a change. Does this prove a single shared cause?",
+        "model_answer": "No. The measures describe different outcomes. Investigate temporal sequence, other changes and comparison conditions before drawing causal conclusions."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "A multidisciplinary research meeting",
+        "stages": [
+          {
+            "evidence": "A fictional group studies sleep in a workplace with shift work.",
+            "prompt": "Which design best fits the model?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Measure only working hours.",
+                "feedback": "This addresses one condition but not several explanatory levels."
+              },
+              {
+                "label": "Assume worry is the entire cause.",
+                "feedback": "The model does not provide a ready-made causal explanation."
+              },
+              {
+                "label": "Record sleep patterns, worries and working conditions separately.",
+                "feedback": "This turns several levels into concrete research variables."
+              }
+            ]
+          },
+          {
+            "evidence": "Working hours and worries covary with sleep; all measures were taken at the same time.",
+            "prompt": "How should the researcher proceed?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Investigate alternative temporal sequences using repeated measurements.",
+                "feedback": "This provides a better basis for studying interaction and direction."
+              },
+              {
+                "label": "Divide causation equally among three levels.",
+                "feedback": "The framework specifies no fixed percentage allocation."
+              },
+              {
+                "label": "Diagnose the group.",
+                "feedback": "Group measurements do not support individual diagnosis."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Which bodily, psychological and social conditions are relevant to distinguish?",
+          "What do I not know about the interaction among these conditions?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "A research project on sleep difficulties finds both work demands and physiological differences. How should the biopsychosocial model be used?",
+          "options": [
+            "Assign exactly the same causal weight to all levels.",
+            "Choose one level and ignore the others.",
+            "Investigate several explanatory levels without deciding individual causes in advance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "This option draws a conclusion that is not sufficiently supported by the example. Investigate several explanatory levels without deciding individual causes in advance.",
+            "This option draws a conclusion that is not sufficiently supported by the example. Investigate several explanatory levels without deciding individual causes in advance.",
+            "Correct. Investigate several explanatory levels without deciding individual causes in advance. This applies the principle from the module's learning goal."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "A study finds associations among working environment, sleep and symptoms. How can a biopsychosocial explanation be investigated most precisely?",
+          "options": [
+            "Formulate testable hypotheses about interactions and distinguish association from establishing individual causes.",
+            "Give biological and social variables equal weight regardless of results.",
+            "Select the factor with the strongest individual correlation as the complete explanation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation.",
+            "Reconsider the limitation of the investigation. Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation.",
+            "Reconsider the limitation of the investigation. Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
