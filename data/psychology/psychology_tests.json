@@ -552,7 +552,7 @@
       "title": "Depressivt preg",
       "type": "self_reflection_test",
       "category": "psykologi",
-      "description": "En kort refleksjonstest om energi, mening, initiativ og selvkritiske tankemønstre.",
+      "description": "En kort refleksjonstest om energi, mening, initiativ, interesse og fremtidsperspektiv.",
       "scale": {
         "min": 1,
         "max": 5,
@@ -578,8 +578,8 @@
           "label": "Mening"
         },
         {
-          "id": "selvkritikk",
-          "label": "Selvkritikk"
+          "id": "fremtidsperspektiv",
+          "label": "Fremtidsperspektiv"
         },
         {
           "id": "interesse",
@@ -618,13 +618,13 @@
           }
         },
         {
-          "id": "depressiv_04_v2",
-          "text": "Jeg klandrer meg selv hardt for små feil.",
-          "dimension": "selvkritikk",
+          "id": "depressiv_04_v4",
+          "text": "Når jeg tenker på tiden fremover, har jeg vanskelig for å se noe å glede meg til.",
+          "dimension": "fremtidsperspektiv",
           "follow_up": {
-            "low": "Hvordan reagerer du når du gjør en liten feil?",
-            "mixed": "Hva påvirker hvor streng du blir mot deg selv?",
-            "high": "Hva sier du til deg selv etter en liten feil, og hva ville du sagt til en venn?"
+            "low": "Hva ser du frem til i tiden som kommer, hvis noe?",
+            "mixed": "Hva varierer i hvordan du forestiller deg tiden fremover?",
+            "high": "Hva gjør det vanskelig å se noe å glede seg til akkurat nå?"
           }
         },
         {
@@ -638,7 +638,7 @@
           }
         }
       ],
-      "revision": 3,
+      "revision": 4,
       "reference_period": "Tenk på hvordan du har hatt det de siste 14 dagene.",
       "reflection_prompts": [
         "Hva har endret seg i interessene dine, hvis noe, de siste to ukene?",
@@ -664,15 +664,15 @@
         },
         {
           "id": "depressivt_preg_kort_v1_dialogue_2",
-          "title": "Oppstart og selvkritikk",
+          "title": "Oppstart og fremtidsperspektiv",
           "question_ids": [
             "depressiv_02",
-            "depressiv_04_v2"
+            "depressiv_04_v4"
           ],
           "prompts": {
-            "equal": "Hva sier du til deg selv når en oppgave er lett eller vanskelig å begynne på?",
-            "first": "Hva kan gjøre oppstart vanskelig selv uten særlig selvkritikk?",
-            "second": "I hvilke situasjoner blir du selvkritisk selv når du kommer i gang med oppgaven?"
+            "equal": "Hvordan opplever du det å begynne på oppgaver som har betydning for tiden fremover?",
+            "first": "Hva kan gjøre en oppgave vanskelig å begynne på selv om du har noe å se frem til?",
+            "second": "Hva bidrar til at du kommer i gang med oppgaver selv når du har lite å se frem til?"
           }
         },
         {
