@@ -239,6 +239,44 @@
           "source_module_id": "metode",
           "target_theory": "femfaktormodellen",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_02",
+          "prompt": "To ulike personlighetsskjemaer gir fem faktorer, men de samsvarende dimensjonene korrelerer svakt med hverandre. Hvilket neste steg kan skille en felles trekkstruktur fra instrumentavhengige mønstre?",
+          "options": [
+            "Sammenligne bare antallet faktorer og tolke likheten som tilstrekkelig.",
+            "Undersøke konvergerende og diskriminerende validitet med uavhengige indikatorer og nye utvalg.",
+            "Velge skjemaet med høyest intern konsistens som fasit for trekkstrukturen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lik faktorantall sier ikke at faktorene representerer de samme konstruksjonene.",
+            "Uavhengige indikatorer kan teste om skjemaene faktisk støtter samme teoretiske tolkning.",
+            "Intern konsistens avgjør ikke hvilket konstrukt som måles."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_03",
+          "prompt": "En forsker vil utvikle et nytt mål på planmessighet. Hvordan bør trekkteori og psykometri inngå i samme arbeidsprosess?",
+          "options": [
+            "Fastsette trekkdimensjonene utelukkende fra de første testresultatene og deretter unngå nye teoritester.",
+            "Bruke teorien som endelig fasit og behandle avvikende resultater som målefeil uten undersøkelse.",
+            "Utlede forventede sammenhenger fra trekkteorien, utvikle indikatorer og revidere målingen når validitetsevidensen utfordrer forventningene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En første dataanalyse er ikke tilstrekkelig grunnlag for en uavhengig modelltest.",
+            "Avvik kan skyldes både måling og teori; de må undersøkes.",
+            "Teori gir testbare forventninger; måleundersøkelsen gir mulighet til å utfordre dem."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -480,6 +518,44 @@
           "source_module_id": "kognisjon",
           "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_02",
+          "prompt": "I et faktorforsøk påvirker lave og høye starttall prisanslag like mye uansett om avsenderen tilhører egen eller annen gruppe. Hva støtter dette mønsteret mest direkte?",
+          "options": [
+            "En ankereffekt under de undersøkte betingelsene, uten påvist moderering fra gruppetilhørighet.",
+            "At gruppeidentitet aldri påvirker økonomiske vurderinger.",
+            "At ankereffekten nødvendigvis skyldes identifikasjon med avsenderen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mønsteret skiller den observerte tallvirkningen fra en eventuell gruppeavhengig forskjell.",
+            "Manglende påvist moderering i ett forsøk utelukker ikke andre gruppeeffekter.",
+            "Ankereffekten er her ikke avhengig av den manipulerte gruppetilhørigheten."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_03",
+          "prompt": "En hypotese sier at et starttall påvirker prisanslaget sterkere når avsenderen oppfattes som troverdig medlem av egen gruppe. Hvordan undersøkes denne syntesen?",
+          "options": [
+            "Gi egen gruppe høye tall og annen gruppe lave tall, og sammenligne bare gjennomsnittene.",
+            "Variere starttall og gruppetilhørighet uavhengig, måle opplevd troverdighet og teste om tallvirkningen varierer mellom betingelsene.",
+            "Måle gruppetilhørighet etterpå og bruke den som eneste indikator på ankereffekt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Når begge faktorer endres sammen, kan virkningene ikke skilles.",
+            "Et faktorielt design kan undersøke samspill; troverdighetsmålet kan belyse en mulig mekanisme.",
+            "Gruppetilhørighet er ikke i seg selv et mål på tallankring."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -720,6 +796,44 @@
           "source_module_id": "laring",
           "target_theory": "selvbestemmelsesteori",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_02",
+          "prompt": "I et kontrollert forsøk øker selvvalgte oppgaver opplevd autonomi, mens gjenhentingsøving forbedrer en utsatt kunnskapsprøve. Hvordan tolkes dette?",
+          "options": [
+            "Gjenhentingsøving har dokumentert bedre autonomi fordi hukommelsen forbedres.",
+            "Selvbestemmelsesteorien er motbevist fordi selvvalget ikke nødvendigvis endret prøveskåren.",
+            "Resultatene støtter forskjellige forventede utfall fra de to perspektivene, uten å vise at de er samme prosess."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Bedre hukommelse er ikke alene evidens for endret autonomi.",
+            "Autonomi og retensjon er forskjellige utfall; ett mål uttømmer ikke teorien.",
+            "Målene skiller motivasjonskvalitet fra langtidsbevaring."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_03",
+          "prompt": "En lærer vil undersøke om meningsfulle valgmuligheter bidrar til at elever fortsetter med gjenhentingsøving over flere uker. Hvilke data passer hypotesen best?",
+          "options": [
+            "Registrere opplevd autonomi, faktisk øvingsmønster og utsatt gjenhenting som separate mål, med sammenlignbare betingelser.",
+            "Måle bare sluttskåren og tolke enhver forskjell som autonomi.",
+            "Måle bare hvor godt elevene liker å velge, og anta at langtidslæringen øker."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Syntesen knytter motivasjon til øvingsatferd og retensjon uten å likestille dem.",
+            "Sluttskåren identifiserer ikke alene motivasjon eller øvingsprosess.",
+            "Preferanser er ikke et mål på hva elevene husker senere."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -959,6 +1073,44 @@
           "source_module_id": "sosial",
           "target_theory": "sosial_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_02",
+          "prompt": "Et forsøk finner mer svarendring ved stort enn lite flertall, men forskjellen er større når flertallet tilhører egen gruppe. Hvilken slutning er mest presis?",
+          "options": [
+            "Resultatet viser at flertallsstørrelse er irrelevant.",
+            "Flertallsstørrelsens sammenheng med svarendring varierer med gruppebetingelsen; identifikasjon som mekanisme må undersøkes særskilt.",
+            "Resultatet viser at alle deltakerne privat godtok flertallets svar."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Den observerte størrelsesforskjellen har fortsatt faglig betydning.",
+            "Mønsteret er forenlig med et samspill mellom gruppebetingelse og flertallsstørrelse.",
+            "Offentlig svarendring viser ikke alene privat overbevisning."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_03",
+          "prompt": "Hvordan kan en undersøkelse kombinere konformitetsforskningens skille mellom offentlige og private svar med sosial identitetsteori?",
+          "options": [
+            "Bruke offentlig enighet som direkte mål på både privat overbevisning og identifikasjon.",
+            "Sammenligne to eksisterende grupper uten å undersøke flertallets svar eller oppgavens betingelser.",
+            "Variere om flertallet tilhører egen eller annen gruppe, sammenligne offentlige og private svar og måle identifikasjon separat."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ett svarmål kan ikke uten videre representere tre ulike fenomener.",
+            "Uten sammenlignbare påvirkningsbetingelser blir mekanismene vanskelige å skille.",
+            "Designet skiller synlig tilpasning fra private vurderinger og mulige gruppebidrag."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1197,6 +1349,44 @@
           "source_module_id": "krise",
           "target_theory": "stressvurdering",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_02",
+          "prompt": "Et fiktivt oppfølgingsprosjekt viser at opplevde mestringsressurser øker etter én måned, men at flere deltakere fortsatt strever på andre livsområder. Hvilken teoriavgrensning støtter dataene?",
+          "options": [
+            "Stressvurderingen kan ha endret seg uten at alle avgrensede tilpasningsutfall har bedret seg.",
+            "Bedre mestringsvurdering dokumenterer full resiliens hos alle.",
+            "Vedvarende vansker på ett område motbeviser enhver endring i stressvurdering."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Opplevde ressurser og tilpasning på ulike områder kan endre seg forskjellig.",
+            "Resiliens må vurderes mot flere tydelig avgrensede betingelser og utfall.",
+            "De to målene behøver ikke utvikle seg parallelt."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_03",
+          "prompt": "En forsker vil undersøke om praktisk støtte bidrar til senere skolefungering etter en betydelig belastning, blant annet gjennom endrede opplevde handlingsmuligheter. Hva er et egnet opplegg?",
+          "options": [
+            "Måle skolefungering én gang og bruke den som mål på all støtte.",
+            "Følge faktiske støtteressurser, vurderte handlingsmuligheter og skolefungering over tid og vurdere andre mulige forklaringer.",
+            "Registrere bare selvrapportert mestring og anta at den erstatter data om belastning og tilpasning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ett utfall måler ikke den foreslåtte mekanismen eller de faktiske ressursene.",
+            "Stressvurdering kan gi en mekanismehypotese innenfor et bredere resiliensforløp.",
+            "Opplevd mestring kan ikke erstatte avgrensede mål på belastning og fungering."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1433,6 +1623,44 @@
           ],
           "source_module_id": "helse",
           "target_theory": "humanistisk_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_02",
+          "prompt": "En tjenestestudie finner bedre søvn etter endrede arbeidstider, mens opplevd mening og respekt er uendret. Hva kan de to perspektivene bidra med i tolkningen?",
+          "options": [
+            "Bedre søvn beviser at opplevd mening har økt selv om målingen ikke viser det.",
+            "Uendret opplevd respekt viser at endrede arbeidstider ikke kan ha hatt betydning.",
+            "En biopsykososial hypotese om arbeidsbetingelser og søvn kan undersøkes, mens dataene ikke viser endring i de målte humanistiske erfaringsdimensjonene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Søvn og opplevd mening er ikke utskiftbare indikatorer.",
+            "Manglende endring på ett område utelukker ikke endring på et annet.",
+            "Ulike nivåer og erfaringsdimensjoner kan gi ulike resultater."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_03",
+          "prompt": "Hvordan kan et forskningsprosjekt om en ny arbeidsordning bruke humanistisk psykologi og den biopsykososiale modellen uten å blande dem sammen?",
+          "options": [
+            "Undersøke kroppslige og sosiale betingelser sammen med systematisk kartlegging av deltakernes erfaringer, mening og respekt.",
+            "Bruke intervjuer om mening som direkte mål på samtlige biologiske prosesser.",
+            "Tilordne alle nivåene lik årsaksvekt før datainnsamlingen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Humanistiske begreper kan gi presise erfaringsspørsmål innenfor et bredere flernivåprosjekt.",
+            "Intervjuer gir ikke direkte mål på kroppslige prosesser.",
+            "Rammeverket krever ikke forhåndsbestemt lik vekting av årsaker."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -1688,6 +1916,44 @@
           "source_module_id": "fordypning_atferd",
           "target_theory": "sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_02",
+          "prompt": "I et forsøk gir observasjon av en demonstrasjon flere riktige førstehandlinger. Senere øker gjentakelsen bare hos dem som får en bestemt konsekvens. Hva støtter mønsteret?",
+          "options": [
+            "Bare senere konsekvenser kan forklare forskjellen i førstehandlinger som fant sted før konsekvensene ble gitt.",
+            "Observasjon kan ha bidratt til første utførelse, mens egne konsekvenser kan ha påvirket senere handlingsfrekvens.",
+            "At den første læringen nødvendigvis skyldes samme prosess som all senere gjentakelse."
+          ],
+          "correct": 1,
+          "feedback": [
+            "En senere konsekvens forklarer ikke uten videre en tidligere gruppeforskjell.",
+            "Tidsrekkefølgen og de forskjellige betingelsene belyser ulike læringsprosesser.",
+            "De to utfallene gir ikke grunnlag for å likestille mekanismene."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_03",
+          "prompt": "En forsker vil undersøke om observasjon av en modell gjør at deltakere raskere lærer hvilke handlinger som får bestemte konsekvenser. Hvordan testes koblingen?",
+          "options": [
+            "Gi bare gruppen som ser modellen tilgang til konsekvensbetingelsen.",
+            "Registrere bare den siste handlingen etter en lang økt.",
+            "Variere demonstrasjon og konsekvensbetingelser uavhengig og følge både første utførelse og læringskurven."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sammenblandede betingelser gjør de to bidragene vanskelige å skille.",
+            "En sluttobservasjon viser ikke hvordan handlingene utviklet seg.",
+            "Uavhengig variasjon og gjentatte målinger kan belyse samspillet mellom observasjon og operant læring."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -1942,6 +2208,44 @@
           "source_module_id": "fordypning_arbeidsminne",
           "target_theory": "hukommelse_gjenhenting",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_02",
+          "prompt": "I et forsøk reduserer en samtidig talloppgave prestasjonen under innlæring. En senere hukommelsesprøve viser derimot ingen påvist forskjell mellom gruppene. Hva er mest forsvarlig?",
+          "options": [
+            "Funnet støtter en forskjell i prestasjon under samtidige krav, men viser ikke en tilsvarende forskjell i utsatt gjenhenting.",
+            "Arbeidsminnemodellen er motbevist fordi senere skårer ikke skiller seg.",
+            "Gjenhentingsforskningen beviser at talloppgaven ikke påvirket noen prosess."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Målingene undersøker forskjellige prosesser og tidspunkter.",
+            "En arbeidsminnehypotese kan være relevant selv når senere retensjon ikke skiller seg.",
+            "Det er allerede observert en forskjell under innlæring."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_03",
+          "prompt": "Et prosjekt spør om høy samtidig minnebelastning endrer nytten av senere gjenhentingsøving. Hvilket design undersøker dette samspillet?",
+          "options": [
+            "La alle med høy belastning bare lese om igjen og alle med lav belastning øve på gjenhenting.",
+            "Variere minnebelastning ved innlæring og senere øvingsform uavhengig, og måle både oppgaveprestasjon og utsatt hukommelse.",
+            "Måle bare antall tall husket under innlæringen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Når betingelsene alltid følger hverandre, kan deres virkninger ikke skilles.",
+            "Et faktorielt opplegg skiller bidrag fra pågående bearbeiding og senere øvingsform.",
+            "Talloppgaven måler ikke alene senere retensjon av lærestoffet."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -2194,6 +2498,44 @@
           ],
           "source_module_id": "fordypning_motivasjon",
           "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_02",
+          "prompt": "Et tiltak med valgmuligheter øker opplevd autonomi, mens forventet mestring av oppgaven er uendret. Hvordan tolkes dette med de to teoriene?",
+          "options": [
+            "Selvbestemmelsesteorien krever at mestringstro alltid øker like mye som autonomi.",
+            "Mestringstro har økt fordi elevene opplever mer valgfrihet.",
+            "Resultatet viser en endring i den målte autonomidimensjonen uten påvist endring i oppgavespesifikk mestringstro."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Teorienes begreper er ikke identiske og trenger ikke samvariere perfekt.",
+            "Valgfrihet er ikke en direkte indikator på forventet mestring.",
+            "Autonomi og mestringsforventning kan reagere forskjellig på samme betingelse."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_03",
+          "prompt": "Et kurs tilbyr både gradvis vanskeligere oppgaver og begrunnede valgmuligheter. Hvordan kan forskeren undersøke om disse betingelsene bidrar til utholdenhet gjennom forskjellige prosesser?",
+          "options": [
+            "Måle oppgavespesifikk mestringstro og opplevd autonomi separat, variere kursbetingelsene og registrere faktisk utholdenhet.",
+            "Bruke utholdenhet som eneste mål på både autonomi og mestringstro.",
+            "Anta at gradvis vanskelighet bare påvirker autonomi og valg bare påvirker mestringstro."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Separate mål gjør det mulig å undersøke ulike mekanismehypoteser uten å forhåndsbestemme resultatet.",
+            "Samme atferd kan ha ulike begrunnelser og forventninger.",
+            "Kursbetingelser kan påvirke flere prosesser; dette må testes."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2449,6 +2791,44 @@
           "source_module_id": "fordypning_grupper",
           "target_theory": "femfaktormodellen",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_02",
+          "prompt": "I en studie predikerer ekstraversjon deltakelse på tvers av lag, mens tilfeldig gruppeinndeling endrer hvem deltakerne samarbeider med. Hva viser sammenligningen?",
+          "options": [
+            "Gruppeeffekten viser at ekstraversjon ikke kan predikere noen handling.",
+            "Et trekkrelatert mønster og en situasjonsavhengig gruppeeffekt kan begge være relevante, men de beskriver ulike utfall.",
+            "Trekkmålingen gjør det unødvendig å analysere den tilfeldige gruppeinndelingen."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Situasjonseffekter utelukker ikke trekkrelaterte sammenhenger.",
+            "Mønsteret gir grunnlag for å undersøke individuelle forskjeller og gruppeprosesser separat.",
+            "En stabil trekkforskjell forklarer ikke automatisk en eksperimentell gruppeeffekt."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_03",
+          "prompt": "En forsker vil undersøke om identifikasjon med et lag påvirker samarbeid forskjellig hos personer med ulike trekkprofiler. Hvilket opplegg passer best?",
+          "options": [
+            "Dele deltakerne inn i grupper etter trekk og tolke alle forskjeller som gruppeidentitet.",
+            "Måle bare gjennomsnittlig samarbeid uten individuelle eller gruppebaserte data.",
+            "Måle trekk med et begrunnet instrument, variere gruppebetingelsen og undersøke identifikasjon, samarbeid og samspill mellom variablene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Gruppetilhørighet og trekk blir da sammenblandet.",
+            "Et samlet gjennomsnitt kan skjule de foreslåtte forskjellene.",
+            "Syntesen gjør det mulig å teste en betinget sammenheng mellom trekk og gruppesituasjon."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -2702,6 +3082,44 @@
           "source_module_id": "fordypning_sorg",
           "target_theory": "resiliens",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_02",
+          "prompt": "En dagbokstudie viser hyppig veksling mellom tapsorienterte og praktiske aktiviteter, men ingen tydelig forskjell i skole- eller arbeidsfungering ved oppfølging. Hvilken slutning er mest presis?",
+          "options": [
+            "Dagboken belyser veksling i dobbelprosessmodellen, mens de målte tilpasningsutfallene ikke viser en tilsvarende forskjell.",
+            "Veksling mellom orienteringer dokumenterer nødvendigvis bedre fungering på alle områder.",
+            "Manglende forskjell i fungering motbeviser at deltakerne vekslet mellom aktiviteter."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Orientering og tilpasningsutfall er ulike forskningsmål.",
+            "Et aktivitetsmønster er ikke alene et mål på generell tilpasning.",
+            "Dagbokobservasjonen kan være relevant uavhengig av det senere utfallet."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_03",
+          "prompt": "En forsker vil undersøke hvordan tilgang til praktisk støtte kan henge sammen med veksling mellom sorgorienteringer og senere fungering. Hva er en egnet kombinasjon?",
+          "options": [
+            "Rangere deltakerne etter hvor raskt de slutter å omtale tapet.",
+            "Følge støtteressurser, taps- og gjenoppbyggingsorienterte aktiviteter og avgrensede tilpasningsutfall over tid.",
+            "Bruke antall praktiske gjøremål som eneste mål på støtte og tilpasning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Modellene foreskriver ikke at savn skal opphøre i en bestemt rekkefølge.",
+            "Modellene kan knyttes sammen gjennom testbare hypoteser om ressurser, aktiviteter og utfall.",
+            "Gjennomførte gjøremål er ikke identiske med tilgjengelig støtte eller fungering."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ]
     },
@@ -2954,6 +3372,44 @@
           ],
           "source_module_id": "fordypning_allianse",
           "target_theory": "kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_02",
+          "prompt": "I et behandlingsforsøk endrer en kognitiv teknikk et bestemt tankemål, mens allianseskårene er omtrent like mellom gruppene. Hva er en avgrenset slutning?",
+          "options": [
+            "Allianse har dermed ingen betydning i noen terapiform.",
+            "Endringen i tankemålet beviser at alliansen var årsak til forbedringen.",
+            "Det er observert forskjell i tankemålet, men ikke en tilsvarende gruppeforskjell i målt allianse; mekanismen bak samlet effekt er fortsatt åpen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En manglende gruppeforskjell utelukker ikke alliansens betydning i andre analyser.",
+            "En endring i tankeinnhold identifiserer ikke automatisk en alliansemekanisme.",
+            "Målene kan skille enkelte teknikkrelaterte utfall fra samarbeidsdimensjonen."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_03",
+          "prompt": "En hypotese sier at enighet om behandlingsoppgaver kan bidra til gjennomføring av kognitive øvelser og dermed påvirke utfall. Hvilken undersøkelse kan belyse koblingen?",
+          "options": [
+            "Måle enighet om oppgaver, faktisk gjennomføring og utfall på flere tidspunkter, med vurdering av tidlig bedring og andre forklaringer.",
+            "Bruke antall gjennomførte øvelser som fullstendig mål på allianse og behandlingseffekt.",
+            "Måle bare alliansen etter avsluttet behandling og anta at den kom før alle endringer."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Syntesen skiller relasjonelt samarbeid, metodisk gjennomføring og utfall, og åpner for mekanismetesting.",
+            "Øvelsesfrekvens kan ikke alene beskrive alliansen eller utfallet.",
+            "En sluttmåling etablerer ikke den nødvendige tidsrekkefølgen."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
