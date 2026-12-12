@@ -4296,6 +4296,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "hverdagsattribusjon_og_vaner",
+      "title": "Explications quotidiennes, choix et habitudes",
+      "goal": "Distinguer les actions observables des motifs attribués et examiner leur contexte.",
+      "case": "Dans une expérience hypothétique, les lecteurs reçoivent la même description d’un retard, mais des informations différentes sur les problèmes de transport.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que peut éclairer cette variation des informations ?",
+          "options": [
+            "Si tous les retards ont la même cause.",
+            "Comment les informations situationnelles influencent les explications de l’action.",
+            "Si la personne a une motivation cachée et immuable."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les causes peuvent varier d’un événement à l’autre.",
+            "Les attributions peuvent être étudiées en faisant varier le contexte.",
+            "La tâche ne permet pas de connaître avec certitude la motivation de la personne."
+          ]
+        },
+        {
+          "prompt": "Que doit permettre une bonne hypothèse ?",
+          "options": [
+            "Expliquer rétrospectivement tous les résultats sans distinction.",
+            "Rejeter les données incompatibles.",
+            "La distinguer des explications alternatives à l’aide de données."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une hypothèse nécessite des attentes précises et testables.",
+            "Les résultats divergents sont pertinents.",
+            "Des prédictions différentes peuvent aider les chercheurs à départager les hypothèses."
+          ]
+        },
+        {
+          "prompt": "Comment comprendre une habitude récurrente ?",
+          "options": [
+            "À la lumière de la situation et des indices associés à la répétition de l’action.",
+            "Comme une preuve concluante du caractère.",
+            "Comme une preuve que la pensée rapide est toujours erronée."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L’environnement peut contribuer à l’acquisition et au maintien d’une habitude.",
+            "Une action seule ne permet pas d’établir le caractère d’une personne.",
+            "Les règles de décision rapides peuvent aussi fonctionner efficacement dans un contexte donné."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Quand on attribue des causes aux actions",
+            "paragraphs": [
+              "L’attribution désigne la manière dont les personnes assignent des causes possibles aux événements et aux actions. Heider a étudié comment les explications quotidiennes peuvent porter sur des caractéristiques personnelles ou sur les circonstances. Ces deux types d’explication peuvent aussi être pertinents simultanément.",
+              "Imaginons un étudiant qui arrive en retard en cours. Le retard est une observation, tandis que le manque d’intérêt ou les problèmes de transport constituent des hypothèses. Il faut distinguer ces niveaux pour pouvoir étudier les explications."
+            ]
+          },
+          {
+            "title": "Décisions et habitudes",
+            "paragraphs": [
+              "Les heuristiques sont des règles de jugement simplifiées qui peuvent être utiles ou trompeuses selon la tâche. Les habitudes concernent la manière dont des actions répétées deviennent associées à des indices environnementaux. Un choix routinier ne résulte donc pas nécessairement chaque fois d’une nouvelle évaluation approfondie.",
+              "Dans une expérience fictive, les chercheurs peuvent déplacer un objet familier et examiner si une routine change. L’expérience éclaire le rôle des indices situationnels, mais ne permet pas à elle seule d’établir ce que souhaitent les participants ni leurs traits de personnalité."
+            ]
+          },
+          {
+            "title": "De la plausibilité à la mise à l’épreuve empirique",
+            "paragraphs": [
+              "Une explication doit être évaluée à la fois selon ce qu’elle permet de comprendre et selon le type d’observation susceptible de la remettre en question. Des informations sur différentes situations, sur les actions répétées et sur le témoignage de la personne peuvent aider les chercheurs à départager les hypothèses alternatives.",
+              "Formulez deux causes possibles d’une même action fictive et proposez une manière d’étudier chacune. N’utilisez pas un événement isolé pour qualifier une personne réelle d’irrationnelle, de paresseuse ou de manipulatrice."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "heuristikker",
+        "shared": "Les deux perspectives étudient comment les personnes s’orientent dans des situations où les informations sont limitées et comment les circonstances peuvent influencer les interprétations des événements.",
+        "difference": "La théorie de l’attribution étudie les causes que les personnes assignent aux actions. La recherche sur les heuristiques examine les règles de jugement simplifiées. La recherche sur les habitudes étudie également la répétition en réponse à des indices situationnels familiers.",
+        "synthesis": "Un observateur peut recourir à une explication immédiatement disponible lorsqu’un collègue arrive en retard. Les chercheurs peuvent étudier les informations disponibles et les causes que l’observateur attribue à l’événement sans supposer que son explication est correcte.",
+        "question": "Un lecteur suppose qu’un collègue arrivé en retard manque de motivation. Comment étudier si les informations contextuelles modifient cette attribution ?",
+        "model_answer": "Fournir à des groupes répartis aléatoirement des informations différentes mais contrôlées sur la situation. Mesurer les explications causales séparément des jugements sur le collègue. Cela révèle des influences possibles sur l’attribution et non la motivation réelle du collègue."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Le retard",
+        "stages": [
+          {
+            "evidence": "Deux groupes lisent la même description fictive d’un retard, mais un seul reçoit des informations sur une perturbation des transports.",
+            "prompt": "Comment étudier l’attribution ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Demander aux groupes de déterminer la cause réelle.",
+                "feedback": "Ils disposent de trop peu d’informations pour établir ce qui s’est réellement passé."
+              },
+              {
+                "label": "Mesurer les causes que les lecteurs attribuent à l’événement dans chaque condition.",
+                "feedback": "Cela permet d’étudier comment les informations situationnelles influencent l’interprétation."
+              },
+              {
+                "label": "Présenter aux groupes des protagonistes et des événements différents.",
+                "feedback": "Ces différences rendent plus difficile l’isolement de la condition informationnelle."
+              }
+            ]
+          },
+          {
+            "evidence": "Le groupe informé de la perturbation des transports fournit moins d’explications centrées sur la personne.",
+            "prompt": "Quelle affirmation est la plus précise ?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Le groupe a prouvé que la perturbation des transports était la cause.",
+                "feedback": "Les jugements des lecteurs n’établissent pas la cause réelle."
+              },
+              {
+                "label": "Toutes les personnes privées de cette information ont des préjugés.",
+                "feedback": "Une tendance observée au niveau du groupe ne permet pas de caractériser un individu."
+              },
+              {
+                "label": "Les informations situationnelles peuvent influencer les attributions dans cette tâche.",
+                "feedback": "Cela limite le résultat à ce qui a réellement été étudié."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles explications ai-je attribuées à l’événement et de quelles informations disposais-je ?",
+          "Quelles explications situationnelles pourrais-je examiner avant de tirer des conclusions sur les motivations ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_attribusjon_transfer_01",
+          "prompt": "Un observateur apprend qu’un collègue arrivé en retard ne disposait d’aucun moyen de transport. Que peut éclairer une modification du jugement de l’observateur ?",
+          "options": [
+            "Comment les informations situationnelles influencent les explications causales.",
+            "La motivation réelle du collègue avec certitude.",
+            "Si l’observateur possède un style explicatif immuable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Exact. Il s’agit de l’influence des informations situationnelles sur les explications causales. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’influence des informations situationnelles sur les explications causales.",
+            "Cette option tire une conclusion insuffisamment étayée par l’exemple. Il s’agit de l’influence des informations situationnelles sur les explications causales."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_attribusjon_critical_01",
+          "prompt": "Des observateurs attribuent un retard à la paresse en l’absence d’informations situationnelles. Comment étudier cette tendance explicative ?",
+          "options": [
+            "Interpréter le raisonnement des observateurs comme une information concluante sur la motivation de la personne en retard.",
+            "Faire varier systématiquement les informations situationnelles et comparer les explications fournies.",
+            "Supprimer toutes les explications alternatives du questionnaire avant l’étude."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Un protocole contrôlant les informations peut éclairer l’évolution de l’interprétation.",
+            "Un protocole contrôlant les informations peut éclairer l’évolution de l’interprétation.",
+            "Reconsidérez les limites de l’étude. Un protocole contrôlant les informations peut éclairer l’évolution de l’interprétation."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stress",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "stressvurdering",
+      "title": "Stress, exigences de la situation et ressources d’adaptation",
+      "goal": "Comprendre les modèles d’évaluation cognitive sans réduire l’adversité aux pensées ni à la responsabilité individuelle.",
+      "case": "Une étude fictive par journaux de bord relève pendant plusieurs semaines les exigences professionnelles, le soutien disponible, les évaluations de la situation et la tension ressentie.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Que décrit le modèle d’évaluation cognitive ?",
+          "options": [
+            "Que la tension est uniquement causée par les pensées.",
+            "Qu’une même exigence produit toujours la même réponse.",
+            "L’interaction entre les exigences, les évaluations de la situation et les possibilités d’adaptation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les circonstances extérieures et les ressources sont également pertinentes.",
+            "Le contexte et les ressources disponibles peuvent varier.",
+            "Le modèle examine plusieurs aspects de la situation."
+          ]
+        },
+        {
+          "prompt": "Que peuvent apporter les données des journaux de bord ?",
+          "options": [
+            "Des régularités reliant les situations, les évaluations cognitives et les résultats rapportés.",
+            "Une détermination définitive des causes pour tous les participants.",
+            "Un classement de la force personnelle."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des relevés répétés permettent de décrire des associations.",
+            "Les données observationnelles seules ne prouvent pas la causalité.",
+            "Le modèle ne mesure ni la valeur ni la force personnelle."
+          ]
+        },
+        {
+          "prompt": "Quels facteurs ne doivent pas être omis de l’explication ?",
+          "options": [
+            "Tous les facteurs extérieurs aux pensées.",
+            "Les facteurs physiologiques et les facteurs de stress extérieurs effectifs.",
+            "Tout sauf la première entrée du journal."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les facteurs de stress effectifs ne peuvent être réduits à leur évaluation cognitive.",
+            "Le modèle d’évaluation cognitive ne remplace pas les recherches physiologiques ou sociales.",
+            "D’autres observations et explications pertinentes sont nécessaires."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Exigences, évaluation cognitive et ressources",
+            "paragraphs": [
+              "Le modèle transactionnel de Lazarus et Folkman étudie le stress dans l’interaction entre la personne et son environnement. L’évaluation primaire concerne les enjeux perçus, tandis que l’évaluation secondaire porte sur les possibilités d’action et les ressources disponibles ou perçues comme telles.",
+              "Une situation peut prendre un sens différent lorsque de nouvelles informations arrivent ou lorsque les ressources effectives changent. Le modèle n’implique pas que les facteurs de stress extérieurs soient irréels ou puissent être supprimés simplement en pensant autrement."
+            ]
+          },
+          {
+            "title": "Faire face à une situation changeante",
+            "paragraphs": [
+              "Dans un exemple pédagogique fictif, deux étudiants reçoivent la même tâche, mais l’un a bénéficié d’une formation pertinente tandis que l’autre manque du matériel nécessaire. Les exigences objectives de la situation et les évaluations des étudiants peuvent toutes deux contribuer à expliquer leur manière d’aborder la tâche.",
+              "Les chercheurs peuvent examiner différentes stratégies d’adaptation en tenant compte de ce sur quoi une personne peut réellement agir. Une stratégie doit être évaluée dans son contexte plutôt que classée automatiquement comme toujours bonne ou mauvaise."
+            ]
+          },
+          {
+            "title": "Étudier les changements au fil du temps",
+            "paragraphs": [
+              "Les études par journaux de bord permettent de relever à plusieurs reprises les situations, les évaluations cognitives et les résultats chez un même participant. Cela permet d’étudier les variations intra-individuelles, mais même des associations répétées n’établissent pas nécessairement quelle variable cause le changement.",
+              "Proposez une manière de distinguer les exigences professionnelles effectives des ressources perçues. Les évaluations cognitives du stress et les réponses physiologiques au stress peuvent être étudiées conjointement, mais aucune approche ne remplace l’autre."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Les deux perspectives étudient l’interaction des personnes avec les facteurs de stress et les ressources disponibles, et exigent de prendre au sérieux les conditions réelles de la situation.",
+        "difference": "Le modèle d’évaluation cognitive du stress décrit notamment l’évaluation des exigences et des possibilités dans des situations précises. La recherche sur la résilience étudie comment l’adaptation évolue au fil du temps face à une adversité importante.",
+        "synthesis": "Des mesures répétées des exigences, des possibilités d’action et du soutien peuvent éclairer des processus possibles dans un parcours d’adaptation plus long. Elles ne remplacent pas les mesures des ressources et des résultats effectifs.",
+        "question": "Un lieu de travail renforce ses effectifs. Comment utiliser les deux perspectives pour étudier les conséquences au fil du temps ?",
+        "model_answer": "Mesurer les exigences professionnelles, les ressources perçues et la tension avant et après le changement, puis suivre les résultats pertinents de l’adaptation sur une période plus longue. Examiner les conditions de comparaison avant d’attribuer les effets au renforcement des effectifs."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Des exigences professionnelles changeantes",
+        "stages": [
+          {
+            "evidence": "Une organisation fictive relève chaque semaine les exigences professionnelles, l’aide disponible et la tension ressentie.",
+            "prompt": "Comment utiliser le modèle d’évaluation cognitive du stress ?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguer les exigences effectives, les enjeux et les ressources perçues.",
+                "feedback": "Cela fait de la situation et des évaluations primaire et secondaire des objets de recherche distincts."
+              },
+              {
+                "label": "Mesurer uniquement le degré de pensée positive des salariés.",
+                "feedback": "Cela risque de négliger les conditions de travail effectives et l’aide disponible."
+              },
+              {
+                "label": "Utiliser un score unique de résilience personnelle.",
+                "feedback": "Un tel score ne rend pas compte des processus dépendant de la situation."
+              }
+            ]
+          },
+          {
+            "evidence": "Après le renforcement des effectifs, la tension rapportée diminue, mais les tâches professionnelles ont également changé.",
+            "prompt": "Que faut-il étudier ?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Attribuer tous les changements aux pensées des salariés.",
+                "feedback": "Cela néglige les modifications des conditions de travail."
+              },
+              {
+                "label": "Consigner les deux changements organisationnels et examiner l’ordre temporel et les explications alternatives.",
+                "feedback": "Cela fournit une base plus facilement vérifiable pour évaluer les explications possibles."
+              },
+              {
+                "label": "Les effectifs sont sans importance puisque plusieurs éléments ont changé.",
+                "feedback": "La confusion entre facteurs limite l’interprétation causale, mais ne prouve pas une absence d’effet."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Quelles étaient les exigences effectives et quelles ressources étaient disponibles ?",
+          "Comment distinguer une modification des circonstances d’une modification de leur évaluation ?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stress_transfer_01",
+          "prompt": "Deux travailleurs fictifs doivent respecter la même échéance, mais disposent de ressources différentes. Qu’éclaire le modèle d’évaluation cognitive ?",
+          "options": [
+            "Que les exigences extérieures à la personne sont sans importance.",
+            "L’interaction entre les exigences, l’évaluation de la situation et les possibilités d’adaptation.",
+            "Que le stress rapporté suffit à établir la responsabilité de la tension."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit de l’interaction entre les exigences, l’évaluation de la situation et les possibilités d’adaptation.",
+            "Exact. Il s’agit de l’interaction entre les exigences, l’évaluation de la situation et les possibilités d’adaptation. Cela applique le principe de l’objectif pédagogique du module.",
+            "Cette option tire une conclusion insuffisamment étayée. Il s’agit de l’interaction entre les exigences, l’évaluation de la situation et les possibilités d’adaptation."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stress_critical_01",
+          "prompt": "Les journaux de bord montrent que les exigences perçues et le stress rapporté augmentent simultanément. Quelles données permettraient de mieux éclairer cette relation ?",
+          "options": [
+            "Davantage d’autoévaluations simultanées sans relever les exigences ni les ressources.",
+            "Uniquement un score final utilisé pour expliquer l’ensemble des événements.",
+            "Des mesures au fil du temps des exigences effectives, des évaluations cognitives, des ressources et des facteurs physiologiques pertinents."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidérez les limites de l’étude. Plusieurs niveaux d’explication et l’ordre temporel sont pertinents pour interpréter les associations.",
+            "Reconsidérez les limites de l’étude. Plusieurs niveaux d’explication et l’ordre temporel sont pertinents pour interpréter les associations.",
+            "Plusieurs niveaux d’explication et l’ordre temporel sont pertinents pour interpréter les associations."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
