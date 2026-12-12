@@ -3,11 +3,11 @@
   "scope": "Redaksjonell begrepskartlegging, ikke psykometrisk validering. Felles familie betyr ikke identisk fenomen.",
   "items": [
     {
-      "id": "stress_01_v2",
-      "text_fingerprint": "43e860707d154a8d",
-      "family": "aktivering",
-      "facet": "spenning_uten_krav",
-      "intent": "Kroppslig spenning uten ytre krav"
+      "id": "stress_01_v4",
+      "text_fingerprint": "68f908b435a513a2",
+      "family": "krav",
+      "facet": "samtidige_krav",
+      "intent": "Opplevd press ved samtidige krav"
     },
     {
       "id": "stress_02_v2",
@@ -87,11 +87,11 @@
       "intent": "Avslutte pågående samvær ved behov"
     },
     {
-      "id": "sosial_03",
-      "text_fingerprint": "6deefeeea9737cb5",
-      "family": "grenser",
-      "facet": "sosial_kapasitet",
-      "intent": "Si ja til mer sosialt samvær enn kapasiteten tillater"
+      "id": "sosial_03_v4",
+      "text_fingerprint": "de397b9bea45596d",
+      "family": "sosial_kontakt",
+      "facet": "behov_for_alenetid",
+      "intent": "Personlig rytme mellom sosial kontakt og alenetid, uten negativ vurdering"
     },
     {
       "id": "sosial_04_v2",
@@ -220,11 +220,11 @@
       "intent": "Holde tråden over tid"
     },
     {
-      "id": "oppmerksomhet_02",
-      "text_fingerprint": "b72d2e9721182f58",
-      "family": "oppgavestart",
-      "facet": "oppstart_med_plan",
-      "intent": "Begynne på oppgaver når fremgangsmåten er kjent"
+      "id": "oppmerksomhet_02_v4",
+      "text_fingerprint": "d67fa4370794286c",
+      "family": "planlegging",
+      "facet": "rekkefolge_flertrinn",
+      "intent": "Velge første trinn i en oppgave med flere ledd"
     },
     {
       "id": "oppmerksomhet_03",
@@ -304,11 +304,11 @@
       "intent": "Misforståelse som utvikler seg til fastlåst konflikt"
     },
     {
-      "id": "relasjon_04",
-      "text_fingerprint": "1d42d5bfb518194c",
-      "family": "tilhorighet",
-      "facet": "utenforskap_naere",
-      "intent": "Utenforskap i betydningsfulle relasjoner"
+      "id": "relasjon_04_v4",
+      "text_fingerprint": "fd6db22748393a8b",
+      "family": "gjensidighet",
+      "facet": "plass_til_egne_behov",
+      "intent": "Opplevd balanse mellom egne og andres behov over tid"
     },
     {
       "id": "relasjon_05_v2",
