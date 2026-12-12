@@ -75,7 +75,7 @@ test("academy locale loading is local, cached, and retryable",async()=>{
  assert.equal(first,second);
  assert.equal(first.byId.size,35);
  assert.deepEqual(seen,[root+"data/psychology/locales/en/academy-modules.json"]);
- assert.equal(await api.loadAcademy("pt",source,fetcher,root),null);
+ assert.equal(await api.loadAcademy("es",source,fetcher,root),null);
  assert.equal(seen.length,1);
 });
 
@@ -165,7 +165,7 @@ test("French academy draft preserves all catalog identities and complete transla
  assert.equal(data.editorial_state,"draft_not_independently_reviewed");
  assert.equal(catalog.locale,"fr");
  assert.deepEqual(catalog.modules.map(m=>m.id),source.map(m=>m.id));
- assert.ok(data.modules.length>=6&&data.modules.length<=source.length);
+ assert.equal(data.modules.length,source.length);
  assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
  for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
  for(const original of source){
@@ -201,4 +201,19 @@ test("Portuguese academy draft preserves the catalog, canonical assessment keys 
  for(const original of source){const listing=catalog.modules.find(m=>m.id===original.id);for(const k of ["title","goal"]){assert.ok(typeof listing[k]==="string"&&listing[k].trim());assert.notEqual(listing[k],original[k]);}}
  for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
  for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validate(original,m,[m.id]);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
+});
+
+test("Portuguese academy loads complete modules without changing canonical answers or English and French caches",async()=>{
+ const root="https://example.test/Psyko/",seen=[];
+ const fetcher=async url=>{seen.push(url);const code=new URL(url).pathname.split("/").at(-2);return {ok:true,json:async()=>read("locales/"+code+"/academy-modules.json")};};
+ const base=JSON.parse(JSON.stringify(source)),before=JSON.stringify(base);
+ const [pt,fr,en]=await Promise.all(["pt","fr","en"].map(code=>api.loadAcademy(code,base,fetcher,root)));
+ assert.equal(pt.code,"pt");assert.equal(pt.byId.size,35);
+ assert.equal(pt.byId.get("metode").title,"A psicologia como ciência");
+ assert.deepEqual(pt.modules.map(m=>m.id),base.map(m=>m.id));
+ assert.equal(await api.loadAcademy("pt",base,fetcher,root),pt);
+ assert.equal(await api.loadAcademy("fr",base,fetcher,root),fr);
+ assert.equal(await api.loadAcademy("en",base,fetcher,root),en);
+ assert.equal(seen.length,3);assert.equal(JSON.stringify(base),before);
+ assert.throws(()=>api.combineAcademy("pt",base,{...read("locales/pt/academy-modules.json"),modules:pt.modules.slice(1)}));
 });
