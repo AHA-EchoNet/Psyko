@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "scope": "Redaksjonell begrepskartlegging, ikke psykometrisk validering. Felles familie betyr ikke identisk fenomen.",
+  "items": [
+    {
+      "id": "stress_01_v2",
+      "text_fingerprint": "43e860707d154a8d",
+      "family": "aktivering",
+      "facet": "spenning_uten_krav",
+      "intent": "Kroppslig spenning uten ytre krav"
+    },
+    {
+      "id": "stress_02_v2",
+      "text_fingerprint": "948f48ef66e8ef33",
+      "family": "oppmerksomhet",
+      "facet": "uferdige_oppgaver",
+      "intent": "Oppgaveopptatthet som forstyrrer annen aktivitet"
+    },
+    {
+      "id": "stress_03_v3",
+      "text_fingerprint": "6d672dce35680645",
+      "family": "ansvar",
+      "facet": "ansvar_uten_kontroll",
+      "intent": "Ansvarsfølelse uten påvirkningsmulighet"
+    },
+    {
+      "id": "stress_04_v2",
+      "text_fingerprint": "b41c9772783f4db0",
+      "family": "hvile",
+      "facet": "krav_under_hvile",
+      "intent": "Vedvarende tanker om krav under hvile"
+    },
+    {
+      "id": "stress_05_v2",
+      "text_fingerprint": "a9b1346ff804bdeb",
+      "family": "hvile",
+      "facet": "pause_restitusjon",
+      "intent": "Opplevelse av restitusjon etter pause"
+    },
+    {
+      "id": "grubling_01_v2",
+      "text_fingerprint": "8d983ec6732bc634",
+      "family": "gjentatt_tenkning",
+      "facet": "gjentatt_bekymring",
+      "intent": "Bekymring som gjentas uten løsning"
+    },
+    {
+      "id": "grubling_02_v2",
+      "text_fingerprint": "f13d16c9a3c4a8b0",
+      "family": "gjentatt_tenkning",
+      "facet": "beslutningsanalyse",
+      "intent": "Videre analyse etter tilstrekkelig informasjon"
+    },
+    {
+      "id": "grubling_03",
+      "text_fingerprint": "aac5effd293a1810",
+      "family": "selvkritikk",
+      "facet": "selvkritikk_ved_feil",
+      "intent": "Selvkritikk etter at noe går galt"
+    },
+    {
+      "id": "grubling_04_v2",
+      "text_fingerprint": "d60463acd543ff76",
+      "family": "tolkning",
+      "facet": "alternativ_forklaring",
+      "intent": "Tilgang til alternative forklaringer"
+    },
+    {
+      "id": "grubling_05_v3",
+      "text_fingerprint": "b95f1d95e78989b3",
+      "family": "tolkning",
+      "facet": "forhastet_konklusjon",
+      "intent": "Negativ konklusjon før undersøkelse"
+    },
+    {
+      "id": "sosial_01",
+      "text_fingerprint": "faae84398121bd4e",
+      "family": "sosial_kontakt",
+      "facet": "sosial_energi",
+      "intent": "Overskudd fra sosial kontakt"
+    },
+    {
+      "id": "sosial_02_v2",
+      "text_fingerprint": "478423e0be2fc699",
+      "family": "grenser",
+      "facet": "avslutte_samvaer",
+      "intent": "Avslutte pågående samvær ved behov"
+    },
+    {
+      "id": "sosial_03",
+      "text_fingerprint": "6deefeeea9737cb5",
+      "family": "grenser",
+      "facet": "sosial_kapasitet",
+      "intent": "Si ja til mer sosialt samvær enn kapasiteten tillater"
+    },
+    {
+      "id": "sosial_04_v2",
+      "text_fingerprint": "859844ec159f78c7",
+      "family": "trygghet",
+      "facet": "skjule_selv",
+      "intent": "Holde tilbake sider ved seg selv av frykt for avvisning"
+    },
+    {
+      "id": "sosial_05_v3",
+      "text_fingerprint": "ea89e6fd71395975",
+      "family": "tilhorighet",
+      "facet": "utenforskap_samvaer",
+      "intent": "Opplevelse av utenforskap i ønsket sosialt fellesskap"
+    },
+    {
+      "id": "angstpreg_01",
+      "text_fingerprint": "345f21ca05bf00e1",
+      "family": "aktivering",
+      "facet": "uro_i_trygg_situasjon",
+      "intent": "Kroppslig uro i vanligvis trygge situasjoner"
+    },
+    {
+      "id": "angstpreg_02",
+      "text_fingerprint": "ba4a315882717ec0",
+      "family": "aktivering",
+      "facet": "kroppsreaksjon_oppgave",
+      "intent": "Kroppslige reaksjoner ved tanker om oppgaver"
+    },
+    {
+      "id": "angstpreg_03",
+      "text_fingerprint": "f3a3e8a9638e4e57",
+      "family": "deltakelse",
+      "facet": "unngaa_situasjon",
+      "intent": "Velge bort situasjoner av frykt"
+    },
+    {
+      "id": "angstpreg_04",
+      "text_fingerprint": "d5068539d932f540",
+      "family": "gjentatt_tenkning",
+      "facet": "forutse_problemer",
+      "intent": "Forventning om mulige negative utfall"
+    },
+    {
+      "id": "angstpreg_05_v2",
+      "text_fingerprint": "bc817e1721618057",
+      "family": "deltakelse",
+      "facet": "avbryte_aktivitet",
+      "intent": "Avbryte en allerede påbegynt ønsket aktivitet"
+    },
+    {
+      "id": "depressiv_01",
+      "text_fingerprint": "7df36d8758bf4deb",
+      "family": "energi",
+      "facet": "lav_energi",
+      "intent": "Lavt overskudd uten store krav"
+    },
+    {
+      "id": "depressiv_02",
+      "text_fingerprint": "f235983773e4866e",
+      "family": "oppgavestart",
+      "facet": "oppstart_lavterskel",
+      "intent": "Vansker med å begynne på vanligvis enkle oppgaver"
+    },
+    {
+      "id": "depressiv_03",
+      "text_fingerprint": "87072fb3b5bab91b",
+      "family": "mening",
+      "facet": "redusert_mening",
+      "intent": "Redusert opplevelse av mening"
+    },
+    {
+      "id": "depressiv_04_v2",
+      "text_fingerprint": "a8f51f57a59e5b3a",
+      "family": "selvkritikk",
+      "facet": "selvkritikk_ved_feil",
+      "intent": "Sterk selvbebreidelse etter små feil"
+    },
+    {
+      "id": "depressiv_05_v3",
+      "text_fingerprint": "81555ea661878fe5",
+      "family": "interesse",
+      "facet": "redusert_interesse",
+      "intent": "Redusert lyst til tidligere likte aktiviteter"
+    },
+    {
+      "id": "sovn_01",
+      "text_fingerprint": "2af7035e850bbf16",
+      "family": "sovn",
+      "facet": "innsovningstid",
+      "intent": "Tid før innsovning"
+    },
+    {
+      "id": "sovn_02_v2",
+      "text_fingerprint": "3771ceb251cc21bb",
+      "family": "sovn",
+      "facet": "nattlig_innsovning",
+      "intent": "Sovne igjen etter oppvåkning"
+    },
+    {
+      "id": "sovn_03_v3",
+      "text_fingerprint": "a8702fc850410ed8",
+      "family": "sovn",
+      "facet": "passende_leggetid",
+      "intent": "Holde leggetid tilpasset hverdagen"
+    },
+    {
+      "id": "sovn_04_v2",
+      "text_fingerprint": "a588187127949114",
+      "family": "hvile",
+      "facet": "morgen_restitusjon",
+      "intent": "Tretthet om morgenen etter tilstrekkelig tid til søvn"
+    },
+    {
+      "id": "sovn_05_v3",
+      "text_fingerprint": "ade02d74e4ca9b51",
+      "family": "gjentatt_tenkning",
+      "facet": "tanker_ved_leggetid",
+      "intent": "Tanker som vedvarer etter leggetid"
+    },
+    {
+      "id": "oppmerksomhet_01",
+      "text_fingerprint": "14125d6f9e44767b",
+      "family": "oppmerksomhet",
+      "facet": "vedvarende_fokus",
+      "intent": "Holde tråden over tid"
+    },
+    {
+      "id": "oppmerksomhet_02",
+      "text_fingerprint": "b72d2e9721182f58",
+      "family": "oppgavestart",
+      "facet": "oppstart_med_plan",
+      "intent": "Begynne på oppgaver når fremgangsmåten er kjent"
+    },
+    {
+      "id": "oppmerksomhet_03",
+      "text_fingerprint": "5db720e901634737",
+      "family": "oppmerksomhet",
+      "facet": "distraksjon",
+      "intent": "Avbrytelse fra lyder, varsler eller tanker"
+    },
+    {
+      "id": "oppmerksomhet_04",
+      "text_fingerprint": "017e5fe2077a4fd3",
+      "family": "aktivering",
+      "facet": "uro_ved_fordypning",
+      "intent": "Rastløshet ved arbeid med én oppgave"
+    },
+    {
+      "id": "oppmerksomhet_05_v3",
+      "text_fingerprint": "80c45c1cbf87155f",
+      "family": "oppmerksomhet",
+      "facet": "ufrivillig_oppgavebytte",
+      "intent": "Bytte før planlagt fullføring"
+    },
+    {
+      "id": "affekt_01_v3",
+      "text_fingerprint": "63238c8a2a748b6b",
+      "family": "folelser",
+      "facet": "rask_folelsesstyrke",
+      "intent": "Rask økning i følelsesstyrke"
+    },
+    {
+      "id": "affekt_02_v2",
+      "text_fingerprint": "b197b3ddd3b815b4",
+      "family": "impuls",
+      "facet": "verbal_impuls",
+      "intent": "Ord før konsekvensvurdering"
+    },
+    {
+      "id": "affekt_03_v2",
+      "text_fingerprint": "5bb7308e76d74e25",
+      "family": "aktivering",
+      "facet": "spenning_etter_folelse",
+      "intent": "Kroppslig spenning etter følelsesreaksjon"
+    },
+    {
+      "id": "affekt_04_v2",
+      "text_fingerprint": "30ac771091542d06",
+      "family": "folelser",
+      "facet": "humor_etter_konflikt",
+      "intent": "Vedvarende humørpåvirkning etter konflikt"
+    },
+    {
+      "id": "affekt_05_v2",
+      "text_fingerprint": "7f72366e3748e9be",
+      "family": "impuls",
+      "facet": "beslutningsimpuls",
+      "intent": "Beslutning under uro som senere ønskes utsatt"
+    },
+    {
+      "id": "relasjon_01",
+      "text_fingerprint": "40375ad3f4877275",
+      "family": "grenser",
+      "facet": "si_ja_mot_behov",
+      "intent": "Si ja når en grense trengs"
+    },
+    {
+      "id": "relasjon_02_v3",
+      "text_fingerprint": "91beef00553c8671",
+      "family": "trygghet",
+      "facet": "usikker_saarbarhet",
+      "intent": "Usikkerhet om reaksjon på personlig betroelse"
+    },
+    {
+      "id": "relasjon_03",
+      "text_fingerprint": "e44bfbb2a4a25de2",
+      "family": "konflikt",
+      "facet": "fastlaast_misforstaelse",
+      "intent": "Misforståelse som utvikler seg til fastlåst konflikt"
+    },
+    {
+      "id": "relasjon_04",
+      "text_fingerprint": "1d42d5bfb518194c",
+      "family": "tilhorighet",
+      "facet": "utenforskap_naere",
+      "intent": "Utenforskap i betydningsfulle relasjoner"
+    },
+    {
+      "id": "relasjon_05_v2",
+      "text_fingerprint": "fd1728a78406f392",
+      "family": "trygghet",
+      "facet": "tilbakeholde_behov",
+      "intent": "Unnlate å uttrykke behov av frykt for reaksjon"
+    }
+  ]
+}
