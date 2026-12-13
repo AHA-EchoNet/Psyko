@@ -359,7 +359,7 @@ function createApi(labels){
    try{return await promise;}catch(e){if(phenomenonCache.get(code)?.promise===promise)phenomenonCache.delete(code);throw e;}
  }
  // Academy content is versioned public data. The original catalog remains canonical.
- const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id","module_ids","module_id","exam_id","order"]);
+ const academyMetadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id","comparison_type","module_ids","module_id","exam_id","order"]);
  function academyPaths(code){
    return ["en","fr","pt","es"].includes(code)?["data/psychology/locales/"+code+"/academy-modules.json"]:[];
  }
@@ -374,13 +374,32 @@ function createApi(labels){
      if(!nonempty(b)||a===b)throw Error("Missing academy translation "+keys.join("."));
    }else if(a!==b)throw Error("Academy metadata mismatch "+keys.join("."));
  }
+ // Only the three additive assessment banks may be incomplete in a teaching preview.
+ // Preserve the complete Norwegian source and report every untranslated question by canonical ID.
+ const academyOptionalBanks=["transfer_questions","critical_questions","comparison_questions"];
+ function academyTranslationScope(original,translated){
+   if(!translated||typeof translated!=="object")throw Error("Missing academy module "+original.id);
+   const projected={...original},missing=[];
+   for(const key of academyOptionalBanks){
+     if(!Array.isArray(original[key]))continue;
+     const minimum=key==="comparison_questions"?0:Math.min(1,original[key].length);
+     const present=Object.prototype.hasOwnProperty.call(translated,key);
+     const items=present?translated[key]:[];
+     if(!Array.isArray(items)||items.length<minimum||items.length>original[key].length)throw Error("Invalid translated assessment bank "+original.id+"."+key);
+     if(items.some((q,i)=>q?.id!==original[key][i].id))throw Error("Noncanonical assessment order "+original.id+"."+key);
+     for(const q of original[key].slice(items.length))missing.push({module_id:original.id,bank:key,id:q.id});
+     if(!present){delete projected[key];}else projected[key]=original[key].slice(0,items.length);
+   }
+   return {projected,missing};
+ }
  function combineAcademy(code,base,file){
    if(!academyPaths(code).length||!Array.isArray(base)||!base.length||new Set(base.map(m=>m.id)).size!==base.length||
       file?.locale!==code||file.editorial_state!=="draft_not_independently_reviewed"||!Array.isArray(file.modules)||
       file.modules.length!==base.length||new Set(file.modules.map(m=>m.id)).size!==base.length)throw Error("Invalid academy catalog");
    const map=new Map(file.modules.map(m=>[m.id,m]));
-   const modules=base.map(m=>{const translated=map.get(m.id);validateAcademyNode(m,translated,[m.id]);return translated;});
-   return {code,labels:strings(code),modules,byId:new Map(modules.map(m=>[m.id,m]))};
+   const missingQuestions=[];
+   const modules=base.map(m=>{const translated=map.get(m.id),scope=academyTranslationScope(m,translated);validateAcademyNode(scope.projected,translated,[m.id]);missingQuestions.push(...scope.missing);return translated;});
+   return {code,labels:strings(code),modules,byId:new Map(modules.map(m=>[m.id,m])),coverage:{missingQuestions,complete:missingQuestions.length===0}};
  }
  const academyCache=new Map();
  async function loadAcademy(code,base,fetcher,root){

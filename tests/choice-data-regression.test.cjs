@@ -130,6 +130,28 @@ test('advanced badges require current perfect study and all linked modules', () 
   assert.equal(api.academyAdvancedMastery(revised,all,passes)[0].passed,false);
 });
 
+test('competency profile separates unique voluntary practice from recorded achievements',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyCompetencyProfile('),end=source.indexOf('  function getAcademyCompetencyProfile(',start);
+ const profile=vm.runInNewContext(source.slice(start,end)+'\nacademyCompetencyProfile');
+ const a=read('psykoakademiet'),modules=a.modules,m=modules[0],q=m.questions[0];
+ const areas=a.study_program.chapters.map(c=>({chapter:c.chapter,title:c.title,count:0,total:c.module_ids.length,passed:false,mastered:false}));
+ const key=JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct]),success=new Set([key,key,'unrelated']);
+ const initial=profile(modules,areas,[],[],new Set());
+ assert.equal(initial.areas.length,6);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.available,0),379);
+ assert.equal(initial.levels.reduce((n,l)=>n+l.practiced,0),0);
+ const result=profile(modules,areas,[{mastered:true},{mastered:false}],[{id:m.id,stage:2,total:5}],success);
+ assert.equal(result.levels.find(l=>l.mode==='recall').practiced,1);
+ assert.equal(result.levels.find(l=>l.mode==='transfer').practiced,0);
+ assert.equal(result.advanced.earned,1);
+ assert.equal(result.review.done,2);
+ assert.equal(result.review.total,5);
+ assert.equal(result.areas.find(a=>a.chapter===m.chapter).reviewStages,2);
+ assert.equal(result.areas.filter(a=>a.mastered).length,0);
+ assert.equal(result.areas.reduce((n,a)=>n+a.modules,0),0);
+});
+
 test('personal study plan prioritizes current review topics and ready exams, not private reflections',()=>{
   const vm=require('node:vm');
   const source=fs.readFileSync('js/psychologyRoom.js','utf8');
@@ -160,8 +182,8 @@ test('all 35 Academy modules have unique applied practice questions',()=>{
  const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
  assert.equal(a.modules.length,35);
  for(const m of a.modules){
-  assert.equal(m.transfer_questions.length,1);
-  const q=m.transfer_questions[0];
+  assert.equal(m.transfer_questions.length,2);
+  for(const q of m.transfer_questions){
   assert.equal(q.source_module_id,m.id);
   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
   assert.ok(!m.questions.some(old=>old.prompt===q.prompt));
@@ -173,7 +195,9 @@ test('all 35 Academy modules have unique applied practice questions',()=>{
   assert.ok(q.feedback.every(x=>typeof x==='string'&&x.trim()));
   assert.equal(q.editorial_state,'draft_not_independently_reviewed');
   positions[q.correct]++;
+  }
  }
+ assert.equal(ids.size,70);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 
@@ -181,8 +205,8 @@ test('critical analysis covers all 35 modules without changing original or appli
  const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
  assert.equal(a.modules.length,35);
  for(const m of a.modules){
-  assert.equal(m.critical_questions.length,1);
-  const q=m.critical_questions[0];
+  assert.equal(m.critical_questions.length,3);
+  for(const q of m.critical_questions){
   assert.equal(q.source_module_id,m.id);
   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
   assert.ok(![...m.questions,...m.transfer_questions].some(old=>old.prompt===q.prompt||old.id===q.id));
@@ -195,7 +219,10 @@ test('critical analysis covers all 35 modules without changing original or appli
   assert.ok(q.feedback.every(x=>typeof x==='string'&&x.trim()));
   assert.equal(q.editorial_state,'draft_not_independently_reviewed');
   positions[q.correct]++;
+  }
  }
+ assert.equal(ids.size,105);
+ assert.equal(a.modules.filter(m=>m.critical_questions.length===3).length,35);
  assert.ok(Math.max(...positions)-Math.min(...positions)<=1);
 });
 
@@ -226,4 +253,188 @@ test('spaced review honors five sequential due intervals and current question id
  const revised={...module,transfer_questions:[{...module.transfer_questions[0],prompt:'Revised prompt'}]};
  assert.equal(calculate([revised],rows,previous)[0].stage,0);
  assert.equal(calculate([module],[{...rows[0],type:'journal'}],previous).length,0);
+});
+
+test('five distinct spaced questions per module preserve legacy completion and validate stage-specific content',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpacedReview('),end=source.indexOf('  function getAcademySpacedReview(',start);
+ const api=vm.runInNewContext(source.slice(start,end)+'\n({academySpacedReview,academySpacedQuestions,academyReviewSignature})');
+ const modules=read('psykoakademiet').modules,day=86400000,base=Date.parse('2026-01-01T00:00:00Z');
+ for(const m of modules){
+  const pool=api.academySpacedQuestions(m);
+  assert.equal(pool.length,5,m.id);
+  assert.equal(new Set(pool.map(q=>q.id)).size,5,m.id);
+  assert.equal(new Set(pool.map(q=>q.prompt)).size,5,m.id);
+  const rows=[{type:'academy_lesson',source_id:m.id,created_at:new Date(base).toISOString()}];
+  const legacy=api.academyReviewSignature(pool[0]);
+  let previous=base;
+  for(const [i,interval] of [1,3,7,14,30].entries()){
+   const now=previous+interval*day;
+   const state=api.academySpacedReview([m],rows,now)[0];
+   assert.equal(state.stage,i,m.id);
+   assert.equal(state.question.id,pool[i].id,m.id);
+   assert.equal(state.due,true,m.id);
+   rows.push({type:'academy_spaced_review',source_id:m.id,stage:i+1,review_signature:i<2?legacy:state.signature,created_at:new Date(now).toISOString()});
+   previous=now;
+  }
+  assert.equal(api.academySpacedReview([m],rows,previous)[0].stage,5,m.id);
+  const wrong=rows.map((row,i)=>i===3?{...row,review_signature:'invalid'}:row);
+  assert.equal(api.academySpacedReview([m],wrong,previous)[0].stage,2,m.id);
+  const revised={...m,critical_questions:[{...m.critical_questions[0],prompt:'Changed critical question'}]};
+  assert.equal(api.academySpacedReview([revised],rows,previous)[0].stage,2,m.id);
+ }
+});
+
+test('topic profile resolves only canonical curriculum links and separates practice from completion',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyTopicProfile('),end=source.indexOf('  function getAcademyTopicProfile(',start);
+ const profile=vm.runInNewContext(source.slice(start,end)+'\nacademyTopicProfile');
+ const a=read('psykoakademiet'),theories=read('psychology_theories').theories,phenomena=read('psychology_phenomena').phenomena;
+ const m=a.modules[0],q=m.questions[0],success=new Set([JSON.stringify(['recall',m.id,0,q.prompt,q.options,q.correct])]);
+ const rows=profile(a.modules,theories,phenomena,new Set([m.id]),[{id:m.id,stage:2,total:5}],success);
+ assert.equal(rows.length,35);
+ assert.equal(new Set(rows.map(r=>r.theory?.id)).size,35);
+ assert.equal(rows.filter(r=>r.theory).length,35);
+ assert.equal(rows.filter(r=>r.phenomenon).length,9);
+ assert.equal(rows.filter(r=>r.completed).length,1);
+ assert.equal(rows.reduce((n,r)=>n+r.levels.reduce((s,l)=>s+l.available,0),0),379);
+ assert.equal(rows[0].levels[0].practiced,1);
+ assert.equal(rows[0].reviewStage,2);
+ assert.equal(rows[0].reviewTotal,5);
+ const missing=profile([{...m,theory:'unknown',phenomenon:'unknown'}],theories,phenomena,new Set(),[],new Set());
+ assert.equal(missing[0].theory,null);
+ assert.equal(missing[0].phenomenon,null);
+ assert.equal(missing[0].completed,false);
+});
+
+ test('theory comparison questions have unique links, types and balanced keys',()=>{
+ const a=read('psykoakademiet'),ids=new Set(),prompts=new Set(),positions=[0,0,0];
+ const theories=new Set(read('psychology_theories').theories.map(t=>t.id));
+ for(const m of a.modules){
+  assert.equal(m.comparison_questions?.length,3);
+  assert.deepEqual(m.comparison_questions.slice(1).map(q=>q.comparison_type),['empirical','synthesis']);
+  for(const q of m.comparison_questions){
+   assert.equal(q.source_module_id,m.id);assert.equal(q.target_theory,m.comparison.target_theory);assert.ok(theories.has(q.target_theory));
+   assert.ok(q.id&&q.prompt.trim()&&!ids.has(q.id)&&!prompts.has(q.prompt));
+   assert.ok(![...m.questions,...m.transfer_questions,...m.critical_questions].some(old=>old.id===q.id||old.prompt===q.prompt));
+   ids.add(q.id);prompts.add(q.prompt);assert.equal(q.options.length,3);assert.equal(new Set(q.options).size,3);assert.ok(q.options.every(o=>o.trim()));
+   assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);assert.equal(q.feedback.length,3);assert.ok(q.feedback.every(f=>f.trim()));
+   assert.equal(q.editorial_state,'draft_not_independently_reviewed');positions[q.correct]++;
+  }
+ }
+ assert.equal(ids.size,105);assert.deepEqual(positions,[35,35,35]);
+ assert.equal(a.modules.filter(m=>m.comparison_questions?.length===3).length,35);
+});
+
+ test('level exams cover all four banks by chapter, unlock sequentially and preserve legacy credentials',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyLevelExams('),end=source.indexOf('  function getAcademyLevelStatus(',start);
+ const {build,status}=vm.runInNewContext(source.slice(start,end)+'\n({build:academyLevelExams,status:academyLevelStatus})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ assert.equal(exams.length,24);assert.equal(new Set(exams.map(e=>e.id)).size,24);assert.equal(exams.reduce((n,e)=>n+e.questions.length,0),379);
+ assert.equal(exams.filter(e=>e.level==='recall').reduce((n,e)=>n+e.questions.length,0),99);
+ assert.equal(exams.filter(e=>e.level==='transfer').reduce((n,e)=>n+e.questions.length,0),70);
+ for(const field of ['critical','comparison'])assert.equal(exams.filter(e=>e.level===field).reduce((n,e)=>n+e.questions.length,0),105);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ const legacy={...pass(exams[0]),source_id:a.study_program.chapters[0].exam_id};
+ let rows=status(exams,[legacy]);assert.equal(rows.filter(r=>r.unlocked).length,6);assert.equal(rows.filter(r=>r.passed).length,0);
+ rows=status(exams,[pass(exams[1])]);assert.equal(rows[1].recorded,true);assert.equal(rows[1].unlocked,false);assert.equal(rows[1].passed,false);
+ rows=status(exams,[pass(exams[0]),{...pass(exams[1]),score:0}]);assert.equal(rows[0].passed,true);assert.equal(rows[1].unlocked,true);assert.equal(rows[1].passed,false);assert.equal(rows[2].unlocked,false);
+ rows=status(exams,exams.map(pass));assert.equal(rows.filter(r=>r.passed).length,24);
+ const changed=exams.map((e,i)=>i?e:{...e,questions:[{...e.questions[0],prompt:'Revised question'},...e.questions.slice(1)]});
+ rows=status(changed,exams.map(pass));assert.equal(rows[0].passed,false);assert.equal(rows[1].unlocked,false);assert.equal(rows.filter(r=>r.passed).length,20);
+ assert.equal(status(exams,[{...pass(exams[0]),exam_signature:'bad'}])[0].passed,false);
+ const incomplete=build(a.study_program,a.modules.map((m,i)=>i?m:{...m,questions:[]}));assert.equal(status(incomplete,[])[0].available,false);
+ });
+
+test('competency atlas derives 24 badges and ten aggregate proofs only from valid current passes',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyLevelExams('),end=source.indexOf('  function getAcademyLevelStatus(',start);
+ const atlasStart=source.indexOf('  function academyCompetencyAtlas('),atlasEnd=source.indexOf('  function getAcademyCompetencyAtlas(',atlasStart);
+ const {build,status,atlas}=vm.runInNewContext(source.slice(start,end)+source.slice(atlasStart,atlasEnd)+'\n({build:academyLevelExams,status:academyLevelStatus,atlas:academyCompetencyAtlas})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ let state=atlas(status(exams,[]));
+ assert.equal(state.available,true);assert.equal(state.badges.length,24);assert.equal(state.areas.length,6);assert.equal(state.levels.length,4);assert.equal(state.earned,0);
+ assert.equal(new Set([...state.badges,...state.areas,...state.levels].map(r=>r.id)).size,34);
+ state=atlas(status(exams,exams.slice(0,4).map(pass)));
+ assert.equal(state.earned,4);assert.equal(state.areas.filter(r=>r.passed).length,1);assert.equal(state.levels.filter(r=>r.passed).length,0);
+ state=atlas(status(exams,exams.filter(e=>e.rank===1).map(pass)));
+ assert.equal(state.earned,6);assert.equal(state.areas.filter(r=>r.passed).length,0);assert.equal(state.levels.filter(r=>r.passed).length,1);
+ state=atlas(status(exams,exams.map(pass)));
+ assert.equal(state.earned,24);assert.equal(state.areas.filter(r=>r.passed).length,6);assert.equal(state.levels.filter(r=>r.passed).length,4);
+ const revised=exams.map((e,i)=>i===0?{...e,questions:[{...e.questions[0],prompt:'Revised question'},...e.questions.slice(1)]}:e);
+ state=atlas(status(revised,exams.map(pass)));assert.equal(state.earned,20);assert.equal(state.areas.filter(r=>r.passed).length,5);assert.equal(state.levels.filter(r=>r.passed).length,0);
+ assert.equal(atlas(status(exams,[]).slice(1)).available,false);
+ const duplicate=status(exams,[]);duplicate[1]=duplicate[0];assert.equal(atlas(duplicate).available,false);
+ state=atlas(status(exams,[]).map((r,i)=>i===1?{...r,available:true,unlocked:true,passed:true}:r));assert.equal(state.earned,0);
+});
+
+test('education journey derives the main proof and next steps without changing any credential',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const part=(a,b)=>source.slice(source.indexOf('  function '+a+'('),source.indexOf('  function '+b+'('));
+ const {build,status,atlas,journey}=vm.runInNewContext(part('academyLevelExams','getAcademyLevelStatus')+part('academyCompetencyAtlas','getAcademyCompetencyAtlas')+part('academyEducationJourney','getAcademyEducationJourney')+'\n({build:academyLevelExams,status:academyLevelStatus,atlas:academyCompetencyAtlas,journey:academyEducationJourney})');
+ const a=read('psykoakademiet'),exams=build(a.study_program,a.modules);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ const state=records=>journey(atlas(status(exams,records)));
+ let j=state([]);assert.equal(j.available,true);assert.equal(j.eligible,false);assert.equal(j.questions,379);assert.equal(j.passedQuestions,0);assert.equal(j.next.length,6);assert.ok(j.next.every(r=>r.rank===1));
+ j=state([pass(exams[0])]);assert.equal(j.earned,1);assert.equal(j.passedQuestions,exams[0].questions.length);assert.equal(j.next.length,6);assert.ok(j.next.some(r=>r.id===exams[1].id));
+ j=state(exams.slice(0,4).map(pass));assert.equal(j.areaCount,1);assert.equal(j.next.length,5);assert.equal(j.eligible,false);
+ j=state(exams.slice(0,23).map(pass));assert.equal(j.earned,23);assert.equal(j.eligible,false);assert.equal(j.next.length,1);
+ j=state(exams.map(pass));assert.equal(j.eligible,true);assert.equal(j.areaCount,6);assert.equal(j.levelCount,4);assert.equal(j.passedQuestions,379);assert.equal(j.next.length,0);
+ assert.equal(journey(atlas(status(exams,[]).slice(1))).available,false);
+ const records=exams.map(pass),before=JSON.stringify(records);state(records);assert.equal(JSON.stringify(records),before);
+});
+
+test('six specializations resolve canonical modules and require current mastered studies',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpecializationDefinitions('),end=source.indexOf('  function getAcademySpecializations(',start);
+ const {defs,status}=vm.runInNewContext(source.slice(start,end)+'\n({defs:academySpecializationDefinitions,status:academySpecializationStatus})');
+ const a=read('psykoakademiet'),d=defs(),all=new Set(a.modules.map(m=>m.id));
+ const mastery=a.advanced_studies.map(p=>({id:p.id,mastered:true,passed:true,count:p.module_ids.length,total:p.module_ids.length}));
+ let rows=status(d,a.modules,a.advanced_studies,new Set(),[]);
+ assert.equal(rows.length,6);assert.ok(rows.every(r=>r.available&&!r.eligible));
+ assert.ok(rows.every(r=>r.modules.length===new Set(r.modules.map(m=>m.id)).size&&r.studies.length>=2));
+ assert.equal(new Set(rows.flatMap(r=>r.studies.map(p=>p.id))).size,12);
+ rows=status(d,a.modules,a.advanced_studies,all,[]);assert.ok(rows.every(r=>!r.eligible));
+ rows=status(d,a.modules,a.advanced_studies,new Set(),mastery);assert.ok(rows.every(r=>!r.eligible));
+ rows=status(d,a.modules,a.advanced_studies,all,mastery);assert.equal(rows.filter(r=>r.eligible).length,6);
+ const incomplete=new Set(all);incomplete.delete('metode');
+ rows=status(d,a.modules,a.advanced_studies,incomplete,mastery);assert.equal(rows.find(r=>r.id==='methods').eligible,false);
+ rows=status(d,a.modules,a.advanced_studies.filter(p=>p.id!=='measurement'),all,mastery);assert.equal(rows.find(r=>r.id==='methods').available,false);
+ rows=status(d,a.modules,a.advanced_studies,all,mastery.map(m=>m.id==='measurement'?{...m,passed:false}:m));assert.equal(rows.find(r=>r.id==='methods').eligible,false);
+ assert.equal(status(d,[...a.modules,a.modules[0]],a.advanced_studies,all,mastery).length,0);
+});
+
+test('specialization finals contain sixty new linked questions and require full prerequisites',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const part=(a,b)=>source.slice(source.indexOf('  function '+a+'('),source.indexOf('  function '+b+'('));
+ const {defs,status,exams,finals}=vm.runInNewContext(part('academySpecializationDefinitions','getAcademySpecializations')+part('academySpecializationFinalExams','getAcademySpecializationFinalStatus')+'\n({defs:academySpecializationDefinitions,status:academySpecializationStatus,exams:academySpecializationFinalExams,finals:academySpecializationFinalStatus})');
+ const a=read('psykoakademiet'),all=new Set(a.modules.map(m=>m.id)),mastery=a.advanced_studies.map(p=>({id:p.id,mastered:true,passed:true,count:p.module_ids.length,total:p.module_ids.length}));
+ const paths=status(defs(),a.modules,a.advanced_studies,all,mastery),bank=exams();
+ assert.equal(bank.length,6);const qs=bank.flatMap(e=>e.questions);assert.equal(qs.length,60);assert.equal(new Set(qs.map(q=>q.id)).size,60);assert.equal(new Set(qs.map(q=>q.prompt)).size,60);assert.equal(new Set(bank.map(e=>e.specialization)).size,6);
+ const old=new Set(a.modules.flatMap(m=>[...m.questions,...m.transfer_questions,...m.critical_questions,...m.comparison_questions].map(q=>q.prompt)));
+ const keys=[0,0,0];for(const q of qs){assert.ok(!old.has(q.prompt));assert.equal(q.feedback.length,3);assert.ok(q.feedback.every(f=>f.trim()));assert.equal(q.editorial_state,'draft_not_independently_reviewed');keys[q.correct]++;}
+ assert.deepEqual(keys,[20,20,20]);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ assert.ok(finals(bank,paths,[]).every(r=>r.available&&r.unlocked&&!r.passed));
+ assert.ok(finals(bank,paths,bank.map(pass)).every(r=>r.passed));
+ assert.ok(finals(bank,paths.map(p=>({...p,eligible:false})),bank.map(pass)).every(r=>!r.unlocked&&!r.passed));
+ assert.equal(finals(bank,paths,[{...pass(bank[0]),score:9}])[0].passed,false);
+ assert.equal(finals(bank,paths,[{...pass(bank[0]),exam_signature:'old'}])[0].passed,false);
+});
+
+test('specialization insignia awards require a valid final pass and preserve preparatory status',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpecializationAwards('),end=source.indexOf('  function getAcademySpecializationAwards(',start);
+ const awards=vm.runInNewContext(source.slice(start,end)+'\nacademySpecializationAwards');
+ const ids=['cognitive','development','social','personality','clinical','methods'];
+ const paths=ids.map(id=>({id,title:id,available:true,eligible:true}));
+ const finals=ids.map(id=>({id:'specialization_final_'+id,specialization:id,available:true,unlocked:true,passed:true,total:10}));
+ let rows=awards(paths,finals);assert.equal(rows.length,6);assert.equal(new Set(rows.map(r=>r.id)).size,6);assert.ok(rows.every(r=>r.passed));
+ rows=awards(paths,finals.map(f=>({...f,passed:false})));assert.ok(rows.every(r=>r.prepared&&!r.passed));
+ rows=awards(paths.map(p=>({...p,eligible:false})),finals);assert.ok(rows.every(r=>!r.passed));
+ rows=awards(paths,[...finals,finals[0]]);assert.equal(rows[0].available,false);assert.equal(rows.filter(r=>r.passed).length,5);
+ rows=awards(paths,finals.slice(1));assert.equal(rows[0].passed,false);
+ rows=awards(paths,finals.map((f,i)=>i?f:{...f,total:9}));assert.equal(rows[0].passed,false);
 });

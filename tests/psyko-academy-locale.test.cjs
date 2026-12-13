@@ -3,7 +3,19 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const read=p=>JSON.parse(fs.readFileSync("data/psychology/"+p,"utf8"));
 const source=read("psykoakademiet.json").modules;
-const metadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id"]);
+const metadata=new Set(["id","chapter","theory","phenomenon","tool","level","correct","best","editorial_state","source_urls","target_theory","source_module_id","comparison_type"]);
+function validateDraft(original,translated){
+ const projected={...original};
+ for(const key of ["transfer_questions","critical_questions","comparison_questions"]){
+  if(!Array.isArray(original[key]))continue;
+  if(!Object.hasOwn(translated,key)){assert.equal(key,"comparison_questions");delete projected[key];continue;}
+  assert.ok(Array.isArray(translated[key]));
+  assert.ok(translated[key].length>= (key==="comparison_questions"?0:1));
+  assert.deepEqual(translated[key].map(q=>q.id),original[key].slice(0,translated[key].length).map(q=>q.id));
+  projected[key]=original[key].slice(0,translated[key].length);
+ }
+ validate(projected,translated,[original.id]);
+}
 function validate(a,b,path=[]){
  if(Array.isArray(a)){
   assert.ok(Array.isArray(b),path.join("."));
@@ -29,7 +41,7 @@ test("English academy modules preserve complete current source structure and ass
  for(const m of data.modules){
   const original=source.find(t=>t.id===m.id);
   assert.ok(original,m.id);
-  validate(original,m,[m.id]);
+  validateDraft(original,m);
   const listing=catalog.modules.find(t=>t.id===m.id);
   assert.equal(m.title,listing.title);
   assert.equal(m.goal,listing.goal);
@@ -174,7 +186,7 @@ test("French academy draft preserves all catalog identities and complete transla
  }
  for(const m of data.modules){
   const original=source.find(x=>x.id===m.id);
-  assert.ok(original,m.id);validate(original,m,[m.id]);
+  assert.ok(original,m.id);validateDraft(original,m);
   const listing=catalog.modules.find(x=>x.id===m.id);
   assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);
  }
@@ -200,7 +212,7 @@ test("Portuguese academy draft preserves the catalog, canonical assessment keys 
  assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
  for(const original of source){const listing=catalog.modules.find(m=>m.id===original.id);for(const k of ["title","goal"]){assert.ok(typeof listing[k]==="string"&&listing[k].trim());assert.notEqual(listing[k],original[k]);}}
  for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id),original.id);
- for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validate(original,m,[m.id]);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
+ for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validateDraft(original,m);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
 });
 
 test("Portuguese academy loads complete modules without changing canonical answers or English and French caches",async()=>{
@@ -225,7 +237,7 @@ test("Spanish academy draft preserves all canonical content and catalog",()=>{
  assert.ok(data.modules.length>=6&&data.modules.length<=source.length);assert.equal(new Set(data.modules.map(m=>m.id)).size,data.modules.length);
  for(const original of source){const listing=catalog.modules.find(m=>m.id===original.id);for(const k of ["title","goal"]){assert.ok(typeof listing[k]==="string"&&listing[k].trim());assert.notEqual(listing[k],original[k]);}}
  for(const original of source.slice(0,6))assert.ok(data.modules.some(m=>m.id===original.id));
- for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validate(original,m,[m.id]);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
+ for(const m of data.modules){const original=source.find(x=>x.id===m.id);assert.ok(original,m.id);validateDraft(original,m);const listing=catalog.modules.find(x=>x.id===m.id);assert.equal(m.title,listing.title);assert.equal(m.goal,listing.goal);}
  assert.equal(data.modules.length,source.length);
  assert.deepEqual(api.academyPaths("es"),["data/psychology/locales/es/academy-modules.json"]);
  assert.equal(api.combineAcademy("es",source,data).byId.size,35);
@@ -245,4 +257,23 @@ test("Spanish academy runtime is complete, retryable, isolated and preserves ass
  assert.throws(()=>api.combineAcademy("es",base,changed));
  assert.equal(await api.loadAcademyProgram("es",null,null,fetcher,root),null);
  assert.equal(await api.loadAcademyAdvanced("es",null,fetcher,root),null);
+});
+
+test("all four Academy previews expose the precise untranslated assessment gap without dropping the Norwegian source",()=>{
+ const before=JSON.stringify(source);
+ assert.equal(source.reduce((n,m)=>n+m.transfer_questions.length+m.critical_questions.length+m.comparison_questions.length,0),280);
+ for(const code of ["en","fr","pt","es"]){
+  const data=read("locales/"+code+"/academy-modules.json"),bundle=api.combineAcademy(code,source,data);
+  assert.equal(bundle.modules.length,35);
+  const missing=bundle.coverage.missingQuestions;
+  const expected=source.flatMap(m=>["transfer_questions","critical_questions","comparison_questions"].flatMap(bank=>m[bank].slice((data.modules.find(t=>t.id===m.id)[bank]||[]).length).map(q=>({module_id:m.id,bank,id:q.id}))));
+  assert.deepEqual(missing,expected);
+  assert.equal(bundle.coverage.complete,expected.length===0);
+  assert.equal(new Set(missing.map(q=>q.id)).size,missing.length);
+  const clone=()=>JSON.parse(JSON.stringify(data));
+  let invalid=clone();delete invalid.modules[0].transfer_questions;assert.throws(()=>api.combineAcademy(code,source,invalid));
+  invalid=clone();invalid.modules[0].critical_questions[0].id="wrong";assert.throws(()=>api.combineAcademy(code,source,invalid));
+  invalid=clone();delete invalid.modules[0].lesson;assert.throws(()=>api.combineAcademy(code,source,invalid));
+ }
+ assert.equal(JSON.stringify(source),before);
 });
