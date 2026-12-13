@@ -8823,6 +8823,23 @@
           ],
           "source_module_id": "fordypning_tvangskontroll",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_transfer_02",
+          "prompt": "Fictional service records document relationship separations but contain little information about subsequent restrictions on resources. What should researchers investigate?",
+          "options": [
+            "Use the separation date as sufficient evidence that adversity has ended.",
+            "Documented changes in autonomy, access to resources and practical safety after separation.",
+            "Draw a legal conclusion about a particular person from the recorded date alone."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The separation date does not document subsequent circumstances.",
+            "Formal separation and the actual end of restrictions must be investigated separately.",
+            "A limited research register cannot establish a legal assessment by itself."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8841,6 +8858,98 @@
             "Reconsider the limitation of the investigation. Pattern analysis requires temporal and contextual evidence; it does not resolve clinical or legal questions."
           ],
           "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_02",
+          "prompt": "A research report finds stress reactions among participants but lacks information about events they experienced. What can the report not establish on its own?",
+          "options": [
+            "Which specific controlling or harmful actions each person experienced.",
+            "That participants reported reactions in the study.",
+            "That the reactions may be relevant research data in their own right."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Reactions are not unambiguous evidence of specific events; information about events and source quality must be assessed.",
+            "Reported reactions are stated observations.",
+            "Reactions can be relevant without documenting the sequence of events."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_03",
+          "prompt": "An assistance programme records increased contact with an affected group. What should be examined to assess whether it strengthens autonomy?",
+          "options": [
+            "Contact counts as the sole measure of autonomy.",
+            "Actual access to resources, perceived freedom of choice and practical safety as separate outcomes.",
+            "Whether all participants react emotionally in the same way."
+          ],
+          "correct": 1,
+          "feedback": [
+            "More contacts can occur without ending practical restrictions.",
+            "Recorded contact measures activity, not necessarily changes in opportunities for action.",
+            "Individual reactions can vary without determining programme quality."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tvangskontroll_comparison_01",
+          "prompt": "In a fictional service study, access to practical support increases and participants perceive greater opportunities for action. Which questions must remain distinct?",
+          "options": [
+            "Stress appraisal can illuminate perceived demands and resources, while the coercive control perspective examines documented restrictions and responsibility for harmful actions.",
+            "Perceived improvement alone establishes that all controlling actions have ended.",
+            "Stress appraisal can determine who is responsible for harmful actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Experience, actual opportunities for action and documented events require different information.",
+            "Improved experience alone does not establish actual safety.",
+            "A psychological model does not determine responsibility or legal matters."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_02",
+          "prompt": "In a fictional service evaluation, participants report less stress, but independent documentation shows no clear change in the restrictions on autonomy examined. What is defensible?",
+          "options": [
+            "Reduced stress shows that controlling actions have ended.",
+            "Unchanged restrictions prove that reported stress changes must be incorrect.",
+            "Measured experiences of strain have changed without demonstrated corresponding changes in documented restrictions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Psychological change cannot replace assessment of actual actions or safety.",
+            "Experience and external conditions need not develop in parallel.",
+            "Stress appraisal and documentation of harmful actions address different questions."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_03",
+          "prompt": "A researcher examines a fictional support service intended to increase participants' actual autonomy. How can stress appraisal and coercive control perspectives be combined without shifting responsibility?",
+          "options": [
+            "Examine documented restrictions, actual access to resources and perceived opportunities for action separately, using ethically appropriate methods.",
+            "Use participants' perceived coping as a measure of responsibility for harmful actions.",
+            "Interpret reduced stress as sufficient evidence of safety."
+          ],
+          "correct": 0,
+          "feedback": [
+            "These perspectives can illuminate links between external conditions and experience without making affected people responsible for others' actions.",
+            "Responsibility for harmful actions cannot be determined from the affected person's appraisal of coping.",
+            "Perceived strain is not a complete measure of safety."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9007,6 +9116,23 @@
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_02",
+          "prompt": "Two studies of cognitive behavioural therapy use a waiting list and an active treatment as comparators, respectively. What matters when synthesizing their results?",
+          "options": [
+            "Assume both studies test exactly the same contrast.",
+            "Select the study with the greatest improvement and exclude the other without justification.",
+            "Assess the comparison conditions and risks of bias before interpreting the effects together."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Waiting lists and active treatments provide different comparisons.",
+            "Selective exclusion can bias conclusions.",
+            "Effects are relative to comparison conditions, which may address different research questions."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9025,6 +9151,98 @@
             "Similar treatment outcomes do not necessarily distinguish competing explanatory mechanisms."
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_02",
+          "prompt": "An experiment finds that changes in thoughts and feelings measured at the endpoint covary. Researchers claim cognitive change occurred first. What data are missing?",
+          "options": [
+            "A larger number of questions at the endpoint as the sole addition.",
+            "A new description of the cognitive model without measurements during the study.",
+            "Repeated measurements that can illuminate temporal order and alternative explanations for changes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "More endpoint measures do not necessarily provide temporal information.",
+            "A theoretical assumption cannot replace observations of the trajectory.",
+            "Simultaneous endpoint measurements do not establish which change occurred first."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_03",
+          "prompt": "A systematic review finds an average treatment benefit, but trials have varying risks of bias. What strengthens interpretation?",
+          "options": [
+            "Examine whether the result is robust when study quality and comparison conditions are included in the analysis.",
+            "Give every study equal evidential weight regardless of design.",
+            "Interpret the average as a certain individual treatment prognosis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Robustness analyses can illuminate how much findings depend on study characteristics.",
+            "Different designs can justify different levels of confidence in effect estimates.",
+            "An average effect does not determine an individual's outcome."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_01",
+          "prompt": "Two treatments produce comparable measured outcomes. One is cognitively oriented and the other psychodynamic. What is needed to compare potential mechanisms?",
+          "options": [
+            "Treat similar outcomes as proof that theoretical mechanisms are identical.",
+            "Examine the processes each model proposes using separate measures and relevant temporal ordering, independently of the comparison of overall outcomes.",
+            "Interpret the finding as confirmation of every historical psychoanalytic hypothesis."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The same outcome can arise through different processes.",
+            "Treatment outcomes and mechanisms are distinct empirical questions.",
+            "Modern psychodynamic treatment is not identical to all historical hypotheses."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_02",
+          "prompt": "In a hypothetical treatment trial, groups show similar symptom change, but the cognitively oriented group changes more on a particular measure of thinking. What does this pattern show?",
+          "options": [
+            "The thinking measure establishes that only the cognitively oriented treatment works.",
+            "A difference in the measured cognitive outcome without a corresponding demonstrated difference in symptom outcomes; causal mechanisms remain unestablished.",
+            "Similar symptom outcomes mean all measured processes must be identical."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Symptom data do not establish this difference in overall effectiveness.",
+            "Process measures and treatment outcomes may diverge and must be analysed separately.",
+            "Similar outcomes can be consistent with different processes."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_03",
+          "prompt": "How can a mechanism study examine whether changes in interpretation and relational patterns both contribute to improvement across treatment approaches?",
+          "options": [
+            "Measure only the endpoint and assign mechanisms according to treatment names.",
+            "Assume in advance that each process occurs in only one treatment approach.",
+            "Repeatedly measure clearly defined processes and outcomes in both treatment groups, testing temporal order and alternative mechanisms."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An endpoint alone does not identify a mechanism of action.",
+            "A process may occur across treatment approaches.",
+            "The synthesis makes possible shared and distinct processes empirically testable."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9190,6 +9408,23 @@
           ],
           "source_module_id": "fordypning_institusjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_transfer_02",
+          "prompt": "Historical institutional regulations describe daily routines. Which combination of sources best investigates how those regulations were implemented?",
+          "options": [
+            "Compare the regulations with contemporary operational records and accounts by patients or staff.",
+            "Use the regulations alone as complete documentation of everyday life.",
+            "Interpret current organizational ideals as descriptions of historical practice."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sources on intended practice, documented events and experiences illuminate different aspects.",
+            "Regulations show what was prescribed, not necessarily what occurred.",
+            "Current ideals must not be projected uncritically onto the past."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9208,6 +9443,98 @@
             "Reconsider the limitation of the investigation. Normative sources describe what was supposed to happen, not necessarily what actually happened."
           ],
           "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_02",
+          "prompt": "An institution's annual report describes good conditions, while contemporary patient accounts describe problems. How should historians handle these sources?",
+          "options": [
+            "Reject patient accounts because the annual report is official.",
+            "Examine the sources' purposes, perspectives and representativeness, preserving conflicting information.",
+            "Select the most dramatic source as representative of every institution."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Official status does not guarantee a complete account.",
+            "Source criticism requires considering different perspectives and conflicting information.",
+            "One account can be valuable without representing every circumstance."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_03",
+          "prompt": "Two institutions are compared using floor plans from different decades. Which limitation should historians particularly consider?",
+          "options": [
+            "Only the number of rooms shown in each plan.",
+            "Assume similar room types always imply identical patient treatment.",
+            "The period, institutional functions and differences between intended and actual use of rooms."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Room counts alone do not explain institutional practice.",
+            "Architectural similarity does not establish identical treatment conditions.",
+            "Historical comparisons must consider contemporary organization and the nature of sources."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_institusjoner_comparison_01",
+          "prompt": "A historical archive documents a change in how an institution organizes social contact. How can institutional history and the biopsychosocial model complement each other?",
+          "options": [
+            "Institutional regulations directly document all biological and psychological outcomes.",
+            "The biopsychosocial model can replace dated historical sources.",
+            "Historical sources illuminate organization, while biopsychosocial hypotheses about health outcomes require separate relevant evidence."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Rules alone do not document actual practice or health outcomes.",
+            "A model cannot replace historical evidence.",
+            "The perspectives can link context to research questions without deriving health outcomes from organizational documents alone."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_02",
+          "prompt": "Historical records and regulations document changed access to social contact following reorganization, but comparable health outcomes are absent. Which inference is justified?",
+          "options": [
+            "The sources illuminate changed organizational and social conditions but do not establish how patients' health was affected.",
+            "The biopsychosocial model establishes that health outcomes necessarily improved.",
+            "Missing health outcomes make the organizational information historically worthless."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Historical evidence can motivate hypotheses about social conditions affecting health without proving outcomes.",
+            "A framework cannot replace missing outcome data.",
+            "The sources can answer institutional history questions even without health outcomes."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_03",
+          "prompt": "A project investigates how historical changes in institutional organization may have influenced everyday life and health. Which combination is best justified?",
+          "options": [
+            "Use modern biopsychosocial categories instead of historical context.",
+            "Compare dated regulations, documented practice and patient accounts with available health indicators, considering simultaneous changes and source limitations.",
+            "Select one floor plan and use room allocation to calculate individual health outcomes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A modern framework does not remove the need for historical source criticism.",
+            "Historical context and biopsychosocial hypotheses can be combined when each level of inference has its own evidence.",
+            "Floor plans do not provide sufficient data on individual outcomes."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
