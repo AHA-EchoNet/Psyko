@@ -5332,7 +5332,7 @@
   {
     "id": "mediation",
     "title": "Mediering",
-    "description": "X påvirker M, som påvirker Y. M = styrke × X; Y = 10 + 2X + 1,5M.",
+    "description": "X er tilfeldig tildelt (0 eller 1 med lik sannsynlighet) og påvirker M, som påvirker Y. M = styrke × X; Y = 10 + 2X + 1,5M.",
     "nodes": [
       "X: øvingsmetode",
       "M: øvingsinnsats",
@@ -5358,7 +5358,7 @@
   {
     "id": "moderation",
     "title": "Moderering / effektmodifikasjon",
-    "description": "Z har to like store grupper. Y = 10 + 2X + styrke × X × Z. Effekten av X avhenger av Z.",
+    "description": "Z har to like store grupper (0 og 1). X er tilfeldig tildelt uavhengig av Z med lik sannsynlighet for 0 og 1. Y = 10 + 2X + styrke × X × Z. Effekten av X avhenger av Z.",
     "nodes": [
       "X: øvingsmetode",
       "Z: kontekst",
