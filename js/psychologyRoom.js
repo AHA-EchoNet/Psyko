@@ -9932,6 +9932,151 @@
         "Deskriptive funn avgjør ikke normative spørsmål."
       ]
     }
+  },
+  {
+    "id": "vos2015",
+    "authors": "Joël Vos, Meghan Craig og Mick Cooper",
+    "year": 2015,
+    "title": "Existential therapies: A meta-analysis of their effects on psychological outcomes",
+    "field": "Eksistensiell psykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 83(1), 115–128",
+    "doi": "10.1037/a0037167",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25045907/",
+    "verification": "PubMed-bibliografi og tilgjengelige sammendragsopplysninger; ikke fulltekstgjennomgått.",
+    "question": "Hvilken empirisk støtte finnes for ulike eksistensielt orienterte terapiformer?",
+    "method": "Metaanalyse av psykologiske intervensjoner som tar utgangspunkt i eksistensielle temaer hos voksne; ulike terapiformer og utfall vurderes separat.",
+    "finding": "Syntesen rapporterte forskjeller i resultater mellom terapiformene; meningsorienterte intervensjoner viste lovende resultater på enkelte utfall.",
+    "limits": "Intervensjoner og kontrollbetingelser varierer. Samlede effekter kan ikke overføres til enhver eksistensiell terapi eller enkeltperson. Studiekvalitet og oppfølgingstid må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å skille mellom ulike eksistensielle terapiformer i en metaanalyse?",
+      "options": [
+        "Fordi deres innhold, mål og effektgrunnlag kan være forskjellige.",
+        "Fordi alle eksistensielle terapier har identiske effekter.",
+        "Fordi en filosofisk teori i seg selv er et randomisert forsøk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Separate estimater kan gi mer presis evidens.",
+        "Lik effekt kan ikke forutsettes.",
+        "Empiriske intervensjonsstudier er noe annet enn filosofisk argumentasjon."
+      ]
+    }
+  },
+  {
+    "id": "seligman2005",
+    "authors": "Martin E. P. Seligman, Tracy A. Steen, Nansook Park og Christopher Peterson",
+    "year": 2005,
+    "title": "Positive psychology progress: Empirical validation of interventions",
+    "field": "Positiv psykologi",
+    "journal": "American Psychologist, 60(5), 410–421",
+    "doi": "10.1037/0003-066X.60.5.410",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16045394/",
+    "verification": "PubMed-bibliografi og originalartikkelens sammendrag kontrollert; replikeringsoversikt i FORRT viser blandede resultater.",
+    "question": "Kan korte psykologiske øvelser forbedre selvrapportert velvære?",
+    "method": "Randomisert nettstudie med fem aktive øvelser og én kontrolløvelse, med måling av lykke og depressive symptomer over tid; artikkelen drøfter også fagfeltets utvikling.",
+    "finding": "Forfatterne rapporterte mer vedvarende forbedring på de undersøkte velværemålene for enkelte øvelser.",
+    "limits": "Selvrekruttert nettutvalg, selvrapport, frafall og variasjon i etterlevelse kan påvirke tolkningen. Senere replikasjoner gir blandede resultater. Studien erstatter ikke klinisk behandling.",
+    "quiz": {
+      "prompt": "Hva er en viktig begrensning ved en randomisert nettstudie med selvrekrutterte deltakere?",
+      "options": [
+        "Randomisering garanterer representativitet i hele befolkningen.",
+        "Randomisering styrker intern sammenligning, men utvalget kan begrense generaliserbarhet.",
+        "Selvrapport kan aldri brukes i psykologi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Randomisering av betingelse er ikke tilfeldig befolkningsutvalg.",
+        "Intern validitet og generaliserbarhet må vurderes separat.",
+        "Selvrapport kan være informativt med passende validering."
+      ]
+    }
+  },
+  {
+    "id": "diener1985",
+    "authors": "Ed Diener, Robert A. Emmons, Randy J. Larsen og Sharon Griffin",
+    "year": 1985,
+    "title": "The Satisfaction With Life Scale",
+    "field": "Livstilfredshetsforskning",
+    "journal": "Journal of Personality Assessment, 49(1), 71–75",
+    "doi": "10.1207/s15327752jpa4901_13",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16367493/",
+    "verification": "PubMed og tidsskriftets bibliografi samt sammendrag kontrollert.",
+    "question": "Hvordan kan en generell, kognitiv vurdering av egen livstilfredshet måles?",
+    "method": "Utvikling og psykometrisk validering av en kort skala for global livstilfredshet, med reliabilitetsundersøkelser og sammenligning med beslektede mål.",
+    "finding": "Skalaen viste god intern konsistens og stabilitet i de undersøkte utvalgene og meningsfulle sammenhenger med andre velværemål.",
+    "limits": "Global livstilfredshet er ikke identisk med positiv affekt, ensomhet eller psykisk helse. Kulturell måleekvivalens og kontekst må vurderes ved nye anvendelser.",
+    "quiz": {
+      "prompt": "Hvilket konstrukt er SWLS primært utviklet for å måle?",
+      "options": [
+        "Hyppigheten av alle positive følelser.",
+        "Fravær av psykiske lidelser.",
+        "En overordnet vurdering av tilfredshet med eget liv."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Affekt er en beslektet, men separat dimensjon.",
+        "Skalaen er ikke et diagnostisk instrument.",
+        "Dette er skalaens spesifiserte konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "steger2006",
+    "authors": "Michael F. Steger, Patricia Frazier, Shigehiro Oishi og Matthew Kaler",
+    "year": 2006,
+    "title": "The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life",
+    "field": "Meningsforskning",
+    "journal": "Journal of Counseling Psychology, 53(1), 80–93",
+    "doi": "10.1037/0022-0167.53.1.80",
+    "source": "https://ppc.sas.upenn.edu/node/213",
+    "verification": "APA-bibliografisk DOI-post, universitetsregister og tilgjengelige sammendragsopplysninger kontrollert.",
+    "question": "Kan opplevelsen av mening og aktiv søken etter mening måles som forskjellige dimensjoner?",
+    "method": "Tre valideringsstudier av et spørreskjema med ti ledd, med analyse av faktorstruktur, reliabilitet og sammenhenger med andre mål.",
+    "finding": "Resultatene støttet to målbare dimensjoner: opplevd mening og søken etter mening, med tilfredsstillende psykometriske egenskaper i undersøkte utvalg.",
+    "limits": "Selvrapportert mening er ikke en objektiv vurdering av et livs verdi. Faktorstruktur og sammenhenger må undersøkes i nye språk og populasjoner; søken er ikke nødvendigvis tegn på mistrivsel.",
+    "quiz": {
+      "prompt": "Hvorfor skille mellom opplevd mening og søken etter mening?",
+      "options": [
+        "De kan variere uavhengig av hverandre og ha ulike sammenhenger med andre mål.",
+        "De er nødvendigvis motpoler på én skala.",
+        "Søken etter mening er i seg selv en diagnose."
+      ],
+      "correct": 0,
+      "feedback": [
+        "To dimensjoner kan gi mer presis beskrivelse.",
+        "Høy verdi på én dimensjon tvinger ikke fram lav verdi på den andre.",
+        "Skalaen etablerer ikke diagnoser."
+      ]
+    }
+  },
+  {
+    "id": "bonanno2004",
+    "authors": "George A. Bonanno",
+    "year": 2004,
+    "title": "Loss, trauma, and human resilience: Have we underestimated the human capacity to thrive after extremely aversive events?",
+    "field": "Resiliensforskning",
+    "journal": "American Psychologist, 59(1), 20–28",
+    "doi": "10.1037/0003-066X.59.1.20",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14736317/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; oversiktsartikkel, ikke ny enkeltstudie.",
+    "question": "Er vedvarende relativt god fungering etter tap eller potensielt traumatiske hendelser mer vanlig enn tidligere kliniske beskrivelser antydet?",
+    "method": "Teoretisk og empirisk oversiktsartikkel om variasjon i tilpasning etter belastende hendelser og begrensninger ved å generalisere fra kliniske utvalg.",
+    "finding": "Artikkelen argumenterer for at mange opprettholder relativt stabil fungering etter belastende hendelser, og skiller resiliens fra gradvis bedring etter større funksjonsfall.",
+    "limits": "Resiliens avhenger av definisjon, målinger og observasjonstidspunkt. Ulike forløp er mulige, og gruppebeskrivelser kan ikke brukes til å forutsi en enkeltpersons sorg eller behov for hjelp.",
+    "quiz": {
+      "prompt": "Hvorfor kan studier av behandlingssøkende personer undervurdere forekomsten av resiliens i befolkningen?",
+      "options": [
+        "Fordi personer som søker behandling aldri opplever bedring.",
+        "Fordi utvalget kan være selektert mot personer med større belastning eller hjelpebehov.",
+        "Fordi tap aldri påvirker fungering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Mange behandlingsforløp kan innebære bedring.",
+        "Seleksjon kan begrense representativiteten.",
+        "Belastning kan påvirke personer på ulike måter."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
