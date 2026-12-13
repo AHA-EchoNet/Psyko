@@ -483,3 +483,25 @@ test('research capstone requires all eight current course passes and exact final
  assert.equal(status(bank,modules,[...records,final],{...project,questions:qs.slice(1)}).available,false);
  assert.equal(status(bank,modules.filter(m=>m.id!=='metode'),[...records,final],project).passed,false);
 });
+
+test('advanced research laboratory reproduces data and tests model parameters and optional award',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchLabModel('),end=source.indexOf('  function getAcademyResearchLabStatus(',start);
+ const {model,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchLabModel,exam:academyResearchLabExam,status:academyResearchLabStatus})');
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+ for(const n of [20,40,80])for(const e of [0,2,4])for(const sd of [2,4,6])for(const offset of [0,2])for(const seed of [1,2,3,4,5]){
+   const r=model(n,e,sd,offset,seed);assert.equal(r.control.length,n);assert.equal(r.treatment.length,n);
+   assert.ok([...r.control,...r.treatment].every(Number.isFinite));close(r.difference,r.treatmentMean-r.controlMean);close(r.se,sd*Math.sqrt(2/n));close(r.upper-r.lower,2*1.959963984540054*r.se);close(r.target,e+offset);
+   assert.equal(JSON.stringify(r),JSON.stringify(model(n,e,sd,offset,seed)));
+ }
+ const a=model(20,0,4,0,1),b=model(80,0,4,0,1);close(a.se,2*b.se);
+ const shifted=model(20,0,4,2,1);close(shifted.difference-a.difference,2);assert.notEqual(model(20,0,4,0,2).difference,a.difference);
+ assert.equal(model(0,0,4,0,1),null);assert.equal(model(20,0,4,0,0),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:6,total:6,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);
+ assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:5}],e).passed,false);
+ assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);
+ assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
