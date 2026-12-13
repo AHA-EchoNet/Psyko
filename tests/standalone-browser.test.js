@@ -877,6 +877,22 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rst-proof]').count(),1);
     assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchStudioStatus().passed),true);
     await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-studio]').innerText(),/Forskerstudioets kompetansebevis oppnådd/);
+    await page.locator('[data-open-research-design]').click();
+    assert.ok(await page.locator('[data-rsd-exam]').isDisabled());
+    for(const [project,keys] of [['attention',[0,1,2,0,1]],['sleep',[1,2,0,1,2]],['belonging',[2,0,1,2,0]]]){
+      await page.locator('[data-rsd-project]').selectOption(project);
+      assert.ok(await page.locator('[data-rsd-exam]').isDisabled());
+      for(const [i,key] of keys.entries())await page.locator('[data-rsd-step="'+i+'"][data-rsd-choice="'+key+'"]').click();
+      assert.match(await page.locator('[data-rsd-result]').innerText(),/^5 av 5/);
+      const plan=JSON.parse(await page.locator('[data-rsd-json]').inputValue());assert.equal(plan.project,project);assert.equal(plan.status,'synthetic_protocol_no_data');
+    }
+    await page.locator('[data-rsd-exam]').click();const designForm=page.locator('#academy-exam-form');
+    assert.equal(await designForm.locator('[data-exam-question]').count(),9);await designForm.locator('[data-question-all]').click();
+    for(let i=0;i<9;i++)await designForm.locator('input[name="exam_'+i+'"][value="'+(i%3)+'"]').check();
+    await designForm.locator('button[type="submit"]').click();assert.match(await page.locator('[data-exam-pass]').innerText(),/Forskningsprøven er bestått og lagret/);
+    await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rsd-proof]').count(),1);
+    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchDesignStatus().passed),true);
+    await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-design]').innerText(),/Forskningsdesignmerke oppnådd/);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-specializations]').click();
