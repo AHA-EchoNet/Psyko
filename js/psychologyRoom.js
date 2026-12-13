@@ -9352,6 +9352,151 @@
         "Sammenligning av studier er en sentral metaanalytisk oppgave."
       ]
     }
+  },
+  {
+    "id": "scoville1957",
+    "authors": "William B. Scoville og Brenda Milner",
+    "year": 1957,
+    "title": "Loss of recent memory after bilateral hippocampal lesions",
+    "field": "Nevropsykologi",
+    "journal": "Journal of Neurology, Neurosurgery & Psychiatry, 20(1), 11–21",
+    "doi": "10.1136/jnnp.20.1.11",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/13406589/",
+    "verification": "Bibliografi kontrollert i PubMed; funn kontrollert mot tidsskriftets retrospektive fagartikkel (2016). Ikke fulltekstgjennomgang.",
+    "question": "Hvilken betydning har mediale temporallappsstrukturer for hukommelse etter kirurgiske lesjoner?",
+    "method": "Kliniske kasus med nevropsykologiske observasjoner etter kirurgiske inngrep med ulik utbredelse i mediale temporallapper.",
+    "finding": "Omfattende bilaterale inngrep som berørte hippocampusregionen var forbundet med alvorlig og vedvarende hukommelsessvikt.",
+    "limits": "Lesjonene omfattet flere strukturer, og en klinisk kasusserie kan ikke isolere virkningen av hver struktur som i et kontrollert eksperiment. Funnene innebærer ikke at all hukommelse har ett enkelt anatomisk sete.",
+    "quiz": {
+      "prompt": "Hvorfor kan kasusserien ikke alene fastslå at hippocampus er eneste årsak til hukommelsessvikten?",
+      "options": [
+        "Inngrepene berørte flere strukturer, og skadens utbredelse varierte.",
+        "Nevropsykologiske observasjoner er alltid ugyldige.",
+        "Hukommelse er nødvendigvis uavhengig av hjernen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Lesjonsutbredelse er sentral for anatomisk inferens.",
+        "Kliniske observasjoner kan gi verdifull evidens.",
+        "Dette strider mot forskningsgrunnlaget."
+      ]
+    }
+  },
+  {
+    "id": "owen2006",
+    "authors": "Adrian M. Owen, Martin R. Coleman, Melanie Boly, Matthew H. Davis, Steven Laureys og John D. Pickard",
+    "year": 2006,
+    "title": "Detecting awareness in the vegetative state",
+    "field": "Bevissthetsforskning",
+    "journal": "Science, 313(5792), 1402",
+    "doi": "10.1126/science.1130197",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+    "verification": "Bibliografisk post og DOI kontrollert; tolkningsgrunnlag supplert med Owens fagoversikt fra 2008 (PMID 18591475). Ikke fulltekstgjennomgang.",
+    "question": "Kan oppgaver med mental forestilling avdekke tegn på viljestyrt kognitiv aktivitet hos en pasient uten observerbar respons ved vanlig klinisk vurdering?",
+    "method": "Funksjonell MR under instruksjoner om ulike mentale forestillingsoppgaver hos én pasient, med sammenligning mot mønstre hos friske forsøkspersoner.",
+    "finding": "Oppgaverelaterte aktiveringsmønstre ga evidens som var forenlig med forståelse av instruksjoner og viljestyrt mental aktivitet i det aktuelle tilfellet.",
+    "limits": "Ett kasus fastslår ikke hvor utbredt fenomenet er. Fravær av påvist oppgaverelatert aktivitet er heller ikke alene bevis på fravær av bevissthet. Klinisk diagnostikk krever kvalifisert helhetsvurdering.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av et negativt resultat på en slik forestillingsoppgave?",
+      "options": [
+        "Det beviser at bevissthet mangler.",
+        "Det kan ha flere forklaringer, blant annet oppgaveforståelse, funksjonsnivå eller måling; fravær av bevissthet er ikke etablert.",
+        "Det viser at alle pasienter reagerer identisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Testens sensitivitet er begrenset.",
+        "Dette skiller et negativt måleresultat fra en konklusjon om bevissthet.",
+        "Individuelle forskjeller er viktige."
+      ]
+    }
+  },
+  {
+    "id": "simons1999",
+    "authors": "Daniel J. Simons og Christopher F. Chabris",
+    "year": 1999,
+    "title": "Gorillas in our midst: Sustained inattentional blindness for dynamic events",
+    "field": "Persepsjonspsykologi",
+    "journal": "Perception, 28(9), 1059–1074",
+    "doi": "10.1068/p281059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10694957/",
+    "verification": "Bibliografisk post og originalartikkelens sammendrag kontrollert i PubMed.",
+    "question": "Når kan en uventet hendelse i en dynamisk scene forbli ubemerket under en oppmerksomhetskrevende oppgave?",
+    "method": "Deltakere fulgte bestemte visuelle hendelser i en dynamisk scene mens en uventet hendelse ble introdusert. Oppgaven og egenskapene ved den uventede hendelsen ble variert.",
+    "finding": "Oppdagelse av den uventede hendelsen hang sammen med oppgavevanskelighet og hvor lik hendelsen var det deltakerne fulgte med på.",
+    "limits": "Ikke-rapportering fastslår ikke alle detaljer om ubevisst informasjonsbearbeiding. Resultatene avhenger av stimuli, instruksjoner og målemetode.",
+    "quiz": {
+      "prompt": "Hva viser oppmerksomhetsblindhet i denne typen oppgave?",
+      "options": [
+        "At synet alltid er feilfritt.",
+        "At alle uventede hendelser nødvendigvis oppdages.",
+        "At en synlig, uventet hendelse kan forbli ubemerket når oppmerksomheten er rettet mot noe annet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Synlig informasjon kan overses.",
+        "Studien viser nettopp at oppdagelse varierer.",
+        "Dette er en avgrenset tolkning av fenomenet."
+      ]
+    }
+  },
+  {
+    "id": "mcgurk1976",
+    "authors": "Harry McGurk og John MacDonald",
+    "year": 1976,
+    "title": "Hearing lips and seeing voices",
+    "field": "Språkpsykologi",
+    "journal": "Nature, 264(5588), 746–748",
+    "doi": "10.1038/264746a0",
+    "source": "https://www.nature.com/articles/264746a0",
+    "verification": "Bibliografi kontrollert mot Nature og PubMed (PMID 1012311); artikkelens sammendrag i bibliografisk database kontrollert.",
+    "question": "Kan visuell informasjon om munnbevegelser endre hvilken talelyd en lytter oppfatter?",
+    "method": "Audiovisuelle taleopptak der lyd og synlige munnbevegelser kan uttrykke ulike stavelser.",
+    "finding": "I visse inkongruente betingelser rapporterte lyttere en talelyd som avvek fra det auditive signalet, et eksempel på multisensorisk integrasjon i talepersepsjon.",
+    "limits": "Illusjonens styrke kan variere med person, stimulus, språk og forsøksoppsett. Den demonstrerer ikke at synet alltid overstyrer hørselen.",
+    "quiz": {
+      "prompt": "Hva støtter McGurk-effekten i bestemte audiovisuelle betingelser?",
+      "options": [
+        "Visuell taleinformasjon kan påvirke oppfattet talelyd.",
+        "Alle talelyder bestemmes utelukkende av syn.",
+        "Lyttere oppfatter alltid den fysiske lydstimulusen uendret."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Resultatet støtter multisensorisk talepersepsjon.",
+        "Hørsel er også sentral.",
+        "Effekten viser at oppfatning kan avvike fra lydsignal."
+      ]
+    }
+  },
+  {
+    "id": "draganski2004",
+    "authors": "Bogdan Draganski mfl.",
+    "year": 2004,
+    "title": "Changes in grey matter induced by training",
+    "field": "Nevroplastisitet",
+    "journal": "Nature, 427, 311–312",
+    "doi": "10.1038/427311a",
+    "source": "https://www.nature.com/articles/427311a",
+    "verification": "Bibliografi og originalpublikasjonens tilgjengelige sammendrag kontrollert mot Nature og PubMed (PMID 14737157).",
+    "question": "Er tilegnelse av en ny visuomotorisk ferdighet forbundet med målbare strukturelle endringer i hjernen?",
+    "method": "Strukturelle MR-målinger over tid i forbindelse med trening i sjonglering og en sammenligningsbetingelse.",
+    "finding": "Forskerne rapporterte forbigående, regionsspesifikke endringer i MR-baserte mål på grå substans i områder knyttet til kompleks visuell bevegelse.",
+    "limits": "MR-baserte mål identifiserer ikke direkte de cellulære prosessene bak endringene. Resultatet gir ikke grunnlag for å påstå generell intelligensøkning eller varig vekst i hele hjernen.",
+    "quiz": {
+      "prompt": "Hva kan en endring i et MR-basert mål på grå substans ikke alene fastslå?",
+      "options": [
+        "At et bildemål har endret seg.",
+        "Hvilken bestemt cellulær mekanisme som forårsaket endringen.",
+        "At treningen kan undersøkes med hjernemålinger."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er det målte fenomenet.",
+        "Bildemålet kan reflektere flere biologiske prosesser.",
+        "Designet undersøker nettopp trening og bildemål."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
