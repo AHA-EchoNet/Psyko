@@ -4159,6 +4159,23 @@
           ],
           "source_module_id": "fordypning_trekk",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_transfer_02",
+          "prompt": "A factor model fits student response patterns well. A new adult sample shows a different pattern. What is the next scientific step?",
+          "options": [
+            "Investigate whether the trait structure and measurement properties can be replicated in the new sample.",
+            "Assign adults to the students' trait classification without further assessment.",
+            "Interpret the discrepancy as evidence that adults lack personality traits."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Evaluate the model against new data and the instrument's measurement properties.",
+            "Earlier findings are not automatically valid in another sample.",
+            "A different factor structure may have explanations other than absence of traits."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4177,6 +4194,98 @@
             "Reconsider the limitation of the investigation. Differences may reflect both measurement conditions and the situation; limited findings require further testing."
           ],
           "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_02",
+          "prompt": "A participant's self-description of conscientiousness differs from colleagues' ratings. What is the most informative analysis?",
+          "options": [
+            "Treat the colleagues' average rating as automatically correct.",
+            "Reject self-report in all personality studies.",
+            "Examine assessment perspectives, situations and measurement properties before interpreting the difference."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A majority judgement is not necessarily more valid.",
+            "One discrepancy does not invalidate the entire method.",
+            "Different informants may observe different aspects of trait-related behaviour."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_03",
+          "prompt": "Two trait models fit the same questionnaire data about equally well. How can their usefulness be investigated further?",
+          "options": [
+            "Test the models in new samples and against relevant independent behavioural indicators.",
+            "Choose the model with more dimensions without further assessment.",
+            "Treat both models' dimensions as directly observed biological entities."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Replication and external criteria can distinguish models empirically.",
+            "Dimension count alone does not determine usefulness.",
+            "Trait dimensions are theoretical descriptions of observed patterns."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_trekk_comparison_01",
+          "prompt": "A cooperation study finds individual differences across situations and an effect of random group assignment. Which synthesis is most precise?",
+          "options": [
+            "A group membership effect makes trait measurement meaningless.",
+            "Individual differences prove the group effect is caused by personality.",
+            "The Five-Factor Model can describe relatively stable individual differences, while social identity theory can illuminate the role of the group condition."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Situational effects do not rule out stable individual differences.",
+            "Trait associations do not automatically explain random assignment effects.",
+            "Individual and situational levels of explanation can complement one another."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_02",
+          "prompt": "An experiment finds that group assignment changes point allocation even among participants with similar trait profiles. What does this most directly show?",
+          "options": [
+            "A situation-dependent difference not readily explained by measured traits.",
+            "No traits matter for any form of cooperation.",
+            "Group assignment necessarily changed stable traits."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Controlling for measured traits limits one alternative explanation.",
+            "A group effect does not rule out individual differences.",
+            "Changed point allocation is not a direct measure of personality change."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_03",
+          "prompt": "A researcher asks whether extraversion and strength of group identification jointly predict participation in a shared task. How should the models be combined?",
+          "options": [
+            "Combine extraversion and identification into one score without examining measurement properties.",
+            "Measure both separately, record participation under comparable conditions and test independent and conditional associations.",
+            "Use group membership as a direct indicator of extraversion."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Combining measures may obscure distinct processes.",
+            "Separate measures make interactions between individual differences and group membership testable.",
+            "Group membership is not a trait measure."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4342,6 +4451,23 @@
           ],
           "source_module_id": "fordypning_persepsjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_transfer_02",
+          "prompt": "Researchers want to distinguish the effects of expectations and active exploration of an ambiguous object. Which design is most informative?",
+          "options": [
+            "Change prior information and opportunities for exploration simultaneously in one group.",
+            "Vary prior information and exploration opportunities independently.",
+            "Record only the researcher's preferred interpretation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Simultaneous changes make contributions difficult to distinguish.",
+            "Independent variation helps examine both contributions and their interaction.",
+            "The researcher's preference does not measure participants' perception."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4360,6 +4486,98 @@
             "Reconsider the limitation of the investigation. Models can be distinguished empirically when they make different testable predictions."
           ],
           "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_02",
+          "prompt": "An instruction changes participants' reported interpretation of an ambiguous figure. What is an alternative explanation to changed perceptual experience?",
+          "options": [
+            "The figure's physical lines must have changed.",
+            "The instruction may change response strategy without a corresponding change in experience.",
+            "Participants must have experienced a permanent change in vision."
+          ],
+          "correct": 1,
+          "feedback": [
+            "An unchanged figure can elicit different responses.",
+            "Reports and perceptual experience are not identical indicators.",
+            "The experiment does not justify such a lasting individual inference."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_03",
+          "prompt": "An experiment finds a neural response to unexpected stimuli. Why is this not alone a decisive test of predictive perception?",
+          "options": [
+            "Neural measurements can never be relevant to perception.",
+            "A response to unexpected stimuli proves every version of predictive models.",
+            "Other models may explain the response; distinct model predictions must be compared."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Neural data can be relevant when linked to precise hypotheses.",
+            "One observation does not establish every model assumption.",
+            "A compatible finding does not necessarily distinguish competing theories."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_persepsjon_comparison_01",
+          "prompt": "A visual signal is recognized correctly, but information is lost during a subsequent arithmetic task. Which processes should be examined separately?",
+          "options": [
+            "Perception of the signal and working memory's temporary retention and processing.",
+            "Perception alone, since both tasks began with a visual signal.",
+            "Long-term memory alone, since any delay rules out working memory."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Recognition and temporary retention place different demands on processing.",
+            "Initial perception alone does not determine later availability.",
+            "Short-term retention during a task is relevant to working memory."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_02",
+          "prompt": "Immediate figure identification is unchanged during a concurrent number task, but reproduction after distraction is poorer. What does this pattern support?",
+          "options": [
+            "Perception must already have been poorer at presentation.",
+            "Immediate identification proves no working-memory process was affected.",
+            "A difference in later information availability, without a demonstrated difference in measured immediate identification."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The first measurement does not show such a difference.",
+            "Unchanged identification does not rule out difficulties in later retention.",
+            "Timing and response demands distinguish outcomes, but the precise mechanism requires further controls."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_03",
+          "prompt": "How can researchers test whether expectation cues affect interpretation of ambiguous figures differently under high working-memory load?",
+          "options": [
+            "Vary expectation cues and memory load independently and record interpretation and memory-task performance.",
+            "Give only the high-load group a particular expectation cue.",
+            "Measure only accurate reproduction afterwards and treat it as a direct perception measure."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A factorial design can show whether expectation effects vary with load.",
+            "Confounded factors make effects difficult to distinguish.",
+            "Later reproduction also requires retention and retrieval."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4525,6 +4743,23 @@
           ],
           "source_module_id": "fordypning_tilknytning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_transfer_02",
+          "prompt": "A child is observed before and after a major change in caregiving circumstances. How should a changed interaction pattern be investigated?",
+          "options": [
+            "Treat the initial observation as the child's unchanging type.",
+            "Explain change exclusively by age without further information.",
+            "Consider observations alongside relational context and changed life circumstances."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An observation is not an immutable personality label.",
+            "Age may be relevant but the explanation requires more evidence.",
+            "Attachment research examines relational patterns, continuity and change."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4543,6 +4778,98 @@
             "Standardization is useful, but age, culture and situation may influence interpretation."
           ],
           "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_02",
+          "prompt": "A study observes the same child interacting with two caregivers and finds different patterns. Which analysis is most precise?",
+          "options": [
+            "Examine relationships and observation conditions without assigning the child one fixed type.",
+            "Choose one observation as the child's true personality.",
+            "Average the patterns and draw conclusions about the quality of both relationships."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Patterns are described in relational and situational contexts.",
+            "One observation is not an exhaustive personality trait.",
+            "An average may obscure meaningful relational differences."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_03",
+          "prompt": "An observational study finds an association between early interaction patterns and later exploration. What is needed before interpreting it causally?",
+          "options": [
+            "Assume standardized observation equals random assignment.",
+            "Examine temporal sequence, caregiving circumstances and other possible common explanatory factors.",
+            "Use the association as a certain prognosis for every child."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Standardization is not randomization.",
+            "Observational studies require consideration of alternative causal explanations.",
+            "Group-level associations do not provide certain individual predictions."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tilknytning_comparison_01",
+          "prompt": "In an ethically appropriate play situation a familiar adult is available and demonstrates a new activity. What can the theories illuminate?",
+          "options": [
+            "Reproducing a demonstration suffices to classify attachment.",
+            "Attachment theory can illuminate secure exploration; social learning can illuminate acquisition of actions through observation.",
+            "Both necessarily investigate the same relational mechanism."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Imitation is not attachment classification.",
+            "Availability and demonstration may serve different functions to examine separately.",
+            "Both study development through interaction but use different concepts."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_02",
+          "prompt": "Naturalistic play observations find children reproduce demonstrated actions more often after modelling, while exploration varies with caregiver availability. What is justified?",
+          "options": [
+            "Reproducing a demonstration establishes a particular attachment category.",
+            "Distinct hypotheses about observational learning and secure exploration, but observations alone establish neither causation nor attachment category.",
+            "Exploration proves all observed actions were learned by imitation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Imitation is not an attachment classification.",
+            "Different observations inform both perspectives without resolving mechanisms.",
+            "Exploration may depend on factors other than modelling."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_03",
+          "prompt": "A project investigates how a familiar adult's availability and demonstration of a new activity relate to a child's play. How can theories be combined scientifically and ethically?",
+          "options": [
+            "Use only the number of new actions as a direct measure of both attachment and observational learning.",
+            "Assign every child a fixed category from one brief observation.",
+            "Use safe natural play situations and record availability, proximity seeking, exploration and reproduction of demonstrated actions separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "New actions may arise through different processes.",
+            "Brief play does not justify a fixed personal category.",
+            "Separate indicators illuminate different relational and learning-related functions."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4708,6 +5035,23 @@
           ],
           "source_module_id": "fordypning_ensomhet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_transfer_02",
+          "prompt": "A community meeting place increases participants' contact frequency. Researchers want to know whether it reduces loneliness. What should they measure?",
+          "options": [
+            "Contact frequency and perceived closeness or belonging separately.",
+            "Only recorded visits as a measure of loneliness.",
+            "Only the size of the venue's membership list."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Objective network measures and subjective loneliness can change differently.",
+            "Visits indicate contact, not necessarily perceived connection.",
+            "Membership lists reveal little about individual experience."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4726,6 +5070,98 @@
             "Reconsider the limitation of the investigation. Observable contact and subjective loneliness must be investigated separately."
           ],
           "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_02",
+          "prompt": "A questionnaire combines contact count and lack of a confiding relationship in one score. What risk arises?",
+          "options": [
+            "The score necessarily becomes more valid because it has more indicators.",
+            "The score automatically measures only emotional loneliness.",
+            "The score may obscure the difference between social isolation and subjective loneliness."
+          ],
+          "correct": 2,
+          "feedback": [
+            "More indicators do not automatically improve construct validity.",
+            "Contact count is not a direct measure of emotional loneliness.",
+            "The measures can vary independently and should be justified separately."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_03",
+          "prompt": "A voluntary social programme mainly attracts people with large networks already. Why could an evaluation based only on participants be misleading?",
+          "options": [
+            "Self-selection may limit what results reveal about people with other networks and needs.",
+            "Voluntary participation makes self-selection impossible.",
+            "Positive experiences establish that all target groups were reached."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sample composition affects evaluation scope.",
+            "Voluntary programmes may attract particular groups.",
+            "Attendee experiences do not establish access for others."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_ensomhet_comparison_01",
+          "prompt": "An association member describes strong shared identity but misses having a close confidant. What does the theoretical comparison show?",
+          "options": [
+            "Strong group identity rules out emotional loneliness.",
+            "Counting memberships always measures loneliness fully.",
+            "Group identification and perceived loneliness are distinct dimensions that can coexist."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Group membership does not guarantee a confiding relationship.",
+            "Membership count is not a direct measure of perceived lack of closeness.",
+            "Social identity and desired relational closeness address different questions."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_02",
+          "prompt": "A meeting place increases group identification, while reported lack of a confiding relationship is unchanged. What does this support?",
+          "options": [
+            "A change in measured group identification without demonstrated change in the relevant dimension of loneliness.",
+            "Loneliness has decreased because everyone belongs to a community.",
+            "Increased identification cannot be real unless loneliness decreases."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Group belonging and subjective relational deprivation can develop differently.",
+            "Community does not guarantee desired closeness.",
+            "The constructs are not identical."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_03",
+          "prompt": "A researcher asks whether stronger group identification contributes to less social loneliness through new relationships. Which measures should be combined?",
+          "options": [
+            "Organizational membership as the sole indicator of all three factors.",
+            "Measure group identification, network development and perceived social and emotional loneliness separately over time.",
+            "Measure only meeting count and assume it explains all perceived closeness."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Membership does not automatically represent network development or loneliness.",
+            "The synthesis can examine a possible link between identification, relationships and experience.",
+            "Contact frequency and quality of desired connections are different quantities."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
