@@ -602,7 +602,9 @@ for(const [name,engine,options] of [
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
    const atlasBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('[data-open-research-academy]').click();
-   assert.equal(await page.locator('[data-research-course]').count(),6);
+   assert.equal(await page.locator('[data-research-course]').count(),8);
+    assert.ok(await page.locator('[data-research-course="systematic_review"]').isDisabled());
+    assert.ok(await page.locator('[data-research-course="scientific_argument"]').isDisabled());
     assert.ok(await page.locator('[data-research-course="ethics"]').isDisabled());
     assert.ok(await page.locator('[data-research-course="critical_reading"]').isDisabled());
    assert.ok(await page.locator('[data-research-course="quantitative"]').isDisabled());
@@ -624,7 +626,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('[data-research-proof]').count(),1);
    await page.locator('[data-psych-back="research-academy"]').click();
    assert.ok(await page.locator('[data-research-course="experiment"]').isEnabled());
-    for(const [id,answers] of [["experiment",[2,0,1,2,0]],["quantitative",[1,2,0,1,2]],["qualitative",[0,1,2,0,1]],["ethics",[2,0,1,2,0]],["critical_reading",[1,2,0,1,2]]]){
+    for(const [id,answers] of [["experiment",[2,0,1,2,0]],["quantitative",[1,2,0,1,2]],["qualitative",[0,1,2,0,1]],["ethics",[2,0,1,2,0]],["critical_reading",[1,2,0,1,2]],["systematic_review",[0,1,2,0,1]],["scientific_argument",[2,0,1,2,0]]]){
       assert.ok(await page.locator('[data-research-course="'+id+'"]').isEnabled());
       await page.locator('[data-research-course="'+id+'"]').click();
       const beforeExercise=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
@@ -641,7 +643,7 @@ for(const [name,engine,options] of [
       assert.equal(await page.locator('[data-research-proof]').count(),1);
       await page.locator('[data-psych-back="research-academy"]').click();
     }
-    assert.match(await page.locator('[data-research-progress]').innerText(),/^6 av 6/);
+    assert.match(await page.locator('[data-research-progress]').innerText(),/^8 av 8/);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-specializations]').click();

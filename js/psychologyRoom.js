@@ -3524,6 +3524,247 @@
       ]
     }
   }
+,
+  {
+    "id": "systematic_review",
+    "title": "Systematiske litteraturstudier og metaanalyse",
+    "rank": 7,
+    "modules": [
+      "metode",
+      "laring",
+      "fordypning_arbeidsminne"
+    ],
+    "lesson": [
+      "En systematisk litteraturstudie besvarer et avgrenset spørsmål gjennom eksplisitte metoder for søk, utvalg, kvalitetsvurdering og syntese. For tiltaksstudier kan PICO (populasjon, tiltak, sammenligning og utfall) strukturere spørsmålet. Utarbeid en protokoll, dokumenter databaser, søkestrenger og datoer, fjern dubletter, vurder titler og sammendrag, og dokumenter fulltekstutvalg og eksklusjonsgrunner. Flere rapporter kan beskrive samme studie. PRISMA 2020 er en rapporteringsstandard, ikke i seg selv en garanti for metodisk kvalitet. Kilde: Page mfl. (2021), https://doi.org/10.1136/bmj.n160.",
+      "Metaanalyse er statistisk sammenstilling av tilstrekkelig sammenlignbare effektestimater. Kontroller effektmål, retning, måleenheter, usikkerhet og avhengighet mellom estimater. Ved invers-variansvekting får mer presise estimater vanligvis større vekt. Heterogenitet er variasjon mellom studienes resultater; kliniske, metodiske og statistiske forskjeller må vurderes. Et forest plot viser estimater og intervaller; et samlet estimat er ikke en garanti for samme effekt i alle kontekster. En systematisk oversikt kan være nyttig uten metaanalyse.",
+      "Vurder risiko for systematiske skjevheter, manglende resultater, upresise estimater og hvor direkte studiene belyser spørsmålet. En følsomhetsanalyse undersøker om konklusjonen endres ved forsvarlige alternative valg. Publikasjonsskjevhet kan oppstå når sannsynligheten for publisering avhenger av resultatet. Asymmetri i et traktplott er ikke alene bevis på slik skjevhet. Kilder: Cochrane Handbook, kapittel 10 og 15, https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 og https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv litteraturstudie om øvingsmetoder: 120 treff, 20 dubletter, 100 unike poster, 70 utelatt ved tittel/sammendrag, alle 30 fulltekster vurdert, 18 utelatt med begrunnelse, 12 inkluderte rapporter fra 10 studier. Tre studier måler vesentlig forskjellige utfall. Hva er en god neste handling?",
+      "choices": [
+        "Slå sammen alle tolv rapporter som uavhengige effekter.",
+        "Kartlegge rapporter mot studier, vurdere sammenlignbarhet og skjevhetsrisiko, og begrunne eventuell kvantitativ syntese.",
+        "Bare ta med studier med signifikante resultater."
+      ],
+      "outcomes": [
+        "Flere rapporter kan beskrive samme deltakere og gi dobbelttelling.",
+        "Riktig. Syntesen må ta hensyn til avhengighet og sammenlignbarhet.",
+        "Signifikansbasert seleksjon kan gi en skjev oversikt."
+      ]
+    },
+    "exam": {
+      "id": "research_final_systematic_review",
+      "research": "systematic_review",
+      "title": "Systematiske litteraturstudier og metaanalyse",
+      "questions": [
+        {
+          "id": "research_systematic_review_1",
+          "module_id": "metode",
+          "prompt": "Hva er den viktigste funksjonen til en protokoll før en systematisk litteraturstudie?",
+          "options": [
+            "Dokumentere planlagte spørsmål, inklusjonskriterier, søk og analyser før resultatene påvirker valgene.",
+            "Garantere at alle inkluderte studier har lav risiko for skjevhet.",
+            "Erstatte selve søket og kvalitetsvurderingen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Protokollen gjør planlagte valg og senere avvik synlige.",
+            "En protokoll kan ikke garantere kvaliteten på primærstudiene.",
+            "Søk og vurdering må faktisk gjennomføres."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_2",
+          "module_id": "laring",
+          "prompt": "To artikler beskriver samme forsøksgruppe og samme utfall ved samme tidspunkt. Hva bør forskeren gjøre?",
+          "options": [
+            "Telle dem som to uavhengige studier.",
+            "Koble rapportene til samme studie og unngå dobbeltelling av deltakere og effekter.",
+            "Utelate begge uavhengig av innhold."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dobbelttelling kan gi misvisende vekt og presisjon.",
+            "Rapport og studie er ikke nødvendigvis samme analyseenhet.",
+            "Rapportene kan inneholde utfyllende informasjon."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_3",
+          "module_id": "metode",
+          "prompt": "To uavhengige studier bruker samme effektmål og en invers-variansvektet modell uten mellomstudievarians. A har estimat 2 og varians 1; B har estimat 6 og varians 4. Hva er det vektede gjennomsnittet?",
+          "options": [
+            "4,0.",
+            "5,2.",
+            "2,8."
+          ],
+          "correct": 2,
+          "feedback": [
+            "4 er det uvektede gjennomsnittet.",
+            "5,2 ville favorisere den mindre presise studien.",
+            "Vektene 1 og 0,25 gir (2 + 1,5) / 1,25 = 2,8."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_4",
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "Studier av arbeidsminnetrening bruker ulike aldersgrupper, oppgaver og måletidspunkter. Hva bør vurderes før metaanalyse?",
+          "options": [
+            "Om studiene belyser et sammenlignbart spørsmål og om ulikhetene krever separat syntese.",
+            "Bare om alle bruker ordet arbeidsminne.",
+            "Om et samlet estimat kan fjerne alle metodiske forskjeller."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Populasjon, måling og tidspunkt påvirker meningen med syntesen.",
+            "Felles terminologi sikrer ikke sammenlignbarhet.",
+            "En statistisk modell fjerner ikke metodiske forskjeller."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_5",
+          "module_id": "metode",
+          "prompt": "En oversikt finner flere registrerte studier uten tilgjengelige resultater. Hva er en forsvarlig reaksjon?",
+          "options": [
+            "Anta at alle har null effekt.",
+            "Undersøke risiko for manglende resultater og betydningen for evidensstyrken, uten å dikte opp effekter.",
+            "Ignorere registreringene fordi bare publiserte artikler teller."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Manglende resultater gir ikke et kjent effektestimat.",
+            "Selektiv tilgjengelighet kan gi skjevhet i syntesen.",
+            "Manglende resultater er relevante for skjevhetsvurderingen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scientific_argument",
+    "title": "Vitenskapelig argumentasjon",
+    "rank": 8,
+    "modules": [
+      "metode",
+      "fordypning_attribusjon",
+      "fordypning_kognisjon"
+    ],
+    "lesson": [
+      "Et vitenskapelig argument knytter en avgrenset påstand til relevant evidens gjennom en eksplisitt begrunnelse. Skill mellom observasjon, fortolkning og konklusjon. En deduktiv slutning er gyldig når konklusjonen følger av premissene; premissene må også vurderes. Induktive slutninger støttes i varierende grad av evidensen, og abduksjon vurderer mulige forklaringer. At en teori forutsier et observert resultat, gjør ikke teorien til den eneste mulige forklaringen.",
+      "Formuler konkurrerende hypoteser, vurder alternative forklaringer og undersøk moteksempler. Vær oppmerksom på bekreftelsesskjevhet, selektiv evidensbruk, personangrep og falske dikotomier. Kildekritikk vurderer datagrunnlaget og metoden; forskerens autoritet kan ikke erstatte evidens. Revider konklusjonen når bedre begrunnet kunnskap foreligger.",
+      "Tilpass styrken i språket til evidensens kvalitet, presisjon, konsistens og relevans. En enkelt studie kan gi støtte uten å etablere sikker kunnskap. Fravær av overbevisende evidens er ikke nødvendigvis evidens for fravær; presise estimater som utelukker relevante effekter kan støtte en avgrenset ekvivalenskonklusjon når design og analyse tillater det. Skill normative anbefalinger fra empiriske funn og synliggjør verdipremissene. For tolkning av synteser: Cochrane Handbook, kapittel 15, https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv diskusjon: En liten observasjonsstudie finner sammenheng mellom søvn og konsentrasjon. En student hevder at sammenhengen beviser én bestemt årsaksteori, mens en annen hevder at studien derfor er verdiløs. Velg det best begrunnede argumentet.",
+      "choices": [
+        "Den første studenten har rett fordi teorien forutsier resultatet.",
+        "Funnet er forenlig med teorien, men andre forklaringer må undersøkes; studien gir begrenset evidens uten å avgjøre kausalitet.",
+        "Den andre studenten har rett fordi observasjonsstudier aldri gir kunnskap."
+      ],
+      "outcomes": [
+        "Et forventet resultat kan følge av flere teorier.",
+        "Riktig. Påstanden avgrenses til evidensens styrke og designets muligheter.",
+        "Observasjonsstudier kan gi relevant evidens om mønstre."
+      ]
+    },
+    "exam": {
+      "id": "research_final_scientific_argument",
+      "research": "scientific_argument",
+      "title": "Vitenskapelig argumentasjon",
+      "questions": [
+        {
+          "id": "research_scientific_argument_1",
+          "module_id": "metode",
+          "prompt": "En teori sier at et fenomen vil føre til et bestemt resultat. Resultatet observeres. Hva kan konkluderes rent logisk?",
+          "options": [
+            "Teorien er nødvendigvis sann.",
+            "Alle konkurrerende teorier er falske.",
+            "Resultatet er forenlig med teorien, men beviser den ikke alene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette er en ugyldig slutning som bekrefter konsekventen.",
+            "Andre teorier kan forutsi samme resultat.",
+            "Flere forklaringer kan være forenlige med observasjonen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_2",
+          "module_id": "fordypning_attribusjon",
+          "prompt": "En forsker forklarer svake prøveresultater med manglende motivasjon, men elevene fikk også ulike instruksjoner. Hva styrker argumentet?",
+          "options": [
+            "Undersøke instruksjonene som konkurrerende forklaring og utforme en test som kan skille hypotesene.",
+            "Ignorere instruksjonene fordi motivasjon er en kjent teori.",
+            "Bruke forskerens status som bevis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Konkurrerende forklaringer bør gjøres etterprøvbare.",
+            "En kjent teori utelukker ikke situasjonelle forklaringer.",
+            "Autoritet erstatter ikke empirisk evidens."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_3",
+          "module_id": "fordypning_kognisjon",
+          "prompt": "En litteraturdrøfting siterer bare studier som støtter hypotesen, selv om relevante motfunn finnes. Hva er hovedproblemet?",
+          "options": [
+            "Alle støttende studier er nødvendigvis falske.",
+            "Selektiv evidensbruk kan gi et misvisende bilde av kunnskapen.",
+            "En hypotese bør aldri ha støtte."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ensidig utvalg gjør ikke hvert enkelt funn falskt.",
+            "Relevant motevidens må vurderes sammen med støttende evidens.",
+            "Hypoteser kan få empirisk støtte."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_4",
+          "module_id": "metode",
+          "prompt": "En liten studie gir et bredt konfidensintervall som inkluderer null og en viktig positiv effekt. Hvilken konklusjon er best begrunnet?",
+          "options": [
+            "Tiltaket har ingen effekt.",
+            "Tiltaket har sikkert en viktig effekt.",
+            "Dataene er for upresise til å avgjøre om effekten er neglisjerbar eller viktig."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Intervallet utelukker ikke en viktig effekt.",
+            "Intervallet utelukker ikke null.",
+            "Konklusjonen uttrykker relevant usikkerhet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_5",
+          "module_id": "metode",
+          "prompt": "En studie finner en liten forbedring i prøveskår. En politisk anbefaling hevder at alle skoler derfor må innføre tiltaket. Hvilken argumentasjon er mest fullstendig?",
+          "options": [
+            "Skille funnet fra anbefalingen og drøfte usikkerhet, kostnader, alternativer og verdipremisser.",
+            "Trekke anbefalingen direkte fra p-verdien.",
+            "Avvise at forskning kan informere praktiske beslutninger."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Normative anbefalinger krever flere premisser enn et effektestimat.",
+            "Statistiske mål avgjør ikke alene hva som bør gjøres.",
+            "Forskning kan informere valg uten å avgjøre dem alene."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
 ];
   }
   function academyResearchStatus(courses,modules,sessions){
@@ -3544,7 +3785,7 @@
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
     const rows=getAcademyResearchStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. De første seks emnene inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
     bindBack();
     document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
   }

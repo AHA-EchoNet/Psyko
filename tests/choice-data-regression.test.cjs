@@ -444,18 +444,20 @@ test('research academy pilot validates curriculum, exact passes and sequential u
  const start=source.indexOf('  function academyResearchCurriculum('),end=source.indexOf('  function getAcademyResearchStatus(',start);
  const {courses,status}=vm.runInNewContext(source.slice(start,end)+'\n({courses:academyResearchCurriculum,status:academyResearchStatus})');
  const a=read('psykoakademiet'),bank=courses(),qs=bank.flatMap(c=>c.exam.questions);
- assert.equal(bank.length,6);assert.equal(qs.length,30);assert.equal(new Set(qs.map(q=>q.id)).size,30);
- assert.equal(new Set(qs.map(q=>q.prompt)).size,30);assert.ok(qs.every(q=>q.feedback.length===3&&q.editorial_state==='draft_not_independently_reviewed'));
+ assert.equal(bank.length,8);assert.equal(qs.length,40);assert.equal(new Set(qs.map(q=>q.id)).size,40);
+ assert.equal(new Set(qs.map(q=>q.prompt)).size,40);assert.ok(qs.every(q=>q.feedback.length===3&&q.editorial_state==='draft_not_independently_reviewed'));
  const pass=c=>({type:'academy_exam_pass',source_id:c.exam.id,score:5,total:5,exam_signature:JSON.stringify(c.exam.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
  let rows=status(bank,a.modules,[]);assert.equal(rows[0].unlocked,true);assert.equal(rows[1].unlocked,false);
  rows=status(bank,a.modules,[pass(bank[1])]);assert.equal(rows[1].passed,false);
  rows=status(bank,a.modules,[pass(bank[0])]);assert.equal(rows[0].passed,true);assert.equal(rows[1].unlocked,true);
  rows=status(bank,a.modules,bank.map(pass));assert.ok(rows.every(r=>r.passed));
- const keys=[0,0,0];for(const q of qs)keys[q.correct]++;assert.deepEqual(keys,[10,10,10]);
- assert.equal(rows.filter(r=>r.passed).length,6);
+ const keys=[0,0,0];for(const q of qs)keys[q.correct]++;assert.deepEqual(keys,[14,13,13]);
+ assert.equal(rows.filter(r=>r.passed).length,8);
  rows=status(bank,a.modules,bank.slice(0,2).map(pass));assert.equal(rows[2].unlocked,true);assert.equal(rows[3].unlocked,false);
  rows=status(bank,a.modules,bank.slice(0,4).map(pass));assert.equal(rows[4].unlocked,true);assert.equal(rows[5].unlocked,false);
  rows=status(bank,a.modules,bank.slice(0,5).map(pass));assert.equal(rows[5].unlocked,true);assert.equal(rows[5].passed,false);
+ for(let n=0;n<bank.length;n++){rows=status(bank,a.modules,bank.slice(0,n).map(pass));assert.equal(rows.filter(r=>r.passed).length,n);assert.equal(rows[n].unlocked,true);assert.ok(rows.slice(n+1).every(r=>!r.unlocked));}
+ rows=status(bank,a.modules,[...bank.slice(0,6).map(pass),{...pass(bank[6]),score:4},pass(bank[7])]);assert.equal(rows[6].passed,false);assert.equal(rows[7].unlocked,false);assert.equal(rows[7].passed,false);
  rows=status(bank,a.modules,[{...pass(bank[0]),exam_signature:'stale'},pass(bank[1])]);assert.ok(rows.every(r=>!r.passed));
  rows=status(bank,a.modules.filter(m=>m.id!=='metode'),bank.map(pass));assert.equal(rows[0].available,false);assert.equal(rows[1].unlocked,false);
 });
