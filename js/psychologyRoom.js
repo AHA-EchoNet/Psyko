@@ -10077,6 +10077,151 @@
         "Belastning kan påvirke personer på ulike måter."
       ]
     }
+  },
+  {
+    "id": "amabile1982",
+    "authors": "Teresa M. Amabile",
+    "year": 1982,
+    "title": "Social psychology of creativity: A consensual assessment technique",
+    "field": "Kreativitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 43(5), 997–1013",
+    "doi": "10.1037/0022-3514.43.5.997",
+    "source": "https://doi.org/10.1037/0022-3514.43.5.997",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan kreativiteten i et produkt vurderes systematisk uten én uttømmende objektiv definisjon?",
+    "method": "Åtte metodestudier med elever og studenter innen kunstneriske og språklige oppgaver. Uavhengige vurderinger av kreative produkter danner grunnlag for en konsensusbasert målemetode.",
+    "finding": "Studiene ga støtte til at relevante bedømmere kan oppnå tilfredsstillende samsvar ved vurdering av kreativitet i bestemte oppgaver.",
+    "limits": "Samsvar mellom bedømmere er ikke i seg selv bevis på universell validitet. Bedømmerkompetanse, oppgavens domene og kulturelle normer kan påvirke vurderingene.",
+    "quiz": {
+      "prompt": "Hva er en sentral forutsetning for konsensusbasert vurdering av kreative produkter?",
+      "options": [
+        "Uavhengige bedømmere med relevant domenekompetanse.",
+        "At alle produkter har samme form.",
+        "At én bedømmer kjenner forsøksbetingelsene og bestemmer fasiten."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gir grunnlag for meningsfull vurdering av bedømmersamsvar.",
+        "Variasjon i produktene er relevant for målingen.",
+        "Én vurderer alene gir ikke konsensus, og kjennskap til betingelser kan gi skjevhet."
+      ]
+    }
+  },
+  {
+    "id": "deary2007",
+    "authors": "Ian J. Deary, Steve Strand, Pauline Smith og Cres Fernandes",
+    "year": 2007,
+    "title": "Intelligence and educational achievement",
+    "field": "Intelligensforskning",
+    "journal": "Intelligence, 35(1), 13–21",
+    "doi": "10.1016/j.intell.2006.02.001",
+    "source": "https://www.research.ed.ac.uk/en/publications/intelligence-and-educational-achievement/",
+    "verification": "Tidsskriftets sammendrag og University of Edinburghs bibliografi kontrollert.",
+    "question": "Hvordan henger kognitive evnemål ved 11 års alder sammen med senere skoleprestasjoner?",
+    "method": "Prospektiv femårig longitudinell undersøkelse av over 70 000 engelske skolebarn, med evnetester ved 11 år og nasjonale eksamensresultater ved 16 år.",
+    "finding": "De latente målene for generell kognitiv evne og skoleprestasjon hadde en korrelasjon på 0,81. Sammenhengene varierte mellom skolefag.",
+    "limits": "Korrelasjonen mellom latente variabler er ikke en individuell prognose eller en årsakseffekt. Undervisning, ressurser, motivasjon og andre forhold kan også bidra til prestasjoner.",
+    "quiz": {
+      "prompt": "Hvordan bør korrelasjonen på 0,81 i denne undersøkelsen tolkes?",
+      "options": [
+        "Som bevis på at skoleprestasjon er uforanderlig.",
+        "Som en sterk statistisk sammenheng mellom de spesifiserte latente målene i utvalget.",
+        "Som at 81 prosent av elevene får samme karakter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien etablerer ikke uforanderlighet.",
+        "Korrekt: sammenheng må skilles fra kausalitet og individuell prediksjon.",
+        "En korrelasjon er ikke en prosentandel elever."
+      ]
+    }
+  },
+  {
+    "id": "gick1980",
+    "authors": "Mary L. Gick og Keith J. Holyoak",
+    "year": 1980,
+    "title": "Analogical problem solving",
+    "field": "Problemløsningspsykologi",
+    "journal": "Cognitive Psychology, 12(3), 306–355",
+    "doi": "10.1016/0010-0285(80)90013-4",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/0010028580900134",
+    "verification": "Originalartikkelens tidsskriftpost og sammendrag kontrollert.",
+    "question": "Hvordan kan en løsning fra ett problemområde overføres til et strukturelt lignende problem i et annet område?",
+    "method": "Fem eksperimenter undersøkte overføring fra en fortelling med en løsningsstruktur til en medisinsk problemoppgave, med variasjon i blant annet hint og analogiens likhet.",
+    "finding": "Deltakere kunne bruke den tidligere løsningens struktur i et nytt problem, særlig når de fikk et hint om analogien. Overføring var følsom for strukturelle forskjeller.",
+    "limits": "Oppgavene er avgrensede og konstruerte. Suksess med hint er ikke det samme som spontan overføring i hverdagen, og resultatet alene identifiserer ikke alle kognitive mekanismer.",
+    "quiz": {
+      "prompt": "Hvorfor er forskjellen mellom spontan og hintstøttet analogisk overføring viktig?",
+      "options": [
+        "Fordi et hint gjør alle problemene identiske.",
+        "Fordi analogier bare handler om overflatelikhet.",
+        "Fordi tilgang til relevant kunnskap ikke nødvendigvis betyr at man spontant gjenkjenner når den kan brukes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Et hint endrer tilgang til en mulig løsning, ikke problemets identitet.",
+        "Underliggende struktur kan være viktigere enn overflate.",
+        "Dette skiller tilgjengelig kunnskap fra spontan anvendelse."
+      ]
+    }
+  },
+  {
+    "id": "koriat1997",
+    "authors": "Asher Koriat",
+    "year": 1997,
+    "title": "Monitoring one's own knowledge during study: A cue-utilization approach to judgments of learning",
+    "field": "Metakognisjon",
+    "journal": "Journal of Experimental Psychology: General, 126(4), 349–370",
+    "doi": "10.1037/0096-3445.126.4.349",
+    "source": "https://doi.org/10.1037/0096-3445.126.4.349",
+    "verification": "Bibliografisk post og tilgjengelig sammendragsbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke signaler bruker mennesker når de anslår hvor godt de har lært noe?",
+    "method": "Teoretisk signalbasert rammeverk og eksperimentelle læringsoppgaver som undersøker forholdet mellom læringsvurderinger, oppgavebetingelser og senere hukommelse.",
+    "finding": "Rammeverket skiller mellom signaler fra selve materialet, læringsbetingelsene og den subjektive erfaringen med å lære. Slike signaler kan være ulikt informative om senere hukommelse.",
+    "limits": "En subjektiv læringsvurdering er ikke et direkte mål på kunnskap. Resultatene må tolkes i lys av oppgavetype og tidsintervall; de gir ikke en generell personlighetsklassifikasjon.",
+    "quiz": {
+      "prompt": "Hvorfor kan lett bearbeiding under lesing gi en misvisende læringsvurdering?",
+      "options": [
+        "Bearbeidingsletthet kan oppleves som kunnskap uten å forutsi senere selvstendig gjenkalling godt nok.",
+        "Lett bearbeiding betyr alltid null læring.",
+        "Metakognisjon er identisk med hukommelseskapasitet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Signalets prediktive validitet må undersøkes.",
+        "Lett bearbeiding kan også være informativt.",
+        "Vurdering av kunnskap og faktisk prestasjon er ulike konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "macnamara2014",
+    "authors": "Brooke N. Macnamara, David Z. Hambrick og Frederick L. Oswald",
+    "year": 2014,
+    "title": "Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis",
+    "field": "Ekspertiseutvikling",
+    "journal": "Psychological Science, 25(8), 1608–1618",
+    "doi": "10.1177/0956797614535810",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24986855/",
+    "verification": "PubMed-sammendrag og tidsskriftets DOI-post kontrollert.",
+    "question": "Hvor stor del av prestasjonsvariasjonen er statistisk forbundet med målrettet øving på tvers av prestasjonsområder?",
+    "method": "Metaanalyse av studier av målrettet øving og prestasjon innen spill, musikk, idrett, utdanning og profesjoner.",
+    "finding": "Den forklarte variansen varierte mellom områdene: 26 prosent i spill, 21 prosent i musikk, 18 prosent i idrett, 4 prosent i utdanning og under 1 prosent i profesjoner.",
+    "limits": "Forklart varians er ikke andelen av en enkeltpersons ferdighet som skyldes øving. Operasjonalisering av målrettet øving, målefeil, seleksjon og variasjon mellom studier er viktige; definisjonen og syntesen har vært faglig omdiskutert.",
+    "quiz": {
+      "prompt": "Hva betyr 21 prosent forklart varians for musikk i metaanalysen?",
+      "options": [
+        "At en bestemt musiker har fått nøyaktig 21 prosent av ferdigheten sin gjennom øving.",
+        "At øvingsmålet statistisk forklarte denne andelen av prestasjonsvariasjonen i den undersøkte syntesen.",
+        "At øving ikke kan påvirke musikalske ferdigheter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Varians mellom personer kan ikke deles opp i en enkeltpersons årsaker.",
+        "Dette er en avgrenset statistisk fortolkning.",
+        "En statistisk sammenheng utelukker ikke en kausal effekt."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
