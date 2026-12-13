@@ -395,6 +395,7 @@
         else if (target === "research-psychometrics") renderAcademyResearchPsychometrics();
         else if (target === "research-causal") renderAcademyResearchCausal();
         else if (target === "research-replication") renderAcademyResearchReplication();
+        else if (target === "research-bayes") renderAcademyResearchBayes();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -5816,7 +5817,231 @@
     document.querySelectorAll("[data-rr-plan]").forEach(x=>x.addEventListener("change",plan));
     get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchReplicationExam(),"research-replication"));update();plan();
   }
+  function researchBayesCDF(x,a,b){
+ if(x<=0)return 0;if(x>=1)return 1;
+ const n=a+b-1;let term=(1-x)**n,sum=0;
+ for(let j=0;j<=n;j++){if(j>=a)sum+=term;term*=((n-j)/(j+1))*x/(1-x);}
+ return Math.max(0,Math.min(1,sum));
+}
+  function researchBayesQuantile(q,a,b){
+ let lo=0,hi=1;for(let i=0;i<55;i++){const mid=(lo+hi)/2;if(researchBayesCDF(mid,a,b)<q)lo=mid;else hi=mid;}return (lo+hi)/2;
+}
+  function researchBayesDensity(x,a,b){
+ const n=a+b-1;let coefficient=n;for(let i=1;i<a;i++)coefficient*= (n-i)/i;
+ return coefficient*x**(a-1)*(1-x)**(b-1);
+}
+  function researchBayesModel(prior,n,k){
+ const priors={uniform:[1,1],skeptical:[4,8],optimistic:[8,4]};
+ if(!Object.prototype.hasOwnProperty.call(priors,prior)||![0,10,20,40].includes(n)||!Number.isInteger(k)||k<0||k>n)return null;
+ const [a,b]=priors[prior],ap=a+k,bp=b+n-k;
+ const mean=ap/(ap+bp),lower=researchBayesQuantile(.025,ap,bp),upper=researchBayesQuantile(.975,ap,bp),above=1-researchBayesCDF(.5,ap,bp);
+ const grid=Array.from({length:101},(_,i)=>{const x=i/100;return {x,prior:researchBayesDensity(x,a,b),posterior:researchBayesDensity(x,ap,bp),likelihood:x**k*(1-x)**(n-k)};});
+ const peak=Math.max(...grid.map(p=>p.likelihood));grid.forEach(p=>p.likelihood/=peak);
+ return {prior:[a,b],posterior:[ap,bp],n,k,mean,lower,upper,above,grid};
+}
+  function academyResearchBayesExam(){return {
+  "id": "research_bayes_v1",
+  "research": "bayes_lab",
+  "title": "Bayesiansk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_bayes_1",
+      "module_id": "metode",
+      "stage": "Prior",
+      "prompt": "Prior – Hva beskriver en priorfordeling i en bayesiansk analyse?",
+      "options": [
+        "Den observerte utvalgsandelen alene.",
+        "En garanti for at hypotesen er sann.",
+        "Usikkerhet om parameteren før de aktuelle dataene brukes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Utvalgsandelen kommer fra data.",
+        "En prior uttrykker ikke sikkerhet uten særskilte antakelser.",
+        "Prioren er en modell for forhåndsusikkerhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_2",
+      "module_id": "metode",
+      "stage": "Likelihood",
+      "prompt": "Likelihood – Hva beskriver likelihood som funksjon av parameteren p når de observerte dataene er faste?",
+      "options": [
+        "Hvor godt ulike p-verdier støtter de observerte dataene under modellen.",
+        "Andelen feil i en hypoteseprøve.",
+        "Sannsynlighetsfordelingen til p gitt data, uten prior."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Den er proporsjonal med sannsynligheten for data gitt p.",
+        "Type I-feil er et annet begrep.",
+        "Likelihood er ikke i seg selv en posteriorfordeling."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_3",
+      "module_id": "metode",
+      "stage": "Oppdatering",
+      "prompt": "Oppdatering – En Beta(2,3)-prior kombineres med 7 suksesser og 3 øvrige utfall i uavhengige Bernoulli-forsøk. Hva er posteriorfordelingen?",
+      "options": [
+        "Beta(5,10).",
+        "Beta(9,6).",
+        "Beta(7,3)."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Suksesser og øvrige utfall legges til hver sin parameter.",
+        "Beta(a+k,b+n-k) gir Beta(9,6).",
+        "Priorens parametere må inkluderes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_4",
+      "module_id": "metode",
+      "stage": "Kredibilitetsintervall",
+      "prompt": "Kredibilitetsintervall – Hva betyr et 95 prosent likhalet kredibilitetsintervall i denne modellen?",
+      "options": [
+        "95 prosent av alle andre studiers intervaller må inneholde samme parameter.",
+        "Posterior sannsynlighetsmasse i intervallet er 0,95, gitt prior, likelihood og data.",
+        "95 prosent av framtidige enkeltutfall ligger der."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er ikke definisjonen av et bayesiansk intervall.",
+        "Dette er en betinget posterior sannsynlighet.",
+        "Intervallet gjelder parameteren, ikke enkeltutfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_5",
+      "module_id": "metode",
+      "stage": "Sensitivitetsanalyse",
+      "prompt": "Sensitivitetsanalyse – To faglig plausible priorer gir ulike posteriorer ved få observasjoner. Hva bør forskeren gjøre?",
+      "options": [
+        "Velge prior ut fra hvilken posterior som er mest signifikant.",
+        "Skjule prioren som gir det minst ønskede resultatet.",
+        "Rapportere priorvalgene og undersøke hvor følsom slutningen er for dem."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Prioren bør begrunnes uavhengig av ønsket konklusjon.",
+        "Selektiv rapportering skjuler modellavhengighet.",
+        "Sensitivitetsanalyse synliggjør avhengigheten av priorantakelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_6",
+      "module_id": "metode",
+      "stage": "Prediksjon",
+      "prompt": "Prediksjon – Hva er posterior prediktiv sannsynlighet for suksess i ett nytt Bernoulli-forsøk under samme modell?",
+      "options": [
+        "Posterior forventning av p.",
+        "Alltid 0,5.",
+        "Alltid den siste observasjonen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon over posterioren gir E[p|data].",
+        "Data og prior påvirker prediksjonen.",
+        "En enkelt observasjon bestemmer ikke prediksjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_7",
+      "module_id": "metode",
+      "stage": "Ingen nye data",
+      "prompt": "Ingen nye data – Hva skjer med Beta(4,8)-prioren hvis n=0?",
+      "options": [
+        "Posterioren er fortsatt Beta(4,8).",
+        "Posterioren blir Beta(0,0).",
+        "Posterioren blir alltid uniform."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Ingen nye data betyr ingen oppdatering i modellen.",
+        "Ingen parametere trekkes fra.",
+        "Prioren beholdes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_8",
+      "module_id": "metode",
+      "stage": "Modellantakelser",
+      "prompt": "Modellantakelser – Hvorfor er uavhengige Bernoulli-forsøk med en felles p en viktig antakelse i denne øvelsen?",
+      "options": [
+        "Fordi modellen automatisk etablerer kausalitet.",
+        "Fordi alle psykologiske data er binære.",
+        "Fordi avhengighet eller ulike individuelle sannsynligheter kan kreve en annen likelihood."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oppdatering alene etablerer ikke årsak.",
+        "Psykologiske data kan ha mange former.",
+        "Likelihood må samsvare med datagenereringen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_9",
+      "module_id": "metode",
+      "stage": "Evidens",
+      "prompt": "Evidens – Posterior P(p>0,5) er 0,98. Hvilken slutning er forsvarlig?",
+      "options": [
+        "Studien viser at tiltaket virker hos alle.",
+        "Under den spesifiserte modellen og prioren ligger 98 prosent av posterior sannsynlighet over 0,5.",
+        "Nullhypotesen p=0,5 har automatisk sannsynlighet 0,02."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette gjelder en modellparameter, ikke alle personer eller en årsakseffekt.",
+        "Tolkningen er betinget av modellen og dataene.",
+        "Restmassen omfatter p≤0,5, ikke bare punktnull."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchBayesStatus(replication,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_bayes_v1"&&exam.research==="bayes_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&replication?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchBayesStatus(){return academyResearchBayesStatus(getAcademyResearchReplicationStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchBayesExam());}
+  function renderAcademyResearchBayes(){
+    const status=getAcademyResearchBayesStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-bayes-detail><h3>Bayesiansk forskningslaboratorium</h3><p>Undervisningsutkast. Fiktiv undersøkelse av sannsynligheten p for å fullføre en øvingsoppgave. Ingen reelle deltakere, personmålinger eller kausal slutning.</p><section><h4>Fra prior til posterior</h4><div class="lab-controls"><label>Prior<select data-rb-prior><option value="uniform">Uniform Beta(1,1)</option><option value="skeptical">Lavere forventning Beta(4,8)</option><option value="optimistic">Høyere forventning Beta(8,4)</option></select></label><label>Antall observasjoner<select data-rb-n><option>0</option><option selected>10</option><option>20</option><option>40</option></select></label><label>Antall fullførte oppgaver <select data-rb-k></select></label></div><p data-rb-summary aria-live="polite"></p><div data-rb-density></div><div data-rb-likelihood></div><p>Prior og posterior er sannsynlighetstettheter over p, tegnet på samme vertikale skala. Likelihood vises separat relativt til sitt maksimum (ikke en sannsynlighetstetthet). Beta(a,b) oppdateres til Beta(a+k,b+n−k) ved k suksesser i n uavhengige Bernoulli-forsøk med felles p.</p></section><section><h4>Posterior og prediksjon</h4><p data-rb-mean></p><p data-rb-interval></p><p data-rb-above></p><p>Et 95 % likhalet kredibilitetsintervall inneholder 95 % av posterior sannsynlighetsmasse. Sannsynligheten for p &gt; 0,5 er ikke sannsynligheten for en punktnullhypotese. Posterior forventning er også prediktiv sannsynlighet for én ny fullføring under samme modell.</p><p>Prøv forskjellige priorer ved identiske data. Med n=0 forblir prior og posterior like. Tolk resultatene betinget av prior og likelihood; avhengige eller heterogene utfall kan kreve andre modeller. Ingen innstillinger lagres.</p></section><section><h4>Bayesiansk kompetanseprøve</h4><button type="button" class="psychology-room-primary" data-rb-exam>${status.passed?"Repeter Bayes-prøven →":"Start Bayes-prøven →"}</button>${status.passed?'<p data-rb-proof>Bayes-merke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rb-"+k+"]");
+    const fmt=v=>v.toFixed(3).replace(".",","),percent=v=>(100*v).toFixed(1).replace(".",",")+" %";
+    function update(){
+      const r=researchBayesModel(get("prior").value,Number(get("n").value),Number(get("k").value)),max=Math.max(...r.grid.flatMap(p=>[p.prior,p.posterior]));
+      const curve=(key,scale)=>r.grid.map((p,i)=>(i?"L":"M")+(20+p.x*280)+" "+(125-p[key]/scale*105)).join(" ");
+      const axes='<path d="M20 14 V125 H300" stroke="currentColor" fill="none"/><text x="20" y="141" font-size="10" fill="currentColor">0</text><text x="160" y="141" text-anchor="middle" font-size="10" fill="currentColor">0,5</text><text x="300" y="141" text-anchor="end" font-size="10" fill="currentColor">1</text>';
+      get("summary").textContent="Prior Beta("+r.prior.join(", ")+") → posterior Beta("+r.posterior.join(", ")+")";
+      get("density").innerHTML=`<svg viewBox="0 0 320 150" style="width:100%;max-width:500px" role="img" aria-label="Prior og posterior på felles tetthetsskala">${axes}<path d="${curve("prior",max)}" stroke="#b77928" stroke-width="2" fill="none" stroke-dasharray="5 3"/><path d="${curve("posterior",max)}" stroke="#709efa" stroke-width="2" fill="none"/></svg><p>Stiplet: prior · heltrukket: posterior</p>`;
+      get("likelihood").innerHTML=`<svg viewBox="0 0 320 150" style="width:100%;max-width:500px" role="img" aria-label="Relativ likelihood">${axes}<path d="${curve("likelihood",1)}" stroke="#7bab91" stroke-width="2" fill="none"/></svg><p>Relativ likelihood (maksimum = 1)</p>`;
+      get("mean").textContent="Posterior forventning og prediktiv sannsynlighet: "+fmt(r.mean);
+      get("interval").textContent="95 % kredibilitetsintervall: "+fmt(r.lower)+" til "+fmt(r.upper);
+      get("above").textContent="Posterior P(p > 0,5): "+percent(r.above);
+    }
+    function sync(k){const n=Number(get("n").value);get("k").innerHTML=Array.from({length:n+1},(_,i)=>`<option value="${i}">${i}</option>`).join("");get("k").value=String(Math.min(n,k));update();}
+    get("prior").addEventListener("change",update);get("k").addEventListener("change",update);get("n").addEventListener("change",()=>sync(Number(get("k").value)));
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchBayesExam(),"research-bayes"));sync(7);
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="bayes_lab")return exam.id===academyResearchBayesExam().id&&getAcademyResearchBayesStatus().unlocked;
     if(exam.research==="replication_lab")return exam.id===academyResearchReplicationExam().id&&getAcademyResearchReplicationStatus().unlocked;
     if(exam.research==="causal_lab")return exam.id===academyResearchCausalExam().id&&getAcademyResearchCausalStatus().unlocked;
     if(exam.research==="psychometrics_lab")return exam.id===academyResearchPsychometricsExam().id&&getAcademyResearchPsychometricsStatus().unlocked;
@@ -5838,9 +6063,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus(),causal=getAcademyResearchCausalStatus(),replication=getAcademyResearchReplicationStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section><section class="psychology-room-section" data-research-causal><h4>Kausalitet og vitenskapelige forklaringsmodeller</h4><p>${causal.passed?"Kausalitetsmerke oppnådd":causal.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå psykometriprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-causal ${causal.unlocked?"":"disabled"}>Åpne kausalitetslaboratoriet →</button></section><section class="psychology-room-section" data-research-replication><h4>Replikasjon og åpen vitenskap</h4><p>${replication.passed?"Replikasjonsmerke oppnådd":replication.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kausalitetsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-replication ${replication.unlocked?"":"disabled"}>Åpne replikasjonslaboratoriet →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus(),causal=getAcademyResearchCausalStatus(),replication=getAcademyResearchReplicationStatus(),bayes=getAcademyResearchBayesStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section><section class="psychology-room-section" data-research-causal><h4>Kausalitet og vitenskapelige forklaringsmodeller</h4><p>${causal.passed?"Kausalitetsmerke oppnådd":causal.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå psykometriprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-causal ${causal.unlocked?"":"disabled"}>Åpne kausalitetslaboratoriet →</button></section><section class="psychology-room-section" data-research-replication><h4>Replikasjon og åpen vitenskap</h4><p>${replication.passed?"Replikasjonsmerke oppnådd":replication.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kausalitetsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-replication ${replication.unlocked?"":"disabled"}>Åpne replikasjonslaboratoriet →</button></section><section class="psychology-room-section" data-research-bayes><h4>Bayesiansk forskningslaboratorium</h4><p>${bayes.passed?"Bayes-merke oppnådd":bayes.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå replikasjonsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-bayes ${bayes.unlocked?"":"disabled"}>Åpne Bayes-laboratoriet →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-bayes]")?.addEventListener("click",renderAcademyResearchBayes);
     document.querySelector("[data-open-research-replication]")?.addEventListener("click",renderAcademyResearchReplication);
     document.querySelector("[data-open-research-causal]")?.addEventListener("click",renderAcademyResearchCausal);
     document.querySelector("[data-open-research-psychometrics]")?.addEventListener("click",renderAcademyResearchPsychometrics);
@@ -7254,9 +7480,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="replication_lab"?"Til replikasjonslaboratoriet":exam.research==="causal_lab"?"Til kausalitetslaboratoriet":exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="bayes_lab"?"Til Bayes-laboratoriet":exam.research==="replication_lab"?"Til replikasjonslaboratoriet":exam.research==="causal_lab"?"Til kausalitetslaboratoriet":exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="replication_lab"?renderAcademyResearchReplication():exam.research==="causal_lab"?renderAcademyResearchCausal():exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="bayes_lab"?renderAcademyResearchBayes():exam.research==="replication_lab"?renderAcademyResearchReplication():exam.research==="causal_lab"?renderAcademyResearchCausal():exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -9206,6 +9432,7 @@
     getAcademyResearchPsychometricsStatus,
     getAcademyResearchCausalStatus,
     getAcademyResearchReplicationStatus,
+    getAcademyResearchBayesStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

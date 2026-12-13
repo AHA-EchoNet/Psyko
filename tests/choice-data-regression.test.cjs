@@ -615,3 +615,21 @@ test('replication laboratory computes power, selective publication and preserves
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('Bayes laboratory updates beta distributions and preserves exact assessment gating',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchBayesCDF('),end=source.indexOf('  function getAcademyResearchBayesStatus(',start);
+ const {model,cdf,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchBayesModel,cdf:researchBayesCDF,exam:academyResearchBayesExam,status:academyResearchBayesStatus})');
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+ for(const p of ['uniform','skeptical','optimistic'])for(const n of [0,10,20,40])for(let k=0;k<=n;k++){
+   const r=model(p,n,k);close(r.mean,(r.prior[0]+k)/(r.prior[0]+r.prior[1]+n));close(cdf(r.lower,...r.posterior),.025);close(cdf(r.upper,...r.posterior),.975);assert.ok(r.above>=0&&r.above<=1);
+   assert.ok(r.grid.every(x=>[x.prior,x.posterior,x.likelihood].every(Number.isFinite)));
+ }
+ close(model('uniform',0,0).above,.5);close(model('uniform',10,7).mean,8/12);close(model('uniform',0,0).lower,.025);close(model('uniform',0,0).upper,.975);
+ assert.equal(model('unknown',10,7),null);assert.equal(model('uniform',10,11),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ const keys=[0,0,0];e.questions.forEach(q=>keys[q.correct]++);assert.deepEqual(keys,[3,3,3]);
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
