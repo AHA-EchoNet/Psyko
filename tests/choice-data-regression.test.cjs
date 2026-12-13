@@ -405,3 +405,21 @@ test('six specializations resolve canonical modules and require current mastered
  rows=status(d,a.modules,a.advanced_studies,all,mastery.map(m=>m.id==='measurement'?{...m,passed:false}:m));assert.equal(rows.find(r=>r.id==='methods').eligible,false);
  assert.equal(status(d,[...a.modules,a.modules[0]],a.advanced_studies,all,mastery).length,0);
 });
+
+test('pilot specialization finals contain twenty new linked questions and require full prerequisites',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const part=(a,b)=>source.slice(source.indexOf('  function '+a+'('),source.indexOf('  function '+b+'('));
+ const {defs,status,exams,finals}=vm.runInNewContext(part('academySpecializationDefinitions','getAcademySpecializations')+part('academySpecializationFinalExams','getAcademySpecializationFinalStatus')+'\n({defs:academySpecializationDefinitions,status:academySpecializationStatus,exams:academySpecializationFinalExams,finals:academySpecializationFinalStatus})');
+ const a=read('psykoakademiet'),all=new Set(a.modules.map(m=>m.id)),mastery=a.advanced_studies.map(p=>({id:p.id,mastered:true,passed:true,count:p.module_ids.length,total:p.module_ids.length}));
+ const paths=status(defs(),a.modules,a.advanced_studies,all,mastery),bank=exams();
+ assert.equal(bank.length,2);const qs=bank.flatMap(e=>e.questions);assert.equal(qs.length,20);assert.equal(new Set(qs.map(q=>q.id)).size,20);assert.equal(new Set(qs.map(q=>q.prompt)).size,20);
+ const old=new Set(a.modules.flatMap(m=>[...m.questions,...m.transfer_questions,...m.critical_questions,...m.comparison_questions].map(q=>q.prompt)));
+ const keys=[0,0,0];for(const q of qs){assert.ok(!old.has(q.prompt));assert.equal(q.feedback.length,3);assert.ok(q.feedback.every(f=>f.trim()));assert.equal(q.editorial_state,'draft_not_independently_reviewed');keys[q.correct]++;}
+ assert.deepEqual(keys,[7,7,6]);
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ assert.ok(finals(bank,paths,[]).every(r=>r.available&&r.unlocked&&!r.passed));
+ assert.ok(finals(bank,paths,bank.map(pass)).every(r=>r.passed));
+ assert.ok(finals(bank,paths.map(p=>({...p,eligible:false})),bank.map(pass)).every(r=>!r.unlocked&&!r.passed));
+ assert.equal(finals(bank,paths,[{...pass(bank[0]),score:9}])[0].passed,false);
+ assert.equal(finals(bank,paths,[{...pass(bank[0]),exam_signature:'old'}])[0].passed,false);
+});

@@ -606,6 +606,8 @@ for(const [name,engine,options] of [
    await page.locator('[data-specialization="cognitive"]').click();
    assert.ok(await page.locator('[data-specialization-detail]').isVisible());
    assert.equal(await page.locator('[data-specialization-proof]').count(),0);
+   assert.ok(await page.locator('[data-specialization-final-start]').isDisabled());
+   assert.equal(await page.locator('[data-specialization-final-proof]').count(),0);
    await page.locator('[data-specialization-module]').first().click();
    assert.ok(await page.locator('#academy-quiz').isVisible());
    await page.locator('[data-psych-back="specialization:cognitive"]').click();
