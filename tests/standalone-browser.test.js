@@ -603,6 +603,7 @@ for(const [name,engine,options] of [
    const atlasBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('[data-open-research-academy]').click();
    assert.equal(await page.locator('[data-research-course]').count(),8);
+    assert.ok(await page.locator('[data-open-research-capstone]').isDisabled());
     assert.ok(await page.locator('[data-research-course="systematic_review"]').isDisabled());
     assert.ok(await page.locator('[data-research-course="scientific_argument"]').isDisabled());
     assert.ok(await page.locator('[data-research-course="ethics"]').isDisabled());
@@ -644,6 +645,28 @@ for(const [name,engine,options] of [
       await page.locator('[data-psych-back="research-academy"]').click();
     }
     assert.match(await page.locator('[data-research-progress]').innerText(),/^8 av 8/);
+    assert.ok(await page.locator('[data-open-research-capstone]').isEnabled());
+    await page.locator('[data-open-research-capstone]').click();
+    assert.equal(await page.locator('[data-research-capstone-proof]').count(),0);
+    const capstoneBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+    await page.locator('[data-research-capstone-start]').click();
+    const capstoneForm=page.locator('#academy-exam-form');
+    assert.equal(await capstoneForm.locator('[data-exam-question]').count(),12);
+    await capstoneForm.locator('[data-question-all]').click();
+    for(let i=0;i<12;i++)await capstoneForm.locator('input[name="exam_'+i+'"][value="'+(i===0?1:i%3)+'"]').check();
+    await capstoneForm.locator('button[type="submit"]').click();
+    assert.match(await page.locator('[data-exam-pass]').innerText(),/Ikke bestått/);
+    assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),capstoneBefore);
+    await page.locator('[data-exam-retry]').click();
+    await capstoneForm.locator('[data-question-all]').click();
+    for(let i=0;i<12;i++)await capstoneForm.locator('input[name="exam_'+i+'"][value="'+(i%3)+'"]').check();
+    await capstoneForm.locator('button[type="submit"]').click();
+    assert.match(await page.locator('[data-exam-pass]').innerText(),/Forskningsprøven er bestått og lagret/);
+    await page.locator('[data-exam-list]').click();
+    assert.equal(await page.locator('[data-research-capstone-proof]').count(),1);
+    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchCapstoneStatus().passed),true);
+    await page.locator('[data-psych-back="research-academy"]').click();
+    assert.match(await page.locator('[data-research-capstone]').innerText(),/Samlet kompetansebevis oppnådd/);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-specializations]').click();

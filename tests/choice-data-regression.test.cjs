@@ -461,3 +461,25 @@ test('research academy pilot validates curriculum, exact passes and sequential u
  rows=status(bank,a.modules,[{...pass(bank[0]),exam_signature:'stale'},pass(bank[1])]);assert.ok(rows.every(r=>!r.passed));
  rows=status(bank,a.modules.filter(m=>m.id!=='metode'),bank.map(pass));assert.equal(rows[0].available,false);assert.equal(rows[1].unlocked,false);
 });
+
+test('research capstone requires all eight current course passes and exact final signature',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyResearchCurriculum('),end=source.indexOf('  function getAcademyResearchCapstoneStatus(',start);
+ const {courses,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({courses:academyResearchCurriculum,exam:academyResearchCapstone,status:academyResearchCapstoneStatus})');
+ const bank=courses(),project=exam(),modules=read('psykoakademiet').modules,qs=project.questions;
+ const pass=e=>({type:'academy_exam_pass',source_id:e.id,score:e.questions.length,total:e.questions.length,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))});
+ const records=bank.map(c=>pass(c.exam)),final=pass(project);
+ assert.equal(qs.length,12);assert.equal(new Set(qs.map(q=>q.course)).size,8);
+ assert.equal(new Set([...bank.flatMap(c=>c.exam.questions),...qs].map(q=>q.id)).size,52);
+ assert.ok(qs.every(q=>q.editorial_state==='draft_not_independently_reviewed'));
+ const keys=[0,0,0];qs.forEach(q=>keys[q.correct]++);assert.deepEqual(keys,[4,4,4]);
+ assert.equal(status(bank,modules,[],project).unlocked,false);
+ for(let i=0;i<8;i++){const s=status(bank,modules,[...records.filter((_,j)=>i!==j),final],project);assert.equal(s.unlocked,false);assert.equal(s.passed,false);}
+ assert.equal(status(bank,modules,records,project).unlocked,true);
+ assert.equal(status(bank,modules,records,project).passed,false);
+ assert.equal(status(bank,modules,[...records,{...final,score:11}],project).passed,false);
+ assert.equal(status(bank,modules,[...records,{...final,exam_signature:'stale'}],project).passed,false);
+ assert.equal(status(bank,modules,[...records,final],project).passed,true);
+ assert.equal(status(bank,modules,[...records,final],{...project,questions:qs.slice(1)}).available,false);
+ assert.equal(status(bank,modules.filter(m=>m.id!=='metode'),[...records,final],project).passed,false);
+});

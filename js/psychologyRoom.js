@@ -387,6 +387,7 @@
         else if (target.startsWith("tutor:")) {const [id,mode]=target.slice(6).split(":");renderAcademyTutor(id,mode);}
         else if (target === "tutor") renderAcademyTutor();
         else if (target === "research-academy") renderAcademyResearch();
+        else if (target === "research-capstone") renderAcademyResearchCapstone();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -3781,12 +3782,272 @@
       return {id:c.id,title:c.title,rank:c.rank,examId:e?.id,available,unlocked,passed,total:qs.length};
     });
   }
+  function academyResearchCapstone(){
+    return {
+  "id": "research_capstone_v1",
+  "research": "capstone",
+  "title": "Avsluttende forskningsprosjekt",
+  "questions": [
+    {
+      "id": "research_capstone_1",
+      "course": "design",
+      "module_id": "metode",
+      "stage": "Problemstilling",
+      "prompt": "Problemstilling – Hvilken primærhypotese om aktiv gjenhenting sammenlignet med gjenlesing er mest etterprøvbar?",
+      "options": [
+        "Gjenhentingsgruppen får høyere gjennomsnitt på en forhåndsdefinert 20-poengs prøve etter én uke.",
+        "Gjenhenting er alltid best.",
+        "Studentene blir mer intelligente."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Grupper, utfall og tidspunkt er avgrenset.",
+        "Påstanden er uavgrenset.",
+        "Intelligens er ikke planlagt utfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_2",
+      "course": "experiment",
+      "module_id": "laring",
+      "stage": "Forsøksdesign",
+      "prompt": "Forsøksdesign – Hvilket design styrker en årsaksslutning om øvingsmetoden?",
+      "options": [
+        "Selvvalg av metode og ulike tekster.",
+        "Tilfeldig tildeling, samme tekst, øvingstid og prøve, blind vurdering der mulig.",
+        "Test bare tiltaksgruppen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvseleksjon og ulik tekst gir alternative forklaringer.",
+        "Designet reduserer systematiske forskjeller og vurderingsskjevhet.",
+        "Sammenligningsgrunnlag mangler."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_3",
+      "course": "ethics",
+      "module_id": "fordypning_medvirkning",
+      "stage": "Forskningsetikk",
+      "prompt": "Forskningsetikk – En lærer vil rekruttere egne studenter. Hva bør planlegges?",
+      "options": [
+        "Obligatorisk deltakelse.",
+        "Bedre karakterer ved deltakelse.",
+        "Uavhengig rekruttering, tydelig informasjon, frivillighet og alternativ uten negative konsekvenser samt avklaring av personvern og etiske krav."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Tvang undergraver frivillighet.",
+        "Karakterinsentiver kan skape press.",
+        "Planen reduserer press og ivaretar deltakernes rettigheter."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_4",
+      "course": "design",
+      "module_id": "metode",
+      "stage": "Analyseprotokoll",
+      "prompt": "Analyseprotokoll – Hva bør registreres før datainnsamlingen?",
+      "options": [
+        "Primært utfall etter én uke, analyse av gruppedifferanse og plan for manglende data.",
+        "Bare analyser som blir signifikante.",
+        "Utfall valgt etter resultatene uten opplysning om endringen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Planen skiller bekreftende fra utforskende analyser.",
+        "Resultatavhengig seleksjon kan skjeve rapporteringen.",
+        "Avvik må dokumenteres."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_5",
+      "course": "experiment",
+      "module_id": "laring",
+      "stage": "Datainnsamling",
+      "prompt": "Datainnsamling – I den fiktive studien randomiseres 40 voksne til hver gruppe. Ved ukesprøven mangler 2 kontroller og 8 i tiltaksgruppen. Hva må undersøkes?",
+      "options": [
+        "Ingenting fordi studien var randomisert.",
+        "Frafallsårsaker, gruppeforskjeller og følsomhet for antakelser om manglende data.",
+        "Slett seks kontroller for å utligne antallet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Differensielt frafall kan svekke sammenlignbarhet.",
+        "Frafallet må vurderes og rapporteres.",
+        "Vilkårlig sletting kan gi mer skjevhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_6",
+      "course": "quantitative",
+      "module_id": "metode",
+      "stage": "Kvantitativ analyse",
+      "prompt": "Kvantitativ analyse – Blant dem som tok prøven, er gjennomsnittet 12 i kontrollgruppen og 15 i tiltaksgruppen. Hva er den ujusterte observerte differansen?",
+      "options": [
+        "27 poeng.",
+        "25 prosentpoeng.",
+        "3 poeng i favør av tiltaket."
+      ],
+      "correct": 2,
+      "feedback": [
+        "27 er summen.",
+        "25 prosent er relativ økning, ikke prosentpoeng.",
+        "15 minus 12 er 3; estimatet gjelder observerte utfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_7",
+      "course": "quantitative",
+      "module_id": "metode",
+      "stage": "Statistisk usikkerhet",
+      "prompt": "Statistisk usikkerhet – En fiktiv analyse av de observerte resultatene gir differanse 3 og 95 prosent konfidensintervall −1 til 7 poeng. Hva er riktig?",
+      "options": [
+        "Intervallet omfatter null og relevante positive effekter; usikkerhet og frafall må vurderes.",
+        "Effekten er bevist fordi differansen er positiv.",
+        "Tiltaket har sikkert ingen effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Estimatet må tolkes sammen med design og frafall.",
+        "Et positivt estimat er ikke sikkert bevis.",
+        "En relevant positiv effekt er ikke utelukket."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_8",
+      "course": "qualitative",
+      "module_id": "fordypning_humanisme",
+      "stage": "Kvalitativ analyse",
+      "prompt": "Kvalitativ analyse – Tre oppdiktede intervjusvar beskriver gjenhenting som krevende, nyttig eller begge deler. Hva er en god strategi?",
+      "options": [
+        "Generaliser prosentfordelingen til alle voksne.",
+        "Kode vanskelighetsgrad og nytte separat, undersøk variasjon og reflekter over fortolkningen.",
+        "Fjern utsagn som motsier hypotesen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Tre utsagn gir ikke et befolkningsestimat.",
+        "Strategien bevarer variasjon og moteksempler.",
+        "Selektiv utelatelse svekker troverdighet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_9",
+      "course": "systematic_review",
+      "module_id": "metode",
+      "stage": "Litteratursyntese",
+      "prompt": "Litteratursyntese – To tidligere artikler beskriver samme deltakere og utfall. En tredje undersøker barn med en annen prøve. Hvordan brukes de?",
+      "options": [
+        "Tell alle som tre uavhengige direkte replikasjoner.",
+        "Utelat alle fordi de er forskjellige.",
+        "Koble overlappende rapporter til samme studie, vurder sammenlignbarhet og drøft indirekte evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette kan dobbelttelle og overse ulikheter.",
+        "Forskjellene kan være informative.",
+        "Dette unngår å overdrive uavhengighet og relevans."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_10",
+      "course": "critical_reading",
+      "module_id": "metode",
+      "stage": "Fagfellekritikk",
+      "prompt": "Fagfellekritikk – En fagfelle spør om det differensielle frafallet kan forklare resultatet. Hva er et godt svar?",
+      "options": [
+        "Anerkjenn begrensningen, rapporter frafall per gruppe og gjennomfør eller begrunn relevante følsomhetsanalyser.",
+        "Avvis innvendingen fordi studien var randomisert.",
+        "Fjern omtalen av frafallet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Responsen synliggjør og undersøker usikkerhet.",
+        "Randomisering fjerner ikke alle frafallsproblemer.",
+        "Å skjule frafall svekker rapporteringen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_11",
+      "course": "scientific_argument",
+      "module_id": "fordypning_attribusjon",
+      "stage": "Konklusjon",
+      "prompt": "Konklusjon – Hva er den best begrunnede konklusjonen i den simulerte studien?",
+      "options": [
+        "Gjenhenting virker alltid bedre.",
+        "Observert forskjell favoriserer gjenhenting, men usikkerhet og frafall begrenser slutningen; videre forskning trengs.",
+        "Alle læringsteorier er falske."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dataene støtter ikke en universell påstand.",
+        "Konklusjonen samsvarer med data og begrensninger.",
+        "Ett upresist funn avgjør ikke alle teorier."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_12",
+      "course": "ethics",
+      "module_id": "metode",
+      "stage": "Rapportering",
+      "prompt": "Rapportering – Hvordan bør sluttprosjektet presenteres?",
+      "options": [
+        "Som en faktisk studie med virkelige deltakere.",
+        "Som en fagfellevurdert artikkel fordi eleven har bestått.",
+        "Som en eksplisitt simulering med fiktive data, dokumenterte valg og begrensninger, uten påstand om faktisk publisering."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Deltakerne og tallene er konstruerte.",
+        "En intern prøve er ikke ekstern fagfellevurdering.",
+        "Dette skiller læringsarbeid fra faktisk forskning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};
+  }
+  function academyResearchCapstoneStatus(courses,modules,sessions,exam){
+    const rows=academyResearchStatus(courses,modules,sessions),qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const courseIds=new Set(courses.map(c=>c.id));
+    const available=rows.length===8&&rows.every(r=>r.available)&&exam?.id==="research_capstone_v1"&&exam.research==="capstone"&&qs.length===12&&new Set(qs.map(q=>q.id)).size===12&&new Set(qs.map(q=>q.course)).size===8&&qs.every(q=>courseIds.has(q.course)&&ids.has(q.module_id)&&courses.some(c=>c.id===q.course&&c.modules.includes(q.module_id))&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&rows.every(r=>r.passed);
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===12&&r.total===12);
+    return {id:exam?.id,available,unlocked,passed,total:qs.length,completedCourses:rows.filter(r=>r.passed).length};
+  }
+  function getAcademyResearchCapstoneStatus(){return academyResearchCapstoneStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchCapstone());}
+  function researchExamUnlocked(exam){
+    if(exam.research==="capstone")return exam.id===academyResearchCapstone().id&&getAcademyResearchCapstoneStatus().unlocked;
+    return getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked);
+  }
+  function renderAcademyResearchCapstone(){
+    const state=getAcademyResearchCapstoneStatus(),exam=academyResearchCapstone();
+    if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-capstone-detail><h3>Avsluttende forskningsprosjekt</h3><p>Undervisningsutkast. Alle deltakere, data og resultater er oppdiktet; ingen faktisk datainnsamling eller publisering.</p><h4>Prosjekt: aktiv gjenhenting og hukommelse</h4><p>Du følger en sammenhengende simulering fra problemstilling, design og etikk til analyse, litteratursyntese, fagfellekritikk og rapportering. Tallene er konstruerte og endres ikke av valgene dine.</p><h4>Prosjektets 12 beslutninger</h4><ol>${exam.questions.map(q=>`<li>${escapeHtml(q.stage)}</li>`).join("")}</ol><p>12 av 12 riktige kreves. Bare beståttstatus lagres i det eksisterende prøvearkivet.</p><button type="button" class="psychology-room-primary" data-research-capstone-start>${state.passed?"Repeter sluttprosjekt →":"Start sluttprosjekt →"}</button>${state.passed?`<details data-research-capstone-proof><summary>Vis samlet forskningskompetansebevis</summary><p>8 av 8 emneprøver (40 riktige) og sluttprosjektet (12 av 12 riktige). Internt lokalt læringsbevis, ikke identitetsverifisert eller akkreditert, ingen forskergrad eller klinisk kvalifikasjon.</p></details>`:""}</article>`));
+    bindBack();
+    document.querySelector("[data-research-capstone-start]")?.addEventListener("click",()=>renderAcademyExam(exam,"research-capstone"));
+  }
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-capstone]")?.addEventListener("click",renderAcademyResearchCapstone);
     document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
   }
   function renderAcademyResearchCourse(id){
@@ -5185,16 +5446,16 @@
 
   function renderAcademyExam(exam,returnTo="academy"){
     const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization),isResearch=Boolean(exam.research);
-    if(isResearch&&!getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked)){renderAcademyResearch();return;}
+    if(isResearch&&!researchExamUnlocked(exam)){renderAcademyResearch();return;}
     if(isSpecial&&!getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademySpecialization(exam.specialization);return;}
     if(isLevel&&!getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademyLevelExams();return;}
     setActiveSection("academy", "academy");
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?"Til forskningsemnet":isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -5202,7 +5463,7 @@
       const answers=questions.map((q,i)=>{const input=form.querySelector('input[name="exam_'+i+'"]:checked');return input?Number(input.value):-1;});
       if(answers.some(a=>a<0)||!questions.length)return;
       const score=questions.filter((q,i)=>q.correct===answers[i]).length;
-      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isResearch||getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
+      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isResearch||researchExamUnlocked(exam)) && recordAcademyExamPass(exam,answers);
       const missed=[...new Set(questions.filter((q,i)=>q.correct!==answers[i]).map(q=>q.module_id).filter(id=>modules.some(m=>m.id===id)))];
       if(!isLevel&&!isSpecial&&!isResearch){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
       const result=document.getElementById("academy-exam-result");
@@ -7136,6 +7397,7 @@
     getAcademySpecializationFinalStatus,
     getAcademySpecializationAwards,
     getAcademyResearchStatus,
+    getAcademyResearchCapstoneStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
