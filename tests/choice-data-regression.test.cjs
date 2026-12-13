@@ -544,3 +544,19 @@ test('qualitative research lab allows multiple interpretive codes and gates meth
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('mixed methods laboratory validates integration matrix and assessment gating',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyResearchMixedData('),end=source.indexOf('  function getAcademyResearchMixedStatus(',start);
+ const {data,selection,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({data:academyResearchMixedData,selection:researchMixedSelection,exam:academyResearchMixedExam,status:academyResearchMixedStatus})');
+ const d=data(),opts=['',...d.relations.map(r=>r.id)];assert.equal(d.designs.length,3);assert.equal(d.rows.length,4);
+ for(const a of opts)for(const b of opts)for(const c of opts)for(const e of opts){
+   const values=[a,b,c,e],r=selection(d,Object.fromEntries(d.rows.map((x,i)=>[x.id,values[i]])));
+   assert.equal(r.covered,values.filter(Boolean).length);assert.equal(r.matched,d.rows.filter((x,i)=>values[i]===x.relation).length);
+ }
+ assert.equal(selection(d,{m01:'unknown'}),null);assert.equal(selection(d,{m99:''}),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});

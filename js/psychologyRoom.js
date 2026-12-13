@@ -391,6 +391,7 @@
         else if (target === "research-lab") renderAcademyResearchLab();
         else if (target === "research-analysis") renderAcademyResearchAnalysis();
         else if (target === "research-qualitative") renderAcademyResearchQualitative();
+        else if (target === "research-mixed") renderAcademyResearchMixed();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -4777,7 +4778,298 @@
     document.querySelector("[data-rq-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchQualitativeExam(),"research-qualitative"));
     update();theme();
   }
+  function academyResearchMixedData(){return {
+  "designs": [
+    {
+      "id": "convergent",
+      "title": "Konvergent design",
+      "order": "KVANT + KVAL → integrasjon",
+      "description": "Samle og analysere kvantitative og kvalitative data i samme overordnede fase, og sammenstill resultatene etter separate analyser.",
+      "question": "Hvordan stemmer målte resultater og erfaringer overens?"
+    },
+    {
+      "id": "explanatory",
+      "title": "Forklarende sekvensielt design",
+      "order": "KVANT → kval → integrasjon",
+      "description": "Start med kvantitative resultater. Bruk dem til å velge relevante oppfølgingsspørsmål og deltakere for en kvalitativ utdyping.",
+      "question": "Hvordan kan oppfølgingsintervjuer belyse et uventet statistisk mønster?"
+    },
+    {
+      "id": "exploratory",
+      "title": "Utforskende sekvensielt design",
+      "order": "KVAL → kvant → integrasjon",
+      "description": "Utvikle begreper eller hypoteser fra kvalitativt materiale, og undersøk dem i en etterfølgende kvantitativ fase.",
+      "question": "Hvordan kan foreløpige temaer informere utvikling og utprøving av et måleinstrument?"
+    }
+  ],
+  "relations": [
+    {
+      "id": "convergence",
+      "title": "Sammenfall",
+      "description": "Funnene peker i lignende retning om et sammenlignbart fenomen."
+    },
+    {
+      "id": "complementarity",
+      "title": "Komplementaritet",
+      "description": "Funnene belyser ulike sider ved fenomenet og kan utdype hverandre."
+    },
+    {
+      "id": "dissonance",
+      "title": "Motstrid",
+      "description": "Funnene trekker tilsynelatende i ulike retninger; undersøk måling, utvalg, tidspunkt og kontekst."
+    },
+    {
+      "id": "silence",
+      "title": "Manglende dekning",
+      "description": "En datakilde belyser ikke påstanden; fravær av informasjon er ikke et motfunn."
+    }
+  ],
+  "rows": [
+    {
+      "id": "m01",
+      "topic": "Kunnskapshull",
+      "quant": "I et fiktivt spørreskjema oppgir 28 av 40 studenter at gjenhenting gjør kunnskapshull synlige.",
+      "qual": "«Da jeg lukket boka, oppdaget jeg hva jeg ikke kunne.»",
+      "relation": "convergence",
+      "why": "Begge funnene gjelder opplevd synliggjøring av kunnskapshull. De beviser ikke bedre prøveresultater.",
+      "limit": "Et konstruert spørreskjema og ett utdrag gir ikke grunnlag for generalisering."
+    },
+    {
+      "id": "m02",
+      "topic": "Læring og gjennomførbarhet",
+      "quant": "I et fiktivt eksperiment er observert differanse etter én uke +3 poeng, 95 % KI −1 til 7.",
+      "qual": "«Etter jobb har jeg bare tjue minutter. Jeg velger det jeg rekker.»",
+      "relation": "complementarity",
+      "why": "Resultatet gjelder prestasjon, mens intervjuet belyser praktiske vilkår for metodevalg.",
+      "limit": "Intervjuet forklarer ikke nødvendigvis differansen; intervallet viser usikkerhet."
+    },
+    {
+      "id": "m03",
+      "topic": "Vurderingspress",
+      "quant": "På en fiktiv fempunktsskala (høyere = mer press) rapporterer den samme gruppen gjennomsnitt 2 etter muntlig øving og 3 etter individuell øving.",
+      "qual": "To oppdiktede deltakere fra gruppen beskriver mer press ved muntlig øving enn alene.",
+      "relation": "dissonance",
+      "why": "Gruppens gjennomsnitt og disse individuelle erfaringene peker i ulike retninger. Variasjon kan forklare forskjellen uten at noen datakilde er feil.",
+      "limit": "Undersøk individuelle forskjeller, måletidspunkt, formuleringer og hvem som ble intervjuet."
+    },
+    {
+      "id": "m04",
+      "topic": "Varig læring",
+      "quant": "Et fiktivt eksperiment måler kunnskap etter én uke, men ikke etter seks måneder.",
+      "qual": "Intervjuene inneholder ingen beskrivelser av kunnskap etter seks måneder.",
+      "relation": "silence",
+      "why": "Ingen av datakildene belyser varig læring etter seks måneder.",
+      "limit": "Det er ikke grunnlag for å konkludere om effekt eller fravær av effekt på dette tidspunktet."
+    }
+  ]
+};}
+  function researchMixedSelection(dataset,selected){
+ const ids=new Set(dataset.rows.map(r=>r.id)),relations=new Set(dataset.relations.map(r=>r.id));
+ if(!selected||typeof selected!=="object"||Array.isArray(selected)||Object.keys(selected).some(k=>!ids.has(k)))return null;
+ const rows=dataset.rows.map(r=>{const chosen=selected[r.id]||"";if(chosen&&!relations.has(chosen))return null;return {id:r.id,chosen,match:chosen?chosen===r.relation:null,why:r.why,limit:r.limit};});
+ if(rows.some(r=>!r))return null;
+ return {rows,covered:rows.filter(r=>r.chosen).length,matched:rows.filter(r=>r.match===true).length};
+}
+  function academyResearchMixedExam(){return {
+  "id": "research_mixed_v1",
+  "research": "mixed_methods",
+  "title": "Mixed Methods-laboratorium",
+  "questions": [
+    {
+      "id": "research_mixed_1",
+      "module_id": "metode",
+      "stage": "Integrasjon",
+      "prompt": "Integrasjon – Hva kjennetegner et Mixed Methods-design?",
+      "options": [
+        "Kvantitative og kvalitative tilnærminger integreres for å besvare et forskningsspørsmål.",
+        "Det holder å bruke to statistiske tester.",
+        "Intervjuer må alltid komme før spørreskjema."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon er sentral; det er ikke nok å samle ulike datatyper.",
+        "To kvantitative analyser gir ikke alene Mixed Methods.",
+        "Rekkefølgen avhenger av designet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_2",
+      "module_id": "metode",
+      "stage": "Konvergent design",
+      "prompt": "Konvergent design – En studie analyserer spørreskjema og intervjuer i samme fase og sammenstiller dem etterpå. Hvilket design passer best?",
+      "options": [
+        "Utforskende sekvensielt.",
+        "Konvergent.",
+        "Bare et randomisert eksperiment."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utforskende sekvensielt begynner med kvalitativ utforsking som informerer kvantitativ fase.",
+        "Parallelle faser med integrasjon er typisk konvergent.",
+        "Randomisering beskriver et annet designaspekt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_3",
+      "module_id": "metode",
+      "stage": "Forklarende sekvens",
+      "prompt": "Forklarende sekvens – En uventet gruppedifferanse fører til målrettede oppfølgingsintervjuer. Hva beskriver dette best?",
+      "options": [
+        "En ren fenomenologisk studie.",
+        "Utforskende sekvensielt design.",
+        "Forklarende sekvensielt design."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En kvantitativ fase inngår også.",
+        "Her begynner forskeren med kvantitative resultater.",
+        "Intervjuene utdyper resultatene fra første fase."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_4",
+      "module_id": "metode",
+      "stage": "Utforskende sekvens",
+      "prompt": "Utforskende sekvens – Et prosjekt bruker intervjutemaer til å utvikle og deretter undersøke et spørreskjema. Hva er designet?",
+      "options": [
+        "Utforskende sekvensielt.",
+        "Konvergent med uavhengige analyser.",
+        "Forklarende sekvensielt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Kvalitativ utforsking informerer den kvantitative fasen.",
+        "Fasene bygger her direkte på hverandre.",
+        "Forklarende sekvens begynner vanligvis kvantitativt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_5",
+      "module_id": "metode",
+      "stage": "Sammenstillingsmatrise",
+      "prompt": "Sammenstillingsmatrise – Hva er hovedformålet med en joint display?",
+      "options": [
+        "Erstatte alle primæranalyser.",
+        "Koble relevante kvalitative og kvantitative funn slik at sammenfall, ulikheter og integrerte slutninger blir synlige.",
+        "Tvinge datakildene til å gi samme resultat."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Matrisen bygger på, ikke erstatter, primæranalysene.",
+        "Sammenstillingen støtter integrasjon.",
+        "Motstrid kan gi viktig ny innsikt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_6",
+      "module_id": "metode",
+      "stage": "Komplementaritet",
+      "prompt": "Komplementaritet – En prøve måler hukommelse, mens intervjuer belyser tidsbegrensninger ved øving. Hva er den best begrunnede relasjonen?",
+      "options": [
+        "Direkte motstrid.",
+        "Full bekreftelse av samme påstand.",
+        "Komplementaritet, fordi kildene belyser ulike sider."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Funnene sier ikke det motsatte om samme utfall.",
+        "De måler ikke samme fenomen direkte.",
+        "De kan utdype et bredere forskningsspørsmål."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_7",
+      "module_id": "metode",
+      "stage": "Motstrid",
+      "prompt": "Motstrid – Gjennomsnitt og enkelte individuelle utsagn peker i ulike retninger om vurderingspress. Hva er et godt neste steg?",
+      "options": [
+        "Undersøke variasjon, sammenlignbarhet og mulige forklaringer, og rapportere spenningen.",
+        "Fjerne intervjuene.",
+        "Gjennomsnittliggjøre intervjusitatene uten kodingsgrunnlag."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Motstrid krever metodisk undersøkelse, ikke automatisk avvisning.",
+        "Selektiv utelatelse gir et misvisende bilde.",
+        "Ulike datatyper kan ikke slås sammen vilkårlig."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_8",
+      "module_id": "metode",
+      "stage": "Manglende dekning",
+      "prompt": "Manglende dekning – Verken spørreskjema eller intervjuer inneholder informasjon om et seksmånedersutfall. Hva er riktig?",
+      "options": [
+        "Begge kilder beviser null effekt.",
+        "Konkludere med at dette utfallet ikke er belyst.",
+        "Intervjuene motsier spørreskjemaet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen måling er ikke bevis for null effekt.",
+        "Manglende dekning må rapporteres som begrensning.",
+        "Det foreligger ikke motstridende funn."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_9",
+      "module_id": "metode",
+      "stage": "Integrert slutning",
+      "prompt": "Integrert slutning – En studie har upresis kvantitativ effekt og intervjuer om opplevd nytte. Hva er forsvarlig?",
+      "options": [
+        "Intervjuene gjør effekten statistisk signifikant.",
+        "Opplevd nytte beviser årsakssammenheng.",
+        "Beholde usikkerheten i effektestimatet og bruke intervjuene til å belyse erfaringer og mulige hypoteser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Kvalitative funn endrer ikke p-verdien.",
+        "Opplevelser alene etablerer ikke effekt.",
+        "Integrasjonen bør bevare begge datakildenes begrensninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchMixedStatus(qualitative,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_mixed_v1"&&exam.research==="mixed_methods"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&qualitative?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchMixedStatus(){return academyResearchMixedStatus(getAcademyResearchQualitativeStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchMixedExam());}
+  function renderAcademyResearchMixed(){
+    const status=getAcademyResearchMixedStatus(),d=academyResearchMixedData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-mixed-detail><h3>Mixed Methods-laboratorium</h3><p>Undervisningsutkast. Alle tall og intervjuer er konstruerte. Radene illustrerer forskjellige delspørsmål i et fiktivt læringsprosjekt, ikke faktiske empiriske resultater.</p><section><h4>Velg forskningsdesign</h4><label>Metoderekkefølge<select data-rm-design>${d.designs.map(x=>`<option value="${x.id}">${escapeHtml(x.title)}</option>`).join("")}</select></label><div data-rm-design-result aria-live="polite"></div><p>Designvalget endrer den pedagogiske beskrivelsen, ikke de faste eksempeldataene nedenfor.</p></section><section><h4>Sammenstillingsmatrise (joint display)</h4><p>Sammenlign datakildene innen hvert delspørsmål. Klassifiseringen er et undervisningseksempel: i faktisk forskning må integrerte fortolkninger begrunnes og kan være flertydige.</p><details><summary>Integrasjonskategorier</summary>${d.relations.map(r=>`<p><strong>${escapeHtml(r.title)}</strong> – ${escapeHtml(r.description)}</p>`).join("")}</details><div style="overflow-x:auto"><table><thead><tr><th scope="col">Tema</th><th scope="col">Kvantitativt funn</th><th scope="col">Kvalitativt funn</th><th scope="col">Integrasjon</th></tr></thead><tbody>${d.rows.map(r=>`<tr data-rm-row="${r.id}"><th scope="row">${escapeHtml(r.topic)}</th><td>${escapeHtml(r.quant)}</td><td>${escapeHtml(r.qual)}</td><td><label>Relasjon for ${escapeHtml(r.topic)}<select data-rm-relation><option value="">Velg</option>${d.relations.map(x=>`<option value="${x.id}">${escapeHtml(x.title)}</option>`).join("")}</select></label><div data-rm-feedback aria-live="polite"></div></td></tr>`).join("")}</tbody></table></div><p data-rm-progress role="status"></p><button type="button" class="psychology-room-back" data-rm-reset>Nullstill matrisen</button></section><section><h4>Integrert slutning</h4><p data-rm-synthesis>Velg en relasjon i alle fire rader for å vise eksempel på en samlet fortolkning.</p><p>Ingen enkelt datakilde får automatisk forrang. Integrasjonen må ta hensyn til både kvantitativ usikkerhet og kvalitativ kontekst. Ingen øvingssvar eller data lagres.</p></section><button type="button" class="psychology-room-primary" data-rm-exam>${status.passed?"Repeter metodeprøven →":"Start metodeprøven →"}</button>${status.passed?'<p data-rm-proof>Mixed Methods-merke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    function design(){const v=d.designs.find(x=>x.id===document.querySelector("[data-rm-design]").value);document.querySelector("[data-rm-design-result]").innerHTML=`<p><strong>${escapeHtml(v.order)}</strong></p><p>${escapeHtml(v.description)}</p><p>${escapeHtml(v.question)}</p>`;}
+    function update(){
+      const fields=[...document.querySelectorAll("[data-rm-row]")],selected=Object.fromEntries(fields.map(f=>[f.dataset.rmRow,f.querySelector("[data-rm-relation]").value])),v=researchMixedSelection(d,selected);
+      if(!v)return;
+      fields.forEach((field,i)=>{const row=v.rows[i],r=d.rows[i];field.querySelector("[data-rm-feedback]").innerHTML=row.chosen?`<p>${row.match?"Samsvarer med eksempelanalysen.":"Eksempelanalysen velger "+escapeHtml(d.relations.find(x=>x.id===r.relation).title)+"."} ${escapeHtml(row.why)}</p><p><strong>Begrensning:</strong> ${escapeHtml(row.limit)}</p>`:"";});
+      document.querySelector("[data-rm-progress]").textContent=v.covered+" av "+d.rows.length+" rader vurdert";
+      document.querySelector("[data-rm-synthesis]").textContent=v.covered===d.rows.length?"Eksempel: Gjenhenting kan synliggjøre kunnskapshull, men det observerte prestasjonsestimatet er usikkert. Tid og vurderingspress varierer og kan belyse gjennomførbarheten. Motstridende erfaringer bør undersøkes, og seksmånedersutfall er ikke belyst. Dette er en fortolkning av fiktive data, ikke empirisk evidens.":"Velg en relasjon i alle fire rader for å vise eksempel på en samlet fortolkning.";
+    }
+    document.querySelector("[data-rm-design]").addEventListener("change",design);
+    document.querySelectorAll("[data-rm-relation]").forEach(s=>s.addEventListener("change",update));
+    document.querySelector("[data-rm-reset]").addEventListener("click",()=>{document.querySelectorAll("[data-rm-relation]").forEach(s=>s.value="");update();});
+    document.querySelector("[data-rm-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchMixedExam(),"research-mixed"));
+    design();update();
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="mixed_methods")return exam.id===academyResearchMixedExam().id&&getAcademyResearchMixedStatus().unlocked;
     if(exam.research==="qualitative_lab")return exam.id===academyResearchQualitativeExam().id&&getAcademyResearchQualitativeStatus().unlocked;
     if(exam.research==="analysis_workshop")return exam.id===academyResearchAnalysisExam().id&&getAcademyResearchAnalysisStatus().unlocked;
     if(exam.research==="advanced_lab")return exam.id===academyResearchLabExam().id&&getAcademyResearchLabStatus().unlocked;
@@ -4795,9 +5087,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-mixed]")?.addEventListener("click",renderAcademyResearchMixed);
     document.querySelector("[data-open-research-qualitative]")?.addEventListener("click",renderAcademyResearchQualitative);
     document.querySelector("[data-open-research-analysis]")?.addEventListener("click",renderAcademyResearchAnalysis);
     document.querySelector("[data-open-research-lab]")?.addEventListener("click",renderAcademyResearchLab);
@@ -6207,9 +6500,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -8155,6 +8448,7 @@
     getAcademyResearchLabStatus,
     getAcademyResearchAnalysisStatus,
     getAcademyResearchQualitativeStatus,
+    getAcademyResearchMixedStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
