@@ -3254,6 +3254,360 @@
         "editorial_state": "draft_not_independently_reviewed"
       }
     ]
+  },
+  {
+    "id": "specialization_final_social",
+    "specialization": "social",
+    "title": "Sosialpsykologi",
+    "questions": [
+      {
+        "id": "social_final_01",
+        "module_id": "sosial",
+        "prompt": "I et forsøk følger 18 av 30 deltakere flertallet offentlig, men bare 8 av 30 når svarene er anonyme. Gruppene er tilfeldig fordelt. Hva er den mest avgrensede tolkningen?",
+        "options": [
+          "Alle som fulgte flertallet offentlig, endret sin private oppfatning.",
+          "Anonyme svar er nødvendigvis upåvirket av gruppen.",
+          "Svarenes offentlighet kan påvirke konformitet; forskjellen alene viser ikke om privat overbevisning har endret seg."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Offentlig tilslutning er ikke et direkte mål på privat overbevisning.",
+          "Sosial påvirkning kan forekomme også ved private svar.",
+          "Resultatet belyser en situasjonsbetingelse, ikke hver enkelt deltakers motiv."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_02",
+        "module_id": "fordypning_grupper",
+        "prompt": "Et forsøk varierer både gruppetilhørighet og flertallsstørrelse. Flertallets størrelse har større virkning når det tilhører egen gruppe. Hva viser dette mønsteret?",
+        "options": [
+          "En mulig interaksjon mellom gruppetilhørighet og flertallsstørrelse i den undersøkte situasjonen.",
+          "Flertallsstørrelsen har samme virkning uavhengig av gruppetilhørighet.",
+          "Alle deltakerne har fått en ny varig personlighetsegenskap."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Et samspill innebærer at virkningen av én betingelse varierer med den andre.",
+          "Det beskrevne mønsteret er nettopp en forskjell i virkningen.",
+          "En situasjonseffekt etablerer ikke varig trekkendring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_03",
+        "module_id": "fordypning_stigma",
+        "prompt": "Et fiktivt opptakssystem krever ett ekstra dokument fra én sosial kategori. Ansatte rapporterer ingen negative holdninger. Hvilken undersøkelse er mest relevant for strukturelt stigma?",
+        "options": [
+          "Avslutte undersøkelsen fordi ansatte rapporterer nøytrale holdninger.",
+          "Kartlegge hvordan regelen praktiseres, hvilke grupper den berører, og om den skaper dokumenterte forskjeller i adgang.",
+          "Bruke ansattes gruppesympati som eneste mål på faktisk opptak."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Fravær av negative utsagn utelukker ikke systematiske hindringer.",
+          "Institusjonelle hindringer kan undersøkes uavhengig av uttrykte holdninger.",
+          "Sympatimål kan ikke erstatte data om faktiske beslutninger."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_04",
+        "module_id": "fordypning_ensomhet",
+        "prompt": "En forening får dobbelt så mange ukentlige møteplasser, men deltakernes opplevde fortrolighet er uendret. Hvilken konklusjon er best?",
+        "options": [
+          "Alle deltakerne har blitt mindre ensomme fordi møteplassene er flere.",
+          "Uendret fortrolighet beviser at ingen nye kontakter ble etablert.",
+          "Kontaktmulighetene har økt, men det er ikke dokumentert bedring i den målte relasjonelle erfaringen."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Antall møteplasser kan ikke erstatte ensomhetsmål.",
+          "Uendret subjektiv erfaring utelukker ikke nye kontakter.",
+          "Nettverksmuligheter og opplevd nærhet er forskjellige størrelser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_05",
+        "module_id": "fordypning_attribusjon",
+        "prompt": "Observatører vurderer en medarbeiders feil etter å ha sett enten en kort eller en utfyllende situasjonsbeskrivelse. Hva må forskerne registrere for å skille attribusjon fra moralsk vurdering?",
+        "options": [
+          "Separate svar om tilskrevet årsak og om vurdering av handlingen eller personen.",
+          "Bare en samlet skår for hvor negativt medarbeideren vurderes.",
+          "Bare hvor mange ord situasjonsbeskrivelsen inneholder."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Årsakstilskrivning og evaluering er forskjellige forskningsutfall.",
+          "En samlet negativitetsskår skiller ikke forklaring fra vurdering.",
+          "Tekstlengde viser ikke hvordan observatørene fortolker hendelsen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_06",
+        "module_id": "fordypning_medvirkning",
+        "prompt": "En organisasjon registrerer at alle nye medlemmer har signert en deltakeravtale. Hvordan kan forskeren vurdere om medlemmene faktisk har innflytelse?",
+        "options": [
+          "Telle underskrifter og bruke antallet som fullstendig mål på medvirkning.",
+          "Undersøke tilgjengelige alternativer, forståelse av informasjonen og dokumenterte spor av innflytelse over beslutninger.",
+          "Spørre bare organisasjonens ledelse om hvor godt systemet fungerer."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Underskrift dokumenterer ikke alene innflytelse eller forståelse.",
+          "Reell deltakelse må undersøkes utover formell registrering.",
+          "Ledelsens erfaringer kan ikke erstatte deltakernes perspektiver."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_07",
+        "module_id": "fordypning_trekk",
+        "prompt": "Personer med lignende skårer på et trekkmål endrer samarbeidsvalg etter tilfeldig gruppeinndeling. Hva er mest forsvarlig?",
+        "options": [
+          "Trekkmålet har dermed ingen validitet til noe formål.",
+          "Gruppeinndelingen må ha endret deltakernes personlighet permanent.",
+          "De målte trekkene er ikke en uttømmende forklaring; gruppesituasjonen kan bidra til variasjonen i valgene."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Et situasjonsfunn avviser ikke all mulig bruk av et trekkmål.",
+          "Endret valg dokumenterer ikke en permanent trekkendring.",
+          "Individuelle forskjeller og situasjonsvirkninger kan eksistere samtidig."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_08",
+        "module_id": "sosial",
+        "prompt": "En forsker vil skille tilpasning til flertallet fra læring av informasjon som flertallet faktisk har. Hvilken sammenligning er mest informativ?",
+        "options": [
+          "Variere flertallets informasjonsgrunnlag og sosialt svarpress uavhengig, og undersøke senere private vurderinger.",
+          "Gi alle grupper identisk svarpress og ulike helt uvedkommende oppgaver.",
+          "Registrere bare hvor mange som gjentar flertallets svar."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Uavhengig variasjon og private vurderinger kan belyse konkurrerende påvirkningsprosesser.",
+          "Oppgaveforskjeller kan gjøre resultatene lite sammenlignbare.",
+          "Samme offentlige svar kan ha ulike begrunnelser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_09",
+        "module_id": "fordypning_stigma",
+        "prompt": "En undersøkelse av en ny møteplass intervjuer bare medlemmer som fullførte en krevende registrering. Hvilket problem er særlig viktig?",
+        "options": [
+          "Alle som ikke ble intervjuet, må ha opplevd nøyaktig samme stigma.",
+          "Personer som ble hindret av registreringen kan være utelatt, slik at studien undervurderer barrierer for adgang.",
+          "Utvalget er nødvendigvis representativt fordi medlemmene ble intervjuet grundig."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Manglende data gir ikke grunnlag for å fastsette alle utelattes erfaringer.",
+          "Seleksjon ved adgang kan begrense hvilke erfaringer datamaterialet representerer.",
+          "Grundige intervjuer opphever ikke selektiv rekruttering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_10",
+        "module_id": "fordypning_grupper",
+        "prompt": "Et inkluderingsprosjekt reduserer negative holdninger mellom to grupper, men forskjeller i tildelte verv vedvarer. Hva bør en videre studie undersøke?",
+        "options": [
+          "Bare den nye holdningsskåren, som bevis på at alle forskjeller er borte.",
+          "Bare hvem som har verv, som direkte mål på hver enkelt persons holdninger.",
+          "Både endringer i gruppeidentifikasjon og holdninger samt prosedyrer, beslutninger og faktiske muligheter for verv."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Holdningsbedring dokumenterer ikke lik tilgang.",
+          "Fordeling av verv identifiserer ikke uten videre individuelle holdninger.",
+          "En syntese må holde psykologiske prosesser og institusjonelle konsekvenser analytisk atskilt."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_personality",
+    "specialization": "personality",
+    "title": "Personlighetspsykologi",
+    "questions": [
+      {
+        "id": "personality_final_01",
+        "module_id": "fordypning_trekk",
+        "prompt": "To personer skårer henholdsvis 49 og 51 på en kontinuerlig trekkdimensjon. Et skjema deler dem i hver sin kategori ved 50. Hva bør forskeren være særlig oppmerksom på?",
+        "options": [
+          "Kategorigrensen kan overdrive en liten forskjell; måleusikkerhet og begrunnelse for grensen må undersøkes.",
+          "Personene tilhører nødvendigvis to naturlig atskilte personlighetstyper.",
+          "En forskjell på to poeng har alltid samme praktiske betydning i alle sammenhenger."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Kontinuerlige dimensjoner blir ikke naturlige kategorier bare ved at en grense innføres.",
+          "Et administrativt skille dokumenterer ikke to naturlige typer.",
+          "Betydningen av forskjellen avhenger av måling og formål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_02",
+        "module_id": "metode",
+        "prompt": "Et nytt trekkspørreskjema gir svært like skårer ved gjentakelse, men skårene følger leseforståelsen tettere enn relevante trekkmål. Hva bør undersøkes?",
+        "options": [
+          "Om stabiliteten alene er nok til å bekrefte trekkfortolkningen.",
+          "Om den tilsiktede tolkningen av skårene har validitetsproblemer til tross for stabilitet.",
+          "Om instrumentet bør få høyere skårgrense for å gjøre validitet unødvendig."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Stabile skårer er ikke tilstrekkelig validitetsevidens.",
+          "Reliabilitet utelukker ikke at instrumentet systematisk måler noe annet enn tilsiktet.",
+          "En grenseverdi løser ikke nødvendigvis et problem med måleinnhold."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_03",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To vurderere er enige om en personkategori, mens det underliggende trekkmålet viser stor variasjon innen kategorien. Hvilket skille er vesentlig?",
+        "options": [
+          "Høy enighet betyr at alle innen kategorien må ha identiske trekk.",
+          "Variasjon innen gruppen beviser at vurdererne ikke fulgte samme regler.",
+          "Enighet om kategoriregler sier ikke alene at kategorien representerer en homogen trekkgruppe."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Kategorisamsvar innebærer ikke likhet på alle trekk.",
+          "Vurderere kan være enige selv om gruppen er heterogen.",
+          "Klassifikasjon og dimensjonsmåling besvarer ulike spørsmål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_04",
+        "module_id": "fordypning_trekk",
+        "prompt": "En person viser et forholdsvis stabilt mønster i sosial aktivitet over mange uker, men er stille i et ukjent møte. Hvordan kan dette forstås i et trekkperspektiv?",
+        "options": [
+          "Trekk beskriver relativt stabile tendenser på tvers av observasjoner, ikke identisk handling i hver situasjon.",
+          "Det stille møtet motbeviser hele det tidligere mønsteret.",
+          "Den tidligere skåren gjør situasjonsinformasjonen overflødig."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Stabilitet i en tendens er forenlig med situasjonsvariasjon.",
+          "En enkelt observasjon kan ikke oppheve et helt observasjonsgrunnlag.",
+          "Situasjonen kan bidra til å forklare den konkrete handlingen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_05",
+        "module_id": "fordypning_grupper",
+        "prompt": "En forsker ønsker å vite om sammenhengen mellom ekstraversjon og deltakelse varierer med gruppens normer. Hvilket opplegg er best?",
+        "options": [
+          "Måle trekk bare etter oppgaven og anta at gruppen ikke påvirker svarene.",
+          "Måle trekk før oppgaven, variere gruppenormer og analysere om sammenhengen med deltakelse endres mellom betingelser.",
+          "Slå normer og trekk sammen til én skår før analysen."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Tidsrekkefølgen blir uklar ved bare en etterfølgende måling.",
+          "Separate mål og sammenlignbare situasjoner gjør en interaksjon etterprøvbar.",
+          "En samleskår skjuler hvilke bidrag som undersøkes."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_06",
+        "module_id": "fordypning_humanisme",
+        "prompt": "Et prosjekt undersøker hvordan deltakere beskriver egne verdier og opplevd mening, samtidig som det registrerer trekkprofiler. Hvorfor kan begge datatypene være nyttige?",
+        "options": [
+          "Trekkprofiler gjør subjektive erfaringer metodisk irrelevante.",
+          "Opplevd mening gir automatisk en fullstendig femfaktorprofil.",
+          "Trekkprofiler kan beskrive individuelle tendenser, mens erfaringsdata belyser hvordan deltakerne forstår sitt eget liv."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Trekkmåling er ikke en uttømmende beskrivelse av erfaring.",
+          "Mening kan ikke uten videre oversettes til fem trekkdimensjoner.",
+          "Perspektivene har ulike begreper og kan gi utfyllende kunnskap."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_07",
+        "module_id": "fordypning_identitet",
+        "prompt": "En person beskriver stabile interesser, men endrer utdanningsmessige forpliktelser etter langvarig utforskning. Hvilket skille er relevant?",
+        "options": [
+          "Relativt stabile personlighetstendenser og endring i identitetsforpliktelser må undersøkes med ulike mål.",
+          "Enhver endret forpliktelse dokumenterer endring i alle personlighetstrekk.",
+          "Stabile interesser innebærer at identitetsutviklingen har opphørt."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Identitet og trekk er ikke samme konstruksjon.",
+          "Et utdanningsvalg etablerer ikke en fullstendig trekkendring.",
+          "Stabilitet på ett område utelukker ikke utvikling på et annet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_08",
+        "module_id": "sosial",
+        "prompt": "Deltakere med ulike trekkprofiler viser like stor økning i offentlig tilslutning når svarene blir synlige for gruppen. Hva er best begrunnet?",
+        "options": [
+          "Trekkprofiler er identiske fordi svarendringen er like stor.",
+          "En situasjonsvirkning er forenlig med individuelle forskjeller, selv om den målte økningen er lik mellom trekkgruppene.",
+          "Offentlig svarendring beviser at privat overbevisning er lik hos alle."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Lik endring kan oppstå fra ulike utgangsnivåer.",
+          "Like situasjonsvirkninger innebærer ikke identiske personer eller utgangspunkt.",
+          "Offentlig respons gir ikke fullstendig informasjon om privat vurdering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_09",
+        "module_id": "metode",
+        "prompt": "Et trekkmål skal sammenlignes mellom to språkgrupper. Ett spørsmål forstås forskjellig i gruppene. Hva er den mest relevante metodiske oppfølgingen?",
+        "options": [
+          "Tolke alle skårforskjeller som reelle trekkforskjeller.",
+          "Fjerne språkopplysninger fra datasettet slik at problemet forsvinner.",
+          "Undersøke om spørsmålene og skårenes betydning er tilstrekkelig sammenlignbare før gruppesnitt tolkes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Språklige forskjeller kan påvirke skårene uavhengig av trekket.",
+          "Å fjerne variabelen løser ikke et problem med instrumentet.",
+          "Målesammenlignbarhet er nødvendig for en begrunnet sammenligning av trekk."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_10",
+        "module_id": "fordypning_trekk",
+        "prompt": "Et forskningsprogram vil forene trekkperspektiver, gruppeprosesser og subjektiv selvforståelse. Hvilken strategi gir den mest etterprøvbare syntesen?",
+        "options": [
+          "Definere separate mål for trekk, situasjon og erfaring, og teste på forhånd spesifiserte sammenhenger på tvers av flere situasjoner.",
+          "Tolke alle observasjoner gjennom én samlet personlighetsetikett.",
+          "Bruke én selvbeskrivelse som bevis for alle tre forklaringsnivåer."
+        ],
+        "correct": 0,
+        "feedback": [
+          "En syntese beholder begrepsskiller og gjør forbindelser mellom dem testbare.",
+          "En etikett kan skjule alternative forklaringer.",
+          "En enkelt selvbeskrivelse gir ikke evidens for alle mekanismer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
   }
 ];
   }
