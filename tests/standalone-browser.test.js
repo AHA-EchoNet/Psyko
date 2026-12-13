@@ -937,6 +937,21 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rph-proof]').count(),1);
     assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchPhilosophyStatus().passed),true);
     await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-philosophy]').innerText(),/Vitenskapsteorimerke oppnådd/);
+    await page.locator('[data-open-research-theory]').click();assert.ok(await page.locator('[data-rth-exam]').isDisabled());
+    for(const [topic,keys] of [['memory',[0,1,2,0,1]],['social',[1,2,0,1,2]],['attention',[2,0,1,2,0]]]){
+      await page.locator('[data-rth-topic]').selectOption(topic);assert.ok(await page.locator('[data-rth-exam]').isDisabled());
+      for(const [i,k] of keys.entries())await page.locator('[data-rth-step="'+i+'"][data-rth-choice="'+k+'"]').click();
+      assert.match(await page.locator('[data-rth-score]').innerText(),/5 av 5/);assert.equal(JSON.parse(await page.locator('[data-rth-json]').inputValue()).topic,topic);
+    }
+    await page.locator('[data-rth-run]').click();assert.match(await page.locator('[data-rth-prediction]').innerText(),/Forskjellige prediksjoner/);assert.ok(await page.locator('[data-rth-exam]').isDisabled());
+    await page.locator('[data-rth-a]').selectOption('1');await page.locator('[data-rth-run]').click();assert.match(await page.locator('[data-rth-prediction]').innerText(),/Like prediksjoner/);
+    await page.locator('[data-rth-exam]').click();const theoryForm=page.locator('#academy-exam-form');
+    assert.equal(await theoryForm.locator('[data-exam-question]').count(),9);await theoryForm.locator('[data-question-all]').click();
+    for(let i=0;i<9;i++)await theoryForm.locator('input[name="exam_'+i+'"][value="'+(i%3)+'"]').check();
+    await theoryForm.locator('button[type="submit"]').click();assert.match(await page.locator('[data-exam-pass]').innerText(),/Forskningsprøven er bestått og lagret/);
+    await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rth-proof]').count(),1);
+    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchTheoryStatus().passed),true);
+    await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-theory]').innerText(),/Teoriutviklingsmerke oppnådd/);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-specializations]').click();
