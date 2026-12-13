@@ -1,0 +1,795 @@
+{
+  "source": "data/psychology/psykoakademiet.json",
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "target": "data/psychology/locales/pt/academy-modules.json",
+  "locale": "pt",
+  "editorial_state": "draft_not_independently_reviewed",
+  "entries": [
+    {
+      "module_id": "fordypning_atferd",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_atferd_transfer_02",
+        "prompt": "Em um experimento fictício, acrescentam-se pontos após uma ação, e a ação se torna menos frequente. Como descrever a consequência na análise operante?",
+        "options": [
+          "Como uma possível consequência punitiva; sua função depende da diminuição observada.",
+          "Como reforçamento positivo, porque são acrescentados pontos.",
+          "Como reforçamento negativo, porque a ação se torna menos frequente."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O reforçamento aumenta a ocorrência da ação, enquanto a punição a reduz. A mera apresentação de um estímulo não basta para caracterizar reforçamento.",
+          "Reveja a distinção apresentada no módulo. O reforçamento aumenta a ocorrência da ação, enquanto a punição a reduz. A mera apresentação de um estímulo não basta para caracterizar reforçamento.",
+          "Reveja a distinção apresentada no módulo. O reforçamento aumenta a ocorrência da ação, enquanto a punição a reduz. A mera apresentação de um estímulo não basta para caracterizar reforçamento."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_atferd",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_atferd_critical_02",
+        "prompt": "Um experimentador chama uma recompensa em pontos de reforçamento, mas a ação em questão se torna menos frequente. Qual avaliação é mais precisa?",
+        "options": [
+          "Investigar se a apresentação de pontos realmente contribuiu para a diminuição; a função é determinada pela mudança da ação.",
+          "Manter a denominação de reforçamento porque a intenção era recompensar.",
+          "Classificar todas as consequências acrescentadas como reforçamento positivo."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A função da consequência deve ser avaliada com base na mudança comportamental observada e nas condições.",
+          "A intenção do experimentador não determina a função.",
+          "A apresentação descreve a forma; é necessário investigar também a direção da mudança comportamental."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_atferd",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_atferd_critical_03",
+        "prompt": "Uma ação aumenta após a introdução de uma consequência. Ao mesmo tempo, as instruções se tornam mais claras. Qual controle fortaleceria uma análise funcional?",
+        "options": [
+          "Medir apenas o grau de satisfação do experimentador com o resultado.",
+          "Manter as instruções constantes e verificar se a mudança comportamental se repete quando a condição de consequência é variada.",
+          "Atribuir todo o aumento à consequência porque ela foi registrada por último."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A satisfação não revela qual condição influenciou o comportamento.",
+          "A variação controlada pode ajudar a distinguir a consequência do efeito das instruções.",
+          "A proximidade temporal, isoladamente, não constitui evidência causal suficiente."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_atferd",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_atferd_comparison_01",
+        "prompt": "Um estudante aprende uma solução observando outra pessoa e depois a repete quando suas próprias tentativas produzem determinado resultado. Como a análise operante e a aprendizagem social se distinguem?",
+        "options": [
+          "A aprendizagem social pode esclarecer a observação do modelo, enquanto a análise operante pode esclarecer a influência das próprias consequências sobre ações posteriores.",
+          "Ambas exigem que o estudante receba primeiro uma consequência reforçadora.",
+          "A análise operante e a aprendizagem social não podem esclarecer a mesma sequência de ações."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A observação e as próprias consequências podem contribuir em diferentes etapas.",
+          "A aprendizagem por observação nem sempre pressupõe consequências próprias anteriores.",
+          "Vários processos podem integrar a mesma trajetória."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "target_theory": "sosial_laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_atferd",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_atferd_comparison_02",
+        "prompt": "Em um experimento, observar uma demonstração aumenta o número de ações iniciais corretas. Posteriormente, a repetição aumenta apenas entre aqueles que recebem determinada consequência. O que esse padrão sustenta?",
+        "options": [
+          "Somente as consequências posteriores podem explicar a diferença nas ações iniciais que ocorreram antes de elas serem apresentadas.",
+          "A observação pode ter contribuído para a execução inicial, enquanto as próprias consequências podem ter influenciado a frequência posterior das ações.",
+          "A aprendizagem inicial decorre necessariamente do mesmo processo que toda repetição posterior."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma consequência posterior não explica automaticamente uma diferença anterior entre grupos.",
+          "A ordem temporal e as diferentes condições esclarecem processos distintos de aprendizagem.",
+          "Os dois resultados não justificam equiparar os mecanismos."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "target_theory": "sosial_laring",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_atferd",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_atferd_comparison_03",
+        "prompt": "Um pesquisador quer investigar se observar um modelo permite aos participantes aprender mais rapidamente quais ações produzem determinadas consequências. Como testar essa relação?",
+        "options": [
+          "Dar acesso à condição de consequência apenas ao grupo que observa o modelo.",
+          "Registrar apenas a última ação após uma sessão longa.",
+          "Variar independentemente a demonstração e as condições de consequência e acompanhar tanto a execução inicial quanto a curva de aprendizagem."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Condições confundidas dificultam distinguir as duas contribuições.",
+          "Uma observação final não mostra como as ações se desenvolveram.",
+          "A variação independente e as medidas repetidas podem esclarecer a interação entre observação e aprendizagem operante."
+        ],
+        "source_module_id": "fordypning_atferd",
+        "target_theory": "sosial_laring",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_transfer_02",
+        "prompt": "Um participante mantém o desempenho linguístico em uma tarefa dupla, mas recorda menos números. O que o pesquisador deve incluir na análise?",
+        "options": [
+          "Apenas a tarefa linguística, porque permanece inalterada.",
+          "Ambas as tarefas, porque os participantes podem ter priorizado a linguagem em detrimento dos números.",
+          "Apenas o escore total, porque a distribuição entre as tarefas não importa."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. O desempenho nas duas tarefas é importante para avaliar a distribuição de recursos e explicações alternativas.",
+          "O desempenho nas duas tarefas é importante para avaliar a distribuição de recursos e explicações alternativas.",
+          "Reveja a distinção apresentada no módulo. O desempenho nas duas tarefas é importante para avaliar a distribuição de recursos e explicações alternativas."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_critical_02",
+        "prompt": "Um modelo de memória de trabalho e um modelo geral de atenção explicam os mesmos resultados em uma tarefa dupla. Qual seria um próximo passo informativo?",
+        "options": [
+          "Repetir apenas a tarefa que ambos os modelos já explicam.",
+          "Escolher o modelo com o maior número de componentes nomeados.",
+          "Derivar previsões distintas dos modelos e testá-las com tarefas que variem as demandas de memória e de atenção."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A replicação pode fortalecer o achado sem distinguir os modelos.",
+          "O número de componentes não determina o poder explicativo empírico.",
+          "Um teste de modelos é mais informativo quando as teorias preveem padrões diferentes."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_critical_03",
+        "prompt": "Um participante apresenta desempenho baixo em uma tarefa de memória verbal em uma língua menos familiar. O que o pesquisador deve fazer antes de interpretar o escore como um problema de memória?",
+        "options": [
+          "Investigar a compreensão da língua e comparar o desempenho com tarefas alternativas pertinentes.",
+          "Interpretar um único escore como medida direta de um componente de memória comprometido.",
+          "Excluir a variável linguística da análise porque o teste é denominado tarefa de memória."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O desempenho na tarefa depende de mais processos do que o componente teórico.",
+          "Um único escore não fornece uma explicação causal inequívoca.",
+          "O nome do teste não exclui exigências linguísticas não pretendidas."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_comparison_01",
+        "prompt": "Um estudante apresenta desempenho inferior enquanto mantém números na memória, mas recorda bem o conteúdo uma semana depois. Qual distinção entre as teorias é pertinente?",
+        "options": [
+          "O modelo de memória de trabalho prevê necessariamente resultados idênticos em todos os testes posteriores.",
+          "O modelo de memória de trabalho esclarece demandas simultâneas de processamento, enquanto a pesquisa sobre recuperação esclarece o acesso posterior ao conhecimento.",
+          "A pesquisa sobre recuperação trata apenas de manter números disponíveis no momento."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma tarefa simultânea não determina, por si só, a retenção de longo prazo.",
+          "O desempenho sob carga e a retenção posterior são resultados distintos.",
+          "A pesquisa sobre recuperação também investiga a aprendizagem ao longo de intervalos temporais."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "target_theory": "hukommelse_gjenhenting",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_comparison_02",
+        "prompt": "Em um experimento, uma tarefa numérica simultânea reduz o desempenho durante a aprendizagem. Entretanto, um teste posterior de memória não revela diferença demonstrada entre os grupos. Qual conclusão é mais defensável?",
+        "options": [
+          "O achado sustenta uma diferença de desempenho sob demandas simultâneas, mas não demonstra uma diferença correspondente na recuperação posterior.",
+          "O modelo de memória de trabalho foi refutado porque os escores posteriores não diferem.",
+          "A pesquisa sobre recuperação prova que a tarefa numérica não afetou nenhum processo."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As medidas investigam processos e momentos diferentes.",
+          "Uma hipótese sobre memória de trabalho pode ser pertinente mesmo quando a retenção posterior não difere.",
+          "Já foi observada uma diferença durante a aprendizagem."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "target_theory": "hukommelse_gjenhenting",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_arbeidsminne",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_arbeidsminne_comparison_03",
+        "prompt": "Um projeto investiga se uma carga elevada de memória simultânea altera o benefício da prática posterior de recuperação. Qual delineamento investiga essa interação?",
+        "options": [
+          "Fazer com que todos os participantes sob carga elevada apenas releiam e todos sob carga baixa pratiquem a recuperação.",
+          "Variar independentemente a carga de memória durante a aprendizagem e a forma de prática posterior, medindo tanto o desempenho na tarefa quanto a memória em um teste posterior.",
+          "Medir apenas o número de algarismos recordados durante a aprendizagem."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Quando as condições sempre ocorrem juntas, seus efeitos não podem ser distinguidos.",
+          "Um delineamento fatorial distingue as contribuições do processamento em curso e da forma de prática posterior.",
+          "A tarefa numérica, por si só, não mede a retenção posterior do conteúdo aprendido."
+        ],
+        "source_module_id": "fordypning_arbeidsminne",
+        "target_theory": "hukommelse_gjenhenting",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_motivasjon_transfer_02",
+        "prompt": "Um estudante pratica uma tarefa pouco interessante porque reconhece pessoalmente seu valor. O que isso ilustra?",
+        "options": [
+          "Toda atividade que não é prazerosa deve ser determinada por pressão externa.",
+          "Autodeterminação significa que a atividade é intrinsecamente motivada em todos os casos.",
+          "A motivação extrínseca pode ser mais autodeterminada quando a atividade é percebida como significativa."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. A teoria da autodeterminação distingue diferentes formas de motivação extrínseca do interesse pela própria atividade.",
+          "Reveja a distinção apresentada no módulo. A teoria da autodeterminação distingue diferentes formas de motivação extrínseca do interesse pela própria atividade.",
+          "A teoria da autodeterminação distingue diferentes formas de motivação extrínseca do interesse pela própria atividade."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_motivasjon_critical_02",
+        "prompt": "Um estudo mede a autonomia contando quantas opções são oferecidas aos estudantes. Qual é a limitação mais importante?",
+        "options": [
+          "A autonomia só pode ser medida eliminando toda a estrutura do ensino.",
+          "O número de opções não equivale necessariamente à percepção de que a ação é escolhida e assumida pela própria pessoa.",
+          "Muitas opções demonstram automaticamente motivação intrínseca elevada."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma estrutura clara pode ser compatível com a autonomia.",
+          "A autonomia diz respeito à autodeterminação percebida; a quantidade de opções é um possível indicador ambiental.",
+          "As possibilidades de escolha e a qualidade da motivação são construtos diferentes."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_motivasjon_critical_03",
+        "prompt": "Um questionário de participação voluntária indica que estudantes que percebem apoio também relatam maior motivação. Qual investigação adicional fortaleceria uma hipótese causal?",
+        "options": [
+          "Interpretar a associação como prova suficiente de que o apoio funciona igualmente para todos.",
+          "Usar as notas como único substituto da medida de motivação.",
+          "Variar uma condição concreta de apoio em circunstâncias comparáveis e medir a motivação ao longo do tempo."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A autoseleção e outros fatores podem influenciar a associação.",
+          "As notas não medem diretamente a qualidade da motivação.",
+          "Um delineamento controlado pode ajudar a distinguir o efeito do apoio de explicações alternativas."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_motivasjon_comparison_01",
+        "prompt": "Uma estudante acredita ser capaz de resolver uma tarefa, mas sente que a realiza sob pressão. Como descrever isso segundo a autoeficácia e a teoria da autodeterminação?",
+        "options": [
+          "A autoeficácia elevada prova que a motivação é autodeterminada.",
+          "A baixa autonomia significa que a estudante necessariamente não possui as habilidades necessárias.",
+          "Uma expectativa elevada de êxito na tarefa pode coexistir com baixa autonomia percebida."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A confiança na própria capacidade de execução não determina por que se age.",
+          "A pressão percebida não é uma medida direta de habilidade.",
+          "A expectativa de êxito e a percepção de assumir a própria ação são dimensões distintas."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "target_theory": "sosial_laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_motivasjon_comparison_02",
+        "prompt": "Uma intervenção que oferece opções aumenta a autonomia percebida, enquanto a expectativa de êxito na tarefa permanece inalterada. Como interpretar isso à luz das duas teorias?",
+        "options": [
+          "A teoria da autodeterminação exige que a autoeficácia sempre aumente na mesma medida que a autonomia.",
+          "A autoeficácia aumentou porque os estudantes percebem maior liberdade de escolha.",
+          "O resultado revela uma mudança na dimensão de autonomia medida, sem mudança demonstrada na autoeficácia específica da tarefa."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Os conceitos das teorias não são idênticos e não precisam covariar perfeitamente.",
+          "A liberdade de escolha não é um indicador direto da expectativa de êxito.",
+          "A autonomia e a expectativa de êxito podem responder de maneiras diferentes à mesma condição."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "target_theory": "sosial_laring",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_motivasjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_motivasjon_comparison_03",
+        "prompt": "Um curso oferece tarefas de dificuldade crescente e opções de escolha acompanhadas de justificativas. Como investigar se essas condições contribuem para a persistência por meio de processos diferentes?",
+        "options": [
+          "Medir separadamente a autoeficácia específica da tarefa e a autonomia percebida, variar as condições do curso e registrar a persistência efetiva.",
+          "Usar a persistência como única medida de autonomia e autoeficácia.",
+          "Presumir que a dificuldade crescente afeta apenas a autonomia e que as escolhas afetam apenas a autoeficácia."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Medidas separadas permitem investigar hipóteses sobre mecanismos distintos sem predeterminar o resultado.",
+          "O mesmo comportamento pode ter diferentes razões e expectativas.",
+          "As condições do curso podem afetar vários processos; isso deve ser testado."
+        ],
+        "source_module_id": "fordypning_motivasjon",
+        "target_theory": "sosial_laring",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_grupper_transfer_02",
+        "prompt": "Uma pessoa dá destaque à equipe esportiva em uma situação e à turma escolar em outra. O que isso ilustra?",
+        "options": [
+          "A relevância de determinado pertencimento grupal pode depender do contexto.",
+          "Apenas um desses pertencimentos pode integrar a identidade da pessoa.",
+          "A participação em um grupo sempre determina as ações concretas da pessoa."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A identidade social depende da situação, e a participação em um grupo, por si só, não determina como alguém age.",
+          "Reveja a distinção apresentada no módulo. A identidade social depende da situação, e a participação em um grupo, por si só, não determina como alguém age.",
+          "Reveja a distinção apresentada no módulo. A identidade social depende da situação, e a participação em um grupo, por si só, não determina como alguém age."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_grupper_critical_02",
+        "prompt": "Um estudo de grupos mínimos encontra diferenças na distribuição de pontos. Os pesquisadores querem saber se o efeito decorre da categoria grupal ou de vínculos prévios entre os participantes. O que fortalece o delineamento?",
+        "options": [
+          "Distribuir os participantes aleatoriamente e controlar ou identificar vínculos prévios.",
+          "Permitir que os participantes escolham seus grupos e ignorar relações anteriores.",
+          "Interpretar toda diferença na distribuição de pontos como hostilidade grupal comprovada."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A categorização aleatória e o controle das relações podem reduzir explicações alternativas.",
+          "Grupos escolhidos pelos próprios participantes podem diferir sistematicamente.",
+          "A distribuição de pontos não mede necessariamente hostilidade."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_grupper_critical_03",
+        "prompt": "Um estudo encontra maior cooperação quando duas equipes recebem um objetivo comum. O que é necessário para investigar se uma mudança na identificação grupal contribuiu para o efeito?",
+        "options": [
+          "Usar apenas a cooperação como prova de uma nova identidade comum.",
+          "Medir identificação e cooperação separadamente e investigar explicações alternativas, como incentivos práticos.",
+          "Presumir que todos perderam seus pertencimentos grupais anteriores."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A interação pode mudar sem que a identificação se altere.",
+          "Uma hipótese sobre mecanismos exige medidas separadas e consideração de explicações alternativas.",
+          "Vários pertencimentos grupais podem coexistir."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_grupper_comparison_01",
+        "prompt": "Um participante altera seu julgamento quando muda o pertencimento grupal, enquanto uma medida de traços permanece estável. Como as teorias podem se complementar?",
+        "options": [
+          "O modelo de traços descreve padrões de diferenças individuais, enquanto a teoria da identidade social pode investigar o efeito grupal dependente da situação.",
+          "Traços estáveis excluem qualquer mudança dependente da situação.",
+          "A mudança de julgamento prova que os traços de personalidade não existem."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Diferenças relativamente estáveis podem coexistir com efeitos situacionais.",
+          "A estabilidade de uma medida de traços não implica comportamento idêntico em todas as situações.",
+          "Um efeito situacional não refuta um modelo de mensuração inteiro."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "target_theory": "femfaktormodellen",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_grupper_comparison_02",
+        "prompt": "Em um estudo, a extroversão prediz a participação em diferentes equipes, enquanto a distribuição aleatória em grupos altera com quem os participantes cooperam. O que a comparação mostra?",
+        "options": [
+          "O efeito grupal demonstra que a extroversão não pode predizer nenhuma ação.",
+          "Um padrão relacionado a traços e um efeito grupal dependente da situação podem ser pertinentes, mas descrevem resultados distintos.",
+          "A medida de traços torna desnecessária a análise da distribuição aleatória em grupos."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Efeitos situacionais não excluem associações relacionadas a traços.",
+          "O padrão permite investigar separadamente diferenças individuais e processos grupais.",
+          "Uma diferença estável de traços não explica automaticamente um efeito grupal experimental."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "target_theory": "femfaktormodellen",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_grupper",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_grupper_comparison_03",
+        "prompt": "Um pesquisador quer investigar se a identificação com uma equipe influencia de maneira diferente a cooperação de pessoas com perfis distintos de traços. Qual delineamento é mais adequado?",
+        "options": [
+          "Dividir os participantes em grupos conforme seus traços e interpretar todas as diferenças como identidade grupal.",
+          "Medir apenas a cooperação média, sem dados individuais ou grupais.",
+          "Medir os traços com um instrumento fundamentado, variar a condição grupal e investigar a identificação, a cooperação e as interações entre as variáveis."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Nesse caso, o pertencimento grupal e os traços ficam confundidos.",
+          "Uma média agregada pode ocultar as diferenças propostas.",
+          "A síntese permite testar uma associação condicionada pelos traços e pela situação grupal."
+        ],
+        "source_module_id": "fordypning_grupper",
+        "target_theory": "femfaktormodellen",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_sorg_transfer_02",
+        "prompt": "Uma pessoa enlutada fictícia passa o dia organizando novas rotinas práticas. Como descrever isso no modelo do processo dual?",
+        "options": [
+          "Como a última etapa de uma sequência obrigatória de luto.",
+          "Como orientação para a restauração, sem que a orientação para a perda tenha necessariamente terminado.",
+          "Como prova de que a pessoa deixou de sentir saudade."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. Mudanças práticas podem integrar a orientação para a restauração, e as orientações podem alternar-se.",
+          "Mudanças práticas podem integrar a orientação para a restauração, e as orientações podem alternar-se.",
+          "Reveja a distinção apresentada no módulo. Mudanças práticas podem integrar a orientação para a restauração, e as orientações podem alternar-se."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_sorg_critical_02",
+        "prompt": "Um pesquisador constata que, em um único dia de medição, os participantes estão mais voltados a tarefas práticas do que à saudade. Isso demonstra que abandonaram uma fase orientada para a perda?",
+        "options": [
+          "Sim, as tarefas práticas comprovam que uma fase anterior terminou.",
+          "Sim, se as atividades práticas ocorrerem na maioria dos participantes.",
+          "Não, a investigação precisa de medidas repetidas para identificar a possível alternância entre as orientações."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Tarefas práticas não excluem uma orientação posterior para a perda.",
+          "O padrão do grupo não estabelece uma sequência individual de fases.",
+          "O modelo do processo dual admite alternância; um único momento não revela uma trajetória."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_sorg_critical_03",
+        "prompt": "Dois grupos de pessoas enlutadas descrevem trajetórias distintas de luto. Os grupos também diferem nas circunstâncias da perda e nos contextos culturais. Qual análise é defensável?",
+        "options": [
+          "Investigar as diferenças contextuais e as trajetórias individuais antes de associar as diferenças a um único mecanismo teórico.",
+          "Classificar os grupos de acordo com o quanto vivenciam o luto corretamente.",
+          "Explicar todas as diferenças por um único modelo fixo de fases, sem investigar as circunstâncias."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As circunstâncias da perda e o contexto cultural são possíveis explicações pertinentes.",
+          "Modelos de luto não são normas morais sobre como as pessoas devem vivenciá-lo.",
+          "Um modelo de fases, isoladamente, não determina o que explica a variação."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sorg_comparison_01",
+        "prompt": "Uma pessoa alterna entre lembranças de uma perda e tarefas práticas. Ao mesmo tempo, investiga-se seu funcionamento no trabalho e nos relacionamentos ao longo do tempo. O que distingue os modelos?",
+        "options": [
+          "Ambos exigem que a saudade desapareça antes que o funcionamento prático possa melhorar.",
+          "O modelo do processo dual esclarece a alternância entre orientações, enquanto a pesquisa sobre resiliência investiga trajetórias delimitadas de adaptação.",
+          "A pesquisa sobre resiliência substitui a necessidade de investigar a variação nas reações de luto."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Nem o modelo nem o exemplo exigem essa sequência fixa.",
+          "Os modelos têm questões de pesquisa distintas, embora parcialmente sobrepostas.",
+          "Medidas de adaptação não descrevem integralmente a experiência de luto."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "target_theory": "resiliens",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sorg_comparison_02",
+        "prompt": "Um estudo com diários mostra alternância frequente entre atividades orientadas para a perda e atividades práticas, mas nenhuma diferença clara no funcionamento escolar ou profissional durante o acompanhamento. Qual inferência é mais precisa?",
+        "options": [
+          "Os diários esclarecem a alternância no modelo do processo dual, enquanto os resultados de adaptação medidos não mostram uma diferença correspondente.",
+          "A alternância entre orientações demonstra necessariamente melhor funcionamento em todas as áreas.",
+          "A ausência de diferença no funcionamento refuta a alternância de atividades pelos participantes."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A orientação e os resultados de adaptação são objetos de pesquisa distintos.",
+          "Um padrão de atividades, por si só, não mede a adaptação geral.",
+          "A observação nos diários pode ser pertinente independentemente do resultado posterior."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "target_theory": "resiliens",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sorg",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sorg_comparison_03",
+        "prompt": "Um pesquisador quer investigar como o acesso a apoio prático pode estar associado à alternância entre orientações do luto e ao funcionamento posterior. Qual combinação é adequada?",
+        "options": [
+          "Classificar os participantes pela rapidez com que deixam de mencionar a perda.",
+          "Acompanhar os recursos de apoio, as atividades orientadas para a perda e para a restauração e os resultados delimitados de adaptação ao longo do tempo.",
+          "Usar o número de tarefas práticas como única medida de apoio e adaptação."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Os modelos não prescrevem que a saudade deva terminar em uma sequência específica.",
+          "Os modelos podem ser relacionados por hipóteses testáveis sobre recursos, atividades e resultados.",
+          "As tarefas realizadas não são equivalentes ao apoio disponível nem ao funcionamento."
+        ],
+        "source_module_id": "fordypning_sorg",
+        "target_theory": "resiliens",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_allianse_transfer_02",
+        "prompt": "Em um tratamento fictício, as partes concordam quanto ao objetivo desejado, mas discordam quanto à forma de trabalho. Qual distinção é ilustrada?",
+        "options": [
+          "A concordância quanto aos objetivos também comprova a concordância quanto às tarefas.",
+          "Um vínculo cordial torna a discordância sobre as tarefas cientificamente irrelevante.",
+          "A concordância quanto aos objetivos e a concordância quanto às tarefas são aspectos distintos da aliança."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. O modelo de Bordin distingue objetivos, tarefas e vínculo relacional. Eles podem ser avaliados separadamente.",
+          "Reveja a distinção apresentada no módulo. O modelo de Bordin distingue objetivos, tarefas e vínculo relacional. Eles podem ser avaliados separadamente.",
+          "O modelo de Bordin distingue objetivos, tarefas e vínculo relacional. Eles podem ser avaliados separadamente."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_allianse_critical_02",
+        "prompt": "Um terapeuta e um cliente avaliam a colaboração de maneiras muito diferentes. Como o pesquisador deve tratar essas avaliações?",
+        "options": [
+          "Usar a avaliação do terapeuta como referência automaticamente correta.",
+          "Preservá-las como perspectivas separadas e investigar quais aspectos da aliança elas medem.",
+          "Calcular uma média e presumir que isso explica a discordância."
+        ],
+        "correct": 1,
+        "feedback": [
+          "O papel profissional não garante que a avaliação do terapeuta descreva a experiência do cliente.",
+          "A perspectiva do avaliador e as dimensões da aliança são questões de pesquisa próprias.",
+          "Uma média pode ocultar a natureza da discordância."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_allianse_critical_03",
+        "prompt": "Um instrumento de aliança mede apenas quanto a conversa é percebida como cordial. Os pesquisadores querem investigar a aliança de trabalho de Bordin. Com o que o instrumento deve ser complementado?",
+        "options": [
+          "Mais versões da mesma pergunta sobre cordialidade, como único complemento.",
+          "Resultados do tratamento em substituição a todos os indicadores de colaboração.",
+          "Indicadores de concordância sobre os objetivos e as tarefas do tratamento."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Mais perguntas semelhantes não abrangem necessariamente outras dimensões.",
+          "Resultados e colaboração são construtos distintos.",
+          "O modelo de Bordin inclui vínculo, objetivos e tarefas como aspectos distintos."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_allianse_comparison_01",
+        "prompt": "Um estudo de terapia cognitiva mede tanto a execução de tarefas terapêuticas quanto a colaboração sobre os objetivos. Qual diferença analítica é importante?",
+        "options": [
+          "Uma boa aliança, por si só, comprova a eficácia de todas as técnicas cognitivas.",
+          "A terapia cognitiva implica que a colaboração sobre os objetivos não tem relevância científica.",
+          "A terapia cognitiva descreve modelos e métodos de tratamento, enquanto o conceito de aliança descreve a colaboração, inclusive entre diferentes abordagens terapêuticas."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Um escore de aliança não comprova o efeito de uma técnica específica.",
+          "A colaboração também pode ser pertinente na terapia cognitiva.",
+          "Método e colaboração podem ser investigados como fatores distintos, possivelmente interativos."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "target_theory": "kognitiv_terapi",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_allianse_comparison_02",
+        "prompt": "Em um experimento terapêutico, uma técnica cognitiva modifica uma medida específica de pensamentos, enquanto os escores de aliança são aproximadamente iguais entre os grupos. Qual conclusão delimitada é defensável?",
+        "options": [
+          "Portanto, a aliança não tem importância em nenhuma modalidade terapêutica.",
+          "A mudança na medida de pensamentos prova que a aliança foi a causa da melhora.",
+          "Foi observada uma diferença na medida de pensamentos, mas não uma diferença correspondente entre grupos na aliança medida; o mecanismo do efeito global permanece em aberto."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A ausência de diferença entre grupos não exclui a relevância da aliança em outras análises.",
+          "Uma mudança no conteúdo dos pensamentos não identifica automaticamente um mecanismo de aliança.",
+          "As medidas podem distinguir alguns resultados relacionados à técnica da dimensão de colaboração."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "target_theory": "kognitiv_terapi",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_allianse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_allianse_comparison_03",
+        "prompt": "Uma hipótese propõe que a concordância quanto às tarefas terapêuticas contribua para a realização de exercícios cognitivos e, assim, influencie os resultados. Qual investigação pode esclarecer essa relação?",
+        "options": [
+          "Medir a concordância sobre as tarefas, a realização efetiva e os resultados em vários momentos, considerando a melhora inicial e outras explicações.",
+          "Usar o número de exercícios realizados como medida completa da aliança e do efeito do tratamento.",
+          "Medir apenas a aliança após o término do tratamento e presumir que ela precedeu todas as mudanças."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A síntese distingue a colaboração relacional, a execução metodológica e os resultados, permitindo testar mecanismos.",
+          "A frequência dos exercícios não descreve, por si só, a aliança nem o resultado.",
+          "Uma medida final não estabelece a ordem temporal necessária."
+        ],
+        "source_module_id": "fordypning_allianse",
+        "target_theory": "kognitiv_terapi",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    }
+  ]
+}
