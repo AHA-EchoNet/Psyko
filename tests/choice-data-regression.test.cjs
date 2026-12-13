@@ -633,3 +633,23 @@ test('Bayes laboratory updates beta distributions and preserves exact assessment
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('meta analysis workshop computes inverse variance weights, heterogeneity and exact gated award',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchMetaModel('),end=source.indexOf('  function getAcademyResearchMetaStatus(',start);
+ const {model,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchMetaModel,exam:academyResearchMetaExam,status:academyResearchMetaStatus})');
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+ for(const h of [0,1,2])for(const method of ['common','random'])for(let omit=0;omit<=6;omit++){
+   const r=model(h,method,omit);assert.equal(r.studies.length,omit?5:6);assert.ok(r.lower<r.mean&&r.mean<r.upper);assert.ok(r.i2>=0&&r.i2<=1&&r.tau2>=0);
+   close(r.studies.reduce((s,x)=>s+x.weight,0),1);close(r.mean,r.studies.reduce((s,x)=>s+x.weight*x.effect,0));
+   assert.equal(r.df,r.studies.length-1);assert.ok(r.studies.every(s=>s.id!==omit));
+ }
+ const r=model(1,'common',0);close(r.studies[0].weight/r.studies[1].weight,(.18/.12)**2);assert.ok(model(1,'random',0).se>r.se);
+ close(model(0,'random',0).tau2,0);close(model(0,'random',0).mean,model(0,'common',0).mean);
+ assert.equal(model(3,'common',0),null);assert.equal(model(1,'unknown',0),null);assert.equal(model(1,'random',7),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ const keys=[0,0,0];e.questions.forEach(q=>keys[q.correct]++);assert.deepEqual(keys,[3,3,3]);
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
