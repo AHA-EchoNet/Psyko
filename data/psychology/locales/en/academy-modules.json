@@ -1826,6 +1826,23 @@
           ],
           "source_module_id": "fordypning_atferd",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_transfer_02",
+          "prompt": "In a fictional experiment, points are added after an action, and the action becomes less frequent. How is the consequence described in operant analysis?",
+          "options": [
+            "As a potentially punishing consequence; its function depends on the observed decrease.",
+            "As positive reinforcement because points are added.",
+            "As negative reinforcement because the action becomes less frequent."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Reinforcement increases the frequency of an action, whereas punishment reduces it. Adding a stimulus alone is not sufficient to call it reinforcement.",
+            "Reconsider the distinction in the module. Reinforcement increases the frequency of an action, whereas punishment reduces it. Adding a stimulus alone is not sufficient to call it reinforcement.",
+            "Reconsider the distinction in the module. Reinforcement increases the frequency of an action, whereas punishment reduces it. Adding a stimulus alone is not sufficient to call it reinforcement."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1844,6 +1861,98 @@
             "Reconsider the limitation of the investigation. Changing two consequences simultaneously makes it difficult to identify which affected the action."
           ],
           "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_02",
+          "prompt": "An experimenter describes a points reward as reinforcement, but the action in question becomes less frequent. Which assessment is most precise?",
+          "options": [
+            "Investigate whether adding points actually contributed to the decrease; the function is determined by the change in behaviour.",
+            "Retain the term reinforcement because the intention was to reward.",
+            "Classify all added consequences as positive reinforcement."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The function of the consequence must be evaluated against observed behavioural change and the conditions involved.",
+            "The experimenter's intention does not determine its function.",
+            "Addition describes the form; the direction of behavioural change must also be investigated."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_03",
+          "prompt": "An action becomes more frequent after a consequence is introduced. At the same time, instructions become clearer. What control would strengthen a functional analysis?",
+          "options": [
+            "Measure only how satisfied the experimenter is with the result.",
+            "Keep the instructions stable and examine whether the behavioural change recurs when the consequence condition is varied.",
+            "Attribute the entire increase to the consequence because it was recorded last."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Satisfaction does not reveal which condition influenced behaviour.",
+            "Controlled variation can help distinguish the consequence from the effect of the instructions.",
+            "Temporal proximity alone is insufficient causal evidence."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_atferd_comparison_01",
+          "prompt": "A student learns a solution by watching someone else and later repeats it when their own attempts produce a particular outcome. How do operant analysis and social learning differ?",
+          "options": [
+            "Social learning can illuminate observation of the model, while operant analysis can illuminate the effect of one's own consequences on later actions.",
+            "Both require the student to receive a reinforcing consequence personally first.",
+            "Operant analysis and social learning cannot illuminate the same sequence of actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observation and one's own consequences may contribute at different stages.",
+            "Observational learning does not always require previous personal consequences.",
+            "Several processes can contribute to the same sequence."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_02",
+          "prompt": "In an experiment, watching a demonstration produces more correct initial actions. Later, repetition increases only among those receiving a particular consequence. What does this pattern support?",
+          "options": [
+            "Only later consequences can explain the difference in initial actions that occurred before the consequences were delivered.",
+            "Observation may have contributed to initial performance, while personal consequences may have influenced later action frequency.",
+            "Initial learning necessarily results from the same process as all subsequent repetition."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A later consequence does not automatically explain an earlier group difference.",
+            "The temporal sequence and different conditions illuminate distinct learning processes.",
+            "The two outcomes do not justify equating the mechanisms."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_03",
+          "prompt": "A researcher wants to investigate whether observing a model helps participants learn more quickly which actions produce particular consequences. How can this connection be tested?",
+          "options": [
+            "Give only the group observing the model access to the consequence condition.",
+            "Record only the last action after a long session.",
+            "Vary demonstration and consequence conditions independently, tracking both initial performance and the learning curve."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Confounded conditions make the two contributions difficult to distinguish.",
+            "A final observation does not show how actions developed.",
+            "Independent variation and repeated measurements can illuminate interactions between observation and operant learning."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2009,6 +2118,23 @@
           ],
           "source_module_id": "fordypning_arbeidsminne",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_transfer_02",
+          "prompt": "A participant maintains language performance during a dual task but recalls fewer numbers. What should the researcher include in the analysis?",
+          "options": [
+            "Only the language task, because its performance is unchanged.",
+            "Both tasks, because participants may have prioritised language at the expense of numbers.",
+            "Only the total score, because the distribution between tasks is irrelevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the distinction in the module. Performance on both tasks is important for evaluating resource allocation and alternative explanations.",
+            "Performance on both tasks is important for evaluating resource allocation and alternative explanations.",
+            "Reconsider the distinction in the module. Performance on both tasks is important for evaluating resource allocation and alternative explanations."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2027,6 +2153,98 @@
             "Controlling alternative explanations and comparing across task types strengthens the test of the model."
           ],
           "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_02",
+          "prompt": "A working memory model and a general attention model explain the same dual-task results. What would be an informative next step?",
+          "options": [
+            "Repeat only the task that both models already explain.",
+            "Choose the model with the most named components.",
+            "Derive different predictions from the models and test them with tasks that vary memory and attention demands."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Replication may strengthen the finding without distinguishing the models.",
+            "The number of components does not determine empirical explanatory power.",
+            "A model test is more informative when the theories predict different patterns."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_03",
+          "prompt": "A participant performs poorly on a verbal memory task in a less familiar language. What should the researcher do before interpreting the score as a memory problem?",
+          "options": [
+            "Investigate language comprehension and compare performance on relevant alternative tasks.",
+            "Interpret one score as a direct measure of an impaired memory component.",
+            "Remove the language variable from the analysis because the test is called a memory task."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Task performance is influenced by more processes than the theoretical component alone.",
+            "A single score does not provide an unambiguous causal explanation.",
+            "The name of a test does not rule out unintended language demands."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_arbeidsminne_comparison_01",
+          "prompt": "A student performs worse while simultaneously retaining numbers but remembers the material well a week later. Which distinction between the theories is relevant?",
+          "options": [
+            "The working memory model necessarily predicts identical results on all later tests.",
+            "The working memory model illuminates simultaneous processing demands, while retrieval research illuminates later access to knowledge.",
+            "Retrieval research concerns only keeping numbers immediately available."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A concurrent task alone does not determine long-term retention.",
+            "Performance under load and later retention are different outcomes.",
+            "Retrieval research also investigates learning across time intervals."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_02",
+          "prompt": "In an experiment, a concurrent numerical task reduces performance during learning. However, a later memory test detects no difference between groups. What is most defensible?",
+          "options": [
+            "The finding supports a performance difference under simultaneous demands but does not demonstrate a corresponding difference in delayed retrieval.",
+            "The working memory model is refuted because later scores do not differ.",
+            "Retrieval research proves that the numerical task affected no process."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The measures examine different processes and time points.",
+            "A working memory hypothesis can remain relevant even when later retention does not differ.",
+            "A difference during learning has already been observed."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_03",
+          "prompt": "A project asks whether high concurrent memory load changes the benefit of later retrieval practice. Which design investigates this interaction?",
+          "options": [
+            "Have all high-load participants reread and all low-load participants practise retrieval.",
+            "Vary memory load during learning and subsequent practice method independently, measuring both task performance and delayed memory.",
+            "Measure only how many numbers are remembered during learning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "When conditions always occur together, their effects cannot be distinguished.",
+            "A factorial design separates contributions from ongoing processing and later practice method.",
+            "The numerical task alone does not measure later retention of the learning material."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2191,6 +2409,23 @@
           ],
           "source_module_id": "fordypning_motivasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_transfer_02",
+          "prompt": "A student practises an uninteresting task because they personally recognise its value. What does this illustrate?",
+          "options": [
+            "Any activity that is not enjoyable must be driven by external pressure.",
+            "Self-determination means that an activity is always intrinsically motivated.",
+            "Extrinsic motivation can be more self-determined when the activity is experienced as meaningful."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the distinction in the module. Self-determination theory distinguishes different forms of extrinsic motivation from interest in the activity itself.",
+            "Reconsider the distinction in the module. Self-determination theory distinguishes different forms of extrinsic motivation from interest in the activity itself.",
+            "Self-determination theory distinguishes different forms of extrinsic motivation from interest in the activity itself."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2209,6 +2444,98 @@
             "Reconsider the limitation of the investigation. Identical actions may have different reasons; conditions and measures must be kept distinct."
           ],
           "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_02",
+          "prompt": "A study measures autonomy by counting the number of choices students receive. What is the main limitation?",
+          "options": [
+            "Autonomy can only be measured by removing all instructional structure.",
+            "The number of choices is not necessarily equivalent to perceived ownership of an action.",
+            "Many choices automatically establish high intrinsic motivation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Clear structure can be compatible with autonomy.",
+            "Autonomy concerns experienced self-determination; the number of choices is a possible environmental indicator.",
+            "Choice and motivation quality are different constructs."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_03",
+          "prompt": "A voluntary questionnaire finds that students who experience support also report higher motivation. Which further investigation would strengthen a causal hypothesis?",
+          "options": [
+            "Interpret the association as sufficient evidence that support works equally for everyone.",
+            "Use grades as the sole replacement for the motivation measure.",
+            "Vary a specific support condition under comparable circumstances and measure motivation over time."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Self-selection and other factors may influence the association.",
+            "Grades do not directly measure the quality of motivation.",
+            "A controlled design can help distinguish the effect of support from alternative explanations."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_motivasjon_comparison_01",
+          "prompt": "A student believes she can solve a task but feels pressured to do it. How can this be described using self-efficacy and self-determination theory?",
+          "options": [
+            "High self-efficacy proves that motivation is self-determined.",
+            "Low autonomy means that the student necessarily lacks skills.",
+            "A high expectation of task success can coexist with low perceived autonomy."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Confidence in one's ability does not determine why one acts.",
+            "Perceived pressure is not a direct measure of skill.",
+            "Expectations of efficacy and perceived ownership are distinct dimensions."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_02",
+          "prompt": "An intervention offering choices increases perceived autonomy, while expected task success is unchanged. How can this be interpreted using the two theories?",
+          "options": [
+            "Self-determination theory requires self-efficacy to increase by the same amount as autonomy.",
+            "Self-efficacy has increased because students experience more freedom of choice.",
+            "The result shows a change in measured autonomy without a demonstrated change in task-specific self-efficacy."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The concepts are not identical and need not covary perfectly.",
+            "Freedom of choice is not a direct indicator of expected task success.",
+            "Autonomy and efficacy expectations can respond differently to the same condition."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_03",
+          "prompt": "A course offers both gradually more difficult tasks and choices supported by meaningful rationales. How can a researcher investigate whether these conditions contribute to persistence through different processes?",
+          "options": [
+            "Measure task-specific self-efficacy and perceived autonomy separately, vary course conditions and record actual persistence.",
+            "Use persistence as the sole measure of both autonomy and self-efficacy.",
+            "Assume that gradual difficulty affects only autonomy and choice affects only self-efficacy."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Separate measures allow different mechanism hypotheses to be investigated without predetermining the result.",
+            "The same behaviour may reflect different motives and expectations.",
+            "Course conditions may affect several processes; this must be tested."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2374,6 +2701,23 @@
           ],
           "source_module_id": "fordypning_grupper",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_transfer_02",
+          "prompt": "A person emphasises their sports team in one situation and their school class in another. What does this illustrate?",
+          "options": [
+            "Which group membership is relevant may depend on the context.",
+            "Only one of these memberships can form part of the person's identity.",
+            "Group membership always determines the person's specific actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Social identity is situation-dependent, and membership alone does not establish how someone acts.",
+            "Reconsider the distinction in the module. Social identity is situation-dependent, and membership alone does not establish how someone acts.",
+            "Reconsider the distinction in the module. Social identity is situation-dependent, and membership alone does not establish how someone acts."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2392,6 +2736,98 @@
             "Reconsider the limitation of the investigation. Transfer from a limited experiment to a complex conflict requires separate documentation."
           ],
           "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_02",
+          "prompt": "A minimal-group study finds differences in point allocation. Researchers want to know whether the effect results from the group label or participants' previous acquaintances. What strengthens the design?",
+          "options": [
+            "Randomly assign participants and control for or document previous acquaintances.",
+            "Let participants choose their own groups and ignore prior relationships.",
+            "Interpret all differences in point allocation as documented group hostility."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Random categorisation and control for relationships can reduce alternative explanations.",
+            "Self-selected groups may differ systematically.",
+            "Point allocation does not necessarily measure hostility."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_03",
+          "prompt": "A study finds greater cooperation when two teams receive a common goal. What is needed to examine whether changed group identification contributed to the effect?",
+          "options": [
+            "Use cooperation alone as evidence of a new common identity.",
+            "Measure identification and cooperation separately and examine alternative explanations such as practical incentives.",
+            "Assume that previous group memberships have disappeared for everyone."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Interaction can change without a change in identification.",
+            "A mechanism hypothesis requires separate measures and consideration of alternative explanations.",
+            "Several group memberships can coexist."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_grupper_comparison_01",
+          "prompt": "A participant changes their judgement when group membership changes, while a trait measure remains stable. How can the theories complement each other?",
+          "options": [
+            "The trait model describes patterns of individual differences, while social identity theory can examine the situation-dependent group effect.",
+            "Stable traits rule out any situation-dependent change.",
+            "A changed judgement proves that personality traits do not exist."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Relatively stable differences can coexist with situational effects.",
+            "Stability in a trait measure does not imply identical behaviour in every situation.",
+            "A situational effect does not refute an entire measurement model."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_02",
+          "prompt": "In a study, extraversion predicts participation across teams, while random group assignment changes whom participants cooperate with. What does the comparison show?",
+          "options": [
+            "The group effect shows that extraversion cannot predict any action.",
+            "A trait-related pattern and a situation-dependent group effect can both be relevant, but they describe different outcomes.",
+            "Trait measurement makes it unnecessary to analyse random group assignment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Situational effects do not rule out trait-related associations.",
+            "The pattern provides a basis for examining individual differences and group processes separately.",
+            "A stable trait difference does not automatically explain an experimental group effect."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_03",
+          "prompt": "A researcher wants to examine whether identification with a team influences cooperation differently among people with different trait profiles. Which design is best suited?",
+          "options": [
+            "Divide participants into groups by traits and interpret all differences as group identity.",
+            "Measure only average cooperation without individual or group-level data.",
+            "Measure traits using a justified instrument, vary the group condition and examine identification, cooperation and interactions between the variables."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Group membership and traits would be confounded.",
+            "An overall average may conceal the proposed differences.",
+            "The synthesis makes it possible to test a conditional relationship between traits and the group situation."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2556,6 +2992,23 @@
           ],
           "source_module_id": "fordypning_sorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_transfer_02",
+          "prompt": "A fictional bereaved person spends the day arranging new practical routines. How can this be described in the dual process model?",
+          "options": [
+            "As the final stage of a mandatory grief sequence.",
+            "As restoration orientation, without implying that loss orientation has ended.",
+            "As proof that the person has stopped experiencing yearning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the distinction in the module. Practical changes can form part of restoration orientation, and the orientations can alternate.",
+            "Practical changes can form part of restoration orientation, and the orientations can alternate.",
+            "Reconsider the distinction in the module. Practical changes can form part of restoration orientation, and the orientations can alternate."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2574,6 +3027,98 @@
             "The dual process perspective allows variation over time that a cross-sectional study cannot reveal."
           ],
           "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_02",
+          "prompt": "A researcher finds that on one measurement day participants focus more on practical tasks than on yearning. Does this demonstrate that they have left a loss-oriented phase?",
+          "options": [
+            "Yes, practical tasks establish that an earlier phase has ended.",
+            "Yes, if most participants engage in practical activities.",
+            "No, the study needs repeated measurements to identify possible oscillation between orientations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Practical tasks do not rule out later loss orientation.",
+            "A group pattern does not establish an individual sequence of phases.",
+            "The dual process model allows for oscillation; one time point does not show a trajectory."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_03",
+          "prompt": "Two groups of bereaved people describe different grief trajectories. The groups also differ in the circumstances of their losses and their cultural contexts. What is a defensible analysis?",
+          "options": [
+            "Investigate contextual differences and individual trajectories before attributing differences to a single theoretical mechanism.",
+            "Rank the groups according to how correctly they grieve.",
+            "Explain all differences using a fixed stage model without examining the circumstances."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Loss circumstances and cultural context are relevant possible explanations.",
+            "Grief models are not moral rules for how people should grieve.",
+            "A stage model alone does not determine what explains the variation."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sorg_comparison_01",
+          "prompt": "A person alternates between memories of a loss and practical tasks. At the same time, functioning at work and in relationships is studied over time. What distinguishes the models?",
+          "options": [
+            "Both require yearning to disappear before practical functioning can improve.",
+            "The dual process model illuminates oscillation between orientations, while resilience research examines defined adaptation trajectories.",
+            "Resilience research replaces the need to examine variation in grief responses."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Neither the model nor the example requires such a fixed sequence.",
+            "The models have different but partially overlapping research questions.",
+            "Adaptation measures do not provide a complete description of grief experience."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_02",
+          "prompt": "A diary study shows frequent oscillation between loss-oriented and practical activities but no clear difference in school or work functioning at follow-up. Which conclusion is most precise?",
+          "options": [
+            "The diary illuminates oscillation in the dual process model, while measured adaptation outcomes show no corresponding difference.",
+            "Oscillation between orientations necessarily establishes better functioning in all domains.",
+            "The lack of a difference in functioning disproves that participants alternated between activities."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Orientation and adaptation outcomes are different research measures.",
+            "An activity pattern alone is not a measure of general adaptation.",
+            "The diary observation can be relevant independently of the later outcome."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_03",
+          "prompt": "A researcher wants to examine how access to practical support relates to oscillation between grief orientations and later functioning. What is a suitable combination?",
+          "options": [
+            "Rank participants by how quickly they stop mentioning the loss.",
+            "Track support resources, loss- and restoration-oriented activities, and defined adaptation outcomes over time.",
+            "Use the number of practical tasks as the sole measure of support and adaptation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The models do not prescribe that yearning must end in a particular sequence.",
+            "The models can be linked through testable hypotheses about resources, activities and outcomes.",
+            "Completed tasks are not identical to available support or functioning."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2738,6 +3283,23 @@
           ],
           "source_module_id": "fordypning_allianse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_transfer_02",
+          "prompt": "In a fictional course of therapy, the parties agree on the desired goal but disagree on how to work towards it. Which distinction does this illustrate?",
+          "options": [
+            "Agreement on the goal also establishes agreement on tasks.",
+            "A friendly relational bond makes disagreement about tasks scientifically irrelevant.",
+            "Agreement on goals and agreement on tasks are different aspects of the alliance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the distinction in the module. Bordin's model distinguishes goals, tasks and the relational bond. They can be evaluated separately.",
+            "Reconsider the distinction in the module. Bordin's model distinguishes goals, tasks and the relational bond. They can be evaluated separately.",
+            "Bordin's model distinguishes goals, tasks and the relational bond. They can be evaluated separately."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2756,6 +3318,98 @@
             "Reconsider the limitation of the investigation. Both reverse causality and common causes may explain the association."
           ],
           "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_02",
+          "prompt": "A therapist and a client rate their collaboration very differently. How should the researcher treat the ratings?",
+          "options": [
+            "Use the therapist's rating as automatically definitive.",
+            "Retain them as separate perspectives and examine which aspects of the alliance they measure.",
+            "Calculate an average and assume that the disagreement has thereby been explained."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Professional status does not guarantee that the therapist's rating describes the client's experience.",
+            "Rater perspective and dimensions of the alliance are distinct research questions.",
+            "An average can conceal the nature of the disagreement."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_03",
+          "prompt": "An alliance instrument measures only how friendly the conversation feels. Researchers want to investigate Bordin's working alliance. What should be added to the instrument?",
+          "options": [
+            "More versions of the same friendliness question as the only addition.",
+            "Treatment outcomes as a replacement for all collaboration indicators.",
+            "Indicators of agreement on treatment goals and working tasks."
+          ],
+          "correct": 2,
+          "feedback": [
+            "More similar questions do not necessarily cover other dimensions.",
+            "Outcomes and collaboration are different constructs.",
+            "Bordin's model includes bond, goals and tasks as distinct aspects."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_allianse_comparison_01",
+          "prompt": "A study of cognitive therapy measures both completion of treatment tasks and collaboration on goals. Which analytical distinction matters?",
+          "options": [
+            "A good alliance alone establishes the effectiveness of every cognitive technique.",
+            "Cognitive therapy implies that collaboration on goals is scientifically irrelevant.",
+            "Cognitive therapy describes treatment models and methods, while the alliance concept describes collaboration, including across therapeutic orientations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An alliance score does not prove the effect of a specific technique.",
+            "Collaboration can also be relevant in cognitive therapy.",
+            "Method and collaboration can be examined as distinct, potentially interacting factors."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_02",
+          "prompt": "In a treatment trial, a cognitive technique changes a particular measure of thinking, while alliance scores are approximately equal between groups. What is a limited conclusion?",
+          "options": [
+            "The alliance therefore has no importance in any form of therapy.",
+            "The change in the thinking measure proves that the alliance caused improvement.",
+            "A difference has been observed in the thinking measure, but not a corresponding group difference in measured alliance; the mechanism behind the overall effect remains open."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The absence of a group difference does not rule out the relevance of alliance in other analyses.",
+            "A change in thought content does not automatically identify an alliance mechanism.",
+            "The measures can distinguish certain technique-related outcomes from the collaboration dimension."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_03",
+          "prompt": "A hypothesis proposes that agreement on treatment tasks contributes to completing cognitive exercises and thereby influences outcomes. Which investigation could illuminate this connection?",
+          "options": [
+            "Measure agreement on tasks, actual completion and outcomes at several time points, considering early improvement and other explanations.",
+            "Use the number of completed exercises as a complete measure of alliance and treatment efficacy.",
+            "Measure alliance only after treatment and assume it preceded all changes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The synthesis distinguishes relational collaboration, implementation of the method and outcomes, and allows mechanism testing.",
+            "Exercise frequency alone cannot describe the alliance or the outcome.",
+            "A final measurement does not establish the required temporal sequence."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
