@@ -7074,6 +7074,23 @@
           ],
           "source_module_id": "fordypning_attribusjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_transfer_02",
+          "prompt": "Un salarié emprunte chaque matin le même trajet pour aller au travail, même lorsqu'un itinéraire plus rapide existe. Quelle étude pourrait éclairer le rôle des indices déclenchant les habitudes ?",
+          "options": [
+            "Demander aux collègues si le salarié manque de souplesse et s'arrêter là.",
+            "Examiner si le choix du trajet change lorsque les indices situationnels habituels sont modifiés.",
+            "Supposer que le salarié effectue chaque matin une analyse complète des coûts."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une description de la personnalité ne teste pas le mécanisme de l'habitude.",
+            "La modification des indices situationnels peut éclairer le lien entre l'action et une routine.",
+            "Une action répétée peut relever d'une habitude sans nouvelle évaluation approfondie."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7092,6 +7109,98 @@
             "Reconsidérez les limites de l’étude. Un protocole contrôlant les informations peut éclairer l’évolution de l’interprétation."
           ],
           "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_02",
+          "prompt": "Un observateur explique une absence isolée par une caractéristique personnelle stable. Quelles données pourraient particulièrement remettre en question cette conclusion ?",
+          "options": [
+            "Des informations sur les actions de la même personne dans d'autres situations et sur les circonstances de son absence.",
+            "D'autres descriptions de la première impression de l'observateur.",
+            "Une liste générale de traits de personnalité sans nouvelles observations."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La variation entre situations peut distinguer les explications personnelles des explications contextuelles.",
+            "Répéter une impression n'apporte pas de données indépendantes sur l'action.",
+            "Une liste de traits ne teste pas l'hypothèse causale précise."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_03",
+          "prompt": "Une expérience modifie l'emplacement d'un objet et une routine quotidienne change. Que ne permet pas d'établir ce résultat à lui seul ?",
+          "options": [
+            "Si les chercheurs ont enregistré une modification de la routine.",
+            "Si le changement résulte d'une nouvelle intention consciente ou d'une modification des indices situationnels.",
+            "Si l'objet a été déplacé pendant l'expérience."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le changement est une observation donnée, et non un mécanisme à élucider.",
+            "Un changement comportemental est compatible avec plusieurs processus ; l'intention nécessite des données propres.",
+            "Le déplacement constitue la condition expérimentale, et non l'explication inconnue."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_attribusjon_comparison_01",
+          "prompt": "Un reportage rend une explication particulière des retards facile à rappeler. Les lecteurs attribuent ensuite davantage de retards à cette cause. Quelle comparaison est la plus précise ?",
+          "options": [
+            "L'heuristique de disponibilité peut éclairer la facilité de rappel d'une explication, tandis que la théorie de l'attribution examine la cause assignée à l'événement.",
+            "La théorie de l'attribution prouve que l'explication la plus disponible est correcte.",
+            "La recherche sur les heuristiques étudie uniquement les habitudes, et non les jugements sous information limitée."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les deux perspectives peuvent décrire respectivement un processus de jugement et le contenu de l'explication causale.",
+            "Une attribution est une cause assignée, pas nécessairement une cause démontrée.",
+            "Les heuristiques comprennent notamment des règles de jugement simplifiées."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_02",
+          "prompt": "Des participants lisent des descriptions identiques d'un retard. Avant la lecture, un groupe choisi aléatoirement voit davantage d'exemples de pannes techniques. Ce groupe attribue plus souvent le retard à des problèmes techniques. Qu'étaye directement ce résultat ?",
+          "options": [
+            "Les pannes techniques sont établies comme cause réelle du retard décrit.",
+            "L'écart prouve que les participants ont des traits de personnalité durablement différents.",
+            "Rendre une explication disponible peut influencer l'attribution ultérieure, sans établir la cause réelle du retard."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Il faut distinguer la cause attribuée de la cause effective.",
+            "Une variation aléatoire des informations ne justifie pas une telle interprétation en termes de traits.",
+            "Le résultat éclaire l'influence des informations disponibles sur l'interprétation causale."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_03",
+          "prompt": "Comment étudier si les explications personnelles facilement accessibles perdent de leur influence lorsque l'observateur reçoit des informations situationnelles précises ?",
+          "options": [
+            "Faire varier indépendamment les explications rendues disponibles et la quantité d'informations situationnelles pertinentes, puis enregistrer les attributions.",
+            "Donner des informations situationnelles détaillées uniquement au groupe exposé aux explications personnelles.",
+            "Mesurer la vitesse de lecture et la considérer comme une mesure de l'interprétation causale."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le dispositif permet de tester une interaction entre disponibilité et données sur la situation.",
+            "Des conditions confondues rendent leurs contributions difficiles à distinguer.",
+            "La vitesse de lecture n'identifie pas la cause attribuée à l'action."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7255,6 +7364,23 @@
           ],
           "source_module_id": "fordypning_stress",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_transfer_02",
+          "prompt": "Un groupe d'étudiants obtient le matériel nécessaire au milieu d'un projet. Les chercheurs constatent ensuite une diminution de la charge ressentie. Que devraient-ils étudier ?",
+          "options": [
+            "Interpréter ce changement comme preuve que toute charge résulte d'un mode de pensée.",
+            "Mesurer uniquement les exigences du projet en ignorant la modification des ressources.",
+            "Examiner les covariations entre accès aux ressources et évaluation des possibilités d'action, ainsi que les explications concurrentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La charge peut également être liée à des obstacles réels.",
+            "Les ressources interviennent dans l'évaluation des possibilités d'action.",
+            "Le modèle examine les interactions entre exigences, évaluations et ressources ; la covariation ne suffit pas à établir la causalité."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7273,6 +7399,98 @@
             "Plusieurs niveaux d’explication et l’ordre temporel sont pertinents pour interpréter les associations."
           ],
           "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_02",
+          "prompt": "Une tâche professionnelle impose la même échéance à tous, mais certains manquent du matériel nécessaire. Une étude mesure uniquement la capacité perçue à faire face. Quelle est sa principale limite ?",
+          "options": [
+            "Elle ne suppose pas que l'échéance est vécue de la même manière par tous.",
+            "Elle devrait remplacer toutes les mesures subjectives par des mesures physiologiques.",
+            "Elle ne recense pas les ressources et obstacles effectifs susceptibles d'influencer l'évaluation et la charge ressentie."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Des échéances identiques n'impliquent pas des exigences ou expériences identiques.",
+            "Les mesures physiologiques et subjectives éclairent différents aspects du stress.",
+            "Le modèle transactionnel comprend les conditions situationnelles et les évaluations de la personne."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_03",
+          "prompt": "Deux stratégies d'adaptation sont comparées dans des situations offrant différents degrés de contrôle. Que faut-il examiner avant de déclarer une stratégie supérieure ?",
+          "options": [
+            "Si la relation entre les stratégies et les résultats varie selon ce que les participants peuvent effectivement influencer.",
+            "Uniquement la stratégie préférée par le plus grand nombre.",
+            "Uniquement la moyenne globale, sans examiner les variations entre situations."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La pertinence d'une stratégie peut dépendre des possibilités d'action offertes par la situation.",
+            "La préférence seule ne démontre pas l'efficacité.",
+            "Une moyenne globale peut masquer des différences liées au contexte."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stress_comparison_01",
+          "prompt": "Une étude enregistre l'évaluation quotidienne des exigences professionnelles et l'évolution du fonctionnement des salariés pendant une longue réorganisation. Comment les perspectives se complètent-elles ?",
+          "options": [
+            "La résilience peut être établie à partir du stress ressenti pendant une seule journée.",
+            "Le modèle d'évaluation du stress éclaire les exigences et ressources évaluées, tandis que la recherche sur la résilience étudie l'adaptation dans le temps face à une adversité définie.",
+            "Le modèle d'évaluation du stress rend les conditions de travail effectives sans importance."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La résilience exige de définir l'adversité, l'adaptation et la temporalité.",
+            "Des temporalités et mesures distinctes permettent d'étudier les liens sans confondre les concepts.",
+            "Les exigences et ressources effectives contribuent également à la compréhension du stress."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_02",
+          "prompt": "Après une augmentation des effectifs, des salariés déclarent davantage de possibilités d'action, tandis que les absences pour maladie et le fonctionnement professionnel restent inchangés. Quelle conclusion est la plus défendable ?",
+          "options": [
+            "Les salariés ont démontré une trajectoire durable de résilience.",
+            "L'évaluation mesurée du stress a pu changer, mais les indicateurs d'adaptation retenus ne montrent pas encore de changement correspondant.",
+            "L'absence de changement de l'absentéisme prouve que les possibilités d'action perçues n'ont pas augmenté."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une seule modification précoce ne permet pas d'établir la résilience.",
+            "Une évaluation à court terme et une trajectoire d'adaptation à long terme nécessitent des mesures et temporalités différentes.",
+            "Les deux indicateurs peuvent évoluer différemment."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_03",
+          "prompt": "Une organisation veut étudier si un accès stable au soutien des collègues contribue au fonctionnement à long terme par une modification des évaluations du stress. Quel dispositif convient le mieux ?",
+          "options": [
+            "Mesurer une seule fois le soutien et utiliser la réponse comme mesure directe de la résilience ultérieure.",
+            "Enregistrer uniquement les absences et supposer que tous les écarts résultent de la capacité perçue à faire face.",
+            "Suivre dans le temps les ressources de soutien effectives, l'évaluation des exigences et des possibilités d'action, ainsi que des mesures définies du fonctionnement, avec des comparaisons pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le soutien disponible ne se confond pas avec l'adaptation ultérieure.",
+            "Les absences dépendent de nombreux facteurs et n'identifient pas le mécanisme.",
+            "La synthèse distingue les ressources, les évaluations intermédiaires possibles et les résultats d'adaptation."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7436,6 +7654,23 @@
           ],
           "source_module_id": "fordypning_sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_transfer_02",
+          "prompt": "Un élève reproduit une procédure après une démonstration, mais doute de pouvoir la réaliser sans aide. Comment étudier séparément son sentiment d'efficacité personnelle ?",
+          "options": [
+            "Lui demander dans quelle mesure il se croit capable de réaliser précisément cette tâche seul.",
+            "Utiliser la reproduction de la procédure comme seule mesure du sentiment d'efficacité.",
+            "Lui demander s'il se considère généralement comme une personne de valeur."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le sentiment d'efficacité concerne l'attente de réussir une action particulière.",
+            "Connaître une procédure ne revient pas à se croire capable de la réaliser.",
+            "L'estime de soi est un construit distinct du sentiment d'efficacité spécifique à la tâche."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7454,6 +7689,98 @@
             "Reconsidérez les limites de l’étude. Le sentiment d’efficacité personnelle et la performance effective constituent des résultats différents."
           ],
           "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_02",
+          "prompt": "Des élèves imitent une démonstration immédiatement après l'avoir vue. Que peut notamment examiner une épreuve différée comportant une tâche modifiée ?",
+          "options": [
+            "Si les élèves ont vu la démonstration initiale.",
+            "Si l'apprentissage par observation se maintient et peut être transféré à une nouvelle situation.",
+            "Si tous les élèves ont la même estime de soi générale."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'exposition est déjà connue grâce au dispositif expérimental.",
+            "La performance ultérieure et le transfert fournissent d'autres indicateurs d'apprentissage que l'imitation immédiate.",
+            "L'estime de soi générale se distingue de l'apprentissage et du sentiment d'efficacité spécifique."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_03",
+          "prompt": "Des élèves très expérimentés présentent à la fois un sentiment d'efficacité élevé et de bonnes performances. Comment mieux étudier le rôle du sentiment d'efficacité ?",
+          "options": [
+            "Conclure que le sentiment d'efficacité a créé à lui seul toutes les différences de compétences.",
+            "Utiliser le score de performance comme seule mesure des deux variables.",
+            "Évaluer les compétences antérieures et suivre les attentes et les performances à plusieurs moments."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La covariation n'établit pas le sens de la causalité.",
+            "Le sentiment d'efficacité et la performance effective sont analytiquement distincts.",
+            "Les compétences antérieures peuvent influencer les attentes et les performances ultérieures ; l'ordre temporel importe."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sosial_laring_comparison_01",
+          "prompt": "Un participant résout correctement une nouvelle tâche dès son premier essai après une démonstration. Ensuite, la fréquence de ses actions varie selon leurs conséquences personnelles. Quelle distinction est pertinente ?",
+          "options": [
+            "La première performance résulte nécessairement d'une conséquence personnelle antérieure de cette même action.",
+            "Une modification de fréquence après des conséquences personnelles exclut un apprentissage antérieur par observation.",
+            "L'apprentissage par observation peut éclairer la première performance, tandis que l'analyse opérante étudie l'influence des conséquences personnelles sur la fréquence ultérieure."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'observation peut contribuer à l'apprentissage avant que la personne effectue elle-même l'action.",
+            "L'apprentissage antérieur et les effets ultérieurs des conséquences peuvent coexister.",
+            "Les deux processus peuvent être étudiés à différentes étapes d'une même trajectoire."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_02",
+          "prompt": "Une expérience montre que des personnes ayant observé une démonstration peuvent reproduire une nouvelle action lors d'une épreuve ultérieure, bien qu'elles ne l'aient pas effectuée initialement. Qu'éclaire ce résultat ?",
+          "options": [
+            "L'acquisition par observation peut être distinguée de l'exécution immédiate ; les conséquences personnelles peuvent encore influencer la fréquence ultérieure des actions.",
+            "L'absence d'exécution immédiate démontre qu'aucun apprentissage n'a eu lieu.",
+            "La reproduction ultérieure montre que les conséquences personnelles n'influencent jamais les actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le résultat étaye la distinction entre apprentissage et exécution dans l'apprentissage social.",
+            "L'épreuve ultérieure indique qu'une action a pu être acquise auparavant.",
+            "Ce résultat n'exclut pas les processus opérants dans des situations ultérieures."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_03",
+          "prompt": "Comment étudier si le sentiment d'efficacité spécifique à une tâche contribue à l'utilisation effective d'une compétence observée sous différentes conditions de conséquence ?",
+          "options": [
+            "Utiliser la fréquence d'action comme seule mesure du sentiment d'efficacité et de la compétence acquise.",
+            "Faire varier indépendamment la démonstration et les conditions de conséquence, mesurer les attentes de réussite et distinguer l'épreuve de compétence de l'exécution volontaire.",
+            "Mesurer les attentes de réussite après l'expérience et supposer qu'elles ont causé toutes les actions précédentes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une même fréquence peut résulter d'apprentissages, d'attentes et de situations différents.",
+            "Le dispositif distingue acquisition, attentes et exécution, et rend leurs interactions vérifiables.",
+            "Une mesure finale n'établit pas l'ordre temporel exigé par l'hypothèse de mécanisme."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
