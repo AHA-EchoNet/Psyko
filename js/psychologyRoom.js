@@ -3283,6 +3283,247 @@
       ]
     }
   }
+,
+  {
+    "id": "ethics",
+    "title": "Vitenskapsteori og forskningsetikk",
+    "rank": 5,
+    "modules": [
+      "metode",
+      "fordypning_medvirkning",
+      "fordypning_humanisme"
+    ],
+    "lesson": [
+      "Vitenskapsteori undersøker hva kunnskap er og hvordan den begrunnes. En hypotetisk-deduktiv tilnærming utleder testbare forventninger fra teorier. Motstridende resultater kan utfordre teorien, målingen eller hjelpeantakelsene. Empirisk støtte er ikke endelig bevis. Fortolkende tilnærminger undersøker mening og kontekst; metodens egnethet avhenger av spørsmålet.",
+      "Forskningsetikk omfatter redelighet, respekt for deltakere, vurdering av belastning og ansvarlig behandling av informasjon. Informert og frivillig deltakelse krever særlig oppmerksomhet ved avhengighetsforhold. Pseudonymisering er ikke anonymisering når en kobling fortsatt kan identifisere personer. Forskningsetiske hensyn må vurderes i tillegg til rettslige krav.",
+      "Dokumenter analysevalg, relevante avvik og usikkerhet. Forhåndsregistrering synliggjør planlagte analyser; senere utforskning er legitim når den merkes tydelig. Åpenhet må avveies mot konfidensialitet. Kildegrunnlag: De nasjonale forskningsetiske komiteenes generelle retningslinjer og NESHs retningslinjer (forskningsetikk.no)."
+    ],
+    "exercise": {
+      "scenario": "En fiktiv lærer vil undersøke stress blant egne studenter og gi ekstrapoeng bare til dem som deltar. Hva bør endres?",
+      "choices": [
+        "Beholde ordningen fordi studentene kan si nei.",
+        "Redusere avhengighetspress, sikre reell frivillighet, tilby et tilsvarende alternativ og avklare etiske og rettslige krav.",
+        "Fjerne all informasjon om studien."
+      ],
+      "outcomes": [
+        "Formell valgfrihet er ikke nok ved press.",
+        "Riktig. Frivillighet og informasjon må ivaretas før rekruttering.",
+        "Manglende informasjon svekker informert deltakelse."
+      ]
+    },
+    "exam": {
+      "id": "research_final_ethics",
+      "research": "ethics",
+      "title": "Vitenskapsteori og forskningsetikk",
+      "questions": [
+        {
+          "id": "research_ethics_1",
+          "module_id": "metode",
+          "prompt": "En teori forutsier bedre hukommelse etter en øvingsform, men studien finner ingen forskjell. Hva bør forskeren gjøre?",
+          "options": [
+            "Erklære teorien endelig sann.",
+            "Forkaste all hukommelsesforskning.",
+            "Undersøke prediksjonen, målekvaliteten og forsøksforutsetningene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mulige målefeil beviser ikke teorien.",
+            "Ett funn avgjør ikke hele feltet.",
+            "Motstridende funn må vurderes mot teori og testforutsetninger."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_2",
+          "module_id": "fordypning_medvirkning",
+          "prompt": "En veileder rekrutterer egne studenter. Hva styrker reell frivillighet?",
+          "options": [
+            "Uavhengig rekruttering og klar informasjon om at avslag ikke påvirker vurderingen.",
+            "Offentlig håndsopprekning.",
+            "Deltakelse som vilkår for veiledning."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Dette kan redusere avhengighetspress.",
+            "Offentlige svar kan skape sosialt press.",
+            "Koblingen kan undergrave frivillighet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_3",
+          "module_id": "metode",
+          "prompt": "Intervjudata har koder, men forskeren har en separat nøkkel til navn. Hvordan bør materialet beskrives?",
+          "options": [
+            "Fullstendig anonymt.",
+            "Pseudonymisert.",
+            "Offentlig."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Koblingsnøkkelen muliggjør identifikasjon.",
+            "Pseudonymisering reduserer risiko, men fjerner ikke nødvendigvis personopplysningsstatus.",
+            "Fjerning av navn gjør ikke data offentlige."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_4",
+          "module_id": "metode",
+          "prompt": "En interessant sammenheng ble oppdaget etter datainnsamlingen og var ikke forhåndsregistrert. Hvordan bør den rapporteres?",
+          "options": [
+            "Som den opprinnelige hypotesen.",
+            "Bare dersom den bekrefter teorien.",
+            "Som utforskende, med relevante analysevalg og usikkerhet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette skjuler tidspunktet for hypotesedannelsen.",
+            "Selektiv rapportering kan villede.",
+            "Åpen merking skiller utforskning fra planlagt hypotesetesting."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_5",
+          "module_id": "fordypning_humanisme",
+          "prompt": "En fortolkende studie undersøker opplevd mening etter et livsskifte. Hva er et relevant kvalitetskriterium?",
+          "options": [
+            "Transparent, kontekstfølsom fortolkning og drøfting av alternative lesninger.",
+            "At alle erfaringer reduseres til én årsakslov.",
+            "At fortolkningen ikke trenger begrunnelse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Fortolkningen må begrunnes i materialet.",
+            "Dette er ikke et krav til fortolkende forskning.",
+            "Fortolkning krever faglig begrunnelse."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_reading",
+    "title": "Kritisk lesning av forskningsartikler",
+    "rank": 6,
+    "modules": [
+      "metode",
+      "kognisjon",
+      "laring"
+    ],
+    "lesson": [
+      "Skill mellom problemstilling, tidligere kunnskap, metode, resultater og diskusjon. Identifiser hva som faktisk er målt, hvem som deltok, sammenligningsgrunnlaget og hvilke slutninger designet tillater. Sammendrag erstatter ikke en vurdering av metode og resultater.",
+      "Undersøk utvalgsseleksjon, frafall, målekvalitet, alternative forklaringer og usikkerhet. En statistisk signifikant effekt kan være liten i praksis. Kontroller at data støtter konklusjonen og at generaliseringer er begrunnet. Kvalitative artikler krever også vurdering av kontekst, analyseforløp og fortolkning.",
+      "Se etter analyseplan, avvik, finansiering, interessekonflikter og tilgjengelig dokumentasjon. Fagfellevurdering er en kvalitetskontroll, ikke en garanti. Sammenlign med uavhengige studier. APA Journal Article Reporting Standards (apastyle.apa.org/jars/) gir veiledning om transparent rapportering av kvantitative, kvalitative og kombinerte studier."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv artikkel: 80 frivillige valgte digital eller papirbasert øving. Digitalgruppen fikk to poeng mer på en 100-poengs prøve. Ingen usikkerhetsmål rapporteres. Overskriften hevder årsakssammenheng.",
+      "choices": [
+        "Godta årsakspåstanden fordi studien har 80 deltakere.",
+        "Vurdere selvseleksjon, manglende usikkerhetsmål og praktisk relevans før en begrenset konklusjon.",
+        "Avvise at gruppene kan ha forskjellige resultater."
+      ],
+      "outcomes": [
+        "Utvalgsstørrelse fjerner ikke alternative forklaringer.",
+        "Riktig. Forskjellen gir ikke alene grunnlag for årsakspåstanden.",
+        "Observasjonsdata kan belyse forskjeller."
+      ]
+    },
+    "exam": {
+      "id": "research_final_critical_reading",
+      "research": "critical_reading",
+      "title": "Kritisk lesning av forskningsartikler",
+      "questions": [
+        {
+          "id": "research_critical_reading_1",
+          "module_id": "laring",
+          "prompt": "En studie sammenligner selvvalgte grupper og hevder at lesing forårsaker høyere prøveskår. Hva bør undersøkes først?",
+          "options": [
+            "Overskriftens lengde.",
+            "Om gruppene skilte seg på forhånd og om designet utelukker relevante alternative forklaringer.",
+            "Antall referanser."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lengden sier lite om kausalitet.",
+            "Selvseleksjon kan skape forskjeller uavhengig av lesing.",
+            "Referanseantall etablerer ikke kausalitet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_2",
+          "module_id": "metode",
+          "prompt": "En artikkel rapporterer p = 0,01 for en forskjell på 0,2 poeng på en 100-poengs skala. Hva bør etterspørres?",
+          "options": [
+            "En garanti for at hypotesen er sann.",
+            "Kun en ny p-verdi.",
+            "Konfidensintervall, målekvalitet og praktisk relevans."
+          ],
+          "correct": 2,
+          "feedback": [
+            "P-verdien gir ingen garanti.",
+            "En ny p-verdi beskriver ikke relevansen.",
+            "Effekt og usikkerhet må tolkes i kontekst."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_3",
+          "module_id": "kognisjon",
+          "prompt": "En hukommelsesstudie med universitetsstudenter konkluderer med at funnet gjelder alle aldersgrupper. Hvilken begrensning er viktig?",
+          "options": [
+            "Utvalget og konteksten begrenser generalisering.",
+            "Funnet er automatisk usant.",
+            "Alder kan aldri være relevant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Bredere generalisering må begrunnes.",
+            "Et avgrenset utvalg kan gi gyldig kunnskap.",
+            "Alder kan påvirke hukommelsesprosesser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_4",
+          "module_id": "metode",
+          "prompt": "En randomisert studie har langt større frafall i tiltaksgruppen enn i kontrollgruppen. Hva bør leseren undersøke?",
+          "options": [
+            "Ingenting fordi tildelingen var tilfeldig.",
+            "Frafallsårsaker, håndtering av manglende data og følsomhetsanalyser.",
+            "Om kontrollgruppen kan fjernes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Differensielt frafall kan svekke sammenlignbarheten.",
+            "Dette belyser risiko for skjevhet.",
+            "Kontrollgruppen er et viktig sammenligningsgrunnlag."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_5",
+          "module_id": "metode",
+          "prompt": "En fagfellevurdert studie finansiert av produsenten av tiltaket viser lovende resultater. Hvordan bør den vurderes?",
+          "options": [
+            "Godtas uten videre.",
+            "Avvises utelukkende på grunn av finansieringen.",
+            "Vurdere interessekonflikter, uavhengighet, metode og uavhengig replikasjon."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fagfellevurdering er ingen garanti.",
+            "Finansiering alene avgjør ikke gyldighet.",
+            "Interessekonflikter må vurderes sammen med metodisk kvalitet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
 ];
   }
   function academyResearchStatus(courses,modules,sessions){
@@ -3303,7 +3544,7 @@
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
     const rows=getAcademyResearchStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. De første fire emnene inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. De første seks emnene inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
     bindBack();
     document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
   }
