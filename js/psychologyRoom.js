@@ -9642,6 +9642,151 @@
         "Aktive behandlinger kan sammenlignes eksperimentelt."
       ]
     }
+  },
+  {
+    "id": "karasek1979",
+    "authors": "Robert A. Karasek Jr.",
+    "year": 1979,
+    "title": "Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign",
+    "field": "Arbeidspsykologi",
+    "journal": "Administrative Science Quarterly, 24(2), 285–308",
+    "doi": "10.2307/2392498",
+    "source": "https://eric.ed.gov/?id=EJ201358",
+    "verification": "ERIC-sammendrag og EBSCO-bibliografisk DOI-post kontrollert; fulltekst ikke gjennomgått.",
+    "question": "Hvordan henger arbeidskrav og mulighet for å påvirke egne arbeidsbeslutninger sammen med psykisk belastning?",
+    "method": "Analyse av nasjonale spørreundersøkelsesdata fra Sverige og USA; sammenstilling av arbeidskrav, beslutningsrom og belastningsmål.",
+    "finding": "Kombinasjonen av krevende arbeid og begrenset beslutningsrom var forbundet med høyere psykisk belastning og jobbmisnøye.",
+    "limits": "Observasjonsdata kan ikke alene etablere effekten av å endre en arbeidsplass. Måling, yrke, seleksjon og historisk kontekst må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan man ikke slutte direkte fra sammenhengen mellom beslutningsrom og belastning?",
+      "options": [
+        "At en konkret omorganisering nødvendigvis vil redusere belastning med en bestemt størrelse.",
+        "At arbeidsforhold kan undersøkes empirisk.",
+        "At jobbkrav og beslutningsrom kan behandles som ulike begreper."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Intervensjonseffekten krever ytterligere design og evidens.",
+        "Arbeidsforhold kan måles.",
+        "Begrepene har ulike roller i modellen."
+      ]
+    }
+  },
+  {
+    "id": "edmondson1999",
+    "authors": "Amy C. Edmondson",
+    "year": 1999,
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "field": "Organisasjonspsykologi",
+    "journal": "Administrative Science Quarterly, 44(2), 350–383",
+    "doi": "10.2307/2666999",
+    "source": "https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f",
+    "verification": "Harvard-repositoriets sammendrag og tidsskriftets DOI-post kontrollert.",
+    "question": "Hvordan henger teamets psykologiske trygghet sammen med læringsatferd?",
+    "method": "Feltundersøkelse av 51 arbeidslag i én industribedrift med mål på teamforhold, læringsatferd og prestasjon.",
+    "finding": "Psykologisk trygghet var forbundet med læringsatferd, også når tro på teamets effektivitet ble tatt med i analysen.",
+    "limits": "Feltstudien gir kontekstavhengig evidens. Trygghet for mellommenneskelig risikotaking betyr ikke fravær av faglige krav eller konflikt; kausalitet krever ytterligere støtte.",
+    "quiz": {
+      "prompt": "Hva er en relevant indikator på psykologisk trygghet i et team?",
+      "options": [
+        "At alle alltid er enige.",
+        "At medlemmer opplever at de kan stille spørsmål og erkjenne feil uten urimelig sosial risiko.",
+        "At prestasjonskravene er fjernet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enighet er ikke definisjonen av trygghet.",
+        "Dette uttrykker mellommenneskelig risikotaking.",
+        "Trygghet og faglige krav kan sameksistere."
+      ]
+    }
+  },
+  {
+    "id": "latane1979",
+    "authors": "Bibb Latané, Kipling Williams og Stephen Harkins",
+    "year": 1979,
+    "title": "Many hands make light the work: The causes and consequences of social loafing",
+    "field": "Gruppepsykologi",
+    "journal": "Journal of Personality and Social Psychology, 37(6), 822–832",
+    "doi": "10.1037/0022-3514.37.6.822",
+    "source": "https://openurl.ebsco.com/contentitem/pdh%3A1980-30335-001",
+    "verification": "Bibliografisk post og tilgjengelig sammendragsinformasjon kontrollert; fulltekst ikke gjennomgått.",
+    "question": "Hvordan påvirker kollektiv oppgaveløsning den enkeltes innsats?",
+    "method": "To eksperimenter med totalt 84 studenter i klappe- og ropeoppgaver, med betingelser som gjorde det mulig å undersøke individuell innsats i grupper.",
+    "finding": "Den individuelle innsatsen kunne avta ved kollektiv oppgaveløsning sammenlignet med individuell utførelse.",
+    "limits": "Enkle laboratorieoppgaver kan ikke representere alle former for samarbeid. Koordineringstap og motivasjonstap må skilles, og oppgavens mening og individuelle ansvar kan ha betydning.",
+    "quiz": {
+      "prompt": "Hva skiller sosial loffing fra koordineringstap?",
+      "options": [
+        "Begge betyr nødvendigvis at gruppemedlemmene er late.",
+        "Koordineringstap er et mål på personlighet.",
+        "Sosial loffing gjelder redusert individuell innsats, mens koordineringstap kan oppstå selv ved uendret innsats."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Gruppen kan ha flere årsaker til prestasjonstap.",
+        "Det gjelder samordning av bidrag.",
+        "Skillet gjør mekanismene empirisk prøvbare."
+      ]
+    }
+  },
+  {
+    "id": "tajfel1971",
+    "authors": "Henri Tajfel, Michael G. Billig, Robert P. Bundy og Claude Flament",
+    "year": 1971,
+    "title": "Social categorization and intergroup behaviour",
+    "field": "Sosial identitet",
+    "journal": "European Journal of Social Psychology, 1(2), 149–178",
+    "doi": "10.1002/ejsp.2420010202",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.2420010202",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert.",
+    "question": "Kan enkel gruppekategorisering påvirke fordeling av belønninger uten etablert fiendtlighet?",
+    "method": "Eksperimenter der deltakerne ble kategorisert i grupper og fordelte belønninger mellom medlemmer av egen og annen gruppe.",
+    "finding": "Forsøkene viste favorisering av egen gruppe selv ved relativt trivielle gruppeinndelinger.",
+    "limits": "Fordelingsoppgaven må ikke likestilles med alle former for diskriminering eller sosial identitet. Gruppefavorisering betyr ikke nødvendigvis aktiv fiendtlighet.",
+    "quiz": {
+      "prompt": "Hva viser en favorisering av egen gruppe i minimalgruppeforsøket?",
+      "options": [
+        "At enkel kategorisering under bestemte betingelser kan påvirke ressursfordeling.",
+        "At alle mennesker alltid diskriminerer andre grupper.",
+        "At fiendtlighet er en nødvendig forutsetning for enhver gruppefavorisering."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en avgrenset slutning fra designet.",
+        "Universell generalisering følger ikke.",
+        "Forsøket undersøker nettopp kategorisering uten etablert fiendtlighet."
+      ]
+    }
+  },
+  {
+    "id": "markus1991",
+    "authors": "Hazel Rose Markus og Shinobu Kitayama",
+    "year": 1991,
+    "title": "Culture and the self: Implications for cognition, emotion, and motivation",
+    "field": "Kulturpsykologi",
+    "journal": "Psychological Review, 98(2), 224–253",
+    "doi": "10.1037/0033-295X.98.2.224",
+    "source": "https://eric.ed.gov/?id=EJ495676",
+    "verification": "ERIC-bibliografi og EBSCO DOI-post med sammendragsbeskrivelse kontrollert.",
+    "question": "Hvordan kan kulturelt formede selvforståelser bidra til variasjon i kognisjon, emosjoner og motivasjon?",
+    "method": "Teoretisk oversiktsartikkel som utvikler uavhengige og gjensidig avhengige selvforståelser og drøfter relevant empirisk litteratur.",
+    "finding": "Artikkelen foreslår at ulike selvforståelser har betydning for psykologiske prosesser, og utfordrer antakelser om kulturuniverselle mønstre.",
+    "limits": "Teoretisk syntese, ikke ett enkelt kontrollert eksperiment. Innenkulturell variasjon, måleekvivalens og kontekst må undersøkes; nasjonalitet er ikke en sikker indikator på en persons selvforståelse.",
+    "quiz": {
+      "prompt": "Hvordan bør skillet mellom uavhengig og gjensidig avhengig selvforståelse brukes empirisk?",
+      "options": [
+        "Som en fast klassifikasjon av alle personer etter nasjonalitet.",
+        "Som teoretiske dimensjoner som må undersøkes med relevante mål og kontekst.",
+        "Som bevis på at alle psykologiske prosesser er forskjellige på tvers av kulturer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Det ville ignorere individuell og innenkulturell variasjon.",
+        "Begrepene kan gi prøvbare hypoteser uten stereotype antakelser.",
+        "Artikkelen etablerer ikke universell forskjell."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
