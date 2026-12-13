@@ -3576,6 +3576,23 @@
           ],
           "source_module_id": "fordypning_klassifikasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_transfer_02",
+          "prompt": "Un equipo quiere comparar grupos de pacientes descritos en manuales de 1950 y 2020. ¿Qué debe hacer antes de contar los casos?",
+          "options": [
+            "Vincular directamente los grupos si los nombres diagnósticos coinciden.",
+            "Investigar cómo han cambiado los criterios y el significado de las categorías.",
+            "Aplicar los criterios actuales como si también se hubieran utilizado en 1950."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un mismo nombre puede haber tenido otro significado clínico.",
+            "Deben examinarse las denominaciones y los criterios históricos antes de comparar grupos.",
+            "Los criterios actuales no documentan las prácticas de evaluación anteriores."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3594,6 +3611,98 @@
             "Reconsidera los límites de la investigación. La concordancia entre evaluadores y la validez son propiedades distintas de una clasificación."
           ],
           "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_02",
+          "prompt": "Una revisión de un manual divide una categoría en dos. Después, el registro muestra más casos de una de las nuevas categorías. ¿Qué debe investigarse antes de interpretarlo como un cambio de prevalencia?",
+          "options": [
+            "Si la nueva categoría tiene un nombre más corto.",
+            "Si los cambios de criterios y procedimientos de registro pueden explicar la diferencia.",
+            "Si los evaluadores coinciden sobre la nueva categoría, como único control."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La longitud del nombre no esclarece cómo se identifican los casos.",
+            "Un cambio de clasificación puede modificar la prevalencia registrada sin que cambie el fenómeno subyacente.",
+            "El acuerdo entre evaluadores no resuelve la comparabilidad temporal."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_03",
+          "prompt": "Dos clasificaciones agrupan de manera distinta las mismas descripciones de síntomas. ¿Cómo comparar su utilidad científica?",
+          "options": [
+            "Elegir la que tenga más categorías porque necesariamente es más precisa.",
+            "Elegir la que se introdujo primero.",
+            "Investigar qué observaciones independientes y trayectorias ayuda a explicar o predecir cada clasificación."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Más categorías no garantizan una mejor predicción.",
+            "La prioridad histórica no determina la utilidad empírica.",
+            "La validez y utilidad de las categorías deben evaluarse frente a datos y objetivos pertinentes."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_klassifikasjon_comparison_01",
+          "prompt": "Un investigador utiliza una escala continua de síntomas para estudiar una categoría clínica. ¿En qué se distinguen la clasificación y la psicometría?",
+          "options": [
+            "La clasificación establece categorías y criterios de decisión, mientras que la psicometría estudia las propiedades de la medición y su interpretación.",
+            "Una puntuación estable establece automáticamente la validez científica de la categoría.",
+            "La clasificación y la psicometría siempre deben utilizar escalas idénticas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Una dimensión medida y una categoría clínica tienen funciones distintas; ambas requieren evidencia justificada.",
+            "La fiabilidad no basta para demostrar la validez de la categoría.",
+            "Las decisiones categóricas y las puntuaciones continuas no son formas idénticas de medición."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_02",
+          "prompt": "Un conjunto de criterios produce mayor acuerdo entre evaluadores que el anterior, pero no mejora la predicción de un resultado clínicamente relevante e independiente. ¿Qué muestra esto?",
+          "options": [
+            "El mayor acuerdo demuestra una mayor validez científica en todos los ámbitos.",
+            "La predicción inalterada demuestra que no pudo aumentar el acuerdo.",
+            "Mayor fiabilidad de la clasificación, sin mejora demostrada de la validez predictiva estudiada."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El acuerdo por sí solo no establece la validez para distintos fines.",
+            "Ambos resultados pueden coexistir.",
+            "La fiabilidad y la validez son propiedades distintas; el resultado medido delimita la conclusión."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_03",
+          "prompt": "Un equipo quiere estudiar si una puntuación continua de síntomas contribuye a fundamentar una categoría clínica. ¿Cómo combinar la psicometría y la investigación sobre clasificación?",
+          "options": [
+            "Examinar las propiedades de las puntuaciones, el acuerdo sobre los criterios de la categoría y evidencia independiente de su relevancia.",
+            "Elegir un umbral y considerar a todas las personas que lo superan como un grupo empíricamente demostrado.",
+            "Medir únicamente la frecuencia con que los evaluadores utilizan la categoría."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Una combinación justificada distingue la medición dimensional, la decisión categórica y la evidencia de validez.",
+            "Un umbral no demuestra por sí solo la validez científica de la categoría.",
+            "La frecuencia de uso no establece la calidad de la medición ni la relevancia de la categoría."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3759,6 +3868,23 @@
           ],
           "source_module_id": "fordypning_psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_transfer_02",
+          "prompt": "Un estudio aleatorizado encuentra mejores resultados con un tratamiento psicodinámico que con una lista de espera. ¿Qué respalda más directamente el resultado?",
+          "options": [
+            "Que todas las interpretaciones psicoanalíticas de los sueños son correctas.",
+            "Que un conflicto inconsciente concreto explica todos los cambios.",
+            "Una diferencia de resultados entre las condiciones estudiadas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La eficacia terapéutica no pone a prueba directamente todas las teorías históricas.",
+            "Se necesitan investigaciones específicas para distinguir los mecanismos.",
+            "Un estudio de eficacia puede respaldar una diferencia de resultados sin resolver la teoría histórica del mecanismo."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3777,6 +3903,98 @@
             "La eficacia empírica del tratamiento y la evidencia sobre los supuestos teóricos históricos son cuestiones diferentes."
           ],
           "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_02",
+          "prompt": "Un caso histórico incluye solo los acontecimientos que respaldan la interpretación preferida del terapeuta. ¿Qué se debilita especialmente?",
+          "options": [
+            "La posibilidad de evaluar explicaciones alternativas y la comunicación selectiva de datos.",
+            "La posibilidad de utilizar el texto como fuente de las ideas del terapeuta.",
+            "La posibilidad de describir qué teoría prefería el terapeuta."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La selección dificulta contrastar la interpretación con hipótesis rivales.",
+            "El texto aún puede esclarecer las ideas de la tradición.",
+            "Puede identificarse una interpretación clara aunque la evidencia sea limitada."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_03",
+          "prompt": "Dos interpretaciones de un sueño ficticio son compatibles con el relato. ¿Qué permitiría contrastarlas mejor empíricamente?",
+          "options": [
+            "Elegir la interpretación más detallada sin nuevas observaciones.",
+            "Formular de antemano observaciones diferentes que respaldarían o cuestionarían cada interpretación.",
+            "Adaptar ambas interpretaciones para que cualquier observación posible las confirme."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El nivel de detalle por sí solo no distingue las explicaciones.",
+            "Las expectativas distintas y los posibles resultados contrarios hacen las hipótesis más comprobables.",
+            "Si todos los resultados cuentan como confirmación, resulta difícil poner a prueba las hipótesis."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_psykoanalyse_comparison_01",
+          "prompt": "Un participante ficticio pasa por alto información que puede ser emocionalmente significativa y difícil de percibir bajo presión temporal. ¿Qué distingue las preguntas explicativas de ambas tradiciones?",
+          "options": [
+            "La falta de atención demuestra necesariamente un conflicto inconsciente.",
+            "Una interpretación psicoanalítica de conflicto y una hipótesis cognitiva sobre atención necesitan sus propias predicciones comprobables.",
+            "La psicología cognitiva supone que todos los procesos mentales son accesibles conscientemente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un hallazgo cognitivo no demuestra un mecanismo concreto de conflicto.",
+            "La misma observación puede ser compatible con distintos mecanismos sin demostrar ninguno por sí sola.",
+            "La investigación cognitiva también abarca procesos que no se comunican conscientemente."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_02",
+          "prompt": "En un experimento controlado, la memoria empeora bajo carga atencional por igual para material neutro y emocional. ¿Qué respalda más directamente?",
+          "options": [
+            "Que se han refutado todas las hipótesis psicoanalíticas sobre procesos inconscientes.",
+            "Una explicación atencional dependiente de la tarea, sin respaldo específico para interpretar la diferencia como conflicto.",
+            "Que diferencias iguales de memoria demuestran un conflicto inconsciente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un único estudio no puede descartar todas las hipótesis de una tradición.",
+            "El experimento estudia una hipótesis cognitiva delimitada; un mecanismo de conflicto requiere evidencia propia.",
+            "El resultado no identifica un mecanismo de conflicto."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_03",
+          "prompt": "Una interpretación clínica inspira la hipótesis de que señales emocionalmente significativas influyen en la atención. ¿Cómo puede contribuir un estudio cognitivo?",
+          "options": [
+            "Utilizar cualquier error de memoria como confirmación de la interpretación inicial.",
+            "Sustituir una hipótesis comprobable por la valoración del investigador del motivo inconsciente del participante.",
+            "Operacionalizar la significación de manera independiente, formular predicciones distintas para explicaciones alternativas y poner a prueba la atención y la memoria."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un error puede deberse a varios procesos.",
+            "La interpretación del investigador no es una confirmación empírica independiente.",
+            "La interpretación puede inspirar una prueba, pero el mecanismo propuesto debe distinguirse de las alternativas."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3941,6 +4159,23 @@
           ],
           "source_module_id": "fordypning_trekk",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_transfer_02",
+          "prompt": "Un modelo factorial reproduce bien las respuestas de estudiantes. Una nueva muestra de adultos presenta un patrón diferente. ¿Cuál es el siguiente paso científico?",
+          "options": [
+            "Examinar si la estructura de rasgos y las propiedades de medición se reproducen en la nueva muestra.",
+            "Clasificar a los adultos según los rasgos de los estudiantes sin una nueva evaluación.",
+            "Interpretar la diferencia como ausencia de esos rasgos en los adultos."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El modelo debe evaluarse frente a datos nuevos y las propiedades de medición del instrumento.",
+            "Un resultado previo no es automáticamente válido en otra muestra.",
+            "Una estructura factorial diferente admite más explicaciones que la ausencia de rasgos."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3959,6 +4194,98 @@
             "Reconsidera los límites de la investigación. Las diferencias pueden reflejar tanto las condiciones de medición como la situación; los hallazgos limitados requieren más comprobaciones."
           ],
           "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_02",
+          "prompt": "La descripción que un participante hace de su responsabilidad difiere de las valoraciones de sus colegas. ¿Cuál es el análisis más informativo?",
+          "options": [
+            "Utilizar automáticamente la media de los colegas como respuesta definitiva.",
+            "Descartar el autoinforme como método en todos los estudios de personalidad.",
+            "Investigar la perspectiva de evaluación, las situaciones y las propiedades de medición antes de interpretar la diferencia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La valoración mayoritaria no es necesariamente una medida más válida.",
+            "Una discrepancia en un caso no invalida todo el método.",
+            "Distintos informantes pueden observar diferentes aspectos de la conducta relacionada con los rasgos."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_03",
+          "prompt": "Dos modelos de rasgos se ajustan aproximadamente igual a los mismos datos de cuestionario. ¿Cómo investigar mejor su utilidad?",
+          "options": [
+            "Poner a prueba los modelos en nuevas muestras y con indicadores conductuales independientes pertinentes.",
+            "Elegir el modelo con más dimensiones sin otra evaluación.",
+            "Considerar las dimensiones de ambos modelos como entidades biológicas directamente observadas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La replicación y los criterios externos pueden distinguir los modelos empíricamente.",
+            "El número de dimensiones no determina por sí solo la utilidad del modelo.",
+            "Las dimensiones de rasgos son descripciones teóricas de patrones observados."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_trekk_comparison_01",
+          "prompt": "Un estudio de cooperación encuentra diferencias individuales entre situaciones y un efecto de la asignación aleatoria a grupos. ¿Qué síntesis es más precisa?",
+          "options": [
+            "Un efecto de pertenencia grupal vuelve inútil la medición de rasgos.",
+            "Las diferencias individuales demuestran que el efecto experimental del grupo se debe a la personalidad.",
+            "El modelo de los cinco grandes factores puede describir diferencias individuales relativamente estables, mientras que la teoría de la identidad social puede esclarecer la importancia de la condición grupal."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los efectos situacionales no excluyen diferencias individuales estables.",
+            "Una asociación con rasgos no explica automáticamente el efecto de la asignación aleatoria.",
+            "Los niveles explicativos individuales y situacionales pueden complementarse."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_02",
+          "prompt": "Un estudio experimental encuentra que la asignación a grupos modifica la distribución de puntos incluso entre participantes con perfiles de rasgos semejantes. ¿Qué muestra más directamente?",
+          "options": [
+            "Una diferencia dependiente de la situación que no se explica sin más por los rasgos medidos.",
+            "Que ningún rasgo puede influir en ninguna forma de cooperación.",
+            "Que la asignación a grupos modificó necesariamente los rasgos estables de los participantes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Controlar los rasgos medidos delimita una explicación alternativa del efecto grupal.",
+            "Un efecto grupal no excluye diferencias individuales.",
+            "Un cambio en la distribución de puntos no mide directamente un cambio de personalidad."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_03",
+          "prompt": "Un investigador quiere saber si la extraversión y la intensidad de la identificación grupal predicen conjuntamente la participación en una tarea común. ¿Cómo combinar los modelos?",
+          "options": [
+            "Combinar extraversión e identificación en una sola puntuación sin examinar sus propiedades de medición.",
+            "Medir por separado las dos dimensiones, registrar la participación en condiciones comparables y comprobar asociaciones independientes y condicionadas.",
+            "Utilizar la pertenencia grupal como indicador directo de extraversión."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Combinar las medidas puede ocultar procesos teóricamente distintos.",
+            "Las medidas separadas permiten contrastar la interacción entre diferencias individuales y pertenencia grupal.",
+            "La pertenencia grupal no mide un rasgo."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4124,6 +4451,23 @@
           ],
           "source_module_id": "fordypning_persepsjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_transfer_02",
+          "prompt": "Los investigadores quieren separar el efecto de las expectativas del de la exploración activa de un objeto ambiguo. ¿Qué diseño es más informativo?",
+          "options": [
+            "Cambiar simultáneamente la información previa y la oportunidad de exploración en un solo grupo.",
+            "Variar independientemente la información previa y la oportunidad de exploración.",
+            "Registrar solo la interpretación que prefiere el propio investigador."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El cambio simultáneo dificulta distinguir las contribuciones.",
+            "La variación independiente facilita estudiar ambas contribuciones y su interacción.",
+            "La interpretación preferida del investigador no mide la percepción de los participantes."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4142,6 +4486,98 @@
             "Reconsidera los límites de la investigación. Los modelos pueden distinguirse empíricamente cuando generan predicciones comprobables diferentes."
           ],
           "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_02",
+          "prompt": "Una instrucción modifica la interpretación que los participantes comunican de una figura ambigua. ¿Qué explicación alternativa existe a un cambio de la experiencia sensorial?",
+          "options": [
+            "Las líneas físicas de la figura deben haber cambiado necesariamente.",
+            "La instrucción puede haber modificado la estrategia de respuesta sin un cambio correspondiente de la experiencia.",
+            "Los participantes deben haber experimentado un cambio duradero de la capacidad visual."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una figura inalterada puede producir respuestas diferentes.",
+            "El informe y la experiencia sensorial no son indicadores idénticos.",
+            "El experimento no fundamenta esa conclusión individual duradera."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_03",
+          "prompt": "Un experimento encuentra una respuesta neuronal a estímulos inesperados. ¿Por qué no constituye por sí sola una prueba decisiva de la percepción predictiva?",
+          "options": [
+            "Las mediciones neuronales nunca pueden ser pertinentes para la percepción.",
+            "La respuesta a estímulos inesperados demuestra todas las variantes de modelos predictivos.",
+            "Otros modelos también pueden explicar la respuesta; deben compararse predicciones diferentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los datos neuronales pueden ser pertinentes si se vinculan a hipótesis precisas.",
+            "Una observación no demuestra todos los supuestos de un modelo.",
+            "Un hallazgo compatible no necesariamente distingue teorías rivales."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_persepsjon_comparison_01",
+          "prompt": "Una señal visual se reconoce correctamente, pero la información se pierde durante una tarea aritmética posterior. ¿Qué procesos deben investigarse por separado?",
+          "options": [
+            "La percepción de la señal y la conservación y el procesamiento temporales de la memoria de trabajo.",
+            "Solo la percepción, porque ambas tareas comenzaron con una señal visual.",
+            "Solo la memoria a largo plazo, porque cualquier demora excluye la memoria de trabajo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El reconocimiento y la conservación temporal plantean exigencias diferentes al procesamiento de información.",
+            "La percepción inicial no determina por sí sola la disponibilidad posterior.",
+            "La conservación breve durante una tarea es pertinente para la memoria de trabajo."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_02",
+          "prompt": "En un experimento, la identificación inmediata de una figura no cambia al realizar una tarea numérica simultánea, pero su reproducción después de una distracción empeora. ¿Qué respalda el patrón?",
+          "options": [
+            "Que la percepción necesariamente fue peor desde la primera presentación.",
+            "Que la identificación inmediata demuestra que ningún proceso de memoria de trabajo resultó afectado.",
+            "Una diferencia en la disponibilidad posterior de la información, sin diferencia demostrada en la identificación inmediata medida."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La primera medición no muestra esa diferencia.",
+            "Una identificación inalterada no excluye dificultades de conservación posterior.",
+            "El momento y las exigencias de respuesta distinguen los resultados observados, pero el mecanismo exacto requiere más controles."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_03",
+          "prompt": "¿Cómo puede un investigador comprobar si las señales de expectativa afectan de modo distinto a la interpretación de figuras ambiguas bajo una carga elevada de memoria de trabajo?",
+          "options": [
+            "Variar independientemente la señal de expectativa y la carga de memoria y registrar tanto la interpretación como el rendimiento en la tarea de memoria.",
+            "Dar una señal de expectativa concreta únicamente al grupo con carga alta de memoria.",
+            "Medir solo la reproducción correcta después del experimento e interpretarla como medida directa de percepción."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El diseño factorial puede esclarecer si el efecto de la expectativa varía con la carga.",
+            "Los factores confundidos dificultan distinguir los efectos.",
+            "La reproducción posterior requiere también conservación y recuperación."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4307,6 +4743,23 @@
           ],
           "source_module_id": "fordypning_tilknytning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_transfer_02",
+          "prompt": "Se observa a un niño antes y después de un cambio importante en sus circunstancias de cuidado. ¿Cómo debería investigar un cambio en el patrón de interacción?",
+          "options": [
+            "Tratar la primera observación como un tipo inmutable del niño.",
+            "Explicar el cambio únicamente por la edad sin más información.",
+            "Contrastar las observaciones con el contexto relacional y los cambios en las condiciones de vida."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una observación no es una etiqueta inmutable de personalidad.",
+            "La edad puede ser pertinente, pero la explicación requiere más evidencia.",
+            "La investigación sobre apego estudia patrones relacionales, continuidad y cambio."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4325,6 +4778,98 @@
             "La estandarización es útil, pero la edad, la cultura y la situación pueden influir en la interpretación."
           ],
           "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_02",
+          "prompt": "Un estudio observa al mismo niño interactuando con dos cuidadores y encuentra patrones distintos. ¿Qué análisis es más preciso?",
+          "options": [
+            "Investigar diferencias en la relación y las condiciones de observación sin asignar al niño un tipo fijo.",
+            "Elegir una observación como la verdadera personalidad del niño.",
+            "Promediar los patrones y concluir sobre la calidad de ambas relaciones."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los patrones se describen en contextos relacionales y situacionales.",
+            "Una observación no constituye un rasgo de personalidad exhaustivo.",
+            "Una media puede ocultar diferencias relacionales significativas."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_03",
+          "prompt": "Un estudio observacional encuentra una asociación entre patrones tempranos de interacción y exploración posterior. ¿Qué se necesita antes de interpretarla causalmente?",
+          "options": [
+            "Suponer que un procedimiento estandarizado de observación equivale a una asignación aleatoria.",
+            "Investigar la secuencia temporal, las condiciones de cuidado y otros posibles factores explicativos comunes.",
+            "Utilizar la asociación como pronóstico seguro para todos los niños."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La estandarización no equivale a la aleatorización.",
+            "Los estudios observacionales requieren evaluar explicaciones causales alternativas.",
+            "Las asociaciones grupales no ofrecen pronósticos individuales seguros."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tilknytning_comparison_01",
+          "prompt": "En una situación de juego éticamente adecuada, un adulto conocido está disponible para el niño y demuestra una actividad nueva. ¿Qué pueden esclarecer las teorías?",
+          "options": [
+            "Reproducir una demostración basta para clasificar el apego del niño.",
+            "La teoría del apego puede esclarecer la exploración segura, mientras que el aprendizaje social puede esclarecer la adquisición de acciones por observación.",
+            "La teoría del apego y el aprendizaje social estudian necesariamente el mismo mecanismo relacional."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La imitación no es una clasificación del apego.",
+            "La disponibilidad y la demostración pueden tener funciones distintas que deben estudiarse por separado.",
+            "Ambas estudian el desarrollo en la interacción, pero con conceptos distintos."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_02",
+          "prompt": "En observaciones naturales del juego, los niños reproducen más a menudo acciones demostradas tras observar un modelo, mientras la exploración varía según la disponibilidad del cuidador. ¿Qué conclusión es justificable?",
+          "options": [
+            "Reproducir una demostración documenta que el niño pertenece a una categoría específica de apego.",
+            "El patrón permite formular distintas hipótesis sobre aprendizaje por modelado y exploración segura, pero las observaciones no establecen por sí solas causas ni categorías de apego.",
+            "La exploración demuestra que todas las acciones observadas se han aprendido por imitación."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una observación de imitación no es una clasificación del apego.",
+            "Observaciones diferentes pueden esclarecer ambas perspectivas sin resolver los mecanismos.",
+            "La exploración puede depender de más condiciones que la demostración."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_03",
+          "prompt": "Un proyecto estudiará cómo la disponibilidad de un adulto conocido y la demostración de una nueva actividad se relacionan con el juego infantil. ¿Cómo combinar las teorías científica y éticamente?",
+          "options": [
+            "Utilizar solo el número de acciones nuevas como medida directa tanto del apego como del aprendizaje por observación.",
+            "Asignar a cada niño una categoría fija a partir de una breve observación.",
+            "Utilizar situaciones de juego naturales y seguras y registrar por separado la disponibilidad, la búsqueda de proximidad, la exploración y la reproducción de acciones demostradas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Las acciones nuevas pueden surgir mediante procesos diferentes.",
+            "Una situación breve de juego no permite asignar una categoría personal fija.",
+            "Los indicadores separados pueden esclarecer distintas funciones relacionales y de aprendizaje."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4490,6 +5035,23 @@
           ],
           "source_module_id": "fordypning_ensomhet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_transfer_02",
+          "prompt": "Un espacio de encuentro aumenta la frecuencia de contacto de los participantes. Los investigadores quieren saber si también reduce la soledad. ¿Qué deben medir?",
+          "options": [
+            "Por separado, la frecuencia de contacto y la cercanía o pertenencia percibidas.",
+            "Solo el número de visitas registradas como medida de soledad.",
+            "Solo el tamaño de la lista de miembros del local."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las medidas objetivas de redes y la soledad subjetiva pueden cambiar de modo diferente.",
+            "Las visitas muestran contacto, no necesariamente conexión percibida.",
+            "La lista de miembros informa poco sobre la experiencia individual."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4508,6 +5070,98 @@
             "Reconsidera los límites de la investigación. El contacto observable y la soledad subjetiva deben investigarse por separado."
           ],
           "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_02",
+          "prompt": "Un cuestionario combina en una sola puntuación el número de contactos y la falta de intimidad. ¿Qué riesgo surge?",
+          "options": [
+            "La puntuación necesariamente gana validez porque tiene más indicadores.",
+            "La puntuación mide automáticamente solo la soledad emocional.",
+            "La puntuación puede ocultar la diferencia entre aislamiento social y soledad subjetiva."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Más indicadores no mejoran automáticamente la validez de constructo.",
+            "El número de contactos no mide directamente la soledad emocional.",
+            "Ambas medidas pueden variar independientemente y deben justificarse por separado."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_03",
+          "prompt": "Una actividad social voluntaria atrae especialmente a personas que ya tienen redes amplias. ¿Por qué puede resultar engañosa una evaluación basada solo en los participantes?",
+          "options": [
+            "La autoselección puede limitar lo que los resultados indican sobre personas con otras redes y necesidades.",
+            "La participación voluntaria hace imposible la autoselección.",
+            "Las experiencias positivas de los participantes demuestran que se ha llegado a todos los grupos destinatarios."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La composición de la muestra influye en el alcance de la evaluación.",
+            "Las actividades voluntarias pueden atraer a grupos determinados.",
+            "Las experiencias de quienes asisten no documentan el acceso de otras personas."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_ensomhet_comparison_01",
+          "prompt": "Un miembro de una asociación describe una fuerte identidad colectiva, pero echa de menos una relación de confianza íntima. ¿Qué muestra la comparación teórica?",
+          "options": [
+            "Una identidad grupal fuerte excluye la soledad emocional.",
+            "La soledad siempre puede medirse exhaustivamente contando las pertenencias grupales.",
+            "La identificación grupal y la soledad percibida son dimensiones distintas que pueden coexistir."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La pertenencia grupal no garantiza intimidad.",
+            "El número de afiliaciones no mide directamente la falta de cercanía percibida.",
+            "La identidad social y la cercanía relacional deseada responden a preguntas distintas."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_02",
+          "prompt": "Un espacio de encuentro aumenta la identificación grupal de los participantes, mientras la falta de intimidad comunicada no cambia. ¿Qué respalda el resultado?",
+          "options": [
+            "Un cambio de la identificación grupal medida sin cambio demostrado en la dimensión de soledad estudiada.",
+            "Que la soledad se ha reducido porque todos pertenecen a una comunidad.",
+            "Que una mayor identificación no puede ser un cambio real si la soledad no disminuye."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La pertenencia grupal y la carencia relacional subjetiva pueden evolucionar de modo diferente.",
+            "La comunidad no garantiza la cercanía deseada.",
+            "Los dos constructos no son idénticos."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_03",
+          "prompt": "Un investigador quiere saber si una identificación grupal más fuerte contribuye a reducir la soledad social mediante relaciones nuevas. ¿Qué medidas deben combinarse?",
+          "options": [
+            "Utilizar la afiliación a la organización como único indicador de los tres factores.",
+            "Medir por separado y a lo largo del tiempo la identificación grupal, la evolución de la red y la soledad social y emocional percibidas.",
+            "Medir solo el número de reuniones y suponer que explica toda la cercanía percibida."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La afiliación no representa automáticamente la evolución de la red ni la soledad.",
+            "La síntesis permite investigar una posible relación entre identificación, relaciones y experiencia.",
+            "La frecuencia de contacto y la calidad de las conexiones deseadas son magnitudes distintas."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
