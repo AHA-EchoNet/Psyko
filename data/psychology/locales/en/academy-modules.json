@@ -5326,6 +5326,23 @@
           ],
           "source_module_id": "fordypning_krisetrygghet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_transfer_02",
+          "prompt": "An assistance centre provides accurate information about a safe place to stay, but transport is unavailable. How should the situation be assessed?",
+          "options": [
+            "Record the information provided as documented physical safety.",
+            "Distinguish information from the practical ability to reach actual protection.",
+            "Measure satisfaction with information as the sole access criterion."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Information can be useful even when protection is inaccessible.",
+            "Actual protection and practical access must be examined separately.",
+            "Satisfaction does not establish whether the transport barrier has been resolved."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5344,6 +5361,98 @@
             "Reconsider the limitation of the investigation. Satisfaction among current users alone tells us nothing definitive about unmet needs or actual protection."
           ],
           "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_02",
+          "prompt": "An intervention follows recommended principles for psychosocial support. A report claims this alone demonstrates local effectiveness. What is the objection?",
+          "options": [
+            "Professional recommendations have no value in service planning.",
+            "Recommendations justify the framework, but local outcomes and implementation must be examined.",
+            "Local effectiveness can be established by counting principles mentioned in the report."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Recommendations can guide practice without constituting a local effectiveness study.",
+            "Guidance and empirical evaluation answer different questions.",
+            "The number of principles mentioned does not measure actual outcomes."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_03",
+          "prompt": "An evaluation finds high perceived safety in a fictional assistance programme but lacks data on actual protection. What should the conclusion be limited to?",
+          "options": [
+            "All relevant hazards have been removed.",
+            "Perceived safety is irrelevant when examining protection.",
+            "Participants' reported safety, while actual protection requires separate investigation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Self-report alone does not establish external safety conditions.",
+            "Experience is relevant but cannot replace protection data.",
+            "Perceived and actual safety are separate evaluation dimensions."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_krisetrygghet_comparison_01",
+          "prompt": "After a fictional natural event, a municipality opens several assistance centres. What distinct questions can collective crisis research and the safety perspective illuminate?",
+          "options": [
+            "Collective crisis research examines institutional and individual trajectories; the safety perspective examines protection and perceived safety.",
+            "Counting open centres fully measures both societal development and individual safety.",
+            "The safety perspective makes institutional access irrelevant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The levels can be examined together without equating formal coverage, actual protection and experience.",
+            "Opening centres alone does not demonstrate safety or individual outcomes.",
+            "Access to assistance also matters for actual safety."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_02",
+          "prompt": "After a natural event, municipal records show equal service coverage in two areas, but residents report different safety experiences and transport barriers. What can these perspectives illuminate?",
+          "options": [
+            "Equal coverage proves identical safety conditions for all residents.",
+            "Different perceived safety proves all municipal records are wrong.",
+            "Equal formal coverage can coexist with unequal actual access and perceived safety; the levels must be analysed separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Formal provision alone does not establish individual access or exposure to danger.",
+            "Administrative and experiential data can both be accurate without measuring the same thing.",
+            "Collective crisis research and the safety perspective illuminate distinct but related conditions."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_03",
+          "prompt": "How can a fictional municipality evaluate whether restoring transport after a natural event contributes to safety through better access to assistance?",
+          "options": [
+            "Track transport coverage, actual service use, relevant safety conditions and residents' experiences over time, considering other simultaneous changes.",
+            "Use the number of reopened roads as a direct measure of all residents' safety.",
+            "Measure safety only among service users and assume all affected people are represented."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Multilevel analysis can examine a possible link between infrastructure, access and safety.",
+            "Infrastructure is a possible enabling condition, not a complete measure of safety.",
+            "Sampling service users may exclude people who cannot access services."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5508,6 +5617,23 @@
           ],
           "source_module_id": "fordypning_medvirkning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_transfer_02",
+          "prompt": "A professional team finds that every service user has signed a plan. It wants to examine whether users' priorities actually influenced decisions. What additional evidence is most relevant?",
+          "options": [
+            "Count the signatures again.",
+            "Record plan length as a direct measure of participation.",
+            "Examine decision-making conversations and users' accounts of their influence."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Repeated counts of the same indicator do not clarify the decision process.",
+            "Plan length is not a direct measure of influence.",
+            "Documentation and perceived or actual influence are different aspects of participation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5526,6 +5652,98 @@
             "Documentation of choices, understanding and perceived influence illuminates different aspects of participation."
           ],
           "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_02",
+          "prompt": "A new decision aid is offered in one department. Patients there have better outcomes than in another department. How should its possible effect be assessed?",
+          "options": [
+            "Examine differences in patient groups, services and implementation before attributing outcomes to the aid.",
+            "Attribute the entire difference to the aid because it is new.",
+            "Use completed form counts instead of comparable outcomes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Departmental differences and selection may provide alternative explanations.",
+            "Novelty is not evidence of causation.",
+            "Implementation measures are not treatment outcomes."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_03",
+          "prompt": "Observation shows that three options are presented, but the service user reports difficulty understanding their differences. How should these data be interpreted?",
+          "options": [
+            "As proof that the user's account is wrong because options were presented.",
+            "As distinct indicators of option presentation and the user's understanding.",
+            "As proof the options were never mentioned."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Presentation does not necessarily ensure understanding.",
+            "Formal information and perceived understanding may differ.",
+            "Reported confusion does not necessarily contradict observed presentation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_medvirkning_comparison_01",
+          "prompt": "A patient receives regular follow-up from the same service but feels little influence over choices. What distinction matters?",
+          "options": [
+            "Continuity necessarily proves that patient preferences determine all choices.",
+            "Continuity of care and genuine participation are separate quality dimensions.",
+            "Low perceived participation proves no follow-up occurred."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Regular follow-up does not establish decision-making influence.",
+            "Care and participation perspectives examine different aspects of services.",
+            "Limited influence and actual follow-up can coexist."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_02",
+          "prompt": "A decision aid increases reported influence, while recorded interruptions in follow-up remain unchanged. What is most precise?",
+          "options": [
+            "Care has become continuous because influence increased.",
+            "Measured participation improved without demonstrated change in the continuity indicator examined.",
+            "Participation has not changed because interruptions still occur."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Better decision-making influence does not document subsequent follow-up.",
+            "Participation and continuity are distinct quality dimensions.",
+            "An unchanged continuity indicator does not disprove a change in influence."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_03",
+          "prompt": "A team wants to investigate whether patients' own goals inform decisions and are subsequently followed up across departments. Which design covers both perspectives?",
+          "options": [
+            "Use a signed plan as proof of both influence and implementation.",
+            "Record only waiting time between departments.",
+            "Combine observations of decision conversations, patients' accounts of influence and data on actual follow-up of agreed goals."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A signature does not necessarily establish understanding or follow-up.",
+            "Waiting time alone reveals little about influence or goal follow-up.",
+            "The design follows both decision-making and how care is actually continued."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5692,6 +5910,23 @@
           ],
           "source_module_id": "fordypning_bevissthet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_transfer_02",
+          "prompt": "An experiment shows that a brief stimulus affects one simple task. Researchers want to investigate global access to information. What addition is most relevant?",
+          "options": [
+            "Examine whether information can also be used flexibly in other tasks and reported.",
+            "Increase the number of identical trials and assume global access is proven.",
+            "Treat any rapid response as a complete description of experience."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The global workspace concerns broad availability for use, not just one response.",
+            "More identical trials do not change the hypothesis tested by the task.",
+            "A rapid response is not identical to subjective experience."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5710,6 +5945,98 @@
             "Reconsider the limitation of the investigation. Several types of measurement are needed to test specific hypotheses about processing and reporting."
           ],
           "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_02",
+          "prompt": "In a masking experiment, a neural signal coincides with verbal reporting. What is a possible competing explanation?",
+          "options": [
+            "The signal proves subjective experience is identical to speech.",
+            "The signal must be irrelevant because it coincides with reporting.",
+            "The signal may relate to the decision or reporting itself rather than experience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Coincidence does not establish identity between processes.",
+            "Temporal coincidence may be informative but does not uniquely identify a mechanism.",
+            "The experiment must distinguish experience-related processes from reporting demands."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_03",
+          "prompt": "An experiment shows that information can be used flexibly across several tasks. What remains open if a model explains only this access?",
+          "options": [
+            "How the model relates to subjective experience and whether alternative models explain the result.",
+            "Whether flexible information use was observed at all.",
+            "Whether all subjective experience has thereby been fully explained."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Conscious access and phenomenal experience are related but distinct theoretical questions.",
+            "The question already states that flexible use was observed.",
+            "An explanation of access does not automatically resolve all questions about experience."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_bevissthet_comparison_01",
+          "prompt": "A task shows information influencing a simple response without reliable reporting. What should a comparison of cognitive psychology and global workspace theory investigate further?",
+          "options": [
+            "Assume all information processing entails global conscious access.",
+            "Assume absence of reporting excludes all cognitive processing.",
+            "Distinguish limited information processing from broad availability of information for flexible use."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A simple response does not demonstrate broad availability.",
+            "Processing can be investigated even without reliable explicit reporting.",
+            "The models have partly overlapping but distinct explanatory questions."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_02",
+          "prompt": "A masked stimulus affects a simple response, but researchers find no transfer to two new tasks. What is a defensible interpretation?",
+          "options": [
+            "Evidence of limited processing, but no demonstrated broad flexible access in the tasks examined.",
+            "Any response effect establishes full global access.",
+            "Absent transfer proves no processing took place."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Cognitive effects and global availability may require different empirical indicators.",
+            "A local task effect is insufficient evidence of broad access.",
+            "The initial task already demonstrates a measurable processing effect."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_03",
+          "prompt": "A researcher wants to investigate when a local perceptual effect becomes flexible information use across tasks. How can cognitive models and global workspace theory be combined?",
+          "options": [
+            "Use one verbal report as a complete measure of all cognitive processes.",
+            "Vary stimulus conditions, measure specific performance effects and examine transfer across tasks while controlling attention and reporting demands.",
+            "Assume any neural response can distinguish all theories of consciousness."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reporting and processing are not identical measures.",
+            "The design links limited processing to a hypothesis about broad access without equating them.",
+            "A single signal may fit several theoretical models."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
