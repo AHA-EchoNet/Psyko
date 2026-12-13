@@ -3567,6 +3567,371 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Conciencia y espacio de trabajo global",
+      "goal": "Distinguir el procesamiento de información, el informe consciente y la explicación teórica.",
+      "case": "En un experimento ficticio se presentan brevemente símbolos enmascarados. Los investigadores comparan las impresiones comunicadas, el rendimiento en la tarea y la actividad cerebral.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué intenta explicar el modelo del espacio de trabajo?",
+          "options": [
+            "Cuándo la información se vuelve accesible para diversas tareas y para la comunicación de informes.",
+            "Que toda actividad cerebral es consciente.",
+            "Que una única medición cerebral explica toda experiencia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La accesibilidad entre distintas tareas es central en el modelo.",
+            "Puede haber procesamiento sin conciencia declarada.",
+            "Una única medición no proporciona una teoría completa de la conciencia."
+          ]
+        },
+        {
+          "prompt": "¿Por qué comparar distintos tipos de medidas?",
+          "options": [
+            "Para sustituir los informes de los participantes por suposiciones.",
+            "Para poner a prueba hipótesis delimitadas sobre la relación entre procesamiento e informe.",
+            "Para demostrar que todas las medidas son idénticas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Los informes forman parte del material de investigación.",
+            "Distintas medidas pueden esclarecer diferentes aspectos de la hipótesis.",
+            "Las medidas pueden discrepar y deben interpretarse por separado."
+          ]
+        },
+        {
+          "prompt": "¿Qué no se deduce de que no se informe haber visto un símbolo?",
+          "options": [
+            "Que es posible estudiar la capacidad de informar.",
+            "Que el experimento tiene una tarea delimitada.",
+            "Que con certeza estuvieron ausentes toda experiencia y todo procesamiento."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El informe es una variable de medida pertinente.",
+            "El diseño tiene un alcance limitado.",
+            "La ausencia de informe no demuestra con certeza la ausencia de toda experiencia."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Experiencia y acceso a la información",
+            "paragraphs": [
+              "William James describió la experiencia consciente como una corriente, más que como un conjunto de instantes aislados. La investigación posterior ha distinguido, entre otros aspectos, la experiencia subjetiva de la disponibilidad de información para informar, recordar y actuar. Estas cuestiones se solapan, pero no son necesariamente idénticas.",
+              "El espacio de trabajo global de Baars es un modelo en el que la información puede quedar disponible para diversos procesos especializados. Su variante neuronal estudia cómo dicha disponibilidad puede relacionarse con la actividad distribuida por el cerebro."
+            ]
+          },
+          {
+            "title": "De la teoría al experimento",
+            "paragraphs": [
+              "En un experimento de enmascaramiento puede presentarse un estímulo visual breve junto con otros estímulos que dificultan su detección. Los investigadores comparan, entre otras medidas, los informes, el rendimiento y las señales neuronales en distintas condiciones.",
+              "Para interpretar las diferencias hay que distinguir las señales vinculadas a la propia experiencia de las relacionadas con la atención, la decisión y la elaboración del informe. Precisamente esta distinción hace difícil comparar los modelos de conciencia."
+            ]
+          },
+          {
+            "title": "Lo que un modelo no determina",
+            "paragraphs": [
+              "El espacio de trabajo global describe un posible mecanismo de acceso consciente. Aunque un modelo explique por qué la información puede utilizarse en varias tareas, sigue abierta la cuestión de cómo entender la experiencia subjetiva y distinguir empíricamente los modelos rivales.",
+              "Propón dos explicaciones distintas de la ausencia de informe en un experimento ficticio. La ausencia de respuesta por sí sola no permite concluir si una persona real tiene experiencia consciente."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Ambas perspectivas estudian el procesamiento de información mediante tareas sistemáticas y modelos que deben evaluarse a partir de resultados observables.",
+        "difference": "La psicología cognitiva investiga una amplia gama de procesos, incluidos aquellos que no se comunican conscientemente. El espacio de trabajo global se centra más específicamente en cómo la información se vuelve ampliamente accesible para un uso coordinado.",
+        "synthesis": "Un modelo de procesos cognitivos puede generar hipótesis sobre el rendimiento sin informe explícito. Una teoría de la conciencia puede estudiar además cuándo la información queda disponible para varias tareas; esta relación requiere pruebas empíricas.",
+        "question": "Un participante muestra una pequeña diferencia de rendimiento entre dos estímulos sin declarar haberlos visto. ¿Qué distinción entre las perspectivas resulta pertinente?",
+        "model_answer": "El rendimiento puede informar sobre el procesamiento, mientras que la ausencia de informe no establece por sí sola la ausencia de experiencia subjetiva. Examina las exigencias de informe, la atención y los modelos alternativos."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Un símbolo sin informe",
+        "stages": [
+          {
+            "evidence": "En un experimento ficticio se presentan símbolos breves; los participantes deben elegir una respuesta e informar de lo que vieron.",
+            "prompt": "¿Qué diseño proporciona información más pertinente?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Registrar únicamente la actividad cerebral.",
+                "feedback": "Las señales neuronales deben interpretarse en relación con la tarea y las condiciones de informe."
+              },
+              {
+                "label": "Preguntar únicamente si los participantes estaban concentrados.",
+                "feedback": "La concentración percibida no es una medida completa del procesamiento de información."
+              },
+              {
+                "label": "Comparar el rendimiento, los informes y las señales en distintas condiciones.",
+                "feedback": "Esto aporta varias medidas empíricas que pueden esclarecer modelos rivales."
+              }
+            ]
+          },
+          {
+            "evidence": "Algunos participantes eligen correctamente con una frecuencia superior al azar, pero no declaran haber visto el símbolo.",
+            "prompt": "¿Qué conclusión es la más justificable?",
+            "best": 0,
+            "options": [
+              {
+                "label": "El procesamiento y el informe pueden diferir; evalúa las medidas y las explicaciones alternativas.",
+                "feedback": "El resultado puede ser informativo sin resolver todas las cuestiones sobre la experiencia subjetiva."
+              },
+              {
+                "label": "El espacio de trabajo global queda refutado definitivamente.",
+                "feedback": "Una sola tarea no determina la validez de toda una teoría."
+              },
+              {
+                "label": "Los participantes carecen de toda experiencia consciente.",
+                "feedback": "La ausencia de informe sobre un símbolo no respalda esa conclusión."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué diferencia hay entre experimentar, informar y actuar a partir de información?",
+          "¿Sobre cuáles de estos procesos dispongo realmente de datos?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "Un participante reacciona a un estímulo sin poder informar posteriormente sobre él. ¿Qué puede concluir el investigador?",
+          "options": [
+            "La ausencia de informe demuestra la ausencia total de procesamiento.",
+            "La reacción demuestra qué experiencia tuvo el participante.",
+            "Hay que distinguir procesamiento e informe; el hallazgo no resuelve por sí solo la cuestión de la experiencia subjetiva."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir procesamiento e informe; el hallazgo no determina por sí solo la experiencia subjetiva.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir procesamiento e informe; el hallazgo no determina por sí solo la experiencia subjetiva.",
+            "Correcto. Hay que distinguir procesamiento e informe; el hallazgo no determina por sí solo la experiencia subjetiva. Esto aplica el principio del objetivo de aprendizaje."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_bevissthet_critical_01",
+          "prompt": "Un modelo predice que la difusión amplia de información se relaciona con el informe. Un experimento mide únicamente el informe verbal. ¿Cuál es una limitación?",
+          "options": [
+            "La medida de informe no permite distinguir por sí sola procesamiento, experiencia y posibilidad de informar.",
+            "El informe verbal basta para resolver todas las cuestiones sobre la conciencia.",
+            "La ausencia de informe vuelve irrelevantes las demás predicciones del modelo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Se necesitan distintos tipos de medidas para poner a prueba hipótesis delimitadas sobre procesamiento e informe.",
+            "Reconsidera la limitación del estudio. Se necesitan distintos tipos de medidas para poner a prueba hipótesis delimitadas sobre procesamiento e informe.",
+            "Reconsidera la limitación del estudio. Se necesitan distintos tipos de medidas para poner a prueba hipótesis delimitadas sobre procesamiento e informe."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Procesos y modelos cognitivos",
+      "goal": "Evaluar cómo las tareas pueden distinguir modelos contrapuestos de los procesos cognitivos.",
+      "case": "Dos modelos ficticios de reconocimiento de palabras predicen el mismo tiempo de reacción en una tarea sencilla. Los investigadores planifican una nueva tarea.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué es una representación mental en este contenido académico?",
+          "options": [
+            "Un objeto físico directamente visible en el experimento.",
+            "Un concepto teórico utilizado para explicar procesos mentales.",
+            "Una categoría clínica."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una representación no se observa directamente como un objeto de ese tipo.",
+            "Los modelos vinculan los procesos mentales con resultados observables.",
+            "Los modelos cognitivos no son categorías diagnósticas."
+          ]
+        },
+        {
+          "prompt": "¿Qué puede significar que dos modelos se ajusten igual de bien a los mismos datos?",
+          "options": [
+            "Que ambos modelos han demostrado validez universal.",
+            "Que los datos carecen de valor.",
+            "Que la tarea todavía no distingue los modelos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El ajuste por sí solo no demuestra validez universal.",
+            "Los datos pueden respaldar o delimitar hipótesis aunque varias se ajusten a ellos.",
+            "Una nueva tarea con predicciones distintas puede resultar informativa."
+          ]
+        },
+        {
+          "prompt": "¿Cómo investigar el alcance de un modelo?",
+          "options": [
+            "Poner a prueba predicciones concretas en otras tareas y muestras.",
+            "Suponer que un experimento abarca todo el pensamiento.",
+            "Elegir el modelo con el nombre más convincente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las nuevas tareas pueden mostrar cuándo se sostiene la explicación.",
+            "Un resultado tiene un alcance limitado.",
+            "El nombre y su atractivo no sustituyen la evaluación empírica."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Los procesos mentales como objeto de investigación",
+            "paragraphs": [
+              "La psicología cognitiva estudia cómo las personas perciben, recuerdan, comprenden el lenguaje y resuelven problemas. El procesamiento de información es un marco para formular hipótesis sobre los procesos que median entre una situación y una respuesta observable, no una afirmación de que las personas funcionan exactamente como ordenadores.",
+              "Las representaciones mentales son entidades teóricas. El investigador puede estudiarlas indirectamente deduciendo qué respuestas, errores o tiempos de reacción debería producir un modelo en distintas condiciones de tarea."
+            ]
+          },
+          {
+            "title": "Cómo comparar modelos de procesos",
+            "paragraphs": [
+              "En un experimento construido para el ejemplo, dos grupos deben encontrar una letra entre otros signos. La tarea puede variar modificando el número de signos o su semejanza. Las diferencias en tiempo de reacción y precisión pueden informar sobre los procesos que requiere la tarea.",
+              "Un modelo debería explicar varios rasgos de los resultados, no solo un promedio. Si dos modelos predicen el mismo resultado, hay que desarrollar otra tarea en la que generen expectativas distintas."
+            ]
+          },
+          {
+            "title": "Del laboratorio a la vida cotidiana",
+            "paragraphs": [
+              "Cognitive Psychology, de Neisser, publicada en 1967, constituye una importante aportación histórica a esta tradición. Desde entonces, las teorías cognitivas han evolucionado mediante numerosos programas de investigación; ningún modelo abarca todo el pensamiento, la experiencia o la interacción.",
+              "Describe cómo podrían influir el idioma, los conocimientos previos y las instrucciones en un experimento ficticio de memoria. Distingue el resultado de la tarea de las afirmaciones más amplias sobre las capacidades cognitivas generales de una persona."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Ambas tradiciones buscan relaciones sistemáticas entre las condiciones de una tarea y las acciones observables. Pueden utilizar experimentos controlados como método.",
+        "difference": "El conductismo operante describe, entre otros aspectos, cambios en las acciones bajo distintas condiciones de consecuencias. La psicología cognitiva formula además hipótesis sobre procesos mentales intermedios, como la expectativa, la atención y la representación.",
+        "synthesis": "Un experimento de aprendizaje puede registrar la frecuencia con la que se repite una acción mientras el investigador pone a prueba un modelo de las expectativas que ha formado el participante. Las expectativas deben medirse o comprobarse de manera independiente.",
+        "question": "Dos modelos de aprendizaje predicen el mismo número de respuestas correctas. ¿Cómo puede distinguirlos el investigador?",
+        "model_answer": "Deduce predicciones diferentes para nuevas condiciones, por ejemplo cuando cambian las asociaciones aprendidas previamente. Compara respuestas, tiempos de reacción y patrones de error allí donde los modelos generan expectativas distintas."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Dos modelos rivales",
+        "stages": [
+          {
+            "evidence": "Dos modelos ficticios de reconocimiento de palabras predicen el mismo tiempo medio de reacción.",
+            "prompt": "¿Cómo pueden distinguirlos los investigadores?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Repetir la misma comparación sin modificar nada.",
+                "feedback": "La replicación puede reforzar el hallazgo, pero no necesariamente distinguir los modelos."
+              },
+              {
+                "label": "Deducir predicciones distintas para nuevas tareas y patrones de error.",
+                "feedback": "Esto permite comparar los modelos en condiciones en las que predicen resultados diferentes."
+              },
+              {
+                "label": "Elegir el modelo con más conceptos.",
+                "feedback": "La complejidad no constituye por sí sola una prueba de capacidad explicativa."
+              }
+            ]
+          },
+          {
+            "evidence": "En una nueva tarea, el modelo A se ajusta mejor, pero ambos se ajustan a la primera tarea.",
+            "prompt": "¿Cómo comunicarías este resultado?",
+            "best": 2,
+            "options": [
+              {
+                "label": "El modelo B nunca es útil.",
+                "feedback": "El resultado delimita su capacidad explicativa en la nueva condición."
+              },
+              {
+                "label": "El modelo A describe directamente todo lo que ocurre en el cerebro.",
+                "feedback": "Un modelo de procesos es una explicación teórica, no la observación directa de todos los mecanismos."
+              },
+              {
+                "label": "El modelo A recibe un apoyo relativamente mayor en la nueva tarea; hacen falta más pruebas.",
+                "feedback": "Esto expresa la evidencia comparativa sin exagerar su alcance."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué distintos procesos mentales podrían ser pertinentes para una tarea?",
+          "¿Qué observación podría distinguir dos explicaciones rivales?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "Dos modelos de procesos explican igual de bien los mismos datos de tiempo de reacción. ¿Cuál sería un siguiente experimento informativo?",
+          "options": [
+            "Una tarea en la que los modelos produzcan predicciones diferentes y comprobables.",
+            "Repetir únicamente la tarea en la que los modelos generan predicciones idénticas.",
+            "Elegir el modelo que tenga el nombre más conocido."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Una tarea en la que los modelos produzcan predicciones diferentes y comprobables. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se necesita una tarea en la que los modelos produzcan predicciones diferentes y comprobables.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se necesita una tarea en la que los modelos produzcan predicciones diferentes y comprobables."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognisjon_critical_01",
+          "prompt": "Un modelo de procesos se ajusta a los datos con muchos parámetros libres y consigue un ajuste mejor que otro modelo más sencillo. ¿Qué permitiría una comparación más sólida?",
+          "options": [
+            "Elegir el modelo más flexible según su ajuste al mismo conjunto de datos.",
+            "Comprobar las predicciones con datos nuevos no utilizados en el ajuste, teniendo en cuenta la complejidad del modelo.",
+            "Comparar únicamente el número de conceptos que utiliza cada modelo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera la limitación del estudio. Un buen ajuste no demuestra por sí solo que el modelo produzca mejores predicciones nuevas.",
+            "Un buen ajuste no demuestra por sí solo que el modelo produzca mejores predicciones nuevas.",
+            "Reconsidera la limitación del estudio. Un buen ajuste no demuestra por sí solo que el modelo produzca mejores predicciones nuevas."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
