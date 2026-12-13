@@ -7946,6 +7946,23 @@
           ],
           "source_module_id": "fordypning_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_transfer_02",
+          "prompt": "A participant has chosen a career direction without considering many alternatives. What should the interviewer assess to describe the identity process?",
+          "options": [
+            "Only how long the career choice has been recorded.",
+            "Both the degree of exploration and the degree of commitment in the relevant domain.",
+            "Assign a permanent identity type across all life domains."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The duration of a choice alone does not illuminate exploration.",
+            "Exploration and commitment are distinct dimensions and may vary across domains.",
+            "Identity statuses are not immutable types."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7964,6 +7981,98 @@
             "Reconsider the limitation of the investigation. Identity can vary across life domains and over time; one observation is limited."
           ],
           "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_02",
+          "prompt": "A researcher wants to apply criteria from a historical student sample to compare identity processes among adults in different cultures. What should be examined?",
+          "options": [
+            "Whether interviews and criteria capture relevant exploration and commitment in the different groups.",
+            "Whether all participants can be classified with identical terms without adaptation.",
+            "Whether adults can be placed in the same age sequence as students."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Transferring the model requires evaluating measures in the relevant life stage and context.",
+            "Identical terminology does not ensure comparable measurement.",
+            "The model does not describe a mandatory developmental timetable."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_03",
+          "prompt": "A participant changes educational direction after new experiences. A researcher describes this as an error in the initial interview. What alternative interpretation should be considered?",
+          "options": [
+            "All identity commitments are necessarily inauthentic.",
+            "Exploration and commitment have actually changed as part of a developmental process.",
+            "Identity status must remain unchanged if measurement is valid."
+          ],
+          "correct": 1,
+          "feedback": [
+            "One changed choice does not establish anything definite about all other commitments.",
+            "Identity processes can change with experiences and life circumstances.",
+            "Valid measurement of a process does not require that process to remain stable."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_identitet_comparison_01",
+          "prompt": "A student identifies strongly with a new student association but has not yet decided on an educational direction. How can this be described using Marcia's model and social identity theory?",
+          "options": [
+            "Strong group identification can coexist with ongoing exploration and unresolved commitments in another life domain.",
+            "Strong group identification proves all personal identity choices are settled.",
+            "An unresolved educational direction means the student cannot identify with groups."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Group belonging and exploration or commitment within specific life domains are distinct analytical dimensions.",
+            "Group membership does not determine all personal commitments.",
+            "Social identification does not require a settled educational choice."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_02",
+          "prompt": "In a longitudinal study, students' identification with an academic community increases while measures of educational exploration vary independently. What is a limited conclusion?",
+          "options": [
+            "Stronger group identification necessarily establishes that educational choices are final.",
+            "Variation in exploration means group membership cannot have psychological significance.",
+            "Group identification and personal identity exploration show different developmental patterns in this sample."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Identification with a community is not identical to educational commitment.",
+            "Independent variation in one measure does not rule out the significance of the group in general.",
+            "The traditions measure distinct dimensions of self-understanding."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_03",
+          "prompt": "A researcher wants to examine whether joining new communities opens opportunities for exploring values and whether established commitments in turn influence group belonging. Which design is suitable?",
+          "options": [
+            "Repeatedly measure group identification, exploration of values and commitment, and examine possible connections in both directions.",
+            "Use the number of group memberships as a complete measure of personal identity development.",
+            "Assign one identity status at study entry and treat it as immutable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Repeated separate measures provide a basis for examining the proposed reciprocal developmental process.",
+            "Membership alone does not reveal how a person explores or commits.",
+            "Identity status within a life domain can change over time."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8129,6 +8238,23 @@
           ],
           "source_module_id": "fordypning_stigma",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_transfer_02",
+          "prompt": "A fictional project examines both negative attitudes among staff and an access rule that systematically restricts opportunities for certain participants. How should the findings be organized?",
+          "options": [
+            "Combine all findings as a measure of participants' internalized stigma.",
+            "Treat the access rule as a measure of participants' personality.",
+            "Analyse attitudes and institutional access barriers separately and examine their relationship."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Internalized stigma concerns a person's own self-understanding, not these indicators directly.",
+            "Access rules describe institutional conditions, not personality.",
+            "Public and structural stigma refer to distinct levels that may be related."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8147,6 +8273,98 @@
             "A claim about a systematic pattern requires relevant patterns in the data, not just one source."
           ],
           "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_02",
+          "prompt": "An attitude campaign produces more positive questionnaire responses, but researchers have not examined hiring decisions. Which conclusion is best supported?",
+          "options": [
+            "Institutional access barriers have therefore been removed.",
+            "Participants' own self-understanding has necessarily improved.",
+            "Measured attitudes have changed; any change in discriminatory practice requires separate investigation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Positive attitudes alone do not establish changed decisions.",
+            "Self-understanding requires its own relevant measures.",
+            "Attitude measures, institutional practice and internalized stigma are distinct indicators."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_03",
+          "prompt": "An administrative category provides access to support but is also used in decisions that may restrict opportunities. How should this be analysed most precisely?",
+          "options": [
+            "Examine the category's different consequences, decision-making practices and power relations without assuming all effects are identical.",
+            "Treat every use of the category as evidence of the same harm.",
+            "Use the existence of support as proof that adverse effects cannot occur."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Labelling and its social consequences must be investigated in specific institutional contexts.",
+            "Categories can have different functions and consequences.",
+            "Support and restrictions can coexist."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stigma_comparison_01",
+          "prompt": "In an experiment, participants favour their own group. A separate study shows that an access rule restricts opportunities for members of a particular category. What distinguishes the perspectives?",
+          "options": [
+            "In-group favouritism alone establishes the entire process of structural stigma.",
+            "Social identity theory can illuminate group favouritism, while stigma theory also examines status, power and institutional consequences of categorization.",
+            "Institutional access rules are irrelevant to stigma theory if attitudes have not been measured."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Laboratory preferences alone do not establish discriminatory institutional practice.",
+            "Group evaluations and structural restrictions must be examined separately.",
+            "Rules and power relations may be central to structural stigma."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_02",
+          "prompt": "An intervention reduces measured negative group attitudes among employees, but data on access to a service show no change. Which interpretation is scientifically precise?",
+          "options": [
+            "Reduced negative attitudes prove structural stigma has been removed.",
+            "The measured attitude dimension has changed, but no change has been demonstrated in the institutional access practice examined.",
+            "Unchanged access practice proves that attitudes did not change."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Structural restrictions must be examined through relevant rules and decision data.",
+            "Group evaluations and institutional consequences may develop differently.",
+            "Different indicators need not show the same pattern of change."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_03",
+          "prompt": "A researcher wants to examine whether social categorization affects access to a public service through both attitudes and institutional decision rules. Which data should be combined?",
+          "options": [
+            "Only a survey of group sympathy, as a direct measure of all access decisions.",
+            "Only the service's formal rules, as proof of each employee's attitudes.",
+            "Measures of group categorization and attitudes, analysis of access rules, actual decisions and relevant alternative explanations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Attitude measures alone do not establish institutional practice.",
+            "Formal rules do not identify individual attitudes.",
+            "The synthesis connects group processes to possible institutional consequences without equating them."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8313,6 +8531,23 @@
           ],
           "source_module_id": "fordypning_kollektiv_krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_transfer_02",
+          "prompt": "A community's average strain score is identical at two measurement points. Which analysis could reveal different individual trajectories?",
+          "options": [
+            "Compare changes in the same participants and examine attrition.",
+            "Use the identical average as proof that everyone remains unchanged.",
+            "Replace follow-up data with a general description of the event."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Individual trajectories can vary even when the average is stable.",
+            "Opposing changes can cancel one another in the average.",
+            "A historical description does not replace individual measurements."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8331,6 +8566,98 @@
             "Reconsider the limitation of the investigation. Selective attrition may affect the estimated trajectory and must be considered."
           ],
           "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_02",
+          "prompt": "A community has reopened all public services after a natural event. Can this alone establish that individual strain in the population has decreased?",
+          "options": [
+            "Yes, if services have the same opening hours as before.",
+            "No, institutional recovery and individual experiences require different indicators.",
+            "Yes, if the population experienced the same historical event."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Opening hours measure availability, not individual strain.",
+            "Community-level change alone does not establish individual developmental trajectories.",
+            "A shared event does not imply uniform experiences."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_03",
+          "prompt": "A historical memorial collection documents a crisis and some participants' accounts. A team wants to evaluate the effectiveness of an assistance programme. What additional evidence is particularly relevant?",
+          "options": [
+            "More historical photographs as the sole measure of effectiveness.",
+            "A count of narratives without information about who received assistance.",
+            "Data on the target population, actual service use and relevant outcomes, with a justified comparison."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Photographs may document events but cannot alone establish intervention outcomes.",
+            "Narratives may illuminate experiences without establishing intervention effectiveness.",
+            "Historical documentation and evaluation of service effectiveness are distinct knowledge tasks."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_comparison_01",
+          "prompt": "A community restores transport and schools, but residents' developmental trajectories continue to vary. How can the two research perspectives be combined?",
+          "options": [
+            "Community recovery is a sufficient measure of every resident's adaptation.",
+            "Individual adaptation trajectories make community services irrelevant.",
+            "Collective crisis research can examine recovery across societal levels, while resilience research can investigate defined adaptation trajectories under adversity."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An institutional outcome alone does not reveal how each individual is doing.",
+            "Available services may contribute to relevant protective conditions.",
+            "Community and individual data can be connected without treating them as the same outcome."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_02",
+          "prompt": "After a natural event, services reopen earlier in one area than another. Average individual functioning at follow-up is nevertheless similar across the areas. What can the researcher conclude?",
+          "options": [
+            "Different institutional recovery was observed without a corresponding demonstrated difference in the selected average individual outcome.",
+            "Individual functioning shows that services must have reopened simultaneously.",
+            "Similar average functioning shows that every individual followed the same adaptation trajectory."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Societal outcomes and individual outcomes must remain analytically distinct.",
+            "Individual data cannot replace documented reopening dates.",
+            "Averages can conceal substantial individual variation."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_03",
+          "prompt": "How can a multilevel study examine whether restoring schools and transport contributes to children's adaptation after a natural event?",
+          "options": [
+            "Use the number of reopened schools as a direct measure of every child's functioning.",
+            "Link dated area-level service data to repeated, defined measures of individual functioning and support, and consider other differences between areas.",
+            "Measure individual functioning alone without information on service access or adversity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A community-level measure cannot replace individual outcome measurement.",
+            "The synthesis can examine links between institutional conditions and individual adaptation trajectories.",
+            "Without contextual data, the proposed service mechanism is difficult to investigate."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
