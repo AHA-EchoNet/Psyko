@@ -1,0 +1,795 @@
+{
+  "source": "data/psychology/psykoakademiet.json",
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "target": "data/psychology/locales/pt/academy-modules.json",
+  "locale": "pt",
+  "editorial_state": "draft_not_independently_reviewed",
+  "entries": [
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_attribusjon_transfer_02",
+        "prompt": "Um funcionário segue o mesmo caminho para o trabalho todas as manhãs, mesmo quando existe uma rota mais rápida. Que investigação pode esclarecer se os sinais associados ao hábito desempenham um papel?",
+        "options": [
+          "Perguntar aos colegas se o funcionário é pouco flexível e encerrar a investigação.",
+          "Investigar se a escolha da rota muda quando os sinais habituais da situação se alteram.",
+          "Presumir que o funcionário realiza todas as manhãs uma análise completa dos custos."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma caracterização pessoal não constitui um teste do mecanismo do hábito.",
+          "Uma mudança nos sinais situacionais pode esclarecer se a ação está associada a uma rotina.",
+          "Uma ação repetida pode constituir um hábito sem uma nova avaliação abrangente."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_attribusjon_critical_02",
+        "prompt": "Um observador explica uma única ausência por uma característica pessoal estável. Quais dados podem especialmente questionar essa inferência?",
+        "options": [
+          "Informações sobre as ações da mesma pessoa em outras situações e sobre as condições da ausência.",
+          "Mais descrições da primeira impressão do observador.",
+          "Uma lista geral de traços de personalidade sem novas observações."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A variação entre situações pode distinguir explicações pessoais de explicações contextuais.",
+          "Repetir a impressão não acrescenta informação independente sobre a ação.",
+          "Uma lista de traços não testa a hipótese causal concreta."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_attribusjon_critical_03",
+        "prompt": "Um experimento altera a localização de um objeto, e uma rotina diária muda. O que o resultado, por si só, não permite determinar?",
+        "options": [
+          "Se os pesquisadores registraram uma mudança na rotina.",
+          "Se a mudança decorre de uma nova intenção consciente ou de uma alteração nos sinais situacionais.",
+          "Se o objeto foi deslocado no experimento."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A mudança é uma observação informada, não um mecanismo ainda por esclarecer.",
+          "A mudança comportamental é compatível com vários processos; a intenção exige dados próprios.",
+          "O deslocamento é a condição experimental, não a explicação desconhecida."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_attribusjon_comparison_01",
+        "prompt": "Uma notícia torna fácil lembrar determinada explicação para atrasos. Depois, os leitores atribuem mais atrasos à mesma causa. Qual comparação é mais precisa?",
+        "options": [
+          "A heurística da disponibilidade pode esclarecer a facilidade com que uma explicação é recuperada, enquanto a teoria da atribuição investiga a causa que os leitores atribuem ao acontecimento.",
+          "A teoria da atribuição comprova que a explicação mais disponível é correta.",
+          "A pesquisa sobre heurísticas investiga apenas hábitos, não julgamentos sob informação limitada."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As duas perspectivas podem descrever, respectivamente, um processo de julgamento e o conteúdo da explicação causal.",
+          "Uma atribuição é uma causa atribuída, não necessariamente uma causa comprovada.",
+          "As heurísticas incluem regras simplificadas de julgamento."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "target_theory": "heuristikker",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_attribusjon_comparison_02",
+        "prompt": "Os participantes leem descrições idênticas de um atraso. Antes da leitura, um grupo selecionado aleatoriamente vê vários exemplos de falhas técnicas. Esse grupo atribui o atraso a fatores técnicos com maior frequência. O que o resultado sustenta mais diretamente?",
+        "options": [
+          "As falhas técnicas estão comprovadas como causa efetiva do atraso descrito.",
+          "A diferença comprova que os participantes têm traços de personalidade permanentemente distintos.",
+          "Tornar uma explicação disponível pode influenciar a atribuição posterior, sem que o experimento determine a causa efetiva do atraso."
+        ],
+        "correct": 2,
+        "feedback": [
+          "É preciso distinguir a causa atribuída da causa efetiva.",
+          "A variação aleatória da informação não fundamenta essa interpretação em termos de traços.",
+          "O resultado esclarece como a informação disponível pode influenciar a interpretação causal."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "target_theory": "heuristikker",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_attribusjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_attribusjon_comparison_03",
+        "prompt": "Como um estudo pode investigar se explicações pessoais facilmente acessíveis perdem influência quando o observador recebe informações situacionais precisas?",
+        "options": [
+          "Variar independentemente quais explicações são disponibilizadas e a quantidade de informação situacional pertinente, registrando as atribuições.",
+          "Fornecer informações situacionais detalhadas apenas ao grupo exposto a explicações pessoais.",
+          "Medir a velocidade de leitura do texto e tratá-la como interpretação causal."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O delineamento pode testar uma interação entre disponibilidade e evidências sobre a situação.",
+          "Condições confundidas dificultam distinguir as contribuições.",
+          "A velocidade de leitura não identifica a causa que o participante atribui à ação."
+        ],
+        "source_module_id": "fordypning_attribusjon",
+        "target_theory": "heuristikker",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_stress_transfer_02",
+        "prompt": "Um grupo de estudantes obtém acesso ao equipamento necessário no meio de um projeto. Os pesquisadores registram menor sobrecarga percebida posteriormente. O que devem investigar a seguir?",
+        "options": [
+          "Interpretar a mudança como prova de que toda sobrecarga é um padrão de pensamento.",
+          "Medir apenas as demandas do projeto e desconsiderar a mudança nos recursos.",
+          "Como o acesso aos recursos e a avaliação das possibilidades de ação variam conjuntamente, além de explicações alternativas."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A sobrecarga também pode estar associada a obstáculos reais.",
+          "Os recursos integram a avaliação das possibilidades de ação.",
+          "O modelo investiga a interação entre demandas, avaliações e recursos; a covariação não determina, por si só, a causalidade."
+        ],
+        "source_module_id": "fordypning_stress",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_stress_critical_02",
+        "prompt": "Uma tarefa profissional tem o mesmo prazo para todos, mas algumas pessoas não dispõem do equipamento necessário. Um estudo mede apenas a percepção de capacidade de enfrentamento. Qual é a principal lacuna?",
+        "options": [
+          "Falta a suposição de que todos percebem o prazo da mesma maneira.",
+          "Deveria substituir todas as medidas subjetivas por medidas fisiológicas.",
+          "Não identifica recursos e obstáculos reais que podem influenciar tanto a avaliação quanto a sobrecarga."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Prazos iguais não significam demandas ou experiências iguais.",
+          "Medidas fisiológicas e subjetivas esclarecem aspectos distintos do estresse.",
+          "O modelo transacional abrange tanto as condições situacionais quanto as avaliações da pessoa."
+        ],
+        "source_module_id": "fordypning_stress",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_stress_critical_03",
+        "prompt": "Duas estratégias de enfrentamento são comparadas em situações com diferentes graus de possibilidade de intervenção. O que o pesquisador deve investigar antes de considerar uma estratégia a melhor?",
+        "options": [
+          "Se a associação entre as estratégias e os resultados varia conforme aquilo que os participantes realmente podem influenciar.",
+          "Apenas qual estratégia a maioria dos participantes prefere.",
+          "Apenas a média entre as situações, sem investigar a variação."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A adequação das estratégias pode depender das possibilidades de ação na situação.",
+          "A preferência, por si só, não constitui evidência de eficácia.",
+          "Uma média agregada pode ocultar diferenças dependentes do contexto."
+        ],
+        "source_module_id": "fordypning_stress",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stress_comparison_01",
+        "prompt": "Um estudo registra tanto a avaliação diária das demandas de trabalho pelos funcionários quanto a evolução de seu funcionamento durante uma reorganização prolongada. Como as perspectivas se complementam?",
+        "options": [
+          "A resiliência pode ser determinada a partir do estresse percebido em um único dia.",
+          "O modelo de avaliação do estresse esclarece as demandas e os recursos avaliados, enquanto a pesquisa sobre resiliência pode investigar a adaptação diante de adversidades definidas ao longo do tempo.",
+          "O modelo de avaliação do estresse torna irrelevantes as condições reais de trabalho."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A resiliência exige delimitar a adversidade, a adaptação e a trajetória temporal.",
+          "As diferentes perspectivas temporais e medidas permitem investigar relações sem equiparar os conceitos.",
+          "As demandas e os recursos reais também integram a compreensão do estresse."
+        ],
+        "source_module_id": "fordypning_stress",
+        "target_theory": "resiliens",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stress_comparison_02",
+        "prompt": "Um projeto constata que funcionários relatam maiores possibilidades de ação pouco depois de um aumento do quadro de pessoal, enquanto os afastamentos por doença e o funcionamento no trabalho ainda não mudaram. Qual conclusão é mais defensável?",
+        "options": [
+          "Os funcionários demonstraram uma trajetória duradoura de adaptação resiliente.",
+          "A avaliação do estresse medida pode ter mudado, mas os resultados de adaptação selecionados ainda não mostram mudança correspondente.",
+          "A ausência de mudança nos afastamentos demonstra que as possibilidades de ação percebidas não podem ter aumentado."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A resiliência não pode ser estabelecida com base em uma única mudança inicial.",
+          "Uma avaliação de curto prazo e uma trajetória de adaptação mais longa exigem medidas e perspectivas temporais distintas.",
+          "Os dois indicadores podem evoluir de maneiras diferentes."
+        ],
+        "source_module_id": "fordypning_stress",
+        "target_theory": "resiliens",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stress",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stress_comparison_03",
+        "prompt": "Um local de trabalho quer investigar se o acesso estável ao apoio dos colegas contribui para o funcionamento de longo prazo por meio de mudanças nas avaliações do estresse. Qual delineamento esclarece melhor a hipótese?",
+        "options": [
+          "Medir o apoio dos colegas uma única vez e usar a resposta como medida direta da resiliência posterior.",
+          "Registrar apenas os afastamentos e presumir que todas as diferenças decorrem da percepção de capacidade de enfrentamento.",
+          "Acompanhar os recursos efetivos de apoio, as avaliações das demandas e possibilidades de ação e medidas delimitadas de funcionamento ao longo do tempo, com comparações pertinentes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "O apoio disponível não equivale à adaptação posterior.",
+          "Os afastamentos podem ser influenciados por muitos fatores e não identificam o mecanismo.",
+          "A síntese distingue recursos, possíveis avaliações intermediárias e resultados de adaptação."
+        ],
+        "source_module_id": "fordypning_stress",
+        "target_theory": "resiliens",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_transfer_02",
+        "prompt": "Um estudante reproduz um procedimento após observar uma demonstração, mas tem dúvidas sobre conseguir realizá-lo sem ajuda. Como investigar especificamente a autoeficácia?",
+        "options": [
+          "Perguntar quão confiante o estudante está em realizar sozinho exatamente essa tarefa.",
+          "Usar a reprodução do procedimento como única medida de autoeficácia.",
+          "Perguntar se o estudante se considera, em geral, uma pessoa de valor."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A autoeficácia diz respeito à expectativa de conseguir realizar determinada ação.",
+          "Conhecer o procedimento não equivale a esperar conseguir executá-lo.",
+          "O valor pessoal é um construto diferente da autoeficácia específica da tarefa."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_critical_02",
+        "prompt": "Um grupo de estudantes imita uma demonstração logo após sua apresentação. O que um teste posterior com uma tarefa modificada pode investigar especialmente?",
+        "options": [
+          "Se os estudantes viram a demonstração na primeira vez.",
+          "Se a aprendizagem observada é mantida e pode ser transferida para uma nova situação.",
+          "Se todos os estudantes têm a mesma autoestima geral."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A exposição já é conhecida pelo delineamento experimental.",
+          "A execução posterior e a transferência fornecem indicadores de aprendizagem distintos da imitação imediata.",
+          "A autoestima geral não equivale à aprendizagem nem à autoeficácia específica da tarefa."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_critical_03",
+        "prompt": "Estudantes com muita experiência prévia apresentam tanto alta autoeficácia quanto bom desempenho. Como investigar melhor a importância da autoeficácia?",
+        "options": [
+          "Concluir que a autoeficácia, por si só, produziu todas as diferenças de habilidade.",
+          "Usar o escore de desempenho como única medida de ambas as variáveis.",
+          "Identificar as habilidades prévias e acompanhar as expectativas e o desempenho em vários momentos."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A covariação não determina a direção causal.",
+          "A autoeficácia e a execução efetiva são analiticamente distintas.",
+          "As habilidades prévias podem influenciar tanto as expectativas quanto o desempenho posterior; a sequência temporal é relevante."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_comparison_01",
+        "prompt": "Um participante resolve corretamente uma tarefa nova na primeira tentativa após uma demonstração. Posteriormente, a frequência da ação muda quando suas próprias consequências variam. Qual distinção é pertinente?",
+        "options": [
+          "A execução inicial deve decorrer de uma consequência própria anterior de exatamente a mesma ação.",
+          "A mudança na frequência após consequências próprias exclui a aprendizagem anterior por observação.",
+          "A aprendizagem por observação pode esclarecer a execução inicial, enquanto a análise operante pode investigar como as consequências próprias influenciam a frequência posterior da ação."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A observação pode contribuir para a aprendizagem antes que a própria ação seja executada.",
+          "A aprendizagem anterior e os efeitos posteriores das consequências podem coexistir.",
+          "Os dois processos de aprendizagem podem ser investigados em diferentes etapas da mesma trajetória."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "target_theory": "behaviorisme",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_comparison_02",
+        "prompt": "Um experimento mostra que pessoas que observaram uma demonstração conseguem reproduzir uma nova ação em um teste posterior, mesmo sem tê-la executado quando foi inicialmente apresentada. O que o achado esclarece?",
+        "options": [
+          "A aquisição por observação pode ser distinguida da execução imediata; consequências próprias ainda podem influenciar a frequência posterior da ação.",
+          "A ausência de execução imediata comprova que não houve aprendizagem.",
+          "A reprodução posterior mostra que consequências próprias nunca influenciam as ações."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O resultado sustenta a distinção entre aprendizagem e execução na aprendizagem social.",
+          "O teste posterior fornece evidências de que uma ação pode ter sido adquirida anteriormente.",
+          "O achado não exclui processos operantes em situações posteriores."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "target_theory": "behaviorisme",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_sosial_laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_sosial_laring_comparison_03",
+        "prompt": "Como um estudo pode investigar se a autoeficácia específica da tarefa contribui para que uma habilidade observada seja efetivamente utilizada sob diferentes condições de consequência?",
+        "options": [
+          "Usar a frequência da ação como única medida de autoeficácia e da habilidade adquirida.",
+          "Variar independentemente a demonstração e as condições de consequência, medir a expectativa de êxito e distinguir o teste de habilidade da execução voluntária.",
+          "Medir a expectativa de êxito após o experimento e presumir que ela causou todas as ações anteriores."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A mesma frequência pode decorrer de diferentes aprendizagens, expectativas e situações.",
+          "O delineamento distingue aquisição, expectativa e execução e permite testar suas interações.",
+          "Uma medida final não estabelece a sequência temporal exigida pela hipótese sobre o mecanismo."
+        ],
+        "source_module_id": "fordypning_sosial_laring",
+        "target_theory": "behaviorisme",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_identitet_transfer_02",
+        "prompt": "Um participante escolheu uma carreira sem considerar muitas alternativas. O que o entrevistador deve identificar para descrever o processo de identidade?",
+        "options": [
+          "Apenas há quanto tempo a escolha profissional está registrada.",
+          "Tanto o grau de exploração quanto o grau de compromisso no domínio em questão.",
+          "Atribuir um tipo de identidade permanente para todos os domínios da vida."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A duração da escolha, por si só, não esclarece a exploração.",
+          "Exploração e compromisso são dimensões próprias e podem variar entre domínios.",
+          "Os estados de identidade não são tipos imutáveis."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_identitet_critical_02",
+        "prompt": "Um pesquisador quer usar critérios de uma amostra histórica de estudantes para comparar processos de identidade entre adultos de diferentes culturas. O que deve ser investigado?",
+        "options": [
+          "Se as entrevistas e os critérios captam a exploração e o compromisso pertinentes nos diferentes grupos.",
+          "Se todos os participantes podem ser classificados com as mesmas palavras sem adaptação.",
+          "Se os adultos podem ser colocados na mesma sequência etária que os estudantes."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A transferência do modelo exige avaliar as medidas na fase da vida e no contexto em questão.",
+          "A mesma terminologia não garante mensuração comparável.",
+          "O modelo não descreve um calendário obrigatório de desenvolvimento."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_identitet_critical_03",
+        "prompt": "Um participante muda sua escolha educacional após novas experiências. Um pesquisador descreve a mudança como erro na primeira entrevista. Qual interpretação alternativa deve ser considerada?",
+        "options": [
+          "Que todos os compromissos de identidade são necessariamente inautênticos.",
+          "Que a exploração e o compromisso realmente mudaram como parte de uma trajetória de desenvolvimento.",
+          "Que o estado de identidade precisa permanecer inalterado se a medida for válida."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma mudança de escolha não informa com segurança sobre todos os outros compromissos.",
+          "Os processos de identidade podem mudar quando as experiências e as condições de vida se alteram.",
+          "A mensuração válida de um processo não exige que ele seja estável."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_identitet_comparison_01",
+        "prompt": "Um estudante identifica-se fortemente com uma nova associação estudantil, mas ainda não decidiu sua área de formação. Como descrever isso segundo Marcia e a teoria da identidade social?",
+        "options": [
+          "Uma forte identificação grupal pode coexistir com exploração em andamento e compromissos ainda indefinidos em outro domínio da vida.",
+          "Uma forte identificação grupal comprova que todas as escolhas pessoais de identidade estão definidas.",
+          "A indefinição da área de formação significa que o estudante não pode se identificar com grupos."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O pertencimento grupal e a exploração ou o compromisso em determinados domínios da vida são dimensões analíticas distintas.",
+          "A participação em grupos não determina todos os compromissos pessoais.",
+          "A identificação social não exige uma escolha educacional definitivamente estabelecida."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "target_theory": "sosial_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_identitet_comparison_02",
+        "prompt": "Em um estudo longitudinal, a identificação dos estudantes com uma comunidade acadêmica aumenta, enquanto as medidas de exploração educacional variam de forma independente. Qual conclusão delimitada é possível?",
+        "options": [
+          "A identificação grupal mais forte comprova necessariamente que a escolha educacional está definitivamente estabelecida.",
+          "A variação na exploração significa que a participação em grupos não pode ter importância psicológica.",
+          "A identificação grupal e a exploração da identidade pessoal apresentam diferentes padrões de desenvolvimento nesta amostra."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A identificação com uma comunidade não equivale a um compromisso educacional.",
+          "A variação independente em uma medida não rejeita a importância geral do grupo.",
+          "As duas tradições medem diferentes dimensões da compreensão de si."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_identitet",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_identitet_comparison_03",
+        "prompt": "Um pesquisador quer investigar se a participação em novas comunidades possibilita a exploração de valores e se os compromissos estabelecidos, por sua vez, influenciam o pertencimento grupal. Qual delineamento é adequado?",
+        "options": [
+          "Medir repetidamente a identificação grupal, a exploração de valores e o compromisso, investigando possíveis relações nas duas direções.",
+          "Usar o número de filiações a grupos como medida completa do desenvolvimento da identidade pessoal.",
+          "Determinar um único estado de identidade no início do estudo e tratá-lo como imutável."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Medidas separadas e repetidas fundamentam a investigação do processo de desenvolvimento recíproco proposto.",
+          "A filiação, por si só, não informa como uma pessoa explora alternativas ou assume compromissos.",
+          "O estado de identidade em um domínio da vida pode mudar ao longo do tempo."
+        ],
+        "source_module_id": "fordypning_identitet",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_stigma_transfer_02",
+        "prompt": "Em um projeto fictício, investigam-se tanto atitudes negativas dos funcionários quanto uma regra de acesso que limita sistematicamente as oportunidades de certos participantes. Como organizar os achados?",
+        "options": [
+          "Combinar todos os achados como medida do estigma internalizado dos participantes.",
+          "Tratar a regra de acesso como medida da personalidade dos participantes.",
+          "Analisar separadamente as atitudes e as barreiras institucionais de acesso, investigando sua relação."
+        ],
+        "correct": 2,
+        "feedback": [
+          "O estigma internalizado diz respeito à compreensão de si pela própria pessoa, não diretamente a esses indicadores.",
+          "As regras de acesso descrevem condições institucionais, não a personalidade.",
+          "O estigma público e o estrutural referem-se a níveis distintos que podem estar relacionados."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_stigma_critical_02",
+        "prompt": "Uma campanha de conscientização produz respostas mais positivas em questionários, mas os pesquisadores não investigaram decisões de contratação. Qual inferência é mais bem fundamentada?",
+        "options": [
+          "As barreiras institucionais de acesso foram, assim, eliminadas.",
+          "A compreensão de si pelos participantes necessariamente melhorou.",
+          "As atitudes medidas mudaram; uma eventual mudança nas práticas discriminatórias deve ser investigada separadamente."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Atitudes positivas, por si só, não comprovam mudanças nas decisões.",
+          "A compreensão de si exige medidas próprias e pertinentes.",
+          "Medidas de atitudes, práticas institucionais e estigma internalizado são indicadores distintos."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_stigma_critical_03",
+        "prompt": "Uma categoria administrativa dá acesso a apoio, mas também é usada em decisões que podem limitar oportunidades. Como analisar isso com maior precisão?",
+        "options": [
+          "Investigar as diferentes consequências da categoria, as práticas decisórias e as relações de poder, sem presumir que todos os efeitos são iguais.",
+          "Considerar qualquer uso da categoria como comprovação do mesmo dano.",
+          "Usar a existência da oferta de apoio como prova de que efeitos negativos não podem ocorrer."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A rotulação e suas consequências sociais devem ser investigadas em contextos institucionais concretos.",
+          "As categorias podem ter diferentes funções e consequências.",
+          "Apoio e restrições podem coexistir."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stigma_comparison_01",
+        "prompt": "Em um experimento, participantes favorecem o próprio grupo. Um estudo separado mostra que uma regra de acesso limita as oportunidades de membros de determinada categoria. O que distingue as perspectivas?",
+        "options": [
+          "O favorecimento do próprio grupo comprova, por si só, todo o processo de estigma estrutural.",
+          "A teoria da identidade social pode esclarecer o favorecimento grupal, enquanto a teoria do estigma também investiga status, poder e consequências institucionais da categorização.",
+          "As regras institucionais de acesso são irrelevantes para a teoria do estigma se as atitudes não foram medidas."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma preferência em laboratório, por si só, não comprova práticas institucionais discriminatórias.",
+          "Avaliações grupais e restrições estruturais precisam ser investigadas separadamente.",
+          "Regras e relações de poder podem ser centrais no estigma estrutural."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "target_theory": "sosial_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stigma_comparison_02",
+        "prompt": "Uma intervenção reduz as atitudes grupais negativas medidas entre funcionários, mas os dados sobre acesso a um serviço não mostram mudança. Qual interpretação é cientificamente precisa?",
+        "options": [
+          "A redução das atitudes negativas comprova que o estigma estrutural foi eliminado.",
+          "A dimensão de atitudes medida mudou, enquanto não foi demonstrada mudança na prática institucional de acesso investigada.",
+          "A prática de acesso inalterada comprova que a mudança de atitudes não ocorreu."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Restrições estruturais precisam ser investigadas por meio de regras pertinentes e dados sobre decisões.",
+          "Avaliações grupais e consequências institucionais podem evoluir de maneiras distintas.",
+          "Indicadores diferentes não precisam apresentar o mesmo padrão de mudança."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_stigma",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_stigma_comparison_03",
+        "prompt": "Um pesquisador quer investigar se uma categorização social afeta o acesso a um serviço público por meio tanto de atitudes quanto de regras institucionais de decisão. Quais dados devem ser combinados?",
+        "options": [
+          "Apenas um questionário sobre simpatia por grupos, como medida direta de todas as decisões de acesso.",
+          "Apenas as normas formais do serviço, como prova das atitudes de cada funcionário.",
+          "Medidas de categorização grupal e atitudes, análise das regras de acesso, decisões efetivas e explicações alternativas pertinentes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Medidas de atitudes, por si sós, não comprovam práticas institucionais.",
+          "As normas não identificam as atitudes individuais.",
+          "A síntese relaciona processos grupais a possíveis consequências institucionais sem equipará-los."
+        ],
+        "source_module_id": "fordypning_stigma",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "transfer_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_transfer_02",
+        "prompt": "O escore médio de sobrecarga de uma comunidade é igual em dois momentos de medição. Qual análise pode revelar diferentes trajetórias individuais?",
+        "options": [
+          "Comparar as mudanças nos mesmos participantes e investigar as perdas de seguimento.",
+          "Usar a média igual como prova de que todos permaneceram inalterados.",
+          "Substituir os dados de acompanhamento por uma descrição geral do acontecimento."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As trajetórias individuais podem variar mesmo quando a média permanece estável.",
+          "Mudanças opostas podem se compensar na média.",
+          "Uma descrição histórica não substitui medidas individuais."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_critical_02",
+        "prompt": "Uma comunidade reabriu todos os serviços públicos após um evento natural. Isso, por si só, pode comprovar que a sobrecarga individual da população diminuiu?",
+        "options": [
+          "Sim, se os serviços tiverem os mesmos horários de funcionamento de antes.",
+          "Não, a recuperação institucional e as experiências individuais exigem indicadores diferentes.",
+          "Sim, se a população vivenciou o mesmo acontecimento histórico."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Os horários de funcionamento medem disponibilidade, não a sobrecarga individual.",
+          "Uma mudança no nível da sociedade, por si só, não informa sobre as trajetórias individuais de desenvolvimento.",
+          "Um acontecimento compartilhado não implica experiências uniformes."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "critical_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_critical_03",
+        "prompt": "Um acervo histórico de memórias documenta uma crise e os relatos de alguns participantes. Uma equipe quer avaliar o efeito de uma intervenção de assistência. Qual complemento é especialmente pertinente?",
+        "options": [
+          "Mais fotografias históricas como única medida de efeito.",
+          "Uma contagem dos relatos sem informação sobre quem recebeu assistência.",
+          "Dados sobre o público-alvo do serviço, o uso efetivo e os resultados pertinentes, com uma comparação fundamentada."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Fotografias podem documentar acontecimentos, mas não, por si sós, os resultados da intervenção.",
+          "Os relatos podem esclarecer experiências sem estabelecer o efeito da intervenção.",
+          "A documentação histórica e a avaliação da eficácia de serviços são tarefas distintas de produção de conhecimento."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_comparison_01",
+        "prompt": "Uma comunidade restabelece o transporte e as escolas, mas as trajetórias de desenvolvimento dos moradores continuam variadas. Como combinar as duas perspectivas de pesquisa?",
+        "options": [
+          "A recuperação da comunidade é uma medida suficiente da adaptação de todos os moradores.",
+          "As trajetórias individuais de adaptação tornam irrelevantes os serviços da comunidade.",
+          "A pesquisa sobre crises coletivas pode investigar a recuperação em vários níveis da sociedade, enquanto a pesquisa sobre resiliência pode investigar trajetórias delimitadas de adaptação diante de adversidades."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Um resultado institucional, por si só, não informa como cada pessoa está.",
+          "Serviços disponíveis podem integrar as condições relevantes de proteção.",
+          "Dados da sociedade e dos indivíduos podem ser relacionados sem serem tratados como o mesmo resultado."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "target_theory": "resiliens",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_comparison_02",
+        "prompt": "Após um evento natural, os serviços são reabertos mais cedo em uma área do que em outra. No entanto, o funcionamento individual médio no acompanhamento é igual nas duas áreas. O que o pesquisador pode afirmar?",
+        "options": [
+          "Foi observada uma diferença na recuperação institucional sem uma diferença correspondente demonstrada no resultado individual médio selecionado.",
+          "O funcionamento individual mostra que os serviços devem ter sido reabertos simultaneamente.",
+          "O funcionamento médio igual mostra que todas as pessoas tiveram a mesma trajetória de adaptação."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Resultados sociais e individuais devem ser mantidos analiticamente separados.",
+          "Dados individuais não substituem as datas documentadas de reabertura.",
+          "Médias podem ocultar considerável variação individual."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "target_theory": "resiliens",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "fordypning_kollektiv_krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "fordypning_kollektiv_krise_comparison_03",
+        "prompt": "Como um estudo multinível pode investigar se o restabelecimento das escolas e do transporte contribui para a adaptação das crianças após um evento natural?",
+        "options": [
+          "Usar o número de escolas reabertas como medida direta do funcionamento de todas as crianças.",
+          "Relacionar dados datados sobre serviços em cada área a medidas repetidas e delimitadas de funcionamento individual e apoio, considerando outras diferenças entre as áreas.",
+          "Medir apenas o funcionamento individual, sem informações sobre acesso a serviços ou adversidades."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma medida no nível da sociedade não substitui a mensuração de resultados individuais.",
+          "A síntese pode investigar relações entre condições institucionais e trajetórias individuais de adaptação.",
+          "Sem dados contextuais, torna-se difícil investigar o mecanismo proposto relativo aos serviços."
+        ],
+        "source_module_id": "fordypning_kollektiv_krise",
+        "target_theory": "resiliens",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    }
+  ]
+}
