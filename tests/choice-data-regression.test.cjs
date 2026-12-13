@@ -385,3 +385,23 @@ test('education journey derives the main proof and next steps without changing a
  assert.equal(journey(atlas(status(exams,[]).slice(1))).available,false);
  const records=exams.map(pass),before=JSON.stringify(records);state(records);assert.equal(JSON.stringify(records),before);
 });
+
+test('six specializations resolve canonical modules and require current mastered studies',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpecializationDefinitions('),end=source.indexOf('  function getAcademySpecializations(',start);
+ const {defs,status}=vm.runInNewContext(source.slice(start,end)+'\n({defs:academySpecializationDefinitions,status:academySpecializationStatus})');
+ const a=read('psykoakademiet'),d=defs(),all=new Set(a.modules.map(m=>m.id));
+ const mastery=a.advanced_studies.map(p=>({id:p.id,mastered:true,passed:true,count:p.module_ids.length,total:p.module_ids.length}));
+ let rows=status(d,a.modules,a.advanced_studies,new Set(),[]);
+ assert.equal(rows.length,6);assert.ok(rows.every(r=>r.available&&!r.eligible));
+ assert.ok(rows.every(r=>r.modules.length===new Set(r.modules.map(m=>m.id)).size&&r.studies.length>=2));
+ assert.equal(new Set(rows.flatMap(r=>r.studies.map(p=>p.id))).size,12);
+ rows=status(d,a.modules,a.advanced_studies,all,[]);assert.ok(rows.every(r=>!r.eligible));
+ rows=status(d,a.modules,a.advanced_studies,new Set(),mastery);assert.ok(rows.every(r=>!r.eligible));
+ rows=status(d,a.modules,a.advanced_studies,all,mastery);assert.equal(rows.filter(r=>r.eligible).length,6);
+ const incomplete=new Set(all);incomplete.delete('metode');
+ rows=status(d,a.modules,a.advanced_studies,incomplete,mastery);assert.equal(rows.find(r=>r.id==='methods').eligible,false);
+ rows=status(d,a.modules,a.advanced_studies.filter(p=>p.id!=='measurement'),all,mastery);assert.equal(rows.find(r=>r.id==='methods').available,false);
+ rows=status(d,a.modules,a.advanced_studies,all,mastery.map(m=>m.id==='measurement'?{...m,passed:false}:m));assert.equal(rows.find(r=>r.id==='methods').eligible,false);
+ assert.equal(status(d,[...a.modules,a.modules[0]],a.advanced_studies,all,mastery).length,0);
+});

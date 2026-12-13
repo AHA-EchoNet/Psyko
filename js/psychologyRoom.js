@@ -386,6 +386,8 @@
         else if (target.startsWith("project:")) {const [id,returnTo="advanced"]=target.slice(8).split("|");const p=findById(dataCache?.academyAdvanced||[],id);if(p)renderAcademyProject(p,returnTo);else renderAcademyAdvanced();}
         else if (target.startsWith("tutor:")) {const [id,mode]=target.slice(6).split(":");renderAcademyTutor(id,mode);}
         else if (target === "tutor") renderAcademyTutor();
+        else if (target === "specializations") renderAcademySpecializations();
+        else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
         else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
         else if (target === "education-journey") renderAcademyEducationJourney();
@@ -2610,6 +2612,7 @@
       <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
+      ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-specializations>Faglige spesialiseringsløp →</button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Videregående fordypningsstudier →</span></button>`:""}
       ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("knowledge")}</span><span>PsykoAI · faglig læringsassistent →</span></button>`:""}
       <button type="button" class="psychology-room-back" data-open-lab="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("lab")}</span><span>Psykologilaboratoriet →</span></button>
@@ -2665,6 +2668,7 @@
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
+    document.querySelector("[data-open-specializations]")?.addEventListener("click",renderAcademySpecializations);
     document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     const chapterFilter=document.getElementById("academy-chapter-filter"),statusFilter=document.getElementById("academy-status-filter");
     const updateDirectory=()=>{
@@ -2785,6 +2789,137 @@
       return true;
     }catch{return false;}
   }
+
+  // Curated paths reference canonical curriculum; no duplicated lessons or personal storage.
+  function academySpecializationDefinitions(){
+    return [
+  {
+    "id": "cognitive",
+    "title": "Kognitiv psykologi",
+    "description": "Undersøk oppmerksomhet, arbeidsminne, persepsjon, beslutninger og bevissthet. Skille oppgaveprestasjon fra forklaringer om mentale prosesser.",
+    "modules": [
+      "fordypning_bevissthet",
+      "fordypning_atferd",
+      "fordypning_attribusjon"
+    ],
+    "projects": [
+      "decision_lab",
+      "mind_models"
+    ]
+  },
+  {
+    "id": "development",
+    "title": "Utviklingspsykologi",
+    "description": "Undersøk læring, motivasjon, tilknytning og identitetsutvikling over tid, med tydelig skille mellom utviklingsforløp og enkeltobservasjoner.",
+    "modules": [
+      "laring",
+      "fordypning_tilknytning",
+      "fordypning_identitet"
+    ],
+    "projects": [
+      "learning_design",
+      "development_paths"
+    ]
+  },
+  {
+    "id": "social",
+    "title": "Sosialpsykologi",
+    "description": "Analyser gruppeidentitet, konformitet, stigma, ensomhet og institusjonelle betingelser. Skill holdninger fra observerte handlinger og strukturelle konsekvenser.",
+    "modules": [
+      "fordypning_attribusjon",
+      "sosial"
+    ],
+    "projects": [
+      "group_dynamics",
+      "access_belonging"
+    ]
+  },
+  {
+    "id": "personality",
+    "title": "Personlighetspsykologi",
+    "description": "Undersøk trekk, målemodeller, personlighetsfortolkninger og situasjonsavhengige handlinger. Skill valide trekkmålinger fra kategorisering og teorifortolkning.",
+    "modules": [
+      "fordypning_trekk",
+      "fordypning_humanisme",
+      "fordypning_identitet"
+    ],
+    "projects": [
+      "measurement",
+      "group_dynamics"
+    ]
+  },
+  {
+    "id": "clinical",
+    "title": "Klinisk psykologi – akademisk fag",
+    "description": "Analyser behandlingsmodeller, relasjon, forskningsbelegg, krisehjelp og organisering av tjenester. Løpet gir ingen klinisk kompetanse eller autorisasjon.",
+    "modules": [
+      "fordypning_klassifikasjon",
+      "krise",
+      "fordypning_sorg"
+    ],
+    "projects": [
+      "therapy_evidence",
+      "services_history",
+      "safety_evidence",
+      "recovery_study"
+    ]
+  },
+  {
+    "id": "methods",
+    "title": "Forskningsmetode og vitenskapsteori",
+    "description": "Undersøk måling, hypoteser, forsøksdesign, alternative forklaringer og teoriutvikling. Vurder hva data faktisk gir grunnlag for å konkludere om.",
+    "modules": [
+      "metode",
+      "fordypning_psykoanalyse"
+    ],
+    "projects": [
+      "measurement",
+      "decision_lab",
+      "learning_design",
+      "daily_explanations"
+    ]
+  }
+];
+  }
+  function academySpecializationStatus(definitions,modules,projects,completed,mastery){
+    const moduleMap=new Map(modules.map(m=>[m.id,m])),projectMap=new Map(projects.map(p=>[p.id,p]));
+    const valid=moduleMap.size===modules.length&&projectMap.size===projects.length&&new Set(definitions.map(d=>d.id)).size===definitions.length;
+    if(!valid)return [];
+    return definitions.map(d=>{
+      const studies=d.projects.map(id=>projectMap.get(id));
+      const moduleIds=[...new Set([...d.modules,...studies.flatMap(p=>p?.module_ids||[])])];
+      const available=d.projects.length>0&&new Set(d.projects).size===d.projects.length&&studies.every(p=>p&&Array.isArray(p.module_ids)&&p.module_ids.length>0)&&moduleIds.length>0&&moduleIds.every(id=>moduleMap.has(id));
+      const moduleRows=available?moduleIds.map(id=>({id,title:moduleMap.get(id).title,completed:completed.has(id)})):[];
+      const studyRows=available?studies.map(p=>({id:p.id,title:p.title,mastered:mastery.some(m=>m.id===p.id&&m.mastered===true&&m.passed===true&&m.count===m.total&&m.total===p.module_ids.length)&&p.module_ids.every(id=>completed.has(id))})):[];
+      const moduleCount=moduleRows.filter(m=>m.completed).length,studyCount=studyRows.filter(p=>p.mastered).length;
+      return {id:d.id,title:d.title,description:d.description,available,modules:moduleRows,studies:studyRows,moduleCount,studyCount,eligible:available&&moduleCount===moduleRows.length&&studyCount===studyRows.length};
+    });
+  }
+  function getAcademySpecializations(){
+    return academySpecializationStatus(academySpecializationDefinitions(),dataCache?.academyModules||[],dataCache?.academyAdvanced||[],academyCompleted(),getAcademyAdvancedMastery());
+  }
+  function renderAcademySpecializations(){
+    setActiveSection("academy","academy");
+    const rows=getAcademySpecializations();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-specializations><h3>Faglige spesialiseringsløp</h3><p>Bygg videre på akademiets eksisterende undervisning og fordypningsstudier. Alle løp er interne selvstudier, ikke offentlig godkjent spesialistutdanning, klinisk kvalifikasjon eller autorisasjon.</p><p data-specialization-count>${rows.filter(r=>r.eligible).length} av ${rows.length} spesialiseringsbevis oppnådd</p><progress aria-label="Spesialiseringsbevis" max="${rows.length||1}" value="${rows.filter(r=>r.eligible).length}"></progress></section><section class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-specialization="${escapeHtml(r.id)}" ${r.available?"":"disabled"}><strong>${escapeHtml(r.title)}</strong><span>${escapeHtml(r.description)}</span><span>${r.available?r.moduleCount+" av "+r.modules.length+" moduler · "+r.studyCount+" av "+r.studies.length+" fordypningsstudier":"Ikke tilgjengelig"}</span><span>${r.eligible?"Internt bevis oppnådd":"Åpne fagløp →"}</span></button>`).join("")}</section>`));
+    bindBack();
+    document.querySelectorAll("[data-specialization]").forEach(button=>button.addEventListener("click",()=>renderAcademySpecialization(button.dataset.specialization)));
+  }
+  function renderAcademySpecialization(id){
+    const r=getAcademySpecializations().find(x=>x.id===id&&x.available);
+    if(!r){renderAcademySpecializations();return;}
+    setActiveSection("academy","academy");
+    const route="specialization:"+r.id;
+    setContent(shell(backButton("specializations")+`<article class="academy-lesson psychology-room-detail" data-specialization-detail><div class="psychology-room-eyebrow">PSYKOAKADEMIET · FAGLIG SPESIALISERING</div><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(r.description)}</p><p>Fullfør de tilknyttede modulene og oppnå fordypningsmerkene gjennom flervalgsoppgaver. Tidligere registrerte resultater teller automatisk.</p><p data-specialization-status>${r.eligible?"Internt spesialiseringsbevis oppnådd":"Spesialiseringsbevis ikke oppnådd ennå"}</p>${r.eligible?`<details data-specialization-proof><summary>Vis internt spesialiseringsbevis</summary><h4>PsykoAkademiet · ${escapeHtml(r.title)}</h4><p>${r.modules.length} moduler fullført og ${r.studies.length} fordypningsstudier mestret.</p><p>Lokalt og ikke identitetsverifisert. Dette er ikke en offentlig godkjent spesialistutdanning, akademisk grad, klinisk kvalifikasjon eller autorisasjon.</p></details>`:""}<section><h4>Fagmoduler · ${r.moduleCount}/${r.modules.length}</h4><div class="academy-grid">${r.modules.map(m=>`<button type="button" class="psychology-room-list-item" data-specialization-module="${escapeHtml(m.id)}"><strong>${escapeHtml(m.title)}</strong><span>${m.completed?"Fullført":"Ikke fullført"}</span></button>`).join("")}</div></section><section><h4>Fordypningsstudier · ${r.studyCount}/${r.studies.length}</h4><div class="academy-grid">${r.studies.map(p=>`<button type="button" class="psychology-room-list-item" data-specialization-study="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${p.mastered?"Fordypningsmerke oppnådd":"Ikke mestret ennå"}</span></button>`).join("")}</div></section></article>`));
+    bindBack();
+    document.querySelectorAll("[data-specialization-module]").forEach(button=>button.addEventListener("click",()=>{
+      const m=findById(dataCache?.academyModules||[],button.dataset.specializationModule);if(m)renderAcademyModule(m,route);
+    }));
+    document.querySelectorAll("[data-specialization-study]").forEach(button=>button.addEventListener("click",()=>{
+      const p=findById(dataCache?.academyAdvanced||[],button.dataset.specializationStudy);if(p)renderAcademyProject(p,route);
+    }));
+  }
+
   function renderAcademyAdvanced(){
     setActiveSection("academy", "academy");
     const projects=dataCache?.academyAdvanced||[],chapters=dataCache?.theoryChapters||[];
@@ -4860,6 +4995,7 @@
     getAcademyCompetencyProfile,
     getAcademyTopicProfile,
     getAcademyAdvancedMastery,
+    getAcademySpecializations,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
