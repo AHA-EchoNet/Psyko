@@ -1,0 +1,664 @@
+{
+  "source": "data/psychology/psykoakademiet.json",
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "target": "data/psychology/locales/pt/academy-modules.json",
+  "locale": "pt",
+  "editorial_state": "draft_not_independently_reviewed",
+  "entries": [
+    {
+      "module_id": "kognisjon",
+      "key": "transfer_questions",
+      "question": {
+        "id": "kognisjon_transfer_02",
+        "prompt": "Uma notícia sobre um acontecimento raro facilita a lembrança de acontecimentos semelhantes. Que mecanismo pode influenciar uma estimativa posterior de risco?",
+        "options": [
+          "Ancoragem, porque qualquer informação recente é necessariamente um valor numérico inicial.",
+          "Heurística da disponibilidade, se a facilidade de recuperar exemplos influenciar a estimativa.",
+          "Representatividade, porque toda lembrança constitui um julgamento de semelhança com uma categoria."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. A disponibilidade diz respeito à facilidade de recuperar exemplos. A influência sobre a estimativa precisa ser investigada, e não simplesmente presumida.",
+          "A disponibilidade diz respeito à facilidade de recuperar exemplos. A influência sobre a estimativa precisa ser investigada, e não simplesmente presumida.",
+          "Reveja a distinção apresentada no módulo. A disponibilidade diz respeito à facilidade de recuperar exemplos. A influência sobre a estimativa precisa ser investigada, e não simplesmente presumida."
+        ],
+        "source_module_id": "kognisjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "kognisjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "kognisjon_critical_02",
+        "prompt": "Um experimento de ancoragem mostra um efeito médio, mas parte dos participantes não é influenciada na direção esperada. Como o resultado deve ser relatado?",
+        "options": [
+          "Excluir respostas divergentes para obter um efeito mais uniforme.",
+          "Interpretar a média como previsão precisa para cada participante.",
+          "Relatar tanto o efeito médio quanto a variação entre participantes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A exclusão seletiva pode distorcer a estimativa.",
+          "Dados de grupo não determinam a resposta de cada participante.",
+          "Um efeito médio pode coexistir com considerável variação individual."
+        ],
+        "source_module_id": "kognisjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "kognisjon",
+      "key": "critical_questions",
+      "question": {
+        "id": "kognisjon_critical_03",
+        "prompt": "Uma regra simples de decisão produz escolhas mais rápidas e igualmente precisas em um ambiente, mas mais erros em outro. Qual conclusão é mais bem fundamentada?",
+        "options": [
+          "Avaliar a adequação da regra à estrutura das informações em cada ambiente.",
+          "Descartar a regra nos dois ambientes porque ela nem sempre funciona.",
+          "Combinar os ambientes e supor que o mesmo mecanismo explica todos os resultados."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As heurísticas adaptativas são avaliadas em relação à tarefa e aos sinais do ambiente.",
+          "Erros em um contexto não excluem a utilidade em outro.",
+          "Uma média agregada pode ocultar diferenças dependentes do contexto."
+        ],
+        "source_module_id": "kognisjon",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "kognisjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "kognisjon_comparison_01",
+        "prompt": "Os participantes recebem estimativas de preços de integrantes do próprio grupo ou de outro grupo, e as estimativas começam com números diferentes. Como a pesquisa sobre heurísticas e a teoria da identidade social se distinguem aqui?",
+        "options": [
+          "Ambas as teorias pressupõem que todos os julgamentos decorrem do pertencimento a um grupo.",
+          "A pesquisa sobre heurísticas pode investigar a âncora numérica, enquanto a teoria da identidade social pode investigar a importância do pertencimento grupal da fonte.",
+          "A teoria da identidade social investiga apenas âncoras numéricas, enquanto a pesquisa sobre heurísticas investiga apenas normas grupais."
+        ],
+        "correct": 1,
+        "feedback": [
+          "O pertencimento grupal não é a única explicação possível.",
+          "As perspectivas oferecem hipóteses diferentes que podem ser investigadas simultaneamente.",
+          "A alternativa inverte as principais questões explicativas."
+        ],
+        "source_module_id": "kognisjon",
+        "target_theory": "sosial_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "kognisjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "kognisjon_comparison_02",
+        "prompt": "Em um experimento fatorial, valores iniciais baixos e altos influenciam as estimativas de preços na mesma medida, independentemente de a fonte pertencer ao próprio grupo ou a outro. O que esse padrão sustenta mais diretamente?",
+        "options": [
+          "Um efeito de ancoragem nas condições investigadas, sem moderação demonstrada pelo pertencimento grupal.",
+          "Que a identidade grupal nunca influencia julgamentos econômicos.",
+          "Que o efeito de ancoragem decorre necessariamente da identificação com a fonte."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O padrão distingue a influência numérica observada de uma eventual diferença dependente do grupo.",
+          "A ausência de moderação demonstrada em um experimento não exclui outros efeitos grupais.",
+          "Aqui, o efeito de ancoragem não depende do pertencimento grupal manipulado."
+        ],
+        "source_module_id": "kognisjon",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "kognisjon",
+      "key": "comparison_questions",
+      "question": {
+        "id": "kognisjon_comparison_03",
+        "prompt": "Uma hipótese afirma que um valor inicial influencia mais fortemente a estimativa de preço quando a fonte é percebida como integrante confiável do próprio grupo. Como investigar essa síntese?",
+        "options": [
+          "Fornecer valores altos ao próprio grupo e baixos ao outro grupo e comparar apenas as médias.",
+          "Variar independentemente o valor inicial e o pertencimento grupal, medir a credibilidade percebida e testar se a influência numérica varia entre as condições.",
+          "Medir posteriormente o pertencimento grupal e utilizá-lo como único indicador do efeito de ancoragem."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Quando os dois fatores variam juntos, seus efeitos não podem ser distinguidos.",
+          "Um delineamento fatorial permite investigar interações; a medida de credibilidade pode esclarecer um possível mecanismo.",
+          "O pertencimento grupal não é, por si só, uma medida de ancoragem numérica."
+        ],
+        "source_module_id": "kognisjon",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "transfer_questions",
+      "question": {
+        "id": "laring_transfer_02",
+        "prompt": "Um estudante distribui seis sessões de prática de igual duração por vários dias. Outro concentra as sessões em um único dia. O que os estudantes estão variando?",
+        "options": [
+          "A quantidade de prática, embora o tempo total seja igual.",
+          "O método de recuperação da memória, independentemente do que fazem nas sessões.",
+          "A distribuição do tempo de prática, desde que o conteúdo e o tempo total sejam iguais."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. A prática distribuída diz respeito à organização temporal. A recuperação da memória é uma característica distinta do método de prática.",
+          "Reveja a distinção apresentada no módulo. A prática distribuída diz respeito à organização temporal. A recuperação da memória é uma característica distinta do método de prática.",
+          "A prática distribuída diz respeito à organização temporal. A recuperação da memória é uma característica distinta do método de prática."
+        ],
+        "source_module_id": "laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "critical_questions",
+      "question": {
+        "id": "laring_critical_02",
+        "prompt": "Dois grupos praticam durante o mesmo tempo. O grupo de prática de recuperação tem desempenho inferior logo após a prática, mas superior uma semana depois. Como avaliar a afirmação de que o método é pior?",
+        "options": [
+          "Escolher a primeira medição como único indicador válido de aprendizagem.",
+          "Distinguir o desempenho imediato da retenção de longo prazo e considerar ambas as medições.",
+          "Omitir a primeira medição porque ela contraria o efeito posterior."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A fluência imediata não equivale necessariamente a conhecimento duradouro.",
+          "Os dois momentos de medição esclarecem aspectos diferentes da aprendizagem.",
+          "Ambos os resultados são pertinentes e devem ser relatados."
+        ],
+        "source_module_id": "laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "critical_questions",
+      "question": {
+        "id": "laring_critical_03",
+        "prompt": "Um experimento encontra melhores resultados de longo prazo com prática distribuída de pares de palavras. Uma escola pretende generalizar o resultado a todas as habilidades práticas. O que é necessário?",
+        "options": [
+          "Usar o resultado dos pares de palavras como intervalo de prática universalmente ideal.",
+          "Aumentar o número de pares de palavras e presumir que a generalização está demonstrada.",
+          "Investigar a transferência para outros tipos de tarefas, intervalos e objetivos de aprendizagem."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Um experimento delimitado não estabelece uma regra universal.",
+          "Uma amostra maior do mesmo tipo de tarefa não testa novas habilidades.",
+          "O efeito deve ser avaliado em relação ao que se aprende e ao momento da medição."
+        ],
+        "source_module_id": "laring",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "laring_comparison_01",
+        "prompt": "Um curso combina prática de recuperação com tarefas escolhidas pelos próprios estudantes. Quais dois resultados são especialmente pertinentes ao comparar as teorias?",
+        "options": [
+          "Apenas o número de tarefas concluídas, como medida completa dos dois processos.",
+          "Apenas o resultado imediatamente após a prática, como medida direta das duas teorias.",
+          "A recuperação posterior do conhecimento e a qualidade percebida da motivação ou a autonomia percebida."
+        ],
+        "correct": 2,
+        "feedback": [
+          "A conclusão das tarefas, isoladamente, não revela a retenção nem os motivos da ação.",
+          "O desempenho imediato não mede, por si só, a retenção de longo prazo ou a motivação.",
+          "A pesquisa sobre memória e a teoria da autodeterminação esclarecem aspectos distintos da aprendizagem."
+        ],
+        "source_module_id": "laring",
+        "target_theory": "selvbestemmelsesteori",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "laring_comparison_02",
+        "prompt": "Em um experimento controlado, tarefas escolhidas pelos estudantes aumentam a autonomia percebida, enquanto a prática de recuperação melhora o desempenho em um teste posterior de conhecimentos. Como interpretar isso?",
+        "options": [
+          "A prática de recuperação demonstrou maior autonomia porque a memória melhorou.",
+          "A teoria da autodeterminação foi refutada porque a escolha não necessariamente alterou o escore do teste.",
+          "Os resultados sustentam previsões distintas das duas perspectivas, sem demonstrar que constituem o mesmo processo."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Uma memória melhor não constitui, isoladamente, evidência de alteração da autonomia.",
+          "Autonomia e retenção são resultados distintos; uma medida não esgota a teoria.",
+          "As medidas distinguem a qualidade da motivação da retenção de longo prazo."
+        ],
+        "source_module_id": "laring",
+        "target_theory": "selvbestemmelsesteori",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "laring",
+      "key": "comparison_questions",
+      "question": {
+        "id": "laring_comparison_03",
+        "prompt": "Um professor pretende investigar se oportunidades significativas de escolha ajudam os estudantes a manter a prática de recuperação durante várias semanas. Quais dados são mais adequados à hipótese?",
+        "options": [
+          "Registrar a autonomia percebida, o padrão real de prática e a recuperação posterior como medidas separadas, em condições comparáveis.",
+          "Medir apenas o escore final e interpretar qualquer diferença como autonomia.",
+          "Medir apenas quanto os estudantes gostam de escolher e presumir que a aprendizagem de longo prazo aumenta."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A síntese relaciona motivação, comportamento de prática e retenção sem equipará-los.",
+          "O escore final, isoladamente, não identifica a motivação nem o processo de prática.",
+          "Preferências não medem o que os estudantes recordarão posteriormente."
+        ],
+        "source_module_id": "laring",
+        "target_theory": "selvbestemmelsesteori",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "transfer_questions",
+      "question": {
+        "id": "sosial_transfer_02",
+        "prompt": "Em uma situação fictícia de grupo, um participante está inseguro quanto à resposta e utiliza os julgamentos dos demais como informação. Qual explicação é especialmente pertinente?",
+        "options": [
+          "Influência informacional, sem excluir a influência normativa.",
+          "Influência normativa como única explicação possível, porque outras pessoas estão presentes.",
+          "Obediência à autoridade, embora ninguém tenha dado uma ordem."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A influência informacional consiste em usar os julgamentos alheios como informação. Vários motivos podem atuar simultaneamente.",
+          "Reveja a distinção apresentada no módulo. A influência informacional consiste em usar os julgamentos alheios como informação. Vários motivos podem atuar simultaneamente.",
+          "Reveja a distinção apresentada no módulo. A influência informacional consiste em usar os julgamentos alheios como informação. Vários motivos podem atuar simultaneamente."
+        ],
+        "source_module_id": "sosial",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "critical_questions",
+      "question": {
+        "id": "sosial_critical_02",
+        "prompt": "Uma maioria influencia tanto respostas públicas quanto anônimas. Um pesquisador afirma que isso exclui a influência normativa. Qual é a melhor objeção?",
+        "options": [
+          "O anonimato pode reduzir a pressão pública, mas não exclui normas internalizadas nem outros mecanismos.",
+          "Respostas anônimas sempre provam que a influência informacional é a única causa.",
+          "Respostas públicas não têm valor científico quando há respostas anônimas."
+        ],
+        "correct": 0,
+        "feedback": [
+          "As duas formas de influência podem ocorrer juntas; o delineamento não mede inequivocamente os motivos.",
+          "O anonimato, por si só, não estabelece qual mecanismo atua.",
+          "A comparação pode informar sobre a influência dependente da situação."
+        ],
+        "source_module_id": "sosial",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "critical_questions",
+      "question": {
+        "id": "sosial_critical_03",
+        "prompt": "Uma pesquisa encontra menor conformidade em um novo grupo do que em um experimento antigo. As tarefas e as amostras de participantes são diferentes. Como investigar uma possível mudança ao longo do tempo?",
+        "options": [
+          "Atribuir a diferença ao período sem controlar as tarefas.",
+          "Utilizar tarefas e amostras comparáveis e considerar outras diferenças contemporâneas.",
+          "Interpretar o resultado do novo grupo como medida da independência de toda a sociedade."
+        ],
+        "correct": 1,
+        "feedback": [
+          "O tipo de tarefa pode influenciar a medida de conformidade.",
+          "Na comparação, o período está confundido com várias outras explicações possíveis.",
+          "Uma amostra e um experimento delimitados não sustentam tal diagnóstico social."
+        ],
+        "source_module_id": "sosial",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "comparison_questions",
+      "question": {
+        "id": "sosial_comparison_01",
+        "prompt": "Duas maiorias de igual tamanho exercem influências diferentes sobre participantes conforme o pertencimento grupal. Como combinar a pesquisa sobre conformidade e a teoria da identidade social?",
+        "options": [
+          "Investigar a mudança de resposta sob pressão da maioria e se a identificação grupal contribui para a diferença.",
+          "Interpretar todas as mudanças de resposta como traços estáveis de personalidade.",
+          "Considerar as perspectivas idênticas porque ambas investigam grupos."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Medidas de conformidade e de identificação podem ajudar a distinguir possíveis processos.",
+          "Uma mudança situacional não constitui, por si só, evidência de um traço estável.",
+          "As perspectivas se sobrepõem, mas possuem questões explicativas distintas."
+        ],
+        "source_module_id": "sosial",
+        "target_theory": "sosial_identitet",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "comparison_questions",
+      "question": {
+        "id": "sosial_comparison_02",
+        "prompt": "Um experimento encontra mais mudanças de resposta diante de uma maioria grande do que pequena, mas a diferença é maior quando a maioria pertence ao próprio grupo. Qual inferência é mais precisa?",
+        "options": [
+          "O resultado mostra que o tamanho da maioria é irrelevante.",
+          "A relação entre o tamanho da maioria e a mudança de resposta varia conforme a condição grupal; a identificação como mecanismo deve ser investigada separadamente.",
+          "O resultado mostra que todos os participantes aceitaram privadamente a resposta da maioria."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A diferença observada de tamanho continua cientificamente pertinente.",
+          "O padrão é compatível com uma interação entre a condição grupal e o tamanho da maioria.",
+          "A mudança pública de resposta não demonstra, por si só, convicção privada."
+        ],
+        "source_module_id": "sosial",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "sosial",
+      "key": "comparison_questions",
+      "question": {
+        "id": "sosial_comparison_03",
+        "prompt": "Como uma pesquisa pode combinar a distinção entre respostas públicas e privadas da pesquisa sobre conformidade com a teoria da identidade social?",
+        "options": [
+          "Usar a concordância pública como medida direta tanto da convicção privada quanto da identificação.",
+          "Comparar dois grupos existentes sem investigar as respostas da maioria nem as condições da tarefa.",
+          "Variar se a maioria pertence ao próprio grupo ou a outro, comparar respostas públicas e privadas e medir a identificação separadamente."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Uma única medida de resposta não representa automaticamente três fenômenos distintos.",
+          "Sem condições comparáveis de influência, torna-se difícil distinguir os mecanismos.",
+          "O delineamento distingue a adaptação visível dos julgamentos privados e das possíveis contribuições grupais."
+        ],
+        "source_module_id": "sosial",
+        "target_theory": "sosial_identitet",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "transfer_questions",
+      "question": {
+        "id": "krise_transfer_02",
+        "prompt": "Um adolescente apresenta bom desempenho escolar após uma grande adversidade, mas enfrenta dificuldades de sono. Como descrever isso sob a perspectiva da resiliência?",
+        "options": [
+          "O bom funcionamento escolar demonstra boa adaptação em todas as áreas.",
+          "A adaptação pode variar entre áreas e deve ser investigada ao longo do tempo.",
+          "As dificuldades de sono excluem qualquer adaptação em outras áreas."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. A resiliência não é uma classificação global da pessoa; é preciso delimitar a adversidade, os resultados e o período.",
+          "A resiliência não é uma classificação global da pessoa; é preciso delimitar a adversidade, os resultados e o período.",
+          "Reveja a distinção apresentada no módulo. A resiliência não é uma classificação global da pessoa; é preciso delimitar a adversidade, os resultados e o período."
+        ],
+        "source_module_id": "krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "critical_questions",
+      "question": {
+        "id": "krise_critical_02",
+        "prompt": "Um estudo define boa adaptação apenas pelos resultados escolares, mas também dispõe de dados sobre sono e relações. Qual melhoria é mais pertinente?",
+        "options": [
+          "Combinar todos os resultados sem justificar sua ponderação.",
+          "Usar boas notas como prova de que a adversidade terminou.",
+          "Descrever a adaptação em várias áreas delimitadas e investigar se as trajetórias diferem."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Um escore global sem justificativa pode ocultar padrões distintos de desenvolvimento.",
+          "O desempenho escolar não exclui dificuldades em outras áreas.",
+          "A resiliência pode variar entre áreas da vida e deve ser claramente definida."
+        ],
+        "source_module_id": "krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "critical_questions",
+      "question": {
+        "id": "krise_critical_03",
+        "prompt": "Participantes que enfrentavam as maiores adversidades inicialmente abandonam com mais frequência um estudo longitudinal. Que risco isso cria?",
+        "options": [
+          "As trajetórias observadas podem superestimar a adaptação favorável se as perdas de seguimento forem seletivas.",
+          "As perdas afetam apenas o tamanho da amostra, nunca o padrão dos resultados.",
+          "Os participantes restantes podem representar automaticamente todas as pessoas afetadas."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Perdas seletivas podem alterar a composição da amostra ao longo do tempo.",
+          "As perdas podem produzir viés sistemático, não apenas menor precisão.",
+          "A representatividade deve ser investigada quando determinados grupos abandonam o estudo."
+        ],
+        "source_module_id": "krise",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "krise_comparison_01",
+        "prompt": "Um estudo encontra mudanças nas avaliações das possibilidades de enfrentamento após uma adversidade. Como o modelo de avaliação do estresse se distingue da pesquisa sobre resiliência?",
+        "options": [
+          "Ambos podem ser medidos integralmente por uma única avaliação do humor.",
+          "A avaliação do estresse investiga, entre outros aspectos, as demandas e os recursos da situação, enquanto a resiliência exige medidas delimitadas da adaptação diante da adversidade ao longo do tempo.",
+          "A resiliência diz respeito apenas a características inatas, enquanto o estresse sempre decorre de pensamentos."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma medida de humor não abrange esses construtos.",
+          "As perspectivas têm ênfases temporais e analíticas distintas.",
+          "Ambas as perspectivas também consideram o ambiente e os recursos."
+        ],
+        "source_module_id": "krise",
+        "target_theory": "stressvurdering",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "krise_comparison_02",
+        "prompt": "Um projeto fictício de acompanhamento mostra que os recursos percebidos de enfrentamento aumentam após um mês, mas vários participantes ainda enfrentam dificuldades em outras áreas da vida. Que distinção teórica os dados sustentam?",
+        "options": [
+          "A avaliação do estresse pode ter mudado sem que todos os resultados delimitados de adaptação tenham melhorado.",
+          "Uma melhor avaliação do enfrentamento comprova resiliência plena em todos.",
+          "Dificuldades persistentes em uma área refutam qualquer mudança na avaliação do estresse."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Os recursos percebidos e a adaptação em diferentes áreas podem mudar de maneiras distintas.",
+          "A resiliência deve ser avaliada em relação a várias condições e resultados claramente delimitados.",
+          "As duas medidas não precisam evoluir em paralelo."
+        ],
+        "source_module_id": "krise",
+        "target_theory": "stressvurdering",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "krise",
+      "key": "comparison_questions",
+      "question": {
+        "id": "krise_comparison_03",
+        "prompt": "Um pesquisador quer investigar se o apoio prático contribui para o funcionamento escolar posterior a uma adversidade significativa, inclusive por meio de mudanças nas possibilidades de ação percebidas. Qual delineamento é adequado?",
+        "options": [
+          "Medir o funcionamento escolar uma única vez e utilizá-lo como medida de todo o apoio.",
+          "Acompanhar os recursos reais de apoio, as possibilidades de ação percebidas e o funcionamento escolar ao longo do tempo, considerando outras explicações possíveis.",
+          "Registrar apenas o enfrentamento autorrelatado e presumir que ele substitui os dados sobre adversidade e adaptação."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Um único resultado não mede o mecanismo proposto nem os recursos efetivamente disponíveis.",
+          "A avaliação do estresse pode oferecer uma hipótese de mecanismo dentro de uma trajetória mais ampla de resiliência.",
+          "O enfrentamento percebido não substitui medidas delimitadas de adversidade e funcionamento."
+        ],
+        "source_module_id": "krise",
+        "target_theory": "stressvurdering",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "transfer_questions",
+      "question": {
+        "id": "helse_transfer_02",
+        "prompt": "Um estudo sobre sono registra horários de trabalho, preocupações e processos corporais. Qual é um uso defensável do modelo antes da análise?",
+        "options": [
+          "Presumir que cada nível explica exatamente um terço da variação.",
+          "Interpretar o simples registro como prova de três causas separadas.",
+          "Formular hipóteses delimitadas sobre as relações sem atribuir a elas pesos causais fixos."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Reveja a distinção apresentada no módulo. O modelo organiza questões em vários níveis, mas não determina previamente os pesos causais.",
+          "Reveja a distinção apresentada no módulo. O modelo organiza questões em vários níveis, mas não determina previamente os pesos causais.",
+          "O modelo organiza questões em vários níveis, mas não determina previamente os pesos causais."
+        ],
+        "source_module_id": "helse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "critical_questions",
+      "question": {
+        "id": "helse_critical_02",
+        "prompt": "Um estudo encontra uma forte associação entre horários de trabalho e sono, mas mede as duas variáveis simultaneamente. Qual afirmação é defensável?",
+        "options": [
+          "Os horários de trabalho estão comprovados como causa das dificuldades de sono de cada participante.",
+          "A associação pode fundamentar hipóteses sobre a direção causal que exigem investigação adicional.",
+          "O sono pode ser excluído como possível influência sobre os horários de trabalho."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uma associação de grupo não estabelece causas individuais.",
+          "Dados transversais não determinam, por si sós, a ordem temporal nem excluem causas alternativas.",
+          "A medição não mostra qual variável veio primeiro."
+        ],
+        "source_module_id": "helse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "critical_questions",
+      "question": {
+        "id": "helse_critical_03",
+        "prompt": "Dois modelos explicam o mesmo padrão de sono. Um enfatiza o trabalho em turnos; o outro, a interação entre trabalho em turnos e preocupações. O que pode distinguir os modelos?",
+        "options": [
+          "Escolher o modelo com mais níveis explicativos independentemente dos dados.",
+          "Medir apenas o sono novamente, sem informações sobre horários de trabalho ou preocupações.",
+          "Investigar se a associação entre trabalho em turnos e sono varia conforme o nível de preocupação em condições comparáveis."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Mais níveis não tornam automaticamente um modelo mais adequado.",
+          "O resultado isolado não distingue as explicações propostas.",
+          "Uma hipótese de interação pode ser testada investigando associações condicionais."
+        ],
+        "source_module_id": "helse",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "helse_comparison_01",
+        "prompt": "Um projeto investiga condições de trabalho, sono e sentido percebido. Que papel a psicologia humanista pode desempenhar ao lado do modelo biopsicossocial?",
+        "options": [
+          "Substituir todos os dados biológicos e sociais por uma única avaliação geral do sentido.",
+          "Estabelecer que todas as associações observadas possuem uma única causa humanista.",
+          "Oferecer perguntas mais precisas sobre experiência e sentido em um projeto que também investiga condições biológicas e sociais."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Dados da experiência não tornam dispensáveis outros níveis explicativos.",
+          "Uma perspectiva, por si só, não comprova uma causa comum.",
+          "As perspectivas podem se complementar sem que um nível explicativo substitua todos os demais."
+        ],
+        "source_module_id": "helse",
+        "target_theory": "humanistisk_psykologi",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "helse_comparison_02",
+        "prompt": "Um estudo de serviços encontra melhora no sono após mudanças nos horários de trabalho, enquanto o sentido e o respeito percebidos permanecem inalterados. O que as duas perspectivas podem oferecer à interpretação?",
+        "options": [
+          "A melhora do sono prova que o sentido percebido aumentou, embora a medida não o mostre.",
+          "A ausência de mudança no respeito percebido mostra que a alteração dos horários de trabalho não pode ter sido relevante.",
+          "Uma hipótese biopsicossocial sobre condições de trabalho e sono pode ser investigada, enquanto os dados não mostram mudanças nas dimensões humanistas da experiência que foram medidas."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Sono e sentido percebido não são indicadores intercambiáveis.",
+          "A ausência de mudança em uma área não exclui mudanças em outra.",
+          "Diferentes níveis e dimensões da experiência podem apresentar resultados distintos."
+        ],
+        "source_module_id": "helse",
+        "target_theory": "humanistisk_psykologi",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "module_id": "helse",
+      "key": "comparison_questions",
+      "question": {
+        "id": "helse_comparison_03",
+        "prompt": "Como um projeto de pesquisa sobre uma nova organização do trabalho pode utilizar a psicologia humanista e o modelo biopsicossocial sem confundi-los?",
+        "options": [
+          "Investigar condições corporais e sociais juntamente com a avaliação sistemática das experiências, do sentido e do respeito percebidos pelos participantes.",
+          "Usar entrevistas sobre sentido como medida direta de todos os processos biológicos.",
+          "Atribuir o mesmo peso causal a todos os níveis antes da coleta de dados."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Conceitos humanistas podem oferecer perguntas precisas sobre a experiência em um projeto mais amplo de múltiplos níveis.",
+          "Entrevistas não fornecem medidas diretas de processos corporais.",
+          "O referencial não exige pesos causais iguais definidos previamente."
+        ],
+        "source_module_id": "helse",
+        "target_theory": "humanistisk_psykologi",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    }
+  ]
+}
