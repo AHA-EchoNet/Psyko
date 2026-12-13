@@ -390,6 +390,7 @@
         else if (target === "research-capstone") renderAcademyResearchCapstone();
         else if (target === "research-lab") renderAcademyResearchLab();
         else if (target === "research-analysis") renderAcademyResearchAnalysis();
+        else if (target === "research-qualitative") renderAcademyResearchQualitative();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -4426,7 +4427,358 @@
     document.querySelector("[data-ra-exam]")?.addEventListener("click",()=>renderAcademyExam(academyResearchAnalysisExam(),"research-analysis"));
     update();
   }
+  function academyResearchQualitativeData(){return {
+  "question": "Hvordan beskriver voksne studenter erfaringene med å øve ved gjenhenting og gjenlesing?",
+  "codes": [
+    {
+      "id": "effort",
+      "title": "Opplevd anstrengelse",
+      "description": "Krevende gjenhenting, frustrasjon eller mental innsats."
+    },
+    {
+      "id": "insight",
+      "title": "Synliggjøring av kunnskapshull",
+      "description": "Å oppdage hva en kan eller ikke kan."
+    },
+    {
+      "id": "security",
+      "title": "Trygghet og vurderingspress",
+      "description": "Frykt for feil, eksponering eller rom for å prøve."
+    },
+    {
+      "id": "agency",
+      "title": "Selvbestemmelse og tilpasning",
+      "description": "Å regulere egen øving, tempo og strategi."
+    },
+    {
+      "id": "context",
+      "title": "Praktiske rammer",
+      "description": "Tid, sted, ressurser og andre situasjonsbetingelser."
+    },
+    {
+      "id": "familiarity",
+      "title": "Gjenkjennelse og mestringsopplevelse",
+      "description": "Opplevd flyt, fortrolighet eller tro på egen mestring."
+    }
+  ],
+  "excerpts": [
+    {
+      "id": "q01",
+      "speaker": "A",
+      "quote": "Da jeg lukket boka, merket jeg hvor mye jeg egentlig ikke kunne. Det var frustrerende, men da visste jeg hva jeg måtte øve på.",
+      "examples": {
+        "effort": "Frustrasjonen er eksplisitt.",
+        "insight": "Kunnskapshullene blir synlige.",
+        "agency": "Utsagnet beskriver også hvordan innsikten kan styre videre øving."
+      },
+      "alternative": "Anstrengelsen kan fortolkes som nyttig tilbakemelding, men også som en belastning."
+    },
+    {
+      "id": "q02",
+      "speaker": "B",
+      "quote": "Når vi måtte svare foran alle, tenkte jeg mer på å unngå feil enn på stoffet. Alene hjemme fungerte det bedre.",
+      "examples": {
+        "security": "Frykt for offentlig feil er sentral.",
+        "context": "Sted og sosial situasjon varierer."
+      },
+      "alternative": "Forskjellen kan handle om vurderingspress eller andre forskjeller mellom øvingsmiljøene."
+    },
+    {
+      "id": "q03",
+      "speaker": "C",
+      "quote": "Jeg liker å lese teksten flere ganger. Da kjennes alt kjent, selv om jeg noen ganger står fast når jeg skal forklare den.",
+      "examples": {
+        "familiarity": "Gjenkjennelse beskrives direkte.",
+        "insight": "Utsagnet skiller opplevd fortrolighet fra evnen til å forklare."
+      },
+      "alternative": "Fortrolighet kan gi motivasjon, men er ikke nødvendigvis et sikkert tegn på varig læring."
+    },
+    {
+      "id": "q04",
+      "speaker": "D",
+      "quote": "Etter jobb har jeg bare tjue minutter. Da velger jeg det jeg rekker, selv om det ikke alltid er den metoden jeg helst vil bruke.",
+      "examples": {
+        "context": "Tid er en uttrykt begrensning.",
+        "agency": "Metodevalg tilpasses tilgjengelig tid."
+      },
+      "alternative": "Valget kan handle om praktisk gjennomførbarhet fremfor vurdering av metodens kvalitet."
+    },
+    {
+      "id": "q05",
+      "speaker": "A",
+      "quote": "Da vi fikk velge spørsmål selv, ble det lettere å starte. Jeg begynte med de enkle og tok de vanskelige etterpå.",
+      "examples": {
+        "agency": "Deltakeren velger rekkefølge og vanskelighetsgrad.",
+        "effort": "Anstrengelse reguleres gjennom gradvis øving."
+      },
+      "alternative": "Selvbestemmelse kan understøtte deltakelse, men strategien kan også utsette krevende materiale."
+    },
+    {
+      "id": "q06",
+      "speaker": "E",
+      "quote": "Jeg syntes gjenhenting var morsomt med en gang. Det var ikke frustrerende for meg, selv når jeg svarte feil.",
+      "examples": {
+        "familiarity": "Utsagnet uttrykker en positiv mestringsnær opplevelse, men ikke målt læring.",
+        "security": "Feil beskrives uten uttrykt frykt.",
+        "effort": "Utsagnet nyanserer antakelsen om at anstrengelse alltid oppleves negativt."
+      },
+      "alternative": "Dette er et viktig moteksempel til en fortolkning om at gjenhenting nødvendigvis oppleves frustrerende."
+    }
+  ],
+  "themes": [
+    {
+      "id": "productive",
+      "title": "Å gjøre usikkerhet produktiv",
+      "interpretation": "Vansker kan gi informasjon om hva som bør øves videre, men verdien avhenger av hvordan feil oppleves.",
+      "evidence": [
+        "q01",
+        "q03",
+        "q05",
+        "q06"
+      ],
+      "tension": "E opplever ikke frustrasjon; anstrengelse og ubehag er ikke det samme."
+    },
+    {
+      "id": "conditions",
+      "title": "Læringsstrategier formes av handlingsrom",
+      "interpretation": "Tid, sosial trygghet og kontroll over øvingen kan forme hvilke strategier som er gjennomførbare.",
+      "evidence": [
+        "q02",
+        "q04",
+        "q05"
+      ],
+      "tension": "Utsagnene gir ikke grunnlag for å rangere betydningen av tid, trygghet og selvbestemmelse."
+    },
+    {
+      "id": "mastery",
+      "title": "Mestringsfølelse og faktisk kunnskap kan skille lag",
+      "interpretation": "Opplevd fortrolighet og motivasjon kan stå i et spenningsforhold til evnen til selvstendig gjenhenting.",
+      "evidence": [
+        "q01",
+        "q03",
+        "q06"
+      ],
+      "tension": "Ingen prestasjonsdata inngår; en kan ikke konkludere om faktisk læringsutbytte."
+    }
+  ]
+};}
+  function researchQualitativeSelection(dataset,selected){
+ const codeIds=new Set(dataset.codes.map(c=>c.id)),ids=new Set(dataset.excerpts.map(e=>e.id));
+ if(!selected||typeof selected!=="object"||Array.isArray(selected)||Object.keys(selected).some(id=>!ids.has(id)))return null;
+ const rows=dataset.excerpts.map(e=>{
+   const chosen=selected[e.id]||[];
+   if(!Array.isArray(chosen)||new Set(chosen).size!==chosen.length||chosen.some(c=>!codeIds.has(c)))return null;
+   return {id:e.id,chosen:[...chosen],notes:chosen.map(c=>({code:c,example:e.examples[c]||"Denne koblingen er ikke belyst av eksempelanalysen. Undersøk om du kan begrunne den i utdraget og forskningsspørsmålet."}))};
+ });
+ if(rows.some(r=>!r))return null;
+ return {rows,covered:rows.filter(r=>r.chosen.length).length,counts:dataset.codes.map(c=>({id:c.id,count:rows.filter(r=>r.chosen.includes(c.id)).length}))};
+}
+  function academyResearchQualitativeExam(){return {
+  "id": "research_qualitative_lab_v1",
+  "research": "qualitative_lab",
+  "title": "Kvalitativt forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_qualitative_lab_1",
+      "module_id": "metode",
+      "stage": "Koding",
+      "prompt": "Koding – Hva skiller en kode fra et analytisk tema i refleksiv tematisk analyse?",
+      "options": [
+        "En kode betegner et relevant meningsaspekt, mens et tema organiserer et bredere mønster rundt en samlende idé.",
+        "Et tema er alltid bare den mest brukte koden.",
+        "En kode og et tema må ha samme ordlyd."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Koder kan inngå i utviklingen av flere temaer.",
+        "Hyppighet alene avgjør ikke analytisk betydning.",
+        "De har ulike analytiske funksjoner."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_2",
+      "module_id": "metode",
+      "stage": "Semantisk nivå",
+      "prompt": "Semantisk nivå – Utsagnet «Etter jobb har jeg bare tjue minutter» får koden «begrenset øvingstid». Hvilket nivå er dette hovedsakelig?",
+      "options": [
+        "En klinisk diagnose.",
+        "En semantisk kode nær det uttrykte innholdet.",
+        "En statistisk årsaksmodell."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utsagnet er ikke diagnostisk informasjon.",
+        "Koden ligger tett på utsagnets eksplisitte betydning.",
+        "Det er kvalitativ fortolkning, ikke statistisk modellering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_3",
+      "module_id": "metode",
+      "stage": "Latent fortolkning",
+      "prompt": "Latent fortolkning – En forsker tolker frykt for å svare foran andre som uttrykk for vurderingsnormer. Hva bør forskeren gjøre?",
+      "options": [
+        "Presentere fortolkningen som deltakerens direkte utsagn.",
+        "Behandle fortolkningen som en bevist årsak.",
+        "Begrunne fortolkningen i materialet og teorien, og skille den fra det som eksplisitt ble sagt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Forskerens slutning er ikke et direkte sitat.",
+        "Materialet etablerer ikke en kausal mekanisme.",
+        "Latent fortolkning krever eksplisitt analytisk begrunnelse."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_4",
+      "module_id": "metode",
+      "stage": "Flertydighet",
+      "prompt": "Flertydighet – Ett utsagn beskriver både frustrasjon og oppdagelse av kunnskapshull. Hvordan kan det kodes?",
+      "options": [
+        "Med flere begrunnede koder dersom de er relevante for spørsmålet.",
+        "Med nøyaktig én kode i all tematisk analyse.",
+        "Bare med en kode som støtter forskerens forventning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Samme utdrag kan bære flere meningsaspekter.",
+        "Én universell koderegel finnes ikke.",
+        "Selektiv koding kan snevre inn fortolkningen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_5",
+      "module_id": "metode",
+      "stage": "Moteksempel",
+      "prompt": "Moteksempel – En student beskriver gjenhenting som morsomt, ikke frustrerende. Hvordan bør dette håndteres i et tema om opplevd anstrengelse?",
+      "options": [
+        "Fjern utsagnet slik at temaet blir mer ensartet.",
+        "Undersøk hvordan utsagnet nyanserer eller utfordrer temaets avgrensning.",
+        "Regn det som en målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Uventede utsagn kan være analytisk viktige.",
+        "Temaet bør vurderes mot variasjon i materialet.",
+        "Avvik er ikke automatisk feil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_6",
+      "module_id": "metode",
+      "stage": "Refleksivitet",
+      "prompt": "Refleksivitet – Forskeren foretrekker selv aktiv gjenhenting. Hva er et godt refleksivt grep?",
+      "options": [
+        "Anta at preferansen ikke har betydning.",
+        "Erstatt all fortolkning med frekvenstelling.",
+        "Synliggjør forventningen, vurder dens betydning for kodingen og undersøk alternative lesninger."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Forskerens posisjon kan forme analysen.",
+        "Frekvens alene løser ikke fortolkningsspørsmålet.",
+        "Refleksivitet undersøker forskerens rolle i kunnskapsproduksjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_7",
+      "module_id": "metode",
+      "stage": "Temautvikling",
+      "prompt": "Temautvikling – Tre koder gjelder tid, offentlig feil og mulighet til å velge spørsmål. Hvilken tematisk syntese har en samlende idé?",
+      "options": [
+        "Handlingsrom former hvilke læringsstrategier som er mulige.",
+        "Tre ting deltakerne nevnte.",
+        "Alle læringsstrategier er identiske."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Temaet knytter kodene til en felles meningsdimensjon.",
+        "En emneliste er ikke nødvendigvis et analytisk tema.",
+        "Materialet støtter ikke en slik universell påstand."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_8",
+      "module_id": "metode",
+      "stage": "Metodekonsistens",
+      "prompt": "Metodekonsistens – I refleksiv tematisk analyse etter Braun og Clarke, hva er rollen til en annen analytiker?",
+      "options": [
+        "Alltid beregne Cohen's kappa og kreve enighet.",
+        "Bruke dialog til å undersøke antakelser og utvikle fortolkninger, uten å kreve én objektivt riktig koding.",
+        "Bare kopiere første analytikers koder."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enighetsmåling er ikke et generelt kvalitetskrav i denne tilnærmingen.",
+        "Dialog kan utvide og utfordre analysen.",
+        "Kopiering erstatter ikke refleksjon."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_9",
+      "module_id": "metode",
+      "stage": "Overførbarhet",
+      "prompt": "Overførbarhet – Hva kan seks konstruerte intervjuutdrag fra fem fiktive personer brukes til?",
+      "options": [
+        "Beregne andelen voksne som foretrekker gjenhenting.",
+        "Dokumentere at en metode gir bedre læring.",
+        "Øve på analytiske valg og begrunnelse, uten å presentere materialet som empirisk evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Materialet er ikke et representativt utvalg.",
+        "Ingen faktiske læringsresultater er målt.",
+        "Simuleringen trener metode, ikke empiriske slutninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchQualitativeStatus(analysis,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_qualitative_lab_v1"&&exam.research==="qualitative_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&analysis?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchQualitativeStatus(){return academyResearchQualitativeStatus(getAcademyResearchAnalysisStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchQualitativeExam());}
+  function renderAcademyResearchQualitative(){
+    const status=getAcademyResearchQualitativeStatus(),d=academyResearchQualitativeData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-qualitative-detail><h3>Kvalitativt forskningslaboratorium</h3><p>Fiktive intervjuutdrag fra fem oppdiktede personer. Ingen faktiske forskningsdata. Undervisningsutkast inspirert av refleksiv tematisk analyse.</p><h4>Forskningsspørsmål</h4><p>${escapeHtml(d.question)}</p><p>Les alle utdragene før du koder. Velg én eller flere mulige koder per utdrag. Kodelisten er et pedagogisk stillas, ikke en uttømmende kodebok eller en fasit. En virkelig refleksiv analyse kan utvikle og revidere egne koder og temaer.</p><details><summary>Eksempler på kodebetydninger</summary>${d.codes.map(c=>`<p><strong>${escapeHtml(c.title)}</strong> – ${escapeHtml(c.description)}</p>`).join("")}</details><section><h4>Intervjuverksted</h4>${d.excerpts.map(e=>`<fieldset class="psychology-room-question" data-rq-excerpt="${e.id}"><legend>Utdrag ${e.id} · person ${e.speaker}</legend><blockquote>${escapeHtml(e.quote)}</blockquote>${d.codes.map(c=>`<label><input type="checkbox" data-rq-code="${c.id}"> ${escapeHtml(c.title)}</label>`).join("")}<div data-rq-feedback aria-live="polite"></div></fieldset>`).join("")}</section><section><h4>Kodingsoversikt</h4><p data-rq-progress role="status"></p><div data-rq-counts></div><p>Antall kodede utdrag beskriver bare egne valg. Frekvens avgjør ikke tematisk betydning.</p><button type="button" class="psychology-room-back" data-rq-reset>Nullstill øvingskoding</button></section><section><h4>Temautvikling og konkurrerende fortolkninger</h4><p>Tre mulige, ikke uttømmende tematiske synteser. Undersøk sammenheng og moteksempler.</p><label>Velg eksempeltema<select data-rq-theme>${d.themes.map(t=>`<option value="${t.id}">${escapeHtml(t.title)}</option>`).join("")}</select></label><div data-rq-theme-result aria-live="polite"></div><label>Vis refleksivt perspektiv<select data-rq-lens><option value="learning">Læring og kunnskap</option><option value="social">Sosiale rammer og makt</option><option value="agency">Selvbestemmelse</option></select></label><p data-rq-reflection></p><p>Reflekter over hvilke antakelser som styrer din analyse og hvilke utdrag som utfordrer den. Ingen notater, valg eller data lagres.</p></section><p>Metodegrunnlag: Braun og Clarke, <a href="https://www.thematicanalysis.net/faqs/" target="_blank" rel="noopener noreferrer">Thematic Analysis FAQ</a>; Byrne (2022), <a href="https://doi.org/10.1007/s11135-021-01182-y" target="_blank" rel="noopener noreferrer">eksempel på refleksiv tematisk analyse</a>.</p><button type="button" class="psychology-room-primary" data-rq-exam>${status.passed?"Repeter kvalitativ prøve →":"Start kvalitativ prøve →"}</button>${status.passed?'<p data-rq-proof>Kvalitativt forskningsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    function update(){
+      const fields=[...document.querySelectorAll("[data-rq-excerpt]")],selection=Object.fromEntries(fields.map(f=>[f.dataset.rqExcerpt,[...f.querySelectorAll("[data-rq-code]:checked")].map(c=>c.dataset.rqCode)])),r=researchQualitativeSelection(d,selection);
+      if(!r)return;
+      fields.forEach((field,i)=>{const e=d.excerpts[i],row=r.rows[i];field.querySelector("[data-rq-feedback]").innerHTML=row.chosen.length?`<p>${row.notes.map(n=>escapeHtml(d.codes.find(c=>c.id===n.code).title+": "+n.example)).join(" · ")}</p><p>Alternativ lesning: ${escapeHtml(e.alternative)}</p>`:"";});
+      document.querySelector("[data-rq-progress]").textContent=r.covered+" av "+d.excerpts.length+" utdrag kodet";
+      document.querySelector("[data-rq-counts]").innerHTML=r.counts.map(c=>`<p>${escapeHtml(d.codes.find(x=>x.id===c.id).title)}: ${c.count}</p>`).join("");
+    }
+    function theme(){
+      const t=d.themes.find(t=>t.id===document.querySelector("[data-rq-theme]").value);
+      document.querySelector("[data-rq-theme-result]").innerHTML=`<p>${escapeHtml(t.interpretation)}</p>${t.evidence.map(id=>{const e=d.excerpts.find(x=>x.id===id);return `<blockquote>${id} · ${escapeHtml(e.quote)}</blockquote>`;}).join("")}<p><strong>Nyansering:</strong> ${escapeHtml(t.tension)}</p>`;
+      const lens=document.querySelector("[data-rq-lens]").value;
+      document.querySelector("[data-rq-reflection]").textContent={learning:"En læringsteoretisk lesning kan fremheve kunnskapshull og fortrolighet. Hva kan den overse om tid og sosial trygghet?",social:"En sosial lesning kan fremheve vurderingspress og praktiske vilkår. Hva kan den overse om opplevd mestring?",agency:"En selvbestemmelseslesning kan fremheve valgmuligheter. Hva kan den overse om institusjonelle og tidsmessige begrensninger?"}[lens];
+    }
+    document.querySelectorAll("[data-rq-code]").forEach(c=>c.addEventListener("change",update));
+    document.querySelector("[data-rq-reset]").addEventListener("click",()=>{document.querySelectorAll("[data-rq-code]").forEach(c=>c.checked=false);update();});
+    document.querySelector("[data-rq-theme]").addEventListener("change",theme);
+    document.querySelector("[data-rq-lens]").addEventListener("change",theme);
+    document.querySelector("[data-rq-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchQualitativeExam(),"research-qualitative"));
+    update();theme();
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="qualitative_lab")return exam.id===academyResearchQualitativeExam().id&&getAcademyResearchQualitativeStatus().unlocked;
     if(exam.research==="analysis_workshop")return exam.id===academyResearchAnalysisExam().id&&getAcademyResearchAnalysisStatus().unlocked;
     if(exam.research==="advanced_lab")return exam.id===academyResearchLabExam().id&&getAcademyResearchLabStatus().unlocked;
     if(exam.research==="capstone")return exam.id===academyResearchCapstone().id&&getAcademyResearchCapstoneStatus().unlocked;
@@ -4443,9 +4795,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-qualitative]")?.addEventListener("click",renderAcademyResearchQualitative);
     document.querySelector("[data-open-research-analysis]")?.addEventListener("click",renderAcademyResearchAnalysis);
     document.querySelector("[data-open-research-lab]")?.addEventListener("click",renderAcademyResearchLab);
     document.querySelector("[data-open-research-capstone]")?.addEventListener("click",renderAcademyResearchCapstone);
@@ -5854,9 +6207,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -7801,6 +8154,7 @@
     getAcademyResearchCapstoneStatus,
     getAcademyResearchLabStatus,
     getAcademyResearchAnalysisStatus,
+    getAcademyResearchQualitativeStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

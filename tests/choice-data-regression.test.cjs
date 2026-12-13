@@ -526,3 +526,21 @@ test('statistical analysis workshop validates regression, group inference, histo
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('qualitative research lab allows multiple interpretive codes and gates methodology award',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyResearchQualitativeData('),end=source.indexOf('  function getAcademyResearchQualitativeStatus(',start);
+ const {data,selection,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({data:academyResearchQualitativeData,selection:researchQualitativeSelection,exam:academyResearchQualitativeExam,status:academyResearchQualitativeStatus})');
+ const d=data();assert.equal(d.excerpts.length,6);assert.equal(d.codes.length,6);assert.equal(d.themes.length,3);assert.equal(new Set(d.excerpts.map(e=>e.speaker)).size,5);
+ for(const e of d.excerpts)for(let mask=0;mask<64;mask++){
+   const codes=d.codes.filter((c,i)=>mask&(1<<i)).map(c=>c.id),r=selection(d,{[e.id]:codes});
+   assert.equal(r.covered,Number(codes.length>0));assert.equal(r.rows.find(x=>x.id===e.id).notes.length,codes.length);assert.equal(r.counts.reduce((a,c)=>a+c.count,0),codes.length);
+ }
+ assert.equal(selection(d,{q01:['effort','effort']}),null);assert.equal(selection(d,{q99:[]}),null);assert.equal(selection(d,{q01:['unknown']}),null);
+ assert.ok(d.themes.every(t=>t.evidence.every(id=>d.excerpts.some(e=>e.id===id))));
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);const keys=[0,0,0];e.questions.forEach(q=>keys[q.correct]++);assert.deepEqual(keys,[3,3,3]);
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
