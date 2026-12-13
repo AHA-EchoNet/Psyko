@@ -10222,6 +10222,151 @@
         "En statistisk sammenheng utelukker ikke en kausal effekt."
       ]
     }
+  },
+  {
+    "id": "buss1989",
+    "authors": "David M. Buss",
+    "year": 1989,
+    "title": "Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures",
+    "field": "Evolusjonspsykologi",
+    "journal": "Behavioral and Brain Sciences, 12(1), 1–14",
+    "doi": "10.1017/S0140525X00023992",
+    "source": "https://doi.org/10.1017/S0140525X00023992",
+    "verification": "Cambridge University Press, bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke prediksjoner om partnerpreferanser fra evolusjonære teorier samsvarer med rapporterte preferanser på tvers av samfunn?",
+    "method": "Sammenligning av spørreskjemadata fra 37 utvalg i 33 land med til sammen 10 047 deltakere; demografiske data om ekteskapsalder ga en separat kontroll i 27 land.",
+    "finding": "Studien rapporterte gjennomsnittlige forskjeller mellom kjønn i vektleggingen av blant annet ressurspotensial og egenskaper knyttet til reproduktiv kapasitet.",
+    "limits": "Selvrapporterte preferanser er ikke identiske med faktiske partnervalg. Tverrkulturelle forskjeller og likheter alene identifiserer ikke evolusjonær årsak, og sosiale roller, økonomiske vilkår og måleforskjeller kan bidra. Gruppegjennomsnitt beskriver ikke nødvendigvis enkeltpersoner.",
+    "quiz": {
+      "prompt": "Hva kan tverrkulturelt gjentatte forskjeller i rapporterte partnerpreferanser ikke alene etablere?",
+      "options": [
+        "At forskjellene nødvendigvis skyldes en bestemt evolusjonær mekanisme.",
+        "At forskerne kan sammenligne gruppegjennomsnitt.",
+        "At preferanser kan undersøkes med spørreskjema."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Alternative forklaringer krever egne diskriminerende undersøkelser.",
+        "Dette er mulig med relevante måleforutsetninger.",
+        "Spørreskjema er én mulig metode."
+      ]
+    }
+  },
+  {
+    "id": "polderman2015",
+    "authors": "Tinca J. C. Polderman, Beben Benyamin, Christiaan A. de Leeuw, Patrick F. Sullivan, Arjen van Bochoven, Peter M. Visscher og Danielle Posthuma",
+    "year": 2015,
+    "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+    "field": "Atferdsgenetikk",
+    "journal": "Nature Genetics, 47(7), 702–709",
+    "doi": "10.1038/ng.3285",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25985137/",
+    "verification": "PubMed-sammendrag og Nature Genetics-bibliografi kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvor mye varierer arvelighetsestimater mellom menneskelige egenskaper i publiserte tvillingstudier?",
+    "method": "Metaanalyse av tvillingkorrelasjoner og varianskomponenter for 17 804 egenskaper fra 2 748 publikasjoner; omfatter både psykologiske og andre menneskelige egenskaper.",
+    "finding": "Gjennomsnittlig rapportert arvelighet på tvers av alle inkluderte egenskaper var 49 prosent, med betydelig variasjon mellom funksjonsområder.",
+    "limits": "Arvelighet angir en andel av variansen i en bestemt populasjon og kontekst, ikke en andel av enkeltpersonens egenskap. Estimatene avhenger av modellantakelser, miljøvariasjon, måling og utvalg. Høy arvelighet betyr ikke uforanderlighet.",
+    "quiz": {
+      "prompt": "Hva er en korrekt fortolkning av et arvelighetsestimat?",
+      "options": [
+        "At en bestemt persons egenskap kan deles i en genetisk og en ikke-genetisk prosentandel.",
+        "At estimatet beskriver genetisk relatert variasjon mellom personer under spesifiserte populasjons- og modellbetingelser.",
+        "At miljøtiltak ikke kan påvirke egenskapen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Varians mellom personer kan ikke deles opp på denne måten hos individet.",
+        "Arvelighet er en populasjonsstatistikk med modellforutsetninger.",
+        "Arvelighet utelukker ikke miljøpåvirkning eller endring."
+      ]
+    }
+  },
+  {
+    "id": "kagan1988",
+    "authors": "Jerome Kagan, J. Steven Reznick og Nancy Snidman",
+    "year": 1988,
+    "title": "Biological bases of childhood shyness",
+    "field": "Temperamentsforskning",
+    "journal": "Science, 240(4849), 167–171",
+    "doi": "10.1126/science.3353713",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3353713/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvor stabile er tidlige forskjeller i atferdshemming overfor ukjente situasjoner, og hvilke fysiologiske kjennetegn følger dem?",
+    "method": "To longitudinelle studier fulgte barn som ved to års alder viste særlig sterk tilbakeholdenhet eller spontanitet i ukjente situasjoner, med atferds- og fysiologiske mål.",
+    "finding": "Ved sju års alder hadde et flertall i de to yttergruppene fortsatt atferdsmønstre som samsvarte med deres tidlige gruppetilhørighet. Fysiologiske gruppeforskjeller ga grunnlag for biologiske hypoteser.",
+    "limits": "Utvalg av yttergrupper begrenser generalisering. Stabilitet på gruppenivå betyr ikke at barnets utvikling er forutbestemt. Fysiologiske sammenhenger alene identifiserer ikke arvelighet eller årsak.",
+    "quiz": {
+      "prompt": "Hvorfor betyr kontinuitet i atferdsmønstre ikke at temperament er uforanderlig?",
+      "options": [
+        "Fordi longitudinelle studier aldri kan måle stabilitet.",
+        "Fordi fysiologiske mål alltid er irrelevante.",
+        "Fordi gruppemønstre kan være relativt stabile samtidig som enkeltbarn utvikler seg forskjellig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Longitudinelle undersøkelser kan nettopp belyse stabilitet.",
+        "Fysiologiske mål kan bidra til hypoteser.",
+        "Relativ stabilitet og individuell endring er forenlige."
+      ]
+    }
+  },
+  {
+    "id": "brosnan2003",
+    "authors": "Sarah F. Brosnan og Frans B. M. de Waal",
+    "year": 2003,
+    "title": "Monkeys reject unequal pay",
+    "field": "Komparativ psykologi",
+    "journal": "Nature, 425(6955), 297–299",
+    "doi": "10.1038/nature01963",
+    "source": "https://www.nature.com/articles/nature01963",
+    "verification": "Nature og PubMed-sammendrag kontrollert, samt kritisk oppfølgingsstudie https://pmc.ncbi.nlm.nih.gov/articles/PMC1560285/.",
+    "question": "Endres kapusinapers villighet til å akseptere belønning når de observerer at en annen ape mottar en mer attraktiv belønning?",
+    "method": "Kontrollerte bytteoppgaver med forskjellige matbelønninger og variasjon i hva en annen ape mottok og måtte gjøre for belønningen.",
+    "finding": "Apene avviste oftere den mindre attraktive belønningen under enkelte betingelser der en annen ape mottok en bedre belønning.",
+    "limits": "Avvisning beviser ikke en menneskelignende rettferdighetsnorm. Senere studier har utfordret ulikhetsfortolkningen og foreslått frustrasjon eller forventning om foretrukket mat som alternative forklaringer.",
+    "quiz": {
+      "prompt": "Hvilken kontroll kan bidra til å skille sosial ulikhetsreaksjon fra frustrasjon over manglende matbelønning?",
+      "options": [
+        "En betingelse der den bedre belønningen er synlig uten at en annen ape mottar den.",
+        "En betingelse der alle målinger fjernes.",
+        "En sammenligning der både sosial situasjon og belønning endres uten separat kontroll."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette kan bidra til å undersøke om synlig foretrukket mat alene påvirker reaksjonen.",
+        "Uten måling kan hypotesene ikke sammenlignes.",
+        "Sammenblanding av faktorene gjør tolkningen vanskeligere."
+      ]
+    }
+  },
+  {
+    "id": "salthouse2009",
+    "authors": "Timothy A. Salthouse",
+    "year": 2009,
+    "title": "When does age-related cognitive decline begin?",
+    "field": "Aldringspsykologi",
+    "journal": "Neurobiology of Aging, 30(4), 507–514",
+    "doi": "10.1016/j.neurobiolaging.2008.09.023",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19231028/",
+    "verification": "PubMed og ScienceDirect, bibliografi og sammendrag kontrollert; DOI skilt fra kommentarer til artikkelen.",
+    "question": "Hvorfor kan tverrsnitts- og longitudinelle undersøkelser gi forskjellige bilder av kognitive aldersendringer?",
+    "method": "Sammenligning av tverrsnittsdata, longitudinelle data og estimater av effekten av tidligere testerfaring.",
+    "finding": "Forfatteren argumenterte for at øvingseffekter ved gjentatt testing kan skjule nedgang i noen kognitive funksjoner, og at enkelte aldersrelaterte endringer kan begynne tidlig i voksenlivet.",
+    "limits": "Aldersforskjeller mellom grupper er ikke det samme som endring innen individet. Kohortforskjeller, seleksjon, måleinstrumenter og retesteffekter må vurderes. Konklusjonen gjelder bestemte kognitive mål og er ikke en generell diagnose eller et presist individuelt tidspunkt.",
+    "quiz": {
+      "prompt": "Hvordan kan gjentatt testing påvirke en longitudinell undersøkelse av kognitiv aldring?",
+      "options": [
+        "Den fjerner nødvendigvis all målefeil.",
+        "Øvingseffekter kan delvis maskere en reell aldersrelatert prestasjonsnedgang.",
+        "Den gjør alder til en tilfeldig tildelt variabel."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gjentatt testing kan selv påvirke prestasjonen.",
+        "Derfor er det relevant å estimere retesteffekter.",
+        "Alder kan ikke randomiseres i dette designet."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
