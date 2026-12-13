@@ -597,3 +597,21 @@ test('causal research lab distinguishes confounding, mediation, moderation and c
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('replication laboratory computes power, selective publication and preserves gated award',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchReplicationModel('),end=source.indexOf('  function getAcademyResearchReplicationStatus(',start);
+ const {model,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchReplicationModel,exam:academyResearchReplicationExam,status:academyResearchReplicationStatus})');
+ for(const n of [20,50,100,200])for(const e of [0,.2,.5,.8])for(const a of [.05,.01])for(const seed of [1,2,3,4,5]){
+   const r=model(n,e,a,seed);assert.ok(r.power>=0&&r.power<=1);assert.ok(r.positive<=r.significant&&r.significant<=1000);
+   assert.equal(JSON.stringify(r),JSON.stringify(model(n,e,a,seed)));if(e===0)assert.equal(r.power,a);
+ }
+ assert.ok(model(200,.5,.05,1).power>model(20,.5,.05,1).power);
+ assert.ok(model(50,.5,.05,1).power>model(50,.5,.01,1).power);
+ assert.ok(Math.abs(model(50,0,.05,1).falsePositiveAny-.6415140775914581)<1e-9);
+ assert.equal(model(1,.5,.05,1),null);assert.equal(model(50,.5,.05,0),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
