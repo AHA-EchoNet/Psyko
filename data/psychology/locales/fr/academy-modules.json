@@ -7946,6 +7946,23 @@
           ],
           "source_module_id": "fordypning_identitet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_transfer_02",
+          "prompt": "Un participant a choisi une orientation professionnelle sans envisager beaucoup d'alternatives. Que doit examiner l'enquêteur pour décrire le processus identitaire ?",
+          "options": [
+            "Uniquement la durée depuis laquelle le choix est enregistré.",
+            "Le degré d'exploration et le degré d'engagement dans le domaine concerné.",
+            "Attribuer un type identitaire permanent pour tous les domaines de vie."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La durée du choix ne renseigne pas à elle seule sur l'exploration.",
+            "L'exploration et l'engagement sont des dimensions distinctes qui peuvent varier selon les domaines.",
+            "Les statuts identitaires ne sont pas des types immuables."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7964,6 +7981,98 @@
             "Reconsidérez les limites de l’étude. L’identité peut varier selon les domaines de vie et au fil du temps ; une observation isolée est limitée."
           ],
           "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_02",
+          "prompt": "Un chercheur souhaite utiliser les critères d'un ancien échantillon étudiant pour comparer les processus identitaires d'adultes de cultures différentes. Que faut-il examiner ?",
+          "options": [
+            "Si les entretiens et les critères rendent compte de l'exploration et de l'engagement pertinents dans les différents groupes.",
+            "Si tous les participants peuvent être classés avec les mêmes termes sans adaptation.",
+            "Si les adultes peuvent être placés dans la même succession d'âges que les étudiants."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le transfert du modèle exige d'évaluer les mesures dans la phase de vie et le contexte concernés.",
+            "Une terminologie identique ne garantit pas la comparabilité des mesures.",
+            "Le modèle ne décrit pas un calendrier développemental obligatoire."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_03",
+          "prompt": "Un participant change d'orientation scolaire après de nouvelles expériences. Le chercheur considère ce changement comme une erreur du premier entretien. Quelle autre interprétation faut-il envisager ?",
+          "options": [
+            "Tous les engagements identitaires sont nécessairement inauthentiques.",
+            "L'exploration et l'engagement ont réellement évolué dans le cadre d'un processus développemental.",
+            "Le statut identitaire doit rester inchangé si la mesure est valide."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un changement de choix ne permet pas de conclure sur tous les autres engagements.",
+            "Les processus identitaires peuvent évoluer avec les expériences et les conditions de vie.",
+            "La validité d'une mesure de processus n'exige pas que ce processus soit stable."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_identitet_comparison_01",
+          "prompt": "Un étudiant s'identifie fortement à une nouvelle association étudiante, mais n'a pas encore choisi son orientation scolaire. Comment décrire cela à partir de Marcia et de la théorie de l'identité sociale ?",
+          "options": [
+            "Une forte identification groupale peut coexister avec une exploration en cours et des engagements non définis dans un autre domaine de vie.",
+            "Une forte identification groupale prouve que tous les choix identitaires personnels sont résolus.",
+            "Une orientation scolaire indéterminée empêche toute identification à des groupes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'appartenance groupale et l'exploration ou l'engagement dans des domaines de vie particuliers constituent des dimensions analytiques distinctes.",
+            "L'appartenance au groupe ne détermine pas tous les engagements personnels.",
+            "L'identification sociale ne nécessite pas un choix scolaire définitif."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_02",
+          "prompt": "Dans une étude longitudinale, l'identification des étudiants à un milieu disciplinaire augmente, tandis que les mesures d'exploration scolaire varient indépendamment. Quelle conclusion limitée est justifiée ?",
+          "options": [
+            "Une identification groupale accrue démontre nécessairement que le choix scolaire est définitif.",
+            "La variation de l'exploration signifie que l'appartenance groupale ne peut avoir aucune importance psychologique.",
+            "L'identification groupale et l'exploration identitaire personnelle présentent des trajectoires différentes dans cet échantillon."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'identification à un milieu ne se confond pas avec un engagement scolaire.",
+            "La variation indépendante d'une mesure ne réfute pas l'importance générale du groupe.",
+            "Les deux traditions mesurent des dimensions différentes de la compréhension de soi."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_03",
+          "prompt": "Un chercheur veut étudier si la participation à de nouvelles communautés favorise l'exploration des valeurs et si les engagements établis influencent ensuite l'appartenance groupale. Quel dispositif convient ?",
+          "options": [
+            "Mesurer à plusieurs reprises l'identification groupale, l'exploration des valeurs et l'engagement, puis examiner les liens possibles dans les deux directions.",
+            "Utiliser le nombre d'appartenances groupales comme mesure complète du développement identitaire personnel.",
+            "Fixer un statut identitaire au début de l'étude et le considérer comme immuable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des mesures distinctes et répétées permettent d'étudier le processus développemental réciproque proposé.",
+            "L'appartenance seule ne révèle pas comment une personne explore ou s'engage.",
+            "Le statut identitaire dans un domaine de vie peut changer au fil du temps."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8129,6 +8238,23 @@
           ],
           "source_module_id": "fordypning_stigma",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_transfer_02",
+          "prompt": "Un projet fictif étudie les attitudes négatives des salariés et une règle d'accès qui limite systématiquement les possibilités de certains participants. Comment organiser les résultats ?",
+          "options": [
+            "Regrouper tous les résultats comme mesure de la stigmatisation intériorisée des participants.",
+            "Traiter la règle d'accès comme une mesure de leur personnalité.",
+            "Analyser séparément les attitudes et les obstacles institutionnels à l'accès, puis examiner leurs liens."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La stigmatisation intériorisée concerne la compréhension de soi, et non directement ces indicateurs.",
+            "Les règles d'accès décrivent des conditions institutionnelles, non la personnalité.",
+            "La stigmatisation publique et structurelle renvoient à des niveaux distincts qui peuvent être liés."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8147,6 +8273,98 @@
             "Une affirmation concernant une régularité systématique exige des régularités pertinentes dans les données et non une source unique."
           ],
           "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_02",
+          "prompt": "Une campagne produit des réponses plus positives à un questionnaire, mais les chercheurs n'ont pas étudié les décisions de recrutement. Quelle conclusion est la mieux étayée ?",
+          "options": [
+            "Les obstacles institutionnels à l'accès ont donc été supprimés.",
+            "La compréhension de soi des participants s'est nécessairement améliorée.",
+            "Les attitudes mesurées ont changé ; toute modification des pratiques discriminatoires doit être étudiée séparément."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Des attitudes positives ne démontrent pas à elles seules un changement des décisions.",
+            "La compréhension de soi nécessite des mesures propres.",
+            "Les attitudes, les pratiques institutionnelles et la stigmatisation intériorisée constituent des indicateurs distincts."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_03",
+          "prompt": "Une catégorie administrative donne accès à un soutien, mais intervient aussi dans des décisions susceptibles de limiter les possibilités. Comment analyser précisément cette situation ?",
+          "options": [
+            "Examiner les différentes conséquences de la catégorie, les pratiques décisionnelles et les rapports de pouvoir sans supposer des effets identiques.",
+            "Considérer toute utilisation de la catégorie comme preuve du même préjudice.",
+            "Utiliser l'existence du soutien comme preuve que des effets négatifs sont impossibles."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'étiquetage et ses conséquences sociales doivent être examinés dans des contextes institutionnels concrets.",
+            "Les catégories peuvent remplir différentes fonctions et avoir différentes conséquences.",
+            "Le soutien et les restrictions peuvent coexister."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stigma_comparison_01",
+          "prompt": "Dans une expérience, les participants favorisent leur propre groupe. Une autre étude montre qu'une règle d'accès limite les possibilités des membres d'une catégorie. Qu'est-ce qui distingue les perspectives ?",
+          "options": [
+            "Le favoritisme envers son groupe démontre à lui seul tout le processus de stigmatisation structurelle.",
+            "La théorie de l'identité sociale peut éclairer le favoritisme groupal, tandis que la théorie de la stigmatisation examine aussi le statut, le pouvoir et les conséquences institutionnelles de la catégorisation.",
+            "Les règles institutionnelles sont sans pertinence pour la théorie de la stigmatisation si les attitudes ne sont pas mesurées."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une préférence en laboratoire ne démontre pas à elle seule une pratique institutionnelle discriminatoire.",
+            "Les évaluations groupales et les restrictions structurelles doivent être étudiées séparément.",
+            "Les règles et les rapports de pouvoir peuvent être centraux dans la stigmatisation structurelle."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_02",
+          "prompt": "Une intervention réduit les attitudes groupales négatives mesurées chez les salariés, mais les données d'accès à un service ne montrent aucun changement. Quelle interprétation est précise ?",
+          "options": [
+            "La réduction des attitudes négatives prouve que la stigmatisation structurelle a disparu.",
+            "La dimension attitudinale mesurée a changé, sans changement démontré dans la pratique institutionnelle d'accès étudiée.",
+            "L'accès inchangé prouve que les attitudes n'ont pas changé."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les restrictions structurelles doivent être examinées à partir des règles et des décisions pertinentes.",
+            "Les évaluations groupales et les conséquences institutionnelles peuvent évoluer différemment.",
+            "Des indicateurs distincts ne présentent pas nécessairement les mêmes évolutions."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_03",
+          "prompt": "Un chercheur veut étudier si une catégorisation sociale influence l'accès à un service public par les attitudes et les règles décisionnelles institutionnelles. Quelles données combiner ?",
+          "options": [
+            "Uniquement un questionnaire sur la sympathie envers les groupes, comme mesure directe de toutes les décisions d'accès.",
+            "Uniquement le règlement officiel du service, comme preuve des attitudes de chaque salarié.",
+            "Des mesures de catégorisation et d'attitudes groupales, une analyse des règles d'accès, des décisions effectives et des explications concurrentes pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les attitudes mesurées ne documentent pas à elles seules les pratiques institutionnelles.",
+            "Le règlement ne permet pas d'identifier les attitudes individuelles.",
+            "La synthèse relie les processus groupaux aux conséquences institutionnelles possibles sans les confondre."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -8313,6 +8531,23 @@
           ],
           "source_module_id": "fordypning_kollektiv_krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_transfer_02",
+          "prompt": "Le score moyen de charge ressentie dans une communauté est identique à deux moments de mesure. Quelle analyse peut révéler des trajectoires individuelles différentes ?",
+          "options": [
+            "Comparer les changements chez les mêmes participants et examiner les abandons de l'étude.",
+            "Utiliser la moyenne identique comme preuve que personne n'a changé.",
+            "Remplacer les données de suivi par une description générale de l'événement."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les trajectoires individuelles peuvent varier même lorsque la moyenne reste stable.",
+            "Des changements opposés peuvent se compenser dans la moyenne.",
+            "Une description historique ne remplace pas les mesures individuelles."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8331,6 +8566,98 @@
             "Reconsidérez les limites de l’étude. L’attrition sélective peut influencer la trajectoire estimée et doit être prise en compte."
           ],
           "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_02",
+          "prompt": "Une communauté a rouvert tous ses services publics après un événement naturel. Cela suffit-il à démontrer une diminution de la charge individuelle dans la population ?",
+          "options": [
+            "Oui, si les services ont retrouvé leurs horaires antérieurs.",
+            "Non, le rétablissement institutionnel et les expériences individuelles nécessitent des indicateurs distincts.",
+            "Oui, si la population a vécu le même événement historique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les horaires mesurent la disponibilité, et non la charge individuelle.",
+            "Un changement collectif ne renseigne pas à lui seul sur les trajectoires individuelles.",
+            "Un événement commun n'implique pas des expériences uniformes."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_03",
+          "prompt": "Une collection mémorielle historique documente une crise et certains témoignages. Une équipe veut évaluer l'efficacité d'un dispositif d'aide. Quel complément est particulièrement pertinent ?",
+          "options": [
+            "Davantage de photographies historiques comme seule mesure de l'efficacité.",
+            "Un comptage des témoignages sans information sur les bénéficiaires de l'aide.",
+            "Des données sur le public cible, l'utilisation effective des services et les résultats pertinents, avec une comparaison justifiée."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les photographies peuvent documenter les événements, mais pas à elles seules les résultats du dispositif.",
+            "Les témoignages peuvent éclairer les expériences sans établir l'efficacité de l'intervention.",
+            "La documentation historique et l'évaluation de l'efficacité des services sont des démarches distinctes."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_comparison_01",
+          "prompt": "Une communauté rétablit les transports et les écoles, mais les trajectoires des habitants restent variables. Comment combiner les deux perspectives de recherche ?",
+          "options": [
+            "Le rétablissement collectif constitue une mesure suffisante de l'adaptation de tous les habitants.",
+            "Les trajectoires individuelles rendent les services collectifs sans pertinence.",
+            "La recherche sur les crises collectives peut examiner le rétablissement à plusieurs niveaux sociaux, tandis que la recherche sur la résilience peut étudier des trajectoires d'adaptation définies face à l'adversité."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un résultat institutionnel ne révèle pas à lui seul la situation de chaque personne.",
+            "Les services disponibles peuvent constituer des conditions protectrices pertinentes.",
+            "Les données collectives et individuelles peuvent être reliées sans les traiter comme un même résultat."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_02",
+          "prompt": "Après un événement naturel, les services rouvrent plus tôt dans une zone que dans une autre. Le fonctionnement individuel moyen au suivi est pourtant similaire dans les deux zones. Que peut conclure le chercheur ?",
+          "options": [
+            "Un rétablissement institutionnel différent a été observé sans différence correspondante démontrée dans le résultat individuel moyen retenu.",
+            "Le fonctionnement individuel montre que les services ont dû rouvrir simultanément.",
+            "Un fonctionnement moyen similaire montre que tous les individus ont suivi la même trajectoire d'adaptation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les résultats collectifs et individuels doivent rester analytiquement distincts.",
+            "Les données individuelles ne remplacent pas les dates documentées de réouverture.",
+            "Les moyennes peuvent masquer des variations individuelles importantes."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_03",
+          "prompt": "Comment une étude multiniveau peut-elle examiner si le rétablissement des écoles et des transports contribue à l'adaptation des enfants après un événement naturel ?",
+          "options": [
+            "Utiliser le nombre d'écoles rouvertes comme mesure directe du fonctionnement de tous les enfants.",
+            "Relier les données territoriales datées sur les services à des mesures individuelles répétées et définies du fonctionnement et du soutien, en examinant les autres différences entre zones.",
+            "Mesurer uniquement le fonctionnement individuel sans information sur l'accès aux services ou l'adversité."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une mesure collective ne remplace pas une mesure individuelle des résultats.",
+            "La synthèse permet d'examiner les liens entre conditions institutionnelles et trajectoires individuelles d'adaptation.",
+            "Sans données contextuelles, le mécanisme proposé concernant les services est difficile à étudier."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
