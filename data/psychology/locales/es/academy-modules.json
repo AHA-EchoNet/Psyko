@@ -4660,6 +4660,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "sosial_laring",
+      "title": "Aprendizaje por observación y autoeficacia",
+      "goal": "Distinguir la observación de las acciones ajenas de las expectativas sobre la propia capacidad para realizar una tarea.",
+      "case": "En un taller de aprendizaje ficticio, los estudiantes observan una demostración de una tarea de construcción. Después se registra lo que hacen y lo que esperan poder realizar.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué estudia el aprendizaje por observación?",
+          "options": [
+            "Cómo puede producirse el aprendizaje al observar a otros.",
+            "Si los estudiantes copian automáticamente todo lo que ven.",
+            "Si el aprendizaje siempre requiere primero una recompensa propia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La observación puede contribuir al aprendizaje antes de recibir una recompensa propia.",
+            "La imitación no es automática y depende de las condiciones.",
+            "La recompensa propia no es necesaria en todas las formas de aprendizaje."
+          ]
+        },
+        {
+          "prompt": "¿A qué se refiere la autoeficacia?",
+          "options": [
+            "Una medición segura de toda la personalidad.",
+            "La expectativa de poder realizar una tarea determinada.",
+            "Una prueba de que ya se domina la tarea."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La autoeficacia es específica de la tarea.",
+            "La expectativa de dominio puede investigarse por separado.",
+            "Hay que distinguir la expectativa del rendimiento real."
+          ]
+        },
+        {
+          "prompt": "¿Cómo evaluar si el resultado se aplica en otra escuela?",
+          "options": [
+            "Suponer una conducta idéntica.",
+            "Utilizar únicamente la duración de la demostración.",
+            "Poner a prueba las hipótesis en el nuevo entorno de aprendizaje."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los resultados dependen, entre otros factores, de la tarea y el contexto.",
+            "La duración por sí sola no aporta evidencia de transferencia.",
+            "Los nuevos entornos requieren estudios propios."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Aprender observando a otras personas",
+            "paragraphs": [
+              "La investigación de Bandura cuestionó la idea de que el aprendizaje siempre requiere que la propia persona haya experimentado primero una consecuencia determinada de una acción. Mediante la observación, una persona puede obtener información sobre cómo otros realizan una tarea e intentar después la acción por sí misma.",
+              "Sin embargo, existe una diferencia entre haber aprendido un procedimiento y ejecutarlo. Un estudiante puede comprender cómo resuelve una tarea un compañero sin mostrar el mismo procedimiento en esa situación concreta."
+            ]
+          },
+          {
+            "title": "¿Qué demuestran los experimentos de aprendizaje por modelado?",
+            "paragraphs": [
+              "En 1961, Bandura, Ross y Ross estudiaron cómo los niños imitaban acciones de modelos adultos en determinadas condiciones experimentales. Una comparación entre grupos puede aportar información sobre la importancia del modelo cuando las demás condiciones son suficientemente similares.",
+              "El experimento no demuestra que se copie toda conducta observada ni que un encuentro breve con un modelo determine las acciones futuras del niño. La transferencia a otros entornos, tareas y momentos requiere estudios específicos."
+            ]
+          },
+          {
+            "title": "La autoeficacia como concepto diferenciado",
+            "paragraphs": [
+              "Bandura desarrolló posteriormente el concepto de autoeficacia para referirse a la expectativa de poder realizar determinadas acciones. No equivale a una valoración general de la propia valía ni a un pronóstico seguro del éxito de la acción.",
+              "En una situación de aprendizaje construida para el ejemplo, el investigador puede medir por separado la expectativa de dominar una tarea determinada y su ejecución real. Analiza por qué la experiencia previa, la dificultad de la tarea y el apoyo disponible deben tenerse en cuenta al interpretar los resultados."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Ambas teorías estudian cómo las experiencias y las condiciones del entorno pueden influir en el aprendizaje y en la ejecución de una acción.",
+        "difference": "El aprendizaje social incluye la observación de otras personas y la autoeficacia específica de la tarea. El aprendizaje operante estudia cómo las consecuencias de las propias acciones influyen en su frecuencia posterior.",
+        "synthesis": "Un participante puede aprender un procedimiento mediante una demostración, pero decidir ejecutarlo solo cuando las condiciones se lo permiten. Las habilidades observadas y la frecuencia posterior de la conducta son resultados distintos.",
+        "question": "Dos estudiantes han visto la misma demostración. Uno realiza la tarea y el otro no. ¿Demuestra esto que solo uno ha aprendido?",
+        "model_answer": "No. El aprendizaje y la ejecución deben estudiarse por separado, por ejemplo mediante una tarea posterior en condiciones equivalentes. Mide también las expectativas de autoeficacia y considera los posibles efectos de las consecuencias."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La demostración",
+        "stages": [
+          {
+            "evidence": "Los estudiantes de un taller ficticio observan a un modelo resolver una tarea de construcción; otros solo reciben instrucciones.",
+            "prompt": "¿Qué debería registrar el investigador?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Únicamente si a los estudiantes les gusta el modelo.",
+                "feedback": "Esto no basta para estudiar el aprendizaje ni la ejecución."
+              },
+              {
+                "label": "Únicamente las calificaciones escolares anteriores.",
+                "feedback": "Pueden ser datos de contexto pertinentes, pero no miden el aprendizaje en la tarea."
+              },
+              {
+                "label": "La primera ejecución independiente y la autoeficacia posterior en condiciones equivalentes.",
+                "feedback": "Esto distingue el aprendizaje observado de la expectativa de dominar la tarea."
+              }
+            ]
+          },
+          {
+            "evidence": "Un estudiante realiza correctamente la tarea después de la demostración, pero sigue esperando fracasar la próxima vez.",
+            "prompt": "¿Qué significa esto?",
+            "best": 0,
+            "options": [
+              {
+                "label": "La habilidad y la autoeficacia son distintas, aunque pueden influirse mutuamente.",
+                "feedback": "Esto muestra por qué conviene registrar por separado la ejecución y la expectativa."
+              },
+              {
+                "label": "El estudiante en realidad no ha aprendido nada.",
+                "feedback": "La ejecución registrada aporta evidencia de una habilidad en las condiciones correspondientes."
+              },
+              {
+                "label": "La autoeficacia es un rasgo invariable de personalidad.",
+                "feedback": "El concepto se refiere a la expectativa de realizar determinadas acciones en un contexto."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué se observó en otras personas y qué se intentó personalmente?",
+          "¿Cómo distingo la ejecución de la expectativa de dominar la tarea?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sosial_laring_transfer_01",
+          "prompt": "Un estudiante observa a un compañero demostrar una tarea, pero duda de su propia capacidad para realizarla. ¿Qué distinción es central?",
+          "options": [
+            "Observar equivale a tener certeza sobre la propia capacidad.",
+            "Una autoeficacia baja demuestra que no se ha aprendido nada.",
+            "El aprendizaje por observación y la expectativa de dominio propio son aspectos distintos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. El aprendizaje por observación y la expectativa de dominio propio son aspectos distintos.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. El aprendizaje por observación y la expectativa de dominio propio son aspectos distintos.",
+            "Correcto. El aprendizaje por observación y la expectativa de dominio propio son aspectos distintos. Esto aplica el principio del objetivo de aprendizaje."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sosial_laring_critical_01",
+          "prompt": "Los estudiantes adquieren mayor confianza en su capacidad después de observar una demostración. ¿Qué falta para evaluar si también han aprendido la habilidad?",
+          "options": [
+            "Una tarea de ejecución independiente, posiblemente repetida más adelante.",
+            "Únicamente una nueva medición de la confianza en la propia capacidad.",
+            "Una valoración de lo interesados que parecían durante la demostración."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La autoeficacia y la resolución real de la tarea son resultados distintos.",
+            "Reconsidera la limitación del estudio. La autoeficacia y la resolución real de la tarea son resultados distintos.",
+            "Reconsidera la limitación del estudio. La autoeficacia y la resolución real de la tarea son resultados distintos."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_identitet",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "identitetsutvikling_erikson_marcia",
+      "title": "Identidad, exploración y compromiso",
+      "goal": "Comprender los conceptos de identidad como herramientas de investigación y no como etiquetas individuales.",
+      "case": "Un estudio longitudinal ficticio sigue las descripciones de adultos jóvenes sobre sus decisiones educativas y concepciones de la vida mediante varias entrevistas.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué preguntas son pertinentes para la investigación sobre identidad?",
+          "options": [
+            "A qué tipo fijo pertenece cada participante.",
+            "Qué posibilidades se exploran y con qué opciones deciden comprometerse los participantes.",
+            "Qué diagnóstico se deriva de una sola decisión."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Los conceptos de investigación no deben utilizarse como etiquetas personales fijas.",
+            "La exploración y el compromiso son conceptos pertinentes.",
+            "Las decisiones de identidad no son criterios diagnósticos."
+          ]
+        },
+        {
+          "prompt": "¿Por qué realizar varias rondas de entrevistas?",
+          "options": [
+            "Para garantizar que nadie cambie de opinión.",
+            "Para obligar a todos a seguir el mismo plan de desarrollo.",
+            "Para estudiar el cambio y la estabilidad a lo largo del tiempo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El cambio es precisamente algo que el estudio puede investigar.",
+            "El desarrollo no sigue un único plan fijo.",
+            "Las entrevistas repetidas pueden esclarecer tanto el cambio como la continuidad."
+          ]
+        },
+        {
+          "prompt": "¿Cuál es una interpretación justificable de una sola entrevista?",
+          "options": [
+            "Una visión limitada de la situación descrita por la persona.",
+            "Un estatus de identidad seguro para toda la vida.",
+            "Una regla universal para todos los de la misma edad."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La entrevista proporciona material vinculado al contexto.",
+            "Una conversación breve no determina un estatus permanente.",
+            "El desarrollo y la experiencia pueden variar."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La identidad como cuestión de desarrollo",
+            "paragraphs": [
+              "Erikson describió el desarrollo de la identidad como una cuestión psicosocial en la que las personas se relacionan con roles, valores y futuros posibles. Marcia desarrolló una forma más delimitada de estudiar estos procesos mediante las dimensiones de exploración y compromiso.",
+              "La exploración describe cómo se examinan las alternativas, mientras que el compromiso se refiere a si una persona se ha pronunciado sobre una opción o se ha implicado en ella. Los conceptos deben vincularse a ámbitos concretos de la vida, en lugar de describir a la persona en su totalidad."
+            ]
+          },
+          {
+            "title": "De la teoría a la operacionalización en investigación",
+            "paragraphs": [
+              "El estudio de Marcia de 1966 utilizó entrevistas y criterios para describir patrones de exploración y compromiso. Los cuatro estatus de identidad representan combinaciones diferentes de estas dimensiones, no cuatro tipos humanos invariables.",
+              "La muestra original estaba formada por estudiantes varones. Los investigadores que quieran transferir el modelo a otros grupos o etapas vitales deben comprobar si los criterios funcionan en los contextos culturales y sociales correspondientes."
+            ]
+          },
+          {
+            "title": "Continuidad y nuevas posibilidades",
+            "paragraphs": [
+              "Una persona puede haberse decidido por una trayectoria educativa y seguir explorando otros aspectos de su identidad. Las nuevas relaciones, experiencias y condiciones de vida pueden reabrir cuestiones anteriores. La investigación más reciente sobre identidad estudia estas trayectorias a lo largo del tiempo.",
+              "Describe dos trayectorias de desarrollo ficticias con decisiones distintas en diferentes ámbitos vitales. Utiliza el modelo para analizar los procesos sin asignar etiquetas permanentes a personas reales ni suponer que todos siguen el mismo calendario de desarrollo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas tradiciones teóricas estudian cómo se desarrolla la comprensión de uno mismo en relación con otras personas y cómo los contextos sociales pueden influir en la identidad.",
+        "difference": "Erikson y Marcia estudian, entre otros aspectos, la exploración personal y los compromisos durante el desarrollo. La teoría de la identidad social examina cómo la pertenencia y la categorización grupales configuran la comprensión de uno mismo y las valoraciones.",
+        "synthesis": "Una nueva pertenencia grupal puede ofrecer oportunidades para explorar intereses y valores, mientras que los compromisos anteriores pueden influir en qué comunidades se perciben como pertinentes. Son posibles relaciones que pueden estudiarse a lo largo del tiempo.",
+        "question": "Una estudiante cambia de carrera al mismo tiempo que se incorpora a una nueva comunidad. ¿Qué información se necesita para distinguir las perspectivas?",
+        "model_answer": "Estudia la exploración y el compromiso relativos a la educación, y mide por separado la pertenencia y la identificación grupales. Los cambios simultáneos no establecen que el grupo haya causado la decisión educativa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Decisiones a lo largo de la vida",
+        "stages": [
+          {
+            "evidence": "Un estudio ficticio mediante entrevistas sigue a estudiantes que exploran distintas opciones educativas.",
+            "prompt": "¿Cómo se aplica el modelo de Marcia?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Asignar a cada estudiante una categoría permanente de identidad.",
+                "feedback": "El modelo describe patrones en ámbitos específicos, no a la persona entera."
+              },
+              {
+                "label": "Estudiar la exploración y el compromiso en varios momentos.",
+                "feedback": "Esto convierte el desarrollo de la identidad en un proceso susceptible de cambio."
+              },
+              {
+                "label": "Medir únicamente la edad.",
+                "feedback": "La edad por sí sola no esclarece la exploración ni el compromiso."
+              }
+            ]
+          },
+          {
+            "evidence": "Una estudiante ha tomado una decisión educativa, pero continúa explorando sus propios valores políticos.",
+            "prompt": "¿Qué afirmación es académicamente más precisa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "La persona debe encontrarse en el mismo estatus en todos los ámbitos.",
+                "feedback": "Los procesos de identidad pueden variar entre ámbitos vitales."
+              },
+              {
+                "label": "La decisión educativa demuestra que el desarrollo ha terminado.",
+                "feedback": "Las nuevas experiencias pueden modificar compromisos anteriores."
+              },
+              {
+                "label": "Distinguir los dos ámbitos vitales y seguir los procesos a lo largo del tiempo.",
+                "feedback": "Esto evita reducir un desarrollo complejo de la identidad a una etiqueta fija."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿A qué ámbito concreto de la vida se refiere la exploración o la decisión?",
+          "¿Qué sigue abierto sin que tenga que definir toda mi identidad?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_identitet_transfer_01",
+          "prompt": "Un estudio longitudinal investiga cambios en las decisiones educativas y los valores. ¿Por qué son útiles varios momentos de medición?",
+          "options": [
+            "Pueden esclarecer la exploración, el compromiso y el cambio a lo largo del tiempo.",
+            "Permiten asignar a cada participante un tipo de identidad fijo.",
+            "Hacen innecesarias las explicaciones alternativas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Pueden esclarecer la exploración, el compromiso y el cambio a lo largo del tiempo. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Los distintos momentos permiten estudiar la exploración, el compromiso y el cambio.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Los distintos momentos permiten estudiar la exploración, el compromiso y el cambio."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_identitet_critical_01",
+          "prompt": "Una entrevista sugiere compromisos fuertes en un ámbito vital. ¿Cómo puede investigar el investigador si son estables y se aplican a otros ámbitos?",
+          "options": [
+            "Clasificar al participante una sola vez y utilizar la categoría como característica fija.",
+            "Realizar nuevas entrevistas a lo largo del tiempo con preguntas específicas sobre distintos ámbitos vitales.",
+            "Pedir más detalles en la misma entrevista y suponer que se ha descrito la trayectoria temporal."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera la limitación del estudio. La identidad puede variar entre ámbitos vitales y a lo largo del tiempo; una observación es limitada.",
+            "La identidad puede variar entre ámbitos vitales y a lo largo del tiempo; una observación es limitada.",
+            "Reconsidera la limitación del estudio. La identidad puede variar entre ámbitos vitales y a lo largo del tiempo; una observación es limitada."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
