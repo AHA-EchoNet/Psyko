@@ -9787,6 +9787,151 @@
         "Artikkelen etablerer ikke universell forskjell."
       ]
     }
+  },
+  {
+    "id": "greene2001",
+    "authors": "Joshua D. Greene, R. Brian Sommerville, Leigh E. Nystrom, John M. Darley og Jonathan D. Cohen",
+    "year": 2001,
+    "title": "An fMRI investigation of emotional engagement in moral judgment",
+    "field": "Moralpsykologi",
+    "journal": "Science, 293(5537), 2105–2108",
+    "doi": "10.1126/science.1062872",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11557895/",
+    "verification": "PubMed-sammendrag og institusjonell bibliografisk post; ikke fulltekstgjennomgått.",
+    "question": "Hvordan varierer emosjonelt engasjement og hjerneaktivitet mellom ulike typer moralske dilemmaer?",
+    "method": "To fMRI-studier med hypotetiske moralske dilemmaer som varierer blant annet graden av personlig involvering.",
+    "finding": "Ulike typer dilemmaer var forbundet med forskjellige aktiveringsmønstre og responsmønstre, forenlig med at emosjonelle prosesser kan ha betydning for moralske vurderinger.",
+    "limits": "fMRI måler indirekte nevral aktivitet; aktiveringsforskjeller etablerer ikke alene årsaksmekanismer eller hvilke moralske valg som er riktige. Dilemmaenes konstruksjon og generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan forskjeller i fMRI-aktivitet under moralske dilemmaer ikke alene avgjøre?",
+      "options": [
+        "Hvilken moralsk vurdering som normativt er riktig.",
+        "Om registrerte aktiveringsmønstre varierer mellom betingelser.",
+        "Om deltakerne har fått ulike dilemmaer."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Deskriptiv hjerneforskning avgjør ikke normative spørsmål.",
+        "Dette kan undersøkes i designet.",
+        "Dilemmavariasjon inngår i forsøket."
+      ]
+    }
+  },
+  {
+    "id": "singer2004",
+    "authors": "Tania Singer, Ben Seymour, John O'Doherty, Holger Kaube, Raymond J. Dolan og Chris D. Frith",
+    "year": 2004,
+    "title": "Empathy for pain involves the affective but not sensory components of pain",
+    "field": "Empatiforskning",
+    "journal": "Science, 303(5661), 1157–1162",
+    "doi": "10.1126/science.1093535",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14976305/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke deler av hjernens smerterelaterte respons overlapper når man selv opplever smerte og når en nær person har smerte?",
+    "method": "fMRI-sammenligning av egen smertestimulering og signaler om at en nærstående mottok tilsvarende stimulering.",
+    "finding": "Overlapp ble funnet i blant annet fremre insula og fremre cingulate cortex, mens flere områder knyttet til sensorisk smertebearbeiding var mer spesifikke for egen smerte.",
+    "limits": "Nevral overlapping betyr ikke identisk subjektiv opplevelse. Én oppgave med nærstående personer dekker ikke alle former for empati, og aktiveringsmønstre alene identifiserer ikke en kausal mekanisme.",
+    "quiz": {
+      "prompt": "Hva er den mest avgrensede tolkningen av overlappende hjerneaktivitet?",
+      "options": [
+        "At man alltid føler nøyaktig samme smerte som en annen.",
+        "At enkelte prosesser kan være felles ved egen og andres smerte i denne oppgaven.",
+        "At alle empatiske handlinger krever identiske aktiveringsmønstre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Identisk subjektiv opplevelse følger ikke.",
+        "Dette samsvarer med det avgrensede funnet.",
+        "Empati er bredere enn denne oppgaven."
+      ]
+    }
+  },
+  {
+    "id": "batson1981",
+    "authors": "C. Daniel Batson, Bruce D. Duncan, Paula Ackerman, Terese Buckley og Kimberly Birch",
+    "year": 1981,
+    "title": "Is empathic emotion a source of altruistic motivation?",
+    "field": "Altruismeforskning",
+    "journal": "Journal of Personality and Social Psychology, 40(2), 290–302",
+    "doi": "10.1037/0022-3514.40.2.290",
+    "source": "https://doi.org/10.1037/0022-3514.40.2.290",
+    "verification": "PsycINFO-bibliografi og sammendrag via EBSCO kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan empatisk bekymring motivere hjelp også når man enkelt kan unngå å være vitne til andres ubehag?",
+    "method": "To eksperimenter varierte empatisk engasjement og hvor enkelt det var å forlate situasjonen uten å hjelpe.",
+    "finding": "Ved høy empati ble hjelp gitt også når det var lett å forlate situasjonen, et mønster som støttet empati-altruisme-hypotesen.",
+    "limits": "Hjelpeatferd er et indirekte mål på motivasjon. Alternative egoistiske forklaringer og generalisering utover forsøksutvalget må vurderes; et eksperiment avgjør ikke alle spørsmål om altruisme.",
+    "quiz": {
+      "prompt": "Hvorfor var muligheten til å forlate situasjonen viktig i forsøket?",
+      "options": [
+        "Den gjorde alle hjelpevalg identiske.",
+        "Den målte deltakernes moralske verdi.",
+        "Den ga en måte å skille prediksjoner om hjelp motivert av egen lettelse fra hjelp rettet mot andres velferd."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Betingelsene var ment å gi ulike prediksjoner.",
+        "Studien gir ikke grunnlag for moralsk rangering av personer.",
+        "Dette er den sentrale metodiske kontrasten."
+      ]
+    }
+  },
+  {
+    "id": "guth1982",
+    "authors": "Werner Güth, Rolf Schmittberger og Bernd Schwarze",
+    "year": 1982,
+    "title": "An experimental analysis of ultimatum bargaining",
+    "field": "Rettferdighetspsykologi",
+    "journal": "Journal of Economic Behavior & Organization, 3(4), 367–388",
+    "doi": "10.1016/0167-2681(82)90011-7",
+    "source": "https://ideas.repec.org/a/eee/jeborg/v3y1982i4p367-388.html",
+    "verification": "RePEc-bibliografi, DOI-post og tilgjengelig artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan oppfører mennesker seg i en forhandlingssituasjon der den ene kan avvise en foreslått fordeling?",
+    "method": "Laboratorieeksperimenter med ultimatumforhandling: én foreslår en fordeling, den andre aksepterer eller avviser; avvisning gir ingen utbetaling.",
+    "finding": "Atferd i forsøket avvek fra en enkel modell der deltakerne bare maksimerer egen umiddelbar pengebelønning.",
+    "limits": "Avvik kan skyldes flere mekanismer, inkludert rettferdighetsnormer, forventninger og strategisk atferd. Spillet må ikke likestilles med alle virkelige fordelingssituasjoner.",
+    "quiz": {
+      "prompt": "Hva kan avvisning av et positivt, skjevt tilbud vise i ultimatumspillet?",
+      "options": [
+        "At valget ikke nødvendigvis maksimerer egen umiddelbar pengebelønning.",
+        "At rettferdighet er den eneste mulige motivasjonen.",
+        "At alle mennesker avviser samme tilbud."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Avvisning kan koste respondenten penger.",
+        "Flere motiver kan forklare avvisning.",
+        "Atferd varierer mellom personer og situasjoner."
+      ]
+    }
+  },
+  {
+    "id": "jost2003",
+    "authors": "John T. Jost, Jack Glaser, Arie W. Kruglanski og Frank J. Sulloway",
+    "year": 2003,
+    "title": "Political conservatism as motivated social cognition",
+    "field": "Politisk psykologi",
+    "journal": "Psychological Bulletin, 129(3), 339–375",
+    "doi": "10.1037/0033-2909.129.3.339",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12784934/",
+    "verification": "PubMed-bibliografi og sammendrag samt Stanford-repositorium kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger psykologiske disposisjoner og motivasjon for å håndtere usikkerhet og trussel sammen med politisk konservatisme i den undersøkte litteraturen?",
+    "method": "Teoretisk syntese og metaanalyse av 88 utvalg fra 12 land, totalt 22 818 observasjoner.",
+    "finding": "Flere mål knyttet til blant annet åpenhet, behov for orden og toleranse for usikkerhet viste statistiske sammenhenger med konservatisme i det undersøkte materialet.",
+    "limits": "Sammenhengene etablerer ikke årsaksretning, individuell klassifikasjon eller moralsk verdi. Ideologibegreper, kontekster og mål varierer; nyere forskning og alternative modeller, også om motivasjon på tvers av ideologier, må vurderes separat.",
+    "quiz": {
+      "prompt": "Hvordan bør en gruppekorrelasjon mellom psykologiske trekk og politiske holdninger tolkes?",
+      "options": [
+        "Som en sikker personlighetstest for alle med samme politiske syn.",
+        "Som et statistisk mønster i det undersøkte materialet, med usikkerhet og individuelle forskjeller.",
+        "Som bevis på at ett politisk standpunkt er moralsk bedre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gruppekorrelasjoner avgjør ikke enkeltpersoners trekk.",
+        "Dette respekterer evidensens nivå og kontekst.",
+        "Deskriptive funn avgjør ikke normative spørsmål."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
