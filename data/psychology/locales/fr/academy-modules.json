@@ -1826,6 +1826,23 @@
           ],
           "source_module_id": "fordypning_atferd",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_transfer_02",
+          "prompt": "Dans une expérience fictive, des points sont ajoutés après une action, dont la fréquence diminue. Comment qualifier cette conséquence en analyse opérante ?",
+          "options": [
+            "Comme une conséquence potentiellement punitive ; sa fonction dépend de la diminution observée.",
+            "Comme un renforcement positif puisque des points sont ajoutés.",
+            "Comme un renforcement négatif puisque l'action devient moins fréquente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le renforcement augmente la fréquence d'une action, tandis que la punition la réduit. L'ajout d'un stimulus ne suffit pas à parler de renforcement.",
+            "L'ajout décrit la forme de la conséquence, non sa fonction ; ici, la fréquence diminue.",
+            "Le renforcement négatif augmente la fréquence d'une action par le retrait d'un stimulus."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1844,6 +1861,98 @@
             "Réexaminez la limite de l’étude. La modification simultanée de deux conséquences rend difficile l’identification de celle qui a influencé l’action."
           ],
           "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_02",
+          "prompt": "Un expérimentateur qualifie une récompense en points de renforcement, mais l'action concernée devient moins fréquente. Quelle évaluation est la plus précise ?",
+          "options": [
+            "Examiner si l'ajout de points a réellement contribué à la diminution ; la fonction dépend du changement comportemental.",
+            "Conserver le terme de renforcement parce que l'intention était de récompenser.",
+            "Classer toutes les conséquences ajoutées comme des renforcements positifs."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La fonction de la conséquence doit être évaluée à partir du changement comportemental observé et des conditions en jeu.",
+            "L'intention de l'expérimentateur ne détermine pas la fonction de la conséquence.",
+            "L'ajout décrit la forme ; il faut également examiner le sens du changement comportemental."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_03",
+          "prompt": "Une action devient plus fréquente après l'introduction d'une conséquence. Les consignes deviennent simultanément plus claires. Quel contrôle renforcerait l'analyse fonctionnelle ?",
+          "options": [
+            "Mesurer uniquement la satisfaction de l'expérimentateur à l'égard du résultat.",
+            "Maintenir les consignes constantes et vérifier si le changement comportemental se reproduit lorsque la conséquence varie.",
+            "Attribuer toute l'augmentation à la conséquence parce qu'elle a été enregistrée en dernier."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La satisfaction ne révèle pas quelle condition a influencé le comportement.",
+            "Une variation contrôlée peut distinguer l'effet de la conséquence de celui des consignes.",
+            "La proximité temporelle ne suffit pas à établir la causalité."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_atferd_comparison_01",
+          "prompt": "Un élève apprend une solution en observant quelqu'un, puis la répète lorsque ses propres essais produisent un résultat particulier. Comment distinguer analyse opérante et apprentissage social ?",
+          "options": [
+            "L'apprentissage social éclaire l'observation du modèle, tandis que l'analyse opérante éclaire l'effet des conséquences propres à l'élève sur ses actions ultérieures.",
+            "Les deux exigent que l'élève reçoive d'abord personnellement une conséquence renforçante.",
+            "L'analyse opérante et l'apprentissage social ne peuvent pas éclairer la même séquence d'actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'observation et les conséquences personnelles peuvent intervenir à différentes étapes.",
+            "L'apprentissage par observation ne nécessite pas toujours de conséquences personnelles préalables.",
+            "Plusieurs processus peuvent contribuer à une même séquence."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_02",
+          "prompt": "Dans une expérience, l'observation d'une démonstration augmente les réponses initiales correctes. Ensuite, la répétition augmente uniquement chez ceux qui reçoivent une conséquence particulière. Qu'étaye ce résultat ?",
+          "options": [
+            "Seules les conséquences ultérieures expliquent les différences initiales, survenues avant leur introduction.",
+            "L'observation peut avoir contribué aux performances initiales, tandis que les conséquences personnelles peuvent avoir influencé la fréquence ultérieure des actions.",
+            "L'apprentissage initial résulte nécessairement du même processus que toutes les répétitions ultérieures."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une conséquence ultérieure n'explique pas automatiquement une différence antérieure entre groupes.",
+            "L'ordre temporel et les différentes conditions éclairent des processus d'apprentissage distincts.",
+            "Les deux résultats ne justifient pas de confondre les mécanismes."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_03",
+          "prompt": "Un chercheur veut savoir si l'observation d'un modèle aide à apprendre plus rapidement quelles actions produisent certaines conséquences. Comment tester ce lien ?",
+          "options": [
+            "Donner accès à la conséquence uniquement au groupe qui observe le modèle.",
+            "Enregistrer seulement la dernière action après une longue séance.",
+            "Faire varier indépendamment la démonstration et les conséquences, en suivant les performances initiales et la courbe d'apprentissage."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Des conditions confondues rendent les deux contributions difficiles à distinguer.",
+            "Une observation finale ne montre pas comment les actions ont évolué.",
+            "La variation indépendante et les mesures répétées éclairent les interactions entre observation et apprentissage opérant."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2009,6 +2118,23 @@
           ],
           "source_module_id": "fordypning_arbeidsminne",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_transfer_02",
+          "prompt": "Une personne maintient ses performances langagières dans une double tâche, mais se rappelle moins de nombres. Que faut-il inclure dans l'analyse ?",
+          "options": [
+            "Uniquement la tâche langagière puisque ses performances restent stables.",
+            "Les deux tâches, car la personne a pu privilégier le langage au détriment des nombres.",
+            "Uniquement le score total, car la répartition entre tâches est sans importance."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les performances aux deux tâches importent pour évaluer l'allocation des ressources et les autres explications possibles.",
+            "Les performances aux deux tâches importent pour évaluer l'allocation des ressources et les autres explications possibles.",
+            "Le score total peut masquer une réallocation des ressources entre les tâches."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2027,6 +2153,98 @@
             "Le contrôle des explications alternatives et la comparaison entre types de tâches renforcent la mise à l’épreuve du modèle."
           ],
           "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_02",
+          "prompt": "Un modèle de mémoire de travail et un modèle général de l'attention expliquent les mêmes résultats en double tâche. Quelle serait une étape informative ?",
+          "options": [
+            "Répéter uniquement la tâche que les deux modèles expliquent déjà.",
+            "Choisir le modèle comportant le plus de composantes nommées.",
+            "Déduire des prédictions distinctes des modèles et les tester avec des tâches faisant varier les exigences mnésiques et attentionnelles."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La réplication peut renforcer le résultat sans distinguer les modèles.",
+            "Le nombre de composantes ne détermine pas le pouvoir explicatif empirique.",
+            "Le test d'un modèle est plus informatif lorsque les théories prédisent des résultats différents."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_03",
+          "prompt": "Une personne réussit mal une tâche de mémoire verbale dans une langue moins familière. Que doit faire le chercheur avant d'interpréter le score comme un problème de mémoire ?",
+          "options": [
+            "Examiner la compréhension linguistique et comparer les performances à d'autres tâches pertinentes.",
+            "Interpréter un seul score comme mesure directe d'une composante mnésique déficiente.",
+            "Écarter la variable linguistique parce que le test est appelé tâche de mémoire."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La performance dépend de plusieurs processus, et pas uniquement de la composante théorique visée.",
+            "Un seul score ne fournit pas une explication causale univoque.",
+            "Le nom du test n'exclut pas des exigences linguistiques non prévues."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_arbeidsminne_comparison_01",
+          "prompt": "Un élève réussit moins bien lorsqu'il doit retenir simultanément des nombres, mais se souvient bien du contenu une semaine plus tard. Quelle distinction théorique est pertinente ?",
+          "options": [
+            "Le modèle de mémoire de travail prédit nécessairement des résultats identiques à tous les tests ultérieurs.",
+            "Le modèle de mémoire de travail éclaire les exigences du traitement simultané, tandis que les recherches sur la récupération en mémoire éclairent l'accès ultérieur aux connaissances.",
+            "La recherche sur la récupération concerne uniquement le maintien immédiat des nombres."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une tâche concurrente ne détermine pas à elle seule la rétention à long terme.",
+            "La performance sous charge et la rétention ultérieure sont des résultats distincts.",
+            "La recherche sur la récupération examine également l'apprentissage sur différents intervalles temporels."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_02",
+          "prompt": "Dans une expérience, une tâche numérique concurrente réduit les performances pendant l'apprentissage, mais un test de mémoire ultérieur ne détecte aucune différence entre groupes. Quelle conclusion est défendable ?",
+          "options": [
+            "Le résultat étaye une différence de performance sous exigences simultanées, sans démontrer de différence correspondante de récupération différée.",
+            "Le modèle de mémoire de travail est réfuté parce que les scores ultérieurs ne diffèrent pas.",
+            "La recherche sur la récupération prouve que la tâche numérique n'a affecté aucun processus."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les mesures portent sur des processus et des moments différents.",
+            "Une hypothèse de mémoire de travail peut rester pertinente même sans différence de rétention ultérieure.",
+            "Une différence pendant l'apprentissage a déjà été observée."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_03",
+          "prompt": "Un projet étudie si une forte charge mnésique concurrente modifie le bénéfice d'une pratique ultérieure de récupération en mémoire. Quel dispositif examine cette interaction ?",
+          "options": [
+            "Faire relire le contenu à tous les participants sous forte charge et pratiquer la récupération à tous ceux sous faible charge.",
+            "Faire varier indépendamment la charge mnésique pendant l'apprentissage et la méthode de pratique ultérieure, puis mesurer la performance et la mémoire différée.",
+            "Mesurer uniquement le nombre de chiffres retenus pendant l'apprentissage."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lorsque les conditions coïncident systématiquement, leurs effets ne peuvent être distingués.",
+            "Un plan factoriel distingue les contributions du traitement en cours et de la pratique ultérieure.",
+            "La tâche numérique seule ne mesure pas la rétention ultérieure du contenu appris."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2191,6 +2409,23 @@
           ],
           "source_module_id": "fordypning_motivasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_transfer_02",
+          "prompt": "Un élève s'entraîne à une tâche peu intéressante parce qu'il en reconnaît personnellement la valeur. Qu'illustre cette situation ?",
+          "options": [
+            "Toute activité déplaisante résulte nécessairement d'une pression extérieure.",
+            "L'autodétermination implique toujours une motivation intrinsèque.",
+            "La motivation extrinsèque peut être davantage autodéterminée lorsque l'activité est perçue comme porteuse de sens."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La théorie de l'autodétermination distingue plusieurs formes de motivation extrinsèque de l'intérêt pour l'activité elle-même.",
+            "L'autodétermination ne se limite pas à la motivation intrinsèque.",
+            "La théorie de l'autodétermination distingue plusieurs formes de motivation extrinsèque de l'intérêt pour l'activité elle-même."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2209,6 +2444,98 @@
             "Réexaminez la limite de l’étude. Des actions identiques peuvent avoir des raisons différentes ; les conditions et les mesures doivent être distinguées."
           ],
           "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_02",
+          "prompt": "Une étude mesure l'autonomie en comptant le nombre de choix proposés aux élèves. Quelle est sa principale limite ?",
+          "options": [
+            "L'autonomie ne peut être mesurée qu'en supprimant toute structure pédagogique.",
+            "Le nombre de choix ne correspond pas nécessairement au sentiment d'être à l'origine de son action.",
+            "De nombreux choix établissent automatiquement une motivation intrinsèque élevée."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une structure claire peut être compatible avec l'autonomie.",
+            "L'autonomie concerne l'autodétermination vécue ; le nombre de choix constitue un indicateur environnemental possible.",
+            "Le choix et la qualité de la motivation sont des construits différents."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_03",
+          "prompt": "Un questionnaire facultatif montre que les élèves qui se sentent soutenus déclarent aussi une motivation plus élevée. Quelle recherche renforcerait une hypothèse causale ?",
+          "options": [
+            "Considérer cette association comme preuve suffisante que le soutien agit de la même manière chez tous.",
+            "Remplacer la mesure de motivation uniquement par les notes.",
+            "Faire varier une condition précise de soutien dans des circonstances comparables et mesurer la motivation dans le temps."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'autosélection et d'autres facteurs peuvent influencer l'association.",
+            "Les notes ne mesurent pas directement la qualité de la motivation.",
+            "Un dispositif contrôlé peut distinguer l'effet du soutien des autres explications possibles."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_motivasjon_comparison_01",
+          "prompt": "Une élève pense pouvoir résoudre une tâche, mais se sent obligée de la faire. Comment décrire cela à partir du sentiment d'efficacité personnelle et de la théorie de l'autodétermination ?",
+          "options": [
+            "Un sentiment d'efficacité personnelle élevé prouve que la motivation est autodéterminée.",
+            "Une faible autonomie signifie nécessairement que l'élève manque de compétences.",
+            "Une forte attente de réussite peut coexister avec une faible autonomie perçue."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La confiance en ses capacités ne détermine pas pourquoi on agit.",
+            "La pression perçue n'est pas une mesure directe des compétences.",
+            "L'attente d'efficacité et le sentiment d'être à l'origine de son action sont des dimensions distinctes."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_02",
+          "prompt": "Une intervention proposant des choix augmente l'autonomie perçue, tandis que l'attente de réussite reste stable. Comment l'interpréter à partir des deux théories ?",
+          "options": [
+            "La théorie de l'autodétermination exige que le sentiment d'efficacité augmente autant que l'autonomie.",
+            "Le sentiment d'efficacité a augmenté puisque les élèves perçoivent davantage de liberté de choix.",
+            "Le résultat indique une évolution de l'autonomie mesurée sans évolution démontrée du sentiment d'efficacité spécifique à la tâche."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les concepts ne sont pas identiques et ne doivent pas nécessairement covarier parfaitement.",
+            "La liberté de choix n'est pas un indicateur direct de l'attente de réussite.",
+            "L'autonomie et les attentes d'efficacité peuvent réagir différemment à une même condition."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_03",
+          "prompt": "Un cours propose des tâches progressivement plus difficiles ainsi que des choix accompagnés de justifications pertinentes. Comment examiner si ces conditions favorisent la persévérance par différents processus ?",
+          "options": [
+            "Mesurer séparément le sentiment d'efficacité spécifique et l'autonomie perçue, faire varier les conditions du cours et enregistrer la persévérance effective.",
+            "Utiliser la persévérance comme seule mesure de l'autonomie et du sentiment d'efficacité.",
+            "Supposer que la difficulté progressive agit uniquement sur l'autonomie et les choix uniquement sur le sentiment d'efficacité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des mesures séparées permettent d'examiner différents mécanismes sans prédéterminer le résultat.",
+            "Un même comportement peut refléter des motivations et des attentes différentes.",
+            "Les conditions du cours peuvent affecter plusieurs processus ; il faut le vérifier."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
