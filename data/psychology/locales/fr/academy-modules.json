@@ -149,6 +149,23 @@
           ],
           "source_module_id": "metode",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_transfer_02",
+          "prompt": "Un questionnaire de motivation doit être utilisé auprès de deux groupes d'élèves dont la maîtrise de la langue d'enseignement diffère. Que faut-il examiner avant de comparer les scores ?",
+          "options": [
+            "Si les exigences linguistiques influencent les scores indépendamment de la motivation.",
+            "Si les groupes comptent autant d'élèves, comme seul critère de validité.",
+            "Si les scores moyens sont égaux, comme preuve suffisante d'une mesure équitable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La langue et le format des tâches peuvent influencer les indicateurs. Des données doivent étayer l'interprétation envisagée.",
+            "La langue et le format des tâches peuvent influencer les indicateurs. L'égalité des effectifs ne suffit pas à valider la comparaison.",
+            "La langue et le format des tâches peuvent influencer les indicateurs. L'égalité des moyennes ne suffit pas à valider la comparaison."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -167,6 +184,98 @@
             "Réexaminez la limite de l’étude. La stabilité ne suffit pas : il faut examiner les explications concurrentes de ce que la mesure saisit."
           ],
           "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_02",
+          "prompt": "Un chercheur valide un test de concentration en le comparant à une nouvelle version du même test. Quelles données seraient plus indépendantes ?",
+          "options": [
+            "Le comparer à d'autres mesures pertinentes et examiner les construits dont il doit se distinguer.",
+            "Répéter la comparaison avec davantage de copies du même test.",
+            "Utiliser une forte cohérence interne comme seul indice de validité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des indicateurs indépendants et les distinctions attendues peuvent renforcer la validité de construit.",
+            "Des instruments presque identiques peuvent partager les mêmes sources d'erreur.",
+            "La cohérence interne ne suffit pas à établir la validité d'une interprétation."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_03",
+          "prompt": "Un test a été validé pour identifier les besoins d'apprentissage. Un employeur souhaite l'utiliser pour recruter. Quelle objection est la plus importante ?",
+          "options": [
+            "Les données antérieures sont transférables si le texte du test est conservé.",
+            "Le nouvel usage et la population cible nécessitent leurs propres données de validité.",
+            "Il suffit d'ajuster le seuil du score."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un libellé identique ne garantit pas la validité pour un nouvel objectif.",
+            "La validité concerne l'interprétation et l'utilisation précises des scores.",
+            "Modifier un seuil ne résout pas la question de ce que mesure le test."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "metode_comparison_01",
+          "prompt": "Un questionnaire produit cinq facteurs nets et des scores stables. Comment la psychométrie et le modèle à cinq facteurs se complètent-ils dans son évaluation ?",
+          "options": [
+            "Le modèle des traits propose une hypothèse sur les dimensions, tandis que la psychométrie examine les données qui étayent la mesure et son utilisation.",
+            "Le modèle des traits établit automatiquement la validité de tout questionnaire à cinq facteurs.",
+            "La psychométrie examine uniquement la stabilité des traits, et non les propriétés de mesure."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le modèle et l'étude de la mesure répondent à des questions différentes et complémentaires.",
+            "Le nombre de facteurs ne constitue pas à lui seul une preuve suffisante de validité.",
+            "La psychométrie examine notamment la fidélité et la validité."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_02",
+          "prompt": "Deux questionnaires de personnalité produisent cinq facteurs, mais les dimensions correspondantes sont faiblement corrélées. Quelle étape permettrait de distinguer une structure commune des traits de résultats propres aux instruments ?",
+          "options": [
+            "Comparer uniquement le nombre de facteurs et considérer cette similitude comme suffisante.",
+            "Examiner la validité convergente et discriminante avec des indicateurs indépendants et de nouveaux échantillons.",
+            "Retenir le questionnaire ayant la meilleure cohérence interne comme structure définitive des traits."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un nombre égal de facteurs ne démontre pas qu'ils représentent les mêmes construits.",
+            "Des indicateurs indépendants permettent de vérifier si les questionnaires étayent la même interprétation théorique.",
+            "La cohérence interne ne détermine pas quel construit est mesuré."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_03",
+          "prompt": "Un chercheur souhaite élaborer une nouvelle mesure du caractère consciencieux. Comment articuler théorie des traits et psychométrie dans la même recherche ?",
+          "options": [
+            "Déduire les dimensions uniquement des premiers résultats, puis renoncer à tester la théorie.",
+            "Considérer la théorie comme définitive et écarter les écarts comme erreurs de mesure sans les examiner.",
+            "Déduire de la théorie les relations attendues, construire des indicateurs et réviser la mesure lorsque les données de validité contredisent les attentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une première analyse ne suffit pas pour tester indépendamment un modèle.",
+            "Les écarts peuvent provenir de la mesure ou de la théorie et doivent être examinés.",
+            "La théorie fournit des attentes vérifiables ; l'étude de la mesure permet de les mettre à l'épreuve."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -319,6 +428,23 @@
           ],
           "source_module_id": "kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_transfer_02",
+          "prompt": "Un reportage sur un événement rare facilite le rappel d'événements similaires. Quel mécanisme pourrait influencer une estimation ultérieure du risque ?",
+          "options": [
+            "L'ancrage, car toute information récente constitue nécessairement une valeur numérique initiale.",
+            "L'heuristique de disponibilité, si la facilité de rappel influence l'estimation.",
+            "La représentativité, car tout souvenir constitue un jugement de similarité catégorielle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La disponibilité concerne la facilité de rappel des exemples. Son effet sur une estimation doit être étudié, non présumé.",
+            "La disponibilité concerne la facilité de rappel des exemples. Son effet sur une estimation doit être étudié, non présumé.",
+            "La disponibilité concerne la facilité de rappel des exemples, et ne se confond pas avec la représentativité."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -337,6 +463,98 @@
             "Lorsque la valeur initiale et les informations sur la qualité varient simultanément, il n’est pas possible de distinguer directement leurs effets explicatifs."
           ],
           "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_02",
+          "prompt": "Une expérience d'ancrage montre un effet moyen, mais certains participants ne réagissent pas dans le sens attendu. Comment présenter ce résultat ?",
+          "options": [
+            "Exclure les réponses divergentes pour obtenir un effet plus net.",
+            "Interpréter la moyenne comme une prédiction exacte pour chaque participant.",
+            "Présenter à la fois l'effet moyen et la variation entre participants."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une exclusion sélective peut fausser l'estimation.",
+            "Les données de groupe ne déterminent pas la réponse de chaque participant.",
+            "Un effet moyen peut coexister avec une variation individuelle importante."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_03",
+          "prompt": "Une règle décisionnelle simple permet des choix plus rapides et aussi exacts dans un environnement, mais davantage d'erreurs dans un autre. Quelle conclusion est la mieux étayée ?",
+          "options": [
+            "Évaluer la pertinence de la règle en fonction de la structure informationnelle de chaque environnement.",
+            "Rejeter la règle dans les deux environnements parce qu'elle ne fonctionne pas toujours.",
+            "Regrouper les environnements et supposer qu'un même mécanisme explique tous les résultats."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les heuristiques adaptatives s'évaluent en fonction de la tâche et des indices environnementaux.",
+            "Les erreurs dans un contexte n'excluent pas l'utilité dans un autre.",
+            "Une moyenne globale peut masquer des différences liées au contexte."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "kognisjon_comparison_01",
+          "prompt": "Des participants reçoivent des estimations de prix de membres de leur groupe ou d'un autre groupe, avec différentes valeurs numériques initiales. Comment distinguer les deux perspectives ?",
+          "options": [
+            "Les deux théories supposent que tous les jugements résultent de l'appartenance au groupe.",
+            "La recherche sur les heuristiques peut étudier l'ancrage numérique, tandis que la théorie de l'identité sociale peut étudier l'importance de l'appartenance groupale de la source.",
+            "La théorie de l'identité sociale étudie uniquement les ancres numériques et la recherche sur les heuristiques uniquement les normes de groupe."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'appartenance au groupe n'est pas la seule explication possible.",
+            "Les perspectives proposent des hypothèses différentes qui peuvent être étudiées simultanément.",
+            "Cette réponse inverse les principales questions explicatives."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_02",
+          "prompt": "Dans une expérience factorielle, les valeurs initiales basses et élevées influencent les estimations de prix de manière identique quelle que soit l'appartenance groupale de la source. Qu'étaye directement ce résultat ?",
+          "options": [
+            "Un effet d'ancrage dans les conditions étudiées, sans modulation démontrée par l'appartenance au groupe.",
+            "L'identité de groupe n'influence jamais les jugements économiques.",
+            "L'effet d'ancrage résulte nécessairement de l'identification à la source."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le résultat distingue l'effet numérique observé d'une éventuelle différence liée au groupe.",
+            "L'absence de modulation détectée dans une expérience n'exclut pas d'autres effets de groupe.",
+            "Dans cette expérience, l'effet d'ancrage ne dépend pas de l'appartenance groupale manipulée."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_03",
+          "prompt": "Une hypothèse propose qu'une valeur initiale influence davantage les estimations de prix lorsque la source est perçue comme un membre crédible de son propre groupe. Comment la tester ?",
+          "options": [
+            "Donner des valeurs élevées au groupe d'appartenance et basses à l'autre groupe, puis comparer uniquement les moyennes.",
+            "Faire varier indépendamment les valeurs initiales et l'appartenance groupale, mesurer la crédibilité perçue et vérifier si l'effet numérique diffère selon les conditions.",
+            "Mesurer ensuite l'appartenance au groupe et l'utiliser comme seul indicateur d'ancrage."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lorsque les deux facteurs varient ensemble, leurs effets ne peuvent être distingués.",
+            "Un plan factoriel permet d'étudier les interactions ; les évaluations de crédibilité éclairent un mécanisme possible.",
+            "L'appartenance au groupe ne mesure pas en elle-même l'ancrage numérique."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -488,6 +706,23 @@
           ],
           "source_module_id": "laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_transfer_02",
+          "prompt": "Un élève répartit six séances d'entraînement de durée égale sur plusieurs jours. Un autre les réalise le même jour. Quel facteur varie ?",
+          "options": [
+            "La quantité d'entraînement, même si la durée totale est identique.",
+            "La méthode de récupération en mémoire, indépendamment du contenu des séances.",
+            "La répartition temporelle de l'entraînement, si le contenu et la durée totale sont identiques."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La pratique distribuée concerne la répartition temporelle, et non la quantité totale.",
+            "La récupération en mémoire constitue une caractéristique distincte de la méthode d'entraînement.",
+            "La pratique distribuée concerne la répartition temporelle. La récupération est une caractéristique distincte de la méthode."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -506,6 +741,98 @@
             "Réexaminez la limite de l’étude. Une mesure différée est pertinente, mais des différences initiales peuvent encore expliquer l’écart."
           ],
           "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_02",
+          "prompt": "Deux groupes s'entraînent pendant des durées égales. Le groupe qui pratique la récupération en mémoire réussit moins bien immédiatement, mais mieux une semaine plus tard. Comment évaluer l'affirmation selon laquelle cette méthode est inférieure ?",
+          "options": [
+            "Retenir la première mesure comme seul résultat d'apprentissage valable.",
+            "Distinguer la performance immédiate de la rétention à long terme et examiner les deux mesures.",
+            "Écarter la première mesure parce qu'elle contredit l'effet ultérieur."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'aisance immédiate ne correspond pas nécessairement à une connaissance durable.",
+            "Les deux moments de mesure éclairent des aspects différents de l'apprentissage.",
+            "Les deux résultats sont pertinents et doivent être rapportés."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_03",
+          "prompt": "Une expérience montre de meilleurs résultats à long terme grâce à la pratique distribuée de paires de mots. Une école souhaite généraliser ce résultat à toutes les compétences pratiques. Que faut-il ?",
+          "options": [
+            "Utiliser le résultat obtenu avec les paires de mots comme intervalle universellement optimal.",
+            "Augmenter le nombre de paires de mots et considérer la généralisation comme établie.",
+            "Examiner le transfert à d'autres tâches, intervalles et objectifs d'apprentissage."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une expérience limitée ne permet pas d'établir une règle universelle.",
+            "Un échantillon plus grand du même type de tâche ne teste pas de nouvelles compétences.",
+            "L'effet doit être évalué en fonction de ce qui est appris et du moment de mesure."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "laring_comparison_01",
+          "prompt": "Un cours associe la pratique de récupération en mémoire à des tâches choisies par les élèves. Quels deux résultats sont particulièrement pertinents pour comparer les théories ?",
+          "options": [
+            "Uniquement le nombre de tâches achevées, comme mesure complète des deux processus.",
+            "Uniquement le résultat immédiat de l'entraînement, comme mesure directe des deux théories.",
+            "La récupération ultérieure des connaissances et la qualité perçue de la motivation ou l'autonomie perçue."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'achèvement des tâches ne démontre à lui seul ni la rétention ni les motifs de l'action.",
+            "La performance immédiate ne mesure à elle seule ni la rétention durable ni la motivation.",
+            "La recherche sur la mémoire et la théorie de l'autodétermination éclairent différents aspects de l'apprentissage."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_02",
+          "prompt": "Dans une expérience contrôlée, le choix des tâches augmente l'autonomie perçue, tandis que la récupération en mémoire améliore les performances à un test différé. Comment interpréter cela ?",
+          "options": [
+            "La récupération en mémoire a démontré une amélioration de l'autonomie puisque la mémoire s'est améliorée.",
+            "La théorie de l'autodétermination est réfutée parce que le choix des tâches n'a pas nécessairement modifié les scores.",
+            "Les résultats étayent des effets attendus distincts des deux perspectives, sans démontrer qu'il s'agit du même processus."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une meilleure mémoire ne prouve pas une modification de l'autonomie.",
+            "L'autonomie et la rétention sont des résultats distincts ; une seule mesure ne couvre pas toute la théorie.",
+            "Les mesures distinguent la qualité de la motivation de la rétention à long terme."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_03",
+          "prompt": "Un enseignant veut étudier si des choix pertinents aident les élèves à poursuivre la pratique de récupération en mémoire pendant plusieurs semaines. Quelles données conviennent le mieux ?",
+          "options": [
+            "Mesurer séparément l'autonomie perçue, les pratiques effectives et la récupération différée, dans des conditions comparables.",
+            "Mesurer uniquement le score final et interpréter tout écart comme de l'autonomie.",
+            "Mesurer uniquement le plaisir de choisir et supposer que l'apprentissage durable s'améliore."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La synthèse relie motivation, comportement d'entraînement et rétention sans les confondre.",
+            "Le score final ne permet pas à lui seul d'identifier la motivation ou le processus d'entraînement.",
+            "Les préférences ne mesurent pas ce dont les élèves se souviennent ultérieurement."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
