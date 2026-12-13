@@ -4296,6 +4296,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "hverdagsattribusjon_og_vaner",
+      "title": "Explicaciones cotidianas, elecciones y hábitos",
+      "goal": "Distinguir las acciones observables de los motivos atribuidos y examinar su contexto.",
+      "case": "En un experimento diseñado para el ejemplo, los lectores reciben la misma descripción de un retraso, pero distinta información sobre problemas de transporte.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué puede esclarecer la variación de información?",
+          "options": [
+            "Si todos los retrasos tienen la misma causa.",
+            "Cómo influye la información situacional en la explicación de la acción.",
+            "Si la persona tiene un motivo oculto fijo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las causas pueden variar entre acontecimientos.",
+            "Las atribuciones pueden estudiarse variando el contexto.",
+            "La tarea no permite conocer con certeza el motivo de la persona."
+          ]
+        },
+        {
+          "prompt": "¿Qué debería permitir una buena hipótesis?",
+          "options": [
+            "Explicar retrospectivamente todos los resultados sin distinguirlos.",
+            "Descartar los datos que no encajan.",
+            "Distinguirla de explicaciones alternativas mediante datos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una hipótesis necesita expectativas delimitadas y comprobables.",
+            "Los resultados discrepantes son pertinentes.",
+            "Predicciones distintas pueden ayudar a distinguir las hipótesis."
+          ]
+        },
+        {
+          "prompt": "¿Cómo debería entenderse un hábito repetido?",
+          "options": [
+            "A la luz de la situación y las señales presentes cuando se repite la acción.",
+            "Como prueba segura del carácter.",
+            "Como prueba de que el pensamiento rápido siempre es erróneo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El entorno puede contribuir al aprendizaje y mantenimiento del hábito.",
+            "La acción por sí sola no determina el carácter.",
+            "Las reglas rápidas también pueden funcionar bien en un contexto."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Cuando las acciones reciben explicaciones",
+            "paragraphs": [
+              "La atribución designa la manera en que las personas asignan posibles causas a acontecimientos y acciones. Heider investigó cómo las explicaciones cotidianas pueden centrarse en las características personales o en las circunstancias de la situación. Ambos tipos de explicación también pueden ser pertinentes simultáneamente.",
+              "Imagina que un estudiante llega tarde a clase. El retraso es una observación, mientras que las afirmaciones sobre falta de interés o problemas de transporte son hipótesis. Es necesario distinguir estos niveles para poder investigar las explicaciones."
+            ]
+          },
+          {
+            "title": "Decisiones y hábitos",
+            "paragraphs": [
+              "Las heurísticas son reglas simplificadas de juicio que pueden ser útiles o engañosas según la tarea. Los hábitos se refieren a cómo las acciones repetidas se vinculan con señales del entorno. Por tanto, una elección rutinaria no tiene por qué resultar de una evaluación nueva y exhaustiva en cada ocasión.",
+              "En un experimento ficticio, el investigador puede modificar la ubicación de un objeto habitual y estudiar si cambia una rutina. El experimento esclarece la importancia de las señales situacionales, pero no determina por sí solo qué desean los participantes ni qué rasgos de personalidad tienen."
+            ]
+          },
+          {
+            "title": "De la plausibilidad a la comprobación",
+            "paragraphs": [
+              "Una explicación debe evaluarse tanto por lo que permite comprender como por el tipo de observación que podría cuestionarla. La información sobre distintas situaciones, las acciones repetidas y la descripción de la propia persona pueden ayudar a distinguir hipótesis alternativas.",
+              "Formula dos posibles causas de una misma acción ficticia y propón cómo estudiar cada una. No utilices un solo acontecimiento para caracterizar a una persona real como irracional, perezosa o manipuladora."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "heuristikker",
+        "shared": "Ambas perspectivas investigan cómo se orientan las personas cuando la información es limitada y cómo la situación puede influir en la interpretación de los acontecimientos.",
+        "difference": "La teoría de la atribución estudia las causas que las personas asignan a las acciones. La investigación sobre heurísticas examina reglas simplificadas de juicio. El estudio de los hábitos aborda además la repetición ante señales situacionales conocidas.",
+        "synthesis": "Un observador puede utilizar una explicación fácilmente disponible cuando un colega llega tarde. Un investigador puede estudiar qué información está disponible y qué causas atribuye el observador al acontecimiento, sin suponer que su explicación es correcta.",
+        "question": "Un lector supone que un colega que llega tarde carece de motivación. ¿Cómo podemos investigar si la información contextual modifica esta atribución?",
+        "model_answer": "Proporciona a grupos asignados al azar información situacional distinta, pero controlada. Mide las explicaciones causales por separado de la valoración del colega. Esto muestra posibles influencias sobre la atribución, no el verdadero motivo del colega."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "El retraso",
+        "stages": [
+          {
+            "evidence": "Dos grupos leen la misma descripción ficticia de un retraso, pero solo uno recibe información sobre una interrupción del transporte.",
+            "prompt": "¿Cómo se estudia la atribución?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Pedir a los grupos que determinen la causa real.",
+                "feedback": "No disponen de información suficiente para determinar qué ocurrió realmente."
+              },
+              {
+                "label": "Medir las causas que los lectores atribuyen al acontecimiento en cada condición.",
+                "feedback": "Esto estudia cómo puede influir la información situacional en la interpretación."
+              },
+              {
+                "label": "Dar a los grupos protagonistas y acontecimientos diferentes.",
+                "feedback": "Las diferencias dificultan aislar la condición informativa."
+              }
+            ]
+          },
+          {
+            "evidence": "El grupo con información sobre el transporte ofrece menos explicaciones centradas en la persona.",
+            "prompt": "¿Qué afirmación es más precisa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "El grupo ha demostrado que la interrupción del transporte fue la causa.",
+                "feedback": "Las valoraciones de los lectores no documentan la causa real."
+              },
+              {
+                "label": "Todas las personas sin información tienen prejuicios.",
+                "feedback": "Un patrón grupal no permite caracterizar a cada individuo."
+              },
+              {
+                "label": "La información situacional puede influir en las atribuciones en esta tarea.",
+                "feedback": "Esto delimita el hallazgo a lo que realmente se ha investigado."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué explicaciones atribuí al acontecimiento y de qué información disponía?",
+          "¿Qué explicaciones situacionales podría investigar antes de concluir algo sobre el motivo?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_attribusjon_transfer_01",
+          "prompt": "Un observador descubre que un colega que llegó tarde no disponía de transporte. ¿Qué puede esclarecer un cambio en la valoración del observador?",
+          "options": [
+            "Cómo influye la información situacional en la explicación causal.",
+            "El motivo real del colega con certeza.",
+            "Si el observador tiene un único estilo explicativo invariable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. Cómo influye la información situacional en la explicación causal. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se estudia cómo influye la información situacional en la explicación causal.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se estudia cómo influye la información situacional en la explicación causal."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_attribusjon_critical_01",
+          "prompt": "Los observadores atribuyen un retraso a la pereza cuando carecen de información situacional. ¿Cómo se estudia el patrón explicativo?",
+          "options": [
+            "Interpretar la justificación de los observadores como información segura sobre el motivo de quien llegó tarde.",
+            "Variar sistemáticamente la información situacional y comparar las justificaciones observadas.",
+            "Eliminar todas las explicaciones alternativas del cuestionario antes del estudio."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera la limitación del estudio. Un diseño informativo controlado puede esclarecer cómo cambia la interpretación.",
+            "Un diseño informativo controlado puede esclarecer cómo cambia la interpretación.",
+            "Reconsidera la limitación del estudio. Un diseño informativo controlado puede esclarecer cómo cambia la interpretación."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stress",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "stressvurdering",
+      "title": "Estrés, demandas situacionales y recursos de afrontamiento",
+      "goal": "Comprender los modelos de valoración cognitiva sin reducir la adversidad a los pensamientos ni atribuir la culpa a la persona.",
+      "case": "Un estudio ficticio con diarios registra las demandas laborales, el apoyo disponible, las valoraciones y la carga percibida durante varias semanas.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué describe el modelo de valoración?",
+          "options": [
+            "Que la carga se debe únicamente a los pensamientos.",
+            "Que las mismas demandas siempre provocan la misma reacción.",
+            "La interacción entre demandas, valoraciones y posibilidades de afrontamiento."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Las condiciones externas y los recursos también son pertinentes.",
+            "El contexto y los recursos disponibles pueden variar.",
+            "El modelo estudia varias dimensiones de la situación."
+          ]
+        },
+        {
+          "prompt": "¿Qué pueden aportar los datos de diarios?",
+          "options": [
+            "Patrones entre situaciones, valoraciones y resultados comunicados.",
+            "Una asignación causal segura para todos los participantes.",
+            "Una clasificación de la fortaleza personal."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los registros repetidos permiten describir relaciones.",
+            "Los datos observacionales por sí solos no demuestran causalidad.",
+            "El modelo no mide el valor ni la fortaleza personal."
+          ]
+        },
+        {
+          "prompt": "¿Qué condiciones no deben omitirse de la explicación?",
+          "options": [
+            "Todas las condiciones ajenas a los pensamientos.",
+            "Las condiciones fisiológicas y las cargas externas reales.",
+            "Todo excepto la primera anotación del diario."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las cargas reales no pueden reducirse a la valoración.",
+            "El modelo de valoración no sustituye la investigación fisiológica ni social.",
+            "Se necesitan más observaciones y explicaciones pertinentes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Demandas, valoración y recursos",
+            "paragraphs": [
+              "El modelo transaccional de Lazarus y Folkman estudia el estrés en la interacción entre la persona y el entorno. La valoración primaria se refiere a lo que se percibe que está en juego, mientras que la secundaria se refiere a las posibilidades de actuación y los recursos disponibles o percibidos como disponibles.",
+              "Una situación puede cambiar de significado cuando aparece nueva información o cuando cambian los recursos reales. El modelo no implica que las cargas externas sean irreales ni que puedan eliminarse únicamente pensando de otro modo."
+            ]
+          },
+          {
+            "title": "Afrontamiento en una situación cambiante",
+            "paragraphs": [
+              "En un ejemplo didáctico ficticio, dos estudiantes reciben la misma tarea, pero uno ha recibido formación pertinente y el otro carece del equipo necesario. Tanto las demandas objetivas de la situación como las valoraciones de los estudiantes pueden ser relevantes para explicar cómo afrontan la tarea.",
+              "El investigador puede estudiar distintas estrategias de afrontamiento a la luz de aquello sobre lo que la persona realmente puede influir. Una estrategia debe evaluarse según la situación, no clasificarse automáticamente como siempre buena o mala."
+            ]
+          },
+          {
+            "title": "Estudiar los cambios a lo largo del tiempo",
+            "paragraphs": [
+              "Los estudios con diarios pueden registrar repetidamente situaciones, valoraciones y resultados de un mismo participante. Esto permite estudiar la variación dentro de una persona, pero incluso las asociaciones repetidas no determinan necesariamente qué variable causa el cambio.",
+              "Propón cómo un estudio puede distinguir las demandas laborales reales de los recursos percibidos. La valoración del estrés y las respuestas fisiológicas al estrés pueden estudiarse conjuntamente, pero un enfoque no sustituye al otro."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Ambas perspectivas estudian la interacción de la persona con las cargas y los recursos disponibles, y requieren tomar en serio las condiciones reales de la situación.",
+        "difference": "El modelo de valoración del estrés describe, entre otros aspectos, la valoración de demandas y posibilidades en situaciones concretas. La investigación sobre resiliencia estudia cómo varía la adaptación con el tiempo bajo cargas importantes.",
+        "synthesis": "Las medidas repetidas de las demandas, las posibilidades de actuación y el apoyo pueden esclarecer posibles procesos en una trayectoria de adaptación más larga. No pueden sustituir las medidas de recursos reales y resultados.",
+        "question": "Un lugar de trabajo mejora su dotación de personal. ¿Cómo pueden utilizarse ambas perspectivas para estudiar las consecuencias a lo largo del tiempo?",
+        "model_answer": "Mide las demandas laborales, los recursos percibidos y la carga antes y después del cambio, y sigue los resultados pertinentes de adaptación durante más tiempo. Examina las condiciones de comparación antes de atribuir los efectos a la dotación de personal."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Demandas laborales cambiantes",
+        "stages": [
+          {
+            "evidence": "Una empresa ficticia registra semanalmente las demandas laborales, la ayuda disponible y la carga percibida.",
+            "prompt": "¿Cómo se utiliza el modelo de valoración del estrés?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Distinguir las demandas reales, lo que está en juego y los recursos percibidos.",
+                "feedback": "Esto convierte la situación y las valoraciones primaria y secundaria en preguntas de investigación diferenciadas."
+              },
+              {
+                "label": "Medir únicamente hasta qué punto piensan positivamente los empleados.",
+                "feedback": "Esto puede pasar por alto las condiciones laborales reales y la ayuda disponible."
+              },
+              {
+                "label": "Utilizar una única puntuación de fortaleza personal.",
+                "feedback": "Esa puntuación no abarca los procesos dependientes de la situación."
+              }
+            ]
+          },
+          {
+            "evidence": "Tras mejorar la dotación de personal se comunica una carga menor, pero también han cambiado las tareas laborales.",
+            "prompt": "¿Qué debería investigarse?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Atribuir todo el cambio a los pensamientos de los empleados.",
+                "feedback": "Esto pasa por alto los cambios en las condiciones laborales."
+              },
+              {
+                "label": "Registrar ambos cambios organizativos y evaluar el orden temporal y las explicaciones alternativas.",
+                "feedback": "Esto proporciona una base más comprobable para evaluar posibles explicaciones."
+              },
+              {
+                "label": "La dotación de personal carece de importancia porque cambiaron varios factores.",
+                "feedback": "La confusión entre factores limita la interpretación causal, pero no demuestra ausencia de efecto."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Cuáles eran las demandas reales y qué recursos estaban disponibles?",
+          "¿Cómo puedo distinguir un cambio en las condiciones de un cambio en su valoración?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stress_transfer_01",
+          "prompt": "Dos trabajadores ficticios afrontan el mismo plazo, pero disponen de recursos diferentes. ¿Qué esclarece el modelo de valoración?",
+          "options": [
+            "Que las demandas externas a la persona son irrelevantes.",
+            "La interacción entre demandas, valoración de la situación y posibilidades de afrontamiento.",
+            "Que el estrés comunicado determina por sí solo la responsabilidad por la carga."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se estudia la interacción entre demandas, valoración de la situación y posibilidades de afrontamiento.",
+            "Correcto. La interacción entre demandas, valoración de la situación y posibilidades de afrontamiento. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Se estudia la interacción entre demandas, valoración de la situación y posibilidades de afrontamiento."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stress_critical_01",
+          "prompt": "Los diarios muestran que las demandas percibidas y el estrés comunicado aumentan simultáneamente. ¿Qué datos pueden esclarecer mejor la relación?",
+          "options": [
+            "Más autoinformes simultáneos sin registrar las demandas ni los recursos.",
+            "Únicamente una puntuación final utilizada para explicar toda la trayectoria.",
+            "Medidas a lo largo del tiempo de demandas reales, valoraciones, recursos y condiciones fisiológicas pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera la limitación del estudio. Los distintos niveles explicativos y el orden temporal son pertinentes al interpretar una asociación.",
+            "Reconsidera la limitación del estudio. Los distintos niveles explicativos y el orden temporal son pertinentes al interpretar una asociación.",
+            "Los distintos niveles explicativos y el orden temporal son pertinentes al interpretar una asociación."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
