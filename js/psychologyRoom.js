@@ -392,6 +392,7 @@
         else if (target === "research-analysis") renderAcademyResearchAnalysis();
         else if (target === "research-qualitative") renderAcademyResearchQualitative();
         else if (target === "research-mixed") renderAcademyResearchMixed();
+        else if (target === "research-psychometrics") renderAcademyResearchPsychometrics();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -5068,7 +5069,219 @@
     document.querySelector("[data-rm-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchMixedExam(),"research-mixed"));
     design();update();
   }
+  function researchPsychometricModel(reverse,weak,omit){
+ if(typeof reverse!=="boolean"||typeof weak!=="boolean"||typeof omit!=="boolean")return null;
+ const raw=[[1,1,5,2],[1,2,4,1],[2,2,4,2],[2,3,3,3],[3,3,3,3],[4,3,2,4],[4,5,1,4],[5,5,1,5]];
+ const unrelated=[4,1,5,2,4,1,5,2];
+ const active=omit?[0,1,2]:[0,1,2,3];
+ const scored=raw.map((row,i)=>active.map(j=>j===2&&reverse?6-row[j]:j===3&&weak?unrelated[i]:row[j]));
+ const variance=a=>{const m=a.reduce((s,v)=>s+v,0)/a.length;return a.reduce((s,v)=>s+(v-m)**2,0)/(a.length-1);};
+ const corr=(a,b)=>{const ma=a.reduce((s,v)=>s+v,0)/a.length,mb=b.reduce((s,v)=>s+v,0)/b.length,sa=variance(a),sb=variance(b);return sa>0&&sb>0?Math.max(-1,Math.min(1,a.reduce((s,v,i)=>s+(v-ma)*(b[i]-mb),0)/(a.length-1)/Math.sqrt(sa*sb))):null;};
+ const totals=scored.map(row=>row.reduce((s,v)=>s+v,0)),k=active.length,totalVariance=variance(totals);
+ const itemVariance=active.map((_,j)=>variance(scored.map(row=>row[j])));
+ const alpha=totalVariance>0?k/(k-1)*(1-itemVariance.reduce((s,v)=>s+v,0)/totalVariance):null;
+ const itemTotal=active.map((id,j)=>({id,r:corr(scored.map(row=>row[j]),scored.map((row,i)=>totals[i]-row[j]))}));
+ return {raw:raw.map((row,i)=>row.map((v,j)=>j===3&&weak?unrelated[i]:v)),active,scored,totals,alpha,itemTotal};
+}
+  function academyResearchPsychometricsExam(){return {
+  "id": "research_psychometrics_v1",
+  "research": "psychometrics_lab",
+  "title": "Psykometrisk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_psychometrics_1",
+      "module_id": "metode",
+      "stage": "Operasjonalisering",
+      "prompt": "Operasjonalisering – Hvordan kan selvregulert øving operasjonaliseres uten å påstå at én enkelt indikator dekker hele fenomenet?",
+      "options": [
+        "Definere fenomenet, velge flere relevante indikatorer og vurdere deres begrensninger.",
+        "Spørre om favorittfarge og kalle svaret selvregulering.",
+        "Bruke begrepet uten målbare indikatorer."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Operasjonalisering knytter begrep til observerbare indikatorer.",
+        "Indikatoren mangler en faglig begrunnelse.",
+        "Da blir empirisk undersøkelse vanskelig."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_2",
+      "module_id": "metode",
+      "stage": "Reversert skåring",
+      "prompt": "Reversert skåring – Et negativt formulert ledd skåres fra 1 til 5. Hvilken transformasjon snur retningen?",
+      "options": [
+        "5 minus råskåren.",
+        "6 minus råskåren.",
+        "Råskåren pluss 1."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Da blir skalaen 0 til 4.",
+        "1 blir 5 og 5 blir 1.",
+        "Dette forskyver skalaen uten å snu den."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_3",
+      "module_id": "metode",
+      "stage": "Intern konsistens",
+      "prompt": "Intern konsistens – Hva beskriver Cronbachs alfa primært?",
+      "options": [
+        "Om en test sikkert måler akkurat ett fenomen.",
+        "Om et instrument er klinisk godkjent.",
+        "Intern konsistens knyttet til samvariasjon mellom ledd og antall ledd."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Alfa etablerer ikke endimensjonalitet.",
+        "Alfa gir ingen klinisk godkjenning.",
+        "Alfa beregnes fra leddvarians og totalskårvarians; tolkning av reliabilitet krever antakelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_4",
+      "module_id": "metode",
+      "stage": "Validitet",
+      "prompt": "Validitet – Et spørreskjema får høy alfa, men alle spørsmål handler om det samme snevre aspektet. Hva bør vurderes?",
+      "options": [
+        "Om innhold og annen validitetsevidens støtter den tiltenkte fortolkningen og bruken.",
+        "Ingenting, høy alfa beviser validitet.",
+        "Om spørreskjemaet kan brukes til å diagnostisere alle respondenter."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Intern konsistens er ikke nok til å støtte en bred fortolkning.",
+        "Reliabilitet og validitet må skilles.",
+        "Ingen klinisk bruk følger av alfa."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_5",
+      "module_id": "metode",
+      "stage": "Leddanalyse",
+      "prompt": "Leddanalyse – Hva viser korrigert ledd–total-korrelasjon?",
+      "options": [
+        "Korrelasjonen mellom leddet og totalen som inkluderer leddet selv.",
+        "Korrelasjonen mellom leddet og summen av de øvrige leddene.",
+        "Sannsynligheten for at respondenten svarer sant."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette kan blåse opp korrelasjonen gjennom del–helhet-overlapp.",
+        "Ved å utelate leddet fra totalen unngås denne mekaniske overlappingen.",
+        "Korrelasjonen måler ikke sannferdighet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_6",
+      "module_id": "metode",
+      "stage": "Målefeil",
+      "prompt": "Målefeil – I klassisk testteori, hva uttrykker standard målefeil når modellens antakelser holder?",
+      "options": [
+        "At den observerte skåren alltid er lik sann skår.",
+        "At alle målinger avviker i samme retning.",
+        "Typisk spredning av målefeil, ofte estimert som SD × √(1 − reliabilitet)."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Målefeil kan gi avvik.",
+        "Feil trenger ikke være systematisk i denne modellen.",
+        "Formelen forutsetter et relevant reliabilitetsestimat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_7",
+      "module_id": "metode",
+      "stage": "Test–retest",
+      "prompt": "Test–retest – Hva undersøkes med gjentatt administrasjon av samme instrument?",
+      "options": [
+        "Stabilitet over tid, tolket i lys av reell endring og måleforhold.",
+        "Bare hvor mange ledd instrumentet har.",
+        "Automatisk innholdsvaliditet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt, øving og endring kan påvirke resultatet.",
+        "Antall ledd er ikke en stabilitetsanalyse.",
+        "Stabilitet beviser ikke innholdsdekning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_8",
+      "module_id": "metode",
+      "stage": "Spørreskjema",
+      "prompt": "Spørreskjema – Hvilket ledd er mest egnet dersom ett spørsmål skal måle planlegging av øving?",
+      "options": [
+        "Jeg planlegger og er alltid motivert og presterer godt.",
+        "Jeg bestemmer på forhånd når jeg skal øve.",
+        "Alle flinke studenter planlegger vel øvingen sin?"
+      ],
+      "correct": 1,
+      "feedback": [
+        "Flere begreper blandes i ett ledd.",
+        "Leddet er avgrenset til planlegging.",
+        "Formuleringen er ledende."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_9",
+      "module_id": "metode",
+      "stage": "Leddseleksjon",
+      "prompt": "Leddseleksjon – Alfa øker når et ledd fjernes. Hva er en forsvarlig beslutning?",
+      "options": [
+        "Fjerne leddet automatisk i alle fremtidige studier.",
+        "Konkludere med at instrumentet nå er validert.",
+        "Vurdere innhold, dimensjonalitet og konsekvenser for fortolkningen før leddet eventuelt fjernes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Alfa alene bør ikke styre innholdsdekningen.",
+        "Validitet krever mer evidens.",
+        "Statistikk og faglig begrunnelse må vurderes sammen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchPsychometricsStatus(mixed,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_psychometrics_v1"&&exam.research==="psychometrics_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&mixed?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchPsychometricsStatus(){return academyResearchPsychometricsStatus(getAcademyResearchMixedStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchPsychometricsExam());}
+  function renderAcademyResearchPsychometrics(){
+    const status=getAcademyResearchPsychometricsStatus(),items=["Jeg planlegger når jeg skal øve.","Jeg følger opp det jeg har planlagt.","Jeg utsetter øving selv når jeg har tid.","Jeg justerer øvingen når planen ikke fungerer."];
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-psychometrics-detail><h3>Psykometrisk forskningslaboratorium</h3><p>Undervisningsutkast. Et konstruert instrument om selvregulert øving, med åtte oppdiktede respondenter. Ikke et validert spørreskjema, en selvtest eller et klinisk instrument.</p><h4>Operasjonalisering</h4><p>Planlegging, gjennomføring og tilpasning er mulige indikatorer på selvregulert øving. De dekker ikke nødvendigvis hele begrepet. Råskår 1–5 (helt uenig til helt enig).</p><ol data-rp-items></ol><div class="lab-controls"><label><input type="checkbox" data-rp-reverse checked> Reverser negativt ledd 3 (6 − råskår)</label><label><input type="checkbox" data-rp-weak> Erstatt ledd 4 med et irrelevant ledd om pennefarge</label><label><input type="checkbox" data-rp-omit> Utelat ledd 4 fra analysen</label></div><h4>Reliabilitetsanalyse</h4><p data-rp-alpha aria-live="polite"></p><div data-rp-correlations></div><details><summary>Vis råskår og analysematrise</summary><div data-rp-matrix style="overflow-x:auto"></div></details><p>Cronbachs alfa = k/(k − 1) × (1 − summen av leddvariansene / totalskårvariansen). Korrigert ledd–total-korrelasjon utelater det aktuelle leddet fra totalen. Negativ alfa kan forekomme; den er ikke en meningsfull positiv reliabilitet. Høy alfa beviser ikke endimensjonalitet eller validitet. Åtte fiktive svar er utilstrekkelig for reell instrumentvalidering.</p><h4>Validitet og målefeil</h4><p>Vurder innholdsdekning, responsprosesser, intern struktur, relasjoner til andre variabler og konsekvenser av bruk. Test–retest kan belyse stabilitet, men reell endring og øving kan påvirke målingene. Klassisk standard målefeil kan anslås som SD × √(1 − reliabilitet) under relevante antakelser. Ikke bruk denne øvelsens alfa som en validert reliabilitet for et individ.</p><h4>Spørreskjemakonstruksjon</h4><p>Eksempel på dobbeltspørsmål: «Jeg planlegger og er alltid motivert». Skill planlegging fra motivasjon, bruk tydelige svarkategorier og undersøk hvordan respondenter forstår leddene. Ingen øvingsdata lagres.</p><button type="button" class="psychology-room-primary" data-rp-exam>${status.passed?"Repeter psykometriprøven →":"Start psykometriprøven →"}</button>${status.passed?'<p data-rp-proof>Psykometrimerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    const checked=k=>document.querySelector("[data-rp-"+k+"]").checked;
+    const f=v=>v===null?"udefinert":v.toFixed(3).replace(".",",");
+    function update(){
+      const r=researchPsychometricModel(checked("reverse"),checked("weak"),checked("omit"));
+      document.querySelector("[data-rp-items]").innerHTML=items.map((x,i)=>`<li>${escapeHtml(i===3&&checked("weak")?"Jeg foretrekker blå penner.":x)}${i===3&&checked("omit")?" (utelatt fra analyse)":""}</li>`).join("");
+      document.querySelector("[data-rp-alpha]").textContent="Cronbachs alfa = "+f(r.alpha)+" · "+r.active.length+" ledd · 8 fiktive respondenter";
+      document.querySelector("[data-rp-correlations]").innerHTML=r.itemTotal.map(x=>`<p>Ledd ${x.id+1}: korrigert ledd–total-r = ${f(x.r)}</p>`).join("");
+      document.querySelector("[data-rp-matrix]").innerHTML=`<table><thead><tr><th>Respondent</th><th>Råskår (alle fire)</th><th>Analyserte ledd</th><th>Sum</th></tr></thead><tbody>${r.raw.map((row,i)=>`<tr><th>${i+1}</th><td>${row.join(", ")}</td><td>${r.scored[i].join(", ")}</td><td>${r.totals[i]}</td></tr>`).join("")}</tbody></table>`;
+    }
+    document.querySelectorAll("[data-research-psychometrics-detail] input").forEach(x=>x.addEventListener("change",update));
+    document.querySelector("[data-rp-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchPsychometricsExam(),"research-psychometrics"));
+    update();
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="psychometrics_lab")return exam.id===academyResearchPsychometricsExam().id&&getAcademyResearchPsychometricsStatus().unlocked;
     if(exam.research==="mixed_methods")return exam.id===academyResearchMixedExam().id&&getAcademyResearchMixedStatus().unlocked;
     if(exam.research==="qualitative_lab")return exam.id===academyResearchQualitativeExam().id&&getAcademyResearchQualitativeStatus().unlocked;
     if(exam.research==="analysis_workshop")return exam.id===academyResearchAnalysisExam().id&&getAcademyResearchAnalysisStatus().unlocked;
@@ -5087,9 +5300,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-psychometrics]")?.addEventListener("click",renderAcademyResearchPsychometrics);
     document.querySelector("[data-open-research-mixed]")?.addEventListener("click",renderAcademyResearchMixed);
     document.querySelector("[data-open-research-qualitative]")?.addEventListener("click",renderAcademyResearchQualitative);
     document.querySelector("[data-open-research-analysis]")?.addEventListener("click",renderAcademyResearchAnalysis);
@@ -6500,9 +6714,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -8449,6 +8663,7 @@
     getAcademyResearchAnalysisStatus,
     getAcademyResearchQualitativeStatus,
     getAcademyResearchMixedStatus,
+    getAcademyResearchPsychometricsStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

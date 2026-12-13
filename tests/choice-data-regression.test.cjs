@@ -560,3 +560,21 @@ test('mixed methods laboratory validates integration matrix and assessment gatin
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('psychometrics workshop reverses scores, calculates alpha and protects award prerequisites',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchPsychometricModel('),end=source.indexOf('  function getAcademyResearchPsychometricsStatus(',start);
+ const {model,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchPsychometricModel,exam:academyResearchPsychometricsExam,status:academyResearchPsychometricsStatus})');
+ for(const reverse of [false,true])for(const weak of [false,true])for(const omit of [false,true]){
+   const r=model(reverse,weak,omit);assert.equal(r.scored.length,8);assert.equal(r.active.length,omit?3:4);
+   assert.ok(r.scored.every(row=>row.every(v=>Number.isInteger(v)&&v>=1&&v<=5)));
+   assert.ok(r.totals.every((v,i)=>v===r.scored[i].reduce((s,x)=>s+x,0)));assert.ok(r.alpha<=1+1e-10);
+   assert.ok(r.itemTotal.every(x=>x.r===null||Math.abs(x.r)<=1));
+ }
+ assert.ok(model(true,false,false).alpha>model(false,false,false).alpha);assert.ok(model(true,false,false).alpha>model(true,true,false).alpha);
+ assert.equal(JSON.stringify(model(true,true,true).scored),JSON.stringify(model(true,false,true).scored));assert.equal(model(1,false,false),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
