@@ -386,6 +386,8 @@
         else if (target.startsWith("project:")) {const [id,returnTo="advanced"]=target.slice(8).split("|");const p=findById(dataCache?.academyAdvanced||[],id);if(p)renderAcademyProject(p,returnTo);else renderAcademyAdvanced();}
         else if (target.startsWith("tutor:")) {const [id,mode]=target.slice(6).split(":");renderAcademyTutor(id,mode);}
         else if (target === "tutor") renderAcademyTutor();
+        else if (target === "research-academy") renderAcademyResearch();
+        else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
         else if (target === "advanced") renderAcademyAdvanced();
@@ -2292,7 +2294,7 @@
       if (!Array.isArray(list) || list.some(e => !e || typeof e !== "object" || Array.isArray(e))) return false;
       const signature = JSON.stringify(questions.map(q => [q.prompt, q.options, q.correct, q.module_id]));
       if (!list.some(e => e.type === "academy_exam_pass" && e.source_id === exam.id && e.exam_signature === signature && e.score === questions.length && e.total === questions.length)) {
-        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.specialization?"Bestått spesialiseringsprøve":exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
+        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.research?"Bestått forskningsprøve":exam.specialization?"Bestått spesialiseringsprøve":exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
         localStorage.setItem(STORAGE_KEYS.sessions, JSON.stringify(list));
       }
       return true;
@@ -2613,6 +2615,7 @@
       <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
+      <button type="button" class="psychology-room-back" data-open-research-academy>Psykologisk forskningsakademi →</button>
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-specializations>Faglige spesialiseringsløp →</button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Videregående fordypningsstudier →</span></button>`:""}
       ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("knowledge")}</span><span>PsykoAI · faglig læringsassistent →</span></button>`:""}
@@ -2670,6 +2673,7 @@
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
     document.querySelector("[data-open-specializations]")?.addEventListener("click",renderAcademySpecializations);
+    document.querySelector("[data-open-research-academy]")?.addEventListener("click",renderAcademyResearch);
     document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     const chapterFilter=document.getElementById("academy-chapter-filter"),statusFilter=document.getElementById("academy-status-filter");
     const updateDirectory=()=>{
@@ -2792,6 +2796,291 @@
   }
 
   // Curated paths reference canonical curriculum; no duplicated lessons or personal storage.
+
+  // Research curriculum uses fictional exercises, not participant data.
+  function academyResearchCurriculum(){
+    return [
+  {
+    "id": "design",
+    "title": "Forskningsdesign og hypotesedannelse",
+    "rank": 1,
+    "modules": [
+      "metode",
+      "fordypning_trekk",
+      "fordypning_attribusjon"
+    ],
+    "lesson": [
+      "En forskbar problemstilling avgrenser populasjon, fenomen og sammenheng. En hypotese er en presis, etterprøvbar forventning. Operasjonalisering knytter teoretiske begreper til observerbare indikatorer; reliabilitet gjelder målingens konsistens, mens validitet gjelder begrunnelsen for tolkningen.",
+      "En observasjon kan være forenlig med flere teorier. Angi konkurrerende forklaringer før datainnsamlingen. Et design må passe spørsmålet: observasjonsstudier kan belyse mønstre, mens tilfeldig tildeling til kontrollerte betingelser kan styrke årsaksslutninger. Tilfeldig utvalg og tilfeldig tildeling har forskjellige formål.",
+      "Definer primært utfall, inklusjonskriterier og analyse før datainnsamling når det er mulig. Merk utforskende analyser som utforskende. Fiktive øvelser her er ikke forskning på virkelige deltakere."
+    ],
+    "exercise": {
+      "scenario": "En oppdiktet lesestudie sammenligner to grupper. Gruppe A får fem minutter øving og gruppe B får ti. Hypotesen gjelder øvingsmetode, ikke øvingstid.",
+      "choices": [
+        "Behold opplegget og tilskriv alle forskjeller metoden.",
+        "Fordel deltakerne tilfeldig, gi begge grupper samme øvingstid og varier bare metoden.",
+        "Gi gruppe B enda mer øving."
+      ],
+      "outcomes": [
+        "Metode og tid er sammenblandet. En eventuell forskjell kan ikke isoleres til metoden.",
+        "Opplegget gir bedre grunnlag for å isolere metodeeffekten. Det garanterer ikke at en effekt oppstår.",
+        "Ytterligere forskjell i øvingstid forsterker sammenblandingen."
+      ]
+    },
+    "exam": {
+      "id": "research_final_design",
+      "research": "design",
+      "title": "Forskningsdesign og hypotesedannelse",
+      "questions": [
+        {
+          "id": "research_design_1",
+          "module_id": "metode",
+          "prompt": "En forsker vil undersøke om planlagt repetisjon påvirker senere hukommelse. Hvilken hypotese er mest etterprøvbar?",
+          "options": [
+            "Deltakere med planlagt repetisjon vil i gjennomsnitt huske flere av de samme ordene etter én uke enn deltakere med like lang samlet øving uten planen.",
+            "Repetisjon har en positiv betydning for alle mennesker i alle sammenhenger.",
+            "Hukommelse er et viktig og interessant fenomen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "En avgrenset hypotese angir sammenligning, utfall og tidsrom.",
+            "En universell påstand uten definerte mål er dårlig avgrenset.",
+            "Interesse for et fenomen er ikke en testbar prediksjon."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_2",
+          "module_id": "fordypning_trekk",
+          "prompt": "Et prosjekt vil måle en relativt stabil sosial tendens. Hva er en begrunnet operasjonalisering?",
+          "options": [
+            "Bruke én samtales varighet som fullstendig trekkmål.",
+            "Bruke et begrunnet trekkmål sammen med gjentatte observasjoner i flere relevante situasjoner.",
+            "Velge en personlighetsetikett ut fra forskerens førsteinntrykk."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Én situasjon kan påvirkes av kontekst.",
+            "Flere relevante indikatorer kan belyse en tendens og dens målebegrensninger.",
+            "Et førsteinntrykk er ikke et systematisk validert mål."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_3",
+          "module_id": "fordypning_attribusjon",
+          "prompt": "En forsker vil vite om situasjonsinformasjon endrer årsaksforklaringer. Hvilket primært utfall passer best?",
+          "options": [
+            "Forskerens vurdering av hva som egentlig forårsaket hendelsen.",
+            "Antall ord i instruksjonen.",
+            "Deltakernes registrerte tilskrivning av årsaker til den samme hendelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Faktisk årsak er ikke identisk med tilskrevet årsak.",
+            "Instruksjonslengde måler ikke deltakernes forklaring.",
+            "Utfallet må svare på hypotesen om deltakernes attribusjoner."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_4",
+          "module_id": "metode",
+          "prompt": "En undersøkelse trekker tilfeldig 300 personer fra en definert liste, men lar dem selv velge tiltak. Hva er det viktig å skille?",
+          "options": [
+            "Tilfeldig utvalg kan støtte representativitet for listen; selvvalg av tiltak kan skape systematiske gruppeforskjeller.",
+            "Tilfeldig utvalg betyr automatisk tilfeldig tildeling av tiltak.",
+            "Selvvalg av tiltak gjør alle årsaksslutninger like sterke som i et kontrollert forsøk."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Utvalg og tildeling løser ulike metodiske problemer.",
+            "De to randomiseringsprosessene er forskjellige.",
+            "Selvseleksjon kan sammenblande tiltak og deltakerkjennetegn."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_5",
+          "module_id": "metode",
+          "prompt": "En analyse finner et uventet mønster etter at mange ulike utfall er undersøkt. Hvordan bør det rapporteres?",
+          "options": [
+            "Som en forhåndsdefinert primærhypotese selv om den ble formulert etterpå.",
+            "Som et utforskende funn med tydelig beskrivelse av analysene og forslag til en uavhengig bekreftende undersøkelse.",
+            "Bare rapportere mønsteret uten å opplyse om de andre analysene."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hypotesens faktiske tidspunkt må ikke omskrives.",
+            "Åpenhet om utforskning skiller hypotesegenerering fra bekreftelse.",
+            "Selektiv rapportering kan gi et skjevt evidensgrunnlag."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "experiment",
+    "title": "Eksperimentell psykologi",
+    "rank": 2,
+    "modules": [
+      "kognisjon",
+      "fordypning_arbeidsminne",
+      "fordypning_persepsjon",
+      "laring"
+    ],
+    "lesson": [
+      "Eksperimenter varierer en eller flere uavhengige variabler og registrerer definerte utfall. En kontrollbetingelse, standardiserte instrukser og tilfeldig tildeling kan redusere alternative forklaringer. En manipulasjonskontroll undersøker om den planlagte forskjellen faktisk ble etablert.",
+      "I faktorielle design kombineres nivåer av flere faktorer. En hovedvirkning gjelder gjennomsnittlig forskjell over den andre faktoren; en interaksjon gjelder om virkningen av én faktor avhenger av den andre. Forskjeller i observerte tall er ikke i seg selv statistisk evidens.",
+      "Ved gjentatte målinger kan rekkefølge, tretthet og øving påvirke resultatet. Motbalansering og passende pauser kan redusere slike problemer. Replikasjon, tydelig rapportering og avgrensning av generaliserbarhet styrker kunnskapsgrunnlaget."
+    ],
+    "exercise": {
+      "scenario": "Et fiktivt 2 × 2-forsøk måler antall riktige (av 20): enkel oppgave uten belastning 18, enkel med belastning 16, krevende uten belastning 15, krevende med belastning 9.",
+      "choices": [
+        "Belastningen har like stor observert virkning på begge oppgavetyper.",
+        "Belastningen reduserer treff med 2 på enkel og 6 på krevende oppgave; dette er et illustrativt samspill på 4 poeng.",
+        "Tallene alene viser statistisk signifikans."
+      ],
+      "outcomes": [
+        "Forskjellene er 2 og 6, ikke like.",
+        "Riktig beskrivelse av de fiktive cellegjennomsnittene. Utvalgsstørrelse og variasjon trengs for inferens.",
+        "Signifikans kan ikke avgjøres fra fire gjennomsnitt alene."
+      ]
+    },
+    "exam": {
+      "id": "research_final_experiment",
+      "research": "experiment",
+      "title": "Eksperimentell psykologi",
+      "questions": [
+        {
+          "id": "research_experiment_1",
+          "module_id": "kognisjon",
+          "prompt": "Et ankerforsøk lar gruppene bruke ulike kalkulatorer i tillegg til ulike starttall. Hvilket design isolerer ankervariabelen bedre?",
+          "options": [
+            "Beholde ulike kalkulatorer og bare øke antallet deltakere.",
+            "La hver deltaker velge både starttall og utstyr.",
+            "Gi gruppene samme utstyr og instruksjon, varier starttallet ved tilfeldig tildeling."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Et større utvalg fjerner ikke en systematisk designforskjell.",
+            "Selvvalg kan introdusere ytterligere gruppeforskjeller.",
+            "Standardisering reduserer sammenblanding av anker og utstyr."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_2",
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "Alle deltakere utfører først en oppgave uten belastning og deretter med belastning. Hvordan kan rekkefølgeeffekter undersøkes?",
+          "options": [
+            "Motbalansere rekkefølgen mellom deltakerne og registrere resultater i begge betingelser.",
+            "Alltid øke belastningen i siste forsøk for å fremheve forskjellen.",
+            "Bare beholde målingen i siste betingelse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Motbalansering kan redusere systematisk sammenblanding med øving eller tretthet.",
+            "En fast rekkefølge gir fortsatt alternative forklaringer.",
+            "Én betingelse er ikke nok til å undersøke forskjellen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_3",
+          "module_id": "fordypning_persepsjon",
+          "prompt": "Et forventningssignal skal påvirke tolkningen av et bilde. Hvorfor kan en manipulasjonskontroll være relevant?",
+          "options": [
+            "Den kan erstatte registreringen av bildetolkning.",
+            "Den kan undersøke om signalet faktisk endret forventningen slik forsøket forutsatte.",
+            "Den beviser i seg selv hvilken persepsjonsteori som er korrekt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Det primære utfallet må fortsatt måles.",
+            "Kontrollen undersøker om manipulasjonen virker som planlagt, ikke hele teorien.",
+            "En etablert forventningsforskjell avgjør ikke alene mekanismen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_4",
+          "module_id": "laring",
+          "prompt": "I et fiktivt forsøk gir øving A fire poeng høyere forsinket resultat enn B ved lav belastning, men bare ett poeng ved høy belastning. Hva beskriver tallene?",
+          "options": [
+            "Identiske observerte øvingseffekter i begge betingelser.",
+            "Et sikkert bevis på statistisk signifikans.",
+            "En observert forskjell i øvingseffekt mellom belastningsnivåene, som kan undersøkes som en interaksjon."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fire og ett poeng er ikke samme forskjell.",
+            "Inferens krever blant annet informasjon om variasjon og utvalg.",
+            "Interaksjonen gjelder forskjell mellom forskjeller."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_5",
+          "module_id": "fordypning_persepsjon",
+          "prompt": "Et kontrollert visuelt forsøk finner en effekt hos et avgrenset studentutvalg. Hvordan bør en påstand om generalisering håndteres?",
+          "options": [
+            "Avgrense slutningen til undersøkte oppgaver og utvalg, og undersøke replikasjon i relevante andre grupper og situasjoner.",
+            "Anta at alle perseptuelle prosesser hos alle mennesker påvirkes identisk.",
+            "Forkaste forsøket fordi deltakerne ikke representerer hele befolkningen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Intern kontroll og generaliserbarhet er ulike egenskaper ved evidens.",
+            "En avgrenset studie etablerer ikke universell virkning.",
+            "Avgrensede utvalg kan likevel gi informativ evidens."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
+];
+  }
+  function academyResearchStatus(courses,modules,sessions){
+    const ids=new Set(modules.map(m=>m.id)),records=Array.isArray(sessions)?sessions:[];
+    if(new Set(courses.map(c=>c.id)).size!==courses.length||ids.size!==modules.length)return [];
+    let previous=true;
+    return courses.map((c,i)=>{
+      const e=c.exam,qs=e?.questions||[];
+      const available=c.rank===i+1&&c.modules.length>0&&c.modules.every(id=>ids.has(id))&&e?.id==="research_final_"+c.id&&e.research===c.id&&qs.length===5&&new Set(qs.map(q=>q.id)).size===5&&qs.every(q=>c.modules.includes(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+      const unlocked=available&&previous;
+      const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+      const passed=unlocked&&records.some(r=>r?.type==="academy_exam_pass"&&r.source_id===e.id&&r.exam_signature===signature&&r.score===qs.length&&r.total===qs.length);
+      previous=passed;
+      return {id:c.id,title:c.title,rank:c.rank,examId:e?.id,available,unlocked,passed,total:qs.length};
+    });
+  }
+  function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
+  function renderAcademyResearch(){
+    setActiveSection("academy","academy");
+    const rows=getAcademyResearchStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. Første to emner inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
+    bindBack();
+    document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
+  }
+  function renderAcademyResearchCourse(id){
+    const c=academyResearchCurriculum().find(c=>c.id===id),state=getAcademyResearchStatus().find(r=>r.id===id);
+    if(!c||!state?.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    const route="research-course:"+id;
+    const modules=c.modules.map(id=>findById(dataCache?.academyModules||[],id)).filter(Boolean);
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-course-detail><h3>${escapeHtml(c.title)}</h3><p>Undervisningsutkast – ikke uavhengig fagvurdert.</p><section><h4>Faglig innføring</h4>${c.lesson.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section><section data-research-exercise><h4>Simulert forskningsøvelse</h4><p>${escapeHtml(c.exercise.scenario)}</p><div class="academy-grid">${c.exercise.choices.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-research-choice="${i}" aria-pressed="false">${escapeHtml(o)}</button>`).join("")}</div><p data-research-outcome role="status"></p><p>Øvelsen lagrer ingen svar eller opplysninger.</p></section><section><h4>Tilknyttet pensum</h4>${modules.map(m=>`<button type="button" class="psychology-room-back" data-research-module="${escapeHtml(m.id)}">${escapeHtml(m.title)} →</button>`).join("")}</section><section><h4>Emneprøve</h4><p>Fem flervalgsoppgaver. Alle må være riktige for å åpne neste emne.</p><button type="button" class="psychology-room-primary" data-research-final>${state.passed?"Repeter bestått prøve →":"Start emneprøve →"}</button>${state.passed?`<details data-research-proof><summary>Vis internt forskningsmerke</summary><p>${escapeHtml(c.title)} · 5 av 5 riktige. Lokalt, ikke identitetsverifisert eller akkreditert.</p></details>`:""}</section></article>`));
+    bindBack();
+    document.querySelectorAll("[data-research-choice]").forEach(b=>b.addEventListener("click",()=>{
+      const i=Number(b.dataset.researchChoice);document.querySelectorAll("[data-research-choice]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+      document.querySelector("[data-research-outcome]").textContent=c.exercise.outcomes[i]||"";
+    }));
+    document.querySelectorAll("[data-research-module]").forEach(b=>b.addEventListener("click",()=>{const m=findById(modules,b.dataset.researchModule);if(m)renderAcademyModule(m,route);}));
+    document.querySelector("[data-research-final]")?.addEventListener("click",()=>renderAcademyExam(c.exam,route));
+  }
+
   function academySpecializationDefinitions(){
     return [
   {
@@ -4171,16 +4460,17 @@
   }
 
   function renderAcademyExam(exam,returnTo="academy"){
-    const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization);
+    const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization),isResearch=Boolean(exam.research);
+    if(isResearch&&!getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked)){renderAcademyResearch();return;}
     if(isSpecial&&!getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademySpecialization(exam.specialization);return;}
     if(isLevel&&!getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademyLevelExams();return;}
     setActiveSection("academy", "academy");
-    const title=isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
+    const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?"Til forskningsemnet":isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -4188,11 +4478,11 @@
       const answers=questions.map((q,i)=>{const input=form.querySelector('input[name="exam_'+i+'"]:checked');return input?Number(input.value):-1;});
       if(answers.some(a=>a<0)||!questions.length)return;
       const score=questions.filter((q,i)=>q.correct===answers[i]).length;
-      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
+      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isResearch||getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
       const missed=[...new Set(questions.filter((q,i)=>q.correct!==answers[i]).map(q=>q.module_id).filter(id=>modules.some(m=>m.id===id)))];
-      if(!isLevel&&!isSpecial){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
+      if(!isLevel&&!isSpecial&&!isResearch){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
       const result=document.getElementById("academy-exam-result");
-      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isSpecial?"Spesialiseringsprøven er bestått og lagret.":isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
+      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isResearch?"Forskningsprøven er bestått og lagret.":isSpecial?"Spesialiseringsprøven er bestått og lagret.":isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
       form.hidden=true;
       result.querySelector("[data-exam-score]")?.focus();
       result.querySelector("[data-exam-retry]")?.addEventListener("click",()=>renderAcademyExam(exam,returnTo));
@@ -6121,6 +6411,7 @@
     getAcademySpecializations,
     getAcademySpecializationFinalStatus,
     getAcademySpecializationAwards,
+    getAcademyResearchStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
