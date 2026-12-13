@@ -10367,6 +10367,151 @@
         "Alder kan ikke randomiseres i dette designet."
       ]
     }
+  },
+  {
+    "id": "rasch2013",
+    "authors": "Björn Rasch og Jan Born",
+    "year": 2013,
+    "title": "About sleep's role in memory",
+    "field": "Søvnpsykologi",
+    "journal": "Physiological Reviews, 93(2), 681–766",
+    "doi": "10.1152/physrev.00032.2012",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23589831/",
+    "verification": "PubMed-bibliografi og tidsskriftets oversikt kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilken rolle spiller søvn i stabilisering og omorganisering av minner?",
+    "method": "Omfattende forskningsoversikt over studier av søvn, hukommelse, søvnstadier og nevrale prosesser hos mennesker og dyr.",
+    "finding": "Forfatterne sammenfatter evidens for søvnens bidrag til minnekonsolidering, blant annet hypoteser om reaktivering av minner under langsombølgesøvn.",
+    "limits": "Oversikten er ikke ett enkelt eksperiment. Resultater varierer med hukommelsestype, søvnmanipulasjon og oppgavemål. Den etablerer ikke at alle minner forbedres av alle søvnstadier.",
+    "quiz": {
+      "prompt": "Hva skiller minnekonsolidering fra innkoding?",
+      "options": [
+        "Konsolidering omfatter prosesser som stabiliserer eller omorganiserer allerede innkodede minner.",
+        "Konsolidering er alltid den første eksponeringen for nytt materiale.",
+        "Konsolidering og søvnlengde er identiske mål."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver skillet mellom prosessene.",
+        "Første tilegnelse hører til innkoding.",
+        "Søvn kan påvirke konsolidering, men er ikke samme konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "siclari2017",
+    "authors": "Francesca Siclari, Benjamin Baird, Lampros Perogamvros, Giulio Bernardi, Joshua J. LaRocque, Brady Riedner, Melanie Boly, Bradley R. Postle og Giulio Tononi",
+    "year": 2017,
+    "title": "The neural correlates of dreaming",
+    "field": "Drømmeforskning",
+    "journal": "Nature Neuroscience, 20(6), 872–878",
+    "doi": "10.1038/nn.4545",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28394322/",
+    "verification": "PubMed-bibliografi, sammendrag og Nature-artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke elektrofysiologiske mønstre er forbundet med rapportert drømmeopplevelse?",
+    "method": "Høytetthets-EEG kombinert med oppvåkninger og rapporter om drømmeopplevelse under både REM- og NREM-søvn.",
+    "finding": "Rapporterte drømmer i begge søvnstadier var forbundet med redusert lavfrekvent aktivitet i bakre kortikale områder. Mønstre i dette området bidro også til å predikere drømmerapporter under NREM-søvn.",
+    "limits": "EEG-korrelater og etterfølgende rapporter er ikke direkte tilgang til hele den subjektive opplevelsen. Assosiasjon etablerer ikke alene nødvendighet eller tilstrekkelighet som årsaksmekanisme.",
+    "quiz": {
+      "prompt": "Hva viser sammenhengen mellom EEG-mønstre og drømmerapporter?",
+      "options": [
+        "At drømmer bare forekommer i REM-søvn.",
+        "At bestemte nevrale mønstre kan være forbundet med rapportert drømmeopplevelse også i NREM-søvn.",
+        "At EEG uten videre gir en fullstendig avlesning av alle drømmer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien undersøkte drømmer i begge søvnstadier.",
+        "Dette er en avgrenset fortolkning av resultatene.",
+        "En prediktiv sammenheng er ikke fullstendig avlesning av subjektivt innhold."
+      ]
+    }
+  },
+  {
+    "id": "czeisler1999",
+    "authors": "Charles A. Czeisler mfl.",
+    "year": 1999,
+    "title": "Stability, precision, and near-24-hour period of the human circadian pacemaker",
+    "field": "Døgnrytmeforskning",
+    "journal": "Science, 284(5423), 2177–2181",
+    "doi": "10.1126/science.284.5423.2177",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10381883/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hva er den indre døgnrytmens periode når lysforhold kontrolleres for å redusere påvirkning utenfra?",
+    "method": "Målinger av melatonin, kroppstemperatur og kortisol hos friske yngre og eldre personer under nøye kontrollerte lysforhold.",
+    "finding": "Den estimerte indre perioden var i gjennomsnitt 24,18 timer i begge aldersgrupper i undersøkelsen.",
+    "limits": "Gjennomsnittet er ikke identisk med alle enkeltpersoners døgnrytme. Søvntider i hverdagen påvirkes også av lys, atferd og sosiale forhold. Måleprotokollen og utvalget avgrenser resultatet.",
+    "quiz": {
+      "prompt": "Hvorfor er kontrollerte lysforhold viktige ved estimering av den indre døgnrytmen?",
+      "options": [
+        "Fordi lys aldri påvirker biologiske rytmer.",
+        "Fordi alle mennesker har nøyaktig samme søvnbehov.",
+        "Fordi lys kan påvirke rytmen og dermed forstyrre estimering av dens indre periode."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Lys er en viktig tidsgiver.",
+        "Søvnbehov og døgnrytmeperiode er forskjellige egenskaper.",
+        "Kontroll av ytre påvirkning støtter estimeringen av den indre perioden."
+      ]
+    }
+  },
+  {
+    "id": "kirschbaum1993",
+    "authors": "Clemens Kirschbaum, Karl-Martin Pirke og Dirk H. Hellhammer",
+    "year": 1993,
+    "title": "The 'Trier Social Stress Test'--a tool for investigating psychobiological stress responses in a laboratory setting",
+    "field": "Stressforskning",
+    "journal": "Neuropsychobiology, 28(1–2), 76–81",
+    "doi": "10.1159/000119004",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8255414/",
+    "verification": "PubMed-bibliografi og originalpublikasjonens sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan en standardisert sosialt evaluerende laboratoriesituasjon fremkalle målbare akutte stressresponser?",
+    "method": "Metodeartikkel med resultater fra seks undersøkelser av en standardisert prestasjonssituasjon og fysiologiske mål, blant annet hormoner og hjertefrekvens.",
+    "finding": "Protokollen var forbundet med økt hjertefrekvens og hormonrespons. I de rapporterte undersøkelsene økte spyttkortisol typisk til to–fire ganger utgangsnivået.",
+    "limits": "Akutt laboratoriestress er ikke det samme som langvarig belastning eller klinisk lidelse. Responsen varierer med personer, tidspunkt og kontekst. Faktiske stressforsøk krever forskningsetiske rammer; dette er kun teoriundervisning.",
+    "quiz": {
+      "prompt": "Hvorfor må tidspunktet for kortisolmåling standardiseres i stressforskning?",
+      "options": [
+        "Kortisol varierer over døgnet og har en tidsavhengig respons på belastning.",
+        "Kortisol er alltid konstant uten laboratoriestress.",
+        "En enkelt kortisolmåling fastslår en persons psykiske helse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt og tidsforløp er viktige for fortolkningen.",
+        "Kortisol har naturlig tidsvariasjon.",
+        "En biomarkør alene gir ikke grunnlag for en slik vurdering."
+      ]
+    }
+  },
+  {
+    "id": "kreibig2010",
+    "authors": "Sylvia D. Kreibig",
+    "year": 2010,
+    "title": "Autonomic nervous system activity in emotion: A review",
+    "field": "Psykofysiologi",
+    "journal": "Biological Psychology, 84(3), 394–421",
+    "doi": "10.1016/j.biopsycho.2010.03.010",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20371374/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "I hvilken grad kan forskjellige emosjoner være forbundet med forskjellige mønstre i det autonome nervesystemet?",
+    "method": "Forskningsoversikt over 134 publikasjoner med eksperimentelle undersøkelser av emosjoner og perifer fysiologisk respons hos friske personer.",
+    "finding": "Oversikten fant støtte for differensierte autonome responsmønstre når undergrupper av emosjoner og valg av fysiologiske mål ble tatt i betraktning.",
+    "limits": "Fysiologiske mønstre varierer med oppgave, kontekst, måling og individ. En enkelt puls- eller hudledningsmåling kan ikke entydig identifisere en bestemt emosjon.",
+    "quiz": {
+      "prompt": "Hva er en metodisk forsvarlig tolkning av økt hjertefrekvens?",
+      "options": [
+        "At den alltid identifiserer frykt.",
+        "At den kan inngå i et fysiologisk responsmønster, men må fortolkes sammen med kontekst og andre mål.",
+        "At den beviser at en person skjuler en bestemt følelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Hjertefrekvens kan endres av mange årsaker.",
+        "Dette tar hensyn til målingens begrensede spesifisitet.",
+        "En slik individuell slutning er ikke dokumentert av pulsmålet alene."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
