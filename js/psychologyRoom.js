@@ -3608,6 +3608,360 @@
         "editorial_state": "draft_not_independently_reviewed"
       }
     ]
+  },
+  {
+    "id": "specialization_final_clinical",
+    "specialization": "clinical",
+    "title": "Klinisk psykologi – akademisk fag",
+    "questions": [
+      {
+        "id": "clinical_final_01",
+        "module_id": "helse",
+        "prompt": "En fiktiv studie finner at søvn, arbeidsvilkår og opplevd mening samvarierer med en helseskår. Hva gir den biopsykososiale modellen grunnlag for å gjøre videre?",
+        "options": [
+          "Fastslå en bestemt årsak til helseutfallet hos hver deltaker.",
+          "Formulere og teste avgrensede hypoteser om sammenhenger mellom de tre forklaringsnivåene.",
+          "Slå alle variablene sammen og behandle dem som én klinisk diagnose."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Samvariasjon alene fastslår ikke individuell årsak.",
+          "Rammeverket organiserer flere forklaringsnivåer; data og design må underbygge hver hypotese.",
+          "Ulike mål kan ikke uten videre gjøres til én diagnose."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_02",
+        "module_id": "fordypning_kognitiv_terapi",
+        "prompt": "To fiktive behandlingsgrupper får samme gjennomsnittlige bedring, men svært ulike frafallsrater. Hva må undersøkes før forskeren hevder at metodene er like effektive?",
+        "options": [
+          "Bare gjennomsnittet blant dem som fullførte, fordi likt gjennomsnitt beviser likeverdighet.",
+          "Hvilken teori som er eldst, fordi dette avgjør behandlingseffekten.",
+          "Usikkerheten rundt forskjellen, frafallets betydning og om analysen faktisk kan underbygge en påstand om likeverdighet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "En sammenligning av fullførere kan være skjev.",
+          "Teoriens alder fastslår ikke effekten.",
+          "Lik observert bedring er ikke tilstrekkelig til å etablere likeverdighet; selektivt frafall kan påvirke resultatet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_03",
+        "module_id": "fordypning_allianse",
+        "prompt": "I en studie blir samarbeidskvaliteten målt etter siste behandlingsøkt og samvarierer med bedring. Hvorfor er det vanskelig å fastslå at alliansen forårsaket bedringen?",
+        "options": [
+          "Bedring kan også påvirke vurderingen av alliansen; målinger underveis og alternative forklaringer må undersøkes.",
+          "Allianse er uten betydning dersom den måles etter behandling.",
+          "En positiv sammenheng beviser at samarbeidet var årsaken."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tidsrekkefølge og alternative mekanismer er avgjørende for en årsakspåstand.",
+          "Sen måling kan være informativ, men har begrensninger.",
+          "Korrelasjon fastslår ikke årsaksretningen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_04",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To fiktive vurderere bruker samme regelverk og er enige i 95 prosent av tilfellene. Hva er den mest presise konklusjonen?",
+        "options": [
+          "Alle kategoriene er dermed vitenskapelig valide.",
+          "Resultatet viser høy observert enighet i utvalget, men ikke alene at kategoriene eller slutningene er gyldige.",
+          "De to vurdererne må ha brukt ulike definisjoner."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Høy enighet kan også oppstå ved konsistent bruk av en mangelfull regel.",
+          "Enighet og validitet er forskjellige kvalitetsdimensjoner.",
+          "Resultatet gir ikke grunnlag for å fastslå at definisjonene er ulike."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_05",
+        "module_id": "fordypning_sorg",
+        "prompt": "En fiktiv deltaker gjenopptar hverdagsaktiviteter, men beskriver fortsatt savn. Hvordan kan dobbelprosessmodellen belyse dette?",
+        "options": [
+          "Savn beviser at gjenoppbyggingen ikke har startet.",
+          "Hverdagsaktivitet viser at sorgen er avsluttet for godt.",
+          "Tapsorienterte og gjenoppbyggingsorienterte prosesser kan eksistere side om side og variere over tid."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Savn er forenlig med praktisk tilpasning.",
+          "Aktivitet alene fastslår ikke at sorgen er slutt.",
+          "Modellen åpner for veksling mellom ulike orienteringer uten obligatoriske faser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_06",
+        "module_id": "fordypning_kollektiv_krise",
+        "prompt": "Etter en oppdiktet flom gjenåpnes tjenester, men enkelte berørte grupper deltar ikke i oppfølgingsundersøkelsen. Hva er særlig viktig i analysen?",
+        "options": [
+          "Skille organisatorisk gjenoppretting fra individuelle utfall, og vurdere hvem oppfølgingsdataene mangler.",
+          "Bruke antall gjenåpnede tjenester som eneste mål på alle innbyggernes tilpasning.",
+          "Anta at personer som ikke svarte, hadde samme forløp som dem som svarte."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Samfunnsnivå, individnivå og selektivt frafall må behandles særskilt.",
+          "Tjenestetilgang er ikke et fullstendig individmål.",
+          "Manglende svar kan være systematisk og begrense generalisering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_07",
+        "module_id": "fordypning_tvangskontroll",
+        "prompt": "En fiktiv tjenesteevaluering viser lavere rapportert stress etter praktisk støtte. Data om skadelige handlinger og faktisk sikkerhet mangler. Hva kan forskeren konkludere med?",
+        "options": [
+          "Redusert stress dokumenterer at alle skadelige handlinger har opphørt.",
+          "Det målte stressutfallet er endret; det foreligger ikke tilstrekkelig grunnlag for en slutning om faktisk sikkerhet.",
+          "Stressmålet fastslår hvem som har ansvar for handlingene."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Lavere rapportert stress kan ikke erstatte sikkerhetsopplysninger.",
+          "Subjektiv belastning, faktisk beskyttelse og ansvar er forskjellige spørsmål.",
+          "En stressmåling avgjør ikke ansvar."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_08",
+        "module_id": "fordypning_medvirkning",
+        "prompt": "En tjeneste har høy andel gjennomførte oppfølgingsplaner. Brukerne forteller likevel at de sjelden fikk velge mellom alternativer. Hvilken slutning er best?",
+        "options": [
+          "Gjennomføring beviser at brukerne hadde full innflytelse.",
+          "Brukernes erfaring viser at ingen plan ble gjennomført.",
+          "Gjennomføringsgrad og reell medvirkning kan utvikle seg forskjellig og bør måles separat."
+        ],
+        "correct": 2,
+        "feedback": [
+          "En gjennomført plan dokumenterer ikke alene medvirkning.",
+          "Erfaring med manglende innflytelse utelukker ikke gjennomføring.",
+          "Kontinuitet og beslutningsinnflytelse er separate kvalitetsmål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_09",
+        "module_id": "fordypning_institusjoner",
+        "prompt": "Et historisk arkiv inneholder en reformplan som lover verdig omsorg. Hvilke kilder kan styrke en undersøkelse av om idealet ble praktisert?",
+        "options": [
+          "Daterte praksisopplysninger, samtidige brukerberetninger og dokumentasjon av faktisk organisering, vurdert kildekritisk.",
+          "Bare flere eksemplarer av den samme reformplanen.",
+          "En moderne fagbok brukt som direkte dokumentasjon på tidligere erfaringer."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Kilder til idealer må suppleres med kilder til praksis og erfaring.",
+          "Gjengivelse av samme plan gir ikke uavhengig praksisevidens.",
+          "En moderne fagbok dokumenterer ikke automatisk historiske forhold."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_10",
+        "module_id": "fordypning_kriseintervensjon",
+        "prompt": "En kommune innfører ett kontaktpunkt for krisehjelp. Ventetiden går ned, men videre oppfølging er uendret. Hvordan bør tiltaket vurderes?",
+        "options": [
+          "Som dokumentert bedring i alle dimensjoner av hjelpen.",
+          "Som en endring i målt tilgjengelighet, med behov for separate vurderinger av sikkerhet, erfaring og tjenestekontinuitet.",
+          "Som et tiltak uten noen virkning fordi oppfølgingen er uendret."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Kortere ventetid fastslår ikke alle andre utfall.",
+          "En tjenesteevaluering trenger flere tydelig avgrensede utfall.",
+          "Uendret oppfølging opphever ikke en observert tilgjengelighetsendring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_methods",
+    "specialization": "methods",
+    "title": "Forskningsmetode og vitenskapsteori",
+    "questions": [
+      {
+        "id": "methods_final_01",
+        "module_id": "metode",
+        "prompt": "Et instrument gir en stabil skår for hvert individ, men skåren avspeiler hovedsakelig en uvedkommende språkferdighet. Hvilken endring gir mest relevant validitetsevidens?",
+        "options": [
+          "Gjenta det opprinnelige instrumentet flere ganger uten andre mål.",
+          "Øke antall desimaler i skåren for å gjøre tolkningen gyldig.",
+          "Undersøke om et bedre tilpasset instrument samsvarer med uavhengige mål på det tilsiktede fenomenet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Flere stabile målinger kan gjenta samme skjevhet.",
+          "Numerisk presisjon løser ikke et problem med hva som måles.",
+          "Validitet gjelder begrunnelsen for en tolkning, ikke bare gjentakbarhet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_02",
+        "module_id": "kognisjon",
+        "prompt": "Et eksperiment gir én gruppe et høyt anker og mer bakgrunnsinformasjon, og en annen et lavt anker og mindre informasjon. Hvorfor er det vanskelig å isolere ankervirkningen?",
+        "options": [
+          "Anker og informasjonsmengde varierer sammen; et nytt opplegg må variere dem uavhengig.",
+          "Et høyt anker kan aldri påvirke et anslag.",
+          "All bakgrunnsinformasjon er metodisk irrelevant når grupper sammenlignes."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Sammenblanding av betingelser gjør separate årsaksbidrag vanskelige å identifisere.",
+          "Ankring er nettopp en hypotese som kan undersøkes.",
+          "Informasjonsmengde kan være en alternativ forklaring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_03",
+        "module_id": "fordypning_arbeidsminne",
+        "prompt": "I et faktorielt forsøk er effekten av samtidig minnebelastning større ved krevende enn ved enkle oppgaver. Hvilken analyse belyser dette best?",
+        "options": [
+          "Rapportere bare ett gjennomsnitt på tvers av alle betingelsene.",
+          "Undersøke samspillet mellom oppgavevanskelighet og minnebelastning, med kontrollerte betingelser.",
+          "Fastslå hvilken del av hjernen som er aktivert ut fra treffraten alene."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Et samlet gjennomsnitt kan skjule samspillet.",
+          "En interaksjon beskriver at virkningen av én faktor varierer med en annen.",
+          "Atferdsdata alene lokaliserer ikke en bestemt nevral mekanisme."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_04",
+        "module_id": "fordypning_persepsjon",
+        "prompt": "To teorier forklarer begge en kontekstavhengig endring i bildetolkning. Hvordan kan en forsker lage en sterkere teoritest?",
+        "options": [
+          "Velge teorien med den mest omfattende fagterminologien.",
+          "Samle flere observasjoner utelukkende der teoriene har identiske prediksjoner.",
+          "Utlede ulike prediksjoner fra teoriene og utforme en kontrollert betingelse der prediksjonene kan sammenlignes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Terminologi er ikke empirisk evidens.",
+          "Flere sammenfallende prediksjoner skiller ikke nødvendigvis teoriene.",
+          "En informativ teoritest undersøker hvor konkurrerende prediksjoner skiller lag."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_05",
+        "module_id": "laring",
+        "prompt": "Et undervisningsforsøk gir høyere umiddelbar testskår etter én metode. Forskerne vil hevde bedre langtidshukommelse. Hvilken tilleggsundersøkelse er nødvendig?",
+        "options": [
+          "En sammenlignbar forsinket prøve med kontroll for øving og relevante frafallsmønstre.",
+          "En spørreundersøkelse om hvilken metode læreren likte.",
+          "En ny umiddelbar prøve som eneste grunnlag for langtidseffekten."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Forsinket retensjon må undersøkes på et tidspunkt som passer hypotesen.",
+          "Lærerens preferanse er ikke et retensjonsmål.",
+          "Umiddelbar prestasjon kan ikke alene dokumentere langtidshukommelse."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_06",
+        "module_id": "fordypning_motivasjon",
+        "prompt": "En studie av valgfrihet bruker bare antall riktige svar som mål på motivasjon. Hva er den metodiske hovedinnvendingen?",
+        "options": [
+          "Antall riktige svar måler aldri noe faglig relevant.",
+          "Oppgaveprestasjon kan påvirkes av flere forhold; opplevd autonomi og motivasjon trenger egne begrunnede mål.",
+          "Valgfrihet og motivasjon er per definisjon identiske."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Prestasjon kan være relevant uten å være et fullstendig motivasjonsmål.",
+          "Operasjonalisering må skille prestasjon fra konstruksjonen som undersøkes.",
+          "Formelle valg garanterer ikke opplevd autonomi."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_07",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To måleinstrumenter gir svært like kategoriseringer fordi de bruker samme beslutningsregel. Hva bør forskerne unngå å hevde?",
+        "options": [
+          "At instrumentene kan undersøkes for konsistens.",
+          "At beslutningsreglene kan beskrives presist.",
+          "At samsvar alene utgjør uavhengig evidens for at kategoriene er gyldige."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Konsistens er fortsatt et relevant, men avgrenset spørsmål.",
+          "Beskrivelse av reglene er nødvendig for en etterprøvbar analyse.",
+          "Felles regler kan gi enighet uten selvstendig støtte for gyldigheten."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_08",
+        "module_id": "fordypning_psykoanalyse",
+        "prompt": "En fortolkende teori gir en forklaring i etterkant av nesten alle observerte resultater. Hva kan øke dens empiriske etterprøvbarhet?",
+        "options": [
+          "Presisere på forhånd hvilke observasjoner som taler for eller imot en avgrenset hypotese.",
+          "Tilpasse forklaringen etter hvert resultat uten å angi mulige motbevis.",
+          "Forkaste alle observerbare mål fordi teorien gjelder indirekte prosesser."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tydelige prediksjoner gjør det mulig å undersøke teoriens empiriske begrensninger.",
+          "Etterrasjonalisering alene skiller dårlig mellom konkurrerende forklaringer.",
+          "Indirekte prosesser kan undersøkes med begrunnede indikatorer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_09",
+        "module_id": "fordypning_stress",
+        "prompt": "Et arbeidsmiljøtiltak endrer bemanning, tidsfrister og opplevd handlingsrom samtidig. Forskeren hevder at redusert stress utelukkende skyldes endret vurdering. Hva kreves for å undersøke mekanismen?",
+        "options": [
+          "Utelate de faktiske arbeidsbetingelsene fra analysen.",
+          "Måle faktiske arbeidsbetingelser og vurderinger separat over tid, og vurdere alternative årsaksveier.",
+          "Bruke den observerte stressreduksjonen som eneste bevis for mekanismen."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Utelatte relevante betingelser kan gi misvisende slutninger.",
+          "En mekanismestudie må skille samtidige endringer og undersøke tidsrekkefølge.",
+          "Samme utfall kan oppstå gjennom ulike mekanismer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_10",
+        "module_id": "fordypning_emosjoner",
+        "prompt": "En studie finner at selvrapportert følelse, fysiologiske mål og synlig uttrykk utvikler seg ulikt etter en instruksjon. Hvilken vitenskapelig strategi er best?",
+        "options": [
+          "Velge bare indikatoren som best støtter ønsket konklusjon etter at dataene er samlet inn.",
+          "Anta at alle indikatorer må være identiske dersom teorien har noen verdi.",
+          "Beholde indikatorene som separate utfall og teste presise hypoteser om deres sammenheng og begrensninger."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Selektiv rapportering kan gi et skjevt evidensgrunnlag.",
+          "En teori kan forutsi forskjeller mellom indikatorene.",
+          "Ulike indikatorer kan belyse forskjellige prosesser; hypoteser og analyse må begrunnes."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
   }
 ];
   }
