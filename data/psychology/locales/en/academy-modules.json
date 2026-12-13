@@ -7074,6 +7074,23 @@
           ],
           "source_module_id": "fordypning_attribusjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_transfer_02",
+          "prompt": "An employee takes the same route to work every morning, even when a faster route exists. What investigation could illuminate the role of habit cues?",
+          "options": [
+            "Ask colleagues whether the employee is inflexible and stop there.",
+            "Examine whether route choice changes when the usual situational cues change.",
+            "Assume the employee performs a complete cost analysis every morning."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A personality description is not a test of a habit mechanism.",
+            "Changing situational cues can illuminate whether the action is linked to a routine.",
+            "Repeated action may be habitual without a new extensive evaluation."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7092,6 +7109,98 @@
             "Reconsider the limitation of the investigation. A controlled information design can illuminate how interpretation changes."
           ],
           "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_02",
+          "prompt": "An observer explains a single absence by a stable personal characteristic. What evidence could particularly challenge this inference?",
+          "options": [
+            "Information about the same person's actions in other situations and the circumstances of the absence.",
+            "Further descriptions of the observer's first impression.",
+            "A general list of personality traits without new observations."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Variation across situations can distinguish personal explanations from contextual explanations.",
+            "Repeating an impression adds no independent information about the action.",
+            "A list of traits does not test the specific causal hypothesis."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_03",
+          "prompt": "An experiment changes the location of an object, and a daily routine changes. What can the finding not establish on its own?",
+          "options": [
+            "Whether researchers recorded a change in the routine.",
+            "Whether the change results from a new conscious intention or changed situational cues.",
+            "Whether the object was moved in the experiment."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The change is a stated observation, not an unresolved mechanism.",
+            "Behavioural change is consistent with several processes; intention requires separate evidence.",
+            "Moving the object is the experimental condition, not the unknown explanation."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_attribusjon_comparison_01",
+          "prompt": "A news report makes one explanation for delays easy to recall. Readers subsequently attribute more delays to that cause. Which comparison is most precise?",
+          "options": [
+            "The availability heuristic can illuminate ease of retrieval, while attribution theory examines the cause readers assign to an event.",
+            "Attribution theory proves that the most readily available explanation is correct.",
+            "Heuristic research examines only habits, not judgements under limited information."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The perspectives can describe a judgement process and the content of a causal explanation, respectively.",
+            "An attribution is an assigned cause, not necessarily a documented cause.",
+            "Heuristics include simplified rules for judgement."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_02",
+          "prompt": "Participants read identical descriptions of a delay. Before reading, one randomly selected group sees more examples of technical failures. This group more often attributes the delay to technical problems. What does the result most directly support?",
+          "options": [
+            "Technical failures are established as the actual cause of the described delay.",
+            "The difference proves participants have enduring personality differences.",
+            "Making an explanation readily available can influence later attribution, without establishing the actual cause of the delay."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An attributed cause must be distinguished from the actual cause.",
+            "Random variation in information does not justify such a trait interpretation.",
+            "The finding illuminates how available information can affect causal interpretation."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_03",
+          "prompt": "How can a study investigate whether readily available personal explanations lose influence when observers receive precise situational information?",
+          "options": [
+            "Independently vary which explanations are made available and the amount of relevant situational information, then record attributions.",
+            "Provide detailed situational information only to the group exposed to personal explanations.",
+            "Measure reading speed and treat it as causal interpretation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The design can test an interaction between availability and situational evidence.",
+            "Confounded conditions make their contributions difficult to distinguish.",
+            "Reading speed does not identify which cause a participant assigns to an action."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7255,6 +7364,23 @@
           ],
           "source_module_id": "fordypning_stress",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_transfer_02",
+          "prompt": "A group of students gains access to necessary equipment halfway through a project. Researchers subsequently record less perceived strain. What should they investigate further?",
+          "options": [
+            "Treat the change as proof that all strain is a pattern of thinking.",
+            "Measure project demands alone and disregard the change in resources.",
+            "Examine how resource access and appraisals of opportunities for action covary, alongside alternative explanations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Strain may also be linked to actual barriers.",
+            "Resources contribute to appraisals of opportunities for action.",
+            "The model examines demands, appraisals and resources; covariation alone does not establish causality."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7273,6 +7399,98 @@
             "Multiple levels of explanation and temporal order are relevant when interpreting associations."
           ],
           "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_02",
+          "prompt": "A work task has the same deadline for everyone, but some lack necessary equipment. A study measures only perceived coping ability. What is its most important limitation?",
+          "options": [
+            "It lacks an assumption that everyone experiences the deadline identically.",
+            "It should replace all subjective measures with physiological measures.",
+            "It does not assess actual resources and barriers that can influence appraisal and strain."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Identical deadlines do not imply identical demands or experiences.",
+            "Physiological and subjective measures illuminate different aspects of stress.",
+            "The transactional model encompasses both situational conditions and personal appraisals."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_03",
+          "prompt": "Two coping strategies are compared in situations with different degrees of controllability. What should researchers examine before declaring one strategy best?",
+          "options": [
+            "Whether the association between strategy and outcome varies with what participants can actually influence.",
+            "Only which strategy most participants prefer.",
+            "Only the overall average across situations, without examining variation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The appropriateness of a strategy may depend on opportunities for action.",
+            "Preference alone is not evidence of effectiveness.",
+            "An overall average may conceal context-dependent differences."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stress_comparison_01",
+          "prompt": "A study records employees' daily appraisals of work demands and their functioning during prolonged organizational change. How do the perspectives complement each other?",
+          "options": [
+            "Resilience can be established from one day's perceived stress.",
+            "The stress appraisal model examines appraised demands and resources, while resilience research can examine adaptation under defined adversity over time.",
+            "The stress appraisal model makes actual working conditions irrelevant."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resilience requires defining adversity, adaptation and time course.",
+            "Different time frames and measures allow relationships to be examined without equating the constructs.",
+            "Actual demands and resources also contribute to understanding stress."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_02",
+          "prompt": "A project finds that employees report more opportunities for action shortly after staffing increases, while absence and work functioning have not yet changed. What is most defensible?",
+          "options": [
+            "Employees have demonstrated an enduring resilient trajectory.",
+            "Measured stress appraisal may have changed, but the selected adaptation outcomes show no corresponding change yet.",
+            "Unchanged absence proves perceived opportunities cannot have increased."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Resilience cannot be established from one early change.",
+            "Short-term appraisal and longer-term adaptation require different measures and time frames.",
+            "The indicators may develop differently."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_03",
+          "prompt": "A workplace wants to investigate whether stable access to colleague support contributes to long-term functioning through changed stress appraisals. Which design best addresses the hypothesis?",
+          "options": [
+            "Measure support once and use the response as a direct measure of later resilience.",
+            "Record only absence and assume all differences reflect perceived coping.",
+            "Track actual support resources, appraisals of demands and opportunities for action, and defined measures of functioning over time, with relevant comparisons."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Available support is not identical to later adaptation.",
+            "Absence has many possible influences and does not identify the mechanism.",
+            "The synthesis distinguishes resources, possible intervening appraisals and adaptation outcomes."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -7436,6 +7654,23 @@
           ],
           "source_module_id": "fordypning_sosial_laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_transfer_02",
+          "prompt": "A student reproduces a procedure after a demonstration but doubts being able to perform it without help. How can self-efficacy be examined separately?",
+          "options": [
+            "Ask how confident the student is in performing this specific task independently.",
+            "Use reproduction of the procedure as the sole measure of self-efficacy.",
+            "Ask whether the student is generally a worthwhile person."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Self-efficacy concerns expectations of mastering a specific action.",
+            "Knowing a procedure is not the same as expecting to master it.",
+            "Self-worth is a different construct from task-specific self-efficacy."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -7454,6 +7689,98 @@
             "Reconsider the limitation of the investigation. Self-efficacy and actual task performance are different outcomes."
           ],
           "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_02",
+          "prompt": "Students imitate a demonstration immediately after seeing it. What can a delayed test involving a modified task particularly examine?",
+          "options": [
+            "Whether students saw the initial demonstration.",
+            "Whether observational learning is retained and transfers to a new situation.",
+            "Whether all students have the same general self-esteem."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Exposure is already established by the experimental design.",
+            "Later performance and transfer provide different learning indicators from immediate imitation.",
+            "General self-esteem differs from learning and task-specific self-efficacy."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_03",
+          "prompt": "Students with extensive prior experience have both high self-efficacy and good performance. How can the role of self-efficacy be examined more effectively?",
+          "options": [
+            "Conclude that self-efficacy alone caused every skill difference.",
+            "Use the performance score as the sole measure of both variables.",
+            "Assess prior skills and track expectations and performance at multiple time points."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Covariation does not establish causal direction.",
+            "Self-efficacy and actual performance are analytically distinct.",
+            "Prior skills may influence both expectations and later performance; temporal order matters."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sosial_laring_comparison_01",
+          "prompt": "A participant solves a new task correctly on the first attempt after a demonstration. Later action frequency changes when personal consequences vary. Which distinction matters?",
+          "options": [
+            "The initial performance must result from a previous personal consequence of exactly the same action.",
+            "Changed frequency after personal consequences rules out earlier observational learning.",
+            "Observational learning can illuminate initial performance, while operant analysis examines how personal consequences influence later action frequency."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Observation can contribute to learning before the learner performs the action.",
+            "Earlier learning and later consequence effects can coexist.",
+            "The learning processes can be examined at different stages of the same sequence."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_02",
+          "prompt": "An experiment shows that people who observed a demonstration can reproduce a new action at a later test despite not performing it when first shown. What does the finding illuminate?",
+          "options": [
+            "Acquisition through observation can be distinguished from immediate performance; personal consequences may still affect later frequency.",
+            "No immediate performance proves that no learning occurred.",
+            "Later reproduction shows personal consequences never influence actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The finding supports the distinction between learning and performance in social learning.",
+            "The later test provides evidence that an action may have been acquired earlier.",
+            "The finding does not exclude operant processes in subsequent situations."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_03",
+          "prompt": "How can a study examine whether task-specific self-efficacy contributes to using an observed skill under different consequence conditions?",
+          "options": [
+            "Use action frequency as the sole measure of self-efficacy and acquired skill.",
+            "Vary demonstration and consequence conditions independently, measure expected mastery and distinguish a skill test from voluntary performance.",
+            "Measure expected mastery after the experiment and assume it caused all earlier actions."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Identical frequency can reflect different learning, expectations and circumstances.",
+            "The design distinguishes acquisition, expectation and performance and makes interactions testable.",
+            "A final measurement does not establish the temporal order required by the mechanism hypothesis."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
