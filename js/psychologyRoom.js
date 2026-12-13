@@ -9497,6 +9497,151 @@
         "Designet undersøker nettopp trening og bildemål."
       ]
     }
+  },
+  {
+    "id": "smith1977",
+    "authors": "Mary L. Smith og Gene V. Glass",
+    "year": 1977,
+    "title": "Meta-analysis of psychotherapy outcome studies",
+    "field": "Psykoterapiforskning",
+    "journal": "American Psychologist, 32(9), 752–760",
+    "doi": "10.1037/0003-066X.32.9.752",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/921048/",
+    "verification": "Bibliografisk post i PubMed; DOI normalisert fra eldre dobbelskråstrekformat. Sammendragsnivå.",
+    "question": "Hva viser en kvantitativ syntese av undersøkelser av psykoterapi?",
+    "method": "Metaanalyse av kontrollerte studier av psykoterapi og rådgivning med standardisering av utfallsmål.",
+    "finding": "Syntesen rapporterte samlet bedre utfall for terapigrupper enn kontrollgrupper og illustrerte nytten av metaanalyse for behandlingsforskning.",
+    "limits": "Historiske behandlinger, kontrollbetingelser, studievariasjon og metodisk kvalitet begrenser direkte overføring til dagens praksis. Et samlet estimat er ikke en individuell behandlingsprognose.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å undersøke kontrollbetingelsene i en metaanalyse av terapi?",
+      "options": [
+        "Fordi sammenligningsgrunnlaget påvirker tolkningen av effektstørrelsen.",
+        "Fordi alle kontrollgrupper er identiske.",
+        "Fordi kontrollgrupper erstatter utfallsmåling."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekten er relativ til sammenligningsbetingelsen.",
+        "Kontrollbetingelser kan variere betydelig.",
+        "Utfall må fortsatt måles."
+      ]
+    }
+  },
+  {
+    "id": "cohen1991",
+    "authors": "Sheldon Cohen, David A. J. Tyrrell og Andrew P. Smith",
+    "year": 1991,
+    "title": "Psychological Stress and Susceptibility to the Common Cold",
+    "field": "Helsepsykologi",
+    "journal": "New England Journal of Medicine, 325(9), 606–612",
+    "doi": "10.1056/NEJM199108293250903",
+    "source": "https://www.nejm.org/doi/full/10.1056/nejm199108293250903/",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert.",
+    "question": "Er psykologisk stress forbundet med mottakelighet for forkjølelse etter kontrollert viruseksponering?",
+    "method": "Prospektiv undersøkelse med stressmåling før standardisert eksponering for luftveisvirus eller saltvann, og etterfølgende registrering av infeksjon og symptomer.",
+    "finding": "Høyere stressnivå var forbundet med større mottakelighet for forkjølelse i forsøket.",
+    "limits": "Stress ble målt, ikke tilfeldig tildelt. Designet reduserer variasjon i eksponering, men eliminerer ikke alle alternative forklaringer på stressrelaterte forskjeller.",
+    "quiz": {
+      "prompt": "Hvorfor etablerer kontrollert viruseksponering ikke alene en kausal effekt av stress?",
+      "options": [
+        "Fordi infeksjon ikke kan registreres.",
+        "Fordi stressnivået ikke ble randomisert.",
+        "Fordi alle deltakerne hadde samme stressnivå."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Infeksjon kan undersøkes empirisk.",
+        "Randomisering av eksponering er ikke randomisering av stress.",
+        "Stressnivåene varierte."
+      ]
+    }
+  },
+  {
+    "id": "kroenke2001",
+    "authors": "Kurt Kroenke, Robert L. Spitzer og Janet B. W. Williams",
+    "year": 2001,
+    "title": "The PHQ-9: Validity of a Brief Depression Severity Measure",
+    "field": "Klinisk psykologi",
+    "journal": "Journal of General Internal Medicine, 16(9), 606–613",
+    "doi": "10.1046/j.1525-1497.2001.016009606.x",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/",
+    "verification": "Originalpublikasjonens sammendrag og bibliografi kontrollert i PubMed Central.",
+    "question": "Kan et kort selvrapporteringsinstrument gi pålitelig og valid informasjon om depressive symptomers alvorlighetsgrad?",
+    "method": "Valideringsundersøkelse med spørreskjemadata fra kliniske pasientutvalg, funksjonsmål og sammenligning med diagnostiske intervjuer i et delutvalg.",
+    "finding": "PHQ-9 viste støtte for reliabilitet og validitet som mål på depressive symptomer.",
+    "limits": "En symptomskår alene erstatter ikke klinisk vurdering. Måleegenskaper og terskler kan variere med utvalg og kontekst. Biblioteket gir ikke selvdiagnostikk.",
+    "quiz": {
+      "prompt": "Hva skiller et validert symptommål fra en fullstendig klinisk vurdering?",
+      "options": [
+        "De er alltid identiske.",
+        "En spørreskjemaskår gir sikker diagnose hos alle.",
+        "Symptomskåren er én informasjonskilde og må fortolkes i klinisk sammenheng."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Klinisk vurdering omfatter bredere informasjon.",
+        "Målefeil og alternative forklaringer forekommer.",
+        "Validitet betyr ikke feilfri individuell klassifikasjon."
+      ]
+    }
+  },
+  {
+    "id": "kessler2005",
+    "authors": "Ronald C. Kessler, Patricia Berglund, Olga Demler, Robert Jin, Kathleen R. Merikangas og Ellen E. Walters",
+    "year": 2005,
+    "title": "Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication",
+    "field": "Psykiatrisk epidemiologi",
+    "journal": "Archives of General Psychiatry, 62(6), 593–602",
+    "doi": "10.1001/archpsyc.62.6.593",
+    "source": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/208678",
+    "verification": "Originalpublikasjonens bibliografi og sammendragsopplysninger kontrollert hos JAMA; riktig DOI skilt fra erratum og lederartikkel.",
+    "question": "Hvordan fordeler livstidsprevalens og debutalder for utvalgte DSM-IV-lidelser seg i en amerikansk befolkningsundersøkelse?",
+    "method": "Representativ amerikansk intervjuundersøkelse med standardiserte diagnostiske intervjuer og retrospektive opplysninger om debutalder.",
+    "finding": "Studien viste at mange av de undersøkte lidelsene hadde relativt tidlig debut, med betydelig variasjon mellom lidelseskategorier.",
+    "limits": "Retrospektiv debutalder kan påvirkes av hukommelsesfeil. Estimatene gjelder historisk amerikansk kontekst og DSM-IV, ikke automatisk dagens norske befolkning eller andre diagnosesystemer.",
+    "quiz": {
+      "prompt": "Hvorfor bør amerikanske livstidsprevalenstall fra 2005 ikke brukes direkte som dagens norske tall?",
+      "options": [
+        "Befolkning, tidsperiode, målemetode og diagnostiske kriterier kan være forskjellige.",
+        "Prevalens måler alltid samme andel i alle land.",
+        "Et stort utvalg fjerner enhver kontekstforskjell."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Generaliserbarhet må vurderes eksplisitt.",
+        "Forekomst kan variere mellom kontekster.",
+        "Utvalgsstørrelse løser ikke overførbarhet alene."
+      ]
+    }
+  },
+  {
+    "id": "cuijpers2023",
+    "authors": "Pim Cuijpers, Clara Miguel, Mathias Harrer, Clara Y. Plessen, Marketa Ciharova, David D. Ebert og Eirini Karyotaki",
+    "year": 2023,
+    "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients",
+    "field": "Psykoterapiforskning",
+    "journal": "World Psychiatry, 22(1), 105–115",
+    "doi": "10.1002/wps.21069",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/wps.21069",
+    "verification": "Tidsskriftets bibliografi og PubMed-sammendrag (36640411) kontrollert.",
+    "question": "Hvordan sammenlignes kognitiv atferdsterapi for depresjon med kontrollbetingelser og andre behandlingsformer?",
+    "method": "Omfattende metaanalyse av 409 randomiserte studier med 52 702 deltakere og flere sammenligningsbetingelser.",
+    "finding": "Syntesen fant støtte for kognitiv atferdsterapi sammenlignet med kontrollbetingelser. Sammenligninger med andre aktive behandlinger må fortolkes separat.",
+    "limits": "Heterogenitet, risiko for skjevhet, sammenligningsbetingelser og oppfølgingstid påvirker tolkningen. Gjennomsnittlige gruppeeffekter er ikke individuelle behandlingsanbefalinger.",
+    "quiz": {
+      "prompt": "Hvorfor må sammenligning med kontrollbetingelser skilles fra sammenligning med annen aktiv behandling?",
+      "options": [
+        "De gir alltid identisk effektstørrelse.",
+        "De besvarer forskjellige forskningsspørsmål om relativ effekt.",
+        "Aktive behandlinger kan ikke undersøkes i randomiserte studier."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Effektstørrelsen avhenger av sammenligningen.",
+        "Riktig: referansebetingelsen definerer kontrasten.",
+        "Aktive behandlinger kan sammenlignes eksperimentelt."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
