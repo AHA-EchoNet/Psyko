@@ -2701,6 +2701,23 @@
           ],
           "source_module_id": "fordypning_grupper",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_transfer_02",
+          "prompt": "Une personne met en avant son équipe sportive dans une situation et sa classe dans une autre. Qu'illustre cette situation ?",
+          "options": [
+            "La pertinence d'une appartenance groupale peut dépendre du contexte.",
+            "Une seule de ces appartenances peut faire partie de son identité.",
+            "L'appartenance au groupe détermine toujours ses actions précises."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'identité sociale dépend de la situation ; l'appartenance seule ne permet pas de déterminer les actions d'une personne.",
+            "Plusieurs appartenances peuvent faire partie de l'identité sociale d'une même personne.",
+            "L'appartenance ne suffit pas à prédire un comportement particulier."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2719,6 +2736,98 @@
             "Réexaminez la limite de l’étude. La transposition d’une expérience délimitée à un conflit complexe exige des données spécifiques."
           ],
           "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_02",
+          "prompt": "Une étude utilisant des groupes minimaux observe des différences dans l'attribution de points. Les chercheurs veulent distinguer l'effet de l'étiquette groupale de celui des relations préexistantes. Comment renforcer le dispositif ?",
+          "options": [
+            "Répartir les participants aléatoirement et contrôler ou documenter leurs relations préexistantes.",
+            "Laisser les participants choisir leurs groupes et ignorer les relations antérieures.",
+            "Interpréter toutes les différences d'attribution comme une hostilité groupale démontrée."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La catégorisation aléatoire et le contrôle des relations peuvent réduire les explications concurrentes.",
+            "Les groupes constitués librement peuvent différer systématiquement.",
+            "L'attribution de points ne mesure pas nécessairement l'hostilité."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_03",
+          "prompt": "Une étude constate davantage de coopération lorsque deux équipes reçoivent un objectif commun. Que faut-il pour examiner si un changement d'identification groupale a contribué à cet effet ?",
+          "options": [
+            "Utiliser la coopération seule comme preuve d'une nouvelle identité commune.",
+            "Mesurer séparément l'identification et la coopération, et examiner d'autres explications, telles que les incitations pratiques.",
+            "Supposer que les anciennes appartenances ont disparu chez tous."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les interactions peuvent changer sans modification de l'identification.",
+            "Une hypothèse de mécanisme exige des mesures distinctes et l'examen des explications concurrentes.",
+            "Plusieurs appartenances groupales peuvent coexister."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_grupper_comparison_01",
+          "prompt": "Une personne modifie son jugement lorsque son appartenance groupale change, tandis qu'une mesure de trait reste stable. Comment les théories se complètent-elles ?",
+          "options": [
+            "Le modèle des traits décrit les différences individuelles, tandis que la théorie de l'identité sociale examine l'effet groupal dépendant de la situation.",
+            "Des traits stables excluent tout changement lié à la situation.",
+            "Un changement de jugement prouve que les traits de personnalité n'existent pas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Des différences relativement stables peuvent coexister avec des effets situationnels.",
+            "La stabilité d'une mesure de trait n'implique pas un comportement identique dans toutes les situations.",
+            "Un effet situationnel ne réfute pas l'ensemble d'un modèle de mesure."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_02",
+          "prompt": "Dans une étude, l'extraversion prédit la participation dans différentes équipes, tandis que l'attribution aléatoire des groupes modifie le choix des partenaires de coopération. Que montre cette comparaison ?",
+          "options": [
+            "L'effet groupal montre que l'extraversion ne peut prédire aucune action.",
+            "Une association avec un trait et un effet groupal situationnel peuvent tous deux être pertinents, mais concernent des résultats distincts.",
+            "La mesure des traits rend inutile l'analyse de l'attribution aléatoire des groupes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les effets situationnels n'excluent pas les associations avec les traits.",
+            "Ce profil permet d'examiner séparément les différences individuelles et les processus groupaux.",
+            "Une différence stable de trait n'explique pas automatiquement un effet groupal expérimental."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_03",
+          "prompt": "Un chercheur veut examiner si l'identification à une équipe influence différemment la coopération selon les profils de personnalité. Quel dispositif convient le mieux ?",
+          "options": [
+            "Répartir les participants selon leurs traits et interpréter toutes les différences comme des effets de l'identité groupale.",
+            "Mesurer uniquement la coopération moyenne, sans données individuelles ou groupales.",
+            "Mesurer les traits avec un instrument justifié, faire varier la condition groupale et examiner l'identification, la coopération et les interactions entre variables."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'appartenance groupale et les traits seraient confondus.",
+            "Une moyenne globale peut masquer les différences recherchées.",
+            "Cette synthèse permet de tester une relation conditionnelle entre les traits et la situation groupale."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -2883,6 +2992,23 @@
           ],
           "source_module_id": "fordypning_sorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_transfer_02",
+          "prompt": "Une personne endeuillée fictive consacre sa journée à organiser de nouvelles routines pratiques. Comment décrire cela dans le modèle du double processus ?",
+          "options": [
+            "Comme la dernière étape d'une succession obligatoire de phases du deuil.",
+            "Comme une orientation vers la restauration, sans supposer que l'orientation vers la perte a pris fin.",
+            "Comme la preuve que la personne n'éprouve plus le manque du défunt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les changements pratiques peuvent relever de la restauration, et les orientations peuvent alterner.",
+            "Les changements pratiques peuvent relever de la restauration, et les orientations peuvent alterner.",
+            "Les activités pratiques ne prouvent pas la disparition du sentiment de manque."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -2901,6 +3027,98 @@
             "Le modèle du double processus laisse place à une variabilité dans le temps qu’une étude transversale ne peut montrer."
           ],
           "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_02",
+          "prompt": "Un chercheur observe qu'à un moment de mesure, les participants se consacrent davantage aux tâches pratiques qu'au manque du défunt. Cela démontre-t-il qu'ils ont quitté une phase orientée vers la perte ?",
+          "options": [
+            "Oui, les tâches pratiques établissent que la phase antérieure est terminée.",
+            "Oui, si la majorité des participants effectue des activités pratiques.",
+            "Non, des mesures répétées sont nécessaires pour repérer une éventuelle oscillation entre les orientations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les tâches pratiques n'excluent pas un retour ultérieur à l'orientation vers la perte.",
+            "Un résultat collectif n'établit pas une succession individuelle de phases.",
+            "Le modèle du double processus prévoit une oscillation possible ; une mesure unique ne décrit pas une trajectoire."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_03",
+          "prompt": "Deux groupes de personnes endeuillées décrivent des trajectoires différentes. Les circonstances de leurs pertes et leurs contextes culturels diffèrent également. Quelle analyse est défendable ?",
+          "options": [
+            "Examiner les différences contextuelles et les trajectoires individuelles avant d'attribuer les écarts à un mécanisme théorique unique.",
+            "Classer les groupes selon la manière dont ils vivent correctement leur deuil.",
+            "Expliquer toutes les différences par un modèle de phases fixes sans examiner les circonstances."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les circonstances de la perte et le contexte culturel constituent des explications possibles pertinentes.",
+            "Les modèles du deuil ne sont pas des règles morales prescrivant comment vivre une perte.",
+            "Un modèle de phases ne détermine pas à lui seul ce qui explique les variations."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sorg_comparison_01",
+          "prompt": "Une personne alterne entre les souvenirs d'une perte et les tâches pratiques. Son fonctionnement professionnel et relationnel est également étudié dans le temps. Qu'est-ce qui distingue les modèles ?",
+          "options": [
+            "Les deux exigent la disparition du sentiment de manque avant toute amélioration du fonctionnement pratique.",
+            "Le modèle du double processus éclaire l'oscillation entre orientations, tandis que la recherche sur la résilience examine des trajectoires d'adaptation définies.",
+            "La recherche sur la résilience dispense d'étudier la diversité des réactions au deuil."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ni le modèle ni l'exemple n'imposent une telle succession fixe.",
+            "Les modèles posent des questions différentes, mais partiellement complémentaires.",
+            "Les mesures d'adaptation ne décrivent pas intégralement l'expérience du deuil."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_02",
+          "prompt": "Une étude par journal quotidien observe des oscillations fréquentes entre activités orientées vers la perte et activités pratiques, mais aucune différence nette de fonctionnement scolaire ou professionnel au suivi. Quelle conclusion est la plus précise ?",
+          "options": [
+            "Le journal éclaire l'oscillation du modèle du double processus, tandis que les mesures d'adaptation ne montrent pas de différence correspondante.",
+            "L'oscillation établit nécessairement un meilleur fonctionnement dans tous les domaines.",
+            "L'absence de différence de fonctionnement réfute l'alternance observée entre activités."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les orientations et les résultats d'adaptation constituent des mesures distinctes.",
+            "Un profil d'activités ne mesure pas à lui seul l'adaptation générale.",
+            "Les observations du journal peuvent être pertinentes indépendamment du résultat ultérieur."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_03",
+          "prompt": "Un chercheur veut étudier les liens entre l'accès au soutien pratique, l'oscillation entre orientations du deuil et le fonctionnement ultérieur. Quelle combinaison convient ?",
+          "options": [
+            "Classer les participants selon la rapidité avec laquelle ils cessent d'évoquer la perte.",
+            "Suivre dans le temps les ressources de soutien, les activités orientées vers la perte et la restauration, et des résultats d'adaptation définis.",
+            "Utiliser le nombre de tâches pratiques comme seule mesure du soutien et de l'adaptation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les modèles ne prescrivent pas la disparition du sentiment de manque selon une succession déterminée.",
+            "Les modèles peuvent être reliés par des hypothèses vérifiables sur les ressources, les activités et les résultats.",
+            "Les tâches effectuées ne se confondent ni avec le soutien disponible ni avec le fonctionnement."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3065,6 +3283,23 @@
           ],
           "source_module_id": "fordypning_allianse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_transfer_02",
+          "prompt": "Dans une thérapie fictive, les parties s'accordent sur l'objectif recherché, mais divergent sur la manière de l'atteindre. Quelle distinction cette situation illustre-t-elle ?",
+          "options": [
+            "L'accord sur l'objectif établit également l'accord sur les tâches.",
+            "Un lien relationnel chaleureux rend le désaccord sur les tâches scientifiquement négligeable.",
+            "L'accord sur les objectifs et l'accord sur les tâches sont des aspects distincts de l'alliance."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le modèle de Bordin distingue les objectifs, les tâches et le lien relationnel, qui peuvent être évalués séparément.",
+            "La qualité du lien ne garantit pas l'accord sur les tâches.",
+            "Le modèle de Bordin distingue les objectifs, les tâches et le lien relationnel, qui peuvent être évalués séparément."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3083,6 +3318,98 @@
             "Réexaminez la limite de l’étude. Une causalité inverse et des causes communes peuvent toutes deux expliquer cette association."
           ],
           "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_02",
+          "prompt": "Un thérapeute et son patient évaluent très différemment leur collaboration. Comment le chercheur doit-il traiter ces évaluations ?",
+          "options": [
+            "Considérer automatiquement l'évaluation du thérapeute comme définitive.",
+            "Conserver les deux perspectives séparément et examiner les aspects de l'alliance qu'elles mesurent.",
+            "Calculer une moyenne et considérer que le désaccord est ainsi expliqué."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le statut professionnel ne garantit pas que l'évaluation du thérapeute décrive l'expérience du patient.",
+            "La perspective de l'évaluateur et les dimensions de l'alliance constituent des questions de recherche distinctes.",
+            "Une moyenne peut masquer la nature du désaccord."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_03",
+          "prompt": "Un instrument d'évaluation de l'alliance mesure uniquement la convivialité perçue de la conversation. Les chercheurs souhaitent étudier l'alliance de travail de Bordin. Que faut-il ajouter ?",
+          "options": [
+            "Uniquement davantage de variantes de la même question sur la convivialité.",
+            "Des résultats thérapeutiques remplaçant tous les indicateurs de collaboration.",
+            "Des indicateurs d'accord sur les objectifs thérapeutiques et les tâches de travail."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Davantage de questions similaires ne couvrent pas nécessairement d'autres dimensions.",
+            "Les résultats et la collaboration sont des construits différents.",
+            "Le modèle de Bordin distingue le lien, les objectifs et les tâches."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_allianse_comparison_01",
+          "prompt": "Une étude de thérapie cognitive mesure à la fois la réalisation des tâches thérapeutiques et la collaboration sur les objectifs. Quelle distinction analytique importe ?",
+          "options": [
+            "Une bonne alliance établit à elle seule l'efficacité de toute technique cognitive.",
+            "La thérapie cognitive implique que la collaboration sur les objectifs est scientifiquement sans importance.",
+            "La thérapie cognitive décrit des modèles et méthodes de traitement, tandis que l'alliance décrit la collaboration, y compris entre différentes orientations thérapeutiques."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un score d'alliance ne prouve pas l'effet d'une technique particulière.",
+            "La collaboration peut aussi être pertinente en thérapie cognitive.",
+            "La méthode et la collaboration peuvent être étudiées comme des facteurs distincts susceptibles d'interagir."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_02",
+          "prompt": "Dans un essai thérapeutique, une technique cognitive modifie une mesure particulière des pensées, tandis que les scores d'alliance sont approximativement égaux entre groupes. Quelle conclusion limitée peut-on tirer ?",
+          "options": [
+            "L'alliance n'a donc aucune importance dans aucune forme de thérapie.",
+            "La modification des pensées prouve que l'alliance a causé l'amélioration.",
+            "Une différence a été observée dans la mesure des pensées, mais pas de différence groupale correspondante dans l'alliance mesurée ; le mécanisme de l'effet global reste à établir."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'absence de différence entre groupes n'exclut pas la pertinence de l'alliance dans d'autres analyses.",
+            "Une modification du contenu des pensées n'identifie pas automatiquement un mécanisme lié à l'alliance.",
+            "Les mesures distinguent certains résultats liés à la technique de la dimension collaborative."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_03",
+          "prompt": "Une hypothèse propose que l'accord sur les tâches thérapeutiques favorise la réalisation des exercices cognitifs et influence ainsi les résultats. Quelle étude pourrait éclairer ce lien ?",
+          "options": [
+            "Mesurer à plusieurs moments l'accord sur les tâches, leur réalisation effective et les résultats, en tenant compte de l'amélioration précoce et d'autres explications.",
+            "Utiliser le nombre d'exercices réalisés comme mesure complète de l'alliance et de l'efficacité thérapeutique.",
+            "Mesurer l'alliance uniquement après le traitement et supposer qu'elle a précédé tous les changements."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La synthèse distingue la collaboration relationnelle, la mise en œuvre de la méthode et les résultats, et permet de tester le mécanisme.",
+            "La fréquence des exercices ne décrit pas à elle seule l'alliance ni les résultats.",
+            "Une mesure finale n'établit pas l'ordre temporel requis."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
