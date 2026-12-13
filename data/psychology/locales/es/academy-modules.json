@@ -3203,6 +3203,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "trygghet_tillit_krisehjelp",
+      "title": "Seguridad, apoyo y asistencia en crisis",
+      "goal": "Distinguir la seguridad percibida, la protección efectiva y el acceso al apoyo.",
+      "case": "En una evaluación ficticia, un servicio registra la creación de un programa de apoyo. Los investigadores también estudian si las personas afectadas tienen acceso efectivo a él.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué demuestra la creación de un programa de apoyo?",
+          "options": [
+            "Que el programa existe, pero no necesariamente que se satisfagan las necesidades.",
+            "Que todas las personas afectadas han recibido ayuda.",
+            "Que la eficacia del programa está demostrada con certeza."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Hay que distinguir la disponibilidad formal del acceso efectivo.",
+            "La creación del programa no indica quién recibe apoyo.",
+            "La eficacia debe investigarse por separado."
+          ]
+        },
+        {
+          "prompt": "¿Cómo debería investigarse la seguridad?",
+          "options": [
+            "Solo contando las consultas telefónicas.",
+            "Distinguiendo la seguridad percibida de la protección efectiva y el apoyo.",
+            "Suponiendo que una expresión tranquila demuestra seguridad."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El registro de contactos por sí solo no abarca la seguridad.",
+            "Las distintas dimensiones de la seguridad pueden estudiarse por separado.",
+            "La calma visible no demuestra la seguridad física."
+          ]
+        },
+        {
+          "prompt": "¿Cuál es una distinción importante respecto a los primeros auxilios psicológicos?",
+          "options": [
+            "Que sustituyen a todos los servicios.",
+            "Que una guía demuestra su eficacia real.",
+            "Que no equivalen a una terapia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El apoyo práctico no sustituye todas las formas de ayuda.",
+            "Las prácticas recomendadas y la eficacia demostrada son cuestiones distintas.",
+            "Los primeros auxilios y la terapia tienen finalidades diferentes."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La seguridad es más que una sensación",
+            "paragraphs": [
+              "En la investigación sobre crisis es importante distinguir la protección efectiva frente al peligro de la sensación de seguridad. El acceso a información fiable, recursos prácticos y servicios disponibles también puede ser relevante.",
+              "Hobfoll y sus colaboradores describieron cinco principios generales de apoyo tras situaciones de adversidad colectiva: seguridad, calma, autoeficacia individual y colectiva, conexión social y esperanza. Estos principios constituyen un marco profesional, no una garantía de un resultado individual concreto."
+            ]
+          },
+          {
+            "title": "Apoyo práctico y fundamento científico",
+            "paragraphs": [
+              "La guía de la OMS describe los primeros auxilios psicológicos como un apoyo humano y práctico que respeta las necesidades y la libertad de elección de las personas. Deben distinguirse de una psicoterapia específica, del diagnóstico y de la revisión obligatoria de experiencias traumáticas.",
+              "Al evaluar un servicio, el investigador puede estudiar si la información llegó a las personas, si se atendieron las necesidades básicas y cómo se experimentó el apoyo. Una guía describe principios recomendados, pero no constituye por sí sola un estudio de eficacia de todas las intervenciones."
+            ]
+          },
+          {
+            "title": "Analizar la situación ficticia del servicio",
+            "paragraphs": [
+              "Imagina que un programa de ayuda ha informado a todos los participantes registrados, pero algunas personas todavía carecen de acceso práctico a la ayuda. Esto muestra por qué deben examinarse por separado el contacto registrado y la accesibilidad efectiva.",
+              "Describe una medida de accesibilidad efectiva y otra de seguridad percibida. Analiza qué grupos podrían estar ausentes de los datos. La tarea trata de evaluar servicios, no de juzgar cómo debería reaccionar una persona realmente afectada por una crisis."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kollektiv_krise_flerniva",
+        "shared": "Ambas perspectivas investigan cómo los acontecimientos adversos influyen en el acceso a recursos, servicios y apoyo social.",
+        "difference": "La investigación sobre crisis colectivas examina varios niveles y trayectorias tras un acontecimiento compartido. La perspectiva de la seguridad se centra en la protección, la seguridad percibida, la información y el apoyo práctico.",
+        "synthesis": "Una evaluación de un servicio municipal ficticio de ayuda puede estudiar tanto la disponibilidad general como las experiencias efectivas de seguridad y apoyo de distintos grupos. Esto puede revelar diferencias entre la ayuda prevista y la experimentada.",
+        "question": "Se ha establecido formalmente un programa de ayuda en todo el municipio. ¿Cómo puede investigar el investigador si también ha contribuido a la seguridad?",
+        "model_answer": "Examina por separado el acceso efectivo, las condiciones reales de seguridad y las experiencias de los habitantes en distintos momentos. La cobertura formal no demuestra que se hayan satisfecho las necesidades ni que haya mejorado la seguridad."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Seguridad tras un fenómeno natural",
+        "stages": [
+          {
+            "evidence": "Un municipio ficticio ha abierto un centro de ayuda, pero algunas personas afectadas carecen de transporte para llegar.",
+            "prompt": "¿Qué debería estudiar la evaluación?",
+            "best": 1,
+            "options": [
+              {
+                "label": "El número de folletos distribuidos.",
+                "feedback": "La cantidad de información no demuestra un acceso efectivo a la ayuda."
+              },
+              {
+                "label": "La seguridad real, la seguridad percibida y el acceso por separado.",
+                "feedback": "Esto distingue condiciones diferentes que no necesariamente cambian al mismo tiempo."
+              },
+              {
+                "label": "Solo la calma aparente de quienes acuden.",
+                "feedback": "La conducta visible no es una medida suficiente de seguridad."
+              }
+            ]
+          },
+          {
+            "evidence": "Una semana después, varias personas señalan que la información es buena, aunque siguen sin atenderse necesidades prácticas.",
+            "prompt": "¿Cómo se interpreta el resultado?",
+            "best": 2,
+            "options": [
+              {
+                "label": "La información demuestra que se han satisfecho todas las necesidades.",
+                "feedback": "Una buena información puede coexistir con la falta de recursos."
+              },
+              {
+                "label": "El programa carece de valor.",
+                "feedback": "El resultado puede revelar una fortaleza de la información y una debilidad del acceso."
+              },
+              {
+                "label": "Presentar la mejora y las carencias como resultados distintos.",
+                "feedback": "Esto permite estudiar qué componentes del apoyo siguen sin funcionar."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué condiciones reales, recursos disponibles y experiencias deben distinguirse?",
+          "¿Qué condiciones prácticas siguen sin aclararse en la descripción?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_krisetrygghet_transfer_01",
+          "prompt": "Una organización abre un programa de apoyo, pero desconoce quién tiene acceso efectivo. ¿Qué debe evaluarse?",
+          "options": [
+            "El acceso, la protección efectiva y la seguridad percibida como aspectos diferentes.",
+            "Solo que el programa se ha creado.",
+            "Solo el número de anuncios sobre el programa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Correcto. El acceso, la protección efectiva y la seguridad percibida son aspectos distintos. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión que el ejemplo no respalda suficientemente. Hay que distinguir el acceso, la protección efectiva y la seguridad percibida.",
+            "Esta opción extrae una conclusión que el ejemplo no respalda suficientemente. Hay que distinguir el acceso, la protección efectiva y la seguridad percibida."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_krisetrygghet_critical_01",
+          "prompt": "Un centro de crisis informa de una alta satisfacción entre sus usuarios, pero muchos usuarios potenciales nunca pudieron acceder. ¿Con qué debe complementarse la evaluación?",
+          "options": [
+            "Más mediciones de satisfacción únicamente entre los mismos usuarios.",
+            "Un análisis de las barreras de acceso, de quién recibió ayuda y de las condiciones de protección.",
+            "Un cálculo de los horarios de apertura como única medida de seguridad."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsidera la limitación del estudio. La satisfacción de los usuarios actuales no informa por sí sola de las necesidades no atendidas ni de la protección efectiva.",
+            "La satisfacción de los usuarios actuales no informa por sí sola de las necesidades no atendidas ni de la protección efectiva.",
+            "Reconsidera la limitación del estudio. La satisfacción de los usuarios actuales no informa por sí sola de las necesidades no atendidas ni de la protección efectiva."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "pasientrolle_medvirkning_historie",
+      "title": "El papel del paciente, sus derechos y su participación",
+      "goal": "Distinguir la información formal, las decisiones documentadas y la participación experimentada.",
+      "case": "Un investigador ficticio compara los planes de tratamiento con entrevistas sobre cómo vivieron los pacientes su participación en las decisiones.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué pueden aclarar las decisiones documentadas y las entrevistas con pacientes?",
+          "options": [
+            "Que todos vivieron las decisiones de la misma manera.",
+            "Distintas dimensiones de la participación.",
+            "Que los planes siempre producen buenos resultados terapéuticos."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las experiencias pueden variar.",
+            "La documentación y la participación percibida son fuentes de conocimiento diferentes.",
+            "Un plan por sí solo no demuestra la eficacia del tratamiento."
+          ]
+        },
+        {
+          "prompt": "¿Qué implica la participación según el contenido de esta materia?",
+          "options": [
+            "Solo que el paciente recibe un folleto.",
+            "Que un paciente representa a todos los demás.",
+            "Más que información: la experiencia y la participación del paciente son relevantes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La información por sí sola no demuestra una participación efectiva.",
+            "Un único relato no puede representar a todos.",
+            "El paciente es titular de derechos y fuente de conocimiento sobre su propio proceso."
+          ]
+        },
+        {
+          "prompt": "¿Cómo debe evaluarse si funciona un procedimiento?",
+          "options": [
+            "Estudiar por separado la práctica, la experiencia de los pacientes y los resultados pertinentes.",
+            "Suponer que funciona porque está descrito formalmente.",
+            "Utilizar un modelo como prueba de todos los resultados."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Distintas preguntas requieren fuentes pertinentes.",
+            "Hay que distinguir los objetivos formales de la práctica real.",
+            "Un modelo conceptual no puede determinar por sí solo la eficacia."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Del papel de receptor a la colaboración",
+            "paragraphs": [
+              "El papel del paciente se ha entendido de maneras distintas a lo largo de la historia de las disciplinas y las instituciones. Parsons analizó el rol de enfermo a la luz de las expectativas sociales, mientras que los trabajos posteriores sobre la toma de decisiones compartida destacan cómo los conocimientos profesionales, las alternativas y los objetivos personales pueden formar parte de una decisión.",
+              "Estas perspectivas surgieron en contextos históricos y médicos específicos. Pueden utilizarse para examinar la distribución de roles, pero no para afirmar que todos los pacientes del pasado eran pasivos o que todos los servicios actuales garantizan una participación efectiva."
+            ]
+          },
+          {
+            "title": "Tres dimensiones de la participación",
+            "paragraphs": [
+              "Las oportunidades formales de participar, la influencia efectiva en una decisión y la experiencia de sentirse escuchado son analíticamente distintas. Un plan firmado documenta un paso del proceso de decisión, pero no indica necesariamente cómo transcurrió la conversación.",
+              "En un caso ficticio, pueden presentarse varias alternativas sin que la persona sienta que ha comprendido las diferencias. El investigador puede examinar por separado los pasos documentados de la decisión y los relatos de los participantes para esclarecer ambos aspectos."
+            ]
+          },
+          {
+            "title": "De la experiencia a la evaluación",
+            "paragraphs": [
+              "Las entrevistas cualitativas pueden aportar conocimientos sobre cómo experimentan las personas la colaboración. Los estudios de historias clínicas pueden mostrar lo documentado, mientras que los cuestionarios permiten identificar patrones en grupos más amplios. Ningún método responde por sí solo a todas las preguntas sobre la participación.",
+              "Para estudiar si una nueva herramienta de decisión influye en los resultados terapéuticos, se necesita un diseño que evalúe explicaciones alternativas y sesgos de selección. La tarea trata del análisis académico de la participación, no de decisiones jurídicas o clínicas sobre personas concretas."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behandling_omsorg_relationshistorie",
+        "shared": "Ambas perspectivas examinan la calidad de los servicios sanitarios, entre otras cosas cómo se trata a las personas y cómo se organiza la colaboración.",
+        "difference": "La perspectiva de los cuidados estudia, entre otros aspectos, la ayuda práctica, la relación y la continuidad. La perspectiva de la participación examina la información comprensible, los objetivos personales y la influencia en las decisiones.",
+        "synthesis": "Un servicio puede ofrecer una buena continuidad sin dar a la persona suficiente influencia sobre el contenido de la atención. A la inversa, una buena conversación para decidir puede ir seguida de una falta de seguimiento. Deben estudiarse ambas dimensiones de la calidad.",
+        "question": "Se ha firmado y ejecutado un plan de seguimiento. ¿Qué información falta para valorar la participación efectiva?",
+        "model_answer": "Investiga qué alternativas se presentaron, si la información era comprensible y cómo influyeron los objetivos y deseos de la persona en la decisión. La ejecución del plan y la influencia percibida son medidas diferentes."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "¿Quién pudo decidir?",
+        "stages": [
+          {
+            "evidence": "Un centro de atención ficticio documenta planes firmados, pero no ha investigado cómo se tomaron las decisiones.",
+            "prompt": "¿Qué debería añadir el investigador?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Entrevistas sobre las alternativas, la comprensión y la influencia efectiva.",
+                "feedback": "Esto permite estudiar la participación más allá de la documentación de un plan."
+              },
+              {
+                "label": "Más copias de los planes firmados.",
+                "feedback": "La cantidad de documentos no aporta necesariamente conocimientos nuevos sobre el proceso de decisión."
+              },
+              {
+                "label": "Solo la percepción del personal sobre las reuniones.",
+                "feedback": "Es pertinente, pero no puede sustituir la perspectiva del usuario."
+              }
+            ]
+          },
+          {
+            "evidence": "Una persona relata que la información era clara, pero que sus deseos no influyeron en la decisión.",
+            "prompt": "¿Qué muestra el ejemplo?",
+            "best": 1,
+            "options": [
+              {
+                "label": "La participación fue necesariamente plena.",
+                "feedback": "La información comprensible no equivale a una influencia efectiva."
+              },
+              {
+                "label": "La información y la influencia en las decisiones deben estudiarse por separado.",
+                "feedback": "Esto ofrece una visión más precisa de las dimensiones de la participación que se han respetado."
+              },
+              {
+                "label": "Toda la documentación carece de valor.",
+                "feedback": "La documentación puede aclarar los pasos formales, aunque no abarque todas las experiencias."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué diferencia había entre recibir información y tener una influencia efectiva?",
+          "¿Qué alternativas y objetivos se discutieron realmente?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_medvirkning_transfer_01",
+          "prompt": "Un hospital proporciona información escrita antes de una elección. ¿Qué se necesita para estudiar la participación más allá de eso?",
+          "options": [
+            "Solo confirmar que se imprimió la hoja informativa.",
+            "Datos sobre la participación efectiva y sobre cómo percibió el paciente su influencia.",
+            "Suponer que la información otorga influencia automáticamente."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión que el ejemplo no respalda suficientemente. Se necesitan datos sobre la participación efectiva y la influencia percibida por el paciente.",
+            "Correcto. Se necesitan datos sobre la participación efectiva y sobre cómo percibió el paciente su influencia. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión que el ejemplo no respalda suficientemente. Se necesitan datos sobre la participación efectiva y la influencia percibida por el paciente."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_medvirkning_critical_01",
+          "prompt": "Un proyecto observa que casi todas las historias clínicas contienen el consentimiento documentado. ¿Qué se necesita para estudiar la participación efectiva?",
+          "options": [
+            "Utilizar el consentimiento registrado como medida completa de la influencia.",
+            "Contar cuántas páginas de información recibieron los pacientes.",
+            "Investigar qué alternativas se ofrecieron realmente y cómo vivieron los pacientes su participación."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera la limitación del estudio. La documentación de las decisiones, la comprensión y la influencia percibida esclarecen distintas dimensiones de la participación.",
+            "Reconsidera la limitación del estudio. La documentación de las decisiones, la comprensión y la influencia percibida esclarecen distintas dimensiones de la participación.",
+            "La documentación de las decisiones, la comprensión y la influencia percibida esclarecen distintas dimensiones de la participación."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
