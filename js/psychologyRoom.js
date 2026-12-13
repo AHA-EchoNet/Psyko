@@ -389,6 +389,7 @@
         else if (target === "research-academy") renderAcademyResearch();
         else if (target === "research-capstone") renderAcademyResearchCapstone();
         else if (target === "research-lab") renderAcademyResearchLab();
+        else if (target === "research-analysis") renderAcademyResearchAnalysis();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -4185,7 +4186,248 @@
     document.querySelector("[data-rl-exam]")?.addEventListener("click",()=>renderAcademyExam(academyResearchLabExam(),"research-lab"));
     update();
   }
+  function researchAnalysisDescribe(values){
+    if(!Array.isArray(values)||values.length<2||!values.every(Number.isFinite))return null;
+    const n=values.length,mean=values.reduce((s,v)=>s+v,0)/n,ss=values.reduce((s,v)=>s+(v-mean)**2,0),sorted=[...values].sort((a,b)=>a-b);
+    return {n,mean,sd:Math.sqrt(ss/(n-1)),median:n%2?sorted[(n-1)/2]:(sorted[n/2-1]+sorted[n/2])/2,ss};
+  }
+  function researchAnalysisRegression(x,y){
+    const a=researchAnalysisDescribe(x),b=researchAnalysisDescribe(y);
+    if(!a||!b||a.n!==b.n||a.ss<=0||b.ss<=0)return null;
+    const cross=x.reduce((s,v,i)=>s+(v-a.mean)*(y[i]-b.mean),0);
+    const slope=cross/a.ss,intercept=b.mean-slope*a.mean,r=Math.max(-1,Math.min(1,cross/Math.sqrt(a.ss*b.ss)));
+    return {slope,intercept,r,r2:r*r};
+  }
+  function researchAnalysisPairs(n,slope,noise,seed){
+    if(![20,40,80].includes(n)||![-1,0,1].includes(slope)||![0,1,3].includes(noise)||![1,2,3,4,5].includes(seed))return null;
+    let state=seed>>>0;
+    const uniform=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return (state+.5)/4294967296;};
+    const normal=()=>Math.sqrt(-2*Math.log(uniform()))*Math.cos(2*Math.PI*uniform());
+    const x=Array.from({length:n},(_,i)=>-3+6*i/(n-1)),y=x.map(v=>10+slope*v+noise*normal());
+    return {x,y,fit:researchAnalysisRegression(x,y)};
+  }
+  function researchAnalysisTwoSidedP(z){
+    if(!Number.isFinite(z))return null;
+    // Standard normal tail approximation (absolute error below 1e-7).
+    const x=Math.abs(z),t=1/(1+0.2316419*x),poly=t*(0.319381530+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));
+    return Math.min(1,Math.max(0,2*Math.exp(-x*x/2)/Math.sqrt(2*Math.PI)*poly));
+  }
+  function researchAnalysisGroups(a,b,sigma){
+    const x=researchAnalysisDescribe(a),y=researchAnalysisDescribe(b);
+    if(!x||!y||!Number.isFinite(sigma)||sigma<=0)return null;
+    const difference=y.mean-x.mean,pooledSD=Math.sqrt((x.ss+y.ss)/(x.n+y.n-2)),se=sigma*Math.sqrt(1/x.n+1/y.n),z=difference/se;
+    return {x,y,difference,pooledSD,d:pooledSD>0?difference/pooledSD:null,z,p:researchAnalysisTwoSidedP(z),lower:difference-1.959963984540054*se,upper:difference+1.959963984540054*se};
+  }
+  function researchAnalysisHistogram(a,b){
+    if(!researchAnalysisDescribe(a)||!researchAnalysisDescribe(b))return null;
+    const min=Math.min(...a,...b),max=Math.max(...a,...b),lo=min===max?min-.5:min,hi=min===max?max+.5:max,width=(hi-lo)/8;
+    const counts=values=>{const bins=Array(8).fill(0);values.forEach(v=>bins[Math.min(7,Math.max(0,Math.floor((v-lo)/width)))]++);return bins;};
+    return {lo,hi,width,a:counts(a),b:counts(b)};
+  }
+  function academyResearchAnalysisExam(){return {
+  "id": "research_analysis_v1",
+  "research": "analysis_workshop",
+  "title": "Statistisk analyseverksted",
+  "questions": [
+    {
+      "id": "research_analysis_1",
+      "module_id": "metode",
+      "stage": "Korrelasjon",
+      "prompt": "Korrelasjon – Hva betyr Pearsons r = −0,8 i et datasett?",
+      "options": [
+        "En sterk negativ lineær sammenheng i materialet.",
+        "En reduksjon på nøyaktig 80 prosent.",
+        "At X nødvendigvis forårsaker Y."
+      ],
+      "correct": 0,
+      "feedback": [
+        "r beskriver retning og styrke av lineær samvariasjon.",
+        "r er en enhetsløs korrelasjon, ikke prosentvis endring.",
+        "Korrelasjon etablerer ikke årsak."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_2",
+      "module_id": "metode",
+      "stage": "Regresjon",
+      "prompt": "Regresjon – En enkel regresjon gir y = 10 + 2x. Hva betyr helningen?",
+      "options": [
+        "Hvert observert y er nøyaktig dobbelt så stort som x.",
+        "Predikert y øker med to enheter når x øker med én enhet.",
+        "Korrelasjonen er 2."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Regresjonen beskriver prediksjoner, ikke nødvendigvis alle observasjoner.",
+        "Helningen uttrykker endring i predikert y per x-enhet.",
+        "Pearsons r ligger mellom −1 og 1."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_3",
+      "module_id": "metode",
+      "stage": "Forklaringsgrad",
+      "prompt": "Forklaringsgrad – I en enkel lineær regresjon med konstantledd er r = −0,5. Hva er R²?",
+      "options": [
+        "−0,25.",
+        "0,50.",
+        "0,25."
+      ],
+      "correct": 2,
+      "feedback": [
+        "R² er ikke negativ i denne modellen.",
+        "r er ikke R².",
+        "Kvadrering gir 0,25, andelen observert variasjon som modellen beskriver."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_4",
+      "module_id": "metode",
+      "stage": "Effektstørrelse",
+      "prompt": "Effektstørrelse – To grupper har gjennomsnitt 12 og 15 og samlet standardavvik 4. Hva er Cohens d for tiltak minus kontroll?",
+      "options": [
+        "3,0.",
+        "0,75.",
+        "1,33."
+      ],
+      "correct": 1,
+      "feedback": [
+        "3 er den ustandardiserte differansen.",
+        "(15 − 12)/4 = 0,75.",
+        "Dette er omtrent den omvendte brøken."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_5",
+      "module_id": "metode",
+      "stage": "Hypotesetesting",
+      "prompt": "Hypotesetesting – En forhåndsdefinert tosidig z-test med gyldige modellantakelser gir p = 0,03. Hva betyr dette?",
+      "options": [
+        "Nullhypotesen har 3 prosent sannsynlighet for å være sann.",
+        "Tiltaket er praktisk viktig.",
+        "Under nullhypotesen er sannsynligheten for en minst like ekstrem absolutt z-verdi 0,03."
+      ],
+      "correct": 2,
+      "feedback": [
+        "p er ikke sannsynligheten for hypotesen.",
+        "Praktisk betydning krever vurdering av effekt og kontekst.",
+        "Dette er den tosidige p-verdiens definisjon."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_6",
+      "module_id": "metode",
+      "stage": "Fordeling",
+      "prompt": "Fordeling – Hvorfor bør to histogrammer bruke felles intervallgrenser når gruppenes fordelinger sammenlignes?",
+      "options": [
+        "For å gjøre frekvenser ved samme verdier sammenlignbare.",
+        "For å tvinge gruppene til å få samme gjennomsnitt.",
+        "For å bevise normalfordeling."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Felles klasser gjør direkte sammenligning mulig; ulikt n krever også oppmerksomhet på relative frekvenser.",
+        "Binning endrer ikke rådataenes gjennomsnitt.",
+        "Et histogram kan ikke bevise en fordelingsmodell."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_7",
+      "module_id": "metode",
+      "stage": "Konstante data",
+      "prompt": "Konstante data – Alle observerte y-verdier er 10, mens x varierer. Hvordan bør Pearson-korrelasjonen rapporteres?",
+      "options": [
+        "Som +1.",
+        "Som 0 med sikkerhet.",
+        "Som udefinert fordi y mangler variasjon."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ingen positiv perfekt lineær samvariasjon kan beregnes.",
+        "Null korrelasjon og udefinert korrelasjon er forskjellige.",
+        "Standardavviket til y er null, så korrelasjonens nevner er null."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_8",
+      "module_id": "metode",
+      "stage": "Nullhypotese",
+      "prompt": "Nullhypotese – En tosidig test gir p = 0,20. Hva er korrekt når alfa = 0,05?",
+      "options": [
+        "Nullhypotesen er bevist.",
+        "Nullhypotesen forkastes ikke; effektestimat og usikkerhet bør fortsatt vurderes.",
+        "Studien viser at effekten er praktisk stor."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Manglende forkastning er ikke bevis for null.",
+        "Beslutningen må skilles fra effekten og evidensstyrken.",
+        "p alene angir ikke praktisk betydning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_9",
+      "module_id": "metode",
+      "stage": "Modellantakelser",
+      "prompt": "Modellantakelser – Analyseverkstedets z-test bruker kjent standardavvik. Hvordan bør metoden overføres til en virkelig studie der standardavviket er ukjent?",
+      "options": [
+        "Vurder design og antakelser og bruk en egnet metode som tar høyde for estimert varians, for eksempel Welchs t-test ved uavhengige grupper.",
+        "Bruk alltid den samme z-testen og sett standardavviket til 4.",
+        "Erstatt alle analyser med korrelasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Valg av metode må passe data, design og usikkerhet.",
+        "Et vilkårlig kjent standardavvik gir feil inferens.",
+        "Korrelasjon besvarer ikke nødvendigvis spørsmålet om gruppedifferanse."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchAnalysisStatus(lab,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_analysis_v1"&&exam.research==="analysis_workshop"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&lab?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchAnalysisStatus(){return academyResearchAnalysisStatus(getAcademyResearchLabStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchAnalysisExam());}
+  function renderAcademyResearchAnalysis(){
+    const status=getAcademyResearchAnalysisStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-analysis-detail><h3>Statistisk analyseverksted</h3><p>To separate, fiktive datasett i vilkårlige enheter. Ingen empiriske resultater eller personlige målinger. Undervisningsutkast.</p><div class="lab-controls"><label>Antall observasjoner per gruppe og i pardatasettet<select data-ra-n><option>20</option><option selected>40</option><option>80</option></select></label><label>Replikasjon<select data-ra-seed><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div><section><h4>Korrelasjon og regresjon</h4><div class="lab-controls"><label>Helning i modellen<select data-ra-slope><option>-1</option><option>0</option><option selected>1</option></select></label><label>Støyens standardavvik<select data-ra-noise><option>0</option><option selected>1</option><option>3</option></select></label></div><p data-ra-fit aria-live="polite"></p><div data-ra-scatter></div><p>X er fast fordelt fra −3 til 3. Y = 10 + helning × X + normalfordelt støy. r og R² beskriver det genererte materialet; korrelasjon alene etablerer ikke årsak. Ved konstant Y er r og R² udefinert; verkstedet viser da ingen regresjonsresultater.</p></section><section><h4>Gruppeanalyse og hypotesetesting</h4><div class="lab-controls"><label>Direkte effekt<select data-ra-effect><option>0</option><option selected>2</option><option>4</option></select></label><label>Kjent standardavvik<select data-ra-sigma><option>2</option><option selected>4</option><option>6</option></select></label><label>Signifikansnivå<select data-ra-alpha><option selected>0.05</option><option>0.01</option></select></label></div><p data-ra-stats aria-live="polite"></p><div data-ra-hist></div><p>Cohens d = observert differanse / samlet estimert standardavvik. Tosidig z-test av lik forventning bruker modellens kjente standardavvik og uavhengige normalfordelte observasjoner. 95 % intervall er fast uansett valgt alfa. Ved ukjent varians kreves en annen egnet metode. p er ikke sannsynligheten for at nullhypotesen er sann. Histogrammet bruker felles klassegrenser og like gruppestørrelser.</p></section><details><summary>Vis simulerte rådata</summary><p data-ra-pairs></p><p data-ra-groups></p></details><p>Ingen rådata eller innstillinger lagres.</p><button type="button" class="psychology-room-primary" data-ra-exam>${status.passed?"Repeter analyseprøven →":"Start analyseprøven →"}</button>${status.passed?'<p data-ra-proof>Analysemerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    const get=k=>Number(document.querySelector("[data-ra-"+k+"]").value);
+    const f=v=>v===null?"udefinert":v.toFixed(3).replace(".",",");
+    const pv=v=>v<.001?"under 0,001":f(v);
+    function update(){
+      const n=get("n"),seed=get("seed"),p=researchAnalysisPairs(n,get("slope"),get("noise"),seed),raw=researchLabModel(n,get("effect"),get("sigma"),0,seed),g=researchAnalysisGroups(raw.control,raw.treatment,raw.sigma),h=researchAnalysisHistogram(raw.control,raw.treatment);
+      document.querySelector("[data-ra-fit]").textContent=p.fit?"r = "+f(p.fit.r)+" · R² = "+f(p.fit.r2)+" · helning = "+f(p.fit.slope)+" · konstantledd = "+f(p.fit.intercept):"Konstant Y: korrelasjon og R² udefinert.";
+      const yl=Math.min(...p.y)-.5,yh=Math.max(...p.y)+.5,px=x=>35+(x+3)/6*265,py=y=>145-(y-yl)/(yh-yl)*125;
+      document.querySelector("[data-ra-scatter]").innerHTML=`<svg viewBox="0 0 340 180" style="width:100%;max-width:520px" role="img" aria-label="Punktdiagram av fiktive X og Y verdier"><path d="M35 20 V145 H300" stroke="currentColor" fill="none"/><text x="35" y="163" font-size="11" fill="currentColor">−3</text><text x="290" y="163" font-size="11" fill="currentColor">3</text><text x="308" y="145" font-size="11" fill="currentColor">X</text><text x="18" y="15" font-size="11" fill="currentColor">Y</text>${p.x.map((x,i)=>`<circle cx="${px(x)}" cy="${py(p.y[i])}" r="2.5" fill="#548ac9"/>`).join("")}${p.fit?`<line x1="35" y1="${py(p.fit.intercept-3*p.fit.slope)}" x2="300" y2="${py(p.fit.intercept+3*p.fit.slope)}" stroke="#b77928" stroke-width="2"/>`:""}</svg>`;
+      document.querySelector("[data-ra-stats]").textContent="Kontroll M = "+f(g.x.mean)+", SD = "+f(g.x.sd)+" · Tiltak M = "+f(g.y.mean)+", SD = "+f(g.y.sd)+" · Differanse = "+f(g.difference)+" · d = "+f(g.d)+" · z = "+f(g.z)+" · p = "+pv(g.p)+" · 95 % KI "+f(g.lower)+" til "+f(g.upper)+" · "+(g.p<get("alpha")?"Forkast H₀":"Ikke forkast H₀");
+      const top=Math.max(1,...h.a,...h.b);
+      document.querySelector("[data-ra-hist]").innerHTML=`<svg viewBox="0 0 340 170" style="width:100%;max-width:520px" role="img" aria-label="Histogram, felles intervaller, kontroll og tiltak"><path d="M30 20 V125 H318" stroke="currentColor" fill="none"/>${h.a.map((v,i)=>`<rect x="${31+i*36}" y="${125-v/top*100}" width="16" height="${v/top*100}" fill="#548ac9"/><rect x="${47+i*36}" y="${125-h.b[i]/top*100}" width="16" height="${h.b[i]/top*100}" fill="#b77928"/>`).join("")}<text x="30" y="142" font-size="10" fill="currentColor">${f(h.lo)}</text><text x="318" y="142" text-anchor="end" font-size="10" fill="currentColor">${f(h.hi)}</text><text x="30" y="12" font-size="10" fill="currentColor">${top}</text><rect x="30" y="153" width="10" height="10" fill="#548ac9"/><text x="44" y="162" font-size="10" fill="currentColor">Kontroll</text><rect x="130" y="153" width="10" height="10" fill="#b77928"/><text x="144" y="162" font-size="10" fill="currentColor">Tiltak</text></svg>`;
+      document.querySelector("[data-ra-pairs]").textContent=p.x.map((x,i)=>"("+f(x)+"; "+f(p.y[i])+")").join(" ");
+      document.querySelector("[data-ra-groups]").textContent="Kontroll: "+raw.control.map(f).join("; ")+" · Tiltak: "+raw.treatment.map(f).join("; ");
+    }
+    document.querySelectorAll("[data-research-analysis-detail] select").forEach(s=>s.addEventListener("change",update));
+    document.querySelector("[data-ra-exam]")?.addEventListener("click",()=>renderAcademyExam(academyResearchAnalysisExam(),"research-analysis"));
+    update();
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="analysis_workshop")return exam.id===academyResearchAnalysisExam().id&&getAcademyResearchAnalysisStatus().unlocked;
     if(exam.research==="advanced_lab")return exam.id===academyResearchLabExam().id&&getAcademyResearchLabStatus().unlocked;
     if(exam.research==="capstone")return exam.id===academyResearchCapstone().id&&getAcademyResearchCapstoneStatus().unlocked;
     return getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked);
@@ -4201,9 +4443,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-analysis]")?.addEventListener("click",renderAcademyResearchAnalysis);
     document.querySelector("[data-open-research-lab]")?.addEventListener("click",renderAcademyResearchLab);
     document.querySelector("[data-open-research-capstone]")?.addEventListener("click",renderAcademyResearchCapstone);
     document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
@@ -5611,9 +5854,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -7557,6 +7800,7 @@
     getAcademyResearchStatus,
     getAcademyResearchCapstoneStatus,
     getAcademyResearchLabStatus,
+    getAcademyResearchAnalysisStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

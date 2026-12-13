@@ -505,3 +505,24 @@ test('advanced research laboratory reproduces data and tests model parameters an
  assert.equal(status({passed:true},modules,[pass],e).passed,true);
  assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('statistical analysis workshop validates regression, group inference, histogram and award gating',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchAnalysisDescribe('),end=source.indexOf('  function getAcademyResearchAnalysisStatus(',start);
+ const {describe,reg,pairs,pvalue,groups,hist,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({describe:researchAnalysisDescribe,reg:researchAnalysisRegression,pairs:researchAnalysisPairs,pvalue:researchAnalysisTwoSidedP,groups:researchAnalysisGroups,hist:researchAnalysisHistogram,exam:academyResearchAnalysisExam,status:academyResearchAnalysisStatus})');
+ const close=(a,b,t=1e-9)=>assert.ok(Math.abs(a-b)<t);
+ for(const n of [20,40,80])for(const slope of [-1,0,1])for(const noise of [0,1,3])for(const seed of [1,2,3,4,5]){
+   const r=pairs(n,slope,noise,seed);assert.equal(r.x.length,n);assert.equal(r.y.length,n);assert.equal(JSON.stringify(r),JSON.stringify(pairs(n,slope,noise,seed)));
+   if(noise===0&&slope===0)assert.equal(r.fit,null);else{assert.ok(Math.abs(r.fit.r)<=1);close(r.fit.r2,r.fit.r**2);}
+   if(noise===0&&slope!==0){close(r.fit.slope,slope);close(r.fit.r,slope);}
+ }
+ assert.equal(reg([1,1],[2,3]),null);assert.equal(describe([1]),null);assert.equal(pairs(3,1,1,1),null);
+ const g=groups([8,12,16],[11,15,19],4);close(g.d,.75);close(g.difference,3);close(pvalue(1.959963984540054),.05,1e-6);close(pvalue(-2),pvalue(2));assert.ok(pvalue(3)<pvalue(2));
+ assert.equal(groups([1,2],[2,3],0),null);assert.equal(groups([1,1],[2,2],4).d,null);
+ const h=hist([1,2,3],[2,3,4]);assert.equal(h.a.reduce((s,v)=>s+v,0),3);assert.equal(h.b.reduce((s,v)=>s+v,0),3);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);assert.equal(new Set(e.questions.map(q=>q.id)).size,9);
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
