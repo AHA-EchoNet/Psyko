@@ -3868,6 +3868,23 @@
           ],
           "source_module_id": "fordypning_psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_transfer_02",
+          "prompt": "A randomized study finds better outcomes for psychodynamic treatment than for a waiting list. What does this most directly support?",
+          "options": [
+            "All psychoanalytic interpretations of dreams are correct.",
+            "One specific unconscious conflict explains all changes.",
+            "An outcome difference between the conditions studied."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Treatment effectiveness does not directly test every historical theory.",
+            "Separate studies are needed to distinguish mechanisms.",
+            "An outcome study can support a difference without resolving the historical theory of mechanisms."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3886,6 +3903,98 @@
             "Empirical treatment effectiveness and evidence for historical theoretical assumptions are different questions."
           ],
           "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_02",
+          "prompt": "A historical case description includes only events supporting the therapist's preferred interpretation. What is particularly weakened?",
+          "options": [
+            "The ability to assess alternative explanations and selective reporting.",
+            "The ability to use the text as a source on the therapist's ideas.",
+            "The ability to identify the therapist's preferred theory."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Selection makes it difficult to test interpretations against competing hypotheses.",
+            "The text can still illuminate the tradition's ideas.",
+            "A clear interpretation can be identified even when evidence is limited."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_03",
+          "prompt": "Two interpretations of a fictional dream are consistent with the narrative. What would make them more empirically testable?",
+          "options": [
+            "Choose the most detailed interpretation without new observations.",
+            "Specify in advance distinct observations that would support or challenge each interpretation.",
+            "Adapt both interpretations so every possible observation confirms them."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Detail alone does not distinguish explanations.",
+            "Different predictions and possible counterevidence make hypotheses more testable.",
+            "If every outcome counts as confirmation, hypotheses become difficult to test."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_psykoanalyse_comparison_01",
+          "prompt": "A fictional participant overlooks information that may be emotionally significant and difficult to perceive under time pressure. What distinguishes the explanatory questions of the two traditions?",
+          "options": [
+            "Inattention necessarily demonstrates unconscious conflict.",
+            "A psychoanalytic conflict interpretation and a cognitive attention hypothesis need their own testable predictions.",
+            "Cognitive psychology assumes all mental processes are consciously accessible."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A cognitive finding does not prove a particular conflict mechanism.",
+            "The same observation can fit different mechanisms without establishing either.",
+            "Cognitive research includes processes that are not consciously reported."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_02",
+          "prompt": "In a controlled experiment, attentional load reduces memory equally for neutral and emotional material. What does this most directly support?",
+          "options": [
+            "All psychoanalytic hypotheses about unconscious processes are disproved.",
+            "A task-dependent attentional explanation, without specific support for a conflict interpretation of the difference.",
+            "Equal memory differences prove unconscious conflict."
+          ],
+          "correct": 1,
+          "feedback": [
+            "One study cannot reject every hypothesis in a tradition.",
+            "The experiment tests a limited cognitive hypothesis; a conflict mechanism needs separate evidence.",
+            "The result does not identify a conflict mechanism."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_03",
+          "prompt": "A clinical interpretation inspires a hypothesis that emotionally significant cues affect attention. How can cognitive research contribute?",
+          "options": [
+            "Treat every memory error as confirmation of the interpretation.",
+            "Replace a testable hypothesis with the researcher's judgement of unconscious motives.",
+            "Operationalize significance independently, specify distinct predictions for alternative explanations and test attention and memory."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Errors may arise from several processes.",
+            "The researcher's interpretation is not independent empirical confirmation.",
+            "Interpretations can inspire tests, but proposed mechanisms must be distinguished from alternatives."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
