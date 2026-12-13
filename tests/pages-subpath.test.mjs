@@ -186,6 +186,15 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
       await localeFailure.locator('[data-theory-locale="es"]').waitFor();
       assert.equal(await localeFailure.locator('[data-theory-id]').count(),35);
 
+      await localeFailure.route('**/locales/es/academy-modules.json',route=>route.fulfill({status:404,body:'not found'}));
+      await localeFailure.locator('[data-psych-nav="academy"]').click();
+      await localeFailure.locator('[data-academy-locale-error="es"]').waitFor();
+      assert.equal(await localeFailure.locator('[data-academy-module]').count(),35);
+      assert.equal(await localeFailure.locator('[data-academy-locale]').count(),0);
+      await localeFailure.unroute('**/locales/es/academy-modules.json');
+      await localeFailure.locator('[data-psych-nav="academy"]').click();
+      await localeFailure.locator('[data-academy-locale="es"] [data-academy-module="metode"]').waitFor();
+      assert.equal(await localeFailure.locator('[data-academy-module]').count(),35);
       await localeFailure.route('**/locales/es/phenomena-batch-02.json',route=>route.fulfill({status:404,body:'not found'}));
       await localeFailure.locator('[data-psych-nav="phenomena"]').click();
       await localeFailure.locator('[data-phenomenon-locale-error="es"]').waitFor();
