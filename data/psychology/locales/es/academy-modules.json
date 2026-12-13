@@ -5326,6 +5326,23 @@
           ],
           "source_module_id": "fordypning_krisetrygghet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_transfer_02",
+          "prompt": "Un centro de ayuda proporciona información correcta sobre un lugar seguro, pero no hay transporte hasta allí. ¿Cómo debe evaluarse la situación?",
+          "options": [
+            "Registrar la información distribuida como prueba de seguridad física.",
+            "Distinguir la información de la posibilidad práctica de acceder a una protección efectiva.",
+            "Medir la satisfacción con la información como único criterio de acceso."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La información puede ser útil aunque la protección no sea accesible.",
+            "La protección efectiva y el acceso práctico deben investigarse por separado.",
+            "La satisfacción no indica si se ha resuelto la barrera de transporte."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5344,6 +5361,98 @@
             "Reconsidera la limitación del estudio. La satisfacción de los usuarios actuales no informa por sí sola de las necesidades no atendidas ni de la protección efectiva."
           ],
           "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_02",
+          "prompt": "Una intervención se basa en principios recomendados de apoyo psicosocial. Un informe afirma que esto basta para demostrar su eficacia local. ¿Cuál es la objeción?",
+          "options": [
+            "Las recomendaciones profesionales carecen de valor para planificar servicios.",
+            "Las recomendaciones fundamentan el marco de la intervención, pero deben estudiarse su ejecución y los resultados locales.",
+            "La eficacia local puede determinarse contando los principios mencionados en el informe."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las recomendaciones pueden orientar la práctica sin constituir un estudio local de eficacia.",
+            "Las orientaciones y la evaluación empírica responden a preguntas distintas.",
+            "El número de principios mencionados no mide los resultados efectivos."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_03",
+          "prompt": "Una evaluación encuentra una seguridad percibida elevada en un servicio de ayuda ficticio, pero carece de datos sobre la protección efectiva. ¿A qué debería limitarse la conclusión?",
+          "options": [
+            "A afirmar que se han eliminado todos los peligros pertinentes.",
+            "A afirmar que la seguridad percibida es irrelevante al estudiar la protección.",
+            "A la seguridad declarada por los participantes, mientras que la protección efectiva debe investigarse por separado."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El autoinforme no documenta por sí solo las condiciones externas de seguridad.",
+            "La experiencia es pertinente, pero no sustituye los datos de protección.",
+            "La experiencia y la seguridad efectiva son dimensiones de evaluación distintas."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_krisetrygghet_comparison_01",
+          "prompt": "Tras un fenómeno natural ficticio, el municipio abre varios centros de ayuda. ¿Qué preguntas diferentes pueden esclarecer la investigación sobre crisis colectivas y la perspectiva de la seguridad?",
+          "options": [
+            "La investigación sobre crisis colectivas puede estudiar trayectorias institucionales e individuales, mientras que la perspectiva de la seguridad puede examinar la protección y la seguridad percibida.",
+            "El número de centros abiertos mide exhaustivamente tanto la evolución de la comunidad como la seguridad individual.",
+            "La perspectiva de la seguridad vuelve irrelevante el acceso institucional."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los niveles pueden estudiarse conjuntamente sin equiparar cobertura formal, protección efectiva y experiencia.",
+            "Abrir centros no documenta por sí solo la seguridad ni los resultados individuales.",
+            "El acceso a la ayuda también es relevante para la seguridad efectiva."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_02",
+          "prompt": "Tras un fenómeno natural, los registros municipales muestran igual cobertura de servicios en dos zonas, pero sus habitantes comunican distinta seguridad y diferentes obstáculos de transporte. ¿Qué pueden esclarecer las perspectivas?",
+          "options": [
+            "La misma cobertura demuestra que todos los habitantes tienen idénticas condiciones de seguridad.",
+            "Una seguridad percibida diferente demuestra que todos los registros municipales son erróneos.",
+            "La misma cobertura formal puede coexistir con distinto acceso efectivo y seguridad percibida; los niveles deben analizarse por separado."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La oferta formal no informa por sí sola del acceso individual ni del peligro.",
+            "Los registros y los datos experienciales pueden ser correctos sin medir lo mismo.",
+            "La investigación sobre crisis colectivas y la perspectiva de la seguridad esclarecen aspectos distintos pero relacionados."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_03",
+          "prompt": "¿Cómo puede un municipio ficticio evaluar si el restablecimiento del transporte tras un fenómeno natural contribuye a la seguridad mediante un mejor acceso a la ayuda?",
+          "options": [
+            "Seguir a lo largo del tiempo la cobertura del transporte, el uso efectivo de servicios, las condiciones de seguridad pertinentes y las experiencias de los habitantes, considerando otros cambios simultáneos.",
+            "Utilizar el número de carreteras reabiertas como medida directa de la seguridad de todos los habitantes.",
+            "Medir la seguridad solo entre usuarios de los servicios de ayuda y suponer que representan a todas las personas afectadas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Un análisis multinivel puede investigar una posible relación entre infraestructura, acceso y seguridad.",
+            "La infraestructura es una posible condición, no una medida completa de seguridad.",
+            "Una muestra de usuarios puede excluir a quienes no consiguen acceder."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5508,6 +5617,23 @@
           ],
           "source_module_id": "fordypning_medvirkning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_transfer_02",
+          "prompt": "Un equipo profesional comprueba que todos los usuarios han firmado un plan. Quiere investigar si sus prioridades influyeron realmente en las decisiones. ¿Qué complemento es más pertinente?",
+          "options": [
+            "Volver a contar las firmas.",
+            "Registrar la longitud de los planes como medida directa de participación.",
+            "Investigar las conversaciones de decisión y las descripciones de los usuarios sobre su propia influencia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Repetir el recuento del mismo indicador no aclara el proceso decisorio.",
+            "La longitud del plan no mide directamente la influencia.",
+            "La documentación y la influencia percibida o efectiva son dimensiones distintas de la participación."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5526,6 +5652,98 @@
             "La documentación de las decisiones, la comprensión y la influencia percibida esclarecen distintas dimensiones de la participación."
           ],
           "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_02",
+          "prompt": "Se ofrece una nueva herramienta de decisión en un departamento. Sus pacientes obtienen mejores resultados que los de otro departamento. ¿Cómo evaluar el posible efecto de la herramienta?",
+          "options": [
+            "Investigar diferencias entre grupos de pacientes, servicios e implementación antes de atribuir los resultados a la herramienta.",
+            "Atribuir toda la diferencia a la herramienta porque es nueva.",
+            "Utilizar el número de formularios cumplimentados como sustituto de resultados comparables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las diferencias entre departamentos y la selección pueden ofrecer explicaciones alternativas.",
+            "La novedad no demuestra un efecto causal.",
+            "Las medidas de implementación no equivalen a los resultados terapéuticos."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_03",
+          "prompt": "Una observación de una conversación muestra que se presentan tres alternativas, mientras el usuario relata que era difícil comprender las diferencias. ¿Cómo interpretar los datos?",
+          "options": [
+            "Como prueba de que el relato del usuario es erróneo porque se presentaron alternativas.",
+            "Como indicadores diferentes de la presentación de alternativas y de la comprensión del usuario.",
+            "Como prueba de que nunca se mencionaron las alternativas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Presentar información no garantiza necesariamente su comprensión.",
+            "La información formal y la comprensión percibida pueden diferir.",
+            "La falta de claridad percibida no contradice necesariamente la observación de la presentación."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_medvirkning_comparison_01",
+          "prompt": "Un paciente recibe seguimiento regular del mismo servicio, pero percibe poca influencia en las decisiones. ¿Qué distinción es central?",
+          "options": [
+            "La continuidad demuestra necesariamente que las preferencias del paciente determinan todas las decisiones.",
+            "La continuidad de los cuidados y la participación efectiva son dimensiones de calidad distintas.",
+            "Una participación percibida baja demuestra que no ha habido seguimiento."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El seguimiento regular no establece la influencia en las decisiones.",
+            "Las perspectivas de los cuidados y de la participación examinan aspectos diferentes del servicio.",
+            "La falta de influencia y el seguimiento efectivo pueden coexistir."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_02",
+          "prompt": "Una herramienta de decisión aumenta la influencia declarada, mientras que las interrupciones registradas del seguimiento no cambian. ¿Qué afirmación es más precisa?",
+          "options": [
+            "Los cuidados se han vuelto continuos porque ha aumentado la influencia.",
+            "Ha mejorado la participación medida sin un cambio demostrado en el indicador de continuidad estudiado.",
+            "La participación no ha cambiado porque todavía existen interrupciones del seguimiento."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una mayor influencia en las decisiones no documenta el seguimiento posterior.",
+            "La participación y la continuidad son dimensiones de calidad distintas.",
+            "Un indicador de continuidad inalterado no refuta un cambio de influencia."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_03",
+          "prompt": "Un equipo quiere investigar si los objetivos propios de los pacientes se incorporan a las decisiones y después se siguen entre departamentos. ¿Qué diseño abarca ambas perspectivas?",
+          "options": [
+            "Utilizar la firma de un plan como prueba tanto de influencia como de ejecución.",
+            "Registrar únicamente el tiempo de espera entre departamentos.",
+            "Combinar la observación de las conversaciones decisorias, los relatos de los pacientes sobre su influencia y los datos sobre el seguimiento efectivo de los objetivos acordados."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una firma no documenta necesariamente comprensión ni seguimiento.",
+            "El tiempo de espera informa poco por sí solo sobre la influencia en las decisiones o el seguimiento de objetivos.",
+            "El diseño sigue tanto el proceso de decisión como la continuidad efectiva de los cuidados."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5692,6 +5910,23 @@
           ],
           "source_module_id": "fordypning_bevissthet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_transfer_02",
+          "prompt": "Un experimento muestra que un estímulo breve influye en una tarea sencilla. Los investigadores quieren examinar el acceso global a la información. ¿Qué complemento es más pertinente?",
+          "options": [
+            "Investigar si la información también puede utilizarse flexiblemente en otras tareas y comunicarse.",
+            "Aumentar el número de ensayos idénticos y suponer que queda demostrado el acceso global.",
+            "Interpretar cualquier respuesta rápida como una descripción completa de la experiencia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El espacio de trabajo global se vincula con la amplia disponibilidad de información para su uso, no solo con una respuesta.",
+            "Más ensayos idénticos no modifican la hipótesis que pone a prueba la tarea.",
+            "Una respuesta rápida no equivale a la experiencia subjetiva."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5710,6 +5945,98 @@
             "Reconsidera la limitación del estudio. Se necesitan distintos tipos de medidas para poner a prueba hipótesis delimitadas sobre procesamiento e informe."
           ],
           "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_02",
+          "prompt": "En un experimento de enmascaramiento, una señal neuronal coincide con un informe verbal. ¿Cuál es una posible explicación rival?",
+          "options": [
+            "La señal demuestra que la experiencia subjetiva es idéntica al habla.",
+            "La señal debe ser irrelevante porque aparece al mismo tiempo que el informe.",
+            "La señal puede estar relacionada con la decisión o con el propio acto de informar, más que con la experiencia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La coincidencia no establece la identidad de los procesos.",
+            "La simultaneidad puede ser informativa, pero no identifica inequívocamente el mecanismo.",
+            "El experimento debe distinguir los procesos asociados a la experiencia de las exigencias del informe."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_03",
+          "prompt": "Un experimento muestra que la información puede utilizarse flexiblemente en varias tareas. ¿Qué sigue abierto si un modelo solo explica ese acceso?",
+          "options": [
+            "Cómo se relaciona el modelo con la experiencia subjetiva y si otros modelos explican el resultado.",
+            "Si se observó siquiera el uso flexible de la información.",
+            "Si toda la experiencia subjetiva queda así explicada exhaustivamente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El acceso consciente y la experiencia fenoménica son cuestiones teóricas relacionadas pero distintas.",
+            "El enunciado ya indica que se observó el uso flexible.",
+            "Explicar el acceso no resuelve automáticamente todas las cuestiones sobre la experiencia."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_bevissthet_comparison_01",
+          "prompt": "Una tarea muestra que la información influye en una respuesta sencilla sin un informe explícito fiable. ¿Qué investigaría especialmente una comparación entre la psicología cognitiva y el espacio de trabajo global?",
+          "options": [
+            "Suponer que cualquier procesamiento de información implica acceso consciente global.",
+            "Suponer que la ausencia de informe excluye todo procesamiento cognitivo.",
+            "Distinguir el procesamiento delimitado de la información de su amplia disponibilidad para un uso flexible."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una respuesta sencilla no documenta una disponibilidad amplia.",
+            "El procesamiento también puede investigarse sin un informe explícito fiable.",
+            "Los modelos plantean preguntas explicativas parcialmente coincidentes, pero distintas."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_02",
+          "prompt": "Un estímulo enmascarado influye en una respuesta sencilla, pero los investigadores no detectan transferencia de la información a dos tareas nuevas. ¿Qué interpretación es justificable?",
+          "options": [
+            "Hay evidencia de procesamiento delimitado, pero no de acceso amplio y flexible en las tareas estudiadas.",
+            "Cualquier efecto sobre una respuesta demuestra acceso global completo.",
+            "La falta de transferencia demuestra que no hubo ningún procesamiento de información."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los efectos cognitivos y la disponibilidad global pueden requerir indicadores empíricos distintos.",
+            "Un efecto local en una tarea no basta para demostrar acceso amplio.",
+            "La primera tarea ya muestra un efecto medible del procesamiento."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_03",
+          "prompt": "Un investigador quiere estudiar cuándo un efecto perceptivo local da paso al uso flexible de información en varias tareas. ¿Cómo combinar los modelos cognitivos y el espacio de trabajo global?",
+          "options": [
+            "Utilizar un único informe verbal como medida exhaustiva de todos los procesos cognitivos.",
+            "Variar las condiciones del estímulo, medir efectos específicos sobre el rendimiento e investigar la transferencia entre tareas, controlando las exigencias de atención y de informe.",
+            "Suponer que cualquier respuesta neuronal basta para distinguir todas las teorías de la conciencia."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El informe y el procesamiento no son medidas idénticas.",
+            "El diseño vincula el procesamiento delimitado con una hipótesis de acceso amplio sin equipararlos.",
+            "Una sola señal puede ser compatible con varios modelos teóricos."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5873,6 +6200,23 @@
           ],
           "source_module_id": "fordypning_kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_transfer_02",
+          "prompt": "En una tarea de búsqueda visual, el tiempo de reacción aumenta cuando los símbolos se parecen entre sí. ¿Qué más debería registrar el investigador para evaluar el patrón de rendimiento?",
+          "options": [
+            "Solo la reacción más rápida de todo el experimento.",
+            "La precisión en las mismas condiciones, para estudiar el equilibrio entre velocidad y errores.",
+            "La opinión de los participantes sobre qué modelo debe ser correcto."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una única respuesta rápida no describe la distribución del rendimiento.",
+            "El tiempo de reacción y la precisión pueden esclarecer conjuntamente las exigencias de la tarea.",
+            "Las preferencias de los participantes por un modelo no sustituyen los datos de la tarea."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5891,6 +6235,98 @@
             "Reconsidera la limitación del estudio. Un buen ajuste no demuestra por sí solo que el modelo produzca mejores predicciones nuevas."
           ],
           "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_02",
+          "prompt": "Un modelo predice correctamente el tiempo medio de reacción, pero predice un patrón de errores distinto del observado. ¿Qué debería hacer el investigador?",
+          "options": [
+            "Omitir los errores porque coincide el tiempo medio de reacción.",
+            "Considerar la discrepancia del patrón de errores como un desafío para el modelo e investigar posibles explicaciones.",
+            "Concluir que el modelo queda confirmado para todos los tipos de tareas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La comunicación selectiva puede ocultar discrepancias importantes del modelo.",
+            "Un modelo de procesos debe evaluarse frente a varios resultados observados pertinentes.",
+            "Acertar en un indicador no establece validez general."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_03",
+          "prompt": "Dos grupos obtienen puntuaciones de memoria diferentes, pero también han recibido instrucciones redactadas de distinta manera. ¿Qué conclusión es más justificable?",
+          "options": [
+            "La diferencia debe deberse a una diferencia duradera en la capacidad general de memoria.",
+            "Las instrucciones son irrelevantes si la prueba tiene el mismo nombre.",
+            "La diferencia puede deberse a varios procesos de la tarea; debe estudiarse la comprensión de las instrucciones antes de formular afirmaciones sobre capacidades generales."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una sola tarea no fundamenta una conclusión tan amplia sobre la capacidad.",
+            "El mismo nombre de la prueba no garantiza condiciones iguales.",
+            "Las instrucciones y su comprensión pueden influir en las puntuaciones observadas."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognisjon_comparison_01",
+          "prompt": "Una acción se repite con mayor frecuencia tras cambiar una consecuencia. Un investigador quiere estudiar también las expectativas que ha formado el participante. ¿Cómo se complementan las teorías?",
+          "options": [
+            "El análisis operante puede estudiar las condiciones de las consecuencias y la frecuencia de la acción, mientras que la psicología cognitiva puede poner a prueba hipótesis sobre las expectativas.",
+            "Un cambio en la frecuencia de la acción documenta inequívocamente las representaciones mentales del participante.",
+            "Un modelo cognitivo hace innecesario registrar la conducta observable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La acción observable y los procesos intermedios hipotéticos requieren indicadores pertinentes.",
+            "Un mismo patrón de acciones puede ajustarse a varios modelos de expectativas.",
+            "Los modelos cognitivos también deben evaluarse mediante resultados observables."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_02",
+          "prompt": "Dos modelos de aprendizaje se ajustan a la misma frecuencia de acción. Sin embargo, solo un modelo cognitivo concreto predice cierto patrón de errores al cambiar las condiciones de la tarea, y ese patrón se observa. ¿Qué recibe respaldo?",
+          "options": [
+            "Todas las teorías cognitivas quedan demostradas como correctas.",
+            "Todo análisis operante queda refutado porque un modelo concreto no predijo el patrón.",
+            "La predicción específica del modelo cognitivo frente al modelo alternativo comparado."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La evidencia se refiere a un modelo y una tarea concretos.",
+            "Un resultado puede cuestionar un modelo sin refutar toda una tradición.",
+            "Una predicción discriminante refuerza un modelo delimitado frente a una alternativa concreta."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_03",
+          "prompt": "Un experimento de aprendizaje investiga si las condiciones de las consecuencias cambian las expectativas y si estas contribuyen a las elecciones en situaciones nuevas. ¿Qué debe registrarse?",
+          "options": [
+            "Las condiciones de las consecuencias, la frecuencia de las acciones, indicadores independientes de expectativas y el rendimiento en tareas nuevas, controlando explicaciones alternativas.",
+            "Solo el número de respuestas correctas, utilizándolo como medida directa de las expectativas.",
+            "Solo los relatos de los participantes sobre sus expectativas, sin registrar las acciones."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La síntesis vincula las condiciones operantes con una hipótesis cognitiva comprobable sobre procesos.",
+            "La frecuencia de conducta puede ajustarse a distintos modelos de expectativas.",
+            "Sin datos conductuales resulta difícil comprobar la relación con la acción."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6055,6 +6491,23 @@
           ],
           "source_module_id": "fordypning_humanisme",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_transfer_02",
+          "prompt": "En entrevistas, varios participantes describen una relación de ayuda como significativa. Un equipo quiere estudiar si una condición relacional concreta influye en los resultados. ¿Qué se necesita?",
+          "options": [
+            "Una nueva formulación de la misma teoría sin observaciones nuevas.",
+            "Un recuento de citas positivas de entrevistas que por sí solo establezca causalidad.",
+            "Un diseño de investigación específico que examine la condición relacional y los resultados pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una teoría por sí sola no documenta el efecto de la condición.",
+            "Los testimonios positivos pueden ser valiosos sin resolver la causalidad.",
+            "Las entrevistas pueden esclarecer el sentido; una afirmación sobre efectos requiere un estudio específico."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6073,6 +6526,98 @@
             "Las descripciones de experiencias y los estudios de eficacia responden a preguntas distintas."
           ],
           "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_02",
+          "prompt": "Un proyecto utiliza la participación en una actividad como única medida del sentido personal. ¿Cuál es la principal limitación de medición?",
+          "options": [
+            "La participación puede tener varios motivos; el sentido percibido requiere sus propios indicadores pertinentes.",
+            "La participación demuestra necesariamente que la actividad se percibe como significativa.",
+            "El sentido personal no puede investigarse empíricamente de ninguna manera."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La perspectiva humanista destaca la experiencia, que no puede deducirse inequívocamente de la acción.",
+            "Las personas pueden participar por razones distintas.",
+            "Las entrevistas y otros métodos justificados pueden esclarecer el sentido."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_03",
+          "prompt": "Un estudio observa que varias personas buscan pertenencia a una comunidad mientras sus necesidades materiales están insuficientemente cubiertas. ¿Cómo evaluar el hallazgo frente a una jerarquía rígida de necesidades?",
+          "options": [
+            "Como prueba de que las personas no tienen necesidades materiales.",
+            "Como un desafío al supuesto de que las necesidades siempre deben satisfacerse en un orden fijo.",
+            "Como prueba de que Rogers y Maslow desarrollaron teorías idénticas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Buscar pertenencia no excluye las necesidades materiales.",
+            "Las necesidades pueden coexistir; un orden universal rígido requiere evidencia específica.",
+            "Ambas perspectivas estudian fenómenos distintos."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_humanisme_comparison_01",
+          "prompt": "Una intervención educativa produce una participación más frecuente. Al mismo tiempo, los estudiantes describen experiencias distintas de sentido. ¿Qué comparación es científicamente pertinente?",
+          "options": [
+            "El aumento de la participación es una medida completa del sentido percibido.",
+            "El análisis conductista puede estudiar las condiciones modificadas de la acción, mientras que la psicología humanista puede esclarecer la experiencia y el sentido de los estudiantes.",
+            "La experiencia subjetiva vuelve irrelevante la participación observable para la investigación."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La participación puede tener varios motivos.",
+            "La acción y la experiencia subjetiva son tipos de datos distintos que pueden complementarse.",
+            "Ambos tipos de datos pueden esclarecer diferentes aspectos de la enseñanza."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_02",
+          "prompt": "Un experimento educativo aumenta la participación tras modificar una condición de las consecuencias. Las entrevistas no muestran un cambio claro en el sentido percibido. ¿Qué conclusión es mejor?",
+          "options": [
+            "Una mayor participación debe implicar mayor sentido percibido.",
+            "Se ha observado un cambio conductual, pero no un cambio correspondiente en la experiencia subjetiva estudiada.",
+            "La ausencia de cambio en el sentido refuta el cambio conductual registrado."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La participación puede tener distintos motivos.",
+            "Las dos perspectivas pueden esclarecer resultados diferentes en la misma situación.",
+            "Los datos de entrevistas y de conducta no tienen por qué mostrar el mismo patrón."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_03",
+          "prompt": "Una escuela quiere estudiar si la comunicación respetuosa y la retroalimentación sobre las tareas contribuyen conjuntamente a la implicación de los estudiantes. ¿Cómo combinar las perspectivas?",
+          "options": [
+            "Interpretar todo aumento de participación como prueba de crecimiento personal.",
+            "Medir solo el respeto percibido y suponer que así se conoce la frecuencia de las acciones.",
+            "Estudiar las condiciones concretas de aprendizaje y los patrones de acción junto con los relatos de los estudiantes sobre sentido, respeto y relación."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un cambio de conducta no mide exhaustivamente el desarrollo ni el sentido.",
+            "El respeto percibido no aporta por sí solo datos sobre la participación efectiva.",
+            "Los conceptos experienciales humanistas y los indicadores conductuales pueden aportar información complementaria."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6237,6 +6782,23 @@
           ],
           "source_module_id": "fordypning_emosjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_transfer_02",
+          "prompt": "Un experimento encuentra menos expresión emocional visible tras una instrucción de regulación. La experiencia autoinformada no cambia. ¿Cómo se interpreta?",
+          "options": [
+            "La expresión y la experiencia son resultados distintos, y el hallazgo se limita a las condiciones estudiadas.",
+            "Una menor expresión visible demuestra que la emoción ha desaparecido.",
+            "Un autoinforme inalterado significa que no pudo producirse ningún proceso de regulación."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La regulación emocional puede influir de forma distinta en la expresión y la experiencia.",
+            "La expresión observable por sí sola no determina la experiencia emocional.",
+            "Puede haber un cambio de expresión sin un cambio en el autoinforme."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6255,6 +6817,98 @@
             "Reconsidera la limitación del estudio. Expresiones iguales pueden ocultar experiencias distintas; por ello, deben mantenerse separadas las medidas."
           ],
           "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_02",
+          "prompt": "Un investigador interpreta el aumento de la activación fisiológica tras una instrucción de regulación como prueba de una emoción concreta. ¿Cuál es la objeción principal?",
+          "options": [
+            "Las medidas fisiológicas siempre son inútiles en la investigación de las emociones.",
+            "La activación equivale a la expresión emocional visible de la persona.",
+            "La activación fisiológica puede tener varias explicaciones y debe contrastarse con otras medidas pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Estas medidas pueden contribuir junto con otros datos.",
+            "La fisiología y la expresión visible son resultados distintos.",
+            "Las reacciones fisiológicas no indican inequívocamente una experiencia concreta."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_03",
+          "prompt": "Un experimento con fragmentos de películas muestra una ventaja de la reevaluación. Después, un investigador recomienda esta estrategia como la mejor en todas las situaciones sociales. ¿Qué falta?",
+          "options": [
+            "Evidencia de cómo la estrategia, los objetivos, el contexto cultural y la perspectiva temporal afectan a los resultados en otras situaciones.",
+            "Una muestra mayor que vea exactamente los mismos fragmentos, como único complemento necesario.",
+            "El supuesto de que una menor expresión visible siempre significa mejor regulación."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La generalización requiere evaluar las condiciones en las que se utiliza la estrategia.",
+            "Una muestra mayor de la misma tarea no pone necesariamente a prueba otros contextos.",
+            "La expresión por sí sola no determina la adecuación de una estrategia."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_emosjoner_comparison_01",
+          "prompt": "Un trabajador ficticio recibe más tiempo para una tarea y comunica menos inquietud sin haber utilizado una técnica consciente de regulación. ¿Qué diferencia entre los modelos es importante?",
+          "options": [
+            "La reducción de la inquietud demuestra que ha empleado una reevaluación cognitiva consciente.",
+            "Los cambios en las demandas externas carecen de relevancia para ambas teorías.",
+            "La valoración del estrés puede esclarecer los cambios de demandas y recursos, mientras que la regulación emocional estudia los procesos que influyen en el curso de la emoción."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un resultado por sí solo no documenta un proceso concreto de regulación.",
+            "Ambas perspectivas pueden estudiar la importancia de la situación.",
+            "El cambio emocional puede seguir a cambios de las condiciones situacionales sin que se haya demostrado una estrategia activa concreta."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_02",
+          "prompt": "Un experimento reduce las demandas objetivas de la tarea para un grupo y da instrucciones de reevaluación a otro. Ambos comunican menos inquietud. ¿Qué muestra la comparación?",
+          "options": [
+            "El mismo resultado emocional puede ser compatible con distintos procesos situacionales y de regulación; los mecanismos requieren sus propias medidas.",
+            "Ambos grupos deben haber utilizado la misma estrategia consciente de regulación.",
+            "Los cambios en las demandas situacionales son irrelevantes porque disminuyó la inquietud en ambos grupos."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Un cambio igual en la experiencia no identifica necesariamente el mismo mecanismo.",
+            "Reducir la inquietud no documenta por sí solo una reevaluación consciente.",
+            "El cambio de las demandas es una condición pertinente en el modelo de valoración del estrés."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_03",
+          "prompt": "¿Cómo puede un estudio comprobar si una instrucción de reevaluación influye de modo distinto en las emociones cuando las demandas laborales reales son altas o bajas?",
+          "options": [
+            "Dar instrucciones de reevaluación únicamente al grupo con demandas bajas.",
+            "Variar independientemente las demandas y las instrucciones y registrar las demandas percibidas, los recursos, las emociones declaradas y otras medidas pertinentes de respuesta.",
+            "Medir solo las expresiones emocionales visibles e interpretarlas como medida completa de todos los procesos."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Las condiciones coincidentes impiden distinguir claramente los efectos.",
+            "El diseño permite investigar la interacción entre demandas situacionales, valoración y regulación.",
+            "La expresión, la experiencia subjetiva y las demandas valoradas son indicadores distintos."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
