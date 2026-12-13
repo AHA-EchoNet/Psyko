@@ -386,6 +386,8 @@
         else if (target.startsWith("project:")) {const [id,returnTo="advanced"]=target.slice(8).split("|");const p=findById(dataCache?.academyAdvanced||[],id);if(p)renderAcademyProject(p,returnTo);else renderAcademyAdvanced();}
         else if (target.startsWith("tutor:")) {const [id,mode]=target.slice(6).split(":");renderAcademyTutor(id,mode);}
         else if (target === "tutor") renderAcademyTutor();
+        else if (target === "specializations") renderAcademySpecializations();
+        else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
         else if (target === "advanced") renderAcademyAdvanced();
         else if (target === "study") renderAcademyStudy();
         else if (target === "education-journey") renderAcademyEducationJourney();
@@ -2290,7 +2292,7 @@
       if (!Array.isArray(list) || list.some(e => !e || typeof e !== "object" || Array.isArray(e))) return false;
       const signature = JSON.stringify(questions.map(q => [q.prompt, q.options, q.correct, q.module_id]));
       if (!list.some(e => e.type === "academy_exam_pass" && e.source_id === exam.id && e.exam_signature === signature && e.score === questions.length && e.total === questions.length)) {
-        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
+        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.specialization?"Bestått spesialiseringsprøve":exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
         localStorage.setItem(STORAGE_KEYS.sessions, JSON.stringify(list));
       }
       return true;
@@ -2386,8 +2388,9 @@
     setActiveSection("academy","academy");
     const atlas=getAcademyCompetencyAtlas();
     const cert=(item,kind)=>`<article class="psychology-room-list-item" data-atlas-certificate="${escapeHtml(item.id)}" data-atlas-earned="${item.passed}">${academyAtlasInsignia(item.areaIndex??-1,item.rank,item.passed)}<strong>${escapeHtml(item.title)}</strong><span>${item.earned} av ${item.total} ${kind==="area"?"nivåer":"fagområder"} bestått</span><progress aria-label="${escapeHtml(item.title)}" max="${item.total}" value="${item.earned}"></progress>${item.passed?`<details data-atlas-proof><summary>Vis internt kompetansebevis</summary><h5>PsykoAkademiet · ${escapeHtml(item.title)}</h5><p>${kind==="area"?"Alle fire faglige nivåer i dette fagområdet er bestått.":"Dette nivået er bestått i alle seks fagområder."}</p><p>Lokalt, egenregistrert og ikke identitetsverifisert. Ikke en formell utdanning, grad eller klinisk kvalifikasjon.</p></details>`:"<span>Ikke oppnådd ennå</span>"}</article>`;
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-competency-atlas><h3>Kompetanseatlas</h3><p>Samle faglige merker ved å bestå nivåprøver. Bevisene beregnes fra gjeldende prøveresultater, ikke private refleksjoner. Tidligere kapittelbevis beholdes uendret.</p>${atlas.available?`<p data-atlas-count>${atlas.earned} av 24 nivåmerker</p><progress aria-label="Nivåmerker" max="24" value="${atlas.earned}"></progress><p data-atlas-area-count>${atlas.areas.filter(a=>a.passed).length} av 6 fagområdebevis</p><p data-atlas-level-count>${atlas.levels.filter(a=>a.passed).length} av 4 overordnede nivåbevis</p>`:"<p>Kompetanseatlaset er ikke tilgjengelig før alle seks fagområder har gyldige nivåprøver.</p>"}</section>${atlas.available?atlas.areas.map(a=>`<section class="psychology-room-section"><h4>${escapeHtml(a.title)}</h4><div class="academy-grid">${atlas.badges.filter(r=>r.chapter===a.chapter).map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-atlas-badge="${escapeHtml(r.id)}" data-atlas-earned="${r.passed}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(r.areaIndex,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.levelTitle)}</strong><span>${r.passed?"Oppnådd":r.unlocked?"Tilgjengelig":"Låst"}</span><span>${r.total} spørsmål${r.unlocked?" · Åpne prøve →":""}</span></button>`).join("")}</div></section>`).join("")+`<section class="psychology-room-section"><h4>Fagområdebevis</h4><div class="academy-grid">${atlas.areas.map(a=>cert(a,"area")).join("")}</div></section><section class="psychology-room-section"><h4>Overordnede nivåbevis</h4><div class="academy-grid">${atlas.levels.map(a=>cert(a,"level")).join("")}</div></section>`:""}`));
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-competency-atlas><h3>Kompetanseatlas</h3><p>Samle faglige merker ved å bestå nivåprøver. Bevisene beregnes fra gjeldende prøveresultater, ikke private refleksjoner. Tidligere kapittelbevis beholdes uendret.</p>${atlas.available?`<p data-atlas-count>${atlas.earned} av 24 nivåmerker</p><progress aria-label="Nivåmerker" max="24" value="${atlas.earned}"></progress><p data-atlas-area-count>${atlas.areas.filter(a=>a.passed).length} av 6 fagområdebevis</p><p data-atlas-level-count>${atlas.levels.filter(a=>a.passed).length} av 4 overordnede nivåbevis</p>`:"<p>Kompetanseatlaset er ikke tilgjengelig før alle seks fagområder har gyldige nivåprøver.</p>"}</section>${atlas.available?atlas.areas.map(a=>`<section class="psychology-room-section"><h4>${escapeHtml(a.title)}</h4><div class="academy-grid">${atlas.badges.filter(r=>r.chapter===a.chapter).map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-atlas-badge="${escapeHtml(r.id)}" data-atlas-earned="${r.passed}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(r.areaIndex,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.levelTitle)}</strong><span>${r.passed?"Oppnådd":r.unlocked?"Tilgjengelig":"Låst"}</span><span>${r.total} spørsmål${r.unlocked?" · Åpne prøve →":""}</span></button>`).join("")}</div></section>`).join("")+`<section class="psychology-room-section"><h4>Fagområdebevis</h4><div class="academy-grid">${atlas.areas.map(a=>cert(a,"area")).join("")}</div></section><section class="psychology-room-section"><h4>Overordnede nivåbevis</h4><div class="academy-grid">${atlas.levels.map(a=>cert(a,"level")).join("")}</div></section>`:""}${renderAcademyAtlasSpecializations()}`));
     bindBack();
+    document.querySelectorAll("[data-atlas-specialization]").forEach(button=>button.addEventListener("click",()=>renderAcademySpecialization(button.dataset.atlasSpecialization)));
     document.querySelectorAll("[data-atlas-badge]").forEach(button=>button.addEventListener("click",()=>{
       const id=button.dataset.atlasBadge;
       const exam=findById(academyLevelExams(dataCache?.academyStudy,dataCache?.academyModules||[]),id);
@@ -2610,6 +2613,7 @@
       <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
+      ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-specializations>Faglige spesialiseringsløp →</button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Videregående fordypningsstudier →</span></button>`:""}
       ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("knowledge")}</span><span>PsykoAI · faglig læringsassistent →</span></button>`:""}
       <button type="button" class="psychology-room-back" data-open-lab="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("lab")}</span><span>Psykologilaboratoriet →</span></button>
@@ -2665,6 +2669,7 @@
     document.querySelector("[data-open-exams]")?.addEventListener("click",renderAcademyExams);
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
+    document.querySelector("[data-open-specializations]")?.addEventListener("click",renderAcademySpecializations);
     document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     const chapterFilter=document.getElementById("academy-chapter-filter"),statusFilter=document.getElementById("academy-status-filter");
     const updateDirectory=()=>{
@@ -2785,6 +2790,1258 @@
       return true;
     }catch{return false;}
   }
+
+  // Curated paths reference canonical curriculum; no duplicated lessons or personal storage.
+  function academySpecializationDefinitions(){
+    return [
+  {
+    "id": "cognitive",
+    "title": "Kognitiv psykologi",
+    "description": "Undersøk oppmerksomhet, arbeidsminne, persepsjon, beslutninger og bevissthet. Skille oppgaveprestasjon fra forklaringer om mentale prosesser.",
+    "modules": [
+      "fordypning_bevissthet",
+      "fordypning_atferd",
+      "fordypning_attribusjon"
+    ],
+    "projects": [
+      "decision_lab",
+      "mind_models"
+    ]
+  },
+  {
+    "id": "development",
+    "title": "Utviklingspsykologi",
+    "description": "Undersøk læring, motivasjon, tilknytning og identitetsutvikling over tid, med tydelig skille mellom utviklingsforløp og enkeltobservasjoner.",
+    "modules": [
+      "laring",
+      "fordypning_tilknytning",
+      "fordypning_identitet"
+    ],
+    "projects": [
+      "learning_design",
+      "development_paths"
+    ]
+  },
+  {
+    "id": "social",
+    "title": "Sosialpsykologi",
+    "description": "Analyser gruppeidentitet, konformitet, stigma, ensomhet og institusjonelle betingelser. Skill holdninger fra observerte handlinger og strukturelle konsekvenser.",
+    "modules": [
+      "fordypning_attribusjon",
+      "sosial"
+    ],
+    "projects": [
+      "group_dynamics",
+      "access_belonging"
+    ]
+  },
+  {
+    "id": "personality",
+    "title": "Personlighetspsykologi",
+    "description": "Undersøk trekk, målemodeller, personlighetsfortolkninger og situasjonsavhengige handlinger. Skill valide trekkmålinger fra kategorisering og teorifortolkning.",
+    "modules": [
+      "fordypning_trekk",
+      "fordypning_humanisme",
+      "fordypning_identitet"
+    ],
+    "projects": [
+      "measurement",
+      "group_dynamics"
+    ]
+  },
+  {
+    "id": "clinical",
+    "title": "Klinisk psykologi – akademisk fag",
+    "description": "Analyser behandlingsmodeller, relasjon, forskningsbelegg, krisehjelp og organisering av tjenester. Løpet gir ingen klinisk kompetanse eller autorisasjon.",
+    "modules": [
+      "fordypning_klassifikasjon",
+      "krise",
+      "fordypning_sorg"
+    ],
+    "projects": [
+      "therapy_evidence",
+      "services_history",
+      "safety_evidence",
+      "recovery_study"
+    ]
+  },
+  {
+    "id": "methods",
+    "title": "Forskningsmetode og vitenskapsteori",
+    "description": "Undersøk måling, hypoteser, forsøksdesign, alternative forklaringer og teoriutvikling. Vurder hva data faktisk gir grunnlag for å konkludere om.",
+    "modules": [
+      "metode",
+      "fordypning_psykoanalyse"
+    ],
+    "projects": [
+      "measurement",
+      "decision_lab",
+      "learning_design",
+      "daily_explanations"
+    ]
+  }
+];
+  }
+  function academySpecializationStatus(definitions,modules,projects,completed,mastery){
+    const moduleMap=new Map(modules.map(m=>[m.id,m])),projectMap=new Map(projects.map(p=>[p.id,p]));
+    const valid=moduleMap.size===modules.length&&projectMap.size===projects.length&&new Set(definitions.map(d=>d.id)).size===definitions.length;
+    if(!valid)return [];
+    return definitions.map(d=>{
+      const studies=d.projects.map(id=>projectMap.get(id));
+      const moduleIds=[...new Set([...d.modules,...studies.flatMap(p=>p?.module_ids||[])])];
+      const available=d.projects.length>0&&new Set(d.projects).size===d.projects.length&&studies.every(p=>p&&Array.isArray(p.module_ids)&&p.module_ids.length>0)&&moduleIds.length>0&&moduleIds.every(id=>moduleMap.has(id));
+      const moduleRows=available?moduleIds.map(id=>({id,title:moduleMap.get(id).title,completed:completed.has(id)})):[];
+      const studyRows=available?studies.map(p=>({id:p.id,title:p.title,mastered:mastery.some(m=>m.id===p.id&&m.mastered===true&&m.passed===true&&m.count===m.total&&m.total===p.module_ids.length)&&p.module_ids.every(id=>completed.has(id))})):[];
+      const moduleCount=moduleRows.filter(m=>m.completed).length,studyCount=studyRows.filter(p=>p.mastered).length;
+      return {id:d.id,title:d.title,description:d.description,available,modules:moduleRows,studies:studyRows,moduleCount,studyCount,eligible:available&&moduleCount===moduleRows.length&&studyCount===studyRows.length};
+    });
+  }
+  function getAcademySpecializations(){
+    return academySpecializationStatus(academySpecializationDefinitions(),dataCache?.academyModules||[],dataCache?.academyAdvanced||[],academyCompleted(),getAcademyAdvancedMastery());
+  }
+
+  function academySpecializationFinalExams(){
+    return [
+  {
+    "id": "specialization_final_cognitive",
+    "specialization": "cognitive",
+    "title": "Kognitiv psykologi",
+    "questions": [
+      {
+        "id": "cognitive_final_01",
+        "module_id": "fordypning_arbeidsminne",
+        "prompt": "Deltakere husker færre ord under samtidig muntlig telling enn under en like lang stille pause. Hvilken oppfølgingsbetingelse er mest informativ?",
+        "options": [
+          "Sammenlign muntlig telling med en oppgave som belaster visuospatial bearbeiding, og kontroller generell vanskelighetsgrad.",
+          "Øk bare antall ord i tellebetingelsen.",
+          "Bytt til en helt annen deltakergruppe uten sammenligningsbetingelse."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Ulike typer samtidige oppgaver kan gi mer spesifikk evidens for arbeidsminnemodellen.",
+          "Endret ordmengde sammenblander belastning og minnekrav.",
+          "Gruppeskifte uten kontroll gir alternative forklaringer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_02",
+        "module_id": "fordypning_persepsjon",
+        "prompt": "Et signal gjør én tolkning av et tvetydig bilde mer sannsynlig. Hvordan kan forskeren skille endret persepsjon fra endret svarstrategi?",
+        "options": [
+          "Tolke enhver endring i svarfordeling som endring i sanseinntrykk.",
+          "Bruke flere responsmål og kontrollere hvordan forventningssignalet påvirker svarterskelen.",
+          "Fjerne alle tvetydige stimuli og bare spørre om preferanse."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Svarfordeling alene skiller ikke prosessene.",
+          "Oppgaven kan påvirke både bearbeiding og valg av respons; flere indikatorer gir bedre grunnlag.",
+          "Preferanse måler ikke nødvendigvis perseptuell tolkning."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_03",
+        "module_id": "kognisjon",
+        "prompt": "To grupper får ulike tilfeldige starttall før de anslår en ukjent størrelse. Gruppene svarer ulikt. Hva bør en replikasjon kontrollere?",
+        "options": [
+          "La hver gruppe velge sin egen informasjonskilde.",
+          "Gi gruppen med høyere starttall mer tid og flere opplysninger.",
+          "Identiske instrukser, tilfeldig fordeling og sammenlignbar informasjon om størrelsen, bortsett fra starttallet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Ulike informasjonskilder kan forklare anslagene.",
+          "Tidsbruk og informasjonsmengde sammenblandes med starttallet.",
+          "Kontroll av alternative forskjeller gjør ankervirkningen mer etterprøvbar."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_04",
+        "module_id": "fordypning_bevissthet",
+        "prompt": "En stimulus påvirker ordvalg, men deltakere kan ikke bruke informasjonen i en ny oppgave. Hva er den mest avgrensede slutningen?",
+        "options": [
+          "En oppgavespesifikk påvirkning er påvist, mens bred tilgjengelighet ikke er dokumentert.",
+          "Global tilgjengelighet er bevist fordi ordvalget endres.",
+          "Ingen bearbeiding har skjedd fordi overføring mangler."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Lokal påvirkning og fleksibel bruk er ulike indikatorer.",
+          "En enkelt effekt etablerer ikke bred tilgang.",
+          "Ordvalgets endring er evidens for en form for bearbeiding."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_05",
+        "module_id": "fordypning_atferd",
+        "prompt": "Et tidligere belønnet valg vedvarer en stund etter at belønningen er fjernet. Hva bør undersøkes før det forklares med en ny mental mekanisme?",
+        "options": [
+          "Bare deltakerens forklaring etter forsøket.",
+          "Læringshistorien, nåværende konsekvensbetingelser og separate prediksjoner om forventning.",
+          "Anta at tidligere konsekvenser blir irrelevante umiddelbart."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Selvrapport alene identifiserer ikke mekanismen.",
+          "Tidligere læring og kognitive hypoteser kan gi konkurrerende eller utfyllende forklaringer.",
+          "Fravær av ny belønning opphever ikke automatisk tidligere læring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_06",
+        "module_id": "fordypning_kognisjon",
+        "prompt": "To modeller for problemløsning forutsier samme gjennomsnittlige treffrate. Hva kan gjøre en ny test mer diskriminerende?",
+        "options": [
+          "Samle flere data bare i betingelsen der modellene er enige.",
+          "Velge modell etter hvor lett den er å forklare muntlig.",
+          "Velge oppgaver der modellene på forhånd forutsier ulike feilprofiler eller responstider."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Flere like prediksjoner gir ikke nødvendigvis skille.",
+          "Formidlingsvennlighet er ikke empirisk evidens.",
+          "Ulike prediksjoner gjør en reell sammenligning mulig."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_07",
+        "module_id": "fordypning_attribusjon",
+        "prompt": "Et team får vite at en kollega har oversett en beskjed. Noen får også vite at systemet varslet feil. Hva må måles for å undersøke attribusjon?",
+        "options": [
+          "Hvilken årsak deltakerne tilskriver hendelsen, separat fra den faktiske årsaken og vurderingen av kollegaen.",
+          "Bare om deltakerne liker kollegaen.",
+          "Antall tekniske feil på en annen arbeidsplass."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Attribusjon gjelder årsaksforklaringer, ikke automatisk holdning eller faktiske årsaker.",
+          "Sympati er ikke et direkte årsaksmål.",
+          "Andre arbeidsplassdata sier ikke hvilke forklaringer deltakerne gir."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_08",
+        "module_id": "fordypning_emosjoner",
+        "prompt": "En instruksjon om revurdering endrer selvrapportert uro, men ikke synlig uttrykk. Hva er best begrunnet?",
+        "options": [
+          "Uroen kan ikke ha endret seg når uttrykket er likt.",
+          "Ulike emosjonsindikatorer kan endres forskjellig; strategiens virkning må avgrenses til de målte utfallene.",
+          "Alle emosjonsprosesser er endret fordi selvrapporten endres."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Uendret uttrykk motbeviser ikke endret opplevelse.",
+          "Selvrapport og uttrykk må ikke likestilles.",
+          "En enkelt indikator gir ikke dekning for alle prosesser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_09",
+        "module_id": "fordypning_humanisme",
+        "prompt": "En oppgave utføres oftere etter endret tilbakemelding. Intervjuer viser at noen opplever større mening, andre ikke. Hvordan kan studien syntetiseres?",
+        "options": [
+          "Bruk deltakelsesfrekvens som fullstendig mål på opplevd mening.",
+          "Avvis observerbar atferd fordi intervjuene er forskjellige.",
+          "Undersøk handlingsfrekvens, betingelser og opplevd mening separat, og test hvordan de henger sammen."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Deltakelse kan øke uten økt mening.",
+          "Ulike erfaringer gjør ikke atferdsdata ugyldige.",
+          "Atferds- og erfaringsdata kan belyse ulike nivåer av samme situasjon."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "cognitive_final_10",
+        "module_id": "fordypning_psykoanalyse",
+        "prompt": "En fortolkning av glemt materiale foreslår ubevisst konflikt. En konkurrerende forklaring viser til tidspress. Hva kreves for å sammenligne dem?",
+        "options": [
+          "Spesifisere etterprøvbare prediksjoner for begge forklaringer og kontrollere oppmerksomhetskrav.",
+          "Bruke glemselen som bekreftelse på begge forklaringer uten videre testing.",
+          "Velge forklaring ut fra forskerens personlige preferanse."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Konkurrerende mekanismer trenger selvstendig evidens.",
+          "Samme observasjon kan passe flere forklaringer.",
+          "Preferanse kan ikke avgjøre empiriske spørsmål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_development",
+    "specialization": "development",
+    "title": "Utviklingspsykologi",
+    "questions": [
+      {
+        "id": "development_final_01",
+        "module_id": "laring",
+        "prompt": "Elever får enten gjenhentingsøving eller gjenlesing. Begge presterer likt straks etter undervisning. Hva er en relevant ny måling?",
+        "options": [
+          "Bare elevenes vurdering av hvor lett undervisningen føltes.",
+          "En forsinket kunnskapsprøve med sammenlignbare oppgaver og lik tilgang til ekstra øving.",
+          "En umiddelbar prøve med helt andre læringsmål."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Opplevd letthet måler ikke alene retensjon.",
+          "Forsinket prestasjon kan skille retensjon fra umiddelbar prestasjon.",
+          "Andre læringsmål gjør sammenligningen uklar."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_02",
+        "module_id": "fordypning_sosial_laring",
+        "prompt": "En elev kan beskrive en demonstrert strategi, men velger en kjent strategi når oppgaven blir vanskelig. Hva bør forskeren skille?",
+        "options": [
+          "Anta at strategien ikke er lært fordi den ikke velges.",
+          "Tolke den kjente strategien som bevis på lav generell intelligens.",
+          "Tilegnet kunnskap, mestringsforventning og faktisk strategivalg."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Manglende bruk er ikke alene evidens for manglende læring.",
+          "Enkeltvalg gir ikke grunnlag for en generell evnevurdering.",
+          "Tilegnelse og utførelse kan avvike under ulike betingelser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_03",
+        "module_id": "fordypning_motivasjon",
+        "prompt": "To kurs gir like høye resultater. I det ene får deltakerne velge fremgangsmåte. Hvordan undersøkes en hypotese om autonomi?",
+        "options": [
+          "Måle opplevd valgfrihet og eierskap, samt senere frivillig engasjement, separat fra testresultatet.",
+          "Bruke lik testscore som bevis på lik motivasjon.",
+          "Anta at ethvert valg oppleves autonomt."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Autonomistøtte og prestasjon er ulike konstruksjoner.",
+          "Lik prestasjon kan skjule ulik motivasjon.",
+          "Et formelt valg garanterer ikke opplevd autonomi."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_04",
+        "module_id": "fordypning_tilknytning",
+        "prompt": "I flere naturlige lekesituasjoner varierer barns utforskning med hvor tilgjengelig en kjent voksen er. Hva bør studien unngå?",
+        "options": [
+          "Å registrere utforskning og nærhetssøking separat.",
+          "Å tilordne en stabil tilknytningskategori ut fra isolerte lekesituasjoner.",
+          "Å vurdere om leken er kjent eller ny."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Separate indikatorer er faglig relevante.",
+          "Tilknytningsklassifikasjon krever mer enn enkeltobservasjoner.",
+          "Situasjonens nyhet kan være en relevant betingelse."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_05",
+        "module_id": "fordypning_identitet",
+        "prompt": "En ung voksen har valgt utdanningsretning, men undersøker fortsatt alternative livssyn. Hva er en presis tolkning i et identitetsutviklingsperspektiv?",
+        "options": [
+          "Én forpliktelse bestemmer automatisk identitetsstatus i alle livsområder.",
+          "Utforskning i ett område opphever enhver tidligere forpliktelse.",
+          "Utforskning og forpliktelse kan variere mellom livsområder."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Utdanningsvalg avgjør ikke alle identitetsspørsmål.",
+          "Utforskning og forpliktelse kan eksistere samtidig i ulike områder.",
+          "Identitetsutvikling kan være domenespesifikk."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_06",
+        "module_id": "fordypning_grupper",
+        "prompt": "En student begynner i en ny forening og endrer samtidig utdanningsønsker. Hvordan testes en hypotese om gruppens betydning?",
+        "options": [
+          "Følge identifikasjon, nye relasjoner og utdanningsvalg over tid, med kontroll for relevante samtidige endringer.",
+          "Anta årsak fordi begge endringer skjedde samme måned.",
+          "Bruke medlemslisten som eneste mål på personlig identitetsutvikling."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tidsrekkefølge og alternative forklaringer må undersøkes.",
+          "Samtidighet dokumenterer ikke årsak.",
+          "Medlemskap måler ikke alene utforskning eller forpliktelse."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_07",
+        "module_id": "laring",
+        "prompt": "I en langtidsstudie faller flere deltakere med svake tidlige resultater fra. Hva betyr dette for tolkningen av senere gjennomsnitt?",
+        "options": [
+          "Det senere gjennomsnittet viser nødvendigvis individuell fremgang.",
+          "Gjennomsnittet kan være påvirket av selektivt frafall; undersøk hvem som ble igjen.",
+          "Frafall er irrelevant så lenge de gjenværende svarer på alle spørsmål."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Et gruppesnitt viser ikke automatisk endring hos enkeltpersoner.",
+          "Endret sammensetning kan gi et misvisende utviklingsmønster.",
+          "Komplette svar fra gjenværende løser ikke selektivt frafall."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_08",
+        "module_id": "fordypning_sosial_laring",
+        "prompt": "Et kurs kombinerer en rollemodell med konsekvenser for egen utførelse. Hvordan kan bidragene skilles?",
+        "options": [
+          "Gi demonstrasjon og konsekvens bare samlet til én gruppe.",
+          "Måle bare hvor fornøyde deltakerne var med kurset.",
+          "Variere demonstrasjon og konsekvensbetingelser uavhengig og måle både tilegnelse og utførelse."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Samlet variasjon identifiserer ikke hver komponent.",
+          "Tilfredshet er ikke et mål på alle læringsprosesser.",
+          "Uavhengig variasjon gjør bidrag og samspill etterprøvbart."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_09",
+        "module_id": "fordypning_motivasjon",
+        "prompt": "En lærer øker både valgfrihet og faglig støtte. Deltakerne blir mer utholdende. Hvilken konklusjon er best?",
+        "options": [
+          "Resultatet gjelder det samlede opplegget; separate bidrag krever egne sammenligninger.",
+          "Valgfrihet alene er bevist som eneste årsak.",
+          "Faglig støtte er irrelevant fordi valgfriheten økte."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Samtidig endring gjør det vanskelig å isolere mekanismer.",
+          "Ingen separat manipulasjon av valgfrihet er beskrevet.",
+          "Støtte kan ha bidratt til utfallet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "development_final_10",
+        "module_id": "fordypning_tilknytning",
+        "prompt": "Et forskningsopplegg skal undersøke hvordan trygg utforskning og observasjonslæring henger sammen. Hva er faglig og etisk egnet?",
+        "options": [
+          "Behandle enhver imitert handling som et tilknytningsmål.",
+          "Observere vanlige, trygge lekesituasjoner og måle voksnes tilgjengelighet, demonstrasjoner og barnas handlinger særskilt.",
+          "Bruke én kort observasjon til å klassifisere barn og forutsi hele utviklingen."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Imitasjon og tilknytning er ikke samme begrep.",
+          "Separate mål i etisk forsvarlige situasjoner kan belyse samspill.",
+          "En kort observasjon kan ikke begrunne en omfattende utviklingsprognose."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_social",
+    "specialization": "social",
+    "title": "Sosialpsykologi",
+    "questions": [
+      {
+        "id": "social_final_01",
+        "module_id": "sosial",
+        "prompt": "I et forsøk følger 18 av 30 deltakere flertallet offentlig, men bare 8 av 30 når svarene er anonyme. Gruppene er tilfeldig fordelt. Hva er den mest avgrensede tolkningen?",
+        "options": [
+          "Alle som fulgte flertallet offentlig, endret sin private oppfatning.",
+          "Anonyme svar er nødvendigvis upåvirket av gruppen.",
+          "Svarenes offentlighet kan påvirke konformitet; forskjellen alene viser ikke om privat overbevisning har endret seg."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Offentlig tilslutning er ikke et direkte mål på privat overbevisning.",
+          "Sosial påvirkning kan forekomme også ved private svar.",
+          "Resultatet belyser en situasjonsbetingelse, ikke hver enkelt deltakers motiv."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_02",
+        "module_id": "fordypning_grupper",
+        "prompt": "Et forsøk varierer både gruppetilhørighet og flertallsstørrelse. Flertallets størrelse har større virkning når det tilhører egen gruppe. Hva viser dette mønsteret?",
+        "options": [
+          "En mulig interaksjon mellom gruppetilhørighet og flertallsstørrelse i den undersøkte situasjonen.",
+          "Flertallsstørrelsen har samme virkning uavhengig av gruppetilhørighet.",
+          "Alle deltakerne har fått en ny varig personlighetsegenskap."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Et samspill innebærer at virkningen av én betingelse varierer med den andre.",
+          "Det beskrevne mønsteret er nettopp en forskjell i virkningen.",
+          "En situasjonseffekt etablerer ikke varig trekkendring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_03",
+        "module_id": "fordypning_stigma",
+        "prompt": "Et fiktivt opptakssystem krever ett ekstra dokument fra én sosial kategori. Ansatte rapporterer ingen negative holdninger. Hvilken undersøkelse er mest relevant for strukturelt stigma?",
+        "options": [
+          "Avslutte undersøkelsen fordi ansatte rapporterer nøytrale holdninger.",
+          "Kartlegge hvordan regelen praktiseres, hvilke grupper den berører, og om den skaper dokumenterte forskjeller i adgang.",
+          "Bruke ansattes gruppesympati som eneste mål på faktisk opptak."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Fravær av negative utsagn utelukker ikke systematiske hindringer.",
+          "Institusjonelle hindringer kan undersøkes uavhengig av uttrykte holdninger.",
+          "Sympatimål kan ikke erstatte data om faktiske beslutninger."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_04",
+        "module_id": "fordypning_ensomhet",
+        "prompt": "En forening får dobbelt så mange ukentlige møteplasser, men deltakernes opplevde fortrolighet er uendret. Hvilken konklusjon er best?",
+        "options": [
+          "Alle deltakerne har blitt mindre ensomme fordi møteplassene er flere.",
+          "Uendret fortrolighet beviser at ingen nye kontakter ble etablert.",
+          "Kontaktmulighetene har økt, men det er ikke dokumentert bedring i den målte relasjonelle erfaringen."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Antall møteplasser kan ikke erstatte ensomhetsmål.",
+          "Uendret subjektiv erfaring utelukker ikke nye kontakter.",
+          "Nettverksmuligheter og opplevd nærhet er forskjellige størrelser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_05",
+        "module_id": "fordypning_attribusjon",
+        "prompt": "Observatører vurderer en medarbeiders feil etter å ha sett enten en kort eller en utfyllende situasjonsbeskrivelse. Hva må forskerne registrere for å skille attribusjon fra moralsk vurdering?",
+        "options": [
+          "Separate svar om tilskrevet årsak og om vurdering av handlingen eller personen.",
+          "Bare en samlet skår for hvor negativt medarbeideren vurderes.",
+          "Bare hvor mange ord situasjonsbeskrivelsen inneholder."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Årsakstilskrivning og evaluering er forskjellige forskningsutfall.",
+          "En samlet negativitetsskår skiller ikke forklaring fra vurdering.",
+          "Tekstlengde viser ikke hvordan observatørene fortolker hendelsen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_06",
+        "module_id": "fordypning_medvirkning",
+        "prompt": "En organisasjon registrerer at alle nye medlemmer har signert en deltakeravtale. Hvordan kan forskeren vurdere om medlemmene faktisk har innflytelse?",
+        "options": [
+          "Telle underskrifter og bruke antallet som fullstendig mål på medvirkning.",
+          "Undersøke tilgjengelige alternativer, forståelse av informasjonen og dokumenterte spor av innflytelse over beslutninger.",
+          "Spørre bare organisasjonens ledelse om hvor godt systemet fungerer."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Underskrift dokumenterer ikke alene innflytelse eller forståelse.",
+          "Reell deltakelse må undersøkes utover formell registrering.",
+          "Ledelsens erfaringer kan ikke erstatte deltakernes perspektiver."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_07",
+        "module_id": "fordypning_trekk",
+        "prompt": "Personer med lignende skårer på et trekkmål endrer samarbeidsvalg etter tilfeldig gruppeinndeling. Hva er mest forsvarlig?",
+        "options": [
+          "Trekkmålet har dermed ingen validitet til noe formål.",
+          "Gruppeinndelingen må ha endret deltakernes personlighet permanent.",
+          "De målte trekkene er ikke en uttømmende forklaring; gruppesituasjonen kan bidra til variasjonen i valgene."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Et situasjonsfunn avviser ikke all mulig bruk av et trekkmål.",
+          "Endret valg dokumenterer ikke en permanent trekkendring.",
+          "Individuelle forskjeller og situasjonsvirkninger kan eksistere samtidig."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_08",
+        "module_id": "sosial",
+        "prompt": "En forsker vil skille tilpasning til flertallet fra læring av informasjon som flertallet faktisk har. Hvilken sammenligning er mest informativ?",
+        "options": [
+          "Variere flertallets informasjonsgrunnlag og sosialt svarpress uavhengig, og undersøke senere private vurderinger.",
+          "Gi alle grupper identisk svarpress og ulike helt uvedkommende oppgaver.",
+          "Registrere bare hvor mange som gjentar flertallets svar."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Uavhengig variasjon og private vurderinger kan belyse konkurrerende påvirkningsprosesser.",
+          "Oppgaveforskjeller kan gjøre resultatene lite sammenlignbare.",
+          "Samme offentlige svar kan ha ulike begrunnelser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_09",
+        "module_id": "fordypning_stigma",
+        "prompt": "En undersøkelse av en ny møteplass intervjuer bare medlemmer som fullførte en krevende registrering. Hvilket problem er særlig viktig?",
+        "options": [
+          "Alle som ikke ble intervjuet, må ha opplevd nøyaktig samme stigma.",
+          "Personer som ble hindret av registreringen kan være utelatt, slik at studien undervurderer barrierer for adgang.",
+          "Utvalget er nødvendigvis representativt fordi medlemmene ble intervjuet grundig."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Manglende data gir ikke grunnlag for å fastsette alle utelattes erfaringer.",
+          "Seleksjon ved adgang kan begrense hvilke erfaringer datamaterialet representerer.",
+          "Grundige intervjuer opphever ikke selektiv rekruttering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "social_final_10",
+        "module_id": "fordypning_grupper",
+        "prompt": "Et inkluderingsprosjekt reduserer negative holdninger mellom to grupper, men forskjeller i tildelte verv vedvarer. Hva bør en videre studie undersøke?",
+        "options": [
+          "Bare den nye holdningsskåren, som bevis på at alle forskjeller er borte.",
+          "Bare hvem som har verv, som direkte mål på hver enkelt persons holdninger.",
+          "Både endringer i gruppeidentifikasjon og holdninger samt prosedyrer, beslutninger og faktiske muligheter for verv."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Holdningsbedring dokumenterer ikke lik tilgang.",
+          "Fordeling av verv identifiserer ikke uten videre individuelle holdninger.",
+          "En syntese må holde psykologiske prosesser og institusjonelle konsekvenser analytisk atskilt."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_personality",
+    "specialization": "personality",
+    "title": "Personlighetspsykologi",
+    "questions": [
+      {
+        "id": "personality_final_01",
+        "module_id": "fordypning_trekk",
+        "prompt": "To personer skårer henholdsvis 49 og 51 på en kontinuerlig trekkdimensjon. Et skjema deler dem i hver sin kategori ved 50. Hva bør forskeren være særlig oppmerksom på?",
+        "options": [
+          "Kategorigrensen kan overdrive en liten forskjell; måleusikkerhet og begrunnelse for grensen må undersøkes.",
+          "Personene tilhører nødvendigvis to naturlig atskilte personlighetstyper.",
+          "En forskjell på to poeng har alltid samme praktiske betydning i alle sammenhenger."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Kontinuerlige dimensjoner blir ikke naturlige kategorier bare ved at en grense innføres.",
+          "Et administrativt skille dokumenterer ikke to naturlige typer.",
+          "Betydningen av forskjellen avhenger av måling og formål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_02",
+        "module_id": "metode",
+        "prompt": "Et nytt trekkspørreskjema gir svært like skårer ved gjentakelse, men skårene følger leseforståelsen tettere enn relevante trekkmål. Hva bør undersøkes?",
+        "options": [
+          "Om stabiliteten alene er nok til å bekrefte trekkfortolkningen.",
+          "Om den tilsiktede tolkningen av skårene har validitetsproblemer til tross for stabilitet.",
+          "Om instrumentet bør få høyere skårgrense for å gjøre validitet unødvendig."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Stabile skårer er ikke tilstrekkelig validitetsevidens.",
+          "Reliabilitet utelukker ikke at instrumentet systematisk måler noe annet enn tilsiktet.",
+          "En grenseverdi løser ikke nødvendigvis et problem med måleinnhold."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_03",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To vurderere er enige om en personkategori, mens det underliggende trekkmålet viser stor variasjon innen kategorien. Hvilket skille er vesentlig?",
+        "options": [
+          "Høy enighet betyr at alle innen kategorien må ha identiske trekk.",
+          "Variasjon innen gruppen beviser at vurdererne ikke fulgte samme regler.",
+          "Enighet om kategoriregler sier ikke alene at kategorien representerer en homogen trekkgruppe."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Kategorisamsvar innebærer ikke likhet på alle trekk.",
+          "Vurderere kan være enige selv om gruppen er heterogen.",
+          "Klassifikasjon og dimensjonsmåling besvarer ulike spørsmål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_04",
+        "module_id": "fordypning_trekk",
+        "prompt": "En person viser et forholdsvis stabilt mønster i sosial aktivitet over mange uker, men er stille i et ukjent møte. Hvordan kan dette forstås i et trekkperspektiv?",
+        "options": [
+          "Trekk beskriver relativt stabile tendenser på tvers av observasjoner, ikke identisk handling i hver situasjon.",
+          "Det stille møtet motbeviser hele det tidligere mønsteret.",
+          "Den tidligere skåren gjør situasjonsinformasjonen overflødig."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Stabilitet i en tendens er forenlig med situasjonsvariasjon.",
+          "En enkelt observasjon kan ikke oppheve et helt observasjonsgrunnlag.",
+          "Situasjonen kan bidra til å forklare den konkrete handlingen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_05",
+        "module_id": "fordypning_grupper",
+        "prompt": "En forsker ønsker å vite om sammenhengen mellom ekstraversjon og deltakelse varierer med gruppens normer. Hvilket opplegg er best?",
+        "options": [
+          "Måle trekk bare etter oppgaven og anta at gruppen ikke påvirker svarene.",
+          "Måle trekk før oppgaven, variere gruppenormer og analysere om sammenhengen med deltakelse endres mellom betingelser.",
+          "Slå normer og trekk sammen til én skår før analysen."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Tidsrekkefølgen blir uklar ved bare en etterfølgende måling.",
+          "Separate mål og sammenlignbare situasjoner gjør en interaksjon etterprøvbar.",
+          "En samleskår skjuler hvilke bidrag som undersøkes."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_06",
+        "module_id": "fordypning_humanisme",
+        "prompt": "Et prosjekt undersøker hvordan deltakere beskriver egne verdier og opplevd mening, samtidig som det registrerer trekkprofiler. Hvorfor kan begge datatypene være nyttige?",
+        "options": [
+          "Trekkprofiler gjør subjektive erfaringer metodisk irrelevante.",
+          "Opplevd mening gir automatisk en fullstendig femfaktorprofil.",
+          "Trekkprofiler kan beskrive individuelle tendenser, mens erfaringsdata belyser hvordan deltakerne forstår sitt eget liv."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Trekkmåling er ikke en uttømmende beskrivelse av erfaring.",
+          "Mening kan ikke uten videre oversettes til fem trekkdimensjoner.",
+          "Perspektivene har ulike begreper og kan gi utfyllende kunnskap."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_07",
+        "module_id": "fordypning_identitet",
+        "prompt": "En person beskriver stabile interesser, men endrer utdanningsmessige forpliktelser etter langvarig utforskning. Hvilket skille er relevant?",
+        "options": [
+          "Relativt stabile personlighetstendenser og endring i identitetsforpliktelser må undersøkes med ulike mål.",
+          "Enhver endret forpliktelse dokumenterer endring i alle personlighetstrekk.",
+          "Stabile interesser innebærer at identitetsutviklingen har opphørt."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Identitet og trekk er ikke samme konstruksjon.",
+          "Et utdanningsvalg etablerer ikke en fullstendig trekkendring.",
+          "Stabilitet på ett område utelukker ikke utvikling på et annet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_08",
+        "module_id": "sosial",
+        "prompt": "Deltakere med ulike trekkprofiler viser like stor økning i offentlig tilslutning når svarene blir synlige for gruppen. Hva er best begrunnet?",
+        "options": [
+          "Trekkprofiler er identiske fordi svarendringen er like stor.",
+          "En situasjonsvirkning er forenlig med individuelle forskjeller, selv om den målte økningen er lik mellom trekkgruppene.",
+          "Offentlig svarendring beviser at privat overbevisning er lik hos alle."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Lik endring kan oppstå fra ulike utgangsnivåer.",
+          "Like situasjonsvirkninger innebærer ikke identiske personer eller utgangspunkt.",
+          "Offentlig respons gir ikke fullstendig informasjon om privat vurdering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_09",
+        "module_id": "metode",
+        "prompt": "Et trekkmål skal sammenlignes mellom to språkgrupper. Ett spørsmål forstås forskjellig i gruppene. Hva er den mest relevante metodiske oppfølgingen?",
+        "options": [
+          "Tolke alle skårforskjeller som reelle trekkforskjeller.",
+          "Fjerne språkopplysninger fra datasettet slik at problemet forsvinner.",
+          "Undersøke om spørsmålene og skårenes betydning er tilstrekkelig sammenlignbare før gruppesnitt tolkes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Språklige forskjeller kan påvirke skårene uavhengig av trekket.",
+          "Å fjerne variabelen løser ikke et problem med instrumentet.",
+          "Målesammenlignbarhet er nødvendig for en begrunnet sammenligning av trekk."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "personality_final_10",
+        "module_id": "fordypning_trekk",
+        "prompt": "Et forskningsprogram vil forene trekkperspektiver, gruppeprosesser og subjektiv selvforståelse. Hvilken strategi gir den mest etterprøvbare syntesen?",
+        "options": [
+          "Definere separate mål for trekk, situasjon og erfaring, og teste på forhånd spesifiserte sammenhenger på tvers av flere situasjoner.",
+          "Tolke alle observasjoner gjennom én samlet personlighetsetikett.",
+          "Bruke én selvbeskrivelse som bevis for alle tre forklaringsnivåer."
+        ],
+        "correct": 0,
+        "feedback": [
+          "En syntese beholder begrepsskiller og gjør forbindelser mellom dem testbare.",
+          "En etikett kan skjule alternative forklaringer.",
+          "En enkelt selvbeskrivelse gir ikke evidens for alle mekanismer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_clinical",
+    "specialization": "clinical",
+    "title": "Klinisk psykologi – akademisk fag",
+    "questions": [
+      {
+        "id": "clinical_final_01",
+        "module_id": "helse",
+        "prompt": "En fiktiv studie finner at søvn, arbeidsvilkår og opplevd mening samvarierer med en helseskår. Hva gir den biopsykososiale modellen grunnlag for å gjøre videre?",
+        "options": [
+          "Fastslå en bestemt årsak til helseutfallet hos hver deltaker.",
+          "Formulere og teste avgrensede hypoteser om sammenhenger mellom de tre forklaringsnivåene.",
+          "Slå alle variablene sammen og behandle dem som én klinisk diagnose."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Samvariasjon alene fastslår ikke individuell årsak.",
+          "Rammeverket organiserer flere forklaringsnivåer; data og design må underbygge hver hypotese.",
+          "Ulike mål kan ikke uten videre gjøres til én diagnose."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_02",
+        "module_id": "fordypning_kognitiv_terapi",
+        "prompt": "To fiktive behandlingsgrupper får samme gjennomsnittlige bedring, men svært ulike frafallsrater. Hva må undersøkes før forskeren hevder at metodene er like effektive?",
+        "options": [
+          "Bare gjennomsnittet blant dem som fullførte, fordi likt gjennomsnitt beviser likeverdighet.",
+          "Hvilken teori som er eldst, fordi dette avgjør behandlingseffekten.",
+          "Usikkerheten rundt forskjellen, frafallets betydning og om analysen faktisk kan underbygge en påstand om likeverdighet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "En sammenligning av fullførere kan være skjev.",
+          "Teoriens alder fastslår ikke effekten.",
+          "Lik observert bedring er ikke tilstrekkelig til å etablere likeverdighet; selektivt frafall kan påvirke resultatet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_03",
+        "module_id": "fordypning_allianse",
+        "prompt": "I en studie blir samarbeidskvaliteten målt etter siste behandlingsøkt og samvarierer med bedring. Hvorfor er det vanskelig å fastslå at alliansen forårsaket bedringen?",
+        "options": [
+          "Bedring kan også påvirke vurderingen av alliansen; målinger underveis og alternative forklaringer må undersøkes.",
+          "Allianse er uten betydning dersom den måles etter behandling.",
+          "En positiv sammenheng beviser at samarbeidet var årsaken."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tidsrekkefølge og alternative mekanismer er avgjørende for en årsakspåstand.",
+          "Sen måling kan være informativ, men har begrensninger.",
+          "Korrelasjon fastslår ikke årsaksretningen."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_04",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To fiktive vurderere bruker samme regelverk og er enige i 95 prosent av tilfellene. Hva er den mest presise konklusjonen?",
+        "options": [
+          "Alle kategoriene er dermed vitenskapelig valide.",
+          "Resultatet viser høy observert enighet i utvalget, men ikke alene at kategoriene eller slutningene er gyldige.",
+          "De to vurdererne må ha brukt ulike definisjoner."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Høy enighet kan også oppstå ved konsistent bruk av en mangelfull regel.",
+          "Enighet og validitet er forskjellige kvalitetsdimensjoner.",
+          "Resultatet gir ikke grunnlag for å fastslå at definisjonene er ulike."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_05",
+        "module_id": "fordypning_sorg",
+        "prompt": "En fiktiv deltaker gjenopptar hverdagsaktiviteter, men beskriver fortsatt savn. Hvordan kan dobbelprosessmodellen belyse dette?",
+        "options": [
+          "Savn beviser at gjenoppbyggingen ikke har startet.",
+          "Hverdagsaktivitet viser at sorgen er avsluttet for godt.",
+          "Tapsorienterte og gjenoppbyggingsorienterte prosesser kan eksistere side om side og variere over tid."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Savn er forenlig med praktisk tilpasning.",
+          "Aktivitet alene fastslår ikke at sorgen er slutt.",
+          "Modellen åpner for veksling mellom ulike orienteringer uten obligatoriske faser."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_06",
+        "module_id": "fordypning_kollektiv_krise",
+        "prompt": "Etter en oppdiktet flom gjenåpnes tjenester, men enkelte berørte grupper deltar ikke i oppfølgingsundersøkelsen. Hva er særlig viktig i analysen?",
+        "options": [
+          "Skille organisatorisk gjenoppretting fra individuelle utfall, og vurdere hvem oppfølgingsdataene mangler.",
+          "Bruke antall gjenåpnede tjenester som eneste mål på alle innbyggernes tilpasning.",
+          "Anta at personer som ikke svarte, hadde samme forløp som dem som svarte."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Samfunnsnivå, individnivå og selektivt frafall må behandles særskilt.",
+          "Tjenestetilgang er ikke et fullstendig individmål.",
+          "Manglende svar kan være systematisk og begrense generalisering."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_07",
+        "module_id": "fordypning_tvangskontroll",
+        "prompt": "En fiktiv tjenesteevaluering viser lavere rapportert stress etter praktisk støtte. Data om skadelige handlinger og faktisk sikkerhet mangler. Hva kan forskeren konkludere med?",
+        "options": [
+          "Redusert stress dokumenterer at alle skadelige handlinger har opphørt.",
+          "Det målte stressutfallet er endret; det foreligger ikke tilstrekkelig grunnlag for en slutning om faktisk sikkerhet.",
+          "Stressmålet fastslår hvem som har ansvar for handlingene."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Lavere rapportert stress kan ikke erstatte sikkerhetsopplysninger.",
+          "Subjektiv belastning, faktisk beskyttelse og ansvar er forskjellige spørsmål.",
+          "En stressmåling avgjør ikke ansvar."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_08",
+        "module_id": "fordypning_medvirkning",
+        "prompt": "En tjeneste har høy andel gjennomførte oppfølgingsplaner. Brukerne forteller likevel at de sjelden fikk velge mellom alternativer. Hvilken slutning er best?",
+        "options": [
+          "Gjennomføring beviser at brukerne hadde full innflytelse.",
+          "Brukernes erfaring viser at ingen plan ble gjennomført.",
+          "Gjennomføringsgrad og reell medvirkning kan utvikle seg forskjellig og bør måles separat."
+        ],
+        "correct": 2,
+        "feedback": [
+          "En gjennomført plan dokumenterer ikke alene medvirkning.",
+          "Erfaring med manglende innflytelse utelukker ikke gjennomføring.",
+          "Kontinuitet og beslutningsinnflytelse er separate kvalitetsmål."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_09",
+        "module_id": "fordypning_institusjoner",
+        "prompt": "Et historisk arkiv inneholder en reformplan som lover verdig omsorg. Hvilke kilder kan styrke en undersøkelse av om idealet ble praktisert?",
+        "options": [
+          "Daterte praksisopplysninger, samtidige brukerberetninger og dokumentasjon av faktisk organisering, vurdert kildekritisk.",
+          "Bare flere eksemplarer av den samme reformplanen.",
+          "En moderne fagbok brukt som direkte dokumentasjon på tidligere erfaringer."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Kilder til idealer må suppleres med kilder til praksis og erfaring.",
+          "Gjengivelse av samme plan gir ikke uavhengig praksisevidens.",
+          "En moderne fagbok dokumenterer ikke automatisk historiske forhold."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "clinical_final_10",
+        "module_id": "fordypning_kriseintervensjon",
+        "prompt": "En kommune innfører ett kontaktpunkt for krisehjelp. Ventetiden går ned, men videre oppfølging er uendret. Hvordan bør tiltaket vurderes?",
+        "options": [
+          "Som dokumentert bedring i alle dimensjoner av hjelpen.",
+          "Som en endring i målt tilgjengelighet, med behov for separate vurderinger av sikkerhet, erfaring og tjenestekontinuitet.",
+          "Som et tiltak uten noen virkning fordi oppfølgingen er uendret."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Kortere ventetid fastslår ikke alle andre utfall.",
+          "En tjenesteevaluering trenger flere tydelig avgrensede utfall.",
+          "Uendret oppfølging opphever ikke en observert tilgjengelighetsendring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  },
+  {
+    "id": "specialization_final_methods",
+    "specialization": "methods",
+    "title": "Forskningsmetode og vitenskapsteori",
+    "questions": [
+      {
+        "id": "methods_final_01",
+        "module_id": "metode",
+        "prompt": "Et instrument gir en stabil skår for hvert individ, men skåren avspeiler hovedsakelig en uvedkommende språkferdighet. Hvilken endring gir mest relevant validitetsevidens?",
+        "options": [
+          "Gjenta det opprinnelige instrumentet flere ganger uten andre mål.",
+          "Øke antall desimaler i skåren for å gjøre tolkningen gyldig.",
+          "Undersøke om et bedre tilpasset instrument samsvarer med uavhengige mål på det tilsiktede fenomenet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Flere stabile målinger kan gjenta samme skjevhet.",
+          "Numerisk presisjon løser ikke et problem med hva som måles.",
+          "Validitet gjelder begrunnelsen for en tolkning, ikke bare gjentakbarhet."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_02",
+        "module_id": "kognisjon",
+        "prompt": "Et eksperiment gir én gruppe et høyt anker og mer bakgrunnsinformasjon, og en annen et lavt anker og mindre informasjon. Hvorfor er det vanskelig å isolere ankervirkningen?",
+        "options": [
+          "Anker og informasjonsmengde varierer sammen; et nytt opplegg må variere dem uavhengig.",
+          "Et høyt anker kan aldri påvirke et anslag.",
+          "All bakgrunnsinformasjon er metodisk irrelevant når grupper sammenlignes."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Sammenblanding av betingelser gjør separate årsaksbidrag vanskelige å identifisere.",
+          "Ankring er nettopp en hypotese som kan undersøkes.",
+          "Informasjonsmengde kan være en alternativ forklaring."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_03",
+        "module_id": "fordypning_arbeidsminne",
+        "prompt": "I et faktorielt forsøk er effekten av samtidig minnebelastning større ved krevende enn ved enkle oppgaver. Hvilken analyse belyser dette best?",
+        "options": [
+          "Rapportere bare ett gjennomsnitt på tvers av alle betingelsene.",
+          "Undersøke samspillet mellom oppgavevanskelighet og minnebelastning, med kontrollerte betingelser.",
+          "Fastslå hvilken del av hjernen som er aktivert ut fra treffraten alene."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Et samlet gjennomsnitt kan skjule samspillet.",
+          "En interaksjon beskriver at virkningen av én faktor varierer med en annen.",
+          "Atferdsdata alene lokaliserer ikke en bestemt nevral mekanisme."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_04",
+        "module_id": "fordypning_persepsjon",
+        "prompt": "To teorier forklarer begge en kontekstavhengig endring i bildetolkning. Hvordan kan en forsker lage en sterkere teoritest?",
+        "options": [
+          "Velge teorien med den mest omfattende fagterminologien.",
+          "Samle flere observasjoner utelukkende der teoriene har identiske prediksjoner.",
+          "Utlede ulike prediksjoner fra teoriene og utforme en kontrollert betingelse der prediksjonene kan sammenlignes."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Terminologi er ikke empirisk evidens.",
+          "Flere sammenfallende prediksjoner skiller ikke nødvendigvis teoriene.",
+          "En informativ teoritest undersøker hvor konkurrerende prediksjoner skiller lag."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_05",
+        "module_id": "laring",
+        "prompt": "Et undervisningsforsøk gir høyere umiddelbar testskår etter én metode. Forskerne vil hevde bedre langtidshukommelse. Hvilken tilleggsundersøkelse er nødvendig?",
+        "options": [
+          "En sammenlignbar forsinket prøve med kontroll for øving og relevante frafallsmønstre.",
+          "En spørreundersøkelse om hvilken metode læreren likte.",
+          "En ny umiddelbar prøve som eneste grunnlag for langtidseffekten."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Forsinket retensjon må undersøkes på et tidspunkt som passer hypotesen.",
+          "Lærerens preferanse er ikke et retensjonsmål.",
+          "Umiddelbar prestasjon kan ikke alene dokumentere langtidshukommelse."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_06",
+        "module_id": "fordypning_motivasjon",
+        "prompt": "En studie av valgfrihet bruker bare antall riktige svar som mål på motivasjon. Hva er den metodiske hovedinnvendingen?",
+        "options": [
+          "Antall riktige svar måler aldri noe faglig relevant.",
+          "Oppgaveprestasjon kan påvirkes av flere forhold; opplevd autonomi og motivasjon trenger egne begrunnede mål.",
+          "Valgfrihet og motivasjon er per definisjon identiske."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Prestasjon kan være relevant uten å være et fullstendig motivasjonsmål.",
+          "Operasjonalisering må skille prestasjon fra konstruksjonen som undersøkes.",
+          "Formelle valg garanterer ikke opplevd autonomi."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_07",
+        "module_id": "fordypning_klassifikasjon",
+        "prompt": "To måleinstrumenter gir svært like kategoriseringer fordi de bruker samme beslutningsregel. Hva bør forskerne unngå å hevde?",
+        "options": [
+          "At instrumentene kan undersøkes for konsistens.",
+          "At beslutningsreglene kan beskrives presist.",
+          "At samsvar alene utgjør uavhengig evidens for at kategoriene er gyldige."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Konsistens er fortsatt et relevant, men avgrenset spørsmål.",
+          "Beskrivelse av reglene er nødvendig for en etterprøvbar analyse.",
+          "Felles regler kan gi enighet uten selvstendig støtte for gyldigheten."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_08",
+        "module_id": "fordypning_psykoanalyse",
+        "prompt": "En fortolkende teori gir en forklaring i etterkant av nesten alle observerte resultater. Hva kan øke dens empiriske etterprøvbarhet?",
+        "options": [
+          "Presisere på forhånd hvilke observasjoner som taler for eller imot en avgrenset hypotese.",
+          "Tilpasse forklaringen etter hvert resultat uten å angi mulige motbevis.",
+          "Forkaste alle observerbare mål fordi teorien gjelder indirekte prosesser."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tydelige prediksjoner gjør det mulig å undersøke teoriens empiriske begrensninger.",
+          "Etterrasjonalisering alene skiller dårlig mellom konkurrerende forklaringer.",
+          "Indirekte prosesser kan undersøkes med begrunnede indikatorer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_09",
+        "module_id": "fordypning_stress",
+        "prompt": "Et arbeidsmiljøtiltak endrer bemanning, tidsfrister og opplevd handlingsrom samtidig. Forskeren hevder at redusert stress utelukkende skyldes endret vurdering. Hva kreves for å undersøke mekanismen?",
+        "options": [
+          "Utelate de faktiske arbeidsbetingelsene fra analysen.",
+          "Måle faktiske arbeidsbetingelser og vurderinger separat over tid, og vurdere alternative årsaksveier.",
+          "Bruke den observerte stressreduksjonen som eneste bevis for mekanismen."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Utelatte relevante betingelser kan gi misvisende slutninger.",
+          "En mekanismestudie må skille samtidige endringer og undersøke tidsrekkefølge.",
+          "Samme utfall kan oppstå gjennom ulike mekanismer."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      },
+      {
+        "id": "methods_final_10",
+        "module_id": "fordypning_emosjoner",
+        "prompt": "En studie finner at selvrapportert følelse, fysiologiske mål og synlig uttrykk utvikler seg ulikt etter en instruksjon. Hvilken vitenskapelig strategi er best?",
+        "options": [
+          "Velge bare indikatoren som best støtter ønsket konklusjon etter at dataene er samlet inn.",
+          "Anta at alle indikatorer må være identiske dersom teorien har noen verdi.",
+          "Beholde indikatorene som separate utfall og teste presise hypoteser om deres sammenheng og begrensninger."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Selektiv rapportering kan gi et skjevt evidensgrunnlag.",
+          "En teori kan forutsi forskjeller mellom indikatorene.",
+          "Ulike indikatorer kan belyse forskjellige prosesser; hypoteser og analyse må begrunnes."
+        ],
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    ]
+  }
+];
+  }
+  function academySpecializationFinalStatus(exams,paths,sessions){
+    const records=Array.isArray(sessions)?sessions:[];
+    if(new Set(exams.map(e=>e.id)).size!==exams.length)return [];
+    return exams.map(e=>{
+      const path=paths.find(p=>p.id===e.specialization);
+      const questions=e.questions||[];
+      const valid=path?.available===true&&e.id==="specialization_final_"+e.specialization&&questions.length===10&&new Set(questions.map(q=>q.id)).size===10&&questions.every(q=>path.modules.some(m=>m.id===q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+      const unlocked=valid&&path.eligible===true;
+      const signature=JSON.stringify(questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+      const passed=unlocked&&records.some(r=>r?.type==="academy_exam_pass"&&r.source_id===e.id&&r.exam_signature===signature&&r.score===questions.length&&r.total===questions.length);
+      return {id:e.id,specialization:e.specialization,total:questions.length,available:valid,unlocked,passed};
+    });
+  }
+  function getAcademySpecializationFinalStatus(){return academySpecializationFinalStatus(academySpecializationFinalExams(),getAcademySpecializations(),readJson(STORAGE_KEYS.sessions,[]));}
+  function renderSpecializationFinal(id){
+    const exam=academySpecializationFinalExams().find(e=>e.specialization===id);
+    if(exam&&getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked))renderAcademyExam(exam,"specialization:"+id);
+    else renderAcademySpecialization(id);
+  }
+
+
+  // Final specialization awards are derived; preparatory records and older awards stay unchanged.
+  function academySpecializationAwards(paths,finals){
+    const canonical=["cognitive","development","social","personality","clinical","methods"];
+    return canonical.map((id,index)=>{
+      const path=paths.filter(p=>p.id===id),exam=finals.filter(f=>f.specialization===id&&f.id==="specialization_final_"+id);
+      const available=path.length===1&&exam.length===1&&path[0].available===true&&exam[0].available===true&&exam[0].total===10;
+      const prepared=available&&path[0].eligible===true;
+      const passed=prepared&&exam[0].unlocked===true&&exam[0].passed===true;
+      return {id:"atlas_specialization_"+id,specialization:id,index,title:path[0]?.title||id,available,prepared,passed};
+    });
+  }
+  function getAcademySpecializationAwards(){return academySpecializationAwards(getAcademySpecializations(),getAcademySpecializationFinalStatus());}
+  function academySpecializationInsignia(index,passed){
+    const colors=["#0369a1","#0f766e","#7e22ce","#9f1239","#b45309","#475569"];
+    const symbols=[
+      '<path d="M25 20a8 8 0 0 0-8 8v6a8 8 0 0 0 8 8h7V20zM39 20a8 8 0 0 1 8 8v6a8 8 0 0 1-8 8h-7V20zM22 30h10m0 4h10"/>',
+      '<path d="M32 45V25M32 33c-13 0-14-12-14-12 12 0 14 12 14 12zm0 4c13 0 14-12 14-12-12 0-14 12-14 12z"/>',
+      '<circle cx="32" cy="23" r="5"/><circle cx="20" cy="36" r="5"/><circle cx="44" cy="36" r="5"/><path d="M28 27l-5 5m13-5 5 5m-16 4h14"/>',
+      '<path d="M23 21c-9 7-8 20 0 25m3-21c-6 5-5 14 0 19m6-19c7 0 10 5 10 12v6m-10-21c10 0 15 8 15 17m-15-9c4 0 5 4 5 9v5m-5-11v13"/>',
+      '<path d="M32 44L18 30c-9-11 7-18 14-7 7-11 23-4 14 7zM21 32h6l3-5 4 10 3-5h6"/>',
+      '<path d="M25 19h9v6l-5 8-6-3 6-11M20 44h26M32 35c10 0 12-12 5-16M21 35h13M26 35v9"/>'
+    ];
+    const color=passed?(colors[index]||"#334155"):"#64748b";
+    return `<svg data-specialization-insignia aria-hidden="true" width="68" height="76" viewBox="0 0 64 72" xmlns="http://www.w3.org/2000/svg"><path d="M18 44l-4 25 18-8 18 8-4-25" fill="${color}"/><path d="M32 2l25 15v30L32 62 7 47V17z" fill="${color}" stroke="#e2e8f0" stroke-width="2"/><path d="M32 8l20 12v24L32 56 12 44V20z" fill="none" stroke="white" opacity=".8"/><g fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${symbols[index]||""}</g><circle cx="49" cy="53" r="10" fill="${color}" stroke="white" stroke-width="2"/><text x="49" y="57" fill="white" text-anchor="middle" font-size="12" font-weight="bold">${passed?"✓":"–"}</text></svg>`;
+  }
+  function renderAcademyAtlasSpecializations(){
+    const awards=getAcademySpecializationAwards();
+    return `<section class="psychology-room-section" data-atlas-specializations><h4>Spesialiseringsmerker</h4><p data-atlas-specialization-count>${awards.filter(a=>a.passed).length} av 6 avsluttende spesialiseringsbevis</p><progress aria-label="Spesialiseringsbevis" max="6" value="${awards.filter(a=>a.passed).length}"></progress><div class="academy-grid">${awards.map(a=>`<button type="button" class="psychology-room-list-item academy-module" data-atlas-specialization="${escapeHtml(a.specialization)}" data-atlas-specialization-earned="${a.passed}" ${a.available?"":"disabled"}>${academySpecializationInsignia(a.index,a.passed)}<strong>${escapeHtml(a.title)}</strong><span>${a.passed?"Oppnådd":a.prepared?"Sluttprøve tilgjengelig":"Faglig grunnlag gjenstår"}</span><span>Åpne spesialiseringsløp →</span></button>`).join("")}</div></section>`;
+  }
+
+  function renderAcademySpecializations(){
+    setActiveSection("academy","academy");
+    const rows=getAcademySpecializations(),awards=getAcademySpecializationAwards();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-specializations><h3>Faglige spesialiseringsløp</h3><p>Bygg videre på akademiets eksisterende undervisning og fordypningsstudier. Alle løp er interne selvstudier, ikke offentlig godkjent spesialistutdanning, klinisk kvalifikasjon eller autorisasjon.</p><p data-specialization-count>${awards.filter(a=>a.passed).length} av ${rows.length} avsluttende spesialiseringsbevis oppnådd</p><progress aria-label="Spesialiseringsbevis" max="${rows.length||1}" value="${awards.filter(a=>a.passed).length}"></progress></section><section class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-specialization="${escapeHtml(r.id)}" ${r.available?"":"disabled"}><strong>${escapeHtml(r.title)}</strong><span>${escapeHtml(r.description)}</span><span>${r.available?r.moduleCount+" av "+r.modules.length+" moduler · "+r.studyCount+" av "+r.studies.length+" fordypningsstudier":"Ikke tilgjengelig"}</span><span>${awards.find(a=>a.specialization===r.id)?.passed?"Avsluttende bevis oppnådd":r.eligible?"Faglig grunnlag fullført · sluttprøve klar":"Åpne fagløp →"}</span></button>`).join("")}</section>`));
+    bindBack();
+    document.querySelectorAll("[data-specialization]").forEach(button=>button.addEventListener("click",()=>renderAcademySpecialization(button.dataset.specialization)));
+  }
+  function renderAcademySpecialization(id){
+    const r=getAcademySpecializations().find(x=>x.id===id&&x.available);
+    if(!r){renderAcademySpecializations();return;}
+    setActiveSection("academy","academy");
+    const route="specialization:"+r.id;
+    const final=getAcademySpecializationFinalStatus().find(f=>f.specialization===r.id);
+    const award=getAcademySpecializationAwards().find(a=>a.specialization===r.id);
+    setContent(shell(backButton("specializations")+`<article class="academy-lesson psychology-room-detail" data-specialization-detail><div class="psychology-room-eyebrow">PSYKOAKADEMIET · FAGLIG SPESIALISERING</div><h3>${escapeHtml(r.title)}</h3><p>${escapeHtml(r.description)}</p><p>Fullfør de tilknyttede modulene og oppnå fordypningsmerkene gjennom flervalgsoppgaver. Tidligere registrerte resultater teller automatisk.</p><p data-specialization-status>${r.eligible?"Faglig grunnlag fullført":"Faglig grunnlag ikke fullført ennå"}</p>${r.eligible?`<details data-specialization-proof><summary>Vis internt grunnlagsbevis</summary><h4>PsykoAkademiet · ${escapeHtml(r.title)}</h4><p>${r.modules.length} moduler fullført og ${r.studies.length} fordypningsstudier mestret.</p><p>Lokalt og ikke identitetsverifisert. Dette er ikke en offentlig godkjent spesialistutdanning, akademisk grad, klinisk kvalifikasjon eller autorisasjon.</p></details>`:""}<section><h4>Fagmoduler · ${r.moduleCount}/${r.modules.length}</h4><div class="academy-grid">${r.modules.map(m=>`<button type="button" class="psychology-room-list-item" data-specialization-module="${escapeHtml(m.id)}"><strong>${escapeHtml(m.title)}</strong><span>${m.completed?"Fullført":"Ikke fullført"}</span></button>`).join("")}</div></section><section><h4>Fordypningsstudier · ${r.studyCount}/${r.studies.length}</h4><div class="academy-grid">${r.studies.map(p=>`<button type="button" class="psychology-room-list-item" data-specialization-study="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${p.mastered?"Fordypningsmerke oppnådd":"Ikke mestret ennå"}</span></button>`).join("")}</div></section><section data-specialization-final><h4>Avsluttende spesialiseringsprøve</h4>${award?academySpecializationInsignia(award.index,award.passed):""}${final?.available?`<p>${final.total} selvstendige flervalgsoppgaver. Alle må besvares riktig. Fullfør grunnlaget først.</p><button type="button" class="psychology-room-primary" data-specialization-final-start ${final.unlocked?"":"disabled"}>${final.passed?"Repeter bestått prøve →":final.unlocked?"Start avsluttende prøve →":"Låst – fullfør moduler og fordypningsstudier"}</button>${award?.passed?`<details data-specialization-final-proof><summary>Vis avsluttende spesialiseringsbevis</summary><p>${escapeHtml(r.title)} · ${final.total} av ${final.total} riktige. Lokalt, ikke identitetsverifisert eller offentlig akkreditert.</p></details>`:""}`:"<p>Avsluttende prøve er under utvikling.</p>"}</section></article>`));
+    bindBack();
+    document.querySelector("[data-specialization-final-start]")?.addEventListener("click",()=>renderSpecializationFinal(r.id));
+    document.querySelectorAll("[data-specialization-module]").forEach(button=>button.addEventListener("click",()=>{
+      const m=findById(dataCache?.academyModules||[],button.dataset.specializationModule);if(m)renderAcademyModule(m,route);
+    }));
+    document.querySelectorAll("[data-specialization-study]").forEach(button=>button.addEventListener("click",()=>{
+      const p=findById(dataCache?.academyAdvanced||[],button.dataset.specializationStudy);if(p)renderAcademyProject(p,route);
+    }));
+  }
+
   function renderAcademyAdvanced(){
     setActiveSection("academy", "academy");
     const projects=dataCache?.academyAdvanced||[],chapters=dataCache?.theoryChapters||[];
@@ -2914,15 +4171,16 @@
   }
 
   function renderAcademyExam(exam,returnTo="academy"){
-    const isLevel=Boolean(exam.level);
+    const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization);
+    if(isSpecial&&!getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademySpecialization(exam.specialization);return;}
     if(isLevel&&!getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademyLevelExams();return;}
     setActiveSection("academy", "academy");
-    const title=isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
+    const title=isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -2930,11 +4188,11 @@
       const answers=questions.map((q,i)=>{const input=form.querySelector('input[name="exam_'+i+'"]:checked');return input?Number(input.value):-1;});
       if(answers.some(a=>a<0)||!questions.length)return;
       const score=questions.filter((q,i)=>q.correct===answers[i]).length;
-      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
+      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
       const missed=[...new Set(questions.filter((q,i)=>q.correct!==answers[i]).map(q=>q.module_id).filter(id=>modules.some(m=>m.id===id)))];
-      if(!isLevel){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
+      if(!isLevel&&!isSpecial){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
       const result=document.getElementById("academy-exam-result");
-      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
+      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isSpecial?"Spesialiseringsprøven er bestått og lagret.":isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
       form.hidden=true;
       result.querySelector("[data-exam-score]")?.focus();
       result.querySelector("[data-exam-retry]")?.addEventListener("click",()=>renderAcademyExam(exam,returnTo));
@@ -4860,6 +6118,9 @@
     getAcademyCompetencyProfile,
     getAcademyTopicProfile,
     getAcademyAdvancedMastery,
+    getAcademySpecializations,
+    getAcademySpecializationFinalStatus,
+    getAcademySpecializationAwards,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

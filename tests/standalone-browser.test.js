@@ -601,7 +601,84 @@ for(const [name,engine,options] of [
    assert.match(await page.locator('[data-level-count]').innerText(),/^1 av 24/);
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
    const atlasBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
+   await page.locator('[data-open-specializations]').click();
+   assert.equal(await page.locator('[data-specialization]').count(),6);
+   await page.locator('[data-specialization="cognitive"]').click();
+   assert.ok(await page.locator('[data-specialization-detail]').isVisible());
+   assert.equal(await page.locator('[data-specialization-proof]').count(),0);
+   assert.ok(await page.locator('[data-specialization-final-start]').isDisabled());
+   assert.equal(await page.locator('[data-specialization-final-proof]').count(),0);
+   await page.locator('[data-specialization-module]').first().click();
+   assert.ok(await page.locator('#academy-quiz').isVisible());
+   await page.locator('[data-psych-back="specialization:cognitive"]').click();
+   await page.locator('[data-specialization-study]').first().click();
+   assert.ok(await page.locator('#advanced-choice-form').isVisible());
+   await page.locator('[data-psych-back="specialization:cognitive"]').click();
+   assert.ok(await page.locator('[data-specialization-detail]').isVisible());
+   await page.locator('[data-psych-back="specializations"]').click();
+   await page.locator('[data-psych-back="academy"]').click();
+   assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),atlasBefore);
+   // Complete all six final exams through the actual UI. Only prerequisites are seeded.
+   const source=await fs.readFile(path.join(root,'js/psychologyRoom.js'),'utf8');
+   const bankStart=source.indexOf('    return ',source.indexOf('  function academySpecializationFinalExams('))+11;
+   const finalBank=JSON.parse(source.slice(bankStart,source.indexOf(';\n  }',bankStart)));
+   assert.equal(finalBank.length,6);
+   await page.evaluate(data=>{
+    const key=window.PsychologyRoom.storageKeys.sessions,rows=JSON.parse(localStorage.getItem(key));
+    for(const p of data.advanced_studies){
+     if(rows.some(r=>r.type==='academy_advanced_pass'&&r.source_id===p.id))continue;
+     const sig=JSON.stringify([p.scenario,p.module_ids,p.tasks.map(t=>[t.choice_prompt||t.prompt,t.options,t.correct])]);
+     rows.push({id:'test_advanced_'+p.id,type:'academy_advanced_pass',source_id:p.id,title:'Test',reflection:'',insight_points:0,score:p.tasks.length,total:p.tasks.length,study_signature:sig,created_at:'2026-01-01T00:00:00.000Z'});
+    }
+    localStorage.setItem(key,JSON.stringify(rows));
+   },academyData);
+   const beforeFinals=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)));
+   await page.locator('[data-open-specializations]').click();
+   for(const [index,exam] of finalBank.entries()){
+    await page.locator('[data-specialization="'+exam.specialization+'"]').click();
+    assert.ok(await page.locator('[data-specialization-final-start]').isEnabled());
+    assert.equal(await page.locator('[data-specialization-final-proof]').count(),0);
+    for(let attempt=0;attempt<(index===0?3:1);attempt++){
+     if(attempt===0)await page.locator('[data-specialization-final-start]').click();
+     else await page.locator('[data-exam-retry]').click();
+     const form=page.locator('#academy-exam-form');
+     assert.equal(await form.locator('[data-exam-question]').count(),10);
+     assert.equal(await page.locator('[data-exam-review]').count(),0);
+     await form.locator('[data-question-all]').click();
+     for(const [i,q] of exam.questions.entries()){
+      const answer=index===0&&attempt===0&&i===0?(q.correct+1)%3:q.correct;
+      await form.locator('input[name="exam_'+i+'"][value="'+answer+'"]').check();
+     }
+     await form.locator('button[type="submit"]').click();
+     if(index===0&&attempt===0){
+      assert.match(await page.locator('[data-exam-pass]').innerText(),/Ikke bestått/);
+      assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions))),beforeFinals);
+     }else assert.match(await page.locator('[data-exam-pass]').innerText(),/Spesialiseringsprøven er bestått og lagret/);
+     assert.equal(await page.locator('[data-exam-review]').count(),10);
+    }
+    await page.locator('[data-exam-list]').click();
+    assert.equal(await page.locator('[data-specialization-final-proof]').count(),1);
+    await page.locator('[data-psych-back="specializations"]').click();
+   }
+   assert.match(await page.locator('[data-specialization-count]').innerText(),/^6 av 6/);
+   const afterFinals=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)));
+   assert.equal(afterFinals.length,beforeFinals.length+6);
+   assert.deepEqual(afterFinals.slice(0,beforeFinals.length),beforeFinals);
+   assert.ok(afterFinals.slice(-6).every(e=>e.type==='academy_exam_pass'&&e.score===10&&e.total===10&&!e.answers&&e.reflection===''&&e.insight_points===0));
+   await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-competency-atlas]').click();
+   assert.equal(await page.locator('[data-atlas-specialization]').count(),6);
+   assert.equal(await page.locator('[data-atlas-specialization-earned="true"]').count(),6);
+   assert.equal(await page.locator('[data-specialization-insignia]').count(),6);
+   await page.locator('[data-atlas-specialization="cognitive"]').click();
+   await page.locator('[data-specialization-final-proof] summary').click();
+   assert.match(await page.locator('[data-specialization-final-proof]').innerText(),/ikke identitetsverifisert/);
+   assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions))),afterFinals);
+   await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
+   await page.locator('[data-psych-back="specializations"]').click();
+   await page.locator('[data-psych-back="academy"]').click();
+   await page.locator('[data-open-competency-atlas]').click();
+   assert.equal(await page.locator('[data-atlas-specialization-earned="true"]').count(),0);
    assert.equal(await page.locator('[data-atlas-badge]').count(),24);
    assert.equal(await page.locator('[data-atlas-badge][data-atlas-earned="true"]').count(),1);
    assert.equal(await page.locator('[data-atlas-certificate]').count(),10);
