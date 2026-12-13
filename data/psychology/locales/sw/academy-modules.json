@@ -558,6 +558,561 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "hukommelse_gjenhenting",
+      "title": "Ukuaji na ujifunzaji",
+      "goal": "Kutofautisha hisia ya kumudu jambo na maarifa yanayoweza kukumbukwa baadaye.",
+      "case": "Wanafunzi wawili wanafanya mazoezi kwa muda sawa. Mmoja anasoma matini tena, mwingine anajaribu kuieleza bila kuiangalia na kugawa mazoezi kwa siku kadhaa.",
+      "questions": [
+        {
+          "prompt": "Ni njia gani inayotoa taarifa bora zaidi za kulinganisha ujifunzaji?",
+          "options": [
+            "Kuuliza nani anaona matini kuwa ya kufahamika.",
+            "Kupima uwezo wa kukumbuka baada ya muda fulani.",
+            "Kuhesabu kurasa za matini."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kutambua jambo si sawa na kujifunza kwa kudumu.",
+            "Mtihani wa baadaye unaweza kuonyesha kile kinachokumbukwa kweli.",
+            "Idadi ya kurasa haipimi matokeo ya ujifunzaji."
+          ]
+        },
+        {
+          "prompt": "Ni hitimisho gani tunapaswa kuepuka?",
+          "options": [
+            "Kwamba mbinu moja hufanya kazi vizuri zaidi kwa kila mtu daima.",
+            "Kwamba ugumu wa kazi unaweza kuathiri matokeo.",
+            "Kwamba maarifa ya awali yanaweza kuwa muhimu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Hakuna mbinu iliyo bora kwa wote katika kila hali.",
+            "Ugumu ni sharti muhimu la kuzingatia.",
+            "Maarifa ya awali pia huathiri hali ya ujifunzaji."
+          ]
+        }
+      ],
+      "phenomenon": "arbeidsminne",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutambua jambo si sawa na kulijua",
+            "paragraphs": [
+              "Unaposoma matini tena, inaweza kuonekana kuwa ya kufahamika zaidi. Kukumbuka bila kuangalia kunahitaji jambo tofauti: lazima ujaribu kujenga upya maarifa bila kuona jibu. Usimbaji wa taarifa, uhifadhi na urejeshaji ni vipengele tofauti vya kumbukumbu.",
+              "Kwa hiyo mpango wa ufundishaji unaweza kutofautisha urahisi wa kufanya kazi wakati wa kujifunza na kile mwanafunzi anaweza kueleza baada ya muda kupita."
+            ]
+          },
+          {
+            "title": "Njia mbili za kupanga mazoezi",
+            "paragraphs": [
+              "Mazoezi ya urejeshaji wa kumbukumbu yanaweza kujumuisha kueleza hoja kuu kutoka akilini kisha kuzihakiki kwa matini. Mazoezi yaliyotawanywa kwa muda yanahusu kupanga vipindi katika nyakati tofauti badala ya kuvifanya vyote katika kipindi kimoja.",
+              "Katika jaribio la kubuniwa, kusoma na kukumbuka bila kuangalia kunalinganishwa. Ili kufasiri matokeo, makundi yanapaswa kuwa na muda wa mazoezi, nyenzo na masharti ya tathmini yanayolingana. Mtihani wa baadaye huchunguza matokeo tofauti na mtihani wa mara tu baada ya kipindi."
+            ]
+          },
+          {
+            "title": "Kutoka matokeo ya majaribio hadi hali ya ujifunzaji",
+            "paragraphs": [
+              "Roediger na Karpicke walichunguza urejeshaji wa kumbukumbu baada ya vipindi tofauti vya muda, huku Cepeda na wenzake wakichanganua pamoja tafiti za mazoezi yaliyotawanywa kwa muda. Matokeo yanapaswa kufasiriwa kwa kuzingatia kilichojifunzwa na wakati kilipopimwa.",
+              "Kazi ya kisayansi ni kueleza kwa nini matokeo mazuri mara tu baada ya kusoma si lazima yamaanishe uhifadhi bora wa muda mrefu. Hakuna muda mmoja bora wa kutenganisha vipindi vya mazoezi kwa aina zote za maarifa."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "selvbestemmelsesteori",
+        "shared": "Mitazamo yote miwili inaweza kufafanua ujifunzaji, lakini inachunguza sehemu tofauti za mchakato. Inaweza kutumiwa kuuliza maswali sahihi zaidi kuhusu hali ya ufundishaji.",
+        "difference": "Utafiti wa urejeshaji wa kumbukumbu huchunguza jinsi mbinu ya mazoezi inavyoathiri kumbukumbu ya baadaye. Nadharia ya kujitawala huchunguza kwa nini mwanafunzi anashiriki na jinsi anavyohisi uhuru wa kuamua, umahiri na kuwa sehemu ya jamii.",
+        "synthesis": "Mpango wa ufundishaji unaweza kumpa mwanafunzi chaguo kati ya kazi huku ukitumia mazoezi ya urejeshaji. Unaweza kuathiri motisha na uhifadhi kupitia michakato tofauti; matokeo yote mawili yanahitaji kuchunguzwa kando.",
+        "question": "Darasa linapewa nafasi ya kuchagua kazi za mazoezi na wakati huohuo linatumia urejeshaji wa kumbukumbu. Baadaye linafanya vizuri zaidi. Ni nini kinakosekana ili kutenganisha maelezo?",
+        "model_answer": "Linganisha mbinu ya mazoezi na uhuru wa kuchagua kwa kujitegemea, weka masharti mengine sawa kadiri iwezekanavyo, na pima motisha pamoja na urejeshaji wa baadaye."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Ni nini kinachobaki baada ya mazoezi?",
+        "stages": [
+          {
+            "evidence": "Madarasa mawili yanajaribu mbinu tofauti za mazoezi, lakini yana viwango tofauti vya maarifa ya awali.",
+            "prompt": "Ulinganisho unaweza kuboreshwaje?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Pima tu jinsi wanafunzi wanavyopenda mbinu.",
+                "feedback": "Hisia ya urahisi haipaswi kuchanganywa na kumbukumbu ya baadaye."
+              },
+              {
+                "label": "Lipe kundi la urejeshaji muda mara mbili zaidi.",
+                "feedback": "Hapo muda wa mazoezi unaweza kueleza tofauti ya matokeo."
+              },
+              {
+                "label": "Sawazisha maarifa ya awali, muda wa mazoezi na nyenzo.",
+                "feedback": "Hii hufanya ulinganisho wa mbinu za mazoezi uwe na maana zaidi."
+              }
+            ]
+          },
+          {
+            "evidence": "Wasomaji wanafanya vizuri zaidi mara tu baada ya mazoezi; kundi la urejeshaji linafanya vizuri zaidi baada ya wiki moja.",
+            "prompt": "Ni maelezo gani yaliyo sahihi zaidi?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Tofautisha utendaji wa papo hapo na uhifadhi unaopimwa baadaye.",
+                "feedback": "Nyakati hizo za upimaji huchunguza matokeo tofauti ya ujifunzaji."
+              },
+              {
+                "label": "Tumia mtihani wa kwanza pekee.",
+                "feedback": "Hii inapuuza lengo la ujifunzaji wa kudumu."
+              },
+              {
+                "label": "Fanya wiki moja kuwa muda unaofaa kwa wote.",
+                "feedback": "Utafiti haukulinganisha vipindi vyote vya muda wala aina zote za maarifa."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni nini ninachoweza kueleza bila kuangalia kile nilichosoma hivi karibuni?",
+          "Ni nini kingetofautisha hisia ya kuelewa na kile ninachokumbuka kweli baadaye?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "laring_transfer_01",
+          "prompt": "Wanafunzi wawili wanajibu vizuri kwa kiwango sawa mara tu baada ya somo. Ujifunzaji wa kudumu zaidi unachunguzwaje?",
+          "options": [
+            "Kwa kupima tu jinsi walivyoridhika na somo.",
+            "Kwa kudhani majibu sawa ya papo hapo yanamaanisha ujifunzaji sawa wa muda mrefu.",
+            "Kwa kazi mpya ya urejeshaji wa kumbukumbu baada ya muda fulani."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili halina msingi wa kutosha katika mfano. Tumia kazi mpya ya urejeshaji baada ya muda.",
+            "Chaguo hili halina msingi wa kutosha katika mfano. Tumia kazi mpya ya urejeshaji baada ya muda.",
+            "Sahihi. Kazi mpya ya urejeshaji baada ya muda hutumia kanuni ya lengo la moduli."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_transfer_02",
+          "prompt": "Mwanafunzi mmoja anagawa vipindi sita vya mazoezi vya muda sawa katika siku kadhaa. Mwingine anavifanya siku moja. Wanabadilisha nini?",
+          "options": [
+            "Kiasi cha mazoezi, ingawa muda wote wa mazoezi ni sawa.",
+            "Mbinu ya urejeshaji bila kujali wanachofanya katika vipindi.",
+            "Mpangilio wa muda wa mazoezi, ikiwa maudhui na muda wote ni sawa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Mazoezi yaliyotawanywa yanahusu mpangilio wa muda; urejeshaji ni sifa tofauti ya mbinu ya mazoezi.",
+            "Pitia tena tofauti hiyo. Mazoezi yaliyotawanywa yanahusu mpangilio wa muda; urejeshaji ni sifa tofauti ya mbinu ya mazoezi.",
+            "Mazoezi yaliyotawanywa yanahusu mpangilio wa muda. Urejeshaji ni sifa tofauti ya mbinu ya mazoezi."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "laring_critical_01",
+          "prompt": "Darasa moja lina matokeo bora kuliko jingine wiki moja baada ya somo. Madarasa yalikuwa na maarifa tofauti ya awali. Ni muundo gani unaimarisha ulinganisho?",
+          "options": [
+            "Tambua maarifa ya awali na linganisha mbinu za kujifunza chini ya masharti yanayofanana kadiri iwezekanavyo, kwa kupima urejeshaji baadaye.",
+            "Linganisha matokeo ya mwisho pekee kwa sababu yalipimwa baada ya wiki moja.",
+            "Ruhusu darasa lenye maarifa bora ya awali kuchagua mbinu na tumia kuridhika kama kipimo cha udhibiti."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Upimaji wa baadaye unafaa, lakini tofauti za awali bado zinaweza kueleza tofauti ya matokeo.",
+            "Pitia tena kikwazo cha utafiti. Upimaji wa baadaye unafaa, lakini tofauti za awali bado zinaweza kueleza matokeo.",
+            "Pitia tena kikwazo cha utafiti. Upimaji wa baadaye unafaa, lakini tofauti za awali bado zinaweza kueleza matokeo."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_02",
+          "prompt": "Makundi mawili yanafanya mazoezi kwa muda sawa. Kundi la urejeshaji linafanya vibaya zaidi mara tu baada ya mazoezi, lakini vizuri zaidi wiki moja baadaye. Dai kuwa mbinu hiyo ni duni linatathminiwaje?",
+          "options": [
+            "Chagua kipimo cha kwanza kama kipimo pekee halali cha ujifunzaji.",
+            "Tofautisha utendaji wa papo hapo na uhifadhi wa muda mrefu, na tathmini vipimo vyote viwili.",
+            "Ondoa kipimo cha kwanza kwa sababu kinapingana na athari ya baadaye."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Urahisi wa papo hapo si lazima uwe maarifa ya kudumu.",
+            "Nyakati hizo mbili za upimaji hufafanua vipengele tofauti vya ujifunzaji.",
+            "Matokeo yote mawili yanafaa na yanapaswa kuripotiwa."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_03",
+          "prompt": "Jaribio linaonyesha matokeo bora ya muda mrefu kwa mazoezi yaliyotawanywa ya jozi za maneno. Shule inataka kutumia hitimisho hilo kwa stadi zote za vitendo. Ni nini kinachohitajika?",
+          "options": [
+            "Tumia matokeo ya jozi za maneno kama muda bora wa mazoezi kwa wote.",
+            "Ongeza idadi ya jozi za maneno na udhani uhalali wa kuhamisha matokeo umethibitishwa.",
+            "Chunguza uhamishaji kwa aina nyingine za kazi, vipindi vya muda na malengo ya ujifunzaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Jaribio moja lenye mipaka halithibitishi kanuni ya jumla.",
+            "Sampuli kubwa ya aina ileile ya kazi haipimi stadi mpya.",
+            "Athari inahitaji kutathminiwa kulingana na kinachojifunzwa na wakati kinapopimwa."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "laring_comparison_01",
+          "prompt": "Kozi inachanganya mazoezi ya urejeshaji na kazi ambazo wanafunzi wamejichagulia. Ni matokeo gani mawili yanayofaa hasa katika kulinganisha nadharia?",
+          "options": [
+            "Idadi tu ya kazi zilizokamilishwa kama kipimo kamili cha michakato yote miwili.",
+            "Matokeo tu mara baada ya mazoezi kama kipimo cha moja kwa moja cha nadharia zote mbili.",
+            "Urejeshaji wa maarifa baadaye na ubora wa motisha unaotambuliwa au uhuru wa kuamua."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kukamilisha kazi pekee hakuonyeshi uhifadhi wala sababu ya kutenda.",
+            "Utendaji wa papo hapo pekee haupimi uhifadhi wa muda mrefu wala motisha.",
+            "Utafiti wa kumbukumbu na nadharia ya kujitawala hufafanua vipengele tofauti vya ujifunzaji."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_02",
+          "prompt": "Katika jaribio lenye udhibiti, kazi zilizochaguliwa na wanafunzi huongeza hisia ya uhuru wa kuamua, huku mazoezi ya urejeshaji yakiboresha matokeo ya mtihani wa maarifa uliofanywa baadaye. Hili linafasiriwaje?",
+          "options": [
+            "Mazoezi ya urejeshaji yamethibitisha uhuru mkubwa zaidi kwa sababu kumbukumbu imeboreka.",
+            "Nadharia ya kujitawala imebatilishwa kwa sababu uchaguzi haukubadili alama za mtihani kwa lazima.",
+            "Matokeo yanaunga mkono matokeo tofauti yaliyotarajiwa kutoka kwa mitazamo hiyo miwili, bila kuonyesha kuwa ni mchakato mmoja."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kumbukumbu bora pekee si ushahidi wa mabadiliko katika uhuru wa kuamua.",
+            "Uhuru wa kuamua na uhifadhi ni matokeo tofauti; kipimo kimoja hakitoshi kueleza nadharia yote.",
+            "Vipimo vinatofautisha ubora wa motisha na uhifadhi wa muda mrefu."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_03",
+          "prompt": "Mwalimu anataka kuchunguza kama nafasi za kuchagua zenye maana zinasaidia wanafunzi kuendelea na mazoezi ya urejeshaji kwa wiki kadhaa. Ni data gani zinazofaa zaidi kwa dhana tete?",
+          "options": [
+            "Rekodi uhuru wa kuamua unaotambuliwa, mpangilio halisi wa mazoezi na urejeshaji wa baadaye kama vipimo tofauti katika masharti yanayolingana.",
+            "Pima alama za mwisho pekee na ufasiri tofauti yoyote kama uhuru wa kuamua.",
+            "Pima tu jinsi wanafunzi wanavyopenda kuchagua na udhani ujifunzaji wa muda mrefu unaongezeka."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muunganiko huo unahusisha motisha, tabia ya kufanya mazoezi na uhifadhi bila kuvifanya kuwa kitu kimoja.",
+            "Alama ya mwisho pekee haitambui motisha wala mchakato wa mazoezi.",
+            "Mapendeleo si kipimo cha kile wanafunzi watakachokumbuka baadaye."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "sosial",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "konformitet",
+      "title": "Mtu katika kundi",
+      "goal": "Kuchunguza ushawishi wa kijamii kama jambo linalotegemea hali.",
+      "case": "Kundi linajibu kwa sauti kazi rahisi. Mshiriki mmoja anabadilisha jibu lake baada ya kusikia maoni ya wengi.",
+      "questions": [
+        {
+          "prompt": "Hili linaweza kuonyesha nini?",
+          "options": [
+            "Aina isiyobadilika ya haiba.",
+            "Utambuzi wa kitabibu wa uhakika.",
+            "Ushawishi wa kijamii katika jibu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Hali moja haiamui haiba.",
+            "Hii si taarifa ya uchunguzi wa kitabibu.",
+            "Tabia hiyo inaweza kuchunguzwa kama uwezekano wa kufuata kundi."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachofanya ulinganisho utoe taarifa zaidi?",
+          "options": [
+            "Kutumia kazi ileile ikiwa na shinikizo la kundi na bila shinikizo hilo.",
+            "Kudhani athari ni sawa katika tamaduni zote.",
+            "Kurekodi maoni ya wengi pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ulinganisho wenye udhibiti unaweza kufafanua umuhimu wa hali.",
+            "Athari hutofautiana kulingana na muktadha.",
+            "Maoni ya wengi pekee yanaeleza kidogo kuhusu athari kwa mshiriki."
+          ]
+        }
+      ],
+      "phenomenon": "sosial_sammenligning",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Ushawishi wa kijamii katika hali fulani",
+            "paragraphs": [
+              "Kufuata kundi kunaeleza jinsi jibu au kitendo kinavyoweza kubadilika mbele ya kanuni za kundi. Mtu anaweza kuwa na shaka kuhusu jibu sahihi au akatilia mkazo kutotofautiana na wengine. Jibu linaloonekana si lazima lionyeshe mawazo binafsi ya mtu huyo.",
+              "Tofauti kati ya ushawishi wa taarifa na ushawishi wa kanuni za kijamii inatoa maelezo mawili yanayowezekana. Yanaweza kutokea kwa wakati mmoja, na mtafiti hawezi kujua lipi linatumika kwa kuona tu kwamba jibu limebadilika."
+            ]
+          },
+          {
+            "title": "Shinikizo la kundi linachunguzwaje?",
+            "paragraphs": [
+              "Katika majaribio yanayofanana na yale ya Asch, majibu yanalinganishwa wakati mshiriki anakutana na wengi wanaokubaliana. Hali ya udhibiti isiyo na shinikizo hilo hutoa msingi wa kutathmini umuhimu wa hali.",
+              "Jaribio linapaswa kutofautishwa na maswali mapana kuhusu utii na uanachama wa kundi. Uchambuzi wa pamoja wa tafiti wa Bond na Smith ulichunguza tofauti kati ya nchi na vipindi katika kazi maalumu, si hali zote ambazo watu huathiriwa na wengine."
+            ]
+          },
+          {
+            "title": "Fasiri kitendo bila kumpa mtu lebo",
+            "paragraphs": [
+              "Mshiriki wa kubuniwa akibadilisha jibu, kuna maelezo kadhaa yanayowezekana: shaka kuhusu tathmini yake mwenyewe, hamu ya kukubalika au mwitikio kwa namna kazi ilivyopangwa.",
+              "Pendekeza badiliko katika jaribio ambalo linaweza kufanya maelezo moja yawe na uwezekano mkubwa au mdogo zaidi. Kwa mfano, majibu ya hadharani na ya faragha yanaweza kulinganishwa, lakini tofauti hiyo bado haitoi maelezo kamili ya motisha ya mtu mmoja."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mitazamo yote miwili huchunguza ushawishi wa kijamii, hasa jinsi majibu ya watu wengine na kanuni za kundi zinavyoweza kubadilisha tathmini.",
+        "difference": "Utafiti wa kufuata kundi hupima, miongoni mwa mengine, mabadiliko ya majibu chini ya shinikizo la wengi. Nadharia ya utambulisho wa kijamii huuliza umuhimu wa kundi kuonekana kama sehemu ya jinsi mtu anavyojitambua.",
+        "synthesis": "Dhana tete moja ni kwamba wengi wana ushawishi tofauti kulingana na kama mshiriki anajitambulisha na kundi. Uhusiano huu unahitaji kipimo cha utambulisho wa kundi na hali za ushawishi zinazolingana.",
+        "question": "Mshiriki anafuata maoni ya wengi. Tunawezaje kuchunguza ikiwa uanachama wa kundi au ukubwa wa wengi pekee ndio ulichangia?",
+        "model_answer": "Badilisha uanachama wa kundi na ukubwa wa wengi kwa kujitegemea, kisha rekodi mabadiliko ya majibu. Kufuata wengi pekee hakuonyeshi ni maelezo gani yanayofaa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Sauti darasani",
+        "stages": [
+          {
+            "evidence": "Kundi moja linajibu hadharani na jingine bila kutaja majina baada ya kusikia jibu lilelile la wengi.",
+            "prompt": "Ni data gani zinazotoa msingi bora?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Rekodi jibu la wengi pekee.",
+                "feedback": "Hilo halionyeshi kama washiriki walibadilisha majibu yao wenyewe."
+              },
+              {
+                "label": "Rekodi majibu ya kila mtu na hali ya udhibiti isiyo na wengi.",
+                "feedback": "Hii inafafanua ushawishi na tofauti kati ya masharti ya kujibu."
+              },
+              {
+                "label": "Panga wanafunzi kwa kiwango cha utii kama sifa ya haiba.",
+                "feedback": "Kazi fupi haiwezi kutoa msingi wa tathmini hiyo."
+              }
+            ]
+          },
+          {
+            "evidence": "Majibu ya hadharani yanafuata wengi mara nyingi zaidi kuliko majibu yasiyotaja majina.",
+            "prompt": "Matokeo yanapaswa kufasiriwaje?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Kwa kweli wote wanaamini wengi wako sahihi.",
+                "feedback": "Imani ya faragha haijapimwa moja kwa moja."
+              },
+              {
+                "label": "Kutotaja majina huondoa ushawishi wote.",
+                "feedback": "Utafiti unaonyesha tofauti, si lazima kutokuwepo kwa ushawishi."
+              },
+              {
+                "label": "Masharti ya kujibu yanaweza kuathiri kufuata kundi; sababu za washiriki zinahitaji kuchunguzwa.",
+                "feedback": "Hili ni hitimisho lenye mipaka linaloruhusu taratibu mbadala."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Tathmini yangu mwenyewe ilikuwa ipi kabla ya kujua maoni ya wengine?",
+          "Ni hali gani zingeweza kuathiri jibu langu bila kubadili maoni yangu ya faragha?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "sosial_transfer_01",
+          "prompt": "Mwanafunzi anachagua jibu tofauti darasa linapoonyeshwa chaguo la wengi. Ni ulinganisho gani unaotoa taarifa zaidi?",
+          "options": [
+            "Kazi ileile ikiwa na jibu la wengi linaloonekana na bila jibu hilo.",
+            "Kazi tofauti katika madarasa tofauti bila kudhibiti masharti.",
+            "Tathmini ya haiba ya mwanafunzi kutokana na jibu hilo moja."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Kazi ileile yenye jibu la wengi linaloonekana na bila jibu hilo hutumia kanuni ya lengo la moduli.",
+            "Hitimisho hili halina msingi wa kutosha. Linganisha kazi ileile ikiwa na jibu la wengi linaloonekana na bila jibu hilo.",
+            "Hitimisho hili halina msingi wa kutosha. Linganisha kazi ileile ikiwa na jibu la wengi linaloonekana na bila jibu hilo."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_transfer_02",
+          "prompt": "Katika hali ya kundi iliyobuniwa, mshiriki ana shaka kuhusu jibu na anatumia tathmini za wengine kama taarifa. Ni maelezo gani yanayofaa hasa?",
+          "options": [
+            "Ushawishi wa taarifa, bila kuondoa uwezekano wa ushawishi wa kanuni za kijamii.",
+            "Ushawishi wa kanuni za kijamii kama maelezo pekee, kwa sababu watu wengine wapo.",
+            "Utii kwa mamlaka, ingawa hakuna aliyetoa amri."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ushawishi wa taarifa unahusu kutumia tathmini za wengine kama taarifa. Sababu kadhaa zinaweza kufanya kazi pamoja.",
+            "Pitia tena tofauti hiyo. Ushawishi wa taarifa unahusu kutumia tathmini za wengine kama taarifa; sababu kadhaa zinaweza kutenda pamoja.",
+            "Pitia tena tofauti hiyo. Ushawishi wa taarifa unahusu kutumia tathmini za wengine kama taarifa; sababu kadhaa zinaweza kutenda pamoja."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "sosial_critical_01",
+          "prompt": "Washiriki hubadili majibu mara nyingi zaidi maoni ya wengi yanapoonekana, lakini kundi hilo lilipewa maswali magumu zaidi. Jaribio linapaswa kubadili nini?",
+          "options": [
+            "Linganisha mabadiliko yote bila kudhibiti ugumu wa kazi.",
+            "Weka maswali na kiwango cha ugumu sawa, na badilisha kama jibu la wengi linaonyeshwa.",
+            "Tumia kundi linaloona maoni ya wengi pekee na pima uhakika wa washiriki."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Ubadilishaji wenye udhibiti hurahisisha kutenganisha ushawishi wa kijamii na ugumu wa kazi.",
+            "Ubadilishaji wenye udhibiti hurahisisha kutenganisha ushawishi wa kijamii na ugumu wa kazi.",
+            "Pitia tena kikwazo cha utafiti. Ubadilishaji wenye udhibiti hurahisisha kutenganisha ushawishi wa kijamii na ugumu wa kazi."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_02",
+          "prompt": "Maoni ya wengi yanaathiri majibu ya hadharani na yasiyotaja majina. Mtafiti anadai kuwa hilo linaondoa uwezekano wa ushawishi wa kanuni za kijamii. Pingamizi bora ni lipi?",
+          "options": [
+            "Kutotaja majina kunaweza kupunguza shinikizo la hadharani lakini hakuondoi kanuni zilizokubalika ndani ya mtu wala taratibu nyingine.",
+            "Majibu yasiyotaja majina daima yanathibitisha kuwa ushawishi wa taarifa ndio sababu pekee.",
+            "Majibu ya hadharani hayana thamani ya kisayansi ikiwa kuna majibu yasiyotaja majina."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Aina hizo mbili za ushawishi zinaweza kutokea pamoja; mpangilio huo hautoi kipimo kisicho na utata cha sababu za washiriki.",
+            "Kutotaja majina pekee hakuamui utaratibu unaofanya kazi.",
+            "Ulinganisho unaweza kutoa taarifa kuhusu ushawishi unaotegemea hali."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_03",
+          "prompt": "Utafiti unaona kufuata kundi kwa kiwango kidogo katika kundi jipya kuliko katika jaribio la zamani. Kazi na sampuli za washiriki ni tofauti. Mabadiliko yanayowezekana kwa muda yanachunguzwaje?",
+          "options": [
+            "Husisha tofauti hiyo na kipindi cha wakati bila kudhibiti kazi.",
+            "Tumia kazi na sampuli zinazolingana na tathmini tofauti nyingine za wakati huo.",
+            "Fasiri matokeo ya kundi jipya kama kipimo cha uhuru wa jamii nzima."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Aina ya kazi inaweza kuathiri kipimo cha kufuata kundi.",
+            "Kipindi cha wakati kimechanganyika na maelezo mengine kadhaa yanayowezekana katika ulinganisho huo.",
+            "Sampuli na jaribio lenye mipaka haviungi mkono hitimisho hilo kuhusu jamii nzima."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "sosial_comparison_01",
+          "prompt": "Makundi mawili ya wengi yenye ukubwa sawa yana ushawishi tofauti kwa washiriki kulingana na uanachama wa kundi. Utafiti wa kufuata kundi na nadharia ya utambulisho wa kijamii zinawezaje kuunganishwa?",
+          "options": [
+            "Chunguza mabadiliko ya majibu chini ya shinikizo la wengi na kama utambulisho wa kundi unachangia tofauti hiyo.",
+            "Fasiri mabadiliko yote ya majibu kama sifa thabiti za haiba.",
+            "Chukulia mitazamo hiyo kuwa sawa kwa sababu yote inachunguza makundi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vipimo vya kufuata kundi na vya kujitambulisha na kundi vinaweza kusaidia kutenganisha michakato inayowezekana.",
+            "Mabadiliko yanayotegemea hali pekee si ushahidi wa sifa thabiti.",
+            "Mitazamo hiyo ina maeneo ya pamoja, lakini maswali yake ya maelezo ni tofauti."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_02",
+          "prompt": "Jaribio linaonyesha mabadiliko mengi zaidi ya majibu mbele ya wengi walio wengi zaidi kuliko walio wachache zaidi, lakini tofauti ni kubwa zaidi wengi wanapotoka katika kundi la mshiriki mwenyewe. Hitimisho sahihi zaidi ni lipi?",
+          "options": [
+            "Matokeo yanaonyesha kuwa ukubwa wa wengi hauna umuhimu.",
+            "Uhusiano kati ya ukubwa wa wengi na mabadiliko ya majibu hutofautiana kulingana na hali ya kundi; utambulisho kama utaratibu unahitaji kuchunguzwa kando.",
+            "Matokeo yanaonyesha kuwa washiriki wote walikubali jibu la wengi kwa faragha."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tofauti ya ukubwa iliyoonekana bado ina umuhimu wa kisayansi.",
+            "Muundo huo unaendana na mwingiliano kati ya hali ya kundi na ukubwa wa wengi.",
+            "Mabadiliko ya jibu la hadharani pekee hayaonyeshi imani ya faragha."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_03",
+          "prompt": "Utafiti unawezaje kuunganisha tofauti kati ya majibu ya hadharani na ya faragha katika utafiti wa kufuata kundi na nadharia ya utambulisho wa kijamii?",
+          "options": [
+            "Tumia kukubaliana hadharani kama kipimo cha moja kwa moja cha imani ya faragha na utambulisho wa kundi.",
+            "Linganisha makundi mawili yaliyopo bila kuchunguza majibu ya wengi wala masharti ya kazi.",
+            "Badilisha kama wengi wanatoka katika kundi la mshiriki au kundi jingine, linganisha majibu ya hadharani na ya faragha, na pima utambulisho wa kundi kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kipimo kimoja cha majibu hakiwezi kuwakilisha moja kwa moja matukio matatu tofauti.",
+            "Bila masharti ya ushawishi yanayolingana, taratibu hizo zitakuwa ngumu kutenganisha.",
+            "Muundo huo unatofautisha kufuata kundi kunakoonekana, tathmini za faragha na mchango unaowezekana wa kundi."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
