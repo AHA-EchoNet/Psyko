@@ -3040,6 +3040,248 @@
         }
       ]
     }
+  },
+  {
+    "id": "quantitative",
+    "title": "Kvantitativ metode og statistikk",
+    "rank": 3,
+    "modules": [
+      "metode",
+      "kognisjon",
+      "laring",
+      "fordypning_trekk"
+    ],
+    "lesson": [
+      "Kvantitative data beskriver målbare egenskaper ved observasjoner. Gjennomsnitt og median belyser ulike sider av sentraltendens; spredning viser hvor forskjellige observasjonene er. Et gruppesnitt alene beskriver ikke alle deltakerne. Undersøk skala, fordeling, manglende data og ekstreme observasjoner før du velger sammendrag.",
+      "En effektstørrelse uttrykker størrelsen på en forskjell eller sammenheng. Et konfidensintervall uttrykker statistisk usikkerhet under modellens forutsetninger; et 95 prosent konfidensintervall er konstruert med en prosedyre som ved gjentatte forsøk dekker den sanne parameteren i 95 prosent av tilfellene under forutsetningene. En p-verdi er sannsynligheten, gitt nullhypotesen og modellforutsetningene, for et testresultat minst like ekstremt som det observerte. Den er ikke sannsynligheten for at nullhypotesen er sann.",
+      "Korrelasjon kan skyldes flere mekanismer, inkludert felles årsaker og seleksjon. Statistisk signifikans er heller ikke det samme som praktisk betydning. Rapporter effekt, usikkerhet, design og analysevalg sammen. Flere tester øker risikoen for minst ett falskt positivt funn dersom man ikke tar hensyn til testfamilien. Skille mellom bekreftende og utforskende analyser."
+    ],
+    "exercise": {
+      "scenario": "I en fiktiv studie er gjennomsnittet på en 20-poengs prøve 12 i kontrollgruppen og 15 i tiltaksgruppen. Det beregnede 95 prosent konfidensintervallet for differansen er −1 til 7 poeng. Anta at modellforutsetningene er oppfylt.",
+      "choices": [
+        "Tiltaket har sikkert ingen effekt fordi intervallet inkluderer null.",
+        "Den estimerte differansen er 3 poeng, men intervallet viser betydelig usikkerhet og omfatter null.",
+        "Det er 95 prosent sannsynlighet for at den faste sanne differansen ligger i akkurat dette intervallet."
+      ],
+      "outcomes": [
+        "Intervallet utelukker ikke en relevant effekt; manglende statistisk sikkerhet er ikke bevis på fravær.",
+        "Riktig. Resultatet må tolkes sammen med design, usikkerhet og praktisk betydning.",
+        "Denne frekventistiske intervalltolkningen er feil; 95 prosent viser til prosedyren ved gjentatte forsøk."
+      ]
+    },
+    "exam": {
+      "id": "research_final_quantitative",
+      "research": "quantitative",
+      "title": "Kvantitativ metode og statistikk",
+      "questions": [
+        {
+          "id": "research_quantitative_1",
+          "module_id": "metode",
+          "prompt": "Fem fiktive responstider er 200, 210, 220, 230 og 900 millisekunder. Hva er medianen?",
+          "options": [
+            "352 millisekunder.",
+            "220 millisekunder.",
+            "900 millisekunder."
+          ],
+          "correct": 1,
+          "feedback": [
+            "352 er gjennomsnittet, ikke medianen.",
+            "Medianen er den midterste sorterte observasjonen.",
+            "900 er den største observasjonen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_2",
+          "module_id": "laring",
+          "prompt": "En fiktiv studie estimerer en forskjell på 2 poeng med et 95 prosent konfidensintervall fra −2 til 6. Hva er en forsvarlig konklusjon?",
+          "options": [
+            "Tiltaket er bevist virkningsløst.",
+            "Den sanne effekten er med sikkerhet 2 poeng.",
+            "Estimert effekt er 2 poeng; dataene gir under modellforutsetningene betydelig usikkerhet, også om retningen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Usikker evidens er ikke bevis for ingen effekt.",
+            "Punktestimatet er usikkert.",
+            "Intervallet inkluderer både negative og positive differanser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_3",
+          "module_id": "metode",
+          "prompt": "En test av en forhåndsdefinert nullhypotese gir p = 0,03. Hva uttrykker denne verdien under testens forutsetninger?",
+          "options": [
+            "Sannsynligheten under nullhypotesen for et testresultat minst like ekstremt som det observerte.",
+            "Tre prosent sannsynlighet for at nullhypotesen er sann.",
+            "Nittisju prosent sannsynlighet for at forsøket vil replikere."
+          ],
+          "correct": 0,
+          "feedback": [
+            "P-verdien er betinget av nullhypotesen og modellen.",
+            "P-verdien gir ikke sannsynligheten for hypotesen.",
+            "Replikasjonssannsynlighet avhenger av flere forhold."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_4",
+          "module_id": "kognisjon",
+          "prompt": "Et datasett viser positiv korrelasjon mellom øvingstid og testscore. Hvilken opplysning er spesielt relevant før en årsakspåstand fremmes?",
+          "options": [
+            "Om korrelasjonen er skrevet med to eller tre desimaler.",
+            "Om tidligere ferdigheter, motivasjon eller andre forhold påvirker både øvingstid og testscore.",
+            "Om begge variablene har fått samme navn i datasettet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Flere desimaler løser ikke årsaksproblemet.",
+            "Felles årsaker kan forklare en sammenheng uten at den ene variabelen forårsaker den andre.",
+            "Variabelnavn endrer ikke evidensgrunnlaget."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_5",
+          "module_id": "fordypning_trekk",
+          "prompt": "En svært stor studie finner en statistisk signifikant, men svært liten forskjell i gjennomsnittlig trekkskår. Hva bør forskeren rapportere?",
+          "options": [
+            "Bare at p-verdien er under terskelen.",
+            "At forskjellen nødvendigvis er viktig for hvert individ.",
+            "Effektstørrelse, usikkerhet, målekvalitet og betydning for den aktuelle anvendelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En terskel alene beskriver ikke forskjellens størrelse.",
+            "En gruppeforskjell avgjør ikke enkeltpersoners egenskaper.",
+            "Statistisk signifikans og praktisk betydning er forskjellige spørsmål."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qualitative",
+    "title": "Kvalitativ metode",
+    "rank": 4,
+    "modules": [
+      "metode",
+      "fordypning_humanisme",
+      "fordypning_identitet",
+      "fordypning_medvirkning"
+    ],
+    "lesson": [
+      "Kvalitativ forskning undersøker erfaringer, mening, praksiser og kontekst gjennom eksempelvis intervju, observasjon og dokumentanalyse. Utvalget begrunnes ut fra forskningsspørsmålet og den relevante variasjonen i erfaringer. Et strategisk utvalg har ikke automatisk statistisk representativitet.",
+      "I tematisk analyse kan forskeren arbeide med nærlesning, koding, utvikling og revisjon av temaer. Koder er analytiske merkelapper; temaer organiserer meningsmønstre i materialet. Ulike metodetradisjoner har ulike kriterier for kvalitet. Refleksivitet innebærer å synliggjøre hvordan forskerens posisjon og fortolkning påvirker kunnskapsproduksjonen.",
+      "Et transparent analyseforløp gjør det mulig å forstå hvordan konklusjonene er utviklet. Undersøk også materiale som utfordrer en foreløpig fortolkning. Sitater kan illustrere temaer, men antall sitater er ikke uten videre et prevalensmål. Bruk informert samtykke, dataminimering og beskyttelse av konfidensialitet; øvelsene her inneholder bare oppdiktet materiale."
+    ],
+    "exercise": {
+      "scenario": "Tre oppdiktede intervjusitater fra et kurs: A: «Jeg fikk velge oppgave, men skjønte ikke instruksjonen.» B: «Læreren forklarte godt, men alle måtte følge samme plan.» C: «Jeg kunne velge og fikk god forklaring.»",
+      "choices": [
+        "Kode alle tre som tilfredse fordi kurset tilbød valg.",
+        "Kode valgmulighet og forståelig informasjon separat, og undersøke hvordan dimensjonene kombineres.",
+        "Konkludere med at nøyaktig to tredeler av alle kursdeltakere opplever dårlig medvirkning."
+      ],
+      "outcomes": [
+        "En slik kode skjuler relevante forskjeller mellom utsagnene.",
+        "Riktig. De to dimensjonene kan skilles analytisk, og variasjon mellom utsagnene kan undersøkes.",
+        "Tre konstruerte utsagn gir ikke et representativt prevalensestimat."
+      ]
+    },
+    "exam": {
+      "id": "research_final_qualitative",
+      "research": "qualitative",
+      "title": "Kvalitativ metode",
+      "questions": [
+        {
+          "id": "research_qualitative_1",
+          "module_id": "fordypning_humanisme",
+          "prompt": "En studie spør hvordan voksne opplever mening i en ny arbeidssituasjon. Hva er en hensiktsmessig intervjustrategi?",
+          "options": [
+            "Åpne spørsmål om konkrete erfaringer og oppfølgingsspørsmål som gir rom for deltakernes egne beskrivelser.",
+            "Stille bare ledende spørsmål som bekrefter forskerens teori om mening.",
+            "Registrere utelukkende hvor mange timer hver deltaker arbeider."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Åpne spørsmål kan gi tilgang til deltakernes egne meningsfortolkninger.",
+            "Ledende spørsmål kan begrense materialets variasjon.",
+            "Arbeidstid alene beskriver ikke opplevd mening."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_2",
+          "module_id": "fordypning_identitet",
+          "prompt": "I et intervju sier en deltaker at hun har valgt studium, men fortsatt undersøker ulike yrkesmuligheter. Hvilken kodebruk er mest presis?",
+          "options": [
+            "Kode hele utsagnet som fravær av identitet.",
+            "Skille utsagn om forpliktelse til studium fra utsagn om videre utforskning.",
+            "Bruke en fast personlighetsetikett som erstatning for sitatets innhold."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utsagnet dokumenterer ikke fravær av identitet.",
+            "Separate koder bevarer ulike sider ved erfaringen.",
+            "En etikett kan skjule mening og kontekst."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_3",
+          "module_id": "metode",
+          "prompt": "En kvalitativ forsker merker at egne erfaringer påvirker hvilke intervjuspørsmål som følges opp. Hva er et godt refleksivt grep?",
+          "options": [
+            "Påstå at forskeren er uten perspektiv fordi intervjuene er skrevet ut.",
+            "Utelate alle intervjusvar som ikke samsvarer med forskerens forventninger.",
+            "Dokumentere egen posisjon, valg og antakelser, og undersøke alternative fortolkninger i materialet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Transkripsjon fjerner ikke forskerens perspektiv.",
+            "Selektiv utelatelse kan svekke analysens troverdighet.",
+            "Refleksivitet synliggjør forskerens bidrag til analyseprosessen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_4",
+          "module_id": "fordypning_medvirkning",
+          "prompt": "Et foreløpig tema i en studie er at god informasjon gir opplevd innflytelse. Ett intervju beskriver tydelig informasjon, men ingen reell valgmulighet. Hva bør forskeren gjøre?",
+          "options": [
+            "Undersøke hvordan dette utsagnet utfordrer temaet og eventuelt skille informasjon fra innflytelse.",
+            "Fjerne utsagnet fordi det passer dårlig med det foreløpige temaet.",
+            "Konkludere med at de øvrige intervjuene er falske."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Avvikende materiale kan skjerpe eller endre en analytisk fortolkning.",
+            "Å utelate moteksempler kan gi en for ensidig analyse.",
+            "Ulike erfaringer trenger ikke innebære at noen utsagn er falske."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_5",
+          "module_id": "metode",
+          "prompt": "En intervjustudie bruker et strategisk utvalg på tolv personer med ulike erfaringer. Hva kan forskeren mest forsvarlig hevde?",
+          "options": [
+            "Prosentandelen som nevner et tema, er automatisk et befolkningsestimat.",
+            "Studien kan belyse meningsmønstre og relevant variasjon i materialet, med en begrunnet drøfting av overførbarhet.",
+            "Et lite kvalitativt utvalg kan aldri gi noen faglig kunnskap."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uten egnet sannsynlighetsutvalg er et slikt estimat ikke automatisk gyldig.",
+            "Strategisk utvalg og analytisk overførbarhet har andre formål enn statistisk representativitet.",
+            "Kvalitative studier kan gi dybdekunnskap om erfaringer og prosesser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
   }
 ];
   }
@@ -3061,7 +3303,7 @@
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
     const rows=getAcademyResearchStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. Første to emner inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Planlagt emneprogram: åtte emner. De første fire emnene inngår i piloten. De øvrige er under utvikling.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div>`));
     bindBack();
     document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
   }

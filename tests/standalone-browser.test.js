@@ -602,7 +602,9 @@ for(const [name,engine,options] of [
    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyProgramCompetency().eligible),true);
    const atlasBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
    await page.locator('[data-open-research-academy]').click();
-   assert.equal(await page.locator('[data-research-course]').count(),2);
+   assert.equal(await page.locator('[data-research-course]').count(),4);
+   assert.ok(await page.locator('[data-research-course="quantitative"]').isDisabled());
+   assert.ok(await page.locator('[data-research-course="qualitative"]').isDisabled());
    assert.ok(await page.locator('[data-research-course="experiment"]').isDisabled());
    await page.locator('[data-research-course="design"]').click();
    assert.ok(await page.locator('[data-research-course-detail]').isVisible());
