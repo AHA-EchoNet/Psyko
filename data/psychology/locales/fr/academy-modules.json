@@ -4451,6 +4451,23 @@
           ],
           "source_module_id": "fordypning_persepsjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_transfer_02",
+          "prompt": "Les chercheurs veulent distinguer l'effet des attentes de celui de l'exploration active d'un objet ambigu. Quel dispositif est le plus informatif ?",
+          "options": [
+            "Modifier simultanément les informations préalables et les possibilités d'exploration dans un seul groupe.",
+            "Faire varier indépendamment les informations préalables et les possibilités d'exploration.",
+            "Enregistrer uniquement l'interprétation privilégiée par le chercheur."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Des modifications simultanées rendent les contributions difficiles à distinguer.",
+            "Une variation indépendante permet d'examiner les deux contributions et leur interaction.",
+            "L'interprétation privilégiée par le chercheur ne mesure pas la perception des participants."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4469,6 +4486,98 @@
             "Reconsidérez les limites de l’étude. On peut départager empiriquement les modèles lorsqu’ils produisent des prédictions testables différentes."
           ],
           "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_02",
+          "prompt": "Une consigne modifie l'interprétation que les participants déclarent avoir d'une figure ambiguë. Quelle explication alternative à une modification de l'expérience perceptive est possible ?",
+          "options": [
+            "Les lignes physiques de la figure ont nécessairement changé.",
+            "La consigne peut avoir modifié la stratégie de réponse sans modifier de manière correspondante l'expérience perceptive.",
+            "Les participants ont nécessairement subi une modification durable de leur vision."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une figure inchangée peut susciter différentes réponses.",
+            "Le rapport verbal et l'expérience perceptive ne sont pas des indicateurs identiques.",
+            "L'expérience ne permet pas une telle conclusion individuelle durable."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_03",
+          "prompt": "Une expérience observe une réponse neuronale à des stimuli inattendus. Pourquoi cela ne constitue-t-il pas à lui seul un test décisif de la perception prédictive ?",
+          "options": [
+            "Les mesures neuronales ne peuvent jamais être pertinentes pour la perception.",
+            "Une réponse à des stimuli inattendus prouve toutes les variantes des modèles prédictifs.",
+            "D'autres modèles peuvent également expliquer cette réponse ; il faut comparer les prédictions distinctes des modèles."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les données neuronales peuvent être pertinentes lorsqu'elles sont reliées à des hypothèses précises.",
+            "Une seule observation ne démontre pas toutes les hypothèses d'un modèle.",
+            "Un résultat compatible avec une théorie ne permet pas nécessairement de la distinguer des théories concurrentes."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_persepsjon_comparison_01",
+          "prompt": "Un signal visuel est correctement reconnu, mais l'information est perdue pendant une tâche de calcul ultérieure. Quels processus faut-il examiner séparément ?",
+          "options": [
+            "La perception du signal et le maintien temporaire ainsi que le traitement de l'information en mémoire de travail.",
+            "Uniquement la perception, puisque les deux tâches ont commencé par un signal visuel.",
+            "Uniquement la mémoire à long terme, puisque tout délai exclut la mémoire de travail."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La reconnaissance et le maintien temporaire imposent des exigences distinctes au traitement de l'information.",
+            "La perception initiale ne détermine pas à elle seule la disponibilité ultérieure de l'information.",
+            "Le maintien à court terme pendant une tâche relève de la mémoire de travail."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_02",
+          "prompt": "Dans une expérience, l'identification immédiate d'une figure reste inchangée pendant une tâche numérique concurrente, mais sa reproduction après une distraction se dégrade. Qu'étaye ce résultat ?",
+          "options": [
+            "La perception était nécessairement moins bonne dès la première présentation.",
+            "L'identification immédiate prouve qu'aucun processus de mémoire de travail n'a été affecté.",
+            "Une différence dans la disponibilité ultérieure de l'information, sans différence démontrée dans l'identification immédiate mesurée."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La première mesure ne montre pas une telle différence.",
+            "Une identification inchangée n'exclut pas des difficultés de maintien ultérieur.",
+            "Le moment de mesure et les exigences de réponse distinguent les résultats observés, mais le mécanisme précis nécessite des contrôles supplémentaires."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_03",
+          "prompt": "Comment tester si les indices induisant des attentes influencent différemment l'interprétation de figures ambiguës sous forte charge de mémoire de travail ?",
+          "options": [
+            "Faire varier indépendamment les indices d'attente et la charge mnésique, puis enregistrer l'interprétation et la performance à la tâche de mémoire.",
+            "Donner un indice d'attente particulier uniquement au groupe soumis à une forte charge mnésique.",
+            "Mesurer uniquement la reproduction correcte après l'expérience et l'interpréter comme mesure directe de la perception."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le plan factoriel permet d'examiner si l'effet des attentes varie avec la charge.",
+            "Des facteurs confondus rendent leurs effets difficiles à distinguer.",
+            "La reproduction ultérieure nécessite également le maintien et la récupération en mémoire."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4634,6 +4743,23 @@
           ],
           "source_module_id": "fordypning_tilknytning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_transfer_02",
+          "prompt": "Un enfant est observé avant et après un changement important de ses conditions de prise en charge. Comment étudier une modification de ses interactions ?",
+          "options": [
+            "Traiter la première observation comme un type immuable de l'enfant.",
+            "Expliquer le changement uniquement par l'âge de l'enfant, sans autre information.",
+            "Mettre les observations en relation avec le contexte relationnel et les changements des conditions de vie."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une observation ne constitue pas une étiquette de personnalité immuable.",
+            "L'âge peut être pertinent, mais cette explication nécessite davantage de données.",
+            "La recherche sur l'attachement examine les configurations relationnelles, leur continuité et leur évolution."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4652,6 +4778,98 @@
             "La standardisation est utile, mais l’âge, la culture et la situation peuvent influencer l’interprétation."
           ],
           "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_02",
+          "prompt": "Une étude observe le même enfant avec deux personnes qui prennent soin de lui et constate des configurations d'interaction différentes. Quelle analyse est la plus précise ?",
+          "options": [
+            "Examiner les différences relationnelles et les conditions d'observation sans assigner à l'enfant un type fixe.",
+            "Choisir une observation comme représentation de la véritable personnalité de l'enfant.",
+            "Calculer une moyenne des configurations et en tirer une conclusion sur la qualité des deux relations."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les configurations sont décrites dans leurs contextes relationnels et situationnels.",
+            "Une observation ne décrit pas exhaustivement un trait de personnalité.",
+            "Une moyenne peut masquer des différences relationnelles significatives."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_03",
+          "prompt": "Une étude observationnelle trouve une association entre les interactions précoces et l'exploration ultérieure. Que faut-il avant d'interpréter cette association comme causale ?",
+          "options": [
+            "Supposer qu'une procédure d'observation standardisée équivaut à une répartition aléatoire.",
+            "Examiner la chronologie, les conditions de prise en charge et les autres facteurs explicatifs communs possibles.",
+            "Utiliser l'association comme pronostic certain pour tous les enfants."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La standardisation ne se confond pas avec la randomisation.",
+            "Les études observationnelles exigent l'examen d'explications causales concurrentes.",
+            "Les associations au niveau du groupe ne fournissent pas de pronostics individuels certains."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tilknytning_comparison_01",
+          "prompt": "Dans une situation de jeu respectueuse de l'éthique, un adulte familier est disponible pour l'enfant et lui montre une nouvelle activité. Que peuvent éclairer les théories ?",
+          "options": [
+            "La reproduction d'une démonstration suffit à classifier l'attachement de l'enfant.",
+            "La théorie de l'attachement peut éclairer l'exploration sécurisée, tandis que l'apprentissage social peut éclairer l'acquisition d'actions par observation.",
+            "La théorie de l'attachement et l'apprentissage social étudient nécessairement le même mécanisme relationnel."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'imitation ne constitue pas une classification de l'attachement.",
+            "La disponibilité et la démonstration peuvent remplir des fonctions différentes, à examiner séparément.",
+            "Les deux perspectives étudient le développement dans l'interaction, mais avec des concepts distincts."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_02",
+          "prompt": "Lors d'observations naturalistes du jeu, les enfants reproduisent plus souvent des actions après une démonstration, tandis que leur exploration varie avec la disponibilité de l'adulte qui prend soin d'eux. Quelle conclusion est défendable ?",
+          "options": [
+            "La reproduction d'une démonstration établit une catégorie d'attachement précise.",
+            "Ces observations permettent de formuler des hypothèses distinctes sur l'apprentissage par observation et l'exploration sécurisée, mais n'établissent à elles seules ni causalité ni catégorie d'attachement.",
+            "L'exploration prouve que toutes les actions observées ont été apprises par imitation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une observation d'imitation ne constitue pas une classification de l'attachement.",
+            "Des observations différentes peuvent éclairer les deux perspectives sans établir les mécanismes.",
+            "L'exploration peut dépendre d'autres conditions que la démonstration."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_03",
+          "prompt": "Un projet étudie les liens entre la disponibilité d'un adulte familier, sa démonstration d'une nouvelle activité et le jeu de l'enfant. Comment combiner les théories de manière scientifique et éthique ?",
+          "options": [
+            "Utiliser uniquement le nombre de nouvelles actions comme mesure directe de l'attachement et de l'apprentissage par observation.",
+            "Attribuer à chaque enfant une catégorie fixe à partir d'une seule observation brève.",
+            "Utiliser des situations de jeu naturelles et sûres, en enregistrant séparément la disponibilité, la recherche de proximité, l'exploration et la reproduction des actions montrées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "De nouvelles actions peuvent résulter de différents processus.",
+            "Une brève situation de jeu ne justifie pas une catégorie personnelle fixe.",
+            "Des indicateurs distincts peuvent éclairer différentes fonctions relationnelles et liées à l'apprentissage."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -4817,6 +5035,23 @@
           ],
           "source_module_id": "fordypning_ensomhet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_transfer_02",
+          "prompt": "Un lieu de rencontre augmente la fréquence des contacts entre participants. Les chercheurs veulent savoir s'il réduit également la solitude. Que doivent-ils mesurer ?",
+          "options": [
+            "Séparément, la fréquence des contacts et le sentiment de proximité ou d'appartenance.",
+            "Uniquement le nombre de visites enregistrées comme mesure de la solitude.",
+            "Uniquement la taille de la liste des membres du lieu de rencontre."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les mesures objectives du réseau et la solitude subjective peuvent évoluer différemment.",
+            "Les visites indiquent des contacts, mais pas nécessairement un sentiment de lien.",
+            "La liste des membres renseigne peu sur l'expérience de chaque participant."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -4835,6 +5070,98 @@
             "Reconsidérez les limites de l’étude. Les contacts observables et la solitude ressentie doivent être étudiés séparément."
           ],
           "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_02",
+          "prompt": "Un questionnaire combine le nombre de contacts et le manque de relations de confiance en un seul score. Quel risque cela entraîne-t-il ?",
+          "options": [
+            "Le score devient nécessairement plus valide parce qu'il comporte davantage d'indicateurs.",
+            "Le score mesure automatiquement uniquement la solitude émotionnelle.",
+            "Le score peut masquer la différence entre isolement social et solitude subjective."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Davantage d'indicateurs n'améliorent pas automatiquement la validité de construit.",
+            "Le nombre de contacts ne mesure pas directement la solitude émotionnelle.",
+            "Les deux mesures peuvent varier indépendamment et doivent être justifiées séparément."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_03",
+          "prompt": "Une activité sociale facultative attire surtout des personnes qui disposent déjà de réseaux étendus. Pourquoi une évaluation fondée uniquement sur les participants peut-elle être trompeuse ?",
+          "options": [
+            "L'autosélection peut limiter la portée des résultats pour les personnes ayant d'autres réseaux et d'autres besoins.",
+            "La participation volontaire rend l'autosélection impossible.",
+            "Les expériences positives des participants démontrent que tous les publics cibles ont été atteints."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La composition de l'échantillon influence la portée de l'évaluation.",
+            "Les activités facultatives peuvent attirer certains groupes particuliers.",
+            "L'expérience des personnes présentes ne démontre pas l'accessibilité pour les autres."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_ensomhet_comparison_01",
+          "prompt": "Un membre d'une association décrit un fort sentiment d'identité collective, mais regrette de ne pas avoir de relation de confiance intime. Que montre la comparaison théorique ?",
+          "options": [
+            "Une forte identité groupale exclut la solitude émotionnelle.",
+            "La solitude peut toujours être mesurée intégralement en comptant les appartenances groupales.",
+            "L'identification au groupe et la solitude ressentie sont des dimensions distinctes qui peuvent coexister."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'appartenance au groupe ne garantit pas une relation de confiance intime.",
+            "Le nombre d'appartenances ne mesure pas directement le manque de proximité ressenti.",
+            "L'identité sociale et la proximité relationnelle souhaitée répondent à des questions différentes."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_02",
+          "prompt": "Un lieu de rencontre renforce l'identification groupale des participants, tandis que le manque déclaré de relations de confiance reste inchangé. Qu'étaye ce résultat ?",
+          "options": [
+            "Une modification de l'identification groupale mesurée, sans modification démontrée de la dimension de solitude étudiée.",
+            "La solitude a diminué puisque tous les participants appartiennent à une communauté.",
+            "Une identification accrue ne peut être réelle si la solitude ne diminue pas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'appartenance groupale et le manque relationnel subjectif peuvent évoluer différemment.",
+            "La communauté ne garantit pas la proximité souhaitée.",
+            "Les deux construits ne sont pas identiques."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_03",
+          "prompt": "Un chercheur veut examiner si une identification groupale plus forte contribue à réduire la solitude sociale grâce à de nouvelles relations. Quelles mesures faut-il combiner ?",
+          "options": [
+            "Utiliser l'adhésion à l'organisation comme seul indicateur des trois phénomènes.",
+            "Mesurer séparément l'identification groupale, l'évolution du réseau et la solitude sociale et émotionnelle ressentie au fil du temps.",
+            "Mesurer uniquement le nombre de rencontres et supposer qu'il explique toute la proximité ressentie."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'adhésion ne représente pas automatiquement l'évolution du réseau ni la solitude.",
+            "Cette synthèse permet d'étudier un lien possible entre identification, relations et expérience subjective.",
+            "La fréquence des contacts et la qualité des liens souhaités sont des grandeurs distinctes."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
