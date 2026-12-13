@@ -9700,6 +9700,23 @@
           ],
           "source_module_id": "fordypning_omsorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_transfer_02",
+          "prompt": "Un service introduit des plans écrits de transition entre deux unités. Quelles données peuvent éclairer une éventuelle amélioration de la continuité ressentie par les patients ?",
+          "options": [
+            "Uniquement le nombre de modèles de plans produits par la direction.",
+            "Les interruptions de suivi enregistrées, rapprochées des descriptions des transitions par les patients.",
+            "Uniquement le fait que les deux unités utilisent le même nom pour les plans."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La production de plans ne documente pas à elle seule la réalisation du suivi.",
+            "Les données de fonctionnement et les expériences des patients éclairent différents aspects de la continuité.",
+            "Une terminologie identique renseigne peu sur le fonctionnement de la transition."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9718,6 +9735,98 @@
             "Reconsidérez les limites de l’étude. L’activité du service, la qualité, le vécu et les résultats constituent des mesures distinctes."
           ],
           "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_02",
+          "prompt": "Une réforme réduit les délais d'attente, mais les patients décrivent une moindre continuité relationnelle. Comment évaluer l'évolution du service ?",
+          "options": [
+            "Présenter séparément les différents résultats et examiner les éventuels compromis organisationnels.",
+            "Utiliser la réduction des délais comme preuve que tous les soins se sont améliorés.",
+            "Écarter la mesure des délais parce que certains patients décrivent une moindre continuité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'accessibilité et la continuité relationnelle peuvent évoluer différemment.",
+            "L'amélioration d'un indicateur ne garantit pas celle de toutes les dimensions.",
+            "Les délais restent pertinents pour d'autres aspects de la qualité du service."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_03",
+          "prompt": "Deux unités se sont accordées sur la responsabilité du suivi après un transfert. Les dossiers révèlent néanmoins une absence de contact après certaines transitions. Qu'éclaire cette différence ?",
+          "options": [
+            "Les accords écrits n'ont jamais aucune utilité pratique.",
+            "La répartition documentée des responsabilités et le suivi effectivement réalisé constituent deux niveaux distincts d'évaluation.",
+            "L'absence de contact suffit à déterminer la responsabilité juridique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Cette différence ne rend pas les accords généralement inutiles.",
+            "Les plans décrivent l'organisation ; les données de mise en œuvre éclairent son fonctionnement effectif.",
+            "La responsabilité juridique ne peut être déterminée par ce seul indicateur."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_omsorg_comparison_01",
+          "prompt": "Des documents historiques de réforme décrivent une nouvelle répartition des responsabilités entre institutions. Quelle analyse complémentaire est particulièrement pertinente pour la recherche sur les soins et les traitements ?",
+          "options": [
+            "Examiner si les changements organisationnels documentés ont réellement assuré une continuité de l'aide, à partir de données de mise en œuvre et d'expériences des patients.",
+            "Utiliser les objectifs déclarés de la réforme comme preuve complète d'une amélioration des soins.",
+            "Remplacer toute documentation historique par une seule mesure contemporaine de satisfaction."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'histoire institutionnelle et la recherche sur les soins éclairent respectivement les changements organisationnels et, notamment, les pratiques effectives et les expériences.",
+            "Les changements prévus ne se confondent pas avec leur mise en œuvre documentée.",
+            "Une mesure contemporaine ne peut décrire à elle seule une trajectoire historique."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_02",
+          "prompt": "Des archives montrent qu'une réforme a introduit des plans de suivi communs. Les registres de l'époque font état d'autant d'interruptions de suivi qu'auparavant. Quelle interprétation est précise ?",
+          "options": [
+            "La réforme démontre une amélioration des soins indépendamment des données de mise en œuvre.",
+            "Le nombre inchangé d'interruptions prouve qu'aucune réforme organisationnelle n'a eu lieu.",
+            "Un changement organisationnel est documenté, mais aucune amélioration de l'indicateur de continuité étudié n'est démontrée."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un plan formel ne suffit pas à établir sa mise en œuvre.",
+            "Un résultat pratique inchangé n'exclut pas un changement de l'organisation formelle.",
+            "Les changements institutionnels historiques et la continuité effective des services constituent des questions empiriques distinctes."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_03",
+          "prompt": "Comment une étude historique des services peut-elle examiner si une nouvelle répartition des responsabilités entre unités a amélioré la continuité des soins ?",
+          "options": [
+            "Relier les documents organisationnels datés aux transitions effectives, aux interruptions de suivi et aux expériences des patients de l'époque, en examinant les changements de pratiques d'enregistrement.",
+            "Utiliser le nombre de nouvelles instructions administratives comme mesure directe des expériences des patients.",
+            "Comparer la satisfaction actuelle aux objectifs historiques de la réforme sans données sur les pratiques antérieures."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le dispositif relie le changement institutionnel à la mise en œuvre documentée et à l'expérience des soins.",
+            "Les instructions administratives ne mesurent pas à elles seules la qualité ni la continuité ressentie.",
+            "Des périodes différentes nécessitent des sources pertinentes et comparables."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9884,6 +9993,23 @@
           ],
           "source_module_id": "fordypning_kriseintervensjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_transfer_02",
+          "prompt": "Une municipalité suit des recommandations professionnelles pour mettre en place un service de crise. Elle souhaite savoir si ce service améliore l'accès au soutien. Quelles données sont les plus informatives ?",
+          "options": [
+            "Utiliser la référence aux recommandations comme preuve suffisante de l'efficacité.",
+            "Compter uniquement les salariés ayant lu les recommandations.",
+            "Étudier l'accès effectif, les besoins non satisfaits et les évolutions pertinentes au fil du temps."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les recommandations ne constituent pas en elles-mêmes un essai d'efficacité du service local.",
+            "La connaissance des recommandations ne mesure pas directement l'accès des usagers.",
+            "Les recommandations définissent un cadre ; l'accès et les résultats nécessitent des études propres."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9902,6 +10028,98 @@
             "Les recommandations et l’efficacité documentée des services doivent rester distinctes."
           ],
           "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_02",
+          "prompt": "Une évaluation d'un nouveau service de crise constate une forte fréquentation la première semaine, mais ne mesure aucun résultat ultérieur. Quelle affirmation est défendable ?",
+          "options": [
+            "Le service a démontré une efficacité à long terme pour tous les usagers.",
+            "L'intervention est inefficace parce qu'aucune donnée à long terme n'a été recueillie.",
+            "Une activité du service est documentée ; son efficacité durable et sa pertinence nécessitent une évaluation complémentaire."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les données d'activité seules ne soutiennent pas cette affirmation d'efficacité.",
+            "L'absence de données probantes ne constitue pas en elle-même une preuve d'inefficacité.",
+            "Le contact initial est un indicateur de mise en œuvre, et non d'efficacité durable."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_03",
+          "prompt": "Deux études d'aide en situation de crise portent sur des publics, des services et des résultats différents. Que doit faire une synthèse de recherche ?",
+          "options": [
+            "Délimiter les études comparables et examiner l'importance de leurs différences.",
+            "Regrouper tous les résultats comme s'ils mesuraient le même effet.",
+            "Retenir uniquement l'étude comportant le plus grand nombre de contacts."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une synthèse doit justifier la comparabilité et prendre en compte les variations entre études.",
+            "Des résultats différents ne sont pas automatiquement interchangeables.",
+            "Le nombre de contacts ne détermine pas à lui seul la pertinence ou la qualité d'une étude."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_comparison_01",
+          "prompt": "Un service de crise fictif rapporte une amélioration du sentiment de sécurité lors du premier contact, mais ne dispose pas de données sur l'orientation vers d'autres services et le suivi. Qu'éclaire la comparaison théorique ?",
+          "options": [
+            "Le sentiment de sécurité accru démontre que tout le suivi ultérieur a été réalisé.",
+            "L'approche centrée sur la sécurité éclaire l'expérience initiale, tandis que l'intervention de crise comme champ de services nécessite aussi d'étudier la coordination et la continuité.",
+            "L'intervention de crise concerne uniquement le premier contact et ne comporte aucune dimension organisationnelle."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'expérience du premier contact ne documente pas les événements ultérieurs.",
+            "Le sentiment de sécurité à court terme, la sécurité effective et la continuité à long terme constituent des questions d'évaluation distinctes.",
+            "L'organisation, les responsabilités et le suivi ultérieur font partie de la perspective des services."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_02",
+          "prompt": "Une évaluation montre que davantage d'usagers atteignent rapidement un centre d'aide, mais que la proportion recevant effectivement le suivi convenu reste inchangée. Quelle distinction est essentielle ?",
+          "options": [
+            "Un premier contact plus rapide démontre que tous les usagers sont en sécurité et bénéficient d'un suivi.",
+            "L'accessibilité initiale mesurée s'est améliorée sans changement démontré de l'indicateur de suivi étudié.",
+            "Un suivi inchangé prouve que l'accessibilité n'a pas pu s'améliorer."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La couverture des contacts ne documente pas à elle seule la sécurité ni l'aide ultérieure.",
+            "L'accessibilité, la sécurité et la continuité de l'aide en situation de crise nécessitent des indicateurs propres.",
+            "Le premier contact et le suivi ultérieur peuvent évoluer différemment."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_03",
+          "prompt": "Un dispositif fictif souhaite étudier si une répartition plus claire des responsabilités entre services améliore la sécurité et la continuité. Comment combiner les perspectives ?",
+          "options": [
+            "Utiliser un nouveau plan organisationnel comme preuve que tous les besoins de sécurité sont satisfaits.",
+            "Compter uniquement les personnes présentes le premier jour et interpréter ce chiffre comme mesure de la qualité à long terme.",
+            "Suivre dans le temps l'organisation, l'accès effectif, les conditions de sécurité pertinentes, les expériences des usagers et les transitions réalisées, avec des comparaisons pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La répartition formelle des responsabilités ne documente pas à elle seule les conditions de sécurité effectives.",
+            "La fréquentation initiale ne mesure pas à elle seule la continuité ultérieure des services.",
+            "La synthèse relie les conditions organisationnelles à des mesures distinctes de la sécurité, de l'expérience et du suivi."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
