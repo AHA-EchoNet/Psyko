@@ -859,9 +859,16 @@ for(const [name,engine,options] of [
     await page.locator('[data-open-research-studio]').click();
     const studioBefore=await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions));
     assert.ok(await page.locator('[data-rst-exam]').isDisabled());
+    assert.ok(await page.locator('[data-rst-audit]').isHidden());
     await page.locator('[data-rst-choice="0"]').click();assert.match(await page.locator('[data-rst-progress]').innerText(),/^0 av 7/);
     for(const key of [1,0,2,1,0,2,0])await page.locator('[data-rst-choice="'+key+'"]').click();
     assert.match(await page.locator('[data-rst-progress]').innerText(),/^7 av 7/);assert.match(await page.locator('[data-rst-portfolio]').innerText(),/Simulert IMRaD-sammendrag/);
+    assert.ok(await page.locator('[data-rst-audit]').isVisible());
+    await page.locator('[data-rst-audit] summary').click();
+    const report=JSON.parse(await page.locator('[data-rst-report]').inputValue());assert.equal(report.status,'synthetic_teaching_example');assert.equal(report.results.difference,2.25);
+    await page.locator('[data-rst-audit-id="studio_audit_1"][data-rst-audit-choice="1"]').click();assert.match(await page.locator('[data-rst-audit-score]').innerText(),/^0 av 6/);
+    for(const [i,key] of [0,1,2,0,1,2].entries())await page.locator('[data-rst-audit-id="studio_audit_'+(i+1)+'"][data-rst-audit-choice="'+key+'"]').click();
+    assert.match(await page.locator('[data-rst-audit-score]').innerText(),/^6 av 6/);
     assert.equal(await page.evaluate(()=>localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)),studioBefore);
     await page.locator('[data-rst-exam]').click();const studioForm=page.locator('#academy-exam-form');
     assert.equal(await studioForm.locator('[data-exam-question]').count(),12);await studioForm.locator('[data-question-all]').click();

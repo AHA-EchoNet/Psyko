@@ -685,3 +685,13 @@ test('research studio gates project stages and verifies analysis and final award
  assert.equal(status({passed:true},modules,[{...pass,score:11}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+ test('research studio reproducibility report is gated and numerically traceable',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyResearchStudioData('),end=source.indexOf('  function academyResearchStudioExam(',start);
+ const {data,report,questions}=vm.runInNewContext(source.slice(start,end)+'\n({data:academyResearchStudioData,report:researchStudioReport,questions:researchStudioAuditQuestions})');
+ const d=data(),keys=d.stages.map(s=>s.correct);for(let n=0;n<keys.length;n++)assert.equal(report(d,keys.slice(0,n)),null);
+ const r=JSON.parse(JSON.stringify(report(d,keys)));assert.equal(r.status,'synthetic_teaching_example');assert.deepEqual(r.data,{retrieval:[8,10,12,13,14,16,18,19],reread:[8,9,10,11,12,13,14,15]});
+ const a=r.results;assert.deepEqual(a.means,[13.75,11.5]);assert.deepEqual(a.sampleVariances,[14.5,6]);assert.equal(a.difference,2.25);assert.ok(Math.abs(a.df-11.9461928934)<1e-8);assert.equal(a.criticalDf,11);assert.ok(Math.abs(a.confidenceInterval[0]+1.2732953562)<1e-8);assert.ok(Math.abs(a.confidenceInterval[1]-5.7732953562)<1e-8);assert.equal(r.decisions.length,7);assert.equal(r.methodReferences.length,3);
+ const q=questions(),counts=[0,0,0];assert.equal(q.length,6);assert.equal(new Set(q.map(x=>x.id)).size,6);for(const x of q){assert.equal(new Set(x.options).size,3);assert.equal(x.feedback.length,3);counts[x.correct]++;}assert.deepEqual(counts,[2,2,2]);
+ });

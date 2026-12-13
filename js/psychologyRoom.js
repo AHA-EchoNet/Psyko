@@ -6712,6 +6712,111 @@
  const difference=x.mean-y.mean;
  return {x,y,difference,se,df,t:difference/se,lower:difference-critical*se,upper:difference+critical*se};
 }
+  function researchStudioAuditQuestions(){return [
+  {
+    "id": "studio_audit_1",
+    "title": "Samme data og kode",
+    "prompt": "En kollega gjentar beregningen med de samme dataene og metoden. Hva undersøkes?",
+    "options": [
+      "Beregningsmessig reproduserbarhet.",
+      "Replikasjon med nye data.",
+      "Utvalgets representativitet."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: samme inngangsdata og beregningssteg.",
+      "Replikasjon krever her nye data.",
+      "Dette krever egen undersøkelse av utvalg."
+    ]
+  },
+  {
+    "id": "studio_audit_2",
+    "title": "Nye data",
+    "prompt": "Hva krever en uavhengig replikasjon av øvingsprosjektets spørsmål?",
+    "options": [
+      "Å kopiere den fiktive tabellen.",
+      "En ny undersøkelse med egne data og beskrevet metode.",
+      "Å endre den første analysen til den blir signifikant."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Samme tabell gir ingen nye data.",
+      "Riktig: nye data og en relevant metode.",
+      "Resultatstyrte endringer er ikke replikasjon."
+    ]
+  },
+  {
+    "id": "studio_audit_3",
+    "title": "Versjonering",
+    "prompt": "Hva må dokumenteres når en beregning endres etter første analyse?",
+    "options": [
+      "Bare den nye konklusjonen.",
+      "Ingenting hvis endringen er liten.",
+      "Hva som ble endret, hvorfor, og hvilken versjon som ga hvilke resultater."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Da forsvinner historikken.",
+      "Små endringer kan påvirke resultatet.",
+      "Riktig: dette gir sporbarhet."
+    ]
+  },
+  {
+    "id": "studio_audit_4",
+    "title": "Intervall",
+    "prompt": "Hvorfor oppgir rapporten at frihetsgradene rundes ned ved tabelloppslag?",
+    "options": [
+      "Fordi intervallet da er en uttrykkelig konservativ tilnærming.",
+      "Fordi Welch alltid har heltallige frihetsgrader.",
+      "Fordi avrunding gjør estimatet større."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: lavere frihetsgrader gir bredere intervall her.",
+      "Welch-frihetsgrader kan være desimaltall.",
+      "Punktestimatet endres ikke."
+    ]
+  },
+  {
+    "id": "studio_audit_5",
+    "title": "Tilgang",
+    "prompt": "Hva er forsvarlig når reelle rådata inneholder identifiserbare opplysninger?",
+    "options": [
+      "Publiser alt uten vurdering.",
+      "Vurder lovlig og etisk tilgang, minimer opplysninger og dokumenter begrensninger.",
+      "Erstatt data i hemmelighet."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Åpenhet opphever ikke personvern.",
+      "Riktig: etterprøvbarhet må forenes med forsvarlig tilgang.",
+      "Udokumenterte endringer bryter sporbarheten."
+    ]
+  },
+  {
+    "id": "studio_audit_6",
+    "title": "Evidens",
+    "prompt": "Hva dokumenterer rapporten med konstruerte skårer?",
+    "options": [
+      "At gjenhenting virker for alle.",
+      "At en reell studie har blitt godkjent.",
+      "En demonstrasjon av analyse og dokumentasjon, ikke empirisk evidens."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Konstruerte tall kan ikke fastslå virkelige effekter.",
+      "Ingen virkelig studie er gjennomført.",
+      "Riktig: øvelsen viser metode, ikke et empirisk funn."
+    ]
+  }
+];}
+  function researchStudioReport(d,answers){
+    const progress=researchStudioProgress(d,answers);
+    if(!progress?.finished)return null;
+    const a=researchStudioAnalysis(d.groups);
+    if(!a)return null;
+    return {schema:"psyko.research-studio.report.v1",status:"synthetic_teaching_example",title:d.title,protocol:{comparison:"Aktiv gjenhenting mot gjenlesing",outcome:"Kunnskapsprøveskår etter én uke",design:"Simulert randomisert togruppedesign",samplePerGroup:8,exclusions:0,analysis:"Tosidig Welch-analyse"},data:{retrieval:[...d.groups.retrieval],reread:[...d.groups.reread]},results:{means:[a.x.mean,a.y.mean],sampleVariances:[a.x.variance,a.y.variance],difference:a.difference,standardError:a.se,t:a.t,df:a.df,criticalDf:Math.floor(a.df+1e-10),confidenceLevel:0.95,confidenceInterval:[a.lower,a.upper],intervalMethod:"Konservativ t-kritisk verdi ved nedrundet frihetsgrad"},decisions:[...progress.records],limitations:["Konstruerte data; ingen faktisk datainnsamling eller empirisk evidens.","Ingen slutning om individuelle effekter, ekvivalens eller langtidsvirkning.","Reell studie krever egen dimensjonering og etiske og rettslige avklaringer."],methodReferences:["https://apastyle.apa.org/jars/quantitative.html","https://www.nationalacademies.org/read/25303/chapter/4","https://help.osf.io/article/330-registrations"]};
+  }
   function academyResearchStudioExam(){return {
   "id": "research_studio_v1",
   "research": "studio_lab",
@@ -6948,8 +7053,8 @@
     const status=getAcademyResearchStudioStatus(),d=academyResearchStudioData();
     if(!status.unlocked){renderAcademyResearch();return;}
     setActiveSection("academy","academy");
-    let answers=[];
-    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-studio-detail><h3>Forskerstudioet</h3><p>Undervisningsutkast. Fiktivt prosjekt uten faktiske deltakere, godkjenning eller innsending.</p><h4>${escapeHtml(d.title)}</h4><section><h4>Prosjektforløp</h4><p data-rst-progress role="status"></p><progress data-rst-bar max="7" value="0" aria-label="Fullførte prosjekttrinn"></progress><div data-rst-stage></div><div data-rst-data></div><p data-rst-feedback aria-live="polite"></p><button type="button" class="psychology-room-back" data-rst-reset>Start øvingsprosjektet på nytt</button></section><section><h4>Forskningsmappe</h4><div data-rst-portfolio></div><p>En lokal, midlertidig undervisningsmappe. Ingen øvingsvalg lagres.</p></section><section><h4>Integrert forskningsprøve</h4><p>Fullfør sju trinn for å åpne prøven i dette besøket. Kun bestått prøve lagres i eksisterende arkiv.</p><button type="button" class="psychology-room-primary" data-rst-exam disabled>${status.passed?"Repeter forskningsprøven →":"Start forskningsprøven →"}</button>${status.passed?'<p data-rst-proof>Forskerstudioets interne kompetansebevis oppnådd · 12 av 12 riktige. Ikke akkreditert eller en forskningsgodkjenning.</p>':""}</section></article>`));
+    let answers=[],auditAnswers={};
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-studio-detail><h3>Forskerstudioet</h3><p>Undervisningsutkast. Fiktivt prosjekt uten faktiske deltakere, godkjenning eller innsending.</p><h4>${escapeHtml(d.title)}</h4><section><h4>Prosjektforløp</h4><p data-rst-progress role="status"></p><progress data-rst-bar max="7" value="0" aria-label="Fullførte prosjekttrinn"></progress><div data-rst-stage></div><div data-rst-data></div><p data-rst-feedback aria-live="polite"></p><button type="button" class="psychology-room-back" data-rst-reset>Start øvingsprosjektet på nytt</button></section><section><h4>Forskningsmappe</h4><div data-rst-portfolio></div><p>En lokal, midlertidig undervisningsmappe. Ingen øvingsvalg lagres.</p></section><section data-rst-audit hidden></section><section><h4>Integrert forskningsprøve</h4><p>Fullfør sju trinn for å åpne prøven i dette besøket. Kun bestått prøve lagres i eksisterende arkiv.</p><button type="button" class="psychology-room-primary" data-rst-exam disabled>${status.passed?"Repeter forskningsprøven →":"Start forskningsprøven →"}</button>${status.passed?'<p data-rst-proof>Forskerstudioets interne kompetansebevis oppnådd · 12 av 12 riktige. Ikke akkreditert eller en forskningsgodkjenning.</p>':""}</section></article>`));
     bindBack();
     const get=k=>document.querySelector("[data-rst-"+k+"]"),fmt=v=>v.toFixed(3).replace(".",",");
     function update(){
@@ -6961,10 +7066,14 @@
       get("feedback").textContent=r.feedback;
       get("portfolio").innerHTML=r.records.map(t=>`<p>${escapeHtml(t)}</p>`).join("")||"<p>Mappen bygges trinnvis.</p>";
       if(r.finished)get("portfolio").innerHTML+=`<h4>Simulert IMRaD-sammendrag</h4><p><strong>Innledning:</strong> Sammenligne læringsmetoder etter én uke.</p><p><strong>Metode:</strong> Simulert togruppedesign, åtte per gruppe, Welch-analyse.</p><p><strong>Resultat:</strong> Differanse ${fmt(a.difference)}, konservativt 95 % KI ${fmt(a.lower)} til ${fmt(a.upper)}.</p><p><strong>Diskusjon:</strong> Positivt estimat, men intervallet omfatter null. Ingen empirisk evidens følger av øvelsen.</p>`;
+      const audit=get("audit"),report=researchStudioReport(d,answers),questions=researchStudioAuditQuestions();
+      audit.hidden=!report;
+      audit.innerHTML=report?`<h4>Etterprøvbar forskningsmappe</h4><p>Rapporten viser samme konstruerte inngangsdata, protokoll, beregningsvalg og begrensninger. Kopier JSON-teksten for å kunne kontrollere beregningen. Ingen innsending eller ny lagring.</p><details><summary>Vis maskinlesbar rapport</summary><label for="rst-report">Forskningsrapport (JSON)</label><textarea id="rst-report" data-rst-report readonly rows="10" style="width:100%;box-sizing:border-box">${escapeHtml(JSON.stringify(report,null,2))}</textarea></details><h4>Etterprøvbarhetsprøve</h4><p data-rst-audit-score role="status">${questions.filter(q=>auditAnswers[q.id]===q.correct).length} av ${questions.length} riktige · frivillig trening</p>${questions.map(q=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(q.title)}</legend><p>${escapeHtml(q.prompt)}</p><div class="academy-grid">${q.options.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-rst-audit-id="${q.id}" data-rst-audit-choice="${i}" aria-pressed="${auditAnswers[q.id]===i}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${Object.hasOwn(auditAnswers,q.id)?escapeHtml(q.feedback[auditAnswers[q.id]]):""}</p></fieldset>`).join("")}`:"";
+      audit.querySelectorAll("[data-rst-audit-choice]").forEach(b=>b.addEventListener("click",()=>{auditAnswers[b.dataset.rstAuditId]=Number(b.dataset.rstAuditChoice);update();}));
       get("exam").disabled=!r.finished;
       document.querySelectorAll("[data-rst-choice]").forEach(b=>b.addEventListener("click",()=>{answers=[...answers.slice(0,r.complete),Number(b.dataset.rstChoice)];update();}));
     }
-    get("reset").addEventListener("click",()=>{answers=[];update();});
+    get("reset").addEventListener("click",()=>{answers=[];auditAnswers={};update();});
     get("exam").addEventListener("click",()=>{if(researchStudioProgress(d,answers).finished)renderAcademyExam(academyResearchStudioExam(),"research-studio");});
     update();
   }
