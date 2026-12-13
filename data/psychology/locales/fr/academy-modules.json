@@ -5326,6 +5326,23 @@
           ],
           "source_module_id": "fordypning_krisetrygghet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_transfer_02",
+          "prompt": "Un centre d'aide fournit des informations exactes sur un lieu d'hébergement sûr, mais aucun transport n'est disponible. Comment évaluer la situation ?",
+          "options": [
+            "Considérer les informations distribuées comme une preuve de sécurité physique.",
+            "Distinguer l'information de la possibilité concrète d'accéder à une protection effective.",
+            "Mesurer uniquement la satisfaction à l'égard des informations comme critère d'accès."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'information peut être utile sans que la protection soit accessible.",
+            "La protection effective et l'accès concret doivent être étudiés séparément.",
+            "La satisfaction ne permet pas de savoir si l'obstacle lié au transport a été levé."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5344,6 +5361,98 @@
             "Reconsidérez les limites de l’étude. La satisfaction des seuls usagers actuels ne permet aucune conclusion définitive sur les besoins insatisfaits ou la protection effective."
           ],
           "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_02",
+          "prompt": "Une intervention repose sur des principes recommandés de soutien psychosocial. Un rapport affirme que cela suffit à démontrer son efficacité locale. Quelle objection formuler ?",
+          "options": [
+            "Les recommandations professionnelles sont inutiles pour planifier les services.",
+            "Les recommandations justifient le cadre de l'intervention, mais sa mise en œuvre et ses résultats locaux doivent être étudiés.",
+            "L'efficacité locale peut être établie en comptant les principes mentionnés dans le rapport."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les recommandations peuvent orienter les pratiques sans constituer une étude d'efficacité locale.",
+            "Les recommandations et l'évaluation empirique répondent à des questions distinctes.",
+            "Le nombre de principes mentionnés ne mesure pas les résultats effectifs."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_03",
+          "prompt": "Une évaluation constate un sentiment de sécurité élevé dans un dispositif d'aide fictif, mais ne dispose pas de données sur la protection réelle. À quoi faut-il limiter la conclusion ?",
+          "options": [
+            "Tous les dangers pertinents ont été éliminés.",
+            "Le sentiment de sécurité est sans pertinence pour étudier la protection.",
+            "Au sentiment de sécurité déclaré par les participants, la protection effective devant être étudiée séparément."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les déclarations personnelles ne documentent pas à elles seules les conditions de sécurité extérieures.",
+            "L'expérience subjective est pertinente, mais ne remplace pas les données sur la protection.",
+            "Le sentiment de sécurité et la sécurité effective constituent des dimensions distinctes de l'évaluation."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_krisetrygghet_comparison_01",
+          "prompt": "Après un événement naturel fictif, une municipalité ouvre plusieurs centres d'aide. Quelles questions distinctes la recherche sur les crises collectives et l'approche centrée sur la sécurité peuvent-elles éclairer ?",
+          "options": [
+            "La première peut étudier les trajectoires institutionnelles et individuelles, tandis que la seconde examine la protection et le sentiment de sécurité.",
+            "Le nombre de centres ouverts mesure intégralement l'évolution collective et la sécurité individuelle.",
+            "L'approche centrée sur la sécurité rend l'accès aux institutions sans importance."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les niveaux peuvent être étudiés ensemble sans confondre couverture formelle, protection effective et expérience.",
+            "L'ouverture de centres ne démontre pas à elle seule la sécurité ni les résultats individuels.",
+            "L'accès à l'aide est également pertinent pour la sécurité effective."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_02",
+          "prompt": "Après un événement naturel, les registres municipaux indiquent une couverture identique des services dans deux zones, mais les habitants signalent des différences de sécurité ressentie et d'obstacles au transport. Que peuvent éclairer ces perspectives ?",
+          "options": [
+            "Une couverture identique démontre des conditions de sécurité identiques pour tous.",
+            "Des différences de sécurité ressentie prouvent que tous les registres sont erronés.",
+            "Une couverture formelle identique peut coexister avec des différences d'accès effectif et de sécurité ressentie ; les niveaux doivent être analysés séparément."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'offre formelle ne renseigne pas à elle seule sur l'accès individuel ni sur les dangers.",
+            "Les données administratives et les expériences déclarées peuvent être exactes sans mesurer la même chose.",
+            "Les deux perspectives éclairent des conditions distinctes mais liées."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_03",
+          "prompt": "Comment une municipalité fictive peut-elle évaluer si le rétablissement des transports après un événement naturel contribue à la sécurité grâce à un meilleur accès à l'aide ?",
+          "options": [
+            "Suivre la couverture des transports, l'utilisation effective des services, les conditions de sécurité pertinentes et les expériences des habitants, en considérant les autres changements concomitants.",
+            "Utiliser le nombre de routes rouvertes comme mesure directe de la sécurité de tous les habitants.",
+            "Mesurer la sécurité uniquement chez les usagers et supposer que toutes les personnes concernées sont représentées."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une analyse multiniveau peut étudier un lien possible entre infrastructure, accès et sécurité.",
+            "L'infrastructure est une condition possible, non une mesure complète de la sécurité.",
+            "Un échantillon d'usagers peut exclure les personnes qui n'accèdent pas aux services."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5508,6 +5617,23 @@
           ],
           "source_module_id": "fordypning_medvirkning",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_transfer_02",
+          "prompt": "Une équipe constate que tous les usagers ont signé un plan. Elle souhaite savoir si leurs priorités ont réellement influencé les décisions. Quel complément est le plus pertinent ?",
+          "options": [
+            "Compter à nouveau les signatures.",
+            "Mesurer la longueur des plans comme indicateur direct de participation.",
+            "Étudier les échanges décisionnels et les descriptions que les usagers donnent de leur propre influence."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Répéter le comptage du même indicateur n'éclaire pas le processus décisionnel.",
+            "La longueur du plan ne mesure pas directement l'influence.",
+            "La documentation et l'influence ressentie ou effective constituent des aspects distincts de la participation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5526,6 +5652,98 @@
             "La documentation des choix, la compréhension et l’influence ressentie éclairent des dimensions différentes de la participation."
           ],
           "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_02",
+          "prompt": "Un nouvel outil d'aide à la décision est proposé dans un service. Les patients y obtiennent de meilleurs résultats que dans un autre service. Comment évaluer son effet éventuel ?",
+          "options": [
+            "Examiner les différences entre populations, services et modalités de mise en œuvre avant d'attribuer les résultats à l'outil.",
+            "Attribuer tout l'écart à l'outil parce qu'il est nouveau.",
+            "Remplacer les résultats comparables par le nombre de formulaires remplis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les différences entre services et les effets de sélection peuvent constituer des explications concurrentes.",
+            "La nouveauté ne prouve pas la causalité.",
+            "Les indicateurs de mise en œuvre ne sont pas des résultats thérapeutiques."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_03",
+          "prompt": "L'observation d'un entretien montre que trois options sont présentées, mais l'usager indique avoir eu du mal à comprendre leurs différences. Comment interpréter ces données ?",
+          "options": [
+            "Comme preuve que le récit de l'usager est erroné puisque les options ont été présentées.",
+            "Comme des indicateurs distincts de la présentation des options et de la compréhension de l'usager.",
+            "Comme preuve que les options n'ont jamais été évoquées."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La présentation ne garantit pas nécessairement la compréhension.",
+            "L'information formelle et la compréhension ressentie peuvent diverger.",
+            "Le manque de clarté ressenti ne contredit pas nécessairement l'observation de la présentation."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_medvirkning_comparison_01",
+          "prompt": "Un patient bénéficie d'un suivi régulier par le même service, mais estime avoir peu d'influence sur les décisions. Quelle distinction importe ?",
+          "options": [
+            "La continuité démontre nécessairement que les préférences du patient déterminent tous les choix.",
+            "La continuité des soins et la participation effective constituent des dimensions distinctes de la qualité.",
+            "Une faible participation ressentie montre qu'aucun suivi n'a eu lieu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un suivi régulier n'établit pas l'influence sur les décisions.",
+            "Les perspectives centrées sur les soins et sur la participation étudient différents aspects du service.",
+            "Un manque d'influence et un suivi effectif peuvent coexister."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_02",
+          "prompt": "Un outil d'aide à la décision accroît l'influence déclarée, tandis que les interruptions de suivi enregistrées restent inchangées. Quelle conclusion est la plus précise ?",
+          "options": [
+            "Les soins sont devenus continus puisque l'influence a augmenté.",
+            "La participation mesurée s'est améliorée sans changement démontré de l'indicateur de continuité étudié.",
+            "La participation n'a pas changé puisque des interruptions de suivi subsistent."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une meilleure influence décisionnelle ne documente pas le suivi ultérieur.",
+            "La participation et la continuité sont des dimensions distinctes de la qualité.",
+            "Un indicateur de continuité inchangé ne réfute pas une modification de l'influence."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_03",
+          "prompt": "Une équipe veut étudier si les objectifs propres aux patients sont pris en compte dans les décisions, puis suivis entre services. Quel dispositif couvre les deux perspectives ?",
+          "options": [
+            "Utiliser la signature d'un plan comme preuve de l'influence et de la mise en œuvre.",
+            "Enregistrer uniquement le délai entre services.",
+            "Combiner l'observation des échanges décisionnels, les descriptions de l'influence par les patients et les données sur le suivi effectif des objectifs convenus."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une signature ne documente pas nécessairement la compréhension ni le suivi.",
+            "Le délai seul renseigne peu sur l'influence décisionnelle ou le suivi des objectifs.",
+            "Le dispositif examine à la fois la décision et la continuité effective des soins."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -5692,6 +5910,23 @@
           ],
           "source_module_id": "fordypning_bevissthet",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_transfer_02",
+          "prompt": "Une expérience montre qu'un stimulus bref influence une tâche simple. Les chercheurs souhaitent étudier l'accès global à l'information. Quel complément est le plus pertinent ?",
+          "options": [
+            "Examiner si l'information peut également être utilisée de manière flexible dans d'autres tâches et faire l'objet d'un rapport.",
+            "Augmenter le nombre d'essais identiques et supposer que l'accès global est démontré.",
+            "Interpréter toute réponse rapide comme une description complète de l'expérience."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'espace de travail global concerne la disponibilité étendue de l'information pour son utilisation, et non une seule réponse.",
+            "Davantage d'essais identiques ne modifient pas l'hypothèse testée par la tâche.",
+            "Une réponse rapide ne se confond pas avec l'expérience subjective."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -5710,6 +5945,98 @@
             "Reconsidérez les limites de l’étude. Plusieurs types de mesures sont nécessaires pour tester des hypothèses précises sur le traitement et le rapport conscient."
           ],
           "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_02",
+          "prompt": "Dans une expérience de masquage, un signal neuronal coïncide avec un rapport verbal. Quelle explication concurrente est possible ?",
+          "options": [
+            "Le signal prouve que l'expérience subjective est identique à la parole.",
+            "Le signal est nécessairement sans pertinence puisqu'il coïncide avec le rapport verbal.",
+            "Le signal peut être lié à la décision ou au rapport lui-même plutôt qu'à l'expérience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La coïncidence n'établit pas l'identité des processus.",
+            "La simultanéité peut être informative sans identifier un mécanisme de manière univoque.",
+            "L'expérience doit distinguer les processus liés à l'expérience consciente des exigences de rapport."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_03",
+          "prompt": "Une expérience montre qu'une information peut être utilisée de manière flexible dans plusieurs tâches. Quelle question reste ouverte si un modèle explique uniquement cet accès ?",
+          "options": [
+            "La relation du modèle avec l'expérience subjective et la possibilité que d'autres modèles expliquent le résultat.",
+            "La question de savoir si une utilisation flexible a effectivement été observée.",
+            "La question de savoir si toute expérience subjective est ainsi intégralement expliquée."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'accès conscient et l'expérience phénoménale constituent des questions théoriques liées mais distinctes.",
+            "L'énoncé indique déjà qu'une utilisation flexible a été observée.",
+            "Expliquer l'accès ne résout pas automatiquement toutes les questions concernant l'expérience."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_bevissthet_comparison_01",
+          "prompt": "Une tâche montre qu'une information influence une réponse simple sans rapport explicite fiable. Que devrait examiner une comparaison entre psychologie cognitive et théorie de l'espace de travail global ?",
+          "options": [
+            "Supposer que tout traitement de l'information implique un accès conscient global.",
+            "Supposer que l'absence de rapport exclut tout traitement cognitif.",
+            "Distinguer un traitement limité de l'information de sa disponibilité étendue pour une utilisation flexible."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une réponse simple ne démontre pas une disponibilité étendue.",
+            "Le traitement peut être étudié même sans rapport explicite fiable.",
+            "Les modèles posent des questions explicatives partiellement communes mais distinctes."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_02",
+          "prompt": "Un stimulus masqué influence une réponse simple, mais aucun transfert de l'information vers deux nouvelles tâches n'est détecté. Quelle interprétation est défendable ?",
+          "options": [
+            "Des données étayent un traitement limité, mais aucun accès étendu et flexible n'est démontré dans les tâches étudiées.",
+            "Tout effet sur une réponse démontre un accès global complet.",
+            "L'absence de transfert prouve qu'aucun traitement de l'information n'a eu lieu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les effets cognitifs et la disponibilité globale peuvent nécessiter des indicateurs empiriques différents.",
+            "Un effet local ne suffit pas à démontrer un accès étendu.",
+            "La première tâche montre déjà un effet mesurable du traitement."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_03",
+          "prompt": "Un chercheur veut étudier quand un effet perceptif local devient une utilisation flexible de l'information dans plusieurs tâches. Comment combiner les modèles cognitifs et l'espace de travail global ?",
+          "options": [
+            "Utiliser un seul rapport verbal comme mesure exhaustive de tous les processus cognitifs.",
+            "Faire varier les conditions de stimulation, mesurer les effets spécifiques sur les performances et étudier les transferts entre tâches, en contrôlant les exigences attentionnelles et de rapport.",
+            "Supposer que toute réponse neuronale suffit à distinguer toutes les théories de la conscience."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le rapport et le traitement de l'information ne constituent pas des mesures identiques.",
+            "Le dispositif relie un traitement limité à une hypothèse d'accès étendu sans les confondre.",
+            "Un seul signal peut être compatible avec plusieurs modèles théoriques."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
