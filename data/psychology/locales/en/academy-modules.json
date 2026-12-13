@@ -3576,6 +3576,23 @@
           ],
           "source_module_id": "fordypning_klassifikasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_transfer_02",
+          "prompt": "A team compares patient groups described in manuals from 1950 and 2020. What should it do before counting cases?",
+          "options": [
+            "Match groups directly if diagnostic names agree.",
+            "Examine changes in criteria and category meanings.",
+            "Apply current criteria as though used in 1950."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Identical names may have had different meanings.",
+            "Historical terms and criteria must be examined before comparison.",
+            "Current criteria do not document past assessment practices."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3594,6 +3611,98 @@
             "Reconsider the limitation of the investigation. Inter-rater agreement and validity are distinct properties of a classification."
           ],
           "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_02",
+          "prompt": "A manual revision splits a category into two, and recorded cases of one new category increase. What must be examined before inferring a prevalence change?",
+          "options": [
+            "Whether the new name is shorter.",
+            "Whether changed criteria and recording procedures explain the difference.",
+            "Only whether raters agree on the new category."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Name length does not explain case identification.",
+            "Classification can change recorded prevalence without changing the underlying phenomenon.",
+            "Rater agreement does not establish comparability over time."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_03",
+          "prompt": "Two classifications group identical symptom descriptions differently. How can their scientific usefulness be compared?",
+          "options": [
+            "Choose the one with more categories.",
+            "Choose the older classification.",
+            "Examine which independent observations and trajectories each explains or predicts."
+          ],
+          "correct": 2,
+          "feedback": [
+            "More categories do not guarantee better prediction.",
+            "Historical priority does not determine empirical usefulness.",
+            "Validity and usefulness require relevant data and purposes."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_klassifikasjon_comparison_01",
+          "prompt": "A researcher uses a continuous symptom questionnaire to investigate a clinical category. How do classification and psychometrics differ?",
+          "options": [
+            "Classification defines categories and decision criteria; psychometrics examines measurement properties and interpretation.",
+            "A stable score automatically establishes category validity.",
+            "Both must use identical scales."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Measured dimensions and clinical categories serve different functions; both need evidence.",
+            "Reliability alone does not establish category validity.",
+            "Categorical decisions and continuous scores are distinct measurement forms."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_02",
+          "prompt": "New criteria improve inter-rater agreement but not prediction of an independent clinically relevant outcome. What does this show?",
+          "options": [
+            "Better agreement proves greater validity in every respect.",
+            "Unchanged prediction means agreement cannot have improved.",
+            "Improved classification reliability without demonstrated improvement in the predictive validity examined."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Agreement alone does not establish validity for different purposes.",
+            "Both findings can coexist.",
+            "Reliability and validity differ; the outcome limits the conclusion."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_03",
+          "prompt": "How can a team combine psychometrics and classification research when investigating whether a continuous symptom score helps justify a clinical category?",
+          "options": [
+            "Examine score measurement properties, agreement on criteria and independent evidence of category relevance.",
+            "Choose a cutoff and treat everyone above it as an empirically established group.",
+            "Measure only how frequently raters use the category."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A justified combination distinguishes dimensional measurement, categorical decisions and validity evidence.",
+            "A cutoff alone does not establish scientific validity.",
+            "Usage frequency establishes neither measurement quality nor category relevance."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
