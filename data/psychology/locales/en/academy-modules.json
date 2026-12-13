@@ -9700,6 +9700,23 @@
           ],
           "source_module_id": "fordypning_omsorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_transfer_02",
+          "prompt": "A service introduces written transition plans between two departments. Which data can illuminate whether patients experience better continuity?",
+          "options": [
+            "Only the number of plan templates produced by management.",
+            "Recorded interruptions in follow-up alongside patients' accounts of the transitions.",
+            "Only whether the two departments use the same name for the plans."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Producing plans does not itself document completed follow-up.",
+            "Operational data and patient experiences illuminate different aspects of continuity.",
+            "Identical terminology reveals little about how the transition works."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9718,6 +9735,98 @@
             "Reconsider the limitation of the investigation. Service activity, quality, experience and outcomes are distinct measures."
           ],
           "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_02",
+          "prompt": "A reform reduces waiting times, but patients describe less relational continuity. How should service development be assessed?",
+          "options": [
+            "Report the different outcomes separately and investigate possible organizational trade-offs.",
+            "Use shorter waiting times as proof that all care has improved.",
+            "Discard the waiting-time measure because some patients report poorer continuity."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Accessibility and relational continuity can develop differently.",
+            "Improvement in one indicator does not guarantee improvement across all dimensions.",
+            "Waiting time remains relevant to other aspects of service quality."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_03",
+          "prompt": "Two departments have agreed who should provide follow-up after transfer. Records nevertheless show missing contact after some transitions. What does this difference illuminate?",
+          "options": [
+            "Written agreements never have any practical value.",
+            "Documented allocation of responsibility and actual follow-up are distinct levels of evaluation.",
+            "Missing contact alone determines who is legally responsible."
+          ],
+          "correct": 1,
+          "feedback": [
+            "This difference does not make agreements generally useless.",
+            "Plans describe organization; implementation data illuminate how it actually works.",
+            "Legal responsibility cannot be determined from this single indicator."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_omsorg_comparison_01",
+          "prompt": "Historical reform documents describe new responsibilities between institutions. Which additional analysis is particularly relevant to care and treatment research?",
+          "options": [
+            "Investigate whether documented organizational changes actually led to continuous care, using implementation data and patient experiences.",
+            "Use the stated goals of the reform as complete evidence of improved care.",
+            "Replace all historical documentation with a single modern satisfaction measure."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Institutional history and care research illuminate organizational changes and, among other things, actual practice and experiences, respectively.",
+            "Planned changes are not identical to documented implementation.",
+            "A modern measure alone cannot describe a historical trajectory."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_02",
+          "prompt": "An archive shows that a reform introduced shared follow-up plans. Contemporary records show as many documented interruptions in follow-up as before. What is a precise interpretation?",
+          "options": [
+            "The reform documents improved care regardless of implementation data.",
+            "Unchanged interruptions prove that no organizational reform took place.",
+            "An organizational change is documented, but no improvement is demonstrated in the continuity indicator examined."
+          ],
+          "correct": 2,
+          "feedback": [
+            "A formal plan is insufficient evidence of implementation.",
+            "An unchanged practical outcome does not rule out changes in formal organization.",
+            "Institutional historical changes and actual continuity of services are distinct empirical questions."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_03",
+          "prompt": "How can a historical service study investigate whether changing responsibilities between departments led to more continuous care?",
+          "options": [
+            "Link dated organizational documents to actual transitions, interruptions in follow-up and contemporary patient experiences, considering changes in recording practices.",
+            "Use the number of new administrative instructions as a direct measure of patient experiences.",
+            "Compare current satisfaction with historical reform goals without evidence of earlier practice."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The design connects institutional change with documented implementation and experienced care.",
+            "Administrative instructions alone do not measure quality or perceived continuity.",
+            "Different periods require relevant and comparable sources."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9884,6 +9993,23 @@
           ],
           "source_module_id": "fordypning_kriseintervensjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_transfer_02",
+          "prompt": "A municipality follows professional guidance when establishing a crisis service. It wants to know whether the service improves access to support. What is most informative?",
+          "options": [
+            "Use the reference to guidance as complete evidence of effectiveness.",
+            "Count only the employees who have read the guidance.",
+            "Investigate actual access, unmet needs and relevant changes over time."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Guidance is not itself an effectiveness trial of the local service.",
+            "Knowledge of guidance does not directly measure users' access.",
+            "Recommendations describe frameworks; access and outcomes require separate investigation."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9902,6 +10028,98 @@
             "Recommendations and documented service effectiveness must be kept distinct."
           ],
           "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_02",
+          "prompt": "An evaluation of a new crisis service records high use during the first week but no subsequent outcomes. Which claim is defensible?",
+          "options": [
+            "The service has demonstrated long-term effectiveness for all users.",
+            "The intervention is ineffective because long-term data have not been collected.",
+            "The service had documented activity; lasting effectiveness and suitability require further evaluation."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Activity data alone do not support this claim of effectiveness.",
+            "Absence of evidence does not itself establish absence of effect.",
+            "Early contact is a measure of implementation, not lasting effectiveness."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_03",
+          "prompt": "Two studies of crisis assistance examine different populations, services and outcomes. What should a research synthesis do?",
+          "options": [
+            "Specify which studies can be compared and investigate the significance of their differences.",
+            "Combine all outcomes as though they measured the same effect.",
+            "Select the study with the most contacts as the only relevant one."
+          ],
+          "correct": 0,
+          "feedback": [
+            "A synthesis must justify comparability and address variation across studies.",
+            "Different outcomes are not automatically interchangeable.",
+            "Contact counts alone do not determine study relevance or quality."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_comparison_01",
+          "prompt": "A fictional crisis service reports improved perceived safety at initial contact but lacks data on onward referrals and follow-up. What does the theoretical comparison illuminate?",
+          "options": [
+            "Improved perceived safety establishes that all subsequent follow-up has occurred.",
+            "The safety perspective can illuminate the initial experience, while crisis intervention as a service field also requires investigation of coordination and continuity.",
+            "Crisis intervention concerns only initial contact and has no organizational dimension."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Experience at initial contact does not document subsequent events.",
+            "Short-term perceived safety, actual safety and long-term service continuity are distinct evaluation questions.",
+            "Organization, responsibility and subsequent follow-up are part of the service perspective."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_02",
+          "prompt": "An evaluation finds that more users reach an assistance centre quickly, but the proportion actually receiving agreed follow-up remains unchanged. Which distinction is central?",
+          "options": [
+            "Faster initial contact establishes that all users are safe and have received follow-up.",
+            "Measured initial accessibility has improved without demonstrated change in the follow-up indicator examined.",
+            "Unchanged follow-up proves that accessibility cannot have improved."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Contact coverage alone does not establish safety or subsequent assistance.",
+            "Accessibility, safety and continuity of crisis assistance require their own indicators.",
+            "Initial contact and subsequent follow-up may show different developmental patterns."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_03",
+          "prompt": "A fictional assistance programme wants to examine whether clearer allocation of responsibility between services improves safety and continuity. How can the perspectives be combined?",
+          "options": [
+            "Use a new organizational plan as proof that all safety needs are met.",
+            "Record only first-day attendance and interpret this as long-term service quality.",
+            "Track organization, actual access, relevant safety conditions, user experiences and completed transitions over time, with relevant comparisons."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Formal allocation of responsibility does not itself document actual safety conditions.",
+            "Early attendance alone does not measure subsequent service continuity.",
+            "The synthesis connects organizational conditions with separate measures of safety, experience and follow-up."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
