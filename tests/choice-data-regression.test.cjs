@@ -653,3 +653,20 @@ test('meta analysis workshop computes inverse variance weights, heterogeneity an
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('publication workshop validates peer review decisions and exact assessment gating',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academyResearchPublicationData('),end=source.indexOf('  function getAcademyResearchPublicationStatus(',start);
+ const {data,review,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({data:academyResearchPublicationData,review:researchPublicationReview,exam:academyResearchPublicationExam,status:academyResearchPublicationStatus})');
+ const d=data();assert.equal(d.sections.length,4);assert.equal(d.reviews.length,4);
+ for(const a of [null,0,1,2])for(const b of [null,0,1,2])for(const c of [null,0,1,2])for(const e of [null,0,1,2]){
+   const values=[a,b,c,e],r=review(d,Object.fromEntries(d.reviews.map((x,i)=>[x.id,values[i]])));
+   assert.equal(r.answered,values.filter(x=>x!==null).length);assert.equal(r.matched,d.reviews.filter((x,i)=>values[i]===x.correct).length);
+ }
+ assert.equal(review(d,{r1:3}),null);assert.equal(review(d,{unknown:0}),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ const keys=[0,0,0];e.questions.forEach(q=>keys[q.correct]++);assert.deepEqual(keys,[3,3,3]);
+ assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
