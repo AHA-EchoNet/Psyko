@@ -8823,6 +8823,23 @@
           ],
           "source_module_id": "fordypning_tvangskontroll",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_transfer_02",
+          "prompt": "Un registro ficticio de servicios documenta separaciones de pareja, pero contiene poca información sobre restricciones posteriores de recursos. ¿Qué debería investigar el investigador?",
+          "options": [
+            "Utilizar la fecha de separación como medida suficiente de que ha cesado la adversidad.",
+            "Los cambios documentados en la autonomía, el acceso a recursos y la seguridad práctica después de la separación.",
+            "Extraer una conclusión jurídica sobre una persona concreta únicamente a partir de la fecha registrada."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La fecha de separación no documenta la situación posterior.",
+            "La ruptura formal y el cese efectivo de las restricciones deben investigarse por separado.",
+            "Un registro de investigación delimitado no proporciona por sí solo una valoración jurídica."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8841,6 +8858,98 @@
             "Reconsidera la limitación del estudio. El análisis de patrones requiere documentación temporal y contextual; no resuelve cuestiones clínicas ni jurídicas."
           ],
           "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_02",
+          "prompt": "Un informe de investigación encuentra reacciones de estrés entre los participantes, pero carece de información sobre los acontecimientos que han vivido. ¿Qué no puede determinar por sí solo el informe?",
+          "options": [
+            "A qué acciones concretas de control o perjuicio ha estado expuesta cada persona.",
+            "Que los participantes comunicaron reacciones durante el estudio.",
+            "Que las reacciones pueden ser pertinentes como datos de investigación propios."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las reacciones no son pruebas inequívocas de acontecimientos concretos; deben evaluarse la información sobre los hechos y la calidad de las fuentes.",
+            "Las reacciones declaradas son observaciones indicadas en el estudio.",
+            "Las reacciones pueden ser pertinentes sin documentar la secuencia de acontecimientos."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_03",
+          "prompt": "Un servicio de ayuda registra un aumento del contacto con un grupo afectado. ¿Qué debería investigarse para evaluar si el servicio fortalece la autonomía?",
+          "options": [
+            "El número de contactos como única medida de autonomía.",
+            "El acceso efectivo a recursos, la libertad de elección percibida y la seguridad práctica como resultados separados.",
+            "Si todos los participantes reaccionan emocionalmente de la misma manera."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Puede haber más contactos sin que cesen las restricciones prácticas.",
+            "El contacto registrado es una medida de actividad, no documentación suficiente de un cambio en el margen de actuación.",
+            "Las reacciones individuales pueden variar sin determinar la calidad de la intervención."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tvangskontroll_comparison_01",
+          "prompt": "En un estudio ficticio de servicios aumenta el acceso a apoyo práctico y los participantes perciben mayores posibilidades de actuación. ¿Qué preguntas deben mantenerse separadas?",
+          "options": [
+            "La valoración del estrés puede esclarecer las demandas y los recursos percibidos, mientras que la perspectiva del control coercitivo estudia las restricciones documentadas y la responsabilidad por las acciones perjudiciales.",
+            "La mejoría percibida demuestra por sí sola que han cesado todas las acciones de control.",
+            "La valoración del estrés puede utilizarse para determinar quién es responsable de las acciones perjudiciales."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La experiencia, el margen real de actuación y los acontecimientos documentados requieren información diferente.",
+            "Una mejor experiencia no documenta por sí sola la seguridad efectiva.",
+            "Un modelo psicológico no determina responsabilidades ni cuestiones jurídicas."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_02",
+          "prompt": "En una evaluación ficticia de servicios, los participantes comunican menos estrés, pero la documentación independiente no muestra cambios claros en las restricciones estudiadas del margen de actuación. ¿Qué conclusión es justificable?",
+          "options": [
+            "Un menor estrés demuestra que han cesado las acciones de control.",
+            "La ausencia de cambios en las restricciones demuestra que el cambio de estrés comunicado debe ser falso.",
+            "La carga percibida medida ha cambiado sin un cambio correspondiente demostrado en las restricciones documentadas."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un cambio psicológico no puede sustituir una evaluación de las acciones efectivas ni de la seguridad.",
+            "La experiencia y las condiciones externas no tienen por qué evolucionar en paralelo.",
+            "La valoración del estrés y la documentación de acciones perjudiciales esclarecen preguntas distintas."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_03",
+          "prompt": "Un investigador estudia un servicio ficticio de apoyo que busca ampliar el margen real de actuación de los participantes. ¿Cómo combinar la valoración del estrés y la perspectiva del control coercitivo sin desplazar la responsabilidad?",
+          "options": [
+            "Investigar por separado las restricciones documentadas, el acceso efectivo a recursos y las posibilidades de actuación percibidas, con métodos éticamente adecuados.",
+            "Utilizar el afrontamiento percibido de los participantes como medida de la responsabilidad por las acciones perjudiciales.",
+            "Interpretar la reducción del estrés como documentación suficiente de seguridad."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las perspectivas pueden esclarecer la relación entre condiciones externas y experiencia sin responsabilizar a la persona afectada por las acciones de otros.",
+            "La responsabilidad por acciones perjudiciales no puede determinarse mediante la valoración del afrontamiento de la persona afectada.",
+            "La carga percibida no es una medida completa de seguridad."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9007,6 +9116,23 @@
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_02",
+          "prompt": "Dos estudios sobre terapia cognitivo-conductual utilizan como comparación una lista de espera y un tratamiento activo, respectivamente. ¿Qué es importante al sintetizar los resultados?",
+          "options": [
+            "Suponer que ambos estudios examinan exactamente el mismo contraste.",
+            "Elegir el estudio con mayor mejoría y omitir el otro sin justificación.",
+            "Evaluar las condiciones de comparación y el riesgo de sesgos sistemáticos antes de interpretar conjuntamente los efectos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una lista de espera y un tratamiento activo proporcionan comparaciones diferentes.",
+            "La exclusión selectiva puede sesgar las conclusiones.",
+            "Los efectos son relativos a las condiciones de comparación, que pueden responder a preguntas de investigación distintas."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9025,6 +9151,98 @@
             "Los resultados terapéuticos iguales no distinguen necesariamente mecanismos explicativos rivales."
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_02",
+          "prompt": "Un experimento encuentra que los cambios en pensamientos y emociones medidos al finalizar el tratamiento covarían. Los investigadores afirman que el cambio de pensamiento ocurrió primero. ¿Qué datos faltan?",
+          "options": [
+            "Más preguntas al finalizar el tratamiento como único complemento.",
+            "Una nueva descripción del modelo cognitivo sin mediciones durante el proceso.",
+            "Mediciones repetidas que permitan esclarecer la secuencia y las explicaciones alternativas de los cambios."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Más medidas finales no aportan necesariamente información temporal.",
+            "Un supuesto teórico no sustituye las observaciones de la trayectoria.",
+            "Las mediciones finales simultáneas no establecen qué cambio ocurrió primero."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_03",
+          "prompt": "Una revisión sistemática encuentra una ventaja media de un tratamiento, pero los ensayos tienen distintos riesgos de sesgo sistemático. ¿Qué reforzaría la interpretación?",
+          "options": [
+            "Examinar si el resultado es robusto al considerar la calidad de los estudios y las condiciones de comparación en el análisis.",
+            "Dar el mismo peso probatorio a todos los estudios independientemente de su diseño.",
+            "Interpretar la media como un pronóstico terapéutico individual seguro."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Los análisis de robustez pueden esclarecer cuánto depende el hallazgo de las características de los estudios.",
+            "Distintos diseños pueden ofrecer grados diferentes de confianza en las estimaciones de efecto.",
+            "El efecto medio no determina el resultado de cada persona."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_01",
+          "prompt": "Dos tratamientos producen resultados medidos comparables. Uno tiene orientación cognitiva y el otro psicodinámica. ¿Qué se requiere para comparar los posibles mecanismos de acción?",
+          "options": [
+            "Tratar resultados iguales como prueba de que los mecanismos teóricos son idénticos.",
+            "Estudiar los procesos propuestos por cada modelo con medidas propias y una secuencia temporal pertinente, independientemente de la comparación del resultado global.",
+            "Interpretar el hallazgo como confirmación de todas las hipótesis psicoanalíticas históricas."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un mismo resultado puede surgir mediante procesos distintos.",
+            "Los resultados terapéuticos y los mecanismos son preguntas empíricas diferentes.",
+            "El tratamiento psicodinámico moderno no equivale a todas las hipótesis históricas."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_02",
+          "prompt": "En un ensayo terapéutico hipotético, los grupos muestran cambios similares en los síntomas, pero el grupo de orientación cognitiva presenta un cambio mayor en una medida concreta de pensamiento que el grupo psicodinámico. ¿Qué muestra el patrón?",
+          "options": [
+            "La medida de pensamiento demuestra que solo funciona el tratamiento de orientación cognitiva.",
+            "Existe una diferencia en el resultado cognitivo medido sin una diferencia correspondiente demostrada en los síntomas; esto no establece los mecanismos causales.",
+            "Los resultados sintomáticos iguales demuestran que todos los procesos medidos deben ser idénticos."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Los datos de síntomas no respaldan esa diferencia en la eficacia global.",
+            "Las medidas de procesos y los resultados terapéuticos pueden divergir y deben analizarse por separado.",
+            "Resultados iguales pueden ser compatibles con procesos diferentes."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_03",
+          "prompt": "¿Cómo puede un estudio de mecanismos investigar si los cambios en la interpretación y en los patrones relacionales contribuyen a la mejoría en distintos enfoques terapéuticos?",
+          "options": [
+            "Medir únicamente el resultado final y asignar el mecanismo según el nombre del tratamiento.",
+            "Suponer de antemano que cada proceso solo ocurre en una orientación terapéutica.",
+            "Medir repetidamente los procesos claramente definidos y los resultados en ambos grupos terapéuticos, y comprobar la secuencia temporal y los mecanismos alternativos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un resultado final no identifica por sí solo el mecanismo de acción.",
+            "Un proceso puede darse en distintas orientaciones terapéuticas.",
+            "La síntesis permite investigar empíricamente posibles procesos comunes y específicos."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9190,6 +9408,23 @@
           ],
           "source_module_id": "fordypning_institusjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_transfer_02",
+          "prompt": "Un reglamento histórico describe las rutinas diarias de una institución. ¿Qué combinación de fuentes es más adecuada para investigar cómo se aplicaba?",
+          "options": [
+            "Contrastar el reglamento con registros de funcionamiento contemporáneos y relatos de pacientes o personal.",
+            "Utilizar únicamente el reglamento como documentación completa de la vida cotidiana.",
+            "Interpretar los ideales organizativos actuales como descripción de la práctica histórica."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las fuentes sobre la práctica prevista, los acontecimientos documentados y las experiencias pueden esclarecer aspectos diferentes.",
+            "Un reglamento muestra lo prescrito, no necesariamente lo ocurrido.",
+            "Los ideales actuales no deben proyectarse acríticamente sobre el pasado."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9208,6 +9443,98 @@
             "Reconsidera la limitación del estudio. Las fuentes normativas indican lo que debía suceder, no necesariamente lo que sucedió."
           ],
           "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_02",
+          "prompt": "El informe anual de una institución describe buenas condiciones, mientras que los relatos contemporáneos de pacientes describen problemas. ¿Cómo debería tratar las fuentes el historiador?",
+          "options": [
+            "Descartar los relatos de pacientes porque el informe anual es oficial.",
+            "Examinar el propósito, la perspectiva y la representatividad de las fuentes y conservar la información contradictoria.",
+            "Elegir la fuente más dramática como representativa de todas las instituciones."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El carácter oficial no garantiza una descripción completa.",
+            "La crítica de fuentes requiere considerar perspectivas distintas e información contradictoria.",
+            "Un relato individual puede ser valioso sin representar todas las condiciones."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_03",
+          "prompt": "Se comparan dos instituciones mediante planos de distintas décadas. ¿Qué limitación debería tener especialmente en cuenta el historiador?",
+          "options": [
+            "Solo el número de habitaciones que muestra cada plano.",
+            "El supuesto de que habitaciones semejantes siempre implican un tratamiento idéntico de los pacientes.",
+            "El período, las funciones institucionales y la diferencia entre el uso previsto y el uso efectivo de los espacios."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El número de habitaciones no explica por sí solo la práctica institucional.",
+            "La semejanza arquitectónica no establece condiciones terapéuticas idénticas.",
+            "Las comparaciones históricas deben considerar la organización de la época y la naturaleza de las fuentes."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_institusjoner_comparison_01",
+          "prompt": "Un archivo histórico documenta un cambio en la organización del contacto social dentro de una institución. ¿Cómo pueden complementarse la historia institucional y el modelo biopsicosocial?",
+          "options": [
+            "El reglamento institucional documenta directamente todos los resultados biológicos y psicológicos.",
+            "El modelo biopsicosocial puede sustituir las fuentes históricas fechadas.",
+            "Las fuentes históricas esclarecen la organización, mientras que las hipótesis biopsicosociales sobre resultados de salud requieren sus propios datos pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Las normas no documentan por sí solas la práctica efectiva ni los resultados de salud.",
+            "Un modelo no sustituye la evidencia histórica.",
+            "Ambas perspectivas pueden vincular el contexto con preguntas de investigación sin deducir resultados de salud únicamente de documentos organizativos."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_02",
+          "prompt": "Historias clínicas y reglamentos históricos documentan un cambio en el acceso al contacto social tras una reorganización, pero el archivo carece de resultados de salud comparables. ¿Qué conclusión está justificada?",
+          "options": [
+            "Las fuentes esclarecen cambios organizativos y sociales, pero no establecen cómo afectaron a la salud de los pacientes.",
+            "El modelo biopsicosocial demuestra que los resultados de salud necesariamente mejoraron.",
+            "La falta de resultados de salud hace que la información organizativa carezca de valor histórico."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La documentación histórica puede fundamentar hipótesis sobre condiciones sociales de salud sin demostrar resultados.",
+            "Un marco conceptual no sustituye los datos de resultados ausentes.",
+            "Las fuentes pueden responder a preguntas de historia institucional incluso sin resultados de salud."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_03",
+          "prompt": "Un proyecto quiere estudiar cómo los cambios históricos en la organización institucional pudieron afectar a la vida cotidiana y la salud. ¿Qué combinación está mejor fundamentada?",
+          "options": [
+            "Utilizar categorías biopsicosociales modernas como sustituto del contexto histórico.",
+            "Contrastar normas fechadas, prácticas documentadas y relatos de pacientes con los indicadores de salud disponibles, considerando cambios simultáneos y limitaciones de las fuentes.",
+            "Elegir un plano y utilizar la distribución de espacios para calcular resultados individuales de salud."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un marco moderno no exime al investigador de la crítica histórica de fuentes.",
+            "El contexto histórico y las hipótesis biopsicosociales pueden combinarse cuando cada nivel de inferencia cuenta con evidencia propia.",
+            "El plano no aporta datos suficientes sobre resultados individuales."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9373,6 +9700,23 @@
           ],
           "source_module_id": "fordypning_omsorg",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_transfer_02",
+          "prompt": "Un servicio introduce planes escritos de transición entre dos departamentos. ¿Qué datos pueden esclarecer si los pacientes perciben una mayor continuidad?",
+          "options": [
+            "Solo cuántas plantillas de planes ha producido la dirección.",
+            "Las interrupciones registradas del seguimiento, contrastadas con los relatos de los pacientes sobre las transiciones.",
+            "Solo si ambos departamentos utilizan el mismo nombre para los planes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La producción de planes no documenta por sí misma el seguimiento realizado.",
+            "Los datos de funcionamiento y las experiencias de pacientes esclarecen aspectos distintos de la continuidad.",
+            "La terminología común informa poco sobre cómo funciona la transición."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9391,6 +9735,98 @@
             "Reconsidera la limitación del estudio. La actividad del servicio, la calidad, la experiencia y los resultados son medidas distintas."
           ],
           "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_02",
+          "prompt": "Una reforma reduce el tiempo de espera, pero los pacientes describen una menor continuidad en las relaciones. ¿Cómo debería evaluarse la evolución del servicio?",
+          "options": [
+            "Comunicar los distintos resultados por separado y estudiar posibles compensaciones organizativas.",
+            "Utilizar la reducción del tiempo de espera como prueba de que todos los cuidados han mejorado.",
+            "Descartar la medida de espera porque algunos pacientes describen peor continuidad."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La accesibilidad y la continuidad relacional pueden evolucionar de manera diferente.",
+            "La mejoría de un indicador no garantiza mejoras en todas las dimensiones.",
+            "El tiempo de espera sigue siendo pertinente para otros aspectos de la calidad del servicio."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_03",
+          "prompt": "Dos departamentos han acordado quién realizará el seguimiento al efectuar una transferencia. Sin embargo, los registros muestran ausencia de contacto tras algunas transiciones. ¿Qué esclarece la diferencia?",
+          "options": [
+            "Que los acuerdos escritos nunca tienen utilidad práctica.",
+            "Que la distribución documentada de responsabilidades y el seguimiento efectivamente realizado son niveles distintos de evaluación.",
+            "Que la falta de contacto determina por sí sola quién tiene responsabilidad jurídica."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La diferencia no vuelve inútiles los acuerdos en general.",
+            "Los planes describen la organización; los datos de ejecución esclarecen su funcionamiento efectivo.",
+            "La responsabilidad jurídica no puede determinarse mediante este único indicador."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_omsorg_comparison_01",
+          "prompt": "Documentos históricos de una reforma describen nuevas responsabilidades entre instituciones. ¿Qué análisis complementario es especialmente pertinente desde la investigación sobre cuidados y tratamientos?",
+          "options": [
+            "Investigar si los cambios organizativos documentados produjeron realmente una ayuda continua, mediante datos de ejecución y experiencias de pacientes.",
+            "Utilizar los objetivos declarados de la reforma como documentación completa de la mejora de los cuidados.",
+            "Sustituir toda la documentación histórica por una única medida moderna de satisfacción."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La historia institucional y la investigación sobre cuidados esclarecen, respectivamente, cambios organizativos y, entre otros aspectos, la práctica efectiva y la experiencia.",
+            "Los cambios previstos no equivalen a una ejecución documentada.",
+            "Una medición moderna no puede describir por sí sola una trayectoria histórica."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_02",
+          "prompt": "Un archivo muestra que una reforma introdujo planes comunes de seguimiento. Los registros contemporáneos muestran el mismo número de interrupciones documentadas que antes. ¿Qué interpretación es precisa?",
+          "options": [
+            "La reforma documenta una mejora de los cuidados independientemente de los datos de ejecución.",
+            "El número inalterado de interrupciones demuestra que no se produjo ninguna reforma organizativa.",
+            "Se ha documentado un cambio organizativo, pero no una mejora del indicador de continuidad estudiado."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un plan formal no constituye evidencia suficiente de ejecución.",
+            "Un resultado práctico inalterado no excluye cambios en la organización formal.",
+            "Los cambios histórico-institucionales y la continuidad efectiva de los servicios son cuestiones empíricas distintas."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_03",
+          "prompt": "¿Cómo puede un estudio histórico de servicios investigar si una nueva distribución de responsabilidades entre departamentos condujo a cuidados más continuos?",
+          "options": [
+            "Vincular documentos organizativos fechados con transiciones efectivas, interrupciones del seguimiento y experiencias contemporáneas de pacientes, considerando cambios en las prácticas de registro.",
+            "Utilizar el número de instrucciones administrativas nuevas como medida directa de las experiencias de los pacientes.",
+            "Comparar la satisfacción actual con los objetivos históricos de la reforma sin datos de la práctica anterior."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El diseño relaciona el cambio institucional con la ejecución documentada y los cuidados experimentados.",
+            "Las instrucciones administrativas no miden por sí solas la calidad ni la continuidad percibida.",
+            "Los distintos períodos requieren fuentes pertinentes y comparables."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9557,6 +9993,23 @@
           ],
           "source_module_id": "fordypning_kriseintervensjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_transfer_02",
+          "prompt": "Un municipio sigue una guía profesional al establecer un servicio de crisis. Quiere saber si el servicio mejora el acceso al apoyo. ¿Qué es más informativo?",
+          "options": [
+            "Utilizar la referencia a la guía como documentación definitiva de eficacia.",
+            "Contar únicamente cuántos empleados han leído la guía.",
+            "Investigar el acceso efectivo, las necesidades no atendidas y los cambios pertinentes a lo largo del tiempo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Una guía no constituye por sí misma un ensayo de eficacia del servicio local.",
+            "Conocer la guía no mide directamente el acceso de los usuarios.",
+            "Las recomendaciones describen marcos; el acceso y los resultados requieren investigaciones propias."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9575,6 +10028,98 @@
             "Las recomendaciones y los efectos documentados de los servicios deben mantenerse separados."
           ],
           "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_02",
+          "prompt": "Una evaluación de un nuevo servicio de crisis registra un uso elevado durante la primera semana, pero ningún resultado posterior. ¿Qué afirmación es justificable?",
+          "options": [
+            "El servicio ha demostrado eficacia a largo plazo para todos los usuarios.",
+            "La intervención es ineficaz porque no se han recogido datos a largo plazo.",
+            "El servicio registró actividad; la eficacia duradera y la adecuación requieren una evaluación adicional."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Los datos de actividad no respaldan por sí solos esta afirmación de eficacia.",
+            "La ausencia de documentación no demuestra por sí misma ausencia de efecto.",
+            "El contacto inicial es una medida de ejecución, no de eficacia duradera."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_03",
+          "prompt": "Dos estudios de asistencia en crisis utilizan distintas poblaciones destinatarias, servicios y resultados. ¿Qué debería hacer una síntesis de investigación?",
+          "options": [
+            "Delimitar qué estudios pueden compararse y examinar la importancia de las diferencias.",
+            "Combinar todos los resultados como si midieran el mismo efecto.",
+            "Elegir el estudio con más contactos como único estudio pertinente."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Una síntesis debe justificar la comparabilidad y abordar la variación entre estudios.",
+            "Los resultados diferentes no son automáticamente intercambiables.",
+            "El número de contactos no determina por sí solo la pertinencia ni la calidad del estudio."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_comparison_01",
+          "prompt": "Un servicio ficticio de crisis comunica mayor seguridad percibida en el primer contacto, pero carece de datos sobre derivaciones y seguimiento posteriores. ¿Qué esclarece la comparación teórica?",
+          "options": [
+            "Una mayor seguridad percibida documenta que se ha realizado todo el seguimiento posterior.",
+            "La perspectiva de la seguridad puede esclarecer la experiencia inicial, mientras que la intervención en crisis como ámbito de servicios también requiere estudiar la coordinación y la continuidad.",
+            "La intervención en crisis se limita al primer contacto y carece de dimensión organizativa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La experiencia durante el primer contacto no documenta los acontecimientos posteriores.",
+            "La seguridad percibida a corto plazo, la seguridad efectiva y la continuidad asistencial a largo plazo son cuestiones distintas de evaluación.",
+            "La organización, las responsabilidades y el seguimiento forman parte de la perspectiva de los servicios."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_02",
+          "prompt": "Una evaluación encuentra que más usuarios llegan rápidamente a un centro de ayuda, pero la proporción que recibe efectivamente el seguimiento acordado no cambia. ¿Qué distinción es central?",
+          "options": [
+            "Un primer contacto más rápido documenta que todos los usuarios están seguros y reciben seguimiento.",
+            "La accesibilidad inicial medida ha mejorado sin un cambio demostrado en el indicador de seguimiento estudiado.",
+            "El seguimiento inalterado demuestra que la accesibilidad no pudo mejorar."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La cobertura de contactos no documenta por sí sola la seguridad ni la ayuda posterior.",
+            "La accesibilidad, la seguridad y la continuidad de la asistencia en crisis requieren indicadores propios.",
+            "El contacto inicial y el seguimiento posterior pueden mostrar patrones de evolución diferentes."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_03",
+          "prompt": "Un servicio ficticio de ayuda quiere investigar si una distribución más clara de responsabilidades entre servicios mejora la seguridad y la continuidad. ¿Cómo combinar las perspectivas?",
+          "options": [
+            "Utilizar un nuevo plan organizativo como prueba de que todas las necesidades de seguridad están cubiertas.",
+            "Registrar solo cuántas personas acuden el primer día e interpretarlo como calidad duradera del servicio.",
+            "Seguir a lo largo del tiempo la organización, el acceso efectivo, las condiciones de seguridad pertinentes, las experiencias de los usuarios y las transiciones realizadas, con comparaciones relevantes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La distribución formal de responsabilidades no documenta por sí sola las condiciones de seguridad efectivas.",
+            "La asistencia inicial no mide por sí sola la continuidad posterior de los servicios.",
+            "La síntesis vincula las condiciones organizativas con medidas separadas de seguridad, experiencia y seguimiento."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
