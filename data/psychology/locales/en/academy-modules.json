@@ -6200,6 +6200,23 @@
           ],
           "source_module_id": "fordypning_kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_transfer_02",
+          "prompt": "In a visual search task, reaction time increases when the symbols resemble one another. What else should the researcher record to assess the performance pattern?",
+          "options": [
+            "Only the fastest reaction in the entire experiment.",
+            "Accuracy under the same conditions, so the speed-accuracy trade-off can be examined.",
+            "Participants' beliefs about which model must be correct."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A single fast response does not describe the performance distribution.",
+            "Reaction time and accuracy together can illuminate the demands of the task.",
+            "Participants' model preferences do not replace task data."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6218,6 +6235,98 @@
             "Reconsider the limitation of the investigation. Good fit alone does not show that the model makes better new predictions."
           ],
           "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_02",
+          "prompt": "A model predicts mean reaction time accurately but predicts a different error pattern from that observed. What should the researcher do?",
+          "options": [
+            "Exclude errors because mean reaction time matches.",
+            "Treat the discrepancy in error patterns as a challenge to the model and investigate possible explanations.",
+            "Conclude that the model is confirmed for all task types."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Selective reporting can conceal important model discrepancies.",
+            "A process model should be assessed against several relevant observed outcomes.",
+            "One accurately predicted indicator does not establish general validity."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_03",
+          "prompt": "Two groups obtain different memory scores but have also received differently worded instructions. Which inference is most defensible?",
+          "options": [
+            "The difference must reflect a lasting difference in general memory ability.",
+            "Instructions are irrelevant if the test has the same name.",
+            "Several task processes may explain the difference; comprehension of instructions should be investigated before making general ability claims."
+          ],
+          "correct": 2,
+          "feedback": [
+            "One task cannot justify such a broad inference about ability.",
+            "Identical test names do not ensure identical conditions.",
+            "Task instructions and comprehension can influence observed scores."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognisjon_comparison_01",
+          "prompt": "An action becomes more frequent following a change in consequences. A researcher also wants to investigate participants' expectations. How do the theories complement each other?",
+          "options": [
+            "Operant analysis can examine consequence conditions and action frequency, while cognitive psychology can test hypotheses about expectations.",
+            "Changed action frequency uniquely establishes participants' mental representations.",
+            "A cognitive model makes recording observable behaviour unnecessary."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Observable actions and hypothetical intervening processes require relevant indicators.",
+            "The same action pattern may fit several models of expectation.",
+            "Cognitive models must also be assessed against observable outcomes."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_02",
+          "prompt": "Two learning models fit the same action frequency. Only one specific cognitive model predicts a particular error pattern when task conditions change, and that pattern is observed. What is supported?",
+          "options": [
+            "All cognitive theories are thereby established as correct.",
+            "Every form of operant analysis is disproved because one model failed to predict the pattern.",
+            "The specific prediction of the cognitive model relative to the alternative model being compared."
+          ],
+          "correct": 2,
+          "feedback": [
+            "The evidence concerns a specific model and task.",
+            "A result can challenge one model without rejecting an entire tradition.",
+            "A discriminating prediction strengthens a specific model relative to a concrete alternative."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_03",
+          "prompt": "A learning experiment examines whether consequence conditions change expectations and whether expectations contribute to choices in new situations. What should be recorded?",
+          "options": [
+            "Consequence conditions, action frequency, independent indicators of expectations and performance in new tasks, with controls for alternative explanations.",
+            "Only the number of correct answers, treating them as direct measures of expectations.",
+            "Only participants' descriptions of expectations, without recording actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The synthesis connects operant conditions to a testable hypothesis about cognitive processes.",
+            "Behavioural frequency may fit different models of expectation.",
+            "Without behavioural data, the relationship to action is difficult to test."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6382,6 +6491,23 @@
           ],
           "source_module_id": "fordypning_humanisme",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_transfer_02",
+          "prompt": "In interviews, several participants describe a helping relationship as meaningful. A team wants to investigate whether a particular relational condition affects outcomes. What is needed?",
+          "options": [
+            "A new formulation of the same theory without new observations.",
+            "A count of positive interview quotations that alone establishes causation.",
+            "A separate research design examining the relational condition and relevant outcomes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Theory alone does not demonstrate the effect of a condition.",
+            "Positive statements can be valuable without establishing causation.",
+            "Interviews can illuminate meaning; a separate investigation is needed to support an effect claim."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6400,6 +6526,98 @@
             "Accounts of experience and effectiveness studies answer different questions."
           ],
           "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_02",
+          "prompt": "A research project uses participation in an activity as its sole measure of personal meaning. What is the central measurement limitation?",
+          "options": [
+            "Participation may have several reasons; experienced meaning requires its own relevant indicators.",
+            "Participation necessarily proves that an activity is experienced as meaningful.",
+            "Personal meaning cannot be investigated empirically in any way."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The humanistic perspective emphasizes experience, which cannot be uniquely inferred from action.",
+            "People may participate for different reasons.",
+            "Interviews and other justified methods can illuminate meaning."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_03",
+          "prompt": "A study finds that several people seek belonging while their material needs remain inadequately met. How should this finding be assessed against a rigid hierarchy of needs?",
+          "options": [
+            "As evidence that humans have no material needs.",
+            "As a challenge to the assumption that needs must always be satisfied in a fixed order.",
+            "As proof that Rogers and Maslow developed identical theories."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Seeking belonging does not rule out material needs.",
+            "Needs can coexist; a rigid universal sequence requires specific evidence.",
+            "The two perspectives examine different phenomena."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_humanisme_comparison_01",
+          "prompt": "An educational intervention leads to more frequent participation, while students describe differing experiences of meaning. Which comparison is scientifically relevant?",
+          "options": [
+            "Increased participation fully measures experienced meaning.",
+            "Behaviourist analysis can examine changed conditions for action, while humanistic psychology can illuminate students' experiences and meaning.",
+            "Subjective experience makes observable participation irrelevant to research."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Participation may have several reasons.",
+            "Action and subjective experience are distinct types of data that can complement one another.",
+            "Both types of data can illuminate different aspects of education."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_02",
+          "prompt": "An educational experiment increases participation after a change in consequence conditions. Interviews show no clear change in experienced meaning. Which conclusion is best?",
+          "options": [
+            "Increased participation must mean greater experienced meaning.",
+            "A behavioural change was observed, but not a corresponding change in the subjective experience examined.",
+            "No change in meaning disproves the recorded behavioural change."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Participation can have several reasons.",
+            "The two perspectives can illuminate different outcomes in the same situation.",
+            "Interview and behavioural data need not show the same pattern."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_03",
+          "prompt": "A school wants to investigate whether respectful communication and feedback on task performance jointly contribute to student engagement. How can the perspectives be combined?",
+          "options": [
+            "Interpret every increase in participation as evidence of personal growth.",
+            "Measure only students' experience of respect and assume action frequency is thereby known.",
+            "Examine specific learning conditions and action patterns alongside students' descriptions of meaning, respect and relationships."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Behavioural change is not a complete measure of development or meaning.",
+            "Experienced respect alone does not provide data on actual participation.",
+            "Humanistic concepts of experience and behavioural indicators can provide complementary information."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6564,6 +6782,23 @@
           ],
           "source_module_id": "fordypning_emosjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_transfer_02",
+          "prompt": "An experiment finds less visible emotional expression after a regulation instruction. Participants' self-reported experience is unchanged. How should this be interpreted?",
+          "options": [
+            "Expression and experience are distinct outcomes, and the result concerns the conditions examined.",
+            "Reduced visible expression shows that the emotion has disappeared.",
+            "Unchanged self-report means no regulation process could have occurred."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Emotion regulation can affect expression and experience differently.",
+            "Observable expression alone does not determine emotional experience.",
+            "Expression can change without a change in self-report."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6582,6 +6817,98 @@
             "Reconsider the limitation of the investigation. Similar expressions can conceal different experiences; the measures must therefore be kept separate."
           ],
           "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_02",
+          "prompt": "A researcher interprets increased physiological activation after a regulation instruction as proof of one specific emotion. What is the most important objection?",
+          "options": [
+            "Physiological measures are always useless in emotion research.",
+            "Activation is identical to a person's visible emotional expression.",
+            "Physiological activation may have several explanations and should be considered alongside other relevant measures."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Such measures can contribute alongside other data.",
+            "Physiology and visible expression are distinct outcomes.",
+            "Physiological responses are not unique indicators of one specific experience."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_03",
+          "prompt": "An experiment using film clips finds a benefit of reappraisal. A researcher then recommends the strategy as best in all social situations. What is missing?",
+          "options": [
+            "Evidence of how strategy, goals, cultural context and time horizon affect outcomes in other situations.",
+            "A larger sample watching exactly the same clips, as the only necessary addition.",
+            "An assumption that less visible expression always means better regulation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Generalizability requires consideration of the conditions in which a strategy is used.",
+            "A larger sample using the same task does not necessarily test other contexts.",
+            "Expression alone does not establish how appropriate a strategy is."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_emosjoner_comparison_01",
+          "prompt": "A fictional employee receives more time for a task and reports less anxiety without using a deliberate regulation technique. Which distinction between the models is important?",
+          "options": [
+            "Reduced anxiety proves the person used deliberate cognitive reappraisal.",
+            "Changed external demands are irrelevant to both theories.",
+            "Stress appraisal can illuminate changed demands and resources, while emotion regulation examines processes affecting the course of emotions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An outcome alone does not establish a specific regulation process.",
+            "Both perspectives can examine the significance of the situation.",
+            "Emotional change may follow changed situational conditions without evidence of a specific active strategy."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_02",
+          "prompt": "An experiment reduces objective task demands for one group and gives another group reappraisal instructions. Both report less anxiety. What does the comparison show?",
+          "options": [
+            "The same emotional outcome can be consistent with different situational and regulatory processes; mechanisms require their own measures.",
+            "Both groups must have used the same deliberate regulation strategy.",
+            "Changed situational demands are irrelevant because anxiety decreased in both groups."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Similar changes in experience do not necessarily identify the same mechanism.",
+            "Reduced anxiety alone does not establish deliberate reappraisal.",
+            "Changed demands are a relevant condition in the stress appraisal model."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_03",
+          "prompt": "How can a study test whether reappraisal instructions affect emotions differently under high and low actual work demands?",
+          "options": [
+            "Give reappraisal instructions only to the low-demand group.",
+            "Vary demands and instructions independently and record perceived demands, resources, reported emotions and other relevant response measures.",
+            "Measure only visible emotional expression and treat it as a complete measure of all processes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Confounded conditions prevent clear differentiation.",
+            "The design can investigate interactions between situational demands, appraisal and regulation.",
+            "Expression, subjective experience and appraised demands are distinct indicators."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
