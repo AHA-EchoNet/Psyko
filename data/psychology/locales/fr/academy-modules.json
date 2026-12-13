@@ -8823,6 +8823,23 @@
           ],
           "source_module_id": "fordypning_tvangskontroll",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_transfer_02",
+          "prompt": "Des dossiers fictifs de services recensent des séparations conjugales, mais renseignent peu sur les restrictions ultérieures d'accès aux ressources. Que faut-il étudier ?",
+          "options": [
+            "Utiliser la date de séparation comme preuve suffisante de la fin de l'adversité.",
+            "Les changements documentés de liberté d'action, d'accès aux ressources et de sécurité concrète après la séparation.",
+            "Tirer une conclusion juridique sur une personne à partir de la seule date enregistrée."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La date de séparation ne documente pas la situation ultérieure.",
+            "La séparation formelle et la cessation effective des restrictions doivent être étudiées séparément.",
+            "Un registre de recherche limité ne suffit pas à établir une appréciation juridique."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -8841,6 +8858,98 @@
             "Reconsidérez les limites de l’étude. L’analyse des configurations exige des données temporelles et contextuelles ; elle ne tranche pas les questions cliniques ou juridiques."
           ],
           "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_02",
+          "prompt": "Un rapport de recherche relève des réactions de stress, mais ne renseigne pas sur les événements vécus par les participants. Que ne peut-il établir à lui seul ?",
+          "options": [
+            "Les actes précis de contrôle ou les actes préjudiciables subis par chaque personne.",
+            "Le fait que les participants ont déclaré des réactions dans l'étude.",
+            "La pertinence possible de ces réactions comme données de recherche propres."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les réactions ne prouvent pas sans ambiguïté des événements précis ; les informations sur les événements et la qualité des sources doivent être examinées.",
+            "Les réactions déclarées constituent les observations rapportées.",
+            "Les réactions peuvent être pertinentes sans documenter le déroulement des événements."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_03",
+          "prompt": "Un dispositif d'aide enregistre davantage de contacts avec un groupe concerné. Que faut-il examiner pour savoir s'il renforce la liberté d'action ?",
+          "options": [
+            "Le nombre de contacts comme seul indicateur de liberté d'action.",
+            "L'accès effectif aux ressources, la liberté de choix ressentie et la sécurité concrète comme résultats distincts.",
+            "Si tous les participants réagissent émotionnellement de la même manière."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les contacts peuvent augmenter sans que les restrictions concrètes disparaissent.",
+            "Les contacts enregistrés mesurent l'activité, mais ne suffisent pas à démontrer une évolution des possibilités d'action.",
+            "Les réactions individuelles peuvent varier sans déterminer la qualité du dispositif."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tvangskontroll_comparison_01",
+          "prompt": "Dans une étude fictive de services, l'accès au soutien pratique augmente et les participants ressentent davantage de possibilités d'action. Quelles questions faut-il distinguer ?",
+          "options": [
+            "L'évaluation du stress peut éclairer les exigences et ressources perçues, tandis que l'approche du contrôle coercitif étudie les restrictions documentées et la responsabilité des actes préjudiciables.",
+            "L'amélioration ressentie suffit à démontrer que tous les actes de contrôle ont cessé.",
+            "L'évaluation du stress permet de déterminer qui est responsable des actes préjudiciables."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'expérience, les possibilités d'action effectives et les événements documentés nécessitent des données différentes.",
+            "Une amélioration ressentie ne démontre pas à elle seule une sécurité effective.",
+            "Un modèle psychologique ne tranche pas les questions de responsabilité ou de droit."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_02",
+          "prompt": "Dans une évaluation fictive, les participants déclarent moins de stress, mais les documents indépendants ne montrent aucune modification nette des restrictions étudiées. Quelle conclusion est défendable ?",
+          "options": [
+            "La diminution du stress montre que les actes de contrôle ont cessé.",
+            "L'absence de changement des restrictions prouve que l'évolution du stress déclarée est erronée.",
+            "La charge ressentie mesurée a changé sans modification correspondante démontrée des restrictions documentées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un changement psychologique ne remplace pas l'évaluation des actes effectifs ou de la sécurité.",
+            "L'expérience et les conditions extérieures ne doivent pas nécessairement évoluer en parallèle.",
+            "L'évaluation du stress et la documentation des actes préjudiciables éclairent des questions distinctes."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_03",
+          "prompt": "Un chercheur étudie un service fictif visant à accroître la liberté d'action effective. Comment associer évaluation du stress et approche du contrôle coercitif sans déplacer la responsabilité ?",
+          "options": [
+            "Étudier séparément les restrictions documentées, l'accès effectif aux ressources et les possibilités d'action ressenties, avec des méthodes respectueuses de l'éthique.",
+            "Utiliser la capacité perçue à faire face comme mesure de la responsabilité des actes préjudiciables.",
+            "Interpréter la diminution du stress comme preuve suffisante de sécurité."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les perspectives éclairent le lien entre conditions extérieures et expérience sans rendre les personnes exposées responsables des actes d'autrui.",
+            "La responsabilité des actes préjudiciables ne peut être déterminée par l'évaluation des capacités d'adaptation de la personne exposée.",
+            "La charge ressentie ne constitue pas une mesure complète de la sécurité."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9007,6 +9116,23 @@
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_02",
+          "prompt": "Deux études de thérapie cognitivo-comportementale utilisent respectivement une liste d'attente et un traitement actif comme comparateurs. Que faut-il considérer lors de la synthèse ?",
+          "options": [
+            "Supposer que les deux études testent exactement le même contraste.",
+            "Choisir l'étude montrant la plus grande amélioration et exclure l'autre sans justification.",
+            "Évaluer les conditions de comparaison et les risques de biais avant d'interpréter ensemble les effets."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une liste d'attente et un traitement actif fournissent des comparaisons différentes.",
+            "Une exclusion sélective peut biaiser les conclusions.",
+            "Les effets sont relatifs aux conditions de comparaison, qui peuvent répondre à des questions différentes."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9025,6 +9151,98 @@
             "Des résultats thérapeutiques comparables ne permettent pas nécessairement de départager des mécanismes explicatifs concurrents."
           ],
           "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_02",
+          "prompt": "Une expérience observe une covariation des changements de pensées et d'émotions mesurés en fin de traitement. Les chercheurs affirment que les pensées ont changé en premier. Quelles données manquent ?",
+          "options": [
+            "Davantage de questions en fin de traitement comme seul complément.",
+            "Une nouvelle description du modèle cognitif sans mesures intermédiaires.",
+            "Des mesures répétées permettant d'éclairer l'ordre temporel et les explications concurrentes des changements."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Davantage de mesures finales ne fournissent pas nécessairement d'information temporelle.",
+            "Une hypothèse théorique ne remplace pas les observations de la trajectoire.",
+            "Des mesures finales simultanées n'établissent pas quel changement est survenu en premier."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_03",
+          "prompt": "Une revue systématique trouve un bénéfice moyen d'un traitement, mais les essais présentent des risques de biais différents. Qu'est-ce qui renforce l'interprétation ?",
+          "options": [
+            "Examiner la robustesse du résultat en tenant compte de la qualité des études et des conditions de comparaison.",
+            "Accorder le même poids probant à toutes les études indépendamment de leur méthode.",
+            "Interpréter la moyenne comme un pronostic thérapeutique individuel certain."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les analyses de robustesse éclairent la dépendance du résultat aux caractéristiques des études.",
+            "Les méthodes peuvent justifier des degrés de confiance différents dans les estimations d'effet.",
+            "L'effet moyen ne détermine pas le résultat d'une personne."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_01",
+          "prompt": "Deux traitements produisent des résultats mesurés comparables, l'un d'orientation cognitive et l'autre psychodynamique. Que faut-il pour comparer leurs mécanismes possibles ?",
+          "options": [
+            "Traiter les résultats similaires comme preuve de mécanismes théoriques identiques.",
+            "Étudier les processus proposés par chaque modèle avec des mesures propres et une chronologie pertinente, indépendamment de la comparaison des résultats globaux.",
+            "Interpréter le constat comme confirmation de toutes les hypothèses psychanalytiques historiques."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un même résultat peut découler de processus différents.",
+            "Les résultats thérapeutiques et les mécanismes constituent des questions empiriques distinctes.",
+            "Le traitement psychodynamique contemporain ne se confond pas avec toutes les hypothèses historiques."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_02",
+          "prompt": "Dans un essai hypothétique, les groupes présentent une évolution symptomatique similaire, mais le groupe d'orientation cognitive change davantage sur une mesure précise des pensées. Que montre ce profil ?",
+          "options": [
+            "La mesure des pensées démontre que seul le traitement cognitif est efficace.",
+            "Une différence dans le résultat cognitif mesuré sans différence symptomatique correspondante démontrée ; les mécanismes causaux restent à établir.",
+            "Des résultats symptomatiques similaires montrent que tous les processus mesurés sont identiques."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Les données symptomatiques ne justifient pas cette différence d'efficacité globale.",
+            "Les mesures de processus et les résultats thérapeutiques peuvent diverger et doivent être analysés séparément.",
+            "Des résultats similaires peuvent être compatibles avec des processus différents."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_03",
+          "prompt": "Comment étudier si les changements d'interprétation et de configurations relationnelles contribuent tous deux à l'amélioration, au-delà des orientations thérapeutiques ?",
+          "options": [
+            "Mesurer uniquement le résultat final et attribuer le mécanisme selon le nom du traitement.",
+            "Supposer à l'avance que chaque processus survient dans une seule orientation thérapeutique.",
+            "Mesurer à plusieurs reprises les processus clairement définis et les résultats dans les deux groupes, puis tester l'ordre temporel et les mécanismes concurrents."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le résultat final n'identifie pas à lui seul le mécanisme d'action.",
+            "Un processus peut survenir dans plusieurs orientations thérapeutiques.",
+            "La synthèse permet d'étudier empiriquement les processus communs et spécifiques possibles."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -9190,6 +9408,23 @@
           ],
           "source_module_id": "fordypning_institusjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_transfer_02",
+          "prompt": "Un règlement historique décrit les routines quotidiennes d'une institution. Quelles sources permettent le mieux d'étudier son application ?",
+          "options": [
+            "Confronter le règlement aux registres de fonctionnement contemporains et aux témoignages des patients ou du personnel.",
+            "Utiliser le règlement seul comme documentation complète de la vie quotidienne.",
+            "Interpréter les idéaux organisationnels actuels comme description des pratiques historiques."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les sources sur les pratiques prescrites, les événements documentés et les expériences éclairent différents aspects.",
+            "Un règlement indique ce qui était prescrit, pas nécessairement ce qui se produisait.",
+            "Les idéaux actuels ne doivent pas être projetés sans critique sur le passé."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -9208,6 +9443,98 @@
             "Reconsidérez les limites de l’étude. Les sources normatives décrivent ce qui devait se produire, et non nécessairement ce qui s’est réellement produit."
           ],
           "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_02",
+          "prompt": "Le rapport annuel d'une institution décrit de bonnes conditions, tandis que des témoignages contemporains de patients signalent des problèmes. Comment traiter ces sources ?",
+          "options": [
+            "Rejeter les témoignages parce que le rapport annuel est officiel.",
+            "Examiner les objectifs, les perspectives et la représentativité des sources, en conservant les informations contradictoires.",
+            "Choisir la source la plus dramatique comme représentative de toutes les institutions."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le caractère officiel ne garantit pas un récit complet.",
+            "La critique des sources exige d'examiner les perspectives diverses et les informations contradictoires.",
+            "Un témoignage isolé peut être précieux sans représenter toutes les situations."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_03",
+          "prompt": "Deux institutions sont comparées à partir de plans de bâtiments de décennies différentes. Quelle limite faut-il particulièrement considérer ?",
+          "options": [
+            "Uniquement le nombre de pièces figurant sur chaque plan.",
+            "Supposer que des pièces similaires impliquent toujours des traitements identiques.",
+            "La période, les fonctions institutionnelles et la différence entre usage prévu et usage effectif des pièces."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le nombre de pièces n'explique pas à lui seul les pratiques institutionnelles.",
+            "La similitude architecturale n'établit pas des conditions thérapeutiques identiques.",
+            "Les comparaisons historiques doivent tenir compte de l'organisation de l'époque et de la nature des sources."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_institusjoner_comparison_01",
+          "prompt": "Des archives historiques documentent un changement dans l'organisation des contacts sociaux d'une institution. Comment l'histoire institutionnelle et le modèle biopsychosocial se complètent-ils ?",
+          "options": [
+            "Le règlement institutionnel documente directement tous les résultats biologiques et psychologiques.",
+            "Le modèle biopsychosocial peut remplacer les sources historiques datées.",
+            "Les sources historiques éclairent l'organisation, tandis que les hypothèses biopsychosociales sur la santé nécessitent des données pertinentes propres."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les règles seules ne documentent ni les pratiques effectives ni les résultats de santé.",
+            "Un modèle ne remplace pas les preuves historiques.",
+            "Les perspectives peuvent relier le contexte aux questions de recherche sans déduire les résultats de santé des seuls documents organisationnels."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_02",
+          "prompt": "Des dossiers et règlements historiques documentent une modification de l'accès aux contacts sociaux après une réorganisation, mais les archives ne contiennent pas de résultats de santé comparables. Quelle conclusion est justifiée ?",
+          "options": [
+            "Les sources éclairent les changements organisationnels et sociaux sans établir leurs effets sur la santé des patients.",
+            "Le modèle biopsychosocial démontre que les résultats de santé se sont nécessairement améliorés.",
+            "L'absence de résultats de santé prive les informations organisationnelles de toute valeur historique."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les sources historiques peuvent inspirer des hypothèses sur les déterminants sociaux de la santé sans prouver les résultats.",
+            "Un cadre théorique ne remplace pas les données de résultats manquantes.",
+            "Les sources peuvent répondre à des questions d'histoire institutionnelle même sans résultats de santé."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_03",
+          "prompt": "Un projet étudie comment les changements historiques d'organisation institutionnelle ont pu influencer la vie quotidienne et la santé. Quelle combinaison est la mieux justifiée ?",
+          "options": [
+            "Utiliser les catégories biopsychosociales modernes à la place du contexte historique.",
+            "Confronter les règles datées, les pratiques documentées et les témoignages de patients aux indicateurs de santé disponibles, en examinant les changements concomitants et les limites des sources.",
+            "Choisir un seul plan et utiliser la répartition des pièces pour calculer les résultats de santé individuels."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un cadre moderne ne dispense pas de la critique historique des sources.",
+            "Le contexte historique et les hypothèses biopsychosociales peuvent être associés lorsque chaque niveau d'inférence repose sur ses propres preuves.",
+            "Un plan ne fournit pas de données suffisantes sur les résultats individuels."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
