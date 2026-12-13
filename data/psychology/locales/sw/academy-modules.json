@@ -1,0 +1,563 @@
+{
+  "locale": "sw",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "metode",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykometri_validitet",
+      "title": "Saikolojia kama sayansi",
+      "goal": "Kutofautisha upimaji, nadharia na hitimisho halali.",
+      "case": "Shule inatumia dodoso jipya. Wanafunzi wanatoa majibu yanayokaribiana katika nyakati mbili, lakini hakuna aliyechunguza kama dodoso hilo linapima kile ambacho shule inataka kupima.",
+      "questions": [
+        {
+          "prompt": "Majibu thabiti yanatuambia nini hasa?",
+          "options": [
+            "Kwamba kipimo kinaweza kuwa cha kutegemewa.",
+            "Kwamba dodoso ni halali kwa uchunguzi wa kitabibu.",
+            "Kwamba wanafunzi wote wana sifa sawa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uthabiti ni aina ya utegemevu wa kipimo.",
+            "Uhalali unahitaji ushahidi wake wenyewe.",
+            "Sifa sawa za vipimo hazimaanishi kwamba watu ni sawa."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachohitaji kuchunguzwa zaidi?",
+          "options": [
+            "Kasi ya wanafunzi kujibu pekee.",
+            "Kama tafsiri ya alama ni halali kwa kusudi lililokusudiwa.",
+            "Kama alama zote ni za juu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kasi peke yake haionyeshi uhalali.",
+            "Uhalali unahusu msingi wa tafsiri na matumizi ya kipimo.",
+            "Alama za juu hazithibitishi kwamba dhana inayokusudiwa ndiyo inayopimwa."
+          ]
+        }
+      ],
+      "phenomenon": "bekreftelsesbias",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka sifa hadi kipimo",
+            "paragraphs": [
+              "Dhana za kisaikolojia kama umakinifu na motisha haziwezi kuonekana moja kwa moja kwa mtu. Kwa hiyo mtafiti huchagua viashiria vinavyoweza kuonekana, kama majibu ya kazi. Alama ni matokeo ya kuifanya dhana iweze kupimwa, si sifa yenyewe. Vyombo viwili tofauti vinaweza kusisitiza vipengele tofauti vya dhana moja.",
+              "Tofauti muhimu ni kati ya utegemevu, unaohusu uthabiti, na uhalali, unaohusu kiwango ambacho ushahidi unaunga mkono tafsiri na matumizi fulani. Alama thabiti si lazima iwe alama inayofaa."
+            ]
+          },
+          {
+            "title": "Kipimo kinatathminiwaje?",
+            "paragraphs": [
+              "Fikiria vipimajoto viwili ambavyo kila mara vinaonyesha nyuzi tano zaidi. Vinaweza kutoa matokeo thabiti, lakini tofauti hiyo hufanya vipimo vipotoshe. Mfano huu unaonyesha kwa nini uthabiti pekee hautoshi; dhana za kisaikolojia pia ni changamano zaidi kuliko halijoto.",
+              "Cronbach na Meehl waliunganisha uhalali wa dhana inayopimwa na nadharia pamoja na mahusiano yanayotarajiwa. Chunguza ni vipimo gani vingine ambavyo dodoso la umakinifu linapaswa kuhusiana navyo, lipaswa kutofautiana na vipi, na jinsi lugha na muundo wa kazi vinavyoweza kuathiri majibu."
+            ]
+          },
+          {
+            "title": "Soma matokeo kwa mtazamo wa uhakiki",
+            "paragraphs": [
+              "Katika mfano wa kubuniwa wa shule, dodoso linalotoa majibu thabiti ni hatua ya kwanza tu. Ni lazima kufafanua msingi wa kusudi lake, kuchunguza vyanzo vya makosa na kutathmini kama chombo kinafanya kazi kwa haki kwa makundi yanayotumia chombo hicho.",
+              "Tunga dai moja ambalo matokeo yanaweza kuunga mkono na dai jingine ambalo linahitaji habari zaidi. Kuweka mipaka ya kile ambacho data za vipimo zinatuambia ni ujuzi wa kisayansi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Mitazamo yote miwili hutumia vipimo vya utaratibu kuchunguza sifa zisizoonekana moja kwa moja. Muundo unaojitokeza katika majibu mengi unaweza kuwa msingi wa maelezo ya kinadharia.",
+        "difference": "Muundo wa Vipengele Vitano vya Haiba unapendekeza vipimo vitano vipana vya sifa. Sayansi ya vipimo vya kisaikolojia (saikometria) huchunguza kama chombo fulani kinaunga mkono tafsiri hiyo kwa kusudi na sampuli husika.",
+        "synthesis": "Nadharia ya sifa inaweza kutoa dhana tete kuhusu maswali yanayopaswa kuhusiana. Uchunguzi wa uhalali unaweza kuhoji nadharia hiyo iwapo mahusiano hayo hayapatikani au chombo kinapima kitu tofauti na kilichokusudiwa.",
+        "question": "Dodoso jipya la haiba hutoa majibu thabiti sana. Kwa nini hilo pekee halithibitishi kwamba linapima vipimo vya Muundo wa Vipengele Vitano?",
+        "model_answer": "Uthabiti unahusu utegemevu. Pia tunahitaji ushahidi kuhusu muundo wa sifa, mahusiano na vipimo vingine vinavyofaa, na msingi wa tafsiri kwa matumizi yaliyokusudiwa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kulijaribu dodoso",
+        "stages": [
+          {
+            "evidence": "Shule inapata alama thabiti katika mtihani unaokusudiwa kuchagua wanafunzi.",
+            "prompt": "Ni nini kinachopaswa kuchunguzwa kwanza?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Pima wanafunzi zaidi.",
+                "feedback": "Sampuli kubwa inaweza kuongeza usahihi, lakini haifafanui kile alama zinachopima."
+              },
+              {
+                "label": "Chunguza uhalali na usawa kwa kusudi lililokusudiwa.",
+                "feedback": "Hii inaunganisha tathmini na tafsiri pamoja na matumizi halisi ya alama."
+              },
+              {
+                "label": "Tumia alama kwa sababu ni thabiti.",
+                "feedback": "Uthabiti pekee hauthibitishi uhalali wa uchaguzi."
+              }
+            ]
+          },
+          {
+            "evidence": "Alama zinahusiana na kasi ya kusoma, lakini kusudi ni kupima umakinifu.",
+            "prompt": "Utafanyaje hatua inayofuata?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Chukulia kasi ya kusoma na umakinifu kuwa kitu kimoja.",
+                "feedback": "Kuhusiana hakufanyi dhana mbili ziwe sawa."
+              },
+              {
+                "label": "Kataa vipimo vyote vya kisaikolojia.",
+                "feedback": "Chombo dhaifu hakibatilishi mbinu zote za upimaji."
+              },
+              {
+                "label": "Chunguza kama uwezo wa kusoma unaathiri kipimo bila kukusudiwa.",
+                "feedback": "Hii inatoa dhana tete mahsusi kuhusu uhalali ambayo inaweza kuchunguzwa kwa kazi mbadala."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni nini nilichokiona kwa kweli, na ni nini nilichokisia tu?",
+          "Ni uchunguzi gani mwingine ungeweza kuhoji tafsiri yangu ya kwanza?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "metode_transfer_01",
+          "prompt": "Chombo kinatoa matokeo yanayokaribiana sana katika vipimo viwili, lakini huenda kinapima kasi ya kusoma badala ya umakini. Mtafiti anapaswa kuchunguza nini?",
+          "options": [
+            "Kama chombo kinapima kinachofaa kwa kusudi lake, ingawa ni thabiti.",
+            "Kama kurudia kipimo peke yake kunathibitisha kuwa umakini unapimwa.",
+            "Kama kipimo cha tatu chenye matokeo sawa kinaondoa haja ya kuchunguza uhalali."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Chunguza kama chombo kinapima kinachofaa kwa kusudi lake, ingawa ni thabiti. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza kama kipimo kinafaa kwa kusudi lake.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza kama kipimo kinafaa kwa kusudi lake."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_transfer_02",
+          "prompt": "Dodoso la motisha litatumiwa katika makundi mawili ya wanafunzi wenye viwango tofauti vya umahiri wa lugha ya kufundishia. Ni nini kinachopaswa kuchunguzwa kabla ya kulinganisha alama?",
+          "options": [
+            "Kama mahitaji ya lugha yanaathiri alama kwa njia zisizohusiana na motisha.",
+            "Kama makundi yana idadi sawa ya wanafunzi, kama kipimo pekee cha uhalali.",
+            "Kama wastani wa alama ni sawa, kama ushahidi wa kutosha wa usawa wa upimaji."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Lugha na muundo wa kazi vinaweza kuathiri viashiria. Ulinganisho unahitaji ushahidi wa tafsiri husika.",
+            "Pitia tena tofauti iliyofafanuliwa katika moduli. Lugha na muundo wa kazi vinaweza kuathiri viashiria; tafsiri inahitaji ushahidi.",
+            "Pitia tena tofauti iliyofafanuliwa katika moduli. Lugha na muundo wa kazi vinaweza kuathiri viashiria; tafsiri inahitaji ushahidi."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "metode_critical_01",
+          "prompt": "Dodoso la umakinifu lina uwiano mkubwa kati ya kipimo cha kwanza na kile kilichorudiwa. Alama pia zinahusiana kwa karibu na kasi ya kusoma. Ni hatua ipi inayofuata inayofaa zaidi?",
+          "options": [
+            "Ongeza idadi ya marudio bila kuchunguza alama zinawakilisha nini.",
+            "Chunguza kama alama zinatofautisha umakinifu na uwezo wa kusoma kwa kutumia vipimo huru vya kila kimoja.",
+            "Ondoa washiriki wote wenye kasi ndogo ya kusoma na ufasiri uthabiti kama uhalali."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha uchunguzi. Uthabiti hautoshi; maelezo mbadala kuhusu kile kipimo kinachopima yanahitaji kuchunguzwa.",
+            "Uthabiti hautoshi; maelezo mbadala kuhusu kile kipimo kinachopima yanahitaji kuchunguzwa.",
+            "Pitia tena kikwazo cha uchunguzi. Uthabiti hautoshi; maelezo mbadala yanahitaji kuchunguzwa."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_02",
+          "prompt": "Mtafiti anatathmini uhalali wa mtihani wa umakinifu kwa kuulinganisha na toleo jipya la mtihani huohuo. Ni nyongeza ipi itatoa ushahidi huru zaidi?",
+          "options": [
+            "Linganisha na vipimo vingine vinavyofaa na chunguza ni dhana zipi ambazo mtihani unapaswa kutofautisha.",
+            "Rudia ulinganisho kwa nakala zaidi za mtihani huohuo.",
+            "Tumia uthabiti mkubwa wa ndani kama kipimo pekee cha uhalali."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Viashiria huru na tofauti zinazotarajiwa vinaweza kuimarisha uhalali wa dhana inayopimwa.",
+            "Vyombo vinavyokaribiana sana vinaweza kuwa na vyanzo sawa vya makosa.",
+            "Uthabiti wa ndani pekee hauamui uhalali wa tafsiri."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_03",
+          "prompt": "Mtihani umethibitishwa kwa kusudi la kutambua mahitaji ya kujifunza darasani. Mwajiri anataka kuutumia kuajiri wafanyakazi. Pingamizi gani lina uzito zaidi?",
+          "options": [
+            "Ushahidi wa awali unaweza kutumiwa ikiwa maneno ya mtihani hayabadilishwi.",
+            "Matumizi mapya na kundi jipya lengwa yanahitaji ushahidi wao wa uhalali.",
+            "Kiwango cha kukata alama pekee ndicho kinachohitaji kurekebishwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Maneno sawa hayahakikishi uhalali kwa kusudi jipya.",
+            "Uhalali unahusu tafsiri na matumizi mahsusi ya alama.",
+            "Kubadili kiwango cha kukata hakutatui swali la kile ambacho mtihani unapima."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "metode_comparison_01",
+          "prompt": "Dodoso linaonyesha vipengele vitano dhahiri na alama thabiti. Saikometria na Muundo wa Vipengele Vitano vya Haiba vinakamilishanaje katika tathmini?",
+          "options": [
+            "Nadharia ya sifa inatoa dhana tete kuhusu vipimo, huku saikometria ikichunguza ushahidi wa upimaji na matumizi yake.",
+            "Nadharia ya sifa inathibitisha moja kwa moja uhalali wa madodoso yote yenye vipengele vitano.",
+            "Saikometria inaweza tu kuchunguza kama watu wana sifa thabiti, si sifa za vipimo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo na uchunguzi wa kipimo hujibu maswali tofauti yanayokamilishana.",
+            "Idadi ya vipengele pekee haitoshi kama ushahidi wa uhalali.",
+            "Saikometria huchunguza, miongoni mwa mengine, utegemevu na uhalali."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_02",
+          "prompt": "Madodoso mawili tofauti ya haiba yanaonyesha vipengele vitano, lakini vipimo vinavyolingana vina uhusiano dhaifu. Hatua gani inayofuata inaweza kutofautisha muundo wa pamoja wa sifa na mifumo inayotegemea chombo?",
+          "options": [
+            "Linganisha idadi ya vipengele pekee na uchukulie kufanana huko kuwa ushahidi wa kutosha.",
+            "Chunguza uhalali wa muunganiko na wa utofautishaji kwa kutumia viashiria huru na sampuli mpya.",
+            "Chagua dodoso lenye uthabiti mkubwa zaidi wa ndani kama jibu la mwisho kuhusu muundo wa sifa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Idadi sawa ya vipengele haimaanishi kuwa vinawakilisha dhana sawa.",
+            "Viashiria huru vinaweza kupima kama madodoso yanaunga mkono tafsiri ileile ya kinadharia.",
+            "Uthabiti wa ndani hauamui dhana inayopimwa."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_03",
+          "prompt": "Mtafiti anataka kuunda kipimo kipya cha sifa ya uwajibikaji na mpangilio. Nadharia ya sifa na saikometria zinapaswa kuhusishwaje katika mchakato mmoja?",
+          "options": [
+            "Amua vipimo vya sifa kutokana tu na matokeo ya kwanza kisha epuka majaribio mapya ya nadharia.",
+            "Tumia nadharia kama jibu la mwisho na uchukulie matokeo tofauti kuwa makosa ya kipimo bila kuyachunguza.",
+            "Toa mahusiano yanayotarajiwa kutoka katika nadharia ya sifa, tengeneza viashiria na rekebisha kipimo iwapo ushahidi wa uhalali unahoji matarajio."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Uchambuzi wa kwanza wa data hautoshi kuwa jaribio huru la nadharia.",
+            "Tofauti zinaweza kutokana na kipimo au nadharia; zinahitaji kuchunguzwa.",
+            "Nadharia hutoa matarajio yanayoweza kupimwa; uchunguzi wa kipimo hutoa nafasi ya kuyahoji."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "kognisjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "heuristikker",
+      "title": "Kufikiri na kufanya maamuzi",
+      "goal": "Kuelewa njia mkato za kufikiri bila kuwataja watu kuwa hawana mantiki.",
+      "case": "Makundi mawili yanatathmini ofa ileile, lakini yanapewa thamani tofauti za mwanzo kama marejeo. Wastani wa tathmini zao unatofautiana.",
+      "questions": [
+        {
+          "prompt": "Ni dhana tete ipi inayofaa?",
+          "options": [
+            "Washiriki wote hawana mantiki.",
+            "Thamani ya mwanzo inaweza kuathiri tathmini.",
+            "Ofa lazima iwe tofauti kwa hali halisi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Athari ya kundi haisemi hivyo kuhusu mtu mmoja mmoja.",
+            "Athari inayowezekana ya nanga inaweza kuchunguzwa kwa jaribio.",
+            "Ofa ni ileile; rejeo ndilo linalobadilika."
+          ]
+        },
+        {
+          "prompt": "Njia mkato ya kufikiri inatathminiwaje kisayansi?",
+          "options": [
+            "Daima kama kosa.",
+            "Kwa kutumia matokeo ya mtu mmoja pekee.",
+            "Kwa kuzingatia kazi, taarifa na mazingira ya maamuzi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kanuni rahisi inaweza pia kuwa na manufaa.",
+            "Matokeo moja yanatoa msingi mdogo.",
+            "Muktadha unaamua sana kama kanuni hiyo inafanya kazi."
+          ]
+        }
+      ],
+      "phenomenon": "tilgjengelighetsheuristikk",
+      "tool": "bevis_for_mot_v1",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tunapohitaji kufanya tathmini katika hali ya kutokuwa na uhakika",
+            "paragraphs": [
+              "Njia mkato ya kufikiri ni utaratibu uliorahisishwa unaowezesha tathmini bila taarifa kamili. Njia ya upatikanaji wa taarifa akilini inamaanisha kuwa yale yanayokumbukwa kwa urahisi yanaweza kuwa na uzito mkubwa. Njia ya uwakilishi inahusu kufanana na kundi linalodhaniwa, huku athari ya nanga ikionyesha jinsi thamani ya mwanzo inavyoweza kuathiri tathmini zinazofuata.",
+              "Taratibu kama hizi si lazima ziwe mbaya. Kanuni rahisi inaweza kufaa wakati taarifa ni chache na mazingira yanatoa viashiria vinavyofaa."
+            ]
+          },
+          {
+            "title": "Kutoka mfano hadi jaribio",
+            "paragraphs": [
+              "Katika mfano wa moduli, makundi mawili yanapata thamani tofauti za mwanzo. Ikiwa kazi na masharti mengine ni sawa, tofauti ya kimfumo inaweza kuunga mkono dhana tete ya athari ya nanga. Ugawaji nasibu unaweza kupunguza hatari ya kuwa makundi yalikuwa tofauti kabla ya jaribio.",
+              "Hata hivyo, jaribio moja halifafanui muda ambao athari hudumu au kama inahamia kwenye maamuzi mengine. Watafiti wanapaswa kuweka wazi msingi wa ulinganisho na kigezo cha tathmini."
+            ]
+          },
+          {
+            "title": "Tathmini mazingira ya maamuzi",
+            "paragraphs": [
+              "Utafiti wa Tversky na Kahneman unaonyesha mikengeuko ya kimfumo katika kazi fulani. Utafiti wa njia mkato zinazofaa mazingira pia huuliza ni lini kanuni rahisi inafanya kazi vizuri katika mazingira yake. Kwa hiyo mitazamo hii inaweza kuchunguza vipengele tofauti vya uamuzi uleule.",
+              "Eleza hali ambamo tathmini ya haraka inaweza kufaa, na nyingine ambamo kuchunguza taarifa zaidi kunaweza kuwa muhimu. Epuka kutoa hitimisho kuhusu uwezo wa mtu fulani wa kufanya maamuzi kutoka katika data za kundi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mitazamo yote miwili huchunguza jinsi tathmini zinavyoathiriwa na mambo zaidi ya taarifa za wazi katika kazi. Inakubali kwamba muktadha unaweza kubadili majibu.",
+        "difference": "Utafiti wa njia mkato za kufikiri huchunguza kanuni rahisi za tathmini, kama athari ya nanga. Nadharia ya utambulisho wa kijamii huchunguza umuhimu wa kugawanywa katika makundi, kujitambulisha na kundi na kanuni za kundi.",
+        "synthesis": "Katika jaribio lililobuniwa, thamani ya mwanzo inaweza kuathiri tathmini huku uanachama wa kundi ukiathiri jinsi taarifa zinavyoonekana kuaminika. Mwingiliano huo ni dhana tete, si maelezo yaliyokwisha kuthibitishwa.",
+        "question": "Mtafiti anawezaje kutenganisha athari ya namba ya nanga na athari ya kusemwa kuwa taarifa imetoka katika kundi la mshiriki mwenyewe?",
+        "model_answer": "Badilisha namba ya nanga na uanachama wa kundi la mtoa taarifa kwa kujitegemea. Linganisha majibu katika michanganyiko yote; usidhani tofauti moja inaelezwa na nadharia zote mbili."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Nanga katika ofa",
+        "stages": [
+          {
+            "evidence": "Makundi mawili yanapata taarifa sawa kuhusu bidhaa, lakini bei tofauti zinazopendekezwa za mwanzo.",
+            "prompt": "Unawezaje kutenganisha athari ya nanga?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Gawa bei za mwanzo kwa nasibu na weka taarifa nyingine sawa.",
+                "feedback": "Tofauti zitatoa habari zaidi kuhusu umuhimu wa bei ya mwanzo."
+              },
+              {
+                "label": "Waache washiriki wachague bei ya mwanzo.",
+                "feedback": "Maoni ya awali kuhusu bei yanaweza kuathiri ugawaji wa makundi."
+              },
+              {
+                "label": "Wape wataalamu bei ya juu ya mwanzo.",
+                "feedback": "Hapo utaalamu na hali ya nanga vinachanganyika."
+              }
+            ]
+          },
+          {
+            "evidence": "Wataalamu wanaonyesha tofauti ndogo ya bei kati ya hali za nanga kuliko wanaoanza.",
+            "prompt": "Ni nini kinachopaswa kuchunguzwa zaidi?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Wataje wanaoanza kuwa hawana mantiki.",
+                "feedback": "Muundo wa kundi katika kazi moja hauthibitishi sifa ya mtu binafsi."
+              },
+              {
+                "label": "Chunguza maarifa ya awali na mazingira ya maamuzi.",
+                "feedback": "Hii inaweza kufafanua ni lini njia mkato zina manufaa zaidi au kidogo."
+              },
+              {
+                "label": "Hitimisha kuwa wataalamu hawaathiriwi kamwe.",
+                "feedback": "Matokeo hayawezi kujumlishwa kwa kazi zote."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni taarifa gani ya kwanza ambayo huenda iliathiri tathmini yangu?",
+          "Ningetathminije hali hiyohiyo kwa kuanzia sehemu nyingine?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "kognisjon_transfer_01",
+          "prompt": "Makundi mawili yanakadiria bei ya baiskeli ileile iliyotumika baada ya kuona namba tofauti zilizochaguliwa kwa nasibu. Tofauti ya makadirio inaweza kutumika kuchunguza nini?",
+          "options": [
+            "Kama kundi moja lina udhaifu wa kudumu wa kufikiri.",
+            "Kama thamani za mwanzo zinaathiri tathmini katika kazi hii.",
+            "Kama washiriki wanapaswa kupuuza taarifa zote za awali kila wakati."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hitimisho hili halina msingi wa kutosha katika mfano. Chunguza athari ya thamani za mwanzo katika kazi hii.",
+            "Sahihi. Chunguza kama thamani za mwanzo zinaathiri tathmini katika kazi hii; hii inatumia kanuni ya lengo la moduli.",
+            "Hitimisho hili halina msingi wa kutosha katika mfano. Chunguza athari ya thamani za mwanzo katika kazi hii."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_transfer_02",
+          "prompt": "Habari kuhusu tukio adimu hufanya iwe rahisi kukumbuka matukio yanayofanana. Ni utaratibu gani unaweza kuathiri makadirio ya hatari yanayofuata?",
+          "options": [
+            "Athari ya nanga, kwa sababu taarifa yoyote ya karibuni lazima iwe thamani ya mwanzo ya namba.",
+            "Njia mkato ya upatikanaji wa taarifa akilini, ikiwa urahisi wa kukumbuka mifano unaathiri makadirio.",
+            "Njia ya uwakilishi, kwa sababu kila kumbukumbu ni tathmini ya kufanana na kundi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena tofauti ya moduli. Upatikanaji unahusu urahisi wa kukumbuka mifano; athari kwa makadirio inahitaji kuchunguzwa.",
+            "Upatikanaji unahusu urahisi wa kukumbuka mifano. Athari kwa makadirio inahitaji kuchunguzwa badala ya kudhaniwa tu.",
+            "Pitia tena tofauti ya moduli. Upatikanaji unahusu urahisi wa kukumbuka mifano; athari kwa makadirio inahitaji kuchunguzwa."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "kognisjon_critical_01",
+          "prompt": "Jaribio la nanga linaonyesha makadirio tofauti ya bei katika makundi mawili. Makundi pia yalipata taarifa tofauti kuhusu ubora wa bidhaa. Athari ya nanga inaweza kuchunguzwaje vizuri zaidi?",
+          "options": [
+            "Dumisha tofauti zote mbili na uchambue wastani kama athari halisi ya nanga pekee.",
+            "Ondoa washiriki wanaosema baada ya jaribio kuwa taarifa kuhusu ubora ziliwaathiri.",
+            "Badilisha namba ya mwanzo huku taarifa za ubora zikibaki sawa na washiriki wakigawanywa kwa nasibu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena kikwazo cha uchunguzi. Thamani ya mwanzo na taarifa za ubora zikibadilika pamoja, maelezo hayo hayawezi kutenganishwa kwa urahisi.",
+            "Pitia tena kikwazo cha uchunguzi. Thamani ya mwanzo na taarifa za ubora zikibadilika pamoja, maelezo hayo hayawezi kutenganishwa kwa urahisi.",
+            "Thamani ya mwanzo na taarifa za ubora zikibadilika pamoja, maelezo hayo hayawezi kutenganishwa kwa urahisi."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_02",
+          "prompt": "Jaribio la nanga linaonyesha athari ya wastani, lakini baadhi ya washiriki hawaathiriwi katika mwelekeo uliotarajiwa. Matokeo yanapaswa kuripotiwaje?",
+          "options": [
+            "Ondoa majibu yanayotofautiana ili kupata athari iliyo safi zaidi.",
+            "Fasiri wastani kama utabiri sahihi kwa kila mshiriki.",
+            "Ripoti athari ya wastani na tofauti kati ya washiriki."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kuondoa majibu kwa kuchagua kunaweza kupotosha makadirio.",
+            "Data za kundi haziamui mwitikio wa kila mshiriki.",
+            "Athari ya wastani inaweza kuambatana na tofauti kubwa kati ya watu."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_03",
+          "prompt": "Kanuni rahisi ya uamuzi hutoa chaguo za haraka zaidi na zenye usahihi sawa katika mazingira moja, lakini makosa zaidi katika mazingira mengine. Ni hitimisho gani lina msingi bora?",
+          "options": [
+            "Tathmini ufaafu wa kanuni kulingana na muundo wa taarifa katika kila mazingira.",
+            "Kataa kanuni katika mazingira yote mawili kwa sababu haifanyi kazi kila wakati.",
+            "Unganisha mazingira na udhani utaratibu uleule unaeleza matokeo yote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Njia mkato zinazofaa mazingira hutathminiwa kwa kuzingatia kazi na viashiria vya mazingira.",
+            "Makosa katika muktadha mmoja hayaondoi manufaa katika mwingine.",
+            "Wastani wa pamoja unaweza kuficha tofauti zinazotegemea muktadha."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "kognisjon_comparison_01",
+          "prompt": "Washiriki wanapata makadirio ya bei kutoka kwa kundi lao au kundi jingine, na makadirio yanaanza na namba tofauti. Utafiti wa njia mkato za kufikiri na nadharia ya utambulisho wa kijamii vinatofautianaje hapa?",
+          "options": [
+            "Nadharia zote mbili zinadhani tathmini zote zinatokana na uanachama wa kundi.",
+            "Utafiti wa njia mkato unaweza kuchunguza namba ya nanga, huku nadharia ya utambulisho wa kijamii ikichunguza umuhimu wa uanachama wa kundi la mtoa taarifa.",
+            "Nadharia ya utambulisho wa kijamii huchunguza namba za nanga pekee, na utafiti wa njia mkato huchunguza kanuni za kundi pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uanachama wa kundi si maelezo pekee yanayowezekana.",
+            "Mitazamo hiyo inatoa dhana tete tofauti zinazoweza kuchunguzwa kwa wakati mmoja.",
+            "Chaguo hili linabadilishana maswali makuu ya maelezo ya mitazamo hiyo."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_02",
+          "prompt": "Katika jaribio lenye vipengele vingi, namba ndogo na kubwa za mwanzo huathiri makadirio ya bei kwa kiwango sawa bila kujali kama mtoa taarifa anatoka kundi la mshiriki au kundi jingine. Muundo huu unaunga mkono nini moja kwa moja?",
+          "options": [
+            "Athari ya nanga chini ya masharti yaliyochunguzwa, bila ushahidi kuwa uanachama wa kundi unabadilisha ukubwa wa athari hiyo.",
+            "Kwamba utambulisho wa kundi hauathiri kamwe tathmini za kiuchumi.",
+            "Kwamba athari ya nanga lazima itokane na kujitambulisha na mtoa taarifa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo huo unatenganisha athari ya namba iliyoonekana na tofauti inayoweza kutegemea kundi.",
+            "Kutokupata ushahidi wa athari ya kundi katika jaribio moja hakufuti athari nyingine zinazowezekana za kundi.",
+            "Hapa athari ya nanga haitegemei uanachama wa kundi uliobadilishwa katika jaribio."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_03",
+          "prompt": "Dhana tete inasema namba ya mwanzo huathiri makadirio ya bei zaidi wakati mtoa taarifa anaonekana kuwa mwanachama anayeaminika wa kundi la mshiriki. Muunganiko huu unachunguzwaje?",
+          "options": [
+            "Wape wanachama wa kundi lao namba za juu na wa kundi jingine namba za chini, kisha linganisha wastani pekee.",
+            "Badilisha namba ya mwanzo na uanachama wa kundi kwa kujitegemea, pima uaminifu unaotambuliwa na chunguza kama athari ya namba inatofautiana kati ya masharti.",
+            "Pima uanachama wa kundi baadaye na uutumie kama kiashiria pekee cha athari ya nanga."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vipengele viwili vinapobadilika pamoja, athari zake haziwezi kutenganishwa.",
+            "Muundo wa jaribio lenye vipengele vingi unaweza kuchunguza mwingiliano; kipimo cha uaminifu kinaweza kufafanua utaratibu unaowezekana.",
+            "Uanachama wa kundi wenyewe si kipimo cha athari ya nanga ya namba."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}
