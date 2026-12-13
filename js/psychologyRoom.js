@@ -9062,8 +9062,154 @@
         "Studien etablerer ikke uredelighet."
       ]
     }
+  },
+  {
+    "id": "stroop1935",
+    "authors": "J. Ridley Stroop",
+    "year": 1935,
+    "title": "Studies of interference in serial verbal reactions",
+    "field": "Kognitiv psykologi",
+    "journal": "Journal of Experimental Psychology, 18(6), 643–662",
+    "doi": "10.1037/h0054651",
+    "source": "https://psychclassics.yorku.ca/Stroop/",
+    "verification": "Originaltekst i Classics in the History of Psychology; DOI kontrollert mot institusjonell bibliografi",
+    "question": "Hvordan påvirker konflikt mellom ord og trykkfarge hastigheten på en verbal respons?",
+    "method": "Sammenligning av ordlesing og fargenavngivning under ulike betingelser, inkludert fargeord skrevet med en annen blekkfarge.",
+    "finding": "Motstridende ordinformasjon bremset særlig navngivning av trykkfargen; interferensen var asymmetrisk.",
+    "limits": "Oppgaveforskjeller alene identifiserer ikke én bestemt kognitiv mekanisme. Testprestasjon er ikke et selvstendig klinisk diagnosegrunnlag.",
+    "quiz": {
+      "prompt": "Hvilken sammenligning undersøker interferens i Stroops fargenavngivningsoppgave?",
+      "options": [
+        "Navngivning av trykkfarge med og uten motstridende ordinformasjon.",
+        "Høyde mot vekt.",
+        "Selvrapportert hukommelse uten oppgave."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette isolerer den relevante oppgavekonflikten i øvingsbeskrivelsen.",
+        "Dette er ikke en Stroop-betingelse.",
+        "Det kreves en relevant prestasjonsoppgave."
+      ]
+    }
+  },
+  {
+    "id": "bandura1961",
+    "authors": "Albert Bandura, Dorothea Ross og Sheila A. Ross",
+    "year": 1961,
+    "title": "Transmission of aggression through imitation of aggressive models",
+    "field": "Utviklingspsykologi",
+    "journal": "Journal of Abnormal and Social Psychology, 63(3), 575–582",
+    "doi": "10.1037/h0045925",
+    "source": "https://psychclassics.yorku.ca/Bandura/bobo.htm",
+    "verification": "Originaltekst i Classics in the History of Psychology; DOI kontrollert mot PubMed",
+    "question": "Kan observasjon av en voksens atferd påvirke barns etterfølgende imitasjon?",
+    "method": "Barn ble eksponert for ulike modeller eller kontrollbetingelse, og etterfølgende atferd ble observert i en laboratoriesituasjon.",
+    "finding": "Barn som observerte aggressive modeller, viste mer imitasjon av slik atferd i forsøket.",
+    "limits": "Kortvarig, situasjonsavgrenset atferd er ikke det samme som varig aggresjon eller vold. Forskningsetikk og generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan kortvarig imitasjon i laboratoriet ikke alene dokumentere?",
+      "options": [
+        "At observert atferd kan kodes.",
+        "At barna utvikler varig voldelig atferd.",
+        "At studien har forskjellige betingelser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Atferd kan observeres og registreres.",
+        "Langtidseffekter krever ytterligere undersøkelser.",
+        "Betingelsene er del av designet."
+      ]
+    }
+  },
+  {
+    "id": "darley1968",
+    "authors": "John M. Darley og Bibb Latané",
+    "year": 1968,
+    "title": "Bystander intervention in emergencies: diffusion of responsibility",
+    "field": "Sosialpsykologi",
+    "journal": "Journal of Personality and Social Psychology, 8(4), 377–383",
+    "doi": "10.1037/h0025589",
+    "source": "https://openalex.org/W2171602877",
+    "verification": "Artikkelsammendrag i OpenAlex; DOI kontrollert mot PubMed",
+    "question": "Hvordan påvirker antatt tilstedeværelse av andre tilskuere en persons tilbøyelighet til å reagere?",
+    "method": "Deltakere hørte en simulert nødsituasjon og trodde at et varierende antall andre kunne høre den samme hendelsen.",
+    "finding": "Når flere andre ble antatt å være til stede, reagerte den enkelte langsommere i denne forsøksbetingelsen.",
+    "limits": "Simulert situasjon og gruppens sammensetning avgrenser resultatet. Effekten kan variere med fare, relasjoner og situasjon; den beviser ikke generell likegyldighet.",
+    "quiz": {
+      "prompt": "Hvorfor bør man ikke slutte fra langsommere reaksjon til moralsk likegyldighet?",
+      "options": [
+        "Fordi ingen atferd kan observeres.",
+        "Fordi alle reagerer likt.",
+        "Fordi situasjon og opplevd ansvar kan påvirke atferden uten at holdningen er målt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Atferd ble registrert.",
+        "Forsøket undersøkte variasjon.",
+        "Atferd og indre holdning må skilles empirisk."
+      ]
+    }
+  },
+  {
+    "id": "mischel1989",
+    "authors": "Walter Mischel, Yuichi Shoda og M. I. Rodriguez",
+    "year": 1989,
+    "title": "Delay of gratification in children",
+    "field": "Utviklingspsykologi",
+    "journal": "Science, 244(4907), 933–938",
+    "doi": "10.1126/science.2658056",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2658056/",
+    "verification": "Originalpublikasjonens sammendrag i PubMed",
+    "question": "Hvilke prosesser støtter utsatt behovstilfredsstillelse, og hvordan henger tidlige forskjeller sammen med senere utfall?",
+    "method": "Syntese av forskningsprogram med eksperimentelle venteoppgaver, kognitive strategier og longitudinelle sammenhenger.",
+    "finding": "Visse tidlige venteoppgaver hang sammen med senere kompetanseutfall; forskningsprogrammet identifiserte også strategier for selvregulering.",
+    "limits": "Sammenheng over tid dokumenterer ikke i seg selv kausal effekt av venting. Utvalg, familiesituasjon og tidlige ferdigheter kan påvirke sammenhengen. Se også Watts, Duncan og Quan (2018).",
+    "quiz": {
+      "prompt": "Hvorfor kan sammenhengen mellom ventetid og senere utfall ikke alene tolkes kausalt?",
+      "options": [
+        "Andre faktorer kan påvirke både ventetid og senere utfall.",
+        "Fordi longitudinelle data aldri kan undersøkes.",
+        "Fordi all selvregulering er identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en mulig konfundering.",
+        "Longitudinelle data er relevante, men krever design og antakelser.",
+        "Individuelle forskjeller kan forekomme."
+      ]
+    }
+  },
+  {
+    "id": "watts2018",
+    "authors": "Tyler W. Watts, Greg J. Duncan og Haonan Quan",
+    "year": 2018,
+    "title": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+    "field": "Utviklingspsykologi",
+    "journal": "Psychological Science, 29(7), 1159–1177",
+    "doi": "10.1177/0956797618761661",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/",
+    "verification": "Originalpublikasjonens sammendrag og tilgjengelig fulltekstside",
+    "question": "Hvor robuste er sammenhengene mellom tidlig ventetid og senere utfall ved et annet utvalg og flere kontrollvariabler?",
+    "method": "Konseptuell replikasjon med longitudinelle data og modeller som inkluderer bakgrunnsforhold, tidlige kognitive ferdigheter og hjemmemiljø.",
+    "finding": "Sammenhengen med senere prestasjon var svakere enn i tidligere studier og ble ytterligere redusert etter justering for bakgrunnsvariabler.",
+    "limits": "Konseptuell replikasjon er ikke identisk med originalprotokollen. Statistisk justering av observasjonsdata etablerer ikke automatisk kausalitet. Resultatet er ikke et bevis på at selvregulering er irrelevant.",
+    "quiz": {
+      "prompt": "Hva lærer den justerte analysen oss om tolkning av den opprinnelige sammenhengen?",
+      "options": [
+        "At alle opprinnelige funn var fabrikkert.",
+        "At sammenhengen kan være følsom for bakgrunnsfaktorer og modellvalg.",
+        "At alle tiltak for selvregulering er virkningsløse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Replikasjonsforskjeller dokumenterer ikke fabrikkering.",
+        "Dette er en avgrenset metodisk slutning.",
+        "Intervensjonseffekter krever egen evidens."
+      ]
+    }
   }
 ];}
+  function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
   function researchLibraryFilter(entries,query,field){
     const term=String(query||"").trim().toLocaleLowerCase("nb");
     return entries.filter(e=>(field==="all"||e.field===field)&&(!term||[e.title,e.authors,e.year,e.field,e.doi,e.question].join(" ").toLocaleLowerCase("nb").includes(term)));
@@ -9251,12 +9397,12 @@
   }
   function getAcademyResearchLibraryStatus(){return academyResearchLibraryStatus(getAcademyResearchTheoryStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchLibraryExam());}
   function renderAcademyResearchLibrary(){
-    const state=getAcademyResearchLibraryStatus(),entries=researchLibraryEntries();
+    const state=getAcademyResearchLibraryStatus(),entries=researchLibraryEntries(),core=researchLibraryCoreEntries(entries);
     setActiveSection("academy","academy");
     const answers=Object.create(null),fields=[...new Set(entries.map(e=>e.field))];
-    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-library-detail><h3>Psykologisk forskningsbibliotek</h3><p>Åpent fagbibliotek med historiske forskningsarbeider og metodekritikk. Referatene er faglige undervisningsutkast basert på tilgjengelige kildeopplysninger, ikke en systematisk litteraturgjennomgang eller fulltekstverifisering.</p><label for="rlb-query">Søk etter forsker, studie, tema, år eller DOI</label><input type="search" id="rlb-query" data-rlb-query><label for="rlb-field">Fagområde</label><select id="rlb-field" data-rlb-field><option value="all">Alle fagområder</option>${fields.map(f=>`<option value="${escapeHtml(f)}">${escapeHtml(f)}</option>`).join("")}</select><p data-rlb-count role="status"></p><div data-rlb-entries></div><p data-rlb-progress role="status"></p><button type="button" class="psychology-room-primary" data-rlb-exam disabled>Start bibliotekets grunnprøve →</button><p>${state.unlocked?"Alle fem artikkeloppgaver må besvares riktig i dette besøket.":"Biblioteket er åpent; grunnprøven låses opp etter teoriutviklingsprøven."} Ingen øvingsvalg lagres.</p>${state.passed?'<p data-rlb-proof>Internt forskningsbibliotekmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-library-detail><h3>Psykologisk forskningsbibliotek</h3><p>Åpent fagbibliotek med historiske forskningsarbeider og metodekritikk. Referatene er faglige undervisningsutkast basert på tilgjengelige kildeopplysninger, ikke en systematisk litteraturgjennomgang eller fulltekstverifisering.</p><label for="rlb-query">Søk etter forsker, studie, tema, år eller DOI</label><input type="search" id="rlb-query" data-rlb-query><label for="rlb-field">Fagområde</label><select id="rlb-field" data-rlb-field><option value="all">Alle fagområder</option>${fields.map(f=>`<option value="${escapeHtml(f)}">${escapeHtml(f)}</option>`).join("")}</select><p data-rlb-count role="status"></p><div data-rlb-entries></div><p data-rlb-progress role="status"></p><button type="button" class="psychology-room-primary" data-rlb-exam disabled>Start bibliotekets grunnprøve →</button><p>${state.unlocked?"De fem opprinnelige grunnartiklenes oppgaver må besvares riktig i dette besøket. Nye bibliotekoppgaver er frivillig fordypning.":"Biblioteket er åpent; grunnprøven låses opp etter teoriutviklingsprøven."} Ingen øvingsvalg lagres.</p>${state.passed?'<p data-rlb-proof>Internt forskningsbibliotekmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
     bindBack();const get=k=>document.querySelector("[data-rlb-"+k+"]"),open=new Set();
-    function gate(){const r=researchLibraryProgress(entries,answers);get("progress").textContent=r.score+" av "+r.total+" artikkeloppgaver riktige.";get("exam").disabled=!(state.unlocked&&r.ready);}
+    function gate(){const r=researchLibraryProgress(entries,answers),base=researchLibraryProgress(core,answers);get("progress").textContent=r.score+" av "+r.total+" artikkeloppgaver riktige. Grunnprøvens forberedelse: "+base.score+" av "+base.total+" grunnartikler.";get("exam").disabled=!(state.unlocked&&base.total===5&&base.ready);}
     function show(){
       const rows=researchLibraryFilter(entries,get("query").value,get("field").value);
       get("count").textContent=rows.length+" av "+entries.length+" forskningsarbeider.";
