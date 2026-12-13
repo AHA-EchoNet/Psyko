@@ -149,6 +149,23 @@
           ],
           "source_module_id": "metode",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_transfer_02",
+          "prompt": "A motivation questionnaire will be used with two groups of students who differ in their proficiency in the language of instruction. What should be investigated before comparing scores?",
+          "options": [
+            "Whether language demands affect scores in ways unrelated to motivation.",
+            "Whether the groups contain equal numbers of students, as the sole validity check.",
+            "Whether mean scores are equal, as sufficient evidence of fair measurement."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Language and task format may affect the indicators. Evidence must support the intended interpretation of the comparison.",
+            "Reconsider the distinction in the module. Language and task format may affect the indicators. Evidence must support the intended interpretation of the comparison.",
+            "Reconsider the distinction in the module. Language and task format may affect the indicators. Evidence must support the intended interpretation of the comparison."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -167,6 +184,98 @@
             "Reconsider the limitation of the investigation. Stability is not enough: competing explanations of what the measure captures must be investigated."
           ],
           "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_02",
+          "prompt": "A researcher validates a concentration test by comparing it with a new version of the same test. What would provide more independent evidence?",
+          "options": [
+            "Compare it with other relevant measures and examine what the test should be distinct from.",
+            "Repeat the comparison with more copies of the same test.",
+            "Use high internal consistency as the sole measure of validity."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Independent indicators and expected distinctions can strengthen construct validity.",
+            "Nearly identical instruments may share the same sources of error.",
+            "Internal consistency alone does not establish the validity of an interpretation."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_critical_03",
+          "prompt": "A test has been validated to identify learning needs in education. An employer wants to use it for recruitment. Which objection carries the most weight?",
+          "options": [
+            "Previous evidence can be transferred if the wording of the test is retained.",
+            "The new use and target population require their own validity evidence.",
+            "Only the score threshold needs to be adjusted."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Identical wording does not guarantee validity for a new purpose.",
+            "Validity concerns the specific interpretation and use of scores.",
+            "Changing a threshold does not resolve what the test measures."
+          ],
+          "source_module_id": "metode",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "metode_comparison_01",
+          "prompt": "A questionnaire produces five clear factors and stable scores. How do psychometrics and the five-factor model complement each other in its evaluation?",
+          "options": [
+            "The trait model provides a hypothesis about the dimensions, while psychometrics examines evidence for the measurement and its use.",
+            "The trait model automatically establishes the validity of every five-factor questionnaire.",
+            "Psychometrics can only examine whether people have stable traits, not measurement properties."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The model and measurement investigation answer different, complementary questions.",
+            "The number of factors alone is insufficient validity evidence.",
+            "Psychometrics examines reliability and validity, among other properties."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_02",
+          "prompt": "Two personality questionnaires produce five factors, but corresponding dimensions correlate weakly. What next step could distinguish a common trait structure from instrument-dependent patterns?",
+          "options": [
+            "Compare only the number of factors and treat the similarity as sufficient.",
+            "Investigate convergent and discriminant validity using independent indicators and new samples.",
+            "Select the questionnaire with the highest internal consistency as the definitive trait structure."
+          ],
+          "correct": 1,
+          "feedback": [
+            "An equal number of factors does not establish that they represent the same constructs.",
+            "Independent indicators can test whether the questionnaires support the same theoretical interpretation.",
+            "Internal consistency does not determine which construct is measured."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "metode_comparison_03",
+          "prompt": "A researcher wants to develop a new measure of conscientiousness. How should trait theory and psychometrics be combined in the same research process?",
+          "options": [
+            "Determine the trait dimensions solely from the initial test results and then avoid further theory testing.",
+            "Treat the theory as definitive and dismiss discrepancies as measurement error without investigation.",
+            "Derive expected relationships from trait theory, develop indicators and revise the measurement when validity evidence challenges expectations."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An initial data analysis is insufficient for an independent model test.",
+            "Discrepancies may arise from measurement or theory; they require investigation.",
+            "Theory supplies testable expectations; measurement research provides an opportunity to challenge them."
+          ],
+          "source_module_id": "metode",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -319,6 +428,23 @@
           ],
           "source_module_id": "kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_transfer_02",
+          "prompt": "A news report about a rare event makes similar events easy to recall. Which mechanism might influence a subsequent risk estimate?",
+          "options": [
+            "Anchoring, because any recent information is necessarily a numerical starting value.",
+            "The availability heuristic, if ease of retrieval influences the estimate.",
+            "Representativeness, because every recollection is a judgement of category similarity."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the distinction in the module. Availability concerns how easily examples are retrieved. An effect on an estimate must be investigated rather than assumed.",
+            "Availability concerns how easily examples are retrieved. An effect on an estimate must be investigated rather than assumed.",
+            "Reconsider the distinction in the module. Availability concerns how easily examples are retrieved. An effect on an estimate must be investigated rather than assumed."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -337,6 +463,98 @@
             "When starting values and quality information vary together, they cannot readily be distinguished as explanations."
           ],
           "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_02",
+          "prompt": "An anchoring experiment shows an average effect, but some participants are not influenced in the expected direction. How should the result be reported?",
+          "options": [
+            "Exclude discrepant responses to obtain a cleaner effect.",
+            "Interpret the average as an accurate prediction for every participant.",
+            "Report both the average effect and variation between participants."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Selective exclusion can distort the estimate.",
+            "Group data do not establish each participant's response.",
+            "An average effect can coexist with substantial individual variation."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_critical_03",
+          "prompt": "A simple decision rule produces faster and equally accurate choices in one environment but more errors in another. Which conclusion is best supported?",
+          "options": [
+            "Evaluate the rule's suitability in relation to the information structure of each environment.",
+            "Reject the rule in both environments because it does not always work.",
+            "Combine the environments and assume the same mechanism explains all results."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Adaptive heuristics are evaluated in relation to the task and environmental cues.",
+            "Errors in one context do not rule out usefulness in another.",
+            "An overall average may conceal context-dependent differences."
+          ],
+          "source_module_id": "kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "kognisjon_comparison_01",
+          "prompt": "Participants receive price estimates from members of their own or another group, with different numerical starting points. How do heuristics research and social identity theory differ here?",
+          "options": [
+            "Both theories assume that all judgements result from group membership.",
+            "Heuristics research can examine the numerical anchor, while social identity theory can examine the importance of the source's group membership.",
+            "Social identity theory only examines numerical anchors, while heuristics research only examines group norms."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Group membership is not the only possible explanation.",
+            "The perspectives provide different hypotheses that can be investigated simultaneously.",
+            "This option reverses the central explanatory questions."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_02",
+          "prompt": "In a factorial experiment, low and high starting numbers affect price estimates equally regardless of the source's group membership. What does this pattern most directly support?",
+          "options": [
+            "An anchoring effect under the conditions studied, with no demonstrated moderation by group membership.",
+            "That group identity never affects economic judgements.",
+            "That the anchoring effect necessarily results from identification with the source."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The pattern distinguishes the observed numerical effect from a possible group-dependent difference.",
+            "Failure to detect moderation in one experiment does not rule out other group effects.",
+            "The anchoring effect here does not depend on the manipulated group membership."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "kognisjon_comparison_03",
+          "prompt": "A hypothesis proposes that a starting number influences price estimates more strongly when the source is perceived as a credible member of one's own group. How can this synthesis be tested?",
+          "options": [
+            "Give the in-group high numbers and the out-group low numbers, and compare only the means.",
+            "Vary starting numbers and group membership independently, measure perceived credibility and test whether the numerical effect differs between conditions.",
+            "Measure group membership afterwards and use it as the sole indicator of anchoring."
+          ],
+          "correct": 1,
+          "feedback": [
+            "When both factors change together, their effects cannot be separated.",
+            "A factorial design can examine interactions; credibility ratings can shed light on a possible mechanism.",
+            "Group membership is not itself a measure of numerical anchoring."
+          ],
+          "source_module_id": "kognisjon",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -488,6 +706,23 @@
           ],
           "source_module_id": "laring",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_transfer_02",
+          "prompt": "One student distributes six equally long practice sessions across several days. Another completes them on one day. What are the students varying?",
+          "options": [
+            "The amount of practice, even though total practice time is the same.",
+            "The retrieval method, regardless of what they do during the sessions.",
+            "The distribution of practice time, provided the content and total time are equal."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the distinction in the module. Distributed practice concerns the timing of practice. Retrieval is a separate feature of the practice method.",
+            "Reconsider the distinction in the module. Distributed practice concerns the timing of practice. Retrieval is a separate feature of the practice method.",
+            "Distributed practice concerns the timing of practice. Retrieval is a separate feature of the practice method."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -506,6 +741,98 @@
             "Reconsider the limitation of the investigation. Delayed measurement is relevant, but different starting points may still explain the difference."
           ],
           "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_02",
+          "prompt": "Two groups practise for equal lengths of time. The retrieval group performs worse immediately after practice but better one week later. How should the claim that the method is inferior be evaluated?",
+          "options": [
+            "Select the first measurement as the only valid learning outcome.",
+            "Distinguish immediate performance from long-term retention and evaluate both measurements.",
+            "Exclude the first measurement because it conflicts with the later effect."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Immediate fluency is not necessarily lasting knowledge.",
+            "The two measurement times illuminate different aspects of learning.",
+            "Both outcomes are relevant and should be reported."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_critical_03",
+          "prompt": "An experiment finds better long-term results from distributed practice of word pairs. A school wants to generalise the result to all practical skills. What is needed?",
+          "options": [
+            "Use the word-pair result as a universally optimal practice interval.",
+            "Increase the number of word pairs and assume generalisability is established.",
+            "Examine transfer to other task types, intervals and learning objectives."
+          ],
+          "correct": 2,
+          "feedback": [
+            "One limited experiment does not establish a universal rule.",
+            "A larger sample of the same task type does not test new skills.",
+            "The effect must be evaluated in relation to what is learned and when it is measured."
+          ],
+          "source_module_id": "laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "laring_comparison_01",
+          "prompt": "A course combines retrieval practice with self-selected tasks. Which two outcomes are particularly relevant when comparing the theories?",
+          "options": [
+            "Only the number of completed tasks, as a complete measure of both processes.",
+            "Only the immediate practice result, as a direct measure of both theories.",
+            "Later retrieval of knowledge and perceived motivation quality or autonomy."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Task completion alone demonstrates neither retention nor the reasons for acting.",
+            "Immediate performance alone does not measure long-term retention or motivation.",
+            "Memory research and self-determination theory illuminate different aspects of learning."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_02",
+          "prompt": "In a controlled experiment, self-selected tasks increase perceived autonomy, while retrieval practice improves performance on a delayed knowledge test. How should this be interpreted?",
+          "options": [
+            "Retrieval practice has demonstrated improved autonomy because memory improved.",
+            "Self-determination theory is refuted because choosing tasks did not necessarily change test scores.",
+            "The results support different expected outcomes from the two perspectives, without demonstrating that they are the same process."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Better memory alone is not evidence of changed autonomy.",
+            "Autonomy and retention are different outcomes; one measure does not exhaust the theory.",
+            "The measures distinguish motivation quality from long-term retention."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "laring_comparison_03",
+          "prompt": "A teacher wants to examine whether meaningful choices help students continue retrieval practice over several weeks. Which data best fit the hypothesis?",
+          "options": [
+            "Record perceived autonomy, actual practice patterns and delayed retrieval as separate measures under comparable conditions.",
+            "Measure only the final score and interpret any difference as autonomy.",
+            "Measure only how much students enjoy choosing and assume long-term learning improves."
+          ],
+          "correct": 0,
+          "feedback": [
+            "The synthesis links motivation to practice behaviour and retention without equating them.",
+            "The final score alone does not identify motivation or the practice process.",
+            "Preferences do not measure what students remember later."
+          ],
+          "source_module_id": "laring",
+          "target_theory": "selvbestemmelsesteori",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -656,6 +983,23 @@
           ],
           "source_module_id": "sosial",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_transfer_02",
+          "prompt": "In a fictional group situation, a participant is unsure of the answer and uses other people's judgements as information. Which explanation is particularly relevant?",
+          "options": [
+            "Informational influence, without thereby ruling out normative influence.",
+            "Normative influence as the only possible explanation, because others are present.",
+            "Obedience to authority, even though no order was given."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Informational influence involves using others' judgements as information. Several motives may operate simultaneously.",
+            "Reconsider the distinction in the module. Informational influence involves using others' judgements as information. Several motives may operate simultaneously.",
+            "Reconsider the distinction in the module. Informational influence involves using others' judgements as information. Several motives may operate simultaneously."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -674,6 +1018,98 @@
             "Reconsider the limitation of the investigation. Controlled variation makes it easier to distinguish social influence from task difficulty."
           ],
           "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_02",
+          "prompt": "A majority influences both public and anonymous responses. A researcher claims that normative influence is therefore ruled out. What is the best objection?",
+          "options": [
+            "Anonymity may reduce public pressure, but it does not rule out internalised norms or other mechanisms.",
+            "Anonymous responses always prove that informational influence is the sole cause.",
+            "Public responses have no scientific value when anonymous responses are available."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Both forms of influence can occur simultaneously; the design does not provide an unambiguous measure of motive.",
+            "Anonymity alone does not establish which mechanism is operating.",
+            "The comparison can provide information about situational influence."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_03",
+          "prompt": "A study finds less conformity in a new group than in an earlier experiment. Tasks and participant samples differ. How can a possible change over time be investigated?",
+          "options": [
+            "Attribute the difference to the historical period without controlling for the tasks.",
+            "Use comparable tasks and samples and consider other concurrent differences.",
+            "Interpret the new group's result as a measure of independence across society."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Task type may influence the conformity measure.",
+            "Historical period is confounded with several possible explanations in this comparison.",
+            "A limited sample and experiment do not support such a societal diagnosis."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "sosial_comparison_01",
+          "prompt": "Two equally large majorities have different influences on participants depending on group membership. How can conformity research and social identity theory be combined?",
+          "options": [
+            "Examine response changes under majority pressure and whether group identification contributes to the difference.",
+            "Interpret all response changes as stable personality traits.",
+            "Treat the two perspectives as identical because both examine groups."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Measures of conformity and identification can help distinguish possible processes.",
+            "A situational change alone does not provide evidence of a stable trait.",
+            "The perspectives overlap but ask different explanatory questions."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_02",
+          "prompt": "An experiment finds greater response change with a large majority than a small one, but the difference is larger when the majority belongs to the participant's own group. Which conclusion is most precise?",
+          "options": [
+            "The result shows that majority size is irrelevant.",
+            "The relationship between majority size and response change varies with the group condition; identification as a mechanism requires separate investigation.",
+            "The result shows that all participants privately accepted the majority's answer."
+          ],
+          "correct": 1,
+          "feedback": [
+            "The observed size difference remains scientifically relevant.",
+            "The pattern is consistent with an interaction between group condition and majority size.",
+            "Public response change alone does not establish private conviction."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_03",
+          "prompt": "How can a study combine conformity research's distinction between public and private responses with social identity theory?",
+          "options": [
+            "Use public agreement as a direct measure of both private conviction and identification.",
+            "Compare two existing groups without investigating majority responses or task conditions.",
+            "Vary whether the majority belongs to the participant's own or another group, compare public and private responses and measure identification separately."
+          ],
+          "correct": 2,
+          "feedback": [
+            "One response measure cannot automatically represent three different phenomena.",
+            "Without comparable influence conditions, the mechanisms are difficult to distinguish.",
+            "The design separates visible conformity from private judgements and possible group-related contributions."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -823,6 +1259,23 @@
           ],
           "source_module_id": "krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_transfer_02",
+          "prompt": "An adolescent functions well at school following substantial adversity but has sleep difficulties. How can this be described from a resilience perspective?",
+          "options": [
+            "Good school functioning demonstrates good adaptation in all domains.",
+            "Adaptation may vary across domains and must be examined over time.",
+            "Sleep difficulties rule out any adaptation in other domains."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Reconsider the distinction in the module. Resilience is not an overall ranking of a person; adversity, outcomes and time frame must be defined.",
+            "Resilience is not an overall ranking of a person; adversity, outcomes and time frame must be defined.",
+            "Reconsider the distinction in the module. Resilience is not an overall ranking of a person; adversity, outcomes and time frame must be defined."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -841,6 +1294,98 @@
             "An association can arise from several conditions; temporal order and relevant background factors are important."
           ],
           "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_02",
+          "prompt": "A study defines successful adaptation solely through school results but also has data on sleep and relationships. What improvement is most relevant?",
+          "options": [
+            "Combine all outcomes without justifying their weighting.",
+            "Use good grades as evidence that adversity has ended.",
+            "Describe adaptation in several defined domains and investigate whether their trajectories differ."
+          ],
+          "correct": 2,
+          "feedback": [
+            "An unjustified total score can conceal different developmental patterns.",
+            "School performance does not rule out difficulties in other domains.",
+            "Resilience may vary across life domains and must be clearly defined."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_03",
+          "prompt": "Participants with the greatest initial adversity are more likely to drop out of a longitudinal study. What risk does this create?",
+          "options": [
+            "The observed trajectories may overestimate favourable adaptation if attrition is selective.",
+            "Attrition affects only sample size, never the pattern of results.",
+            "The remaining participants can automatically represent everyone affected."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Selective attrition can change sample composition over time.",
+            "Attrition can introduce systematic bias, not just reduce precision.",
+            "Representativeness must be investigated when particular groups drop out."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "krise_comparison_01",
+          "prompt": "A study finds changes in appraisals of coping possibilities following adversity. How does the stress appraisal model differ from resilience research?",
+          "options": [
+            "Both can be measured exhaustively through a single mood rating.",
+            "Stress appraisal examines situational demands and resources, among other factors, while resilience requires defined measures of adaptation under adversity over time.",
+            "Resilience concerns only innate qualities, while stress always results from thoughts."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A mood rating does not cover these constructs.",
+            "The perspectives differ in their temporal and analytical emphases.",
+            "Both perspectives also consider the environment and resources."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_02",
+          "prompt": "A fictional follow-up project shows that perceived coping resources increase after one month, but several participants still struggle in other life domains. Which theoretical distinction do the data support?",
+          "options": [
+            "Stress appraisal may have changed without improvement in all defined adaptation outcomes.",
+            "Improved coping appraisal establishes complete resilience in everyone.",
+            "Persistent difficulties in one domain disprove any change in stress appraisal."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Perceived resources and adaptation across domains may change differently.",
+            "Resilience must be assessed against clearly defined conditions and outcomes.",
+            "The two measures need not develop in parallel."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_03",
+          "prompt": "A researcher wants to examine whether practical support contributes to later school functioning following significant adversity, partly through changes in perceived possibilities for action. What design is suitable?",
+          "options": [
+            "Measure school functioning once and use it as a measure of all support.",
+            "Track actual support resources, appraised possibilities for action and school functioning over time, considering alternative explanations.",
+            "Record only self-reported coping and assume it replaces data on adversity and adaptation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "One outcome does not measure the proposed mechanism or actual resources.",
+            "Stress appraisal can provide a mechanism hypothesis within a broader resilience trajectory.",
+            "Perceived coping cannot replace defined measures of adversity and functioning."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -989,6 +1534,23 @@
           ],
           "source_module_id": "helse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_transfer_02",
+          "prompt": "A sleep study records working hours, worries and bodily processes. What is a defensible use of the model before analysis?",
+          "options": [
+            "Assume that each level explains exactly one third of the variation.",
+            "Interpret the recording itself as evidence of three separate causes.",
+            "Formulate specific hypotheses about the factors without assigning fixed causal weights."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsider the distinction in the module. The model structures questions at multiple levels but does not predetermine causal weights.",
+            "Reconsider the distinction in the module. The model structures questions at multiple levels but does not predetermine causal weights.",
+            "The model structures questions at multiple levels but does not predetermine causal weights."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1007,6 +1569,98 @@
             "Reconsider the limitation of the investigation. Multiple explanatory levels require specific hypotheses, not predetermined weights or one total explanation."
           ],
           "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_02",
+          "prompt": "A study finds a strong association between working hours and sleep but measures both variables simultaneously. Which statement is defensible?",
+          "options": [
+            "Working hours have been established as the cause of each participant's sleep difficulties.",
+            "The association can inform hypotheses about causal direction that require further investigation.",
+            "Sleep can be ruled out as a possible influence on working hours."
+          ],
+          "correct": 1,
+          "feedback": [
+            "A group-level association does not establish individual causes.",
+            "Cross-sectional data alone cannot establish temporal order or rule out alternative causes.",
+            "The measurement does not show which variable came first."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_03",
+          "prompt": "Two models explain the same sleep pattern. One emphasises shift work, the other an interaction between shift work and worries. What could distinguish the models?",
+          "options": [
+            "Choose the model with the most explanatory levels regardless of the data.",
+            "Measure sleep again without information about working hours or worries.",
+            "Examine whether the relationship between shift work and sleep varies by level of worry under comparable conditions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "More levels do not automatically make a model more accurate.",
+            "The outcome alone cannot distinguish the proposed explanations.",
+            "An interaction hypothesis can be tested by examining conditional associations."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "helse_comparison_01",
+          "prompt": "A project examines working conditions, sleep and perceived meaning. What role can humanistic psychology play alongside the biopsychosocial model?",
+          "options": [
+            "Replace all biological and social data with one general assessment of meaning.",
+            "Establish that all observed associations have a single humanistic cause.",
+            "Provide more precise questions about experience and meaning within a project that also examines biological and social factors."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Experiential data do not make other explanatory levels redundant.",
+            "A perspective alone does not establish a common cause.",
+            "The perspectives can complement each other without one explanatory level replacing all others."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_02",
+          "prompt": "A service study finds improved sleep after working hours change, while perceived meaning and respect remain unchanged. What can the two perspectives contribute to the interpretation?",
+          "options": [
+            "Improved sleep proves that perceived meaning has increased even though the measurement does not show it.",
+            "Unchanged perceived respect shows that altered working hours cannot have mattered.",
+            "A biopsychosocial hypothesis about working conditions and sleep can be investigated, while the data show no change in the measured humanistic dimensions of experience."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sleep and perceived meaning are not interchangeable indicators.",
+            "No change in one domain does not rule out change in another.",
+            "Different levels and experiential dimensions can produce different results."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_03",
+          "prompt": "How can a research project on a new working arrangement use humanistic psychology and the biopsychosocial model without conflating them?",
+          "options": [
+            "Investigate bodily and social conditions alongside systematic assessment of participants' experiences, meaning and respect.",
+            "Use interviews about meaning as a direct measure of all biological processes.",
+            "Assign all levels equal causal weight before collecting data."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Humanistic concepts can provide precise experiential questions within a broader multilevel project.",
+            "Interviews do not directly measure bodily processes.",
+            "The framework does not require predetermined equal weighting of causes."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
