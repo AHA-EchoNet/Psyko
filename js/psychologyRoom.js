@@ -393,6 +393,7 @@
         else if (target === "research-qualitative") renderAcademyResearchQualitative();
         else if (target === "research-mixed") renderAcademyResearchMixed();
         else if (target === "research-psychometrics") renderAcademyResearchPsychometrics();
+        else if (target === "research-causal") renderAcademyResearchCausal();
         else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
@@ -5280,7 +5281,330 @@
     document.querySelector("[data-rp-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchPsychometricsExam(),"research-psychometrics"));
     update();
   }
+  function researchCausalModel(kind,strength,adjust){
+ if(!["confound","mediation","moderation","collider"].includes(kind)||![0,1,2].includes(strength)||typeof adjust!=="boolean")return null;
+ // Explicit population-level toy models, not estimates from real observations.
+ if(kind==="confound"){
+   // Z binary, equally frequent. P(X=1|Z=1)=.5+.15s, P(X=1|Z=0)=.5-.15s. Y=10+2X+3Z.
+   const imbalance=.3*strength;
+   return {kind,observed:2+3*imbalance,comparison:adjust?2:2+3*imbalance,target:2,label:adjust?"Standardisert over Z":"Ujustert gruppeforskjell"};
+ }
+ if(kind==="mediation"){
+   // M=sX; Y=10+2X+1.5M. Deterministic mediator, direct effect defined by intervention, not fitted regression.
+   return {kind,observed:2+1.5*strength,comparison:adjust?2:2+1.5*strength,target:2+1.5*strength,label:adjust?"Kontrollert direkte effekt ved fast M":"Total effekt"};
+ }
+ if(kind==="moderation"){
+   // Y=10+2X+sXZ; Z binary equally frequent. Display conditional contrast, not adjustment for confounding.
+   return {kind,observed:2+strength/2,comparison:adjust?2+strength:2,target:2+strength/2,label:adjust?"Effekt ved Z=1":"Effekt ved Z=0"};
+ }
+ // Independent binary X and Y, each Bernoulli(.5); selection S with probability 1 if either=1, otherwise 1-.4s.
+ const w=1-.4*strength;
+ const selected=0.5-1/(1+w);
+ return {kind,observed:0,comparison:adjust?selected:0,target:0,label:adjust?"Differanse blant selekterte (S=1)":"Differanse i hele populasjonen"};
+}
+  function academyResearchCausalData(){return [
+  {
+    "id": "confound",
+    "title": "Konfundering",
+    "description": "En felles årsak Z påvirker både eksponering X og utfall Y. Y = 10 + 2X + 3Z. Z har to like store grupper. Sannsynligheten for X=1 er 0,5 ± 0,15 × styrke, avhengig av Z.",
+    "nodes": [
+      "Z: forkunnskap",
+      "X: øvingsmetode",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "control": "Standardiser over Z",
+    "interpretation": "I denne modellen identifiserer standardisering over den observerte felles årsaken den totale effekten. Det forutsetter korrekt kausal struktur og positiv sannsynlighet for begge eksponeringer innen hvert Z-nivå."
+  },
+  {
+    "id": "mediation",
+    "title": "Mediering",
+    "description": "X påvirker M, som påvirker Y. M = styrke × X; Y = 10 + 2X + 1,5M.",
+    "nodes": [
+      "X: øvingsmetode",
+      "M: øvingsinnsats",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "control": "Hold M fast ved intervensjon",
+    "interpretation": "Total effekt inkluderer den indirekte banen gjennom M. Kontrollert direkte effekt er her 2 ved en hypotetisk intervensjon på M. Det er ikke det samme som å estimere effekten ved vanlig regresjonsjustering; i denne deterministiske modellen er M og X kollineære når styrken er positiv."
+  },
+  {
+    "id": "moderation",
+    "title": "Moderering / effektmodifikasjon",
+    "description": "Z har to like store grupper. Y = 10 + 2X + styrke × X × Z. Effekten av X avhenger av Z.",
+    "nodes": [
+      "X: øvingsmetode",
+      "Z: kontekst",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "control": "Vis effekt ved Z=1 (ellers Z=0)",
+    "interpretation": "Interaksjonsleddet X × Z i ligningen angir effektmodifikasjon på differanseskalaen. DAG-pilene alene viser ikke interaksjonens størrelse eller form. Effekten varierer med konteksten."
+  },
+  {
+    "id": "collider",
+    "title": "Seleksjonsskjevhet / kollider",
+    "description": "X og Y er uavhengige binære variabler, begge med sannsynlighet 0,5. S=1 med sannsynlighet 1 dersom X eller Y er 1, ellers 1 − 0,4 × styrke.",
+    "nodes": [
+      "X: øvingsvalg",
+      "S: deltakelse",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "control": "Begrens analysen til S=1",
+    "interpretation": "S er en felles virkning (kollider). Seleksjon på S kan skape en negativ statistisk sammenheng mellom uavhengige X og Y. Ingen kausal effekt fra X til Y finnes i modellen."
+  }
+];}
+  function academyResearchCausalExam(){return {
+  "id": "research_causal_v1",
+  "research": "causal_lab",
+  "title": "Kausalitet og vitenskapelige forklaringsmodeller",
+  "questions": [
+    {
+      "id": "research_causal_1",
+      "module_id": "metode",
+      "stage": "Årsaksdiagram",
+      "prompt": "Årsaksdiagram – Hva representerer en rettet pil X → Y i et kausalt diagram?",
+      "options": [
+        "En antatt direkte årsaksrelasjon i den spesifiserte modellen.",
+        "En bevist korrelasjon på 1.",
+        "En garanti for at effekten er positiv."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Pilen uttrykker en strukturell antakelse.",
+        "Diagrammet angir ikke en bestemt korrelasjon.",
+        "Fortegn og størrelse må spesifiseres separat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_2",
+      "module_id": "metode",
+      "stage": "Konfundering",
+      "prompt": "Konfundering – Z påvirker både X og Y før eksponeringen. Hva kan en ujustert sammenheng mellom X og Y inneholde?",
+      "options": [
+        "Bare den direkte effekten av X.",
+        "Både en eventuell årsakseffekt og bidrag fra den åpne bakdørsbanen via Z.",
+        "Bare tilfeldig målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En felles årsak kan gi systematisk skjevhet.",
+        "Z kan åpne en ikke-kausal sti mellom X og Y.",
+        "Konfundering er ikke bare tilfeldig målefeil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_3",
+      "module_id": "metode",
+      "stage": "Mediering",
+      "prompt": "Mediering – X påvirker M som igjen påvirker Y. Hvilken effekt inkluderer banen gjennom M?",
+      "options": [
+        "Bare kontrollert direkte effekt.",
+        "Ingen kausal effekt.",
+        "Total effekt av X på Y."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En direkte effekt holder medierende mekanismer fast på en definert måte.",
+        "M kan formidle en årsakseffekt.",
+        "Total effekt inkluderer direkte og indirekte mekanismer."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_4",
+      "module_id": "metode",
+      "stage": "Effektmodifikasjon",
+      "prompt": "Effektmodifikasjon – Effekten av et tiltak er +2 i én kontekst og +5 i en annen, på samme differanseskala. Hva illustrerer dette?",
+      "options": [
+        "Effektmodifikasjon på differanseskalaen.",
+        "At tiltaket nødvendigvis er konfundert.",
+        "At de to utfallene må være feil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekten avhenger av konteksten på den angitte skalaen.",
+        "Effektvariasjon er ikke det samme som konfundering.",
+        "Heterogene effekter kan være reelle i en modell."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_5",
+      "module_id": "metode",
+      "stage": "Kollider",
+      "prompt": "Kollider – X og Y påvirker begge S, men er ellers uavhengige. Hva kan skje ved å begrense analysen til S=1?",
+      "options": [
+        "Alle skjevheter forsvinner.",
+        "En ikke-kausal sammenheng mellom X og Y kan oppstå.",
+        "X blir automatisk en årsak til Y."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Seleksjon på felles virkning kan introdusere skjevhet.",
+        "Kondisjonering på kollideren kan åpne en ellers blokkert sti.",
+        "En assosiasjon er ikke en ny årsakseffekt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_6",
+      "module_id": "metode",
+      "stage": "Intervensjon",
+      "prompt": "Intervensjon – Hva skiller en hypotetisk intervensjon do(X=x) fra å observere at X=x?",
+      "options": [
+        "De er alltid identiske.",
+        "Intervensjon betyr å fjerne alle deltakere med andre verdier.",
+        "Intervensjonen setter X til x og bryter innkommende årsaksbaner i den spesifiserte modellen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ved konfundering kan observasjon og intervensjon gi ulike forventninger.",
+        "Seleksjon er ikke det samme som intervensjon.",
+        "Dette er den strukturelle betydningen av do-operasjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_7",
+      "module_id": "metode",
+      "stage": "Bakdørsjustering",
+      "prompt": "Bakdørsjustering – Hvorfor bør ikke alle tilgjengelige variabler automatisk inngå som kontrollvariabler?",
+      "options": [
+        "Noen kan være mediatorer eller kollidere; variabelvalg må begrunnes ut fra målparameter og årsaksstruktur.",
+        "Flere variabler gjør alltid estimatet identisk med null.",
+        "Kontrollvariabler er aldri nyttige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Justering kan endre målparameteren eller innføre skjevhet.",
+        "Dette følger ikke matematisk.",
+        "Riktig justering kan redusere konfundering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_8",
+      "module_id": "metode",
+      "stage": "Positivitet",
+      "prompt": "Positivitet – For ett nivå av Z finnes bare personer med X=1 og ingen med X=0. Hvilken antakelse er truet ved standardisering?",
+      "options": [
+        "At alle utfall har samme verdi.",
+        "Positivitet: relevante eksponeringsalternativer må ha positiv sannsynlighet innen justeringsstrata.",
+        "At alle variabler må være normalfordelte."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Positivitet gjelder eksponeringsmuligheter, ikke konstante utfall.",
+        "Uten overlapp kreves ekstrapolasjon eller annen identifikasjon.",
+        "Normalfordeling er ikke definisjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_9",
+      "module_id": "metode",
+      "stage": "Kausal evidens",
+      "prompt": "Kausal evidens – En simulering viser at justering for Z gjenfinner den innlagte effekten. Hva kan dette dokumentere?",
+      "options": [
+        "At Z er den eneste konfunderende variabelen i virkelige studier.",
+        "At modellen beviser behandlingseffekt hos mennesker.",
+        "At metoden fungerer i den spesifiserte modellen; virkelige slutninger krever evidens for antakelsene."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Simuleringen fastsetter strukturen, men verifiserer ikke virkeligheten.",
+        "Ingen reelle deltakere inngår.",
+        "Modellresultater må skilles fra empiriske årsaksslutninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchCausalStatus(psychometrics,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_causal_v1"&&exam.research==="causal_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&psychometrics?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchCausalStatus(){return academyResearchCausalStatus(getAcademyResearchPsychometricsStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchCausalExam());}
+  function renderAcademyResearchCausal(){
+    const status=getAcademyResearchCausalStatus(),models=academyResearchCausalData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-causal-detail><h3>Kausalitet og vitenskapelige forklaringsmodeller</h3><p>Undervisningsutkast. Fire konstruerte årsaksmodeller. Tallene følger eksplisitte modellantakelser, ikke data om virkelige deltakere.</p><section><label>Årsaksstruktur<select data-rc-kind>${models.map(m=>`<option value="${m.id}">${escapeHtml(m.title)}</option>`).join("")}</select></label><label>Styrke på modellmekanismen<select data-rc-strength><option>0</option><option selected>1</option><option>2</option></select></label><label><input type="checkbox" data-rc-adjust> <span data-rc-control></span></label><div data-rc-diagram></div><p data-rc-edges></p><p data-rc-description></p></section><section><h4>Modellberegninger</h4><p data-rc-observed></p><p data-rc-target></p><p data-rc-comparison aria-live="polite"></p><p data-rc-interpretation></p><p>Årsaksdiagrammer er hypoteser om struktur. Å identifisere en effekt fra observerte data krever ytterligere antakelser, blant annet om uobserverte årsaker, måling, konsistens og positivitet. Ingen innstillinger lagres.</p></section><section><h4>Kausalitetsprøve</h4><button type="button" class="psychology-room-primary" data-rc-exam>${status.passed?"Repeter kausalitetsprøven →":"Start kausalitetsprøven →"}</button>${status.passed?'<p data-rc-proof>Kausalitetsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rc-"+k+"]");
+    const f=v=>v.toFixed(3).replace(".",",");
+    function update(){
+      const m=models.find(m=>m.id===get("kind").value),r=researchCausalModel(m.id,Number(get("strength").value),get("adjust").checked);
+      const pos=[[70,32],[70,115],[235,115]];
+      if(m.id==="mediation"){pos[0]=[50,115];pos[1]=[150,32];pos[2]=[250,115];}
+      if(m.id==="collider"){pos[0]=[50,32];pos[1]=[150,115];pos[2]=[250,32];}
+      get("diagram").innerHTML=`<svg viewBox="0 0 310 158" style="width:100%;max-width:470px" role="img" aria-label="${escapeHtml(m.title)}"><defs><marker id="rc-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="currentColor"/></marker></defs>${m.edges.map(([a,b])=>{const [x,y]=pos[a],[u,v]=pos[b],d=Math.hypot(u-x,v-y);return `<line x1="${x+(u-x)*23/d}" y1="${y+(v-y)*23/d}" x2="${u-(u-x)*26/d}" y2="${v-(v-y)*26/d}" stroke="currentColor" stroke-width="1.7" marker-end="url(#rc-arrow)"/>`;}).join("")}${pos.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="21" fill="#1a2530" stroke="#709efa" stroke-width="2"/><text x="${x}" y="${y+5}" font-size="15" text-anchor="middle" fill="currentColor">${escapeHtml(m.nodes[i].split(":")[0])}</text><text x="${x}" y="${y+36}" font-size="10" text-anchor="middle" fill="currentColor">${escapeHtml(m.nodes[i].split(": ")[1])}</text>`).join("")}</svg>`;
+      get("edges").textContent=m.edges.map(([a,b])=>m.nodes[a]+" → "+m.nodes[b]).join(" · ");
+      get("control").textContent=m.control;get("description").textContent=m.description;
+      get("observed").textContent="Ujustert marginal differanse: "+f(r.observed);
+      get("target").textContent="Total kausal effekt (populasjonsgjennomsnitt): "+f(r.target);
+      get("comparison").textContent=r.label+": "+f(r.comparison);
+      get("interpretation").textContent=m.interpretation;
+    }
+    get("kind").addEventListener("change",()=>{get("adjust").checked=false;update();});
+    get("strength").addEventListener("change",update);get("adjust").addEventListener("change",update);
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchCausalExam(),"research-causal"));update();
+  }
   function researchExamUnlocked(exam){
+    if(exam.research==="causal_lab")return exam.id===academyResearchCausalExam().id&&getAcademyResearchCausalStatus().unlocked;
     if(exam.research==="psychometrics_lab")return exam.id===academyResearchPsychometricsExam().id&&getAcademyResearchPsychometricsStatus().unlocked;
     if(exam.research==="mixed_methods")return exam.id===academyResearchMixedExam().id&&getAcademyResearchMixedStatus().unlocked;
     if(exam.research==="qualitative_lab")return exam.id===academyResearchQualitativeExam().id&&getAcademyResearchQualitativeStatus().unlocked;
@@ -5300,9 +5624,10 @@
   function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
   function renderAcademyResearch(){
     setActiveSection("academy","academy");
-    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus();
-    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section>`));
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus(),causal=getAcademyResearchCausalStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section><section class="psychology-room-section" data-research-causal><h4>Kausalitet og vitenskapelige forklaringsmodeller</h4><p>${causal.passed?"Kausalitetsmerke oppnådd":causal.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå psykometriprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-causal ${causal.unlocked?"":"disabled"}>Åpne kausalitetslaboratoriet →</button></section>`));
     bindBack();
+    document.querySelector("[data-open-research-causal]")?.addEventListener("click",renderAcademyResearchCausal);
     document.querySelector("[data-open-research-psychometrics]")?.addEventListener("click",renderAcademyResearchPsychometrics);
     document.querySelector("[data-open-research-mixed]")?.addEventListener("click",renderAcademyResearchMixed);
     document.querySelector("[data-open-research-qualitative]")?.addEventListener("click",renderAcademyResearchQualitative);
@@ -6714,9 +7039,9 @@
     const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="causal_lab"?"Til kausalitetslaboratoriet":exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="causal_lab"?renderAcademyResearchCausal():exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -8664,6 +8989,7 @@
     getAcademyResearchQualitativeStatus,
     getAcademyResearchMixedStatus,
     getAcademyResearchPsychometricsStatus,
+    getAcademyResearchCausalStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,

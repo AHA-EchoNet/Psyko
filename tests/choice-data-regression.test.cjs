@@ -578,3 +578,22 @@ test('psychometrics workshop reverses scores, calculates alpha and protects awar
  assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
  assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
 });
+
+test('causal research lab distinguishes confounding, mediation, moderation and collider selection',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function researchCausalModel('),end=source.indexOf('  function getAcademyResearchCausalStatus(',start);
+ const {model,data,exam,status}=vm.runInNewContext(source.slice(start,end)+'\n({model:researchCausalModel,data:academyResearchCausalData,exam:academyResearchCausalExam,status:academyResearchCausalStatus})');
+ const close=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+ for(const m of data())for(const s of [0,1,2])for(const a of [false,true]){
+   const r=model(m.id,s,a);assert.ok([r.observed,r.target,r.comparison].every(Number.isFinite));
+   if(m.id==='confound'){close(r.observed,2+.9*s);close(r.comparison,a?2:r.observed);}
+   if(m.id==='mediation'){close(r.target,2+1.5*s);close(r.comparison,a?2:r.target);}
+   if(m.id==='moderation'){close(r.target,2+s/2);close(r.comparison,a?2+s:2);}
+   if(m.id==='collider'){close(r.target,0);close(r.comparison,a?.5-1/(2-.4*s):0);}
+ }
+ assert.equal(model('unknown',1,true),null);assert.equal(model('confound',3,true),null);assert.equal(model('confound',1,1),null);
+ const e=exam(),modules=read('psykoakademiet').modules,pass={type:'academy_exam_pass',source_id:e.id,score:9,total:9,exam_signature:JSON.stringify(e.questions.map(q=>[q.prompt,q.options,q.correct,q.module_id]))};
+ assert.equal(e.questions.length,9);assert.equal(status({passed:false},modules,[pass],e).passed,false);assert.equal(status({passed:true},modules,[],e).unlocked,true);
+ assert.equal(status({passed:true},modules,[{...pass,score:8}],e).passed,false);assert.equal(status({passed:true},modules,[{...pass,exam_signature:'old'}],e).passed,false);
+ assert.equal(status({passed:true},modules,[pass],e).passed,true);assert.equal(status({passed:true},[],[pass],e).passed,false);
+});
