@@ -9207,6 +9207,151 @@
         "Intervensjonseffekter krever egen evidens."
       ]
     }
+  },
+  {
+    "id": "ainsworth1970",
+    "authors": "Mary D. Salter Ainsworth og Silvia M. Bell",
+    "year": 1970,
+    "title": "Attachment, exploration, and separation: Illustrated by the behavior of one-year-olds in a strange situation",
+    "field": "Tilknytningspsykologi",
+    "journal": "Child Development, 41(1), 49–67",
+    "doi": "10.2307/1127388",
+    "source": "https://doi.org/10.2307/1127388",
+    "verification": "Bibliografisk post i PubMed (5490680), DOI og tilgjengelig sammendragsbeskrivelse kontrollert; fulltekst ikke gjennomgått",
+    "question": "Hvordan varierer ettåringers utforsking og nærhetssøking med omsorgspersonens nærvær, fravær og tilbakekomst?",
+    "method": "Strukturerte observasjoner i en fremmed situasjon med episoder som varierer omsorgspersonens og en fremmed voksens nærvær.",
+    "finding": "Gjenforeningsepisoder var forbundet med økt nærhetssøking og kontaktopprettholdende atferd. Utforsking og tilknytningsatferd må forstås i situasjonell sammenheng.",
+    "limits": "En strukturert observasjon er ikke alene et mål på hele omsorgsrelasjonen. Kulturell kontekst, måleprotokoll og andre observasjoner er relevante; funnene er ikke et individuelt diagnostisk verktøy.",
+    "quiz": {
+      "prompt": "Hvorfor er gjenforeningen relevant i en strukturert tilknytningsobservasjon?",
+      "options": [
+        "Den kan belyse hvordan barnet søker nærhet og kontakt etter separasjon.",
+        "Den beviser automatisk hvem som er den beste omsorgspersonen.",
+        "Den måler barnets fremtidige personlighet direkte."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Atferd i en definert situasjon gir avgrenset evidens.",
+        "En slik konklusjon krever langt bredere vurdering.",
+        "Observasjonen identifiserer ikke fremtidig personlighet."
+      ]
+    }
+  },
+  {
+    "id": "hazan1987",
+    "authors": "Cindy Hazan og Phillip R. Shaver",
+    "year": 1987,
+    "title": "Romantic love conceptualized as an attachment process",
+    "field": "Tilknytningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 52(3), 511–524",
+    "doi": "10.1037/0022-3514.52.3.511",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3572722/",
+    "verification": "Bibliografisk post og sammendragsopplysninger kontrollert; fulltekst ikke gjennomgått",
+    "question": "Kan tilknytningsteoretiske begreper bidra til å forstå voksnes romantiske relasjoner?",
+    "method": "Spørreskjemaundersøkelser av selvrapporterte tilknytningsmønstre og erfaringer med kjærlighetsrelasjoner.",
+    "finding": "Selvrapporterte tilknytningsmønstre hang sammen med ulike relasjonserfaringer. Artikkelen anvendte tilknytningsperspektivet på romantisk kjærlighet.",
+    "limits": "Selvrapport og korrelasjon identifiserer ikke årsaksretning eller uforanderlige personlighetstyper. Senere dimensjonale modeller og målinger må vurderes separat.",
+    "quiz": {
+      "prompt": "Hva kan sammenhenger mellom selvrapportert tilknytning og kjærlighetserfaringer ikke alene etablere?",
+      "options": [
+        "At relasjonserfaringer kan beskrives.",
+        "At tilknytningsmønsteret nødvendigvis er en uforanderlig årsak til alle relasjonsutfall.",
+        "At tilknytningsperspektivet kan undersøkes empirisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvrapport kan beskrive erfaringer.",
+        "Korrelasjon viser ikke nødvendig årsak eller uforanderlighet.",
+        "Spørreskjema kan inngå i empiriske studier."
+      ]
+    }
+  },
+  {
+    "id": "gross1998",
+    "authors": "James J. Gross",
+    "year": 1998,
+    "title": "Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology",
+    "field": "Emosjonspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 74(1), 224–237",
+    "doi": "10.1037/0022-3514.74.1.224",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+    "verification": "Originalpublikasjonens bibliografiske post og sammendragsopplysninger kontrollert",
+    "question": "Har kognitiv revurdering og undertrykking av emosjonsuttrykk ulike konsekvenser?",
+    "method": "Filmoppgave med instruksjoner om kognitiv revurdering, undertrykking av synlig emosjonsuttrykk eller ordinær filmvisning; flere responsmål.",
+    "finding": "Revurdering og undertrykking hadde forskjellige konsekvenser for følelsesopplevelse, uttrykk og fysiologisk respons.",
+    "limits": "En kort laboratorieoppgave fastslår ikke hvilken reguleringsstrategi som alltid er best. Situasjon, mål, kultur og langsiktige konsekvenser krever ytterligere evidens.",
+    "quiz": {
+      "prompt": "Hvorfor skiller studien mellom følelsesopplevelse og synlig uttrykk?",
+      "options": [
+        "De er alltid identiske.",
+        "Undertrykking fjerner nødvendigvis følelsen.",
+        "En strategi kan påvirke uttrykket annerledes enn selve opplevelsen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette er ulike responsdimensjoner.",
+        "Uttrykk og opplevelse kan endres forskjellig.",
+        "Skillet er sentralt for å vurdere reguleringsstrategier."
+      ]
+    }
+  },
+  {
+    "id": "mccrae1987",
+    "authors": "Robert R. McCrae og Paul T. Costa Jr.",
+    "year": 1987,
+    "title": "Validation of the five-factor model of personality across instruments and observers",
+    "field": "Personlighetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 52(1), 81–90",
+    "doi": "10.1037/0022-3514.52.1.81",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3820081/",
+    "verification": "Originalartikkelens sammendrag og DOI kontrollert",
+    "question": "Kan femfaktormodellen gjenfinnes på tvers av måleinstrumenter og observatører?",
+    "method": "Faktoranalyse av 738 medpersonvurderinger av 275 voksne, med sammenligning mot selvrapport.",
+    "finding": "Fem brede trekkdimensjoner ble gjenfunnet, og selvrapport og observatørvurderinger viste samsvar på alle fem, med varierende styrke.",
+    "limits": "Faktorstruktur beskriver samvariasjon, ikke nødvendigvis underliggende kausale mekanismer. Resultatet er ikke bevis for fem uforanderlige personlighetstyper.",
+    "quiz": {
+      "prompt": "Hva gir samsvar mellom selvrapport og observatørvurderinger særlig støtte til?",
+      "options": [
+        "Målemodellens konvergente validitet i det undersøkte utvalget.",
+        "At hvert trekk har én kjent biologisk årsak.",
+        "At alle observatører vurderer hver person identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Samsvar mellom målemetoder er relevant valideringsevidens.",
+        "Faktoranalysen etablerer ikke en biologisk årsak.",
+        "Samsvar betyr ikke perfekt enighet."
+      ]
+    }
+  },
+  {
+    "id": "deci1999",
+    "authors": "Edward L. Deci, Richard Koestner og Richard M. Ryan",
+    "year": 1999,
+    "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+    "field": "Motivasjonspsykologi",
+    "journal": "Psychological Bulletin, 125(6), 627–668",
+    "doi": "10.1037/0033-2909.125.6.627",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+    "verification": "Originalartikkelens sammendrag og bibliografi kontrollert i PubMed",
+    "question": "Hvordan påvirker ulike former for ytre belønning indre motivasjon?",
+    "method": "Metaanalyse av 128 eksperimentelle studier med ulike belønningsbetingelser og motivasjonsmål, blant annet frivillig videre aktivitet og selvrapportert interesse.",
+    "finding": "Flere former for forventede, betingede belønninger reduserte frivillig videre aktivitet, mens positiv tilbakemelding økte frivillig aktivitet og rapportert interesse i syntesen.",
+    "limits": "Belønningstype, opprinnelig interesse, alder, kontekst og operasjonalisering er viktige. Metaanalysen er ikke grunnlag for at all belønning skader all motivasjon; senere synteser og faglige innvendinger må undersøkes.",
+    "quiz": {
+      "prompt": "Hvorfor må belønningstype skilles når indre motivasjon vurderes?",
+      "options": [
+        "Fordi alle belønninger har samme virkning.",
+        "Fordi ulike belønninger og tilbakemeldinger kan ha forskjellige konsekvenser.",
+        "Fordi metaanalyser aldri kan sammenligne studier."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Syntesen fant forskjeller mellom betingelser.",
+        "Riktig: belønningens karakter og kontekst er viktig.",
+        "Sammenligning av studier er en sentral metaanalytisk oppgave."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
