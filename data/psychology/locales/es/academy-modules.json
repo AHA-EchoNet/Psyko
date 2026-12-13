@@ -5024,6 +5024,373 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "stigma_sosial_merking",
+      "title": "Estigma, etiquetado social e instituciones",
+      "goal": "Distinguir el etiquetado, la interacción social y las barreras institucionales documentadas.",
+      "case": "Un estudio ficticio compara las experiencias de solicitantes de un servicio, las normas escritas y las decisiones registradas.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué puede abarcar el estigma además de los prejuicios personales?",
+          "options": [
+            "Únicamente la percepción del propio individuo.",
+            "Un diagnóstico clínico.",
+            "Barreras a la participación y al acceso a oportunidades."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El estigma también abarca la interacción social y las instituciones.",
+            "El etiquetado social no equivale al diagnóstico.",
+            "El poder y la distribución de oportunidades pueden ser pertinentes."
+          ]
+        },
+        {
+          "prompt": "¿Por qué contrastar distintas fuentes de datos?",
+          "options": [
+            "Para estudiar la diferencia entre normas, interacción y práctica efectiva.",
+            "Para suponer que todas las experiencias son iguales.",
+            "Para permitir que una etiqueta sustituya a la documentación."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Las fuentes esclarecen distintos mecanismos y niveles.",
+            "Las personas pueden encontrarse con barreras y experimentarlas de formas distintas.",
+            "Las afirmaciones deben vincularse a documentación pertinente."
+          ]
+        },
+        {
+          "prompt": "¿Qué se necesita para respaldar una afirmación de discriminación en el estudio?",
+          "options": [
+            "Únicamente una teoría sobre el estigma.",
+            "Acontecimientos o patrones documentados pertinentes para la afirmación.",
+            "Una suposición sobre los motivos de todos los empleados."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Una teoría proporciona conceptos, pero no pruebas de un acontecimiento específico.",
+            "La documentación debe adecuarse a la pregunta concreta.",
+            "Los motivos no pueden determinarse mediante meras suposiciones."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Del etiquetado social al poder",
+            "paragraphs": [
+              "Goffman investigó cómo las identidades socialmente desacreditadas afectan a la interacción y cómo las personas se relacionan con las expectativas ajenas. Posteriormente, Link y Phelan vincularon el estigma con una combinación de etiquetado, estereotipos, separación social, pérdida de estatus y discriminación en contextos caracterizados por desigualdades de poder.",
+              "Por tanto, una expresión negativa no basta necesariamente para documentar todo este proceso. El investigador debe estudiar qué categorías se utilizan, qué consecuencias tienen y qué actores pueden influir en ellas."
+            ]
+          },
+          {
+            "title": "Niveles individuales, sociales y estructurales",
+            "paragraphs": [
+              "El estigma público se refiere, entre otros aspectos, a las creencias y reacciones negativas del entorno. El estigma internalizado designa la posible incorporación de esas creencias a la comprensión que una persona tiene de sí misma. El estigma estructural centra la atención en normas y disposiciones institucionales que pueden limitar las oportunidades.",
+              "Un estudio de actitudes no indica necesariamente qué ocurre en la contratación o en el acceso a servicios. Para estudiar diferentes niveles, los investigadores pueden combinar entrevistas, análisis de normas y datos sobre decisiones efectivas."
+            ]
+          },
+          {
+            "title": "Una categoría puede tener distintas consecuencias",
+            "paragraphs": [
+              "En un ejemplo ficticio, una categoría profesional da acceso a un servicio adaptado, pero al mismo tiempo otras personas pueden utilizarla para limitar sus expectativas sobre el participante. El ejemplo muestra por qué una categoría y sus consecuencias sociales no son el mismo fenómeno.",
+              "Describe cómo podría estudiarse si una intervención ficticia modifica el acceso efectivo a un servicio. Distingue los cambios en las actitudes, los cambios en la práctica y las experiencias de los participantes; ninguno puede sustituir sin más a los demás."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Ambas perspectivas estudian la categorización social y cómo las percepciones de los grupos pueden influir en las acciones y las relaciones sociales.",
+        "difference": "La teoría de la identidad social esclarece la identificación y las valoraciones de grupos. La teoría del estigma estudia además la desacreditación, las diferencias de estatus, la discriminación y el poder de convertir las categorías en restricciones efectivas.",
+        "synthesis": "Un estudio puede investigar cómo se relaciona la pertenencia grupal con las actitudes y, al mismo tiempo, determinar si las decisiones institucionales generan oportunidades desiguales. Las actitudes y la discriminación documentada son medidas distintas.",
+        "question": "Dos grupos expresan preferencias diferentes en un cuestionario. ¿Basta esto para documentar el estigma estructural?",
+        "model_answer": "No. Examina qué normas, decisiones y relaciones de poder limitan efectivamente las oportunidades, y considera explicaciones alternativas. Las preferencias grupales por sí solas no documentan discriminación institucional."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Normas y oportunidades",
+        "stages": [
+          {
+            "evidence": "Un servicio ficticio utiliza categorías para tramitar solicitudes; algunos grupos reciben ofertas con menor frecuencia.",
+            "prompt": "¿Qué debería investigarse?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Las normas, las decisiones, la categorización y las experiencias de los solicitantes.",
+                "feedback": "Esto puede esclarecer cómo interactúan las actitudes y los mecanismos institucionales."
+              },
+              {
+                "label": "Únicamente la amabilidad percibida del personal.",
+                "feedback": "Una interacción positiva no excluye barreras institucionales."
+              },
+              {
+                "label": "Suponer que todas las diferencias expresan el mismo motivo.",
+                "feedback": "Distintos procesos de decisión pueden explicar las diferencias observadas."
+              }
+            ]
+          },
+          {
+            "evidence": "Un análisis muestra que una norma crea una barrera adicional para una categoría.",
+            "prompt": "¿Cómo debería continuar el investigador?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Extraer conclusiones sobre las actitudes personales de todos los empleados.",
+                "feedback": "Una norma no documenta el motivo de cada empleado."
+              },
+              {
+                "label": "Estudiar los efectos de la norma y las relaciones de poder, y considerar alternativas.",
+                "feedback": "Esto esclarece la desigualdad estructural sin confundirla con las actitudes individuales."
+              },
+              {
+                "label": "Ignorar la norma si nadie utiliza palabras negativas.",
+                "feedback": "Las barreras institucionales pueden existir sin un lenguaje abiertamente negativo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué palabras, normas o decisiones pueden describirse sin adivinar los motivos de otras personas?",
+          "¿Qué diferencia hay entre una actitud y una limitación efectiva de oportunidades?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stigma_transfer_01",
+          "prompt": "Un servicio tiene normas formalmente iguales, pero los registros muestran diferencias sistemáticas en el acceso efectivo. ¿Qué debería investigarse?",
+          "options": [
+            "Únicamente si las normas están redactadas de la misma manera.",
+            "La relación entre normas, interacción y práctica documentada.",
+            "Si toda desigualdad se debe al motivo de una persona concreta."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Debe estudiarse la relación entre normas, interacción y práctica documentada.",
+            "Correcto. La relación entre normas, interacción y práctica documentada. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Debe estudiarse la relación entre normas, interacción y práctica documentada."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stigma_critical_01",
+          "prompt": "Una entrevista describe una posible barrera de acceso. ¿Qué paso siguiente puede reforzar una afirmación sobre un patrón institucional sistemático?",
+          "options": [
+            "Utilizar esa única entrevista como estimación del alcance en toda la institución.",
+            "Examinar únicamente las normas formales e ignorar las experiencias.",
+            "Contrastar entrevistas, datos pertinentes de acceso y prácticas documentadas en varios casos."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera la limitación del estudio. Una afirmación sobre un patrón sistemático requiere patrones pertinentes en los datos, no una única fuente.",
+            "Reconsidera la limitación del estudio. Una afirmación sobre un patrón sistemático requiere patrones pertinentes en los datos, no una única fuente.",
+            "Una afirmación sobre un patrón sistemático requiere patrones pertinentes en los datos, no una única fuente."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "kollektiv_krise_flerniva",
+      "title": "Crisis colectivas e investigación multinivel",
+      "goal": "Distinguir un acontecimiento compartido de las experiencias individuales y evaluar estudios longitudinales.",
+      "case": "En un proyecto ficticio de investigación tras un fenómeno natural, se sigue a distintos grupos a lo largo del tiempo. Los investigadores registran el apoyo, los servicios y las experiencias declaradas por los participantes.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué implica que muchas personas hayan vivido un mismo acontecimiento?",
+          "options": [
+            "Que puede estudiarse la exposición compartida, pero las experiencias pueden variar.",
+            "Que todas reciben el mismo diagnóstico.",
+            "Que todas tendrán las mismas necesidades futuras."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Un acontecimiento compartido no significa una experiencia idéntica.",
+            "La exposición por sí sola no determina un diagnóstico.",
+            "Las necesidades y las trayectorias pueden variar entre personas."
+          ]
+        },
+        {
+          "prompt": "¿Cuál es un desafío metodológico importante en varias rondas de entrevistas?",
+          "options": [
+            "Que todos los investigadores deben obtener la misma respuesta.",
+            "El abandono del estudio y las diferencias entre quienes responden.",
+            "Que todas las reacciones deben medirse con una única variable."
+          ],
+          "correct": 1,
+          "feedback": [
+            "El objetivo no es que todas las respuestas coincidan.",
+            "El abandono puede afectar a la interpretación de la evolución temporal.",
+            "Distintas medidas pueden esclarecer diferentes dimensiones de las experiencias."
+          ]
+        },
+        {
+          "prompt": "¿Qué niveles puede estudiar la investigación sobre crisis?",
+          "options": [
+            "Únicamente las emociones individuales.",
+            "Únicamente el número de servicios.",
+            "Las reacciones individuales, las conexiones sociales y los servicios."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Las reacciones individuales constituyen uno de varios niveles.",
+            "Las cifras de servicios por sí solas no abarcan las experiencias ni el apoyo.",
+            "Una perspectiva multinivel reúne estas cuestiones."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Un acontecimiento compartido, experiencias diferentes",
+            "paragraphs": [
+              "Las crisis colectivas pueden afectar simultáneamente a varios niveles de una sociedad: la vida cotidiana, las relaciones, las instituciones y el acceso a servicios necesarios. Sin embargo, un acontecimiento histórico compartido no significa que todas las personas afectadas tengan la misma experiencia o trayectoria.",
+              "Las primeras observaciones clínicas de Lindemann y los marcos posteriores de investigación psicosocial ilustran distintas maneras de estudiar las crisis. Las observaciones históricas pueden sugerir preguntas, pero no deben utilizarse como cronología universal de las reacciones humanas."
+            ]
+          },
+          {
+            "title": "Diseño de investigación multinivel",
+            "paragraphs": [
+              "Los estudios longitudinales permiten examinar los cambios en varios momentos. Un promedio en una sola medición informa menos sobre las trayectorias individuales que las observaciones repetidas, pero estos estudios también deben considerar el abandono y la composición de la muestra.",
+              "Los investigadores pueden estudiar el apoyo social, el acceso a los servicios y las experiencias autoinformadas como variables separadas. Las asociaciones entre ellas no prueban automáticamente una dirección causal concreta ni la eficacia de una intervención de apoyo determinada."
+            ]
+          },
+          {
+            "title": "Memoria histórica y evaluación de servicios",
+            "paragraphs": [
+              "Un archivo histórico o centro conmemorativo puede documentar acontecimientos y cómo se han comprendido a lo largo del tiempo. Esta tarea de conocimiento es distinta de investigar si un servicio ha llegado a determinados grupos o cómo estos experimentan el apoyo.",
+              "Elabora un plan sencillo de evaluación para una comunidad local ficticia tras un fenómeno natural. Distingue la documentación histórica, las experiencias individuales y las condiciones institucionales, y describe qué datos faltan. La tarea no debe utilizarse para predecir la salud de personas reales."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Ambas perspectivas estudian la variación de las experiencias, el apoyo y la adaptación tras situaciones adversas, y destacan la importancia de seguir la evolución temporal.",
+        "difference": "La investigación sobre crisis colectivas abarca comunidades, instituciones y distintos grupos tras un acontecimiento compartido. La investigación sobre resiliencia estudia la adaptación ante un riesgo definido y las condiciones de protección pertinentes.",
+        "synthesis": "Un estudio puede investigar si los servicios se restablecen en distintos momentos en diferentes zonas y cómo esto covaría con las trayectorias individuales de adaptación. Los datos comunitarios e individuales deben mantenerse analíticamente separados.",
+        "question": "Una comunidad ha restablecido los servicios públicos tras un fenómeno natural. ¿Demuestra esto que todos los habitantes se han adaptado bien?",
+        "model_answer": "No. El restablecimiento es un resultado institucional. Las experiencias individuales, los recursos y las medidas de adaptación deben estudiarse por separado, y deben considerarse los grupos que no alcanza la recogida de datos."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "La comunidad después de la inundación",
+        "stages": [
+          {
+            "evidence": "Un estudio longitudinal ficticio registra la reapertura de servicios y las experiencias de los habitantes tras una inundación.",
+            "prompt": "¿Qué niveles de análisis deben distinguirse?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Únicamente la experiencia media del municipio.",
+                "feedback": "Un promedio puede ocultar diferencias entre grupos y zonas."
+              },
+              {
+                "label": "Únicamente el momento en que se reabrieron los servicios.",
+                "feedback": "El estado de los servicios no describe automáticamente las experiencias de los habitantes."
+              },
+              {
+                "label": "Las condiciones institucionales, las diferencias entre grupos y las trayectorias individuales.",
+                "feedback": "Esto permite un análisis multinivel que no equipara los resultados comunitarios con los individuales."
+              }
+            ]
+          },
+          {
+            "evidence": "Dos años después faltan respuestas de varias personas con una situación residencial inestable.",
+            "prompt": "¿Cuál es una buena decisión de investigación?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Estudiar el abandono y cómo puede afectar a las conclusiones.",
+                "feedback": "El abandono sistemático puede hacer que los resultados sean menos representativos."
+              },
+              {
+                "label": "Suponer que la falta de respuestas indica una buena adaptación.",
+                "feedback": "La ausencia de datos no documenta la ausencia de adversidad."
+              },
+              {
+                "label": "Eliminar todos los datos de la primera medición.",
+                "feedback": "Las mediciones anteriores aún pueden ser valiosas para evaluar las trayectorias y el abandono."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué condiciones corresponden al individuo, a la comunidad o a los servicios?",
+          "¿Qué queda invisible cuando experiencias distintas se reúnen en una única explicación?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_transfer_01",
+          "prompt": "Tras un fenómeno natural ficticio, varios participantes dejan de responder al estudio de seguimiento. ¿Qué deberían considerar los investigadores?",
+          "options": [
+            "Que todos los que no responden tienen la misma experiencia que quienes sí responden.",
+            "Que el acontecimiento compartido hace irrelevante la composición de la muestra.",
+            "Si el abandono afecta a la representatividad y a la interpretación de la evolución."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que estudiar si el abandono afecta a la representatividad y a la interpretación de la evolución.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que estudiar si el abandono afecta a la representatividad y a la interpretación de la evolución.",
+            "Correcto. Hay que estudiar si el abandono afecta a la representatividad y a la interpretación de la evolución. Esto aplica el principio del objetivo de aprendizaje."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_critical_01",
+          "prompt": "Un estudio longitudinal informa de una mejoría, pero las personas con mayores cargas iniciales participan menos en el seguimiento. ¿Qué deberían hacer los investigadores?",
+          "options": [
+            "Analizar quién abandonó el estudio y examinar la sensibilidad de la conclusión a los datos faltantes.",
+            "Calcular la mejoría únicamente entre quienes respondieron y generalizar sin reservas.",
+            "Eliminar las mediciones de carga inicial porque no están disponibles para todos más adelante."
+          ],
+          "correct": 0,
+          "feedback": [
+            "El abandono selectivo puede afectar a la estimación de la evolución y debe evaluarse.",
+            "Reconsidera la limitación del estudio. El abandono selectivo puede afectar a la estimación de la evolución y debe evaluarse.",
+            "Reconsidera la limitación del estudio. El abandono selectivo puede afectar a la estimación de la evolución y debe evaluarse."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
