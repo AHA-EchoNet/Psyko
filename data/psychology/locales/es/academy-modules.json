@@ -3932,6 +3932,370 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_humanisme",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "humanistisk_psykologi",
+      "title": "Psicología humanista y sentido",
+      "goal": "Distinguir la experiencia subjetiva, los modelos teóricos de las necesidades y las pruebas empíricas.",
+      "case": "Un grupo académico ficticio contrasta descripciones del sentido que los estudiantes encuentran en sus estudios con la teoría de las necesidades de Maslow y la perspectiva relacional de Rogers.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Cuál es un tema central de la psicología humanista?",
+          "options": [
+            "Únicamente los tiempos de reacción observables.",
+            "Una clasificación fija de todas las personas.",
+            "La experiencia subjetiva, el sentido y las relaciones."
+          ],
+          "correct": 2,
+          "feedback": [
+            "El tiempo de reacción por sí solo no abarca las preguntas de esta tradición.",
+            "La tradición no puede reducirse a esa clasificación.",
+            "La experiencia, la motivación y las relaciones son temas centrales."
+          ]
+        },
+        {
+          "prompt": "¿Cómo debería presentarse la jerarquía de necesidades de Maslow?",
+          "options": [
+            "Como una teoría influyente, no como una secuencia universalmente confirmada.",
+            "Como un plan obligatorio de desarrollo.",
+            "Como un instrumento diagnóstico."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Hay que distinguir la importancia histórica del respaldo empírico.",
+            "No se ha demostrado que las necesidades sigan el mismo orden en todas las personas.",
+            "La teoría de las necesidades no es un manual diagnóstico."
+          ]
+        },
+        {
+          "prompt": "¿Qué debe distinguirse al evaluar la aportación de Rogers?",
+          "options": [
+            "Todas las teorías de toda la investigación.",
+            "Las condiciones relacionales propuestas de los estudios sobre la eficacia real del tratamiento.",
+            "La experiencia subjetiva de cualquier investigación académica."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La teoría y la investigación pueden contrastarse, no aislarse por completo.",
+            "Una condición teórica no demuestra su suficiencia en todos los procesos.",
+            "La experiencia subjetiva puede estudiarse sistemáticamente."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La experiencia subjetiva como punto de partida",
+            "paragraphs": [
+              "La psicología humanista destaca la experiencia personal, el sentido y las posibilidades de desarrollo. La perspectiva centrada en la persona de Rogers estudia cómo la empatía, la aceptación y la autenticidad pueden formar parte de una relación de ayuda. La teoría de la motivación de Maslow presta mayor atención a las necesidades humanas.",
+              "Ambas aportaciones comparten el interés por la experiencia humana, pero no constituyen una misma teoría. Una comparación académica debe examinar qué fenómenos intenta explicar cada perspectiva y qué conceptos utiliza."
+            ]
+          },
+          {
+            "title": "Del ideal a la afirmación comprobable",
+            "paragraphs": [
+              "En 1957, Rogers formuló condiciones teóricas para el cambio terapéutico. Sin embargo, describir una interacción deseable no demuestra por sí solo que esas condiciones sean siempre necesarias o suficientes para un resultado determinado.",
+              "La jerarquía de necesidades de Maslow puede utilizarse para debatir la motivación, pero no debe entenderse como una secuencia fija que todos deban seguir. Las necesidades, el sentido y el crecimiento personal deben delimitarse y operacionalizarse para estudiarlos empíricamente."
+            ]
+          },
+          {
+            "title": "Distintas formas de conocimiento",
+            "paragraphs": [
+              "Las entrevistas cualitativas pueden esclarecer cómo describen las personas el sentido y las relaciones. Las observaciones sistemáticas y los estudios de eficacia pueden abordar otras preguntas sobre la interacción y el cambio. Los métodos se complementan cuando se distinguen claramente las preguntas de investigación.",
+              "En un caso didáctico ficticio, el estudiante puede proponer cómo estudiar por separado el respeto percibido y la participación efectiva. La tarea no debe utilizarse para evaluar el nivel de desarrollo de una persona real ni para elegir un tratamiento."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Ambas tradiciones pueden estudiar condiciones relevantes para el desarrollo y el cambio humanos, pero utilizan conceptos y preguntas explicativas distintos.",
+        "difference": "El conductismo estudia las acciones observables y las condiciones del aprendizaje. La psicología humanista destaca, entre otros aspectos, la experiencia subjetiva, el sentido y la calidad de las relaciones.",
+        "synthesis": "Una situación educativa puede estudiarse registrando cambios en la participación y preguntando al estudiante cómo experimenta el respeto y el sentido. Ninguno de estos tipos de datos puede sustituir sin más al otro.",
+        "question": "Un estudiante participa con mayor frecuencia tras un cambio en la enseñanza. ¿Basta esto para concluir que ha aumentado el sentido que experimenta?",
+        "model_answer": "No. La participación registrada muestra un cambio conductual. La experiencia del estudiante debe estudiarse por separado, y las posibles afirmaciones causales sobre el cambio requieren condiciones comparables."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Sentido y participación",
+        "stages": [
+          {
+            "evidence": "Un docente ficticio modifica la forma de conversar para dar a los estudiantes más espacio para describir sus propios objetivos.",
+            "prompt": "¿Qué debería estudiarse en la evaluación?",
+            "best": 0,
+            "options": [
+              {
+                "label": "El respeto percibido, el sentido y la participación efectiva como medidas distintas.",
+                "feedback": "Esto relaciona la experiencia subjetiva con condiciones observables sin confundirlas."
+              },
+              {
+                "label": "Únicamente el número de asistencias.",
+                "feedback": "La asistencia no indica por sí sola cómo experimenta el estudiante la relación."
+              },
+              {
+                "label": "Si todos los estudiantes encajan en una única jerarquía de necesidades.",
+                "feedback": "La teoría no demuestra una secuencia fija universal."
+              }
+            ]
+          },
+          {
+            "evidence": "La participación aumenta, pero las experiencias varían considerablemente.",
+            "prompt": "¿Qué debería concluir el grupo académico?",
+            "best": 1,
+            "options": [
+              {
+                "label": "La nueva modalidad produce el mismo efecto en todos.",
+                "feedback": "Un promedio oculta las diferencias en cómo se experimenta el cambio."
+              },
+              {
+                "label": "Estudiar la variación y distinguir la experiencia de la eficacia demostrada.",
+                "feedback": "Esto permite evaluar distintas dimensiones del entorno de aprendizaje."
+              },
+              {
+                "label": "Las teorías de Maslow y Rogers son, por tanto, idénticas.",
+                "feedback": "Se centran en distintas preguntas sobre motivación y relaciones."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Cómo pueden describirse el sentido y el respeto percibido con palabras propias?",
+          "¿Qué diferencia habría entre el sentido declarado y la participación observable?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_humanisme_transfer_01",
+          "prompt": "Un curso describe el modelo de necesidades de Maslow como una teoría históricamente influyente. ¿Qué aclaración es importante?",
+          "options": [
+            "Todas las personas deben satisfacer cada nivel exactamente en el mismo orden.",
+            "El modelo no constituye una secuencia fija demostrada universalmente para todas las personas.",
+            "La influencia histórica de la teoría demuestra su validez universal."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. El modelo no constituye una secuencia fija demostrada universalmente para todas las personas.",
+            "Correcto. El modelo no constituye una secuencia fija demostrada universalmente para todas las personas. Esto aplica el principio del objetivo de aprendizaje.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. El modelo no constituye una secuencia fija demostrada universalmente para todas las personas."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_humanisme_critical_01",
+          "prompt": "Las entrevistas muestran que los participantes valoran el sentido y el reconocimiento en una conversación de apoyo. ¿Qué pueden respaldar estos datos?",
+          "options": [
+            "Que la conversación tiene una eficacia demostrada en todos los resultados de salud pertinentes.",
+            "Que se ha establecido empíricamente una secuencia universal determinada de necesidades.",
+            "Una comprensión de las experiencias de los participantes; las afirmaciones sobre eficacia terapéutica requieren otro fundamento de investigación."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Reconsidera la limitación del estudio. Las descripciones de experiencias y los estudios de eficacia responden a preguntas distintas.",
+            "Reconsidera la limitación del estudio. Las descripciones de experiencias y los estudios de eficacia responden a preguntas distintas.",
+            "Las descripciones de experiencias y los estudios de eficacia responden a preguntas distintas."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "emosjonsregulering",
+      "title": "Regulación y expresión de las emociones",
+      "goal": "Distinguir los cambios de interpretación, la supresión expresiva y las diferentes medidas de la emoción.",
+      "case": "En un experimento ficticio con películas, un grupo recibe instrucciones de interpretar una escena de otro modo y otro de no mostrar la emoción.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "¿Qué diferencia hay entre las instrucciones?",
+          "options": [
+            "La primera se dirige a la interpretación y la segunda a la expresión.",
+            "Ambas garantizan que desaparezca la emoción.",
+            "Ambas miden únicamente la personalidad."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La reevaluación y la supresión expresiva se dirigen a procesos distintos.",
+            "Ninguna instrucción garantiza la ausencia de emoción.",
+            "El experimento estudia estrategias de regulación, no tipos fijos."
+          ]
+        },
+        {
+          "prompt": "Un participante parece tranquilo. ¿Qué no puede suponer el investigador?",
+          "options": [
+            "Que puede observarse la expresión facial.",
+            "Que la emoción necesariamente ha desaparecido.",
+            "Que otras medidas pueden ser pertinentes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La expresión puede registrarse.",
+            "La expresión visible y la emoción experimentada son medidas distintas.",
+            "Los autoinformes y las medidas corporales pueden esclarecer otros aspectos."
+          ]
+        },
+        {
+          "prompt": "¿Qué se necesita para evaluar las estrategias en otras situaciones?",
+          "options": [
+            "Que la película sea suficientemente larga.",
+            "Que todos reciban la misma instrucción en todas las situaciones vitales.",
+            "Estudios específicos del contexto, los objetivos y las consecuencias."
+          ],
+          "correct": 2,
+          "feedback": [
+            "La duración por sí sola no establece la posibilidad de generalización.",
+            "Un único diseño no proporciona una recomendación universal.",
+            "Deben estudiarse el alcance y el contexto."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "La regulación emocional como proceso",
+            "paragraphs": [
+              "La regulación emocional comprende procesos que pueden influir en el surgimiento, la experiencia y la expresión de las emociones. El modelo de Gross distingue, entre otros, la selección y la modificación de situaciones, la orientación de la atención, la interpretación y la regulación de la respuesta. Estos procesos pueden ocurrir en distintos momentos.",
+              "La reevaluación cognitiva consiste en cambiar la manera de entender una situación. La supresión expresiva se dirige a la expresión visible. Por tanto, ambas estrategias no se dirigen necesariamente a la misma parte del proceso emocional."
+            ]
+          },
+          {
+            "title": "Tres formas distintas de medir las emociones",
+            "paragraphs": [
+              "En el estudio de laboratorio de Gross de 1998, los participantes recibieron distintas instrucciones mientras veían fragmentos de películas. Los investigadores estudiaron la experiencia emocional declarada, la expresión y las reacciones fisiológicas como resultados separados. Esto permitió observar que las medidas no necesariamente cambiaban de la misma manera.",
+              "Por ello, un rostro que muestra poca emoción no informa por sí solo de la intensidad con la que se experimenta. La actividad fisiológica también admite varias explicaciones y no puede vincularse sin más a una emoción concreta."
+            ]
+          },
+          {
+            "title": "Las estrategias en su contexto",
+            "paragraphs": [
+              "Una estrategia puede tener consecuencias diferentes según la situación, los objetivos, la cultura y la perspectiva temporal. Un experimento delimitado con fragmentos de películas no demuestra que la reevaluación sea siempre mejor ni que limitar la expresión emocional sea siempre perjudicial.",
+              "Formula una pregunta ficticia de investigación sobre la diferencia entre expresión y experiencia. Describe qué datos se necesitan para distinguirlas, sin intentar deducir las emociones de personas reales a partir de su aspecto o de acciones aisladas."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Ambas teorías estudian cómo pueden relacionarse la situación, la interpretación y la respuesta. Contemplan que estos procesos cambien a medida que evoluciona una situación.",
+        "difference": "El modelo de valoración del estrés pregunta qué está en juego y qué recursos considera disponibles la persona. El modelo de Gross estudia en qué momento del proceso emocional pueden actuar distintas estrategias reguladoras.",
+        "synthesis": "La información nueva sobre una situación puede modificar la valoración de las demandas y, al mismo tiempo, alterar el proceso emocional. Es posible estudiar ambas perspectivas, pero una valoración modificada no constituye automáticamente una estrategia consciente de regulación.",
+        "question": "Un estudiante ficticio se tranquiliza al saber que puede aplazarse una tarea. ¿Qué debe estudiarse para distinguir las dos explicaciones?",
+        "model_answer": "Examina cómo cambiaron las demandas reales, los recursos de afrontamiento percibidos, la interpretación y la respuesta emocional. Una situación menos exigente puede explicar la reacción sin que el estudiante haya regulado activamente la emoción."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Emoción y expresión",
+        "stages": [
+          {
+            "evidence": "Dos grupos ven la misma escena ficticia de una película; uno recibe instrucciones de reevaluar la situación y otro de limitar la expresión.",
+            "prompt": "¿Qué debería medirse?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Únicamente la expresión facial.",
+                "feedback": "La expresión visible no equivale a la emoción experimentada."
+              },
+              {
+                "label": "Únicamente qué grupo sigue las instrucciones.",
+                "feedback": "Esto estudia el cumplimiento, pero no los distintos resultados emocionales."
+              },
+              {
+                "label": "La experiencia, la expresión y las medidas fisiológicas por separado.",
+                "feedback": "Esto hace más informativas las diferencias entre las estrategias de regulación."
+              }
+            ]
+          },
+          {
+            "evidence": "El grupo de supresión expresiva muestra menos reacciones visibles, pero declara una emoción igual de intensa.",
+            "prompt": "¿Cuál es la mejor interpretación?",
+            "best": 0,
+            "options": [
+              {
+                "label": "La expresión cambió sin que se demostrara un cambio correspondiente en la experiencia.",
+                "feedback": "Las medidas separadas muestran por qué la conducta visible no es suficiente."
+              },
+              {
+                "label": "El grupo no tiene emociones.",
+                "feedback": "La ausencia de expresión visible no demuestra ausencia de emoción."
+              },
+              {
+                "label": "La supresión expresiva siempre es perjudicial.",
+                "feedback": "La observación delimitada no determina sus efectos en todos los contextos."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "¿Qué diferencia hay entre la emoción experimentada y la expresión visible?",
+          "¿Qué condiciones cambiaron antes de que eventualmente cambiara la emoción o su expresión?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_emosjoner_transfer_01",
+          "prompt": "En un experimento se indica a un grupo que interprete una situación de otro modo y a otro que oculte la expresión facial. ¿Qué se distingue?",
+          "options": [
+            "La ausencia de emoción y la presencia de emoción.",
+            "Dos medidas seguras de una experiencia subjetiva idéntica.",
+            "La modificación de la interpretación y la regulación de la expresión."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir la modificación de la interpretación y la regulación de la expresión.",
+            "Esta opción extrae una conclusión insuficientemente respaldada por el ejemplo. Hay que distinguir la modificación de la interpretación y la regulación de la expresión.",
+            "Correcto. Hay que distinguir la modificación de la interpretación y la regulación de la expresión. Esto aplica el principio del objetivo de aprendizaje."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_emosjoner_critical_01",
+          "prompt": "Dos grupos muestran expresiones faciales igualmente tranquilas tras recibir distintas instrucciones de regulación. ¿Qué medición puede reforzar la comparación?",
+          "options": [
+            "Medidas separadas de la emoción experimentada, la expresión y, cuando proceda, la respuesta fisiológica.",
+            "Más observadores de la expresión facial como única medida de la experiencia.",
+            "Una puntuación conjunta que elimine todas las diferencias entre las medidas."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Expresiones iguales pueden ocultar experiencias distintas; por ello, deben mantenerse separadas las medidas.",
+            "Reconsidera la limitación del estudio. Expresiones iguales pueden ocultar experiencias distintas; por ello, deben mantenerse separadas las medidas.",
+            "Reconsidera la limitación del estudio. Expresiones iguales pueden ocultar experiencias distintas; por ello, deben mantenerse separadas las medidas."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
