@@ -423,3 +423,18 @@ test('specialization finals contain sixty new linked questions and require full 
  assert.equal(finals(bank,paths,[{...pass(bank[0]),score:9}])[0].passed,false);
  assert.equal(finals(bank,paths,[{...pass(bank[0]),exam_signature:'old'}])[0].passed,false);
 });
+
+test('specialization insignia awards require a valid final pass and preserve preparatory status',()=>{
+ const vm=require('node:vm'),source=fs.readFileSync('js/psychologyRoom.js','utf8');
+ const start=source.indexOf('  function academySpecializationAwards('),end=source.indexOf('  function getAcademySpecializationAwards(',start);
+ const awards=vm.runInNewContext(source.slice(start,end)+'\nacademySpecializationAwards');
+ const ids=['cognitive','development','social','personality','clinical','methods'];
+ const paths=ids.map(id=>({id,title:id,available:true,eligible:true}));
+ const finals=ids.map(id=>({id:'specialization_final_'+id,specialization:id,available:true,unlocked:true,passed:true,total:10}));
+ let rows=awards(paths,finals);assert.equal(rows.length,6);assert.equal(new Set(rows.map(r=>r.id)).size,6);assert.ok(rows.every(r=>r.passed));
+ rows=awards(paths,finals.map(f=>({...f,passed:false})));assert.ok(rows.every(r=>r.prepared&&!r.passed));
+ rows=awards(paths.map(p=>({...p,eligible:false})),finals);assert.ok(rows.every(r=>!r.passed));
+ rows=awards(paths,[...finals,finals[0]]);assert.equal(rows[0].available,false);assert.equal(rows.filter(r=>r.passed).length,5);
+ rows=awards(paths,finals.slice(1));assert.equal(rows[0].passed,false);
+ rows=awards(paths,finals.map((f,i)=>i?f:{...f,total:9}));assert.equal(rows[0].passed,false);
+});
