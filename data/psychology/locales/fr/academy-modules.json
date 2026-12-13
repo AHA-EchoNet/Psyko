@@ -983,6 +983,23 @@
           ],
           "source_module_id": "sosial",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_transfer_02",
+          "prompt": "Dans une situation de groupe fictive, une personne hésite sur la réponse et utilise les jugements des autres comme source d'information. Quelle explication est particulièrement pertinente ?",
+          "options": [
+            "L'influence informationnelle, sans exclure pour autant l'influence normative.",
+            "L'influence normative comme seule explication possible, puisque d'autres personnes sont présentes.",
+            "L'obéissance à l'autorité, alors qu'aucun ordre n'a été donné."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'influence informationnelle consiste à utiliser les jugements d'autrui comme information. Plusieurs motivations peuvent agir simultanément.",
+            "La présence d'autrui ne suffit pas à établir une motivation normative exclusive.",
+            "L'influence informationnelle ne suppose pas qu'un ordre ait été donné."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1001,6 +1018,98 @@
             "Réexaminez la limite de l’étude. Une variation contrôlée permet de mieux distinguer l’influence sociale de la difficulté des tâches."
           ],
           "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_02",
+          "prompt": "Une majorité influence les réponses publiques comme les réponses anonymes. Un chercheur affirme que l'influence normative est donc exclue. Quelle objection est la plus pertinente ?",
+          "options": [
+            "L'anonymat peut réduire la pression publique, mais n'exclut ni les normes intériorisées ni d'autres mécanismes.",
+            "Les réponses anonymes prouvent toujours que l'influence informationnelle est la seule cause.",
+            "Les réponses publiques n'ont aucune valeur scientifique lorsque des réponses anonymes sont disponibles."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les deux formes d'influence peuvent coexister ; le dispositif ne mesure pas sans ambiguïté la motivation.",
+            "L'anonymat ne suffit pas à identifier le mécanisme en jeu.",
+            "La comparaison peut renseigner sur l'influence de la situation."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_critical_03",
+          "prompt": "Une étude observe moins de conformisme dans un nouveau groupe que dans une expérience antérieure. Les tâches et les échantillons diffèrent. Comment étudier une éventuelle évolution historique ?",
+          "options": [
+            "Attribuer l'écart à l'époque sans contrôler les tâches.",
+            "Utiliser des tâches et des échantillons comparables et examiner les autres différences concomitantes.",
+            "Interpréter le résultat du nouveau groupe comme une mesure de l'indépendance de toute la société."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le type de tâche peut influencer la mesure du conformisme.",
+            "Dans cette comparaison, l'époque est confondue avec plusieurs explications possibles.",
+            "Un échantillon et une expérience limités ne justifient pas un tel diagnostic social."
+          ],
+          "source_module_id": "sosial",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "sosial_comparison_01",
+          "prompt": "Deux majorités de même taille exercent des influences différentes selon leur appartenance groupale. Comment combiner les recherches sur le conformisme et la théorie de l'identité sociale ?",
+          "options": [
+            "Examiner les changements de réponse sous la pression majoritaire et vérifier si l'identification au groupe contribue à la différence.",
+            "Interpréter tous les changements de réponse comme des traits de personnalité stables.",
+            "Considérer les deux perspectives comme identiques parce qu'elles étudient toutes deux les groupes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les mesures du conformisme et de l'identification peuvent aider à distinguer les processus possibles.",
+            "Un changement situationnel ne démontre pas à lui seul un trait stable.",
+            "Les perspectives se recoupent mais posent des questions explicatives différentes."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_02",
+          "prompt": "Une expérience observe davantage de changements de réponse face à une grande majorité qu'à une petite, mais cet écart est plus important lorsque la majorité appartient au groupe du participant. Quelle conclusion est la plus précise ?",
+          "options": [
+            "Le résultat montre que la taille de la majorité est sans importance.",
+            "La relation entre la taille de la majorité et le changement de réponse varie selon la condition groupale ; l'identification comme mécanisme doit être étudiée séparément.",
+            "Tous les participants ont accepté en privé la réponse majoritaire."
+          ],
+          "correct": 1,
+          "feedback": [
+            "L'écart observé selon la taille de la majorité reste scientifiquement pertinent.",
+            "Le résultat est compatible avec une interaction entre la condition groupale et la taille de la majorité.",
+            "Un changement de réponse publique ne démontre pas une conviction privée."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "sosial_comparison_03",
+          "prompt": "Comment une étude peut-elle associer la distinction entre réponses publiques et privées, issue des recherches sur le conformisme, à la théorie de l'identité sociale ?",
+          "options": [
+            "Utiliser l'accord public comme mesure directe de la conviction privée et de l'identification.",
+            "Comparer deux groupes existants sans examiner les réponses majoritaires ni les conditions de la tâche.",
+            "Faire varier l'appartenance de la majorité au groupe du participant ou à un autre groupe, comparer les réponses publiques et privées et mesurer séparément l'identification."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une seule mesure de réponse ne représente pas automatiquement trois phénomènes différents.",
+            "Sans conditions d'influence comparables, les mécanismes sont difficiles à distinguer.",
+            "Le dispositif distingue le conformisme visible, les jugements privés et les contributions éventuelles de l'appartenance groupale."
+          ],
+          "source_module_id": "sosial",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -1150,6 +1259,23 @@
           ],
           "source_module_id": "krise",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_transfer_02",
+          "prompt": "Un adolescent présente un bon fonctionnement scolaire après une adversité importante, mais éprouve des difficultés de sommeil. Comment décrire cette situation dans une perspective de résilience ?",
+          "options": [
+            "Le bon fonctionnement scolaire démontre une bonne adaptation dans tous les domaines.",
+            "L'adaptation peut varier selon les domaines et doit être examinée dans le temps.",
+            "Les difficultés de sommeil excluent toute adaptation dans les autres domaines."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La résilience n'est pas une évaluation globale de la personne ; il faut définir l'adversité, les résultats et la période étudiée.",
+            "La résilience n'est pas une évaluation globale de la personne ; il faut définir l'adversité, les résultats et la période étudiée.",
+            "Les difficultés dans un domaine n'excluent pas l'adaptation dans un autre."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1168,6 +1294,98 @@
             "Une association peut résulter de plusieurs facteurs ; l’ordre temporel et les facteurs contextuels pertinents sont importants."
           ],
           "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_02",
+          "prompt": "Une étude définit l'adaptation réussie uniquement à partir des résultats scolaires, mais dispose aussi de données sur le sommeil et les relations. Quelle amélioration est la plus pertinente ?",
+          "options": [
+            "Regrouper tous les résultats sans justifier leur pondération.",
+            "Utiliser les bonnes notes comme preuve que l'adversité a pris fin.",
+            "Décrire l'adaptation dans plusieurs domaines définis et examiner si leurs trajectoires diffèrent."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un score global non justifié peut masquer différentes trajectoires de développement.",
+            "Les résultats scolaires n'excluent pas des difficultés dans d'autres domaines.",
+            "La résilience peut varier selon les domaines de vie et doit être définie clairement."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_03",
+          "prompt": "Les participants les plus exposés à l'adversité initiale abandonnent plus souvent une étude longitudinale. Quel risque cela crée-t-il ?",
+          "options": [
+            "Les trajectoires observées peuvent surestimer l'adaptation favorable si les abandons sont sélectifs.",
+            "Les abandons affectent seulement la taille de l'échantillon, jamais les résultats.",
+            "Les participants restants représentent automatiquement toutes les personnes touchées."
+          ],
+          "correct": 0,
+          "feedback": [
+            "L'attrition sélective peut modifier la composition de l'échantillon au fil du temps.",
+            "L'attrition peut introduire un biais systématique, et pas seulement réduire la précision.",
+            "La représentativité doit être étudiée lorsque certains groupes abandonnent davantage."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "krise_comparison_01",
+          "prompt": "Une étude observe des changements dans l'évaluation des possibilités de faire face après une adversité. En quoi le modèle transactionnel du stress diffère-t-il de la recherche sur la résilience ?",
+          "options": [
+            "Les deux peuvent être mesurés intégralement par une seule évaluation de l'humeur.",
+            "L'évaluation du stress examine notamment les exigences et les ressources de la situation, tandis que la résilience nécessite des mesures définies de l'adaptation face à l'adversité dans le temps.",
+            "La résilience concerne uniquement des qualités innées, tandis que le stress résulte toujours des pensées."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une mesure de l'humeur ne couvre pas ces construits.",
+            "Les perspectives diffèrent par leurs temporalités et leurs objets d'analyse.",
+            "Les deux perspectives tiennent également compte de l'environnement et des ressources."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_02",
+          "prompt": "Un suivi fictif montre une augmentation des ressources d'adaptation perçues après un mois, mais plusieurs participants éprouvent encore des difficultés dans d'autres domaines de vie. Quelle distinction théorique les données étayent-elles ?",
+          "options": [
+            "L'évaluation du stress peut avoir changé sans amélioration de tous les résultats d'adaptation définis.",
+            "Une meilleure perception des capacités d'adaptation établit une résilience complète chez tous.",
+            "Des difficultés persistantes dans un domaine réfutent tout changement de l'évaluation du stress."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les ressources perçues et l'adaptation dans différents domaines peuvent évoluer différemment.",
+            "La résilience doit être évaluée à partir de conditions et de résultats clairement définis.",
+            "Les deux mesures ne doivent pas nécessairement évoluer en parallèle."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_03",
+          "prompt": "Un chercheur veut examiner si le soutien pratique contribue au fonctionnement scolaire ultérieur après une adversité importante, en partie par une modification des possibilités d'action perçues. Quel dispositif convient ?",
+          "options": [
+            "Mesurer une fois le fonctionnement scolaire et l'utiliser comme mesure de l'ensemble du soutien.",
+            "Suivre les ressources de soutien effectives, les possibilités d'action perçues et le fonctionnement scolaire dans le temps, en considérant les autres explications possibles.",
+            "Mesurer uniquement les capacités d'adaptation autodéclarées et supposer qu'elles remplacent les données sur l'adversité et l'adaptation."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un seul résultat ne mesure ni le mécanisme proposé ni les ressources effectives.",
+            "L'évaluation du stress peut fournir une hypothèse de mécanisme au sein d'une trajectoire de résilience plus large.",
+            "Les capacités d'adaptation perçues ne remplacent pas les mesures définies de l'adversité et du fonctionnement."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -1316,6 +1534,23 @@
           ],
           "source_module_id": "helse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_transfer_02",
+          "prompt": "Une étude sur le sommeil relève les horaires de travail, les préoccupations et les processus corporels. Quel usage du modèle est justifié avant l'analyse ?",
+          "options": [
+            "Supposer que chaque niveau explique exactement un tiers de la variation.",
+            "Interpréter le simple recueil des données comme preuve de trois causes distinctes.",
+            "Formuler des hypothèses précises sur les facteurs sans leur attribuer de poids causaux fixes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le modèle structure les questions à plusieurs niveaux, mais ne fixe pas à l'avance leurs poids causaux.",
+            "Le recueil de données ne démontre pas à lui seul des liens de causalité.",
+            "Le modèle structure les questions à plusieurs niveaux, mais ne prédétermine pas leurs poids causaux."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -1334,6 +1569,98 @@
             "Réexaminez la limite de l’étude. Plusieurs niveaux d’explication exigent des hypothèses concrètes, et non une pondération prédéterminée ou une explication unique et totale."
           ],
           "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_02",
+          "prompt": "Une étude observe une forte association entre les horaires de travail et le sommeil, mais mesure les deux variables simultanément. Quelle affirmation est défendable ?",
+          "options": [
+            "Les horaires de travail sont établis comme cause des difficultés de sommeil de chaque participant.",
+            "L'association peut orienter des hypothèses sur le sens de la causalité, qui nécessitent des recherches supplémentaires.",
+            "Le sommeil peut être exclu comme influence possible sur les horaires de travail."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une association au niveau du groupe n'établit pas les causes individuelles.",
+            "Des données transversales ne suffisent pas à établir l'ordre temporel ni à exclure d'autres causes.",
+            "La mesure ne montre pas quelle variable est apparue en premier."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_03",
+          "prompt": "Deux modèles expliquent le même profil de sommeil. L'un insiste sur le travail posté, l'autre sur une interaction entre le travail posté et les préoccupations. Qu'est-ce qui permettrait de distinguer les modèles ?",
+          "options": [
+            "Choisir le modèle qui comporte le plus de niveaux explicatifs, indépendamment des données.",
+            "Mesurer à nouveau le sommeil sans information sur les horaires ou les préoccupations.",
+            "Examiner si la relation entre travail posté et sommeil varie selon le niveau de préoccupation, dans des conditions comparables."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un plus grand nombre de niveaux ne rend pas automatiquement un modèle plus exact.",
+            "Le résultat seul ne permet pas de distinguer les explications proposées.",
+            "Une hypothèse d'interaction peut être testée en examinant les associations conditionnelles."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "helse_comparison_01",
+          "prompt": "Un projet étudie les conditions de travail, le sommeil et le sens perçu. Quel rôle la psychologie humaniste peut-elle jouer aux côtés du modèle biopsychosocial ?",
+          "options": [
+            "Remplacer toutes les données biologiques et sociales par une évaluation générale du sens.",
+            "Établir que toutes les associations observées ont une cause humaniste unique.",
+            "Proposer des questions plus précises sur l'expérience et le sens au sein d'un projet qui étudie également les facteurs biologiques et sociaux."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les données sur l'expérience ne rendent pas les autres niveaux explicatifs superflus.",
+            "Une perspective ne suffit pas à établir une cause commune.",
+            "Les perspectives peuvent se compléter sans qu'un niveau explicatif remplace tous les autres."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_02",
+          "prompt": "Une étude de service observe une amélioration du sommeil après une modification des horaires de travail, tandis que le sens et le respect perçus restent inchangés. Comment les deux perspectives contribuent-elles à l'interprétation ?",
+          "options": [
+            "L'amélioration du sommeil prouve que le sens perçu a augmenté, même si la mesure ne le montre pas.",
+            "Le respect perçu inchangé montre que la modification des horaires n'a pas pu jouer de rôle.",
+            "Une hypothèse biopsychosociale sur les conditions de travail et le sommeil peut être étudiée, tandis que les données ne montrent aucun changement dans les dimensions humanistes de l'expérience mesurées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Le sommeil et le sens perçu ne sont pas des indicateurs interchangeables.",
+            "L'absence de changement dans un domaine n'exclut pas un changement dans un autre.",
+            "Différents niveaux et dimensions de l'expérience peuvent produire des résultats différents."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_03",
+          "prompt": "Comment un projet de recherche sur une nouvelle organisation du travail peut-il mobiliser la psychologie humaniste et le modèle biopsychosocial sans les confondre ?",
+          "options": [
+            "Étudier les conditions corporelles et sociales parallèlement à une évaluation systématique des expériences, du sens et du respect perçus par les participants.",
+            "Utiliser les entretiens sur le sens comme mesure directe de tous les processus biologiques.",
+            "Attribuer un poids causal égal à chaque niveau avant de recueillir les données."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les concepts humanistes peuvent fournir des questions précises sur l'expérience au sein d'un projet multiniveau plus large.",
+            "Les entretiens ne mesurent pas directement les processus corporels.",
+            "Le modèle n'exige pas une pondération causale égale fixée à l'avance."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
