@@ -3576,6 +3576,23 @@
           ],
           "source_module_id": "fordypning_klassifikasjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_transfer_02",
+          "prompt": "Une équipe souhaite comparer des groupes de patients décrits dans des manuels de 1950 et de 2020. Que doit-elle faire avant de compter les cas ?",
+          "options": [
+            "Associer directement les groupes si les noms diagnostiques sont identiques.",
+            "Examiner l'évolution des critères et de la signification des catégories.",
+            "Appliquer les critères actuels comme s'ils avaient été utilisés en 1950."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un même nom peut avoir eu une signification clinique différente.",
+            "Les termes et critères historiques doivent être examinés avant toute comparaison.",
+            "Les critères actuels ne documentent pas les pratiques d'évaluation anciennes."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3594,6 +3611,98 @@
             "Reconsidérez les limites de l’étude. L’accord interévaluateurs et la validité sont des propriétés distinctes d’une classification."
           ],
           "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_02",
+          "prompt": "Une révision du manuel divise une catégorie en deux. Le registre indique ensuite davantage de cas dans l'une des nouvelles catégories. Que faut-il examiner avant d'y voir une variation de prévalence ?",
+          "options": [
+            "Si la nouvelle catégorie porte un nom plus court.",
+            "Si les modifications des critères et des procédures d'enregistrement expliquent l'écart.",
+            "Uniquement si les évaluateurs s'accordent sur la nouvelle catégorie."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La longueur du nom n'éclaire pas l'identification des cas.",
+            "Une modification de la classification peut changer la prévalence enregistrée sans changement du phénomène sous-jacent.",
+            "L'accord entre évaluateurs n'établit pas la comparabilité temporelle."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_03",
+          "prompt": "Deux classifications regroupent différemment les mêmes descriptions symptomatiques. Comment comparer leur utilité scientifique ?",
+          "options": [
+            "Choisir celle qui comporte le plus de catégories, car elle est nécessairement plus précise.",
+            "Choisir celle qui a été introduite en premier.",
+            "Examiner quelles observations indépendantes et quelles trajectoires chacune contribue à expliquer ou à prédire."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Davantage de catégories ne garantissent pas une meilleure prédiction.",
+            "L'antériorité historique ne détermine pas l'utilité empirique.",
+            "La validité et l'utilité des catégories doivent être évaluées au regard des données et des objectifs pertinents."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_klassifikasjon_comparison_01",
+          "prompt": "Un chercheur utilise un questionnaire produisant un score symptomatique continu pour étudier une catégorie clinique. En quoi classification et psychométrie diffèrent-elles ?",
+          "options": [
+            "La classification définit les catégories et les critères de décision, tandis que la psychométrie étudie les propriétés et l'interprétation des mesures.",
+            "Un score stable établit automatiquement la validité scientifique de la catégorie.",
+            "La classification et la psychométrie doivent toujours utiliser des échelles identiques."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une dimension mesurée et une catégorie clinique ont des fonctions différentes ; toutes deux nécessitent des données probantes.",
+            "La fidélité ne suffit pas à démontrer la validité de la catégorie.",
+            "Les décisions catégorielles et les scores continus constituent des formes de mesure distinctes."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_02",
+          "prompt": "De nouveaux critères améliorent l'accord entre évaluateurs, mais pas la prédiction d'un résultat clinique pertinent et indépendant. Que montre ce constat ?",
+          "options": [
+            "Un meilleur accord prouve une plus grande validité scientifique dans tous les domaines.",
+            "L'absence d'amélioration prédictive montre que l'accord n'a pas pu augmenter.",
+            "Une meilleure fidélité de la classification, sans amélioration démontrée de la validité prédictive étudiée."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'accord seul n'établit pas la validité pour différents usages.",
+            "Les deux résultats peuvent coexister.",
+            "La fidélité et la validité sont distinctes ; le résultat mesuré délimite la conclusion."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_03",
+          "prompt": "Une équipe veut savoir si un score symptomatique continu contribue à justifier une catégorie clinique. Comment associer psychométrie et recherche sur la classification ?",
+          "options": [
+            "Examiner les propriétés des scores, l'accord sur les critères catégoriels et les données indépendantes sur la pertinence des catégories.",
+            "Choisir un seuil et considérer toutes les personnes qui le dépassent comme un groupe empiriquement établi.",
+            "Mesurer uniquement la fréquence d'utilisation de la catégorie par les évaluateurs."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une combinaison justifiée distingue mesure dimensionnelle, décision catégorielle et données de validité.",
+            "Un seuil seul ne démontre pas la validité scientifique d'une catégorie.",
+            "La fréquence d'utilisation n'établit ni la qualité de la mesure ni la pertinence de la catégorie."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3759,6 +3868,23 @@
           ],
           "source_module_id": "fordypning_psykoanalyse",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_transfer_02",
+          "prompt": "Une étude randomisée trouve de meilleurs résultats pour un traitement psychodynamique que pour une liste d'attente. Qu'étaye directement ce résultat ?",
+          "options": [
+            "Toutes les interprétations psychanalytiques des rêves sont correctes.",
+            "Un conflit inconscient précis explique tous les changements.",
+            "Une différence de résultats entre les conditions étudiées."
+          ],
+          "correct": 2,
+          "feedback": [
+            "L'efficacité thérapeutique ne teste pas directement toutes les théories historiques.",
+            "Des recherches distinctes sont nécessaires pour différencier les mécanismes.",
+            "Une étude d'efficacité peut étayer une différence de résultats sans trancher la théorie historique du mécanisme."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3777,6 +3903,98 @@
             "L’efficacité thérapeutique empirique et les données étayant les hypothèses théoriques historiques sont deux questions distinctes."
           ],
           "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_02",
+          "prompt": "Une étude de cas historique ne rapporte que les événements qui soutiennent l'interprétation privilégiée du thérapeute. Qu'est-ce qui est particulièrement compromis ?",
+          "options": [
+            "La possibilité d'évaluer les explications concurrentes et le biais de sélection des observations rapportées.",
+            "La possibilité d'utiliser le texte comme source sur les idées du thérapeute.",
+            "La possibilité de décrire la théorie privilégiée du thérapeute."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La sélection rend difficile la confrontation de l'interprétation aux hypothèses concurrentes.",
+            "Le texte peut encore éclairer les idées de cette tradition.",
+            "Une interprétation explicite peut être identifiée même si les preuves sont limitées."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_03",
+          "prompt": "Deux interprétations d'un rêve fictif sont compatibles avec son récit. Qu'est-ce qui les rendrait davantage vérifiables empiriquement ?",
+          "options": [
+            "Choisir l'interprétation la plus détaillée sans nouvelles observations.",
+            "Formuler à l'avance des observations distinctes qui soutiendraient ou remettraient en question chaque interprétation.",
+            "Adapter les deux interprétations pour que toute observation possible les confirme."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Le niveau de détail ne permet pas à lui seul de distinguer les explications.",
+            "Des prédictions distinctes et des observations susceptibles de les contredire rendent les hypothèses plus vérifiables.",
+            "Si tout résultat est considéré comme une confirmation, les hypothèses deviennent difficiles à tester."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_psykoanalyse_comparison_01",
+          "prompt": "Un participant fictif néglige une information à la fois émotionnellement significative et difficile à percevoir sous contrainte temporelle. Qu'est-ce qui distingue les questions explicatives des deux traditions ?",
+          "options": [
+            "Le manque d'attention démontre nécessairement un conflit inconscient.",
+            "Une interprétation psychanalytique du conflit et une hypothèse cognitive sur l'attention nécessitent chacune des prédictions vérifiables.",
+            "La psychologie cognitive suppose que tous les processus mentaux sont accessibles à la conscience."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Un résultat cognitif ne démontre pas un mécanisme conflictuel particulier.",
+            "Une même observation peut être compatible avec plusieurs mécanismes sans en établir aucun à elle seule.",
+            "La recherche cognitive étudie aussi des processus qui ne font pas l'objet d'un rapport conscient."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_02",
+          "prompt": "Dans une expérience contrôlée, la charge attentionnelle réduit également la mémorisation des contenus neutres et émotionnels. Qu'étaye directement ce résultat ?",
+          "options": [
+            "Toutes les hypothèses psychanalytiques relatives aux processus inconscients sont réfutées.",
+            "Une explication attentionnelle liée à la tâche, sans soutien particulier à une interprétation de l'écart par un conflit.",
+            "Des écarts mnésiques identiques prouvent un conflit inconscient."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une seule étude ne peut réfuter toutes les hypothèses d'une tradition.",
+            "L'expérience teste une hypothèse cognitive délimitée ; un mécanisme conflictuel nécessite ses propres données.",
+            "Le résultat n'identifie pas un mécanisme conflictuel."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_03",
+          "prompt": "Une interprétation clinique inspire l'hypothèse que des signaux émotionnellement significatifs influencent l'attention. Comment une étude cognitive peut-elle contribuer ?",
+          "options": [
+            "Considérer toute erreur de mémoire comme une confirmation de l'interprétation initiale.",
+            "Remplacer une hypothèse vérifiable par le jugement du chercheur sur les motivations inconscientes du participant.",
+            "Opérationnaliser indépendamment la signification émotionnelle, formuler des prédictions distinctes pour les explications concurrentes et tester l'attention et la mémoire."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une erreur peut résulter de plusieurs processus.",
+            "L'interprétation du chercheur n'est pas une confirmation empirique indépendante.",
+            "L'interprétation peut inspirer un test, mais le mécanisme proposé doit être distingué des autres explications."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -3941,6 +4159,23 @@
           ],
           "source_module_id": "fordypning_trekk",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_transfer_02",
+          "prompt": "Un modèle factoriel rend bien compte des réponses d'étudiants. Un nouvel échantillon d'adultes présente un profil différent. Quelle est la prochaine étape scientifique ?",
+          "options": [
+            "Examiner si la structure des traits et les propriétés de mesure se reproduisent dans le nouvel échantillon.",
+            "Appliquer aux adultes la classification des étudiants sans nouvelle évaluation.",
+            "Interpréter l'écart comme une absence de traits de personnalité chez les adultes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le modèle doit être évalué à partir des nouvelles données et des propriétés de l'instrument.",
+            "Un résultat antérieur n'est pas automatiquement valable dans un autre échantillon.",
+            "Une structure factorielle différente peut avoir d'autres explications que l'absence de traits."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -3959,6 +4194,98 @@
             "Reconsidérez les limites de l’étude. Les différences peuvent refléter les conditions de mesure et la situation ; des résultats limités exigent d’autres mises à l’épreuve."
           ],
           "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_02",
+          "prompt": "L'autodescription du caractère consciencieux d'un participant diffère des évaluations de ses collègues. Quelle analyse est la plus informative ?",
+          "options": [
+            "Considérer automatiquement la moyenne des collègues comme exacte.",
+            "Rejeter l'autoévaluation dans toutes les études de personnalité.",
+            "Examiner les perspectives d'évaluation, les situations et les propriétés de mesure avant d'interpréter l'écart."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un jugement majoritaire n'est pas nécessairement plus valide.",
+            "Un désaccord isolé n'invalide pas toute la méthode.",
+            "Différents informateurs peuvent observer différents aspects des comportements liés aux traits."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_03",
+          "prompt": "Deux modèles de traits s'ajustent presque aussi bien aux mêmes données de questionnaire. Comment approfondir l'étude de leur utilité ?",
+          "options": [
+            "Tester les modèles dans de nouveaux échantillons et à l'aide d'indicateurs comportementaux indépendants et pertinents.",
+            "Choisir le modèle comportant le plus de dimensions sans autre évaluation.",
+            "Considérer les dimensions des deux modèles comme des entités biologiques directement observées."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La réplication et les critères externes peuvent distinguer empiriquement les modèles.",
+            "Le nombre de dimensions ne détermine pas à lui seul l'utilité du modèle.",
+            "Les dimensions de traits décrivent théoriquement des régularités observées."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_trekk_comparison_01",
+          "prompt": "Une étude sur la coopération observe des différences individuelles entre situations ainsi qu'un effet de l'attribution aléatoire des groupes. Quelle synthèse est la plus précise ?",
+          "options": [
+            "Un effet d'appartenance groupale rend inutile la mesure des traits.",
+            "Les différences individuelles prouvent que l'effet groupal expérimental résulte de la personnalité.",
+            "Le modèle à cinq facteurs peut décrire des différences individuelles relativement stables, tandis que la théorie de l'identité sociale peut éclairer l'effet de la condition groupale."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les effets situationnels n'excluent pas les différences individuelles stables.",
+            "Une association avec les traits n'explique pas automatiquement l'effet de l'attribution aléatoire des groupes.",
+            "Les niveaux explicatifs individuel et situationnel peuvent se compléter."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_02",
+          "prompt": "Une expérience montre que l'attribution des groupes modifie la répartition de points, même chez des participants aux profils de traits similaires. Que montre directement ce résultat ?",
+          "options": [
+            "Une différence liée à la situation qui ne s'explique pas directement par les traits mesurés.",
+            "Aucun trait ne peut influencer une quelconque forme de coopération.",
+            "L'attribution groupale a nécessairement modifié les traits stables des participants."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Le contrôle des traits mesurés limite une explication concurrente de l'effet groupal.",
+            "Un effet groupal n'exclut pas les différences individuelles.",
+            "Une modification de la répartition des points ne mesure pas directement un changement de personnalité."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_03",
+          "prompt": "Un chercheur veut savoir si l'extraversion et la force de l'identification groupale prédisent conjointement la participation à une tâche commune. Comment combiner les modèles ?",
+          "options": [
+            "Fusionner extraversion et identification en un score sans examiner ses propriétés de mesure.",
+            "Mesurer séparément les deux dimensions, enregistrer la participation dans des conditions comparables et tester les associations indépendantes et conditionnelles.",
+            "Utiliser l'appartenance groupale comme indicateur direct de l'extraversion."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une fusion peut masquer des processus théoriquement distincts.",
+            "Des mesures séparées permettent de tester les interactions entre différences individuelles et appartenance groupale.",
+            "L'appartenance groupale ne constitue pas une mesure de trait."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
