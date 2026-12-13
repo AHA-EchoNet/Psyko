@@ -10512,6 +10512,151 @@
         "En slik individuell slutning er ikke dokumentert av pulsmålet alene."
       ]
     }
+  },
+  {
+    "id": "dunlosky2013",
+    "authors": "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan og Daniel T. Willingham",
+    "year": 2013,
+    "title": "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+    "field": "Læringspsykologi",
+    "journal": "Psychological Science in the Public Interest, 14(1), 4–58",
+    "doi": "10.1177/1529100612453266",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+    "verification": "PubMed-bibliografi og tidsskriftets artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke studieteknikker har støtte på tvers av læringsbetingelser og elevgrupper?",
+    "method": "Forskningsoversikt som vurderer ti læringsteknikker etter evidens og generaliserbarhet på tvers av oppgaver, læringsbetingelser og utfall.",
+    "finding": "Øvingsprøver og fordelt øving fikk høy vurdering av anvendelighet; flere andre teknikker hadde mer avgrenset eller usikkert evidensgrunnlag.",
+    "limits": "En høy vurdering av anvendelighet betyr ikke at teknikken er best for alle mål. Tidspunkt, forkunnskaper, kvalitet på oppgavene og kontekst har betydning.",
+    "quiz": {
+      "prompt": "Hvorfor vurderes en læringsteknikks generaliserbarhet, ikke bare resultatet i ett eksperiment?",
+      "options": [
+        "Fordi læringsmål, oppgaver og elever kan variere.",
+        "Fordi ett eksperiment alltid er ugyldig.",
+        "Fordi alle læringsteknikker har samme effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekt og anvendelighet avhenger av kontekst.",
+        "Et enkelt eksperiment kan gi avgrenset evidens.",
+        "Teknikkene har ulike evidensgrunnlag."
+      ]
+    }
+  },
+  {
+    "id": "black1998",
+    "authors": "Paul Black og Dylan Wiliam",
+    "year": 1998,
+    "title": "Assessment and Classroom Learning",
+    "field": "Pedagogisk psykologi",
+    "journal": "Assessment in Education: Principles, Policy & Practice, 5(1), 7–74",
+    "doi": "10.1080/0969595980050102",
+    "source": "https://doi.org/10.1080/0969595980050102",
+    "verification": "Tidsskriftets bibliografiske post og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan vurdering i klasserommet bidra til videre læring?",
+    "method": "Litteraturgjennomgang av formativ vurdering, elevens selvvurdering, lærerens tilbakemeldingsstrategier og undervisningspraksis.",
+    "finding": "Oversikten fant støtte for at vurderingsinformasjon brukt til å tilpasse undervisning og læring kan fremme læringsutbytte.",
+    "limits": "Intervensjonene er heterogene. Formativ vurdering kan ikke reduseres til hyppig testing, og effekten avhenger av hvordan informasjon faktisk brukes.",
+    "quiz": {
+      "prompt": "Hva gjør en vurdering formativ i denne sammenhengen?",
+      "options": [
+        "At den alltid gir en tallkarakter.",
+        "At informasjon fra vurderingen brukes til å forbedre videre undervisning eller læring.",
+        "At den bare gis på slutten av semesteret."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Karakteren alene er ikke det avgjørende.",
+        "Dette er den sentrale funksjonen.",
+        "Tidspunktet alene definerer ikke funksjonen."
+      ]
+    }
+  },
+  {
+    "id": "ehri2001",
+    "authors": "Linnea C. Ehri, Simone R. Nunes, Steven A. Stahl og Dale M. Willows",
+    "year": 2001,
+    "title": "Systematic Phonics Instruction Helps Students Learn to Read: Evidence from the National Reading Panel’s Meta-Analysis",
+    "field": "Leseutvikling",
+    "journal": "Review of Educational Research, 71(3), 393–447",
+    "doi": "10.3102/00346543071003393",
+    "source": "https://journals.sagepub.com/doi/abs/10.3102/00346543071003393",
+    "verification": "Tidsskriftets sammendrag, ERIC EJ648242 og National Reading Panel kontrollert.",
+    "question": "Hvordan påvirker systematisk undervisning i bokstav–lyd-forbindelser tidlig leseutvikling?",
+    "method": "Metaanalyse av 66 sammenligninger mellom tiltak og kontroll fra 38 eksperimenter, med systematisk lydmetode sammenlignet med usystematisk eller ingen slik undervisning.",
+    "finding": "Systematisk undervisning ga bedre resultater i flere leserelaterte ferdigheter enn kontrollbetingelsene; resultatene varierte med alder og utfall.",
+    "limits": "Mye av evidensen gjelder engelskspråklig lesing. Avkoding er ikke identisk med leseforståelse; ordforråd, språkforståelse, tekstarbeid og språkets ortografi må også vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor bør avkoding og leseforståelse vurderes separat?",
+      "options": [
+        "Fordi avkoding aldri er relevant for forståelse.",
+        "Fordi metaanalysen viser at alle språk har identisk ortografi.",
+        "Fordi de er beslektede, men forskjellige ferdigheter som kan påvirkes ulikt av undervisningen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avkoding er relevant, men ikke tilstrekkelig.",
+        "Språksystemer varierer.",
+        "Separate mål gir mer presise slutninger."
+      ]
+    }
+  },
+  {
+    "id": "ashcraft2001",
+    "authors": "Mark H. Ashcraft og Elizabeth P. Kirk",
+    "year": 2001,
+    "title": "The relationships among working memory, math anxiety, and performance",
+    "field": "Matematikkangst",
+    "journal": "Journal of Experimental Psychology: General, 130(2), 224–237",
+    "doi": "10.1037/0096-3445.130.2.224",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11409101/",
+    "verification": "PubMed-sammendrag og OpenAIRE-bibliografi kontrollert; eldre dobbelskråstrek-DOI normalisert.",
+    "question": "Hvordan henger matematikkangst sammen med arbeidsminne og prestasjon under regneoppgaver?",
+    "method": "Eksperimentelle oppgaver sammenlignet personer med ulik grad av matematikkangst, blant annet hoderegning under samtidig minnebelastning.",
+    "finding": "Høy matematikkangst var forbundet med lavere arbeidsminnespenn i relevante oppgaver og flere feil og langsommere svar under samtidig belastning.",
+    "limits": "Angstnivå ble ikke tilfeldig tildelt. Sammenhenger kan påvirkes av ferdigheter, tidligere erfaringer og andre faktorer. Resultatene innebærer ikke at en person med matematikkangst har varig lav arbeidsminnekapasitet.",
+    "quiz": {
+      "prompt": "Hva kan langsommere regning under samtidig minnebelastning bidra til å undersøke?",
+      "options": [
+        "Om matematikkangst henger sammen med situasjonsavhengig belastning av arbeidsminnet.",
+        "Om alle personer med matematikkangst har en permanent kognitiv svikt.",
+        "Om matematikkferdigheter er uforanderlige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oppgaven belyser prestasjon under spesifikke betingelser.",
+        "En slik individuell diagnose følger ikke.",
+        "Ferdigheter kan utvikles."
+      ]
+    }
+  },
+  {
+    "id": "zimmerman2002",
+    "authors": "Barry J. Zimmerman",
+    "year": 2002,
+    "title": "Becoming a Self-Regulated Learner: An Overview",
+    "field": "Selvregulert læring",
+    "journal": "Theory Into Practice, 41(2), 64–70",
+    "doi": "10.1207/s15430421tip4102_2",
+    "source": "https://eric.ed.gov/?id=EJ656632",
+    "verification": "ERIC-sammendrag og tidsskriftets DOI-post kontrollert; teoretisk oversikt, ikke en enkelt intervensjonsstudie.",
+    "question": "Hvordan kan elever styre egen læring gjennom mål, strategier, overvåking og refleksjon?",
+    "method": "Teoretisk forskningsoversikt over selvreguleringsprosesser og pedagogiske måter å støtte selvstendig læring.",
+    "finding": "Modellen beskriver selvregulering som en dynamisk prosess med forberedelse, utførelse og refleksjon som kan informere neste læringssyklus.",
+    "limits": "En oversiktsmodell etablerer ikke i seg selv en bestemt tiltakseffekt. Strategienes egnethet varierer med oppgaven, læringsmiljøet og elevens forutsetninger.",
+    "quiz": {
+      "prompt": "Hva skiller en syklisk selvreguleringsmodell fra en fast læringsplan?",
+      "options": [
+        "At mål ikke kan endres etter erfaring.",
+        "At erfaringer og evaluering kan brukes til å justere neste læringsforsøk.",
+        "At refleksjon erstatter all faglig øving."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvregulering innebærer nettopp justering.",
+        "Dette beskriver tilbakekoblingen i modellen.",
+        "Refleksjon støtter, men erstatter ikke, øving."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
