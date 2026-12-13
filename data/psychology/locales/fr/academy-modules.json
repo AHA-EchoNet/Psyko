@@ -6200,6 +6200,23 @@
           ],
           "source_module_id": "fordypning_kognisjon",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_transfer_02",
+          "prompt": "Dans une tâche de recherche visuelle, le temps de réaction augmente lorsque les signes se ressemblent. Que faut-il également enregistrer pour évaluer les performances ?",
+          "options": [
+            "Uniquement la réaction la plus rapide de toute l'expérience.",
+            "L'exactitude dans les mêmes conditions, afin d'étudier le compromis entre vitesse et erreurs.",
+            "L'opinion des participants sur le modèle qui doit être correct."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Une seule réponse rapide ne décrit pas la distribution des performances.",
+            "Le temps de réaction et l'exactitude peuvent ensemble éclairer les exigences de la tâche.",
+            "Les préférences théoriques des participants ne remplacent pas les données de performance."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6218,6 +6235,98 @@
             "Reconsidérez les limites de l’étude. Un bon ajustement ne montre pas à lui seul que le modèle produit de meilleures prédictions nouvelles."
           ],
           "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_02",
+          "prompt": "Un modèle prédit correctement le temps de réaction moyen, mais prévoit un profil d'erreurs différent de celui observé. Que doit faire le chercheur ?",
+          "options": [
+            "Écarter les erreurs puisque le temps de réaction moyen correspond aux prédictions.",
+            "Considérer cet écart comme une difficulté pour le modèle et étudier les explications possibles.",
+            "Conclure que le modèle est confirmé pour tous les types de tâches."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La présentation sélective des résultats peut masquer des écarts importants.",
+            "Un modèle de processus doit être évalué à partir de plusieurs résultats observés pertinents.",
+            "Un indicateur correctement prédit n'établit pas une validité générale."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_03",
+          "prompt": "Deux groupes obtiennent des scores de mémoire différents, mais ont reçu des consignes formulées différemment. Quelle conclusion est la plus défendable ?",
+          "options": [
+            "L'écart résulte nécessairement d'une différence durable de capacité mnésique générale.",
+            "Les consignes sont sans importance si le test porte le même nom.",
+            "Plusieurs processus liés à la tâche peuvent expliquer l'écart ; il faut examiner la compréhension des consignes avant de tirer des conclusions générales sur les capacités."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une seule tâche ne justifie pas une conclusion aussi générale sur les capacités.",
+            "Un nom de test identique ne garantit pas des conditions identiques.",
+            "Les consignes et leur compréhension peuvent influencer les scores observés."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognisjon_comparison_01",
+          "prompt": "Une action est répétée plus souvent après une modification de ses conséquences. Un chercheur veut également étudier les attentes du participant. Comment les théories se complètent-elles ?",
+          "options": [
+            "L'analyse opérante étudie les conditions de conséquence et la fréquence des actions, tandis que la psychologie cognitive peut tester des hypothèses sur les attentes.",
+            "Une modification de fréquence établit sans ambiguïté les représentations mentales du participant.",
+            "Un modèle cognitif rend inutile l'enregistrement du comportement observable."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Les actions observables et les processus intermédiaires hypothétiques nécessitent des indicateurs pertinents.",
+            "Un même profil d'action peut correspondre à plusieurs modèles d'attentes.",
+            "Les modèles cognitifs doivent également être confrontés aux résultats observables."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_02",
+          "prompt": "Deux modèles d'apprentissage rendent compte de la même fréquence d'action. Seul un modèle cognitif précis prédit un certain profil d'erreurs lorsque les conditions changent, et ce profil est observé. Qu'est-ce qui est étayé ?",
+          "options": [
+            "Toutes les théories cognitives sont ainsi démontrées.",
+            "Toute analyse opérante est réfutée parce qu'un modèle particulier n'a pas prédit le profil.",
+            "La prédiction spécifique du modèle cognitif par rapport au modèle concurrent étudié."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Les données concernent un modèle et une tâche particuliers.",
+            "Un résultat peut remettre en question un modèle sans réfuter toute une tradition.",
+            "Une prédiction discriminante renforce un modèle délimité face à un concurrent précis."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_03",
+          "prompt": "Une expérience examine si les conditions de conséquence modifient les attentes et si celles-ci contribuent aux choix dans de nouvelles situations. Que faut-il enregistrer ?",
+          "options": [
+            "Les conditions de conséquence, la fréquence des actions, des indicateurs indépendants des attentes et les performances aux nouvelles tâches, en contrôlant les autres explications.",
+            "Uniquement le nombre de réponses correctes, considéré comme mesure directe des attentes.",
+            "Uniquement les descriptions des attentes, sans enregistrer les actions."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La synthèse relie les conditions opérantes à une hypothèse cognitive vérifiable.",
+            "La fréquence comportementale peut correspondre à plusieurs modèles d'attentes.",
+            "Sans données comportementales, le lien avec l'action est difficile à tester."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6382,6 +6491,23 @@
           ],
           "source_module_id": "fordypning_humanisme",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_transfer_02",
+          "prompt": "Lors d'entretiens, plusieurs participants décrivent une relation d'aide comme porteuse de sens. Une équipe veut examiner si une condition relationnelle précise influence les résultats. Que faut-il ?",
+          "options": [
+            "Une nouvelle formulation de la même théorie sans nouvelles observations.",
+            "Un comptage des citations positives qui établirait à lui seul la causalité.",
+            "Un dispositif de recherche spécifique examinant la condition relationnelle et les résultats pertinents."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Une théorie seule ne démontre pas l'effet d'une condition.",
+            "Les déclarations positives peuvent être précieuses sans établir la causalité.",
+            "Les entretiens éclairent le sens vécu ; une étude spécifique est nécessaire pour étayer un effet."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6400,6 +6526,98 @@
             "Les témoignages sur l’expérience et les études d’efficacité répondent à des questions différentes."
           ],
           "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_02",
+          "prompt": "Un projet utilise la participation à une activité comme seul indicateur du sens personnel. Quelle est la principale limite de mesure ?",
+          "options": [
+            "La participation peut avoir plusieurs motivations ; le sens ressenti nécessite des indicateurs propres et pertinents.",
+            "La participation prouve nécessairement que l'activité est perçue comme porteuse de sens.",
+            "Le sens personnel ne peut être étudié empiriquement d'aucune manière."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La perspective humaniste met l'accent sur l'expérience, qui ne peut être déduite sans ambiguïté de l'action.",
+            "Les personnes peuvent participer pour des raisons différentes.",
+            "Les entretiens et d'autres méthodes justifiées peuvent éclairer le sens."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_03",
+          "prompt": "Une étude observe que plusieurs personnes recherchent l'appartenance à un groupe alors que leurs besoins matériels sont insuffisamment satisfaits. Comment évaluer ce résultat face à une hiérarchie rigide des besoins ?",
+          "options": [
+            "Comme preuve que les êtres humains n'ont pas de besoins matériels.",
+            "Comme remise en question de l'hypothèse selon laquelle les besoins doivent toujours être satisfaits dans un ordre fixe.",
+            "Comme preuve que Rogers et Maslow ont développé des théories identiques."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La recherche d'appartenance n'exclut pas les besoins matériels.",
+            "Les besoins peuvent coexister ; un ordre universel rigide exige des données spécifiques.",
+            "Les deux perspectives étudient des phénomènes différents."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_humanisme_comparison_01",
+          "prompt": "Une intervention pédagogique augmente la participation, mais les élèves décrivent des expériences différentes quant au sens de l'activité. Quelle comparaison est pertinente ?",
+          "options": [
+            "Une participation accrue mesure intégralement le sens ressenti.",
+            "L'analyse comportementale peut étudier les nouvelles conditions d'action, tandis que la psychologie humaniste peut éclairer l'expérience et le sens pour les élèves.",
+            "L'expérience subjective rend la participation observable sans pertinence scientifique."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La participation peut avoir plusieurs motivations.",
+            "L'action et l'expérience subjective sont des données distinctes qui peuvent se compléter.",
+            "Les deux types de données éclairent différents aspects de l'enseignement."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_02",
+          "prompt": "Une expérience pédagogique augmente la participation après modification des conséquences. Les entretiens ne montrent aucun changement net du sens ressenti. Quelle conclusion est la meilleure ?",
+          "options": [
+            "Une participation accrue implique nécessairement davantage de sens ressenti.",
+            "Un changement comportemental est observé, mais pas de changement correspondant dans l'expérience subjective étudiée.",
+            "L'absence de changement du sens réfute le changement comportemental enregistré."
+          ],
+          "correct": 1,
+          "feedback": [
+            "La participation peut avoir plusieurs motivations.",
+            "Les deux perspectives peuvent éclairer des résultats distincts dans une même situation.",
+            "Les données d'entretien et les données comportementales ne suivent pas nécessairement le même profil."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_03",
+          "prompt": "Une école veut examiner si une communication respectueuse et des retours sur la réalisation des tâches contribuent ensemble à l'engagement. Comment combiner les perspectives ?",
+          "options": [
+            "Interpréter toute augmentation de participation comme preuve de croissance personnelle.",
+            "Mesurer uniquement le respect ressenti et supposer que la fréquence des actions est ainsi connue.",
+            "Examiner les conditions concrètes d'apprentissage et les comportements, ainsi que les descriptions du sens, du respect et des relations par les élèves."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un changement comportemental ne mesure pas intégralement le développement ni le sens.",
+            "Le respect ressenti ne renseigne pas à lui seul sur la participation effective.",
+            "Les concepts humanistes liés à l'expérience et les indicateurs comportementaux peuvent fournir des informations complémentaires."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
@@ -6564,6 +6782,23 @@
           ],
           "source_module_id": "fordypning_emosjoner",
           "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_transfer_02",
+          "prompt": "Une expérience observe moins d'expressions émotionnelles visibles après une consigne de régulation. L'expérience déclarée par les participants reste inchangée. Comment interpréter ce résultat ?",
+          "options": [
+            "L'expression et l'expérience sont des résultats distincts, et le constat concerne les conditions étudiées.",
+            "Une expression visible réduite montre que l'émotion a disparu.",
+            "Une expérience déclarée inchangée signifie qu'aucun processus de régulation n'a pu avoir lieu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La régulation émotionnelle peut influencer différemment l'expression et l'expérience.",
+            "L'expression observable ne détermine pas à elle seule l'expérience émotionnelle.",
+            "L'expression peut changer sans modification des déclarations personnelles."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
         }
       ],
       "critical_questions": [
@@ -6582,6 +6817,98 @@
             "Reconsidérez les limites de l’étude. Des expressions similaires peuvent masquer des expériences différentes ; il faut donc conserver des mesures distinctes."
           ],
           "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_02",
+          "prompt": "Un chercheur interprète une activation physiologique accrue après une consigne de régulation comme preuve d'une émotion précise. Quelle objection est la plus importante ?",
+          "options": [
+            "Les mesures physiologiques sont toujours inutiles dans la recherche sur les émotions.",
+            "L'activation est identique à l'expression émotionnelle visible.",
+            "L'activation physiologique peut avoir plusieurs explications et doit être rapprochée d'autres mesures pertinentes."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ces mesures peuvent contribuer à l'analyse avec d'autres données.",
+            "La physiologie et l'expression visible constituent des résultats distincts.",
+            "Les réactions physiologiques ne sont pas des indicateurs univoques d'une expérience précise."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_03",
+          "prompt": "Une expérience utilisant des extraits de films montre un avantage de la réévaluation cognitive. Un chercheur recommande ensuite cette stratégie comme la meilleure dans toutes les situations sociales. Que manque-t-il ?",
+          "options": [
+            "Des données sur l'influence de la stratégie, des objectifs, du contexte culturel et de l'horizon temporel dans d'autres situations.",
+            "Un échantillon plus grand regardant exactement les mêmes extraits, comme seul complément nécessaire.",
+            "L'hypothèse qu'une expression moins visible signifie toujours une meilleure régulation."
+          ],
+          "correct": 0,
+          "feedback": [
+            "La généralisation exige d'examiner les conditions d'utilisation de la stratégie.",
+            "Un échantillon plus grand de la même tâche ne teste pas nécessairement d'autres contextes.",
+            "L'expression seule ne détermine pas la pertinence d'une stratégie."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_emosjoner_comparison_01",
+          "prompt": "Un salarié fictif bénéficie de davantage de temps pour une tâche et déclare moins d'inquiétude sans avoir utilisé de technique de régulation délibérée. Quelle distinction entre modèles importe ?",
+          "options": [
+            "La diminution de l'inquiétude prouve qu'il a utilisé une réévaluation cognitive délibérée.",
+            "La modification des exigences externes est sans pertinence pour les deux théories.",
+            "L'évaluation du stress peut éclairer la modification des exigences et des ressources, tandis que la régulation émotionnelle étudie les processus influençant l'évolution des émotions."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Un résultat seul n'établit pas un processus de régulation précis.",
+            "Les deux perspectives peuvent étudier le rôle de la situation.",
+            "Une émotion peut évoluer avec les conditions situationnelles sans qu'une stratégie active précise soit démontrée."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_02",
+          "prompt": "Une expérience réduit les exigences objectives d'une tâche pour un groupe et donne à un autre groupe une consigne de réévaluation. Les deux déclarent moins d'inquiétude. Que montre cette comparaison ?",
+          "options": [
+            "Un même résultat émotionnel peut correspondre à différents processus situationnels et de régulation ; les mécanismes nécessitent des mesures propres.",
+            "Les deux groupes ont nécessairement utilisé la même stratégie délibérée de régulation.",
+            "La modification des exigences situationnelles est sans pertinence puisque l'inquiétude a diminué dans les deux groupes."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Une évolution similaire de l'expérience n'identifie pas nécessairement un mécanisme identique.",
+            "Une diminution de l'inquiétude ne démontre pas en elle-même une réévaluation délibérée.",
+            "La modification des exigences est une condition pertinente dans le modèle d'évaluation du stress."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_03",
+          "prompt": "Comment tester si une consigne de réévaluation influence différemment les émotions lorsque les exigences effectives du travail sont élevées ou faibles ?",
+          "options": [
+            "Donner la consigne uniquement au groupe soumis à de faibles exigences.",
+            "Faire varier indépendamment les exigences et la consigne, puis mesurer les exigences perçues, les ressources, les émotions déclarées et d'autres réponses pertinentes.",
+            "Mesurer uniquement les expressions émotionnelles visibles et les considérer comme une mesure complète de tous les processus."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Des conditions confondues empêchent de distinguer clairement les effets.",
+            "Le dispositif permet d'étudier les interactions entre exigences situationnelles, évaluation et régulation.",
+            "L'expression, l'expérience subjective et les exigences évaluées sont des indicateurs distincts."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
