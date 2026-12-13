@@ -952,6 +952,18 @@ for(const [name,engine,options] of [
     await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rth-proof]').count(),1);
     assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchTheoryStatus().passed),true);
     await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-theory]').innerText(),/Teoriutviklingsmerke oppnådd/);
+    await page.locator('[data-open-research-library]').click();assert.ok(await page.locator('[data-rlb-exam]').isDisabled());
+    assert.equal(await page.locator('[data-rlb-entry]').count(),5);await page.locator('[data-rlb-query]').fill('Karpicke');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-query]').fill('');
+    await page.locator('[data-rlb-field]').selectOption('Hukommelsespsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),2);await page.locator('[data-rlb-field]').selectOption('all');
+    for(const [id,key] of [['asch1956',0],['tversky1974',1],['loftus1974',2],['roediger2006',0],['osc2015',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/5 av 5/);
+    await page.locator('[data-rlb-exam]').click();const libraryForm=page.locator('#academy-exam-form');
+    assert.equal(await libraryForm.locator('[data-exam-question]').count(),9);await libraryForm.locator('[data-question-all]').click();
+    for(let i=0;i<9;i++)await libraryForm.locator('input[name="exam_'+i+'"][value="'+(i%3)+'"]').check();
+    await libraryForm.locator('button[type="submit"]').click();assert.match(await page.locator('[data-exam-pass]').innerText(),/Forskningsprøven er bestått og lagret/);
+    await page.locator('[data-exam-list]').click();assert.equal(await page.locator('[data-rlb-proof]').count(),1);
+    assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchLibraryStatus().passed),true);
+    await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-library]').innerText(),/Forskningsbibliotekmerke oppnådd/);
    await page.evaluate(before=>localStorage.setItem(window.PsychologyRoom.storageKeys.sessions,before),atlasBefore);
    await page.locator('[data-psych-back="academy"]').click();
    await page.locator('[data-open-specializations]').click();
