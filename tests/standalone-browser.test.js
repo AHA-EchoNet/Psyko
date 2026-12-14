@@ -147,14 +147,14 @@ for(const [name,engine,options] of [
      await page.locator('[data-psych-nav="'+section+'"]').click();
      const count=await page.locator(selector).count();
      assert.ok(count>0);
-     const query=page.locator('#psyko-directory-query');
+     const query=page.locator(section==='phenomena'?'#psyko-atlas-query':'#psyko-directory-query');
      const title=await page.locator(selector).first().locator('strong').innerText();
      await query.fill(title);
      assert.ok(await page.locator(selector+':visible').count()>0);
      assert.ok(await page.locator(selector).first().isVisible());
      await query.fill('zzzzunmatchedsynthetic');
      assert.equal(await page.locator(selector+':visible').count(),0);
-     assert.match(await page.locator('#psyko-directory-count').innerText(),/^0 av /);
+     assert.match(await page.locator(section==='phenomena'?'#psyko-atlas-count':'#psyko-directory-count').innerText(),/^0 av /);
      await query.clear();
      assert.equal(await page.locator(selector+':visible').count(),count);
    }
@@ -1786,7 +1786,18 @@ for(const [name,engine,options] of [
    await page.locator('.psyko-portals [data-psyko-room="0"]').click();
    assert.equal(await page.locator('.psyko-knowledge-map [data-workspace-id]').count(),6);
    await page.locator('[data-workspace-id="phenomena"]').click();
-   assert.equal(await page.locator('[data-phenomenon-id]').count(),26);
+   const atlas=JSON.parse(await fs.readFile(path.join(root,'data/psychology/psychology_phenomena.json'),'utf8'));
+    assert.equal(await page.locator('[data-phenomenon-id]').count(),atlas.phenomena.length);
+    assert.equal(await page.locator('[data-effect-group]').count(),atlas.effect_groups.length+1);
+    await page.locator('[data-effect-group="memory"]').click();
+    assert.equal(await page.locator('[data-effect-group="memory"]').getAttribute('aria-pressed'),'true');
+    assert.equal(await page.locator('[data-phenomenon-id]').count(),atlas.phenomena.filter(p=>p.effect_group==='memory').length);
+    await page.locator('#psyko-atlas-query').fill('Zeigarnik effect');
+    assert.equal(await page.locator('[data-phenomenon-id]').count(),1);
+    await page.locator('[data-phenomenon-id="zeigarnik_effect"]').click();
+    assert.ok(await page.getByRole('heading',{name:'Forskningsgrunnlag og begrensninger'}).isVisible());
+    await page.locator('[data-atlas-related="ovsiankina_effect"]').click();
+    assert.ok(await page.getByRole('heading',{name:'Ovsiankina-effekten',exact:true}).isVisible());
    await open();
    await page.locator('.psyko-portals [data-psyko-room="1"]').click();
    assert.equal(await page.locator('[data-activity-id]').count(),6);
