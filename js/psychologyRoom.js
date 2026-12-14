@@ -11817,6 +11817,151 @@
         "Intensjon garanterer ikke at handling er mulig."
       ]
     }
+  },
+  {
+    "id": "kutas2011",
+    "authors": "Marta Kutas og Kara D. Federmeier",
+    "year": 2011,
+    "title": "Thirty Years and Counting: Finding Meaning in the N400 Component of the Event-Related Brain Potential (ERP)",
+    "field": "Språkpsykologi",
+    "journal": "Annual Review of Psychology, 62, 621–647",
+    "doi": "10.1146/annurev.psych.093008.131123",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20809790/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan hendelsesrelaterte elektriske hjerneresponser bidra til å forstå bearbeiding av mening?",
+    "method": "Narrativ forskningsoversikt over oppdagelse, karakterisering og anvendelse av N400 på språklige og ikke-språklige stimuli.",
+    "finding": "N400-amplituden varierer systematisk med semantisk kontekst og andre forhold ved meningsbearbeidingen. Responsen forekommer også ved ikke-språklige stimuli og belyser samspillet mellom innkommende informasjon og eksisterende kunnskap.",
+    "limits": "N400 er ikke et entydig mål på én isolert mental prosess. Alternative teoretiske fortolkninger og forskjeller i eksperimentelle betingelser må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor bør N400 ikke tolkes som en ren indikator på grammatisk feil?",
+      "options": [
+        "Responsen er knyttet til meningsbearbeiding på tvers av ulike stimulustyper.",
+        "N400 forekommer bare når grammatikk er feil.",
+        "N400 måler direkte en persons intelligens."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oversikten dokumenterer følsomhet for semantisk kontekst og ulike stimuli.",
+        "Responsen er ikke begrenset til grammatiske avvik.",
+        "Et hendelsesrelatert potensial er ikke en intelligenstest."
+      ]
+    }
+  },
+  {
+    "id": "lehtonen2018",
+    "authors": "Minna Lehtonen, Anna Soveri, Aini Laine, Janica Järvenpää, Angela de Bruin og Jan Antfolk",
+    "year": 2018,
+    "title": "Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review",
+    "field": "Tospråklighetsforskning",
+    "journal": "Psychological Bulletin, 144(4), 394–425",
+    "doi": "10.1037/bul0000142",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29494195/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Nyere metaanalyse (2020), DOI 10.3389/fpsyg.2020.01458, kontrollert som kontekst.",
+    "question": "Har tospråklige voksne systematisk bedre eksekutive funksjoner enn enspråklige voksne?",
+    "method": "Metaanalyse av 891 effektstørrelser fra 152 studier av voksne, med upubliserte data, moderatoranalyser og justering for publikasjonsbias.",
+    "finding": "Små fordeler på enkelte eksekutive mål før biasjustering forsvant etter justering. En liten ulempe i verbal flyt ble observert. Resultatene ga ikke systematisk støtte for en generell fordel i kognitiv kontroll hos voksne.",
+    "limits": "Biasjusteringer bygger på antakelser. En nyere oversikt viser mulig oppgave- og aldersavhengighet. Funnene gjelder ikke alle språklige ferdigheter, barn eller individuelle fordeler ved flerspråklighet.",
+    "quiz": {
+      "prompt": "Hva innebærer det at den observerte fordelen forsvant etter justering for publikasjonsbias?",
+      "options": [
+        "At det er skadelig å lære flere språk.",
+        "At den generelle fordelen i eksekutive funksjoner ikke hadde robust støtte i denne analysen.",
+        "At tospråklige og enspråklige alltid er identiske på alle mål."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien gir ikke grunnlag for en slik slutning.",
+        "Dette skiller evidensens robusthet fra en universell påstand.",
+        "Manglende systematisk støtte etablerer ikke identiske individuelle resultater."
+      ]
+    }
+  },
+  {
+    "id": "castles2018",
+    "authors": "Anne Castles, Kathleen Rastle og Kate Nation",
+    "year": 2018,
+    "title": "Ending the Reading Wars: Reading Acquisition From Novice to Expert",
+    "field": "Lesepsykologi",
+    "journal": "Psychological Science in the Public Interest, 19(1), 5–51",
+    "doi": "10.1177/1529100618772271",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29890888/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. PubMed registrerer en publisert rettelse (DOI 10.1177/1529100618786959).",
+    "question": "Hvilke ferdigheter og læringsprosesser understøtter utviklingen fra begynnerlesing til flytende ordgjenkjenning og tekstforståelse?",
+    "method": "Pedagogisk orientert forskningsoversikt over alfabetiske ferdigheter, ordgjenkjenning og tekstforståelse.",
+    "finding": "Systematisk kunnskap om bokstav–lyd-forbindelser er sentral i tidlig lesing i alfabetiske skriftsystemer som engelsk, men utvikling av avansert lesing krever også språkforståelse og andre kunnskaper og ferdigheter.",
+    "limits": "Oversikten er ikke én intervensjonsstudie med en felles effektstørrelse. Skriftsystemer og undervisningsbehov varierer; funn om engelsk må ikke overføres ukritisk til andre språk.",
+    "quiz": {
+      "prompt": "Hvorfor er avkoding alene ikke tilstrekkelig for avansert leseforståelse?",
+      "options": [
+        "Fordi avkoding er irrelevant.",
+        "Fordi alle skriftsystemer er identiske.",
+        "Fordi forståelse også avhenger av språk, kunnskap og meningskonstruksjon."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avkoding er en viktig forutsetning for mange lesere.",
+        "Skriftsystemer har forskjellige egenskaper.",
+        "Dette gjenspeiler oversiktens brede utviklingsperspektiv."
+      ]
+    }
+  },
+  {
+    "id": "graham2007",
+    "authors": "Steve Graham og Dolores Perin",
+    "year": 2007,
+    "title": "A Meta-Analysis of Writing Instruction for Adolescent Students",
+    "field": "Skrivepsykologi",
+    "journal": "Journal of Educational Psychology, 99(3), 445–476",
+    "doi": "10.1037/0022-0663.99.3.445",
+    "source": "https://asu.elsevierpure.com/en/publications/a-meta-analysis-of-writing-instruction-for-adolescent-students/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Universitetsregister og ERIC-bibliografi kontrollert.",
+    "question": "Hvilke skrivepedagogiske tiltak er forbundet med bedre tekstkvalitet blant elever på 4.–12. klassetrinn?",
+    "method": "Metaanalyse av eksperimentelle og kvasieksperimentelle undersøkelser; 123 dokumenter med 154 effektstørrelser for tekstkvalitet.",
+    "finding": "Strategiundervisning og oppsummering hadde begge en vektet gjennomsnittlig effektstørrelse på 0,82. Elevsamarbeid hadde 0,75 og konkrete tekstmål 0,70.",
+    "limits": "Tiltak, kontrollbetingelser og utvalg varierer. Effektstørrelsene er ikke prosentvis forbedring, og rangeringen er ikke en direkte randomisert sammenligning av alle metodene.",
+    "quiz": {
+      "prompt": "Hva betyr en standardisert effektstørrelse på 0,82 her?",
+      "options": [
+        "En standardisert gjennomsnittsforskjell i tekstkvalitet, ikke 82 prosent forbedring.",
+        "At alle elever skrev 82 prosent bedre.",
+        "At metoden er best i alle undervisningskontekster."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en korrekt fortolkning av effektstørrelsens enhet.",
+        "Effektstørrelsen er ikke et individuelt prosentmål.",
+        "Ulike studier og kontekster gjør en universell rangering uforsvarlig."
+      ]
+    }
+  },
+  {
+    "id": "adler2016",
+    "authors": "Jonathan M. Adler, Jennifer Lodi-Smith, Frederick L. Philippe og Iliane Houle",
+    "year": 2016,
+    "title": "The Incremental Validity of Narrative Identity in Predicting Well-Being: A Review of the Field and Recommendations for the Future",
+    "field": "Narrativ psykologi",
+    "journal": "Personality and Social Psychology Review, 20(2), 142–175",
+    "doi": "10.1177/1088868315585068",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25968138/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan målinger av narrativ identitet bidra med informasjon om velvære utover personlighetstrekk og situasjonsvariabler?",
+    "method": "Teoretisk forankret forskningsoversikt som organiserer narrative variabler i motivasjon, affekt, integrerende mening og strukturelle egenskaper.",
+    "finding": "Oversikten finner støtte for at særlig motivasjonstemaer, følelsesmessige temaer og integrerende mening kan gi supplerende informasjon om samtidig og senere velvære.",
+    "limits": "Inkrementell prediksjon er ikke i seg selv årsaksevidens. Målemetoder og fortellingers kulturelle rammer varierer; ingen bestemt fortellingsform er universelt optimal.",
+    "quiz": {
+      "prompt": "Hva innebærer inkrementell validitet i denne sammenhengen?",
+      "options": [
+        "At personlighetstrekk ikke har betydning.",
+        "At narrative variabler kan gi ytterligere prediktiv informasjon utover andre mål.",
+        "At enhver livsfortelling fører til bedre psykisk helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Andre variabler kan fremdeles være relevante.",
+        "Dette beskriver merverdien ved å inkludere narrative mål.",
+        "Prediktive sammenhenger dokumenterer ikke en universell behandlingseffekt."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
