@@ -363,3 +363,21 @@ test('academic overview derives progress without new storage or false exam compl
   assert.equal(r.chapterCount,6);assert.deepEqual(r.recent.map(x=>x.id),ids.slice(0,i).reverse().slice(0,3));
  }
 });
+
+
+test('phenomenon atlas has unique IDs, valid effect groups and complete draft examples',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const groups=new Set(atlas.effect_groups.map(g=>g.id));
+ assert.equal(groups.size,atlas.effect_groups.length);
+ assert.ok(groups.size>=14);
+ const ids=new Set(atlas.phenomena.map(p=>p.id));
+ assert.equal(ids.size,atlas.phenomena.length);
+ assert.ok(ids.size>=104);
+ for(const group of atlas.effect_groups)assert.ok(atlas.phenomena.some(p=>p.effect_group===group.id),group.id);
+ for(const p of atlas.phenomena){
+   assert.ok(groups.has(p.effect_group),p.id);
+   assert.ok(p.title&&p.short&&p.kind,p.id);
+   if(p.editorial_status){assert.ok(p.example&&p.reading_suggestion,p.id);assert.match(p.reading_suggestion,/^https:\/\//);}
+ }
+ for(const id of ['katastrofetanke','tankelesing','bekreftelsesbias','arbeidsminne','spotlight_effekten'])assert.ok(ids.has(id),id);
+});
