@@ -10802,6 +10802,151 @@
         "Sensitivitet bruker en annen nevner."
       ]
     }
+  },
+  {
+    "id": "berman2008",
+    "authors": "Marc G. Berman, John Jonides og Stephen Kaplan",
+    "year": 2008,
+    "title": "The Cognitive Benefits of Interacting With Nature",
+    "field": "Miljøpsykologi",
+    "journal": "Psychological Science, 19(12), 1207–1212",
+    "doi": "10.1111/j.1467-9280.2008.02225.x",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19121124/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan kontakt med naturmiljøer bidra til å gjenopprette styrt oppmerksomhet?",
+    "method": "To eksperimenter sammenlignet natur- og bymiljøer ved hjelp av gåturer eller bilder og kognitive oppmerksomhetsoppgaver.",
+    "finding": "Naturbetingelsene ga forbedringer i mål på styrt oppmerksomhet sammenlignet med bybetingelsene, i tråd med teorien om oppmerksomhetsrestaurering.",
+    "limits": "Avgrensede eksperimenter og kognitive mål etablerer ikke langtidseffekter eller klinisk behandlingseffekt. Naturmiljøer varierer.",
+    "quiz": {
+      "prompt": "Hva undersøkte eksperimentene direkte?",
+      "options": [
+        "Om kontakt med natur påvirket prestasjoner på bestemte oppmerksomhetsoppgaver.",
+        "Om alle psykiske lidelser kan behandles med natur.",
+        "Om bymiljøer alltid gir varig kognitiv skade."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er utfallene undersøkelsene belyser.",
+        "Klinisk behandling ble ikke etablert.",
+        "En slik generell og varig skade er ikke dokumentert."
+      ]
+    }
+  },
+  {
+    "id": "ulrich1984",
+    "authors": "Roger S. Ulrich",
+    "year": 1984,
+    "title": "View through a window may influence recovery from surgery",
+    "field": "Arkitekturpsykologi",
+    "journal": "Science, 224(4647), 420–421",
+    "doi": "10.1126/science.6143402",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6143402/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Henger utsikten fra et sykehusrom sammen med postoperativ restitusjon?",
+    "method": "Retrospektiv sammenligning av journaler fra 23 pasienter med naturutsikt og 23 matchede pasienter med utsikt mot en murvegg etter galleblæreoperasjon.",
+    "finding": "Gruppen med naturutsikt hadde kortere sykehusopphold etter operasjon, færre negative vurderinger i sykepleiernotater og brukte færre sterke smertestillende midler.",
+    "limits": "Lite, retrospektivt, matchet utvalg fra ett sykehus; ikke randomisert. Restkonfundering og begrenset generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor etablerer ikke undersøkelsen sikkert at utsikten forårsaket forskjellen?",
+      "options": [
+        "Fordi journaldata aldri kan gi forskningskunnskap.",
+        "Fordi retrospektiv matching ikke utelukker alle andre forklaringer.",
+        "Fordi alle pasienter hadde samme utsikt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Journaldata kan gi verdifull observasjonell evidens.",
+        "Uobserverte forskjeller kan fortsatt påvirke resultatet.",
+        "Gruppene hadde forskjellige utsiktsbetingelser."
+      ]
+    }
+  },
+  {
+    "id": "strayer2001",
+    "authors": "David L. Strayer og William A. Johnston",
+    "year": 2001,
+    "title": "Driven to Distraction: Dual-Task Studies of Simulated Driving and Conversing on a Cellular Telephone",
+    "field": "Trafikkpsykologi",
+    "journal": "Psychological Science, 12(6), 462–466",
+    "doi": "10.1111/1467-9280.00386",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11760132/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan telefonsamtaler svekke oppmerksomheten under kjøring selv uten håndholdt telefon?",
+    "method": "Eksperimenter med simulert kjøring og samtidige oppgaver, inkludert håndholdte og håndfrie samtaler.",
+    "finding": "Frie telefonsamtaler i begge telefonbetingelser ga omtrent dobbelt så hyppige oversette simulerte trafikksignaler og langsommere reaksjoner på oppdagede signaler.",
+    "limits": "Simulatorutfall er ikke direkte estimater av ulykkesrisiko. Samtalens krav, trafikkforhold og teknologisk kontekst kan påvirke effekten.",
+    "quiz": {
+      "prompt": "Hva viser sammenligningen av håndholdte og håndfrie samtaler i disse forsøkene?",
+      "options": [
+        "At håndfrie samtaler alltid er risikofrie.",
+        "At effekten bare skyldes håndbevegelser.",
+        "At kognitiv distraksjon kan forekomme selv når føreren ikke holder telefonen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Håndfri samtale var også forbundet med svekket prestasjon.",
+        "Resultatene taler mot en rent manuell forklaring.",
+        "Samtalens mentale krav kan konkurrere med kjøreoppgaven."
+      ]
+    }
+  },
+  {
+    "id": "endsley1995",
+    "authors": "Mica R. Endsley",
+    "year": 1995,
+    "title": "Toward a Theory of Situation Awareness in Dynamic Systems",
+    "field": "Human factors",
+    "journal": "Human Factors, 37(1), 32–64",
+    "doi": "10.1518/001872095779049543",
+    "source": "https://journals.sagepub.com/doi/10.1518/001872095779049543",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvordan kan situasjonsforståelse beskrives i dynamiske menneske–system-interaksjoner?",
+    "method": "Teoretisk modell som sammenfatter faktorer og mekanismer for situasjonsforståelse i dynamisk beslutningstaking, med en taksonomi over feil.",
+    "finding": "Modellen skiller mellom persepsjon av relevante elementer, forståelse av deres betydning og projeksjon av fremtidige tilstander. Arbeidsbelastning, design og automatisering kan påvirke prosessen.",
+    "limits": "En teoretisk modell er ikke i seg selv en effektstudie. Måling og anvendelse må valideres i den konkrete oppgaven og konteksten.",
+    "quiz": {
+      "prompt": "En operatør har oppdaget et signal og forstått betydningen. Hvilket nivå gjelder vurdering av hvordan situasjonen kan utvikle seg?",
+      "options": [
+        "Projeksjon av fremtidig tilstand.",
+        "Persepsjon alene.",
+        "Ren motorisk utførelse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er modellens tredje nivå.",
+        "Persepsjon er modellens første nivå.",
+        "Utførelse av handling er ikke det samme som projeksjon."
+      ]
+    }
+  },
+  {
+    "id": "robertson2013",
+    "authors": "Michelle M. Robertson, Vincent M. Ciriello og Angela M. Garabet",
+    "year": 2013,
+    "title": "Office ergonomics training and a sit-stand workstation: effects on musculoskeletal and visual symptoms and performance of office workers",
+    "field": "Ergonomisk psykologi",
+    "journal": "Applied Ergonomics, 44(1), 73–85",
+    "doi": "10.1016/j.apergo.2012.05.001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22727324/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hva kan ergonomisk opplæring bidra med ved bruk av hev–senk-arbeidsstasjoner?",
+    "method": "Randomisert laboratoriestudie med 22 deltakere fordelt på omfattende eller minimal ergonomisk opplæring, med åtte timers simulert kontorarbeid daglig i 15 dager.",
+    "finding": "Gruppen med mer omfattende opplæring rapporterte mindre ubehag, varierte arbeidsstilling og presterte bedre enn gruppen med minimal opplæring.",
+    "limits": "Små grupper, kort varighet og simulert arbeid. Effekten av arbeidsstasjonen alene ble ikke isolert fra opplæringen i denne sammenligningen.",
+    "quiz": {
+      "prompt": "Hva kan sammenligningen mellom opplæringsgruppene belyse?",
+      "options": [
+        "At hev–senk-bord alene forebygger alle muskel- og skjelettplager.",
+        "At ergonomisk opplæring kan bidra til bedre bruk av arbeidsstasjonen.",
+        "At resultatene dokumenterer livslang effekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien isolerer ikke bordets selvstendige effekt.",
+        "Dette samsvarer med forsøksdesignet og utfallene.",
+        "Oppfølgingen var 15 dager."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
