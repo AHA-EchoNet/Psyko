@@ -12397,6 +12397,151 @@
         "Gjennomsnittseffekter utelukker ikke individuell variasjon."
       ]
     }
+  },
+  {
+    "id": "kim2011",
+    "authors": "Sangmoon Kim, Ryan Thibodeau og Randall S. Jorgensen",
+    "year": 2011,
+    "title": "Shame, guilt, and depressive symptoms: A meta-analytic review",
+    "field": "Skampsykologi",
+    "journal": "Psychological Bulletin, 137(1), 68–96",
+    "doi": "10.1037/a0021466",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21219057/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan varierer sammenhengen mellom depressive symptomer og forskjellige former for skam og skyld?",
+    "method": "Metaanalyse av 242 effektstørrelser fra 108 studier med 22 411 deltakere.",
+    "finding": "Skam hadde en sterkere gjennomsnittlig korrelasjon med depressive symptomer (r = 0,43) enn skyld samlet (r = 0,28). Generalisert skyld (r = 0,42) og maladaptiv situasjonsbestemt skyld (r = 0,39) hadde sammenhenger som ikke skilte seg statistisk fra skam.",
+    "limits": "Korrelasjonene etablerer ikke årsaksretning. Operasjonaliseringer av følelser og depresjon varierer, og gruppenivåresultater gir ikke individuell diagnostikk.",
+    "quiz": {
+      "prompt": "Hvorfor er det utilstrekkelig å hevde at skyld alltid er mindre belastende enn skam?",
+      "options": [
+        "Enkelte maladaptive former for skyld hadde omtrent like sterke sammenhenger med depressive symptomer som skam.",
+        "Skyld hadde ingen sammenheng med depressive symptomer.",
+        "Alle korrelasjoner dokumenterer en direkte årsak."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er den sentrale nyansen i metaanalysen.",
+        "Skyld samlet hadde en positiv korrelasjon.",
+        "Korrelasjon fastslår ikke årsak."
+      ]
+    }
+  },
+  {
+    "id": "tangney2007",
+    "authors": "June Price Tangney, Jeff Stuewig og Debra J. Mashek",
+    "year": 2007,
+    "title": "Moral Emotions and Moral Behavior",
+    "field": "Skyldpsykologi",
+    "journal": "Annual Review of Psychology, 58, 345–372",
+    "doi": "10.1146/annurev.psych.56.091103.070145",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken funksjon kan skyld og andre moralske følelser ha i forholdet mellom moralske standarder og handling?",
+    "method": "Narrativ forskningsoversikt over selvbevisste og andre moralske følelser, med særlig drøfting av skyld og skam.",
+    "finding": "Oversikten skiller mellom skyld knyttet til vurdering av en handling og skam knyttet til vurdering av selvet. Handlingsorientert skyld kan være forbundet med reparerende atferd, mens skam kan være forbundet med tilbaketrekning eller defensiv respons.",
+    "limits": "Dette er ikke universelle reaksjoner eller en systematisk metaanalyse med én effektstørrelse. Skyld kan også være overdreven eller maladaptiv; situasjon og målemetode har betydning.",
+    "quiz": {
+      "prompt": "Hva er et sentralt skille mellom skyld og skam i oversikten?",
+      "options": [
+        "Skyld er alltid sunn, og skam er alltid skadelig.",
+        "Skyld retter ofte vurderingen mot en handling, mens skam retter vurderingen mot selvet.",
+        "Begge følelsene har identiske sosiale funksjoner."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Begge kan ha ulike konsekvenser avhengig av kontekst.",
+        "Dette er det teoretiske hovedskillet.",
+        "Oversikten drøfter forskjellige funksjoner og handlingsorienteringer."
+      ]
+    }
+  },
+  {
+    "id": "tracy2007",
+    "authors": "Jessica L. Tracy og Richard W. Robins",
+    "year": 2007,
+    "title": "The psychological structure of pride: A tale of two facets",
+    "field": "Stolthetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 92(3), 506–525",
+    "doi": "10.1037/0022-3514.92.3.506",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17352606/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. Supplerende nyere oversikt og forskning på konstruktvaliditet identifisert.",
+    "question": "Kan stolthet beskrives gjennom to empirisk forskjellige fasetter?",
+    "method": "Sju studier undersøkte betydningen av stolthetsrelaterte ord, selvrapporterte erfaringer, personlighet og attribusjoner; tre av studiene utviklet og validerte måleskalaer.",
+    "finding": "Forskerne identifiserte autentisk og hubristisk stolthet med forskjellige personlighetskorrelater og attribusjonsmønstre, og utviklet to skalaer med sju ledd hver.",
+    "limits": "Fasettenes fortolkning og konstruktvaliditet er omdiskutert. Selvrapport og ordvalg kan påvirke faktorstrukturen; dimensjonene er ikke diagnoser eller faste persontyper.",
+    "quiz": {
+      "prompt": "Hva innebærer det at autentisk og hubristisk stolthet har forskjellige korrelater?",
+      "options": [
+        "At hver person bare kan oppleve én av dem.",
+        "At måleskalaene fastslår moralsk verdi.",
+        "At forskerne fant ulike sammenhengsmønstre for fasettene, uten at det alene fastslår årsak."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Fasetter er ikke gjensidig utelukkende personkategorier.",
+        "Skalaene måler psykologiske konstruksjoner, ikke menneskeverd.",
+        "Dette beskriver den empiriske forskjellen med riktig forbehold."
+      ]
+    }
+  },
+  {
+    "id": "vandeven2009",
+    "authors": "Niels van de Ven, Marcel Zeelenberg og Rik Pieters",
+    "year": 2009,
+    "title": "Leveling up and down: The experiences of benign and malicious envy",
+    "field": "Misunnelsespsykologi",
+    "journal": "Emotion, 9(3), 419–429",
+    "doi": "10.1037/a0015669",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19485619/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. Universitetsregister og forfatterens bibliografi kontrollert.",
+    "question": "Hvordan kan ulike former for misunnelse henge sammen med forskjellige motivasjoner?",
+    "method": "Studier av erindrede og rapporterte følelsesopplevelser i ulike språklige og kulturelle kontekster, med analyse av motivasjon og handlingsorientering.",
+    "finding": "Forskerne skilte mellom konstruktiv misunnelse, knyttet til motivasjon for å forbedre egen posisjon, og fiendtlig misunnelse, knyttet til motivasjon for å svekke den andres posisjon.",
+    "limits": "Rapporterte motivasjoner er ikke nødvendigvis faktisk atferd. Følelseskategorier og språklige betegnelser varierer; funnene innebærer ikke at all misunnelse tilhører én av to rene typer.",
+    "quiz": {
+      "prompt": "Hva er det viktigste skillet mellom de to misunnelsesformene i studien?",
+      "options": [
+        "Om motivasjonen retter seg mot å forbedre egen posisjon eller svekke den andres.",
+        "Om personen er født med eller uten misunnelse.",
+        "Om den andre personen faktisk har gjort noe galt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet mellom de beskrevne handlingsorienteringene.",
+        "Studien etablerer ikke medfødte persontyper.",
+        "Misunnelse forutsetter ikke at den andre har gjort noe galt."
+      ]
+    }
+  },
+  {
+    "id": "choi2025",
+    "authors": "Hyewon Choi, Youngjae Cha, Michael E. McCullough, Nicholas A. Coles og Shigehiro Oishi",
+    "year": 2025,
+    "title": "A meta-analysis of the effectiveness of gratitude interventions on well-being across cultures",
+    "field": "Takknemlighetsforskning",
+    "journal": "Proceedings of the National Academy of Sciences, 122(28), e2425193122",
+    "doi": "10.1073/pnas.2425193122",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40627390/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. PubMed oppgir nettpublisering 8. juli 2025 og tidsskriftutgave 15. juli 2025.",
+    "question": "Hvor effektive er takknemlighetsintervensjoner for velvære på tvers av kulturelle kontekster?",
+    "method": "Forhåndsregistrert metaanalyse av 145 artikler, 163 utvalg og 727 effektstørrelser fra 24 804 deltakere i 28 land.",
+    "finding": "Samlet standardisert effekt på velvære var liten (Hedges' g = 0,19, 95 % KI 0,15–0,22). Effektene varierte mellom land, men analysene identifiserte ingen signifikante moderatorer som forklarte den tverrkulturelle variasjonen.",
+    "limits": "Gjennomsnittet er ikke en individuell garanti eller et prosentmål. Tiltak og utfall varierer. Funnene etablerer ikke at takknemlighetsøvelser kan erstatte behandling ved psykiske lidelser.",
+    "quiz": {
+      "prompt": "Hva er en riktig tolkning av Hedges' g = 0,19?",
+      "options": [
+        "Alle deltakere ble 19 prosent lykkeligere.",
+        "Intervensjonene hadde en liten gjennomsnittlig standardisert positiv effekt på velvære.",
+        "Effekten var identisk i alle 28 land."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En standardisert effektstørrelse er ikke prosentvis forbedring.",
+        "Dette er en korrekt beskrivelse av det samlede resultatet.",
+        "Forskerne fant variasjon mellom land."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
