@@ -14282,6 +14282,151 @@
         "Studiene fant innflytelse knyttet til begge mekanismer."
       ]
     }
+  },
+  {
+    "id": "anderson2002",
+    "authors": "Craig A. Anderson og Brad J. Bushman",
+    "year": 2002,
+    "title": "Human aggression",
+    "field": "Aggresjonspsykologi",
+    "journal": "Annual Review of Psychology, 53, 27–51",
+    "doi": "10.1146/annurev.psych.53.100901.135231",
+    "source": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.53.100901.135231",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike teorier om aggresjon integreres i et felles rammeverk?",
+    "method": "Teoretisk forskningsoversikt som organiserer tidligere teorier gjennom General Aggression Model (GAM).",
+    "finding": "Modellen beskriver hvordan personlige og situasjonelle forhold kan påvirke aggresjon gjennom kognitive, emosjonelle og aktiveringsrelaterte prosesser.",
+    "limits": "Dette er en integrerende oversikt, ikke én eksperimentell test av hele modellen. Mekanismene innebærer ikke at enkeltpersoners atferd kan forutsies sikkert.",
+    "quiz": {
+      "prompt": "Hva er et sentralt trekk ved General Aggression Model?",
+      "options": [
+        "Den integrerer personlige og situasjonelle faktorer med kognitive og emosjonelle prosesser.",
+        "Den forklarer aggresjon utelukkende gjennom medfødte egenskaper.",
+        "Den forutsetter at alle reagerer likt på samme situasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjengir modellens integrerende perspektiv.",
+        "Modellen inkluderer også situasjonelle og lærte forhold.",
+        "Individuelle forskjeller inngår i modellen."
+      ]
+    }
+  },
+  {
+    "id": "orobiodecastro2002",
+    "authors": "Bram Orobio de Castro, Jan W. Veerman, Willem Koops, Joop D. Bosch og Heidi J. Monshouwer",
+    "year": 2002,
+    "title": "Hostile attribution of intent and aggressive behavior: A meta-analysis",
+    "field": "Fiendtlig attribusjon",
+    "journal": "Child Development, 73(3), 916–934",
+    "doi": "10.1111/1467-8624.00447",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12038560/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger barns tilskrivning av fiendtlige intensjoner sammen med aggressiv atferd?",
+    "method": "Metaanalyse av 41 studier med 6 017 deltakere og moderatoranalyser av utvalg og målemetoder.",
+    "finding": "En robust positiv sammenheng ble funnet, men styrken varierte med blant annet alvorlighetsgrad, aldersgruppe og målemetode.",
+    "limits": "Sammenhengene gir ikke grunnlag for å fastslå årsaksretning eller diagnostisere enkeltbarn. Tolkning av tvetydige situasjoner må skilles fra faktisk fiendtlighet.",
+    "quiz": {
+      "prompt": "Et barn antar at et utilsiktet sammenstøt var gjort med vilje. Hvilken prosess illustrerer dette?",
+      "options": [
+        "Sikker kunnskap om den andres intensjon.",
+        "Fiendtlig attribusjon dersom barnet tilskriver den andre et ønske om å skade.",
+        "En nødvendig følge av enhver sosial kontakt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Intensjonen kan ikke fastslås bare ut fra antakelsen.",
+        "Dette er en mulig feiltolkning av den andres hensikt.",
+        "Tolkninger varierer mellom personer og situasjoner."
+      ]
+    }
+  },
+  {
+    "id": "carlsmith2008",
+    "authors": "Kevin M. Carlsmith, Timothy D. Wilson og Daniel T. Gilbert",
+    "year": 2008,
+    "title": "The paradoxical consequences of revenge",
+    "field": "Hevnpsykologi",
+    "journal": "Journal of Personality and Social Psychology, 95(6), 1316–1324",
+    "doi": "10.1037/a0012165",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19025285/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Samsvarer forventet emosjonell tilfredsstillelse ved hevn med den erfarte konsekvensen?",
+    "method": "Tre studier om forventede og erfarte følelsesmessige reaksjoner på selv å straffe eller å observere straff.",
+    "finding": "I de undersøkte situasjonene kunne det å straffe selv gi mindre emosjonell tilfredsstillelse enn forventet. Fortsatt grubling over den andre var en mulig forklaring.",
+    "limits": "Avgrensede eksperimentelle situasjoner kan ikke generaliseres direkte til alvorlige krenkelser eller rettslige reaksjoner. Funnene innebærer ikke at alle former for ansvarliggjøring svekker velvære.",
+    "quiz": {
+      "prompt": "Hva kan bidra til at hevn ikke gir den forventede emosjonelle lettelsen?",
+      "options": [
+        "At alle former for konfliktløsning er skadelige.",
+        "At mennesker alltid forutser sine følelser korrekt.",
+        "At oppmerksomheten forblir bundet til krenkelsen gjennom grubling."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gjelder bestemte former for gjengjeldelse, ikke all konfliktløsning.",
+        "Studien undersøker nettopp feil i følelsesmessige forventninger.",
+        "Vedvarende grubling var en forklaringsmekanisme i studiene."
+      ]
+    }
+  },
+  {
+    "id": "bandura1996",
+    "authors": "Albert Bandura, Claudio Barbaranelli, Gian Vittorio Caprara og Concetta Pastorelli",
+    "year": 1996,
+    "title": "Mechanisms of moral disengagement in the exercise of moral agency",
+    "field": "Moralsk frakobling",
+    "journal": "Journal of Personality and Social Psychology, 71(2), 364–374",
+    "doi": "10.1037/0022-3514.71.2.364",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1996-06400-013",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan moralsk selvregulering svekkes i forbindelse med skadelig atferd?",
+    "method": "Empirisk undersøkelse av moralsk frakobling hos barn og unge, inkludert stianalyser av sammenhenger med prososialitet, selvkritikk og skadelig atferd.",
+    "finding": "Moralsk frakobling var knyttet til mindre forventet selvkritikk og prososialitet, samt reaksjoner forbundet med aggressiv atferd.",
+    "limits": "Stianalyser alene etablerer ikke kausalitet. Måling av mekanismene er ikke en individuell moralsk diagnose.",
+    "quiz": {
+      "prompt": "Hva er moralsk frakobling i denne forskningen?",
+      "options": [
+        "Prosesser der moralske selvregulerende reaksjoner svekkes i møte med egen skadelig atferd.",
+        "En fullstendig og permanent mangel på moralsk kapasitet.",
+        "En synonymbetegnelse for all uenighet om etikk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver den undersøkte selvreguleringsprosessen.",
+        "Frakobling kan være selektiv og situasjonsavhengig.",
+        "Etisk uenighet er et annet fenomen."
+      ]
+    }
+  },
+  {
+    "id": "hui2020",
+    "authors": "Bryant P. H. Hui, Jacky C. K. Ng, Erica Berzaghi, Lauren A. Cunningham-Amos og Aleksandr Kogan",
+    "year": 2020,
+    "title": "Rewards of kindness? A meta-analysis of the link between prosociality and well-being",
+    "field": "Prososial atferd",
+    "journal": "Psychological Bulletin, 146(12), 1084–1116",
+    "doi": "10.1037/bul0000298",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32881540/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor sterk er sammenhengen mellom prososialitet og velvære, og hvilke faktorer modererer den?",
+    "method": "Metaanalyse med 201 analyseenheter og 198 213 deltakere, inkludert teoretiske, demografiske og metodiske moderatorer.",
+    "finding": "Gjennomsnittlig sammenheng var positiv, men beskjeden (r = 0,13). Sammenhengen var sterkere for eudaimonisk enn hedonisk velvære og varierte med hvordan hjelpeatferd og velvære ble målt.",
+    "limits": "Gjennomsnittseffekten skjuler heterogenitet. Sammenhengen gir ikke alene grunnlag for å hevde at hjelp alltid øker velvære eller at årsaksretningen er entydig.",
+    "quiz": {
+      "prompt": "Hvordan bør korrelasjonen på 0,13 tolkes?",
+      "options": [
+        "Som en forbedring på 13 prosent for alle som hjelper andre.",
+        "Som en beskjeden positiv gjennomsnittlig sammenheng, med betydelig variasjon.",
+        "Som et sikkert bevis på at prososialitet alltid forårsaker bedre helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Korrelasjon er ikke en prosentvis individuell forbedring.",
+        "Dette gjengir styrken og variasjonen i metaanalysen.",
+        "Kausalitet og individuelle effekter kan ikke utledes direkte."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
