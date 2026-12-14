@@ -3998,6 +3998,589 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_trekk",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "femfaktormodellen",
+      "title": "Sifa za haiba na miundo ya upimaji",
+      "goal": "Kuelewa vipimo endelevu vya sifa za haiba na mipaka ya kipimo kimoja.",
+      "case": "Katika mradi wa utafiti wa kubuniwa, majibu ya madodoso kutoka sampuli mbalimbali yanachanganuliwa. Watafiti wanalinganisha mifumo ya sifa za haiba.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Muundo wa Vipengele Vitano vya Haiba unaeleza nini?",
+          "options": [
+            "Aina tano za watu ambazo haziwezi kuingiliana.",
+            "Utambuzi wa kitabibu wa aina tano.",
+            "Vipimo vitano endelevu vya sifa za haiba."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sifa ni vipimo endelevu, si aina zisizobadilika.",
+            "Muundo huu si mwongozo wa utambuzi wa kitabibu.",
+            "Mtu anaweza kuwa katika nafasi tofauti kwenye vipimo kadhaa."
+          ]
+        },
+        {
+          "prompt": "Ni swali gani linalofaa kuhusu mbinu za utafiti?",
+          "options": [
+            "Kama mifumo hiyo inajitokeza tena katika lugha na sampuli tofauti.",
+            "Kama watu wote wanapata alama sawa.",
+            "Kama alama moja inaweza kuchukua nafasi ya taarifa nyingine zote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ujirudiaji wa matokeo na ubora wa vipimo ni muhimu kwa upeo wa muundo.",
+            "Tofauti kati ya watu binafsi ni sehemu ya kinachochunguzwa.",
+            "Alama moja haijumuishi vipengele vyote vya mtu."
+          ]
+        },
+        {
+          "prompt": "Alama ya juu ya sifa fulani haimaanishi nini kwa lazima?",
+          "options": [
+            "Kwamba alama hiyo ni sehemu ya kipimo endelevu.",
+            "Kwamba tunajua jinsi mtu atakavyotenda katika kila hali.",
+            "Kwamba kipimo kinapaswa kufasiriwa kwa kuzingatia mbinu iliyotumiwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Thamani ya sifa inaelezwa kwenye kipimo endelevu.",
+            "Hali na mambo mengine yana umuhimu kwa vitendo mahsusi.",
+            "Mbinu ya upimaji lazima izingatiwe katika tafsiri."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Haiba kama vipimo endelevu",
+            "paragraphs": [
+              "Muundo wa Vipengele Vitano vya Haiba hupanga maelezo ya haiba katika vipimo vitano vipana: uchangamfu wa kijamii, upatanifu na wengine, uwajibikaji na mpangilio, mwelekeo wa kupata hisia hasi, na uwazi kwa uzoefu mpya. Vipimo hivyo vinaeleza tofauti kati ya watu, si aina tano tofauti za watu. Mtu anaweza, kwa mfano, kuwa mchangamfu katika baadhi ya hali na mwenye kujizuia katika nyingine.",
+              "Sifa ni muhtasari wa kitakwimu wa mifumo katika uchunguzi mbalimbali. Si kipimo cha moja kwa moja cha kiungo cha ndani ya mwili wala maelezo kamili ya mtu alivyo."
+            ]
+          },
+          {
+            "title": "Jinsi muundo wa sifa unavyochunguzwa",
+            "paragraphs": [
+              "Uchanganuzi wa vipengele huchunguza jinsi maelezo mengi au majibu ya madodoso yanavyobadilika pamoja. Watafiti hutathmini kama idadi ndogo ya vipimo inaweza kuwakilisha muundo wa majibu. Pia wanapaswa kuchunguza utegemevu na uhalali wa kipimo na kama muundo huo unajitokeza katika sampuli nyingine.",
+              "Taarifa za mtu kuhusu yeye mwenyewe na taarifa za wengine zinaweza kutoa habari tofauti. Kwa hiyo utafiti lazima uweke wazi ni nani aliyeeleza tabia, maswali yanahusu hali gani na matokeo yalikokotolewaje."
+            ]
+          },
+          {
+            "title": "Maelezo si hatima",
+            "paragraphs": [
+              "HEXACO ni njia mbadala ya kupanga sifa za haiba. Miundo tofauti kuweza kueleza mifumo inayoingiliana kwa sehemu kunaonyesha kwa nini watafiti lazima watathmini miundo kwa kuzingatia data badala ya kuchukulia uainishaji mmoja kama kategoria zilizowekwa na maumbile.",
+              "Katika kisa cha kubuniwa, mwanafunzi anapaswa kutofautisha maelezo ya tabia inayojirudia na maelezo ya sababu ya kitendo kimoja mahsusi. Alama za haiba si utambuzi wa kitabibu wala msingi wa kuwapanga watu kwa madaraja."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mitazamo yote miwili inaweza kufafanua tofauti katika vitendo na tathmini. Si lazima ipingane ingawa inatilia mkazo viwango tofauti vya maelezo.",
+        "difference": "Muundo wa Vipengele Vitano vya Haiba unaeleza tofauti kati ya watu binafsi katika vipimo vilivyo thabiti kwa kiasi. Nadharia ya utambulisho wa kijamii huchunguza jinsi kujitambulisha na makundi kunavyoweza kuathiri tathmini katika miktadha maalumu.",
+        "synthesis": "Mtu anaweza kuonyesha muundo thabiti kwa kiasi wa shughuli za kijamii huku kanuni za kundi zikiathiri kitendo katika hali moja mahsusi. Mwingiliano kati ya sifa za haiba na uanachama wa kundi unaweza kuchunguzwa kwa data.",
+        "question": "Utafiti unawezaje kuchunguza kama mabadiliko ya uanachama wa kundi yanaathiri ushirikiano bila kutegemea mifumo ya sifa za haiba za washiriki?",
+        "model_answer": "Pima sifa kwa chombo chenye msingi wa ushahidi, badilisha hali ya kundi na linganisha vipimo vya ushirikiano. Ni lazima pia kuchunguza kama washiriki wanajitambulisha kweli na kundi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Sifa za haiba katika sampuli tofauti",
+        "stages": [
+          {
+            "evidence": "Dodoso linatoa vipengele vitano katika lugha moja lakini muundo tofauti katika lugha nyingine.",
+            "prompt": "Tofauti hiyo inachunguzwaje?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Lazimisha seti zote mbili za data kuingia katika kategoria tano.",
+                "feedback": "Hilo linaweza kuficha tofauti halisi za upimaji."
+              },
+              {
+                "label": "Panga makundi kwa madaraja ya ubora wa haiba.",
+                "feedback": "Vipimo vya sifa si kipimo cha thamani ya watu."
+              },
+              {
+                "label": "Chunguza tafsiri, ulinganifu wa upimaji kati ya makundi na miundo mbadala.",
+                "feedback": "Hilo linafafanua kama alama zina maana inayoweza kulinganishwa."
+              }
+            ]
+          },
+          {
+            "evidence": "Mtu anapata alama ya juu ya uchangamfu wa kijamii lakini anashiriki kidogo katika mkutano mmoja.",
+            "prompt": "Ni kauli gani inayoweza kutetewa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Sifa za haiba na tabia mahsusi katika hali fulani si kitu kimoja.",
+                "feedback": "Muundo wa kitakwimu si lazima utabiri kila kitendo."
+              },
+              {
+                "label": "Muundo wa sifa za haiba umebatilishwa.",
+                "feedback": "Uchunguzi mmoja hauamui uhalali wa muundo."
+              },
+              {
+                "label": "Mtu anaficha haiba yake halisi.",
+                "feedback": "Hakuna msingi wa ufasiri huo wa misukumo yake."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Je, hili ni tukio moja au muundo unaojirudia katika hali mbalimbali?",
+          "Ni hali gani zinazoweza kueleza utofauti bila kumpa mtu lebo ya haiba?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_trekk_transfer_01",
+          "prompt": "Mtu anapata alama ya juu katika kipimo cha sifa ya haiba kwenye dodoso. Ni tafsiri gani inayoweza kutetewa?",
+          "options": [
+            "Alama inaonyesha aina isiyobadilika ya haiba ambayo mtu anahusishwa nayo daima.",
+            "Alama inaamua jinsi mtu atakavyoitikia katika hali zote.",
+            "Alama inaeleza sifa iliyopimwa, si utabiri wa uhakika wa kila kitendo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Alama inaeleza sifa iliyopimwa, si utabiri wa uhakika wa kila kitendo.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Alama inaeleza sifa iliyopimwa, si utabiri wa uhakika wa kila kitendo.",
+            "Sahihi. Alama inaeleza sifa iliyopimwa, si utabiri wa uhakika wa kila kitendo. Hii inatumia kanuni ya lengo la moduli."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_transfer_02",
+          "prompt": "Muundo wa vipengele unawakilisha vizuri mifumo ya majibu miongoni mwa wanafunzi. Sampuli mpya ya watu wazima inatoa muundo tofauti. Ni hatua gani inayofuata kitaaluma?",
+          "options": [
+            "Chunguza kama muundo wa sifa na sifa za upimaji zinaweza kujitokeza tena katika sampuli mpya.",
+            "Waweke watu wazima katika uainishaji wa sifa za wanafunzi bila tathmini mpya.",
+            "Fasiri tofauti hiyo kuwa watu wazima hawana sifa hizo za haiba."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo lazima utathminiwe kwa kuzingatia data mpya na sifa za upimaji za chombo.",
+            "Matokeo ya awali si halali moja kwa moja katika sampuli nyingine.",
+            "Muundo tofauti wa vipengele unaweza kuwa na maelezo mengine zaidi ya kutokuwepo kwa sifa."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_trekk_critical_01",
+          "prompt": "Kipimo cha sifa kinatabiri kitendo katika sampuli moja lakini si katika nyingine. Ni ufuatiliaji gani unaofaa kitaaluma?",
+          "options": [
+            "Chunguza ulinganifu wa kipimo, muktadha na kiwango cha kutokuwa na uhakika katika sampuli zote mbili.",
+            "Unganisha sampuli na udhani wastani unawahusu watu wote binafsi.",
+            "Kataa miundo yote ya sifa kwa sababu tokeo moja linatofautiana."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tofauti zinaweza kutokana na hali za upimaji au hali za vitendo; matokeo yenye mipaka yanahitaji majaribio mapya.",
+            "Pitia tena kikwazo cha utafiti. Tofauti zinaweza kutokana na hali za upimaji au hali za vitendo; matokeo yenye mipaka yanahitaji majaribio mapya.",
+            "Pitia tena kikwazo cha utafiti. Tofauti zinaweza kutokana na hali za upimaji au hali za vitendo; matokeo yenye mipaka yanahitaji majaribio mapya."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_02",
+          "prompt": "Maelezo ya mshiriki mwenyewe kuhusu uwajibikaji na mpangilio yanatofautiana na tathmini za wenzake kazini. Ni uchambuzi gani unaotoa taarifa zaidi?",
+          "options": [
+            "Tumia wastani wa tathmini za wenzake kama jibu sahihi moja kwa moja.",
+            "Kataa taarifa za mtu kuhusu yeye mwenyewe kama mbinu katika tafiti zote za haiba.",
+            "Chunguza mtazamo wa mtathmini, hali zinazohusika na sifa za upimaji kabla ya kufasiri tofauti."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tathmini ya wengi si lazima iwe kipimo halali zaidi.",
+            "Tofauti katika kisa kimoja haifanyi mbinu nzima kuwa batili.",
+            "Watoa taarifa tofauti wanaweza kuona vipengele tofauti vya tabia inayohusiana na sifa za haiba."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_critical_03",
+          "prompt": "Miundo miwili ya sifa inalingana na data zilezile za dodoso kwa kiwango kinachokaribiana. Manufaa yake yanawezaje kuchunguzwa zaidi?",
+          "options": [
+            "Pima miundo katika sampuli mpya na kwa kutumia viashiria huru vya tabia vinavyofaa.",
+            "Chagua muundo wenye vipimo vingi zaidi bila tathmini mpya.",
+            "Chukulia vipimo katika miundo yote miwili kama vitengo vya kibayolojia vilivyoonekana moja kwa moja."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kurudia utafiti na kutumia vigezo vya nje kunaweza kutofautisha miundo kwa ushahidi wa data.",
+            "Idadi ya vipimo pekee haiamui manufaa ya muundo.",
+            "Vipimo vya sifa ni maelezo ya kinadharia ya mifumo iliyoonekana."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_trekk_comparison_01",
+          "prompt": "Utafiti wa ushirikiano unaona tofauti kati ya watu binafsi katika hali mbalimbali pamoja na athari ya ugawaji nasibu wa makundi. Ni muunganiko gani ulio sahihi zaidi?",
+          "options": [
+            "Athari ya uanachama wa kundi inafanya upimaji wa sifa usiwe na maana.",
+            "Tofauti kati ya watu zinathibitisha kuwa athari ya kundi katika jaribio inatokana na haiba.",
+            "Muundo wa Vipengele Vitano vya Haiba unaweza kueleza tofauti za watu binafsi zilizo thabiti kwa kiasi, huku nadharia ya utambulisho wa kijamii ikifafanua umuhimu wa hali ya kundi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Athari za hali haziondoi tofauti thabiti kati ya watu binafsi.",
+            "Uhusiano na sifa hauwezi kueleza moja kwa moja athari ya ugawaji nasibu wa makundi.",
+            "Viwango vya maelezo vinavyohusu mtu binafsi na hali vinaweza kukamilishana."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_02",
+          "prompt": "Utafiti wa majaribio unaona kuwa ugawaji katika makundi unabadilisha ugawaji wa alama hata miongoni mwa washiriki wenye mifumo inayofanana ya sifa za haiba. Matokeo yanaonyesha nini moja kwa moja zaidi?",
+          "options": [
+            "Tofauti inayotegemea hali ambayo haiwezi kuelezwa moja kwa moja na sifa zilizopimwa.",
+            "Kwamba hakuna sifa inayoweza kuwa na umuhimu kwa aina yoyote ya ushirikiano.",
+            "Kwamba ugawaji katika makundi lazima uwe umebadilisha sifa thabiti za washiriki."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kudhibiti sifa zilizopimwa kunaweka mipaka kwa maelezo mbadala ya athari ya kundi.",
+            "Athari ya kundi haiondoi tofauti kati ya watu binafsi.",
+            "Ugawaji wa alama uliobadilika si kipimo cha moja kwa moja cha haiba iliyobadilika."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_trekk_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama uchangamfu wa kijamii na nguvu ya kujitambulisha na kundi kwa pamoja vinatabiri ushiriki katika kazi ya pamoja. Miundo hiyo inapaswa kuunganishwaje?",
+          "options": [
+            "Unganisha uchangamfu wa kijamii na utambulisho wa kundi kuwa alama moja bila kuchunguza sifa za upimaji.",
+            "Pima vipengele hivyo viwili kando, rekodi ushiriki chini ya masharti yanayolingana na pima mahusiano huru na yale yanayotegemea hali.",
+            "Tumia uanachama wa kundi kama kiashiria cha moja kwa moja cha uchangamfu wa kijamii."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kuunganisha kunaweza kuficha michakato tofauti kinadharia.",
+            "Vipimo tofauti hufanya mwingiliano kati ya tofauti za watu binafsi na uanachama wa kundi uweze kupimwa.",
+            "Uanachama wa kundi si kipimo cha sifa ya haiba."
+          ],
+          "source_module_id": "fordypning_trekk",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_persepsjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "persepsjon_prediktiv_prosessering",
+      "title": "Utambuzi wa hisia za mazingira, matarajio na muktadha",
+      "goal": "Kulinganisha maelezo yanayowezekana ya jinsi muktadha unavyoathiri taarifa zinazopokelewa na hisi.",
+      "case": "Katika jaribio la kubuniwa, mchoro uleule wenye maana zaidi ya moja unaonyeshwa katika mazingira mawili tofauti ya kuona.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Watafiti wanaweza kuchunguza nini?",
+          "options": [
+            "Kama muktadha wa kuona unaathiri jinsi mchoro unavyotambuliwa.",
+            "Kama washiriki wana tatizo maalumu la afya ya akili.",
+            "Kama taarifa zote za hisi hazitegemewi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muktadha unaweza kubadilishwa kwa utaratibu huku mchoro ukibaki uleule.",
+            "Kazi ya utambuzi wa hisi haitoi msingi wa tathmini ya kitabibu.",
+            "Jaribio lenye mipaka haliwezi kutoa msingi wa dai hilo la jumla."
+          ]
+        },
+        {
+          "prompt": "Ikiwa matarajio yanaathiri jibu, ni nini bado hakijaamuliwa?",
+          "options": [
+            "Kama mtu yeyote alijibu kazi hiyo.",
+            "Kama nadharia mbadala zinaweza pia kueleza matokeo.",
+            "Kama jaribio lilikuwa na mchoro."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Majibu yanaweza kurekodiwa moja kwa moja.",
+            "Nadharia kadhaa zinaweza kuendana na matokeo yaleyale.",
+            "Mchoro ni sehemu ya mpangilio wa jaribio."
+          ]
+        },
+        {
+          "prompt": "Udanganyifu wa macho pekee hauonyeshi nini?",
+          "options": [
+            "Jinsi mchoro fulani ulivyotambuliwa.",
+            "Kwamba utambuzi wa hisi unaweza kuchunguzwa.",
+            "Jinsi mtu anavyoelewa uhalisia kwa ujumla."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Taswira mahsusi iliyotambuliwa inaweza kuelezwa.",
+            "Kazi inaweza kutumiwa kwa utafiti wenye mipaka.",
+            "Udanganyifu mmoja wa macho hautoi msingi wa tathmini ya jumla ya mtu."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Hisi, taarifa na ufasiri",
+            "paragraphs": [
+              "Utambuzi wa hisi unahusu jinsi mazingira yanavyofahamika kupitia hisi na vitendo. Mchoro unapokuwa na maana zaidi ya moja, unaweza kutambuliwa kwa namna tofauti hata ikiwa mistari inayoonekana haijabadilika. Hili linaonyesha tofauti kati ya kichocheo cha kimwili na uzoefu wa utambuzi wa hisi.",
+              "Helmholtz alisisitiza umuhimu wa ufasiri katika hali ya kutokuwa na uhakika. Gibson, kwa upande mwingine, alichunguza jinsi taarifa za mazingira zinavyoweza kupatikana moja kwa moja kupitia uchunguzi hai. Mitazamo hiyo inatoa maelezo tofauti ya jinsi mtu anavyojitambua katika mazingira yake."
+            ]
+          },
+          {
+            "title": "Matarajio na miundo ya utabiri",
+            "paragraphs": [
+              "Miundo ya utabiri inapendekeza kuwa matarajio ni sehemu ya uchakataji wa taarifa za hisi. Taarifa inapokinzana na matarajio, muundo unaweza kueleza ishara yenye umuhimu kwa uchakataji unaofuata. Lakini maelezo hayo lazima yageuzwe kuwa dhana tete mahsusi.",
+              "Katika jaribio la ufundishaji, makundi mawili yanaweza kupewa mchoro uleule wenye maana zaidi ya moja baada ya kuonyeshwa ishara tofauti za muktadha. Tofauti katika majibu inaweza kuonyesha umuhimu wa muktadha, lakini pekee haiamui ni utaratibu gani wa mfumo wa neva unaoeleza matokeo."
+            ]
+          },
+          {
+            "title": "Jinsi ya kutofautisha maelezo yanayoshindana",
+            "paragraphs": [
+              "Mtazamo wa Gibson unasisitiza taarifa katika mwingiliano kati ya mtu na mazingira. Kwa hiyo miundo ya utafiti inaweza kubadilisha taarifa za hisi zinazopatikana pamoja na nafasi ya uchunguzi hai. Majaribio mengine hubadilisha matarajio na kupima mwitikio kwa vichocheo maalumu.",
+              "Mapitio ya Walsh na wenzake yanajadili kama matokeo ya neurofiziolojia yanatofautisha miundo ya utabiri na maelezo mengine. Unda maelezo mawili yanayowezekana ya uchunguzi uleule, na eleza ni taarifa gani zaidi zinazoweza kutusaidia kuyatofautisha."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "arbeidsminne_flerkomponent",
+        "shared": "Mitazamo yote miwili huchunguza jinsi taarifa zinavyotumiwa katika shughuli zinazoendelea. Umakini na masharti ya kazi yanaweza kuwa muhimu kwa aina zote mbili za michakato.",
+        "difference": "Nadharia za utambuzi wa hisi huchunguza jinsi taarifa za hisi zinavyounda au kutoa ufikiaji wa taswira za mazingira. Miundo ya kumbukumbu tendaji huchunguza taarifa zinazopatikana kwa muda, zinazohifadhiwa na kuchakatwa wakati wa kazi.",
+        "synthesis": "Jaribio linaweza kuchunguza kama taswira ya kuona inatambuliwa kwa namna tofauti mshiriki anapotakiwa pia kuweka taarifa nyingine akilini. Tofauti hiyo inaweza kufafanua mwingiliano bila kufanya utambuzi wa hisi na kumbukumbu tendaji kuwa dhana moja.",
+        "question": "Mshiriki anatambua mchoro mara moja lakini hawezi kuueleza baada ya usumbufu mfupi. Ni michakato gani inayoweza kuwa imechangia?",
+        "model_answer": "Jibu la kwanza linaweza kufafanua utambuzi wa hisi, huku kazi ya baadaye pia ikihitaji uhifadhi na urejeshaji wa kumbukumbu. Dhibiti usumbufu, muda wa kuonyeshwa mchoro na mahitaji ya jibu kabla ya kuhusisha tofauti na utaratibu fulani."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mchoro wenye maana zaidi ya moja",
+        "stages": [
+          {
+            "evidence": "Mchoro uleule unaonyeshwa baada ya picha mbili za muktadha na kutoa maelezo tofauti.",
+            "prompt": "Utatengaje athari ya sharti la muktadha?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Badilisha pia ukubwa wa mchoro.",
+                "feedback": "Kichocheo cha kimwili na muktadha vinachanganywa."
+              },
+              {
+                "label": "Weka mchoro sawa kabisa na ubadilishe muktadha kwa utaratibu.",
+                "feedback": "Hii inafanya tofauti ya majibu itoe taarifa zaidi kuhusu muktadha."
+              },
+              {
+                "label": "Waache washiriki wasome majibu ya wengine.",
+                "feedback": "Ushawishi wa kijamii unakuwa maelezo mengine yanayowezekana."
+              }
+            ]
+          },
+          {
+            "evidence": "Kipimo cha shughuli za ubongo kinaonyesha mwitikio mkubwa zaidi kwa picha isiyotarajiwa.",
+            "prompt": "Ni ufuatiliaji gani unaotoa taarifa zaidi?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Tangaza kwamba uchakataji wote wa kiutabiri umethibitishwa.",
+                "feedback": "Tofauti ya mwitikio ina maelezo kadhaa yanayowezekana."
+              },
+              {
+                "label": "Kataa vipimo vyote vya mfumo wa neva.",
+                "feedback": "Vinaweza kufaa vinapopimwa dhidi ya maelezo mbadala."
+              },
+              {
+                "label": "Toa utabiri tofauti kuhusu matarajio, kuzoea kichocheo na umakini.",
+                "feedback": "Hivyo maelezo yanayoshindana ya taratibu yanaweza kulinganishwa kwa data."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni nini kilichopatikana kupitia hisi, na ni nini kilikuwa ufasiri wa taswira?",
+          "Muktadha uliobadilika ungewezaje kutoa utambuzi tofauti?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_persepsjon_transfer_01",
+          "prompt": "Mchoro uleule unatambuliwa kwa namna tofauti mandharinyuma yanapobadilika. Hili linaweza kuchunguza nini?",
+          "options": [
+            "Jinsi muktadha wa kuona unavyoathiri ufasiri wa mchoro.",
+            "Kama washiriki kwa ujumla wanatambua uhalisia kimakosa.",
+            "Kama nadharia moja ya utambuzi wa hisi imethibitishwa kabisa bila udhibiti zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Kuchunguza jinsi muktadha wa kuona unavyoathiri ufasiri wa mchoro kunatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza jinsi muktadha wa kuona unavyoathiri ufasiri wa mchoro.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza jinsi muktadha wa kuona unavyoathiri ufasiri wa mchoro."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_transfer_02",
+          "prompt": "Watafiti wanataka kutenganisha athari ya matarajio na athari ya uchunguzi hai wa kitu chenye maana zaidi ya moja. Ni mpangilio gani unaotoa taarifa zaidi?",
+          "options": [
+            "Badilisha taarifa za awali na nafasi ya uchunguzi kwa wakati mmoja katika kundi moja pekee.",
+            "Badilisha taarifa za awali na nafasi ya uchunguzi kwa kujitegemea.",
+            "Rekodi tu ufasiri unaopendelewa na mtafiti mwenyewe."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mabadiliko ya wakati mmoja hufanya michango hiyo iwe vigumu kutenganishwa.",
+            "Ubadilishaji huru hurahisisha kuchunguza michango hiyo miwili na mwingiliano wake.",
+            "Ufasiri unaopendelewa na mtafiti haupimi utambuzi wa hisi wa washiriki."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_persepsjon_critical_01",
+          "prompt": "Miundo miwili ya utambuzi wa hisi inaeleza udanganyifu uleule wa macho. Ni jaribio gani linalotoa nafasi bora ya kuitofautisha?",
+          "options": [
+            "Rudia udanganyifu wa macho ambapo miundo yote miwili inatoa utabiri sawa.",
+            "Sharti jipya la muktadha ambalo miundo hiyo inatabiri mifumo tofauti ya utambuzi.",
+            "Waombe washiriki wachague muundo wanaoupenda zaidi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Miundo inaweza kutofautishwa kwa data inapotoa utabiri tofauti unaoweza kupimwa.",
+            "Miundo inaweza kutofautishwa kwa data inapotoa utabiri tofauti unaoweza kupimwa.",
+            "Pitia tena kikwazo cha utafiti. Miundo inaweza kutofautishwa kwa data inapotoa utabiri tofauti unaoweza kupimwa."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_02",
+          "prompt": "Maagizo yanabadilisha ufasiri ambao washiriki wanaripoti kuhusu mchoro wenye maana zaidi ya moja. Ni maelezo gani mbadala badala ya mabadiliko ya uzoefu wa hisi?",
+          "options": [
+            "Mistari ya kimwili ya mchoro lazima iwe imebadilika.",
+            "Maagizo yanaweza kuwa yamebadilisha mbinu ya washiriki ya kujibu bila badiliko linalolingana la uzoefu wao.",
+            "Washiriki lazima wawe wamepata badiliko la kudumu katika uwezo wao wa kuona."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mchoro usiobadilika unaweza kutoa majibu tofauti.",
+            "Taarifa inayoripotiwa na uzoefu wa hisi si viashiria sawa.",
+            "Jaribio halitoi msingi wa hitimisho hilo la kudumu kuhusu mtu binafsi."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_critical_03",
+          "prompt": "Jaribio linapata mwitikio wa mfumo wa neva kwa vichocheo visivyotarajiwa. Kwa nini hili pekee si jaribio la kuamua uhalali wa utambuzi wa hisi wa kiutabiri?",
+          "options": [
+            "Vipimo vya mfumo wa neva haviwezi kamwe kuwa muhimu kwa utambuzi wa hisi.",
+            "Mwitikio kwa vichocheo visivyotarajiwa unathibitisha aina zote za miundo ya utabiri.",
+            "Miundo mingine inaweza pia kueleza mwitikio huo; utabiri tofauti wa miundo lazima ulinganishwe."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Data za mfumo wa neva zinaweza kuwa muhimu zinapohusishwa na dhana tete mahsusi.",
+            "Uchunguzi mmoja hauthibitishi dhana zote za msingi za muundo.",
+            "Matokeo yanayoendana na nadharia si lazima yawe matokeo yanayotofautisha nadharia zinazoshindana."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_persepsjon_comparison_01",
+          "prompt": "Ishara ya kuona inatambuliwa kwa usahihi, lakini taarifa inapotea wakati wa kazi ya hesabu inayofuata. Ni michakato gani inayopaswa kuchunguzwa kando?",
+          "options": [
+            "Utambuzi wa ishara kupitia hisi na uhifadhi wa muda pamoja na uchakataji wa kumbukumbu tendaji.",
+            "Utambuzi wa hisi pekee, kwa sababu kazi zote mbili zilianza kwa ishara ya kuona.",
+            "Kumbukumbu ya muda mrefu pekee, kwa sababu kuchelewa kwa aina yoyote kunaondoa kumbukumbu tendaji."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kutambua na kuhifadhi taarifa kwa muda kuna mahitaji tofauti ya uchakataji wa taarifa.",
+            "Utambuzi wa awali wa hisi pekee hauamui upatikanaji wa taarifa baadaye.",
+            "Uhifadhi wa muda mfupi wakati wa kazi unahusiana na kumbukumbu tendaji."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_02",
+          "prompt": "Katika jaribio, utambuzi wa mchoro wa papo hapo haubadiliki wakati wa kazi ya namba inayofanywa kwa wakati mmoja, lakini uwezo wa kuueleza baada ya usumbufu unakuwa dhaifu zaidi. Muundo huo unaunga mkono nini?",
+          "options": [
+            "Kwamba utambuzi wa hisi lazima ulikuwa dhaifu zaidi tayari katika uwasilishaji wa kwanza.",
+            "Kwamba utambuzi wa papo hapo unathibitisha hakuna mchakato wowote wa kumbukumbu tendaji ulioathiriwa.",
+            "Tofauti katika upatikanaji wa taarifa baadaye, bila tofauti iliyothibitishwa katika utambuzi wa papo hapo uliopimwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kipimo cha kwanza hakionyeshi tofauti hiyo.",
+            "Utambuzi usiobadilika hauondoi matatizo ya uhifadhi wa baadaye.",
+            "Wakati na mahitaji ya jibu hutofautisha matokeo yaliyoonekana, lakini utaratibu mahsusi unahitaji udhibiti zaidi."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_persepsjon_comparison_03",
+          "prompt": "Mtafiti anawezaje kupima kama ishara za matarajio zinaathiri ufasiri wa michoro yenye maana zaidi ya moja kwa namna tofauti chini ya mzigo mkubwa wa kumbukumbu tendaji?",
+          "options": [
+            "Badilisha ishara ya matarajio na mzigo wa kumbukumbu kwa kujitegemea, na rekodi ufasiri pamoja na utendaji katika kazi ya kumbukumbu.",
+            "Lipe kundi lenye mzigo mkubwa wa kumbukumbu pekee ishara moja maalumu ya matarajio.",
+            "Pima tu uwezo wa kueleza mchoro kwa usahihi baada ya jaribio na uutafsiri kama kipimo cha moja kwa moja cha utambuzi wa hisi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo wa jaribio wenye vipengele vingi unaweza kufafanua kama athari ya matarajio inatofautiana kulingana na mzigo.",
+            "Vipengele vilivyochanganywa vinafanya athari zake ziwe vigumu kutenganishwa.",
+            "Kueleza mchoro baadaye pia kunahitaji uhifadhi na urejeshaji wa kumbukumbu."
+          ],
+          "source_module_id": "fordypning_persepsjon",
+          "target_theory": "arbeidsminne_flerkomponent",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
