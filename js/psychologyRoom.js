@@ -11092,6 +11092,151 @@
         "Subjektiv verdsetting kan variere."
       ]
     }
+  },
+  {
+    "id": "cox1997",
+    "authors": "Martha J. Cox og Blair Paley",
+    "year": 1997,
+    "title": "Families as Systems",
+    "field": "Familiepsykologi",
+    "journal": "Annual Review of Psychology, 48, 243–267",
+    "doi": "10.1146/annurev.psych.48.1.243",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9046561/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan systemteori bidra til å forstå utvikling og tilpasning i familier?",
+    "method": "Teoretisk og narrativ forskningsoversikt over dynamiske systemmodeller anvendt på familier og relevante empiriske undersøkelser.",
+    "finding": "Systemperspektivet organiserer kunnskap om hvordan gjensidige reguleringsprosesser og flere samtidige påvirkninger former utvikling og nære relasjoner.",
+    "limits": "Oversikten er ikke uttømmende og gir ikke en samlet effektstørrelse eller en kausal test av alle systemteoretiske antakelser.",
+    "quiz": {
+      "prompt": "Hva skiller et dynamisk familiesystemperspektiv fra en rent individuell forklaring?",
+      "options": [
+        "Relasjoner og gjensidige påvirkninger inngår i forklaringen.",
+        "Individuelle forskjeller kan aldri ha betydning.",
+        "Alle familiemedlemmer påvirkes alltid identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Systemperspektivet vektlegger samspill.",
+        "Individuelle og relasjonelle forhold kan begge være relevante.",
+        "Gjensidig påvirkning innebærer ikke identiske reaksjoner."
+      ]
+    }
+  },
+  {
+    "id": "karney1995",
+    "authors": "Benjamin R. Karney og Thomas N. Bradbury",
+    "year": 1995,
+    "title": "The longitudinal course of marital quality and stability: A review of theory, method, and research",
+    "field": "Parpsykologi",
+    "journal": "Psychological Bulletin, 118(1), 3–34",
+    "doi": "10.1037/0033-2909.118.1.3",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7644604/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan endringer i ekteskapets kvalitet og stabilitet forstås over tid?",
+    "method": "Forskningsoversikt over teori, metode og resultater fra 115 longitudinelle studier som omfattet mer enn 45 000 ekteskap.",
+    "finding": "Oversikten integrerer eksisterende teorier og longitudinell forskning i en modell for endring i samlivskvalitet og stabilitet, og identifiserer behov for bedre forskningsmetoder.",
+    "limits": "Studiene varierer i målinger og utvalg. Historiske ekteskapsutvalg kan ikke uten videre representere alle moderne samlivsformer. Longitudinelle sammenhenger etablerer ikke automatisk årsak.",
+    "quiz": {
+      "prompt": "Hvorfor er longitudinelle data særlig relevante når samlivskvalitet undersøkes?",
+      "options": [
+        "De eliminerer automatisk all konfundering.",
+        "De gjør det mulig å undersøke endring i samlivskvalitet over tid.",
+        "De forutsetter at parforhold ikke endrer seg."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Konfundering kan også forekomme i longitudinelle studier.",
+        "Gjentatte observasjoner kan belyse utviklingsforløp.",
+        "Endring er nettopp et sentralt forskningsspørsmål."
+      ]
+    }
+  },
+  {
+    "id": "pinquart2017",
+    "authors": "Martin Pinquart",
+    "year": 2017,
+    "title": "Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis",
+    "field": "Foreldrepsykologi",
+    "journal": "Developmental Psychology, 53(5), 873–932",
+    "doi": "10.1037/dev0000295",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28459276/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger ulike foreldredimensjoner og foreldrestiler sammen med eksternaliserende problemer hos barn og ungdom?",
+    "method": "Metaanalyse av 1 435 studier med samtidige og longitudinelle sammenhenger og undersøkelser av moderatorer.",
+    "finding": "Varme, atferdsregulering og autonomistøtte viste små eller svært små negative sammenhenger med eksternaliserende problemer. Hard og psykologisk kontroll viste sterkere positive sammenhenger. Flere longitudinelle sammenhenger var toveis.",
+    "limits": "Sammenhenger varierer med målemetoder og utvalg. Observasjonsdata gir ikke grunnlag for å fastslå årsak eller trekke sikre slutninger om enkeltfamilier.",
+    "quiz": {
+      "prompt": "Hva innebærer en toveis sammenheng mellom foreldreatferd og barnets atferd?",
+      "options": [
+        "At foreldreatferd er irrelevant.",
+        "At barns atferd alltid er foreldrenes skyld.",
+        "At foreldreatferd og barns atferd kan påvirke hverandre over tid."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Foreldreatferd kan fortsatt være relevant.",
+        "Sammenhenger kan ikke reduseres til ensidig skyld.",
+        "Dette uttrykker gjensidig påvirkning, uten å etablere alle kausale mekanismer."
+      ]
+    }
+  },
+  {
+    "id": "mchale2012",
+    "authors": "Susan M. McHale, Kimberly A. Updegraff og Shawn D. Whiteman",
+    "year": 2012,
+    "title": "Sibling Relationships and Influences in Childhood and Adolescence",
+    "field": "Søskenpsykologi",
+    "journal": "Journal of Marriage and Family, 74(5), 913–930",
+    "doi": "10.1111/j.1741-3737.2012.01011.x",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24653527/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilken betydning kan søskenrelasjoner ha for barns og ungdommers utvikling?",
+    "method": "Narrativ forskningsoversikt over sentrale teorier og empirisk forskning fra de foregående to tiårene.",
+    "finding": "Forskningen beskriver søsken som sentrale aktører i familielivet og viser variasjon i relasjonskvalitet og sammenhenger med utvikling og tilpasning, blant annet gjennom støtte, konflikt og læring.",
+    "limits": "Søskenroller varierer med kultur, alder og familiekontekst. Oversikten gir ikke en universell kausal effekt eller et fast mønster for fødselsrekkefølge.",
+    "quiz": {
+      "prompt": "Hvorfor bør søskenrelasjoner undersøkes som en del av barnets utviklingsmiljø?",
+      "options": [
+        "De kan innebære både støtte, konflikt og læring som varierer mellom familier.",
+        "Fordi alle søskenrelasjoner har samme virkning.",
+        "Fordi søsken alltid er viktigere enn alle andre relasjoner."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjenspeiler variasjonen i forskningen.",
+        "Relasjonskvalitet og kontekst varierer.",
+        "Oversikten fastslår ikke en universell rangering av relasjoners betydning."
+      ]
+    }
+  },
+  {
+    "id": "verhage2016",
+    "authors": "Marije L. Verhage, Carlo Schuengel, Sheri Madigan, R. M. Pasco Fearon, Mirjam Oosterman, Rosalinda Cassibba, Marian J. Bakermans-Kranenburg og Marinus H. van IJzendoorn",
+    "year": 2016,
+    "title": "Narrowing the transmission gap: A synthesis of three decades of research on intergenerational transmission of attachment",
+    "field": "Intergenerasjonell psykologi",
+    "journal": "Psychological Bulletin, 142(4), 337–366",
+    "doi": "10.1037/bul0000038",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26653864/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Publisert rettelse fra 2018 (DOI 10.1037/bul0000149; https://pubmed.ncbi.nlm.nih.gov/29595300/) kontrollert: prosentfordeling i tabell 7 er korrigert.",
+    "question": "Hvor sterk er sammenhengen mellom omsorgspersoners tilknytningsrepresentasjoner og barnets tilknytning til omsorgspersonen?",
+    "method": "Metaanalyse av 95 utvalg med totalt 4 819 deltakere, moderatoranalyser og stianalyser av omsorgspersonens sensitivitet.",
+    "finding": "Korrelasjonen for trygg/autonom overføring var 0,31 og for uforløst overføring 0,21, svakere enn tidligere rapportert. Sensitivitet forklarte bare deler av sammenhengen, og effektstørrelser varierte mellom utvalg.",
+    "limits": "Korrelasjoner er ikke deterministiske eller tilstrekkelige til individuell prediksjon. Moderatoreffekter og mulige publikasjonsforskjeller begrenser generalisering. Korrigert tabell 7 må brukes ved videre talluttrekk.",
+    "quiz": {
+      "prompt": "Hva betyr det at omsorgspersonens sensitivitet ikke forklarte hele sammenhengen mellom generasjonenes tilknytningsmønstre?",
+      "options": [
+        "At sensitivitet ikke har noen betydning.",
+        "At flere mekanismer kan være relevante, og at den observerte sammenhengen ikke er fullstendig forklart.",
+        "At barnets tilknytning er genetisk forutbestemt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Delvis forklaring er ikke det samme som fravær av sammenheng.",
+        "Dette beskriver det gjenværende forklaringsgapet.",
+        "Studien etablerer ikke genetisk determinisme."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
