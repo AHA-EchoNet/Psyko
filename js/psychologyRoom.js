@@ -5390,6 +5390,7 @@
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
     const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "phenomena");
+    const relatedPhenomena = (dataCache?.phenomena || []).filter(p=>p.id!==item.id && ((item.related_phenomena || []).includes(p.id) || (p.related_phenomena || []).includes(item.id))).sort((a,b)=>a.title.localeCompare(b.title,"nb"));
     setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
       <div class="psychology-room-kicker">${escapeHtml(dataCache?.phenomenaEffectGroups?.find(g=>g.id===item.effect_group)?.title || "Fenomen")} · ${escapeHtml(item.kind || item.category || "fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
@@ -5408,10 +5409,15 @@
       </section>` : ""}
       ${item.reading_suggestion && /^https:\/\//.test(item.reading_suggestion) ? `<section class="psychology-room-section"><h4>Videre lesning</h4><p>Generell fagressurs for virkningsområdet. Individuell kildekontroll gjenstår.</p><a href="${escapeHtml(item.reading_suggestion)}" target="_blank" rel="noopener noreferrer">Åpne fagressurs</a></section>` : ""}
       ${item.history_go_angle ? `<p class="psychology-room-guidance">${escapeHtml(item.history_go_angle)}</p>` : ""}
+      ${relatedPhenomena.length ? `<section class="psychology-room-section"><h4>Beslektede fenomener</h4><div class="psychology-room-theory-links">${relatedPhenomena.map(p=>`<button type="button" class="psychology-room-mini-action" data-atlas-related="${escapeHtml(p.id)}">${escapeHtml(p.title)} →</button>`).join("")}</div></section>` : ""}
       ${renderTheoryCrossLinks(item)}
       ${dataCache?.phenomenaSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.phenomenaSafetyNote)}</p>` : ""}
       </article>`));
     bindBack();
+    document.querySelectorAll("[data-atlas-related]").forEach(button=>button.addEventListener("click",()=>{
+      const related = findById(dataCache?.phenomena || [],button.dataset.atlasRelated);
+      if(related)renderPhenomenonDetail(related,context);
+    }));
     document.querySelectorAll("[data-psych-related]").forEach((button) => {
       button.addEventListener("click", () => {
         const kind = button.dataset.psychRelated;
