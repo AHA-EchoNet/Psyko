@@ -14427,6 +14427,151 @@
         "Kausalitet og individuelle effekter kan ikke utledes direkte."
       ]
     }
+  },
+  {
+    "id": "balliet2011",
+    "authors": "Daniel Balliet, Laetitia B. Mulder og Paul A. M. Van Lange",
+    "year": 2011,
+    "title": "Reward, punishment, and cooperation: A meta-analysis",
+    "field": "Samarbeidspsykologi",
+    "journal": "Psychological Bulletin, 137(4), 594–615",
+    "doi": "10.1037/a0023489",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21574679/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger belønninger og sanksjoner sammen med samarbeid i sosiale dilemmaer?",
+    "method": "Metaanalyse av 187 effektstørrelser og moderatoranalyser av insentivenes egenskaper og samhandlingsbetingelser.",
+    "finding": "Både belønning (d = 0,51) og sanksjoner (d = 0,70) hadde positive gjennomsnittlige effekter på samarbeid; forskjellen mellom disse estimatene var ikke statistisk signifikant. Effektene varierte med samhandlingsbetingelsene.",
+    "limits": "Samarbeid i forsøksoppgaver er ikke identisk med langsiktige relasjoner. Mål på samarbeid avgjør ikke om en sanksjon er etisk forsvarlig eller samfunnsøkonomisk gunstig.",
+    "quiz": {
+      "prompt": "Hva kan man slutte av at de to gjennomsnittlige effektstørrelsene var 0,51 og 0,70, men forskjellen ikke var statistisk signifikant?",
+      "options": [
+        "Begge insentivtypene viste positive effekter, uten sikker evidens for en forskjell mellom dem i denne analysen.",
+        "Sanksjoner var bevist overlegne i alle situasjoner.",
+        "Belønninger hadde ingen effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette skiller estimerte effekter fra evidens for forskjeller mellom dem.",
+        "Tallforskjellen alene dokumenterer ikke overlegenhet.",
+        "Metaanalysen fant også en positiv effekt av belønning."
+      ]
+    }
+  },
+  {
+    "id": "fehr2000",
+    "authors": "Ernst Fehr og Simon Gächter",
+    "year": 2000,
+    "title": "Cooperation and Punishment in Public Goods Experiments",
+    "field": "Gjensidighet",
+    "journal": "American Economic Review, 90(4), 980–994",
+    "doi": "10.1257/aer.90.4.980",
+    "source": "https://ideas.repec.org/a/aea/aecrev/v90y2000i4p980-994.html",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirkes samarbeid når deltakere kan reagere på andres manglende bidrag, også når reaksjonen koster dem selv noe?",
+    "method": "Kontrollerte økonomiske eksperimenter med kollektive goder og betingelser med eller uten mulighet til å sanksjonere andre deltakeres atferd.",
+    "finding": "Deltakere var villige til å bære kostnader for å sanksjonere gratispassasjeratferd, også uten forventning om fremtidige direkte gevinster. Muligheten for sanksjoner kunne opprettholde samarbeid i forsøket.",
+    "limits": "Økonomiske forsøksoppgaver forenkler virkelige relasjoner og institusjoner. Økt samarbeid er ikke det samme som økt netto velferd eller normativ legitimitet.",
+    "quiz": {
+      "prompt": "Hva illustrerer at en deltaker bærer en kostnad for å reagere på andres manglende bidrag uten forventning om egen fremtidig gevinst?",
+      "options": [
+        "At enhver sanksjon er rettferdig.",
+        "At atferd kan være motivert av negativ gjensidighet, ikke bare av umiddelbar materiell egeninteresse.",
+        "At mennesker aldri tar hensyn til egeninteresse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forsøket fastslår ikke moralsk legitimitet.",
+        "Dette beskriver en mulig gjensidighetsmekanisme.",
+        "Egeninteresse og gjensidighet kan begge være relevante."
+      ]
+    }
+  },
+  {
+    "id": "dedreu2000",
+    "authors": "Carsten K. W. De Dreu, Laurie R. Weingart og Seungwoo Kwon",
+    "year": 2000,
+    "title": "Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories",
+    "field": "Forhandlingspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 78(5), 889–905",
+    "doi": "10.1037/0022-3514.78.5.889",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10821196/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan samvirker sosiale motiver og motstand mot å gi etter i forhandlinger?",
+    "method": "Metaanalyse av 28 studier som sammenlignet prososiale og egoistiske motiver og undersøkte motstand mot å gi etter som moderator.",
+    "finding": "Prososiale motiver hang sammen med mer problemløsning, mindre konfrontasjon og bedre felles utfall når motstanden mot å gi etter var høy eller ukjent, men ikke når den var lav.",
+    "limits": "Sammenhengen er betinget av forhandlingssituasjonen. Felles utfall må skilles fra fordeling av gevinster, maktforhold og individuelle utfall.",
+    "quiz": {
+      "prompt": "Hvilket resultat samsvarer med metaanalysen?",
+      "options": [
+        "Prososiale motiver gir alltid bedre felles utfall uansett betingelser.",
+        "Motstand mot å gi etter gjør samarbeid umulig.",
+        "Prososiale motiver kunne fremme felles problemløsning når motstanden mot å gi etter var høy eller ukjent."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Effekten var avhengig av betingelsene.",
+        "Motstand mot å gi etter kan opptre sammen med problemløsning.",
+        "Dette gjengir den observerte moderatorbetingelsen."
+      ]
+    }
+  },
+  {
+    "id": "vanlange2013",
+    "authors": "Paul A. M. Van Lange, Jeff Joireman, Craig D. Parks og Eric Van Dijk",
+    "year": 2013,
+    "title": "The psychology of social dilemmas: A review",
+    "field": "Sosial dilemmaforskning",
+    "journal": "Organizational Behavior and Human Decision Processes, 120(2), 125–141",
+    "doi": "10.1016/j.obhdp.2012.11.003",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0749597812001276",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan samarbeid forstås når kortsiktige individuelle interesser står i motsetning til langsiktige kollektive interesser?",
+    "method": "Narrativ forskningsoversikt over ulike sosiale dilemmaer og strukturelle, psykologiske og dynamiske påvirkningsfaktorer.",
+    "finding": "Oversikten viser hvordan samhandlingsstruktur, individuelle vurderinger og utviklingen av relasjoner over tid kan bidra til å forklare samarbeidsatferd i grupper og organisasjoner.",
+    "limits": "Oversikten gir ikke en felles effektstørrelse for alle tiltak. Ulike dilemmaer har ulike insentiver, ressursbetingelser og tidshorisonter.",
+    "quiz": {
+      "prompt": "Hva kjennetegner et sosialt dilemma?",
+      "options": [
+        "Individuelt fristende valg kan undergrave et kollektivt bedre utfall dersom mange handler på samme måte.",
+        "Alle deltakere har alltid identiske kortsiktige og langsiktige interesser.",
+        "Det finnes ingen mulighet for samarbeid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver konflikten mellom individuell og kollektiv interesse.",
+        "Dilemmaet oppstår nettopp når interessene ikke er fullt sammenfallende.",
+        "Samarbeid er mulig selv når insentivene gjør det vanskelig."
+      ]
+    }
+  },
+  {
+    "id": "woolley2010",
+    "authors": "Anita Williams Woolley, Christopher F. Chabris, Alex Pentland, Nada Hashmi og Thomas W. Malone",
+    "year": 2010,
+    "title": "Evidence for a collective intelligence factor in the performance of human groups",
+    "field": "Kollektiv intelligens",
+    "journal": "Science, 330(6004), 686–688",
+    "doi": "10.1126/science.1193147",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20929725/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Finnes det en felles statistisk faktor som beskriver gruppers prestasjoner på forskjellige kognitive oppgaver?",
+    "method": "To studier med totalt 699 personer i grupper på to til fem, med varierte gruppeoppgaver og analyser av samvariasjon i prestasjon.",
+    "finding": "En generell gruppefaktor (c) ble identifisert. Den var knyttet til sosial sensitivitet og jevnere fordeling av samtaledeltakelse, men ikke sterkt korrelert med gjennomsnittlig eller høyeste individuell intelligens.",
+    "limits": "Faktoranalysen gir ikke i seg selv bevis for kausale mekanismer. Resultatene fra små grupper og bestemte oppgaver kan ikke uten videre generaliseres til alle organisasjoner.",
+    "quiz": {
+      "prompt": "Hva viser identifikasjonen av en kollektiv intelligensfaktor?",
+      "options": [
+        "At individuelle ferdigheter aldri har betydning i grupper.",
+        "At gruppeprestasjoner på ulike oppgaver samvarierte, og at gruppens kapasitet ikke nødvendigvis kan reduseres til individuelle testskårer.",
+        "At jevn taletid er bevist å garantere høy gruppeintelligens."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien utelukker ikke betydningen av individuelle ferdigheter.",
+        "Dette er den statistiske og faglige tolkningen av c-faktoren.",
+        "En observert sammenheng er ingen garanti eller kausal dokumentasjon."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
