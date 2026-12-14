@@ -13122,6 +13122,151 @@
         "Skillet er sentralt i modellen."
       ]
     }
+  },
+  {
+    "id": "marcia1966",
+    "authors": "James E. Marcia",
+    "year": 1966,
+    "title": "Development and validation of ego-identity status",
+    "field": "Identitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 3(5), 551–558",
+    "doi": "10.1037/h0023281",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+    "verification": "Bibliografi kontrollert via PubMed og tilgjengelig bibliografisk omtale; originalens fulltekst og fullstendige sammendrag ikke gjennomgått.",
+    "question": "Hvordan kan ulike former for identitetsutvikling skilles fra hverandre?",
+    "method": "Empirisk utvikling og validering av identitetsstatuser med utgangspunkt i krise/utforskning og forpliktelse.",
+    "finding": "Modellen skiller mellom identitetsoppnåelse, moratorium, for tidlig identitetslukking og identitetsdiffusjon på bakgrunn av utforskning og forpliktelse.",
+    "limits": "Statusene er analytiske kategorier, ikke universelle eller irreversible utviklingstrinn. Det opprinnelige utvalget var begrenset til mannlige studenter.",
+    "quiz": {
+      "prompt": "En student undersøker ulike yrker og livssyn, men har ennå ikke forpliktet seg til noen av dem. Hvilken identitetsstatus passer best?",
+      "options": [
+        "Moratorium.",
+        "Identitetsoppnåelse.",
+        "For tidlig identitetslukking."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Aktiv utforskning uten etablert forpliktelse kjennetegner moratorium.",
+        "Identitetsoppnåelse innebærer også forpliktelse.",
+        "Tidlig identitetslukking innebærer forpliktelse uten tilsvarende utforskning."
+      ]
+    }
+  },
+  {
+    "id": "fenigstein1975",
+    "authors": "Allan Fenigstein, Michael F. Scheier og Arnold H. Buss",
+    "year": 1975,
+    "title": "Public and private self-consciousness: Assessment and theory",
+    "field": "Selvbevissthet",
+    "journal": "Journal of Consulting and Clinical Psychology, 43(4), 522–527",
+    "doi": "10.1037/h0076760",
+    "source": "https://eric.ed.gov/?id=EJ122275",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan selvrettet oppmerksomhet deles inn i ulike målbare dimensjoner?",
+    "method": "Utvikling av et spørreskjema og komponentanalyse av svarene.",
+    "finding": "Analysen skilte mellom privat selvbevissthet, offentlig selvbevissthet og sosial angst.",
+    "limits": "Selvrapport og komponentstruktur alene fastslår ikke årsaker til sosial angst, og strukturen bør undersøkes i nye utvalg.",
+    "quiz": {
+      "prompt": "Hvilket eksempel illustrerer offentlig selvbevissthet?",
+      "options": [
+        "Å reflektere over egne følelser i ensomhet.",
+        "Å være opptatt av hvordan man fremstår for andre.",
+        "Å miste evnen til å registrere egne tanker."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette illustrerer privat selvbevissthet.",
+        "Offentlig selvbevissthet gjelder selvet som sosialt synlig objekt.",
+        "Dette følger ikke av konstruksjonen."
+      ]
+    }
+  },
+  {
+    "id": "wood2008",
+    "authors": "Alex M. Wood, P. Alex Linley, John Maltby, Michael Baliousis og Stephen Joseph",
+    "year": 2008,
+    "title": "The Authentic Personality: A Theoretical and Empirical Conceptualization and the Development of the Authenticity Scale",
+    "field": "Autentisitetsforskning",
+    "journal": "Journal of Counseling Psychology, 55(3), 385–399",
+    "doi": "10.1037/0022-0167.55.3.385",
+    "source": "https://www.stir.ac.uk/research/hub/publication/711475/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan autentisitet måles og knyttes til psykologisk velvære?",
+    "method": "Skalautvikling med eksplorativ og bekreftende faktoranalyse, vurdering av reliabilitet og sammenhenger med andre mål.",
+    "finding": "Tre dimensjoner ble støttet: autentisk livsførsel, selvfremmedgjøring og aksept av ytre påvirkning. Underskalaene var relatert til selvfølelse og velvære.",
+    "limits": "Sammenhengene fastslår ikke at autentisitet i seg selv forårsaker bedre velvære. Selvrapport kan være påvirket av kontekst.",
+    "quiz": {
+      "prompt": "Hva er et sentralt skille i autentisitetsskalaen?",
+      "options": [
+        "Autentisitet er identisk med ekstroversjon.",
+        "Autentisitet betyr alltid å avvise andres råd.",
+        "Autentisk livsførsel, selvfremmedgjøring og aksept av ytre påvirkning er ulike dimensjoner."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Skalaen er utviklet som et annet konstrukt enn de fem store personlighetstrekkene.",
+        "Å lytte til andre utelukker ikke autonomt valg.",
+        "Dette gjengir den tredelte modellen."
+      ]
+    }
+  },
+  {
+    "id": "ryandeci2000",
+    "authors": "Richard M. Ryan og Edward L. Deci",
+    "year": 2000,
+    "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+    "field": "Selvbestemmelse",
+    "journal": "American Psychologist, 55(1), 68–78",
+    "doi": "10.1037/0003-066X.55.1.68",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke sosiale betingelser støtter selvbestemt motivasjon og psykologisk utvikling?",
+    "method": "Teoretisk forskningsoversikt om motivasjon, selvregulering og psykologiske behov på flere livsområder.",
+    "finding": "Teorien fremhever autonomi, kompetanse og tilhørighet. Sosiale forhold som støtter disse behovene, antas å fremme selvbestemt motivasjon og velvære.",
+    "limits": "Oversikten er ikke en enkelt randomisert test av alle behovene. Indre motivasjon og autonomt internalisert ytre motivasjon må skilles.",
+    "quiz": {
+      "prompt": "Hvilke tre grunnleggende psykologiske behov fremhever selvbestemmelsesteorien?",
+      "options": [
+        "Autonomi, kompetanse og tilhørighet.",
+        "Status, dominans og økonomisk trygghet.",
+        "Intelligens, hukommelse og oppmerksomhet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er de tre behovene i teorien.",
+        "Disse er ikke teoriens grunnleggende behovstrio.",
+        "Dette er kognitive funksjoner, ikke behovstrioen."
+      ]
+    }
+  },
+  {
+    "id": "chirkov2003",
+    "authors": "Valery Chirkov, Richard M. Ryan, Youngmee Kim og Ulas Kaplan",
+    "year": 2003,
+    "title": "Differentiating autonomy from individualism and independence: A self-determination theory perspective on internalization of cultural orientations and well-being",
+    "field": "Psykologisk autonomi",
+    "journal": "Journal of Personality and Social Psychology, 84(1), 97–110",
+    "doi": "10.1037/0022-3514.84.1.97",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12518973/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Er autonom motivasjon for kulturelle praksiser forbundet med velvære på tvers av ulike kulturelle kontekster?",
+    "method": "Tverrkulturell undersøkelse av 559 personer fra Sør-Korea, Russland, Tyrkia og USA.",
+    "finding": "Mer autonom motivasjon for kulturelle praksiser var forbundet med høyere velvære på tvers av de fire undersøkte kulturene. Autonomi ble skilt fra individualisme og uavhengighet.",
+    "limits": "Fire land representerer ikke alle kulturer. Observasjonelle sammenhenger etablerer ikke alene årsak eller full universell gyldighet.",
+    "quiz": {
+      "prompt": "En person følger en familietradisjon fordi vedkommende selv verdsetter den. Hvordan kan dette forstås i selvbestemmelsesteorien?",
+      "options": [
+        "Handlingen er nødvendigvis ikke-autonom fordi den er kollektiv.",
+        "Handlingen kan være autonom selv om den er sosialt forankret.",
+        "Autonomi krever at personen alltid handler alene."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Kollektiv praksis kan være frivillig internalisert.",
+        "Autonomi gjelder opplevd frivillighet og selvtilslutning.",
+        "Uavhengighet og autonomi er ikke det samme."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
