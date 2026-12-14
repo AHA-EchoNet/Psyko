@@ -13412,6 +13412,151 @@
         "Korrelasjon er ikke prosentvis prestasjonsøkning."
       ]
     }
+  },
+  {
+    "id": "kruger2005",
+    "authors": "Justin Kruger, Nicholas Epley, Jason Parker og Zhi-Wen Ng",
+    "year": 2005,
+    "title": "Egocentrism over e-mail: Can we communicate as well as we think?",
+    "field": "Kommunikasjonspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 89(6), 925–936",
+    "doi": "10.1037/0022-3514.89.6.925",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16393025/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor godt vurderer avsendere sin evne til å formidle tone i e-post?",
+    "method": "Fem eksperimenter om formidling og vurdering av kommunikasjon via e-post, blant annet tone og sarkasme.",
+    "finding": "Deltakerne overvurderte hvor effektivt tone kunne formidles via e-post. Avsenderens kjennskap til egen intensjon kan gjøre det vanskelig å anslå mottakerens tolkning.",
+    "limits": "Studien gjelder bestemte kommunikasjonsoppgaver og teknologisk kontekst. Resultatene betyr ikke at alle e-poster misforstås.",
+    "quiz": {
+      "prompt": "Hvorfor kan en ironisk e-post være vanskeligere å forstå enn avsenderen antar?",
+      "options": [
+        "Avsenderen kjenner sin egen tone og intensjon, men mottakeren mangler flere av signalene.",
+        "Fordi mottakere aldri kan forstå ironi.",
+        "Fordi skriftlig kommunikasjon alltid er feil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en sentral mekanisme i studien.",
+        "Ironi kan også forstås skriftlig.",
+        "Studien viser en tendens, ikke en universell regel."
+      ]
+    }
+  },
+  {
+    "id": "huang2017",
+    "authors": "Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson og Francesca Gino",
+    "year": 2017,
+    "title": "It doesn't hurt to ask: Question-asking increases liking",
+    "field": "Samtalepsykologi",
+    "journal": "Journal of Personality and Social Psychology, 113(3), 430–452",
+    "doi": "10.1037/pspi0000097",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28447835/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Rettelsesnotis fra 2025 (10.1037/pspi0000491; https://pubmed.ncbi.nlm.nih.gov/40111841/) opplyser at uavhengig revisjon fant mindre rapporteringsfeil, uten endring i hovedkonklusjoner eller substansielle hypotesetestresultater. Rettelsen telles ikke separat.",
+    "question": "Hvordan henger spørsmål i samtaler sammen med samtalepartnerens sympati?",
+    "method": "Tre studier av samtaler mellom to personer, inkludert eksperimentelle bli-kjent-samtaler og observasjonelle speed-dating-data.",
+    "finding": "Flere spørsmål, særlig oppfølgingsspørsmål, hang sammen med større sympati. Opplevd responsivitet var en mulig forklaringsmekanisme.",
+    "limits": "Ikke alle typer spørsmål er ønskelige. Observasjonelle datingdata etablerer ikke alene årsak, og et ønske om ny date er ikke identisk med sympati.",
+    "quiz": {
+      "prompt": "Hvilken type spørsmål er særlig relevant for å vise at man følger samtalepartneren?",
+      "options": [
+        "Å gjenta et tilfeldig spørsmål uten å lytte.",
+        "Et relevant oppfølgingsspørsmål knyttet til det partneren nettopp fortalte.",
+        "Å presse frem private opplysninger uavhengig av partnerens grenser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette viser ikke nødvendigvis responsivitet.",
+        "Oppfølging kan signalisere at man lytter og forstår.",
+        "Grenseoverskridende spørsmål kan ha andre konsekvenser."
+      ]
+    }
+  },
+  {
+    "id": "collinsmiller1994",
+    "authors": "Nancy L. Collins og Lynn Carol Miller",
+    "year": 1994,
+    "title": "Self-disclosure and liking: A meta-analytic review",
+    "field": "Selvavsløring",
+    "journal": "Psychological Bulletin, 116(3), 457–475",
+    "doi": "10.1037/0033-2909.116.3.457",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7809308/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger personlig selvavsløring og mellommenneskelig sympati sammen?",
+    "method": "Metaanalyse av tre former for sammenheng mellom selvavsløring og sympati.",
+    "finding": "Resultatene støttet at mennesker ofte åpner seg mer for dem de liker, at personlig åpenhet kan være forbundet med å bli likt, og at man kan komme til å like personer man har åpnet seg for.",
+    "limits": "Sammenhengene varierte med blant annet type selvavsløring og studiedesign. Resultatene tilsier ikke at mest mulig åpenhet alltid er fordelaktig.",
+    "quiz": {
+      "prompt": "Hva viser de tre undersøkte sammenhengene samlet?",
+      "options": [
+        "At selvavsløring er uten betydning for relasjoner.",
+        "At enhver avsløring alltid fører til større sympati.",
+        "At åpenhet og sympati kan påvirkes gjennom flere retninger i et dynamisk relasjonelt samspill."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Metaanalysen fant sammenhenger.",
+        "Kontekst og form for åpenhet har betydning.",
+        "Dette beskriver de ulike relasjonelle prosessene."
+      ]
+    }
+  },
+  {
+    "id": "epley2004",
+    "authors": "Nicholas Epley, Boaz Keysar, Leaf Van Boven og Thomas Gilovich",
+    "year": 2004,
+    "title": "Perspective taking as egocentric anchoring and adjustment",
+    "field": "Perspektivtaking",
+    "journal": "Journal of Personality and Social Psychology, 87(3), 327–339",
+    "doi": "10.1037/0022-3514.87.3.327",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15382983/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan egen kunnskap eller oppfatning påvirke vurderingen av andres perspektiv?",
+    "method": "Fem studier av perspektivvurdering, tidsbegrensning, insentiver for nøyaktighet og justeringsprosesser.",
+    "finding": "Resultatene støttet en modell der vurderingen starter nær eget perspektiv og deretter justeres. Tidspress økte egosentrisk skjevhet, mens insentiver for nøyaktighet reduserte den i de undersøkte oppgavene.",
+    "limits": "Modellen er testet i avgrensede oppgaver og er ikke en uttømmende forklaring på perspektivtaking. Skjevhet betyr ikke nødvendigvis manglende empati.",
+    "quiz": {
+      "prompt": "Hva forutsier modellen når justeringen fra eget perspektiv blir utilstrekkelig?",
+      "options": [
+        "Vurderingen av den andres perspektiv blir for sterkt preget av ens eget.",
+        "Man blir alltid mer presis under tidspress.",
+        "Eget perspektiv har ingen betydning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en egosentrisk forankringsskjevhet.",
+        "Studien fant det motsatte i den aktuelle oppgaven.",
+        "Modellen tar utgangspunkt i eget perspektiv."
+      ]
+    }
+  },
+  {
+    "id": "selcuk2016",
+    "authors": "Emre Selcuk, Gul Gunaydin, Anthony D. Ong og David M. Almeida",
+    "year": 2016,
+    "title": "Does Partner Responsiveness Predict Hedonic and Eudaimonic Well-Being? A 10-Year Longitudinal Study",
+    "field": "Mellommenneskelig responsivitet",
+    "journal": "Journal of Marriage and Family, 78(2), 311–325",
+    "doi": "10.1111/jomf.12272",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28592909/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utvalgsstørrelse kontrollert i tilgjengelig metodeavsnitt (PMC5458635).",
+    "question": "Predikerer opplevd responsivitet fra en partner endringer i velvære over ti år?",
+    "method": "Longitudinell analyse av 2 348 gifte voksne i USA, med en åttedagers dagbokprotokoll i et delutvalg.",
+    "finding": "Opplevd partnerresponsivitet predikerte økt eudaimonisk velvære etter justering for kontrollvariabler. Tilsvarende prospektiv sammenheng med hedonisk velvære ble ikke påvist etter justering.",
+    "limits": "Observasjonelle data etablerer ikke alene kausalitet. Utvalget av personer som forble sammen med ektefellen, begrenser generalisering.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av studiens hovedresultat?",
+      "options": [
+        "Responsivitet garanterer et lykkelig liv for alle.",
+        "Opplevd responsivitet var en prospektiv prediktor for eudaimonisk velvære, men dette beviser ikke årsak.",
+        "Responsivitet hadde identiske justerte sammenhenger med begge typer velvære."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen individuell garanti følger av analysen.",
+        "Dette skiller statistisk prediksjon fra kausal slutning.",
+        "Den justerte sammenhengen med hedonisk velvære ble ikke påvist."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
