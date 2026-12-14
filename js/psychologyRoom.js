@@ -12252,6 +12252,151 @@
         "Ensomhet kan også oppleves i sosiale omgivelser."
       ]
     }
+  },
+  {
+    "id": "colquitt2007",
+    "authors": "Jason A. Colquitt, Brent A. Scott og Jeffery A. LePine",
+    "year": 2007,
+    "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+    "field": "Tillitspsykologi",
+    "journal": "Journal of Applied Psychology, 92(4), 909–927",
+    "doi": "10.1037/0021-9010.92.4.909",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17638454/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger tillit, opplevd troverdighet og generell tillitstilbøyelighet sammen med atferd på arbeidsplassen?",
+    "method": "Metaanalyse av 132 uavhengige utvalg med strukturell modellering av tillitsvariabler, risikotaking og jobbprestasjon.",
+    "finding": "Resultatene støttet delvis mediering: troverdighet og tillitstilbøyelighet bidro med ytterligere informasjon om atferdsutfall også når tillit ble kontrollert.",
+    "limits": "Metaanalytisk modellering etablerer ikke alene kausalitet. Arbeidsrelasjoner er ikke nødvendigvis representative for alle private relasjoner.",
+    "quiz": {
+      "prompt": "Hva skiller tillit fra opplevd troverdighet?",
+      "options": [
+        "Tillit innebærer villighet til å akseptere sårbarhet, mens troverdighet gjelder vurderte egenskaper ved den andre.",
+        "Begrepene er alltid identiske.",
+        "Troverdighet betyr at risiko er umulig."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet som ligger til grunn for analysen.",
+        "Studien undersøker begrepene separat.",
+        "Troverdighet eliminerer ikke all risiko."
+      ]
+    }
+  },
+  {
+    "id": "harris2003",
+    "authors": "Christine R. Harris",
+    "year": 2003,
+    "title": "A review of sex differences in sexual jealousy, including self-report data, psychophysiological responses, interpersonal violence, and morbid jealousy",
+    "field": "Sjalusipsykologi",
+    "journal": "Personality and Social Psychology Review, 7(2), 102–128",
+    "doi": "10.1207/S15327957PSPR0702_102-128",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12676643/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. PubMed registrerer en rettelse i 7(4), s. 400; innholdet er ikke kontrollert. Sagarin mfl. (2012), DOI 10.1016/j.evolhumbehav.2012.02.006, kontrollert som nyere motperspektiv.",
+    "question": "Hvor konsistent er evidensen for kjønnsspesifikke evolusjonære mekanismer i seksuell og emosjonell sjalusi?",
+    "method": "Kritisk oversikt over flere evidenstyper, blant annet selvrapport, fysiologiske mål og kliniske observasjoner, med en avgrenset metaanalyse.",
+    "finding": "Harris fant sprikende støtte mellom målemetoder. En senere metaanalyse av Sagarin mfl. fant små gjennomsnittlige forskjeller også med kontinuerlige mål, men betydelig kontekst- og måleavhengighet.",
+    "limits": "Gruppemidler fastslår ikke individuelle reaksjoner eller evolusjonær årsak. Den eldre oversikten må leses sammen med nyere forskning; publisert rettelse må undersøkes ved fulltekstkontroll.",
+    "quiz": {
+      "prompt": "Hva viser uenighet mellom ulike målemetoder og forskningsoversikter?",
+      "options": [
+        "At sjalusi alltid er lik hos alle.",
+        "At målemetode, kontekst og konkurrerende forklaringer må undersøkes før sterke konklusjoner trekkes.",
+        "At gruppeforskjeller beviser én bestemt årsak."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Individuell variasjon forekommer.",
+        "Dette er en metodisk forsvarlig slutning.",
+        "En forskjell etablerer ikke i seg selv årsak."
+      ]
+    }
+  },
+  {
+    "id": "hartup1999",
+    "authors": "Willard W. Hartup og Nan Stevens",
+    "year": 1999,
+    "title": "Friendships and Adaptation Across the Life Span",
+    "field": "Vennskapspsykologi",
+    "journal": "Current Directions in Psychological Science, 8(3), 76–79",
+    "doi": "10.1111/1467-8721.00018",
+    "source": "https://www.psychologicalscience.org/journals/current-directions/1467-8721.00018/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Sammendrag hos Association for Psychological Science og tidsskriftbibliografi kontrollert.",
+    "question": "Hvordan kan vennskap bidra til tilpasning og utvikling i ulike livsfaser?",
+    "method": "Narrativ forskningsoversikt over vennskapets sosiale funksjoner og utviklingsmessige betydning fra barndom til alderdom.",
+    "finding": "Vennskap kan bidra til støtte, selvfølelse og mestring av overganger. Relasjonenes kvalitet og vennenes egenskaper har betydning for om utfallet er gunstig.",
+    "limits": "Oversikten gir ikke én samlet kausal effektstørrelse. Vennskapets funksjon og kvalitet kan variere mellom livsfaser og kulturelle sammenhenger.",
+    "quiz": {
+      "prompt": "Hvorfor er antallet venner alene et utilstrekkelig mål på vennskapets utviklingsmessige betydning?",
+      "options": [
+        "Fordi vennskap aldri påvirker utvikling.",
+        "Fordi alle vennskap er like.",
+        "Fordi relasjonskvalitet og vennenes egenskaper også kan ha betydning."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oversikten beskriver flere mulige bidrag.",
+        "Relasjonene varierer.",
+        "Dette er et sentralt skille i oversikten."
+      ]
+    }
+  },
+  {
+    "id": "downey1996",
+    "authors": "Geraldine Downey og Scott I. Feldman",
+    "year": 1996,
+    "title": "Implications of rejection sensitivity for intimate relationships",
+    "field": "Avvisningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 70(6), 1327–1343",
+    "doi": "10.1037/0022-3514.70.6.1327",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8667172/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvordan kan forventning om avvisning påvirke fortolkning av sosial atferd og nære relasjoner?",
+    "method": "Fire studier med utvikling av måleinstrument, eksperimentell undersøkelse av tvetydige signaler og undersøkelser av romantiske relasjoner.",
+    "finding": "Engstelige forventninger om avvisning hang sammen med større tilbøyelighet til å tolke tvetydig atferd som bevisst avvisning og med lavere relasjonstilfredshet.",
+    "limits": "Avvisningssensitivitet er ikke en diagnose, og reell avvisning kan forekomme. Sammenhengene kan ikke brukes til å avvise enkeltpersoners erfaringer eller avgjøre andres intensjoner.",
+    "quiz": {
+      "prompt": "Hvorfor er tvetydige sosiale signaler relevante i forskning på avvisningssensitivitet?",
+      "options": [
+        "De gjør det mulig å undersøke hvordan forventninger kan påvirke fortolkning.",
+        "De viser at all avvisning er innbilt.",
+        "De gjør det mulig å fastslå enhver partners intensjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er et sentralt aspekt ved forsøket.",
+        "Reell avvisning kan også forekomme.",
+        "Tvetydige signaler gir ikke sikker kunnskap om intensjon."
+      ]
+    }
+  },
+  {
+    "id": "hartgerink2015",
+    "authors": "Chris H. J. Hartgerink, Ilja van Beest, Jelte M. Wicherts og Kipling D. Williams",
+    "year": 2015,
+    "title": "The Ordinal Effects of Ostracism: A Meta-Analysis of 120 Cyberball Studies",
+    "field": "Sosial eksklusjon",
+    "journal": "PLOS ONE, 10(5), e0127002",
+    "doi": "10.1371/journal.pone.0127002",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127002",
+    "verification": "Bibliografi, sammendrag og utvalgte resultat- og diskusjonsavsnitt hos PLOS kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor store er effektene av eksperimentell utestengelse, og hvordan varierer de med målebetingelser?",
+    "method": "Metaanalyse av 120 Cyberball-studier med totalt 11 869 deltakere; sammenligning av første og siste utfallsmål og moderatoranalyser.",
+    "finding": "Gjennomsnittlig effekt var stor (absolutt d over 1,4). Både første og siste måling kunne påvirkes av moderatorer, noe som utfordret enkelte antakelser i den temporale behovstrusselmodellen.",
+    "limits": "Kortvarig eksperimentell utestengelse er ikke identisk med langvarig sosial eksklusjon. Ulike utfall, heterogenitet og tidspunkt for måling begrenser fortolkning.",
+    "quiz": {
+      "prompt": "Hva kan en stor effekt av utestengelse i Cyberball dokumentere?",
+      "options": [
+        "At alle former for langvarig utestengelse har samme effekt.",
+        "At eksperimentell utestengelse i dette paradigmet kan påvirke målte psykologiske utfall betydelig.",
+        "At alle individer reagerer identisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Overføring til langvarige situasjoner krever egen forskning.",
+        "Dette avgrenser konklusjonen til forskningsdesignet.",
+        "Gjennomsnittseffekter utelukker ikke individuell variasjon."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
