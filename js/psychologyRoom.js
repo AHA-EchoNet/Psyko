@@ -12687,6 +12687,151 @@
         "Dette gjelder retrospektiv selvbiografisk hukommelse."
       ]
     }
+  },
+  {
+    "id": "kahneman1979",
+    "authors": "Daniel Kahneman og Amos Tversky",
+    "year": 1979,
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "field": "Beslutningspsykologi",
+    "journal": "Econometrica, 47(2), 263–291",
+    "doi": "10.2307/1914185",
+    "source": "https://www.jstor.org/stable/1914185",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Replikasjon: Ruggeri mfl. (2020), DOI 10.1038/s41562-020-0886-x, kontrollert via PubMed.",
+    "question": "Hvordan avviker valg under risiko fra forventet nytteteori?",
+    "method": "Valgoppgaver med risikofylte alternativer og utvikling av en deskriptiv matematisk modell.",
+    "finding": "Modellen beskriver verdsetting av gevinster og tap relativt til et referansepunkt og bruk av beslutningsvekter fremfor direkte sannsynligheter. En replikasjon i 19 land med 4098 deltakere i 2020 gjenskapte 12 av 13 teoretiske kontraster, med variasjon.",
+    "limits": "Modellen er ikke en normativ beslutningsregel eller en universell beskrivelse av individer. Valgoppgaver, kontekst og kulturelle forskjeller har betydning.",
+    "quiz": {
+      "prompt": "Hva skiller prospektteoriens verdifunksjon fra verdsetting av sluttformue?",
+      "options": [
+        "Gevinster og tap vurderes relativt til et referansepunkt.",
+        "Sannsynligheter er alltid irrelevante.",
+        "Alle individer verdsetter tap og gevinst identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Referanseavhengighet er sentral i modellen.",
+        "Beslutningsvekter er knyttet til sannsynlighet.",
+        "Modellen gir ikke identiske individuelle preferanser."
+      ]
+    }
+  },
+  {
+    "id": "slovic1987",
+    "authors": "Paul Slovic",
+    "year": 1987,
+    "title": "Perception of risk",
+    "field": "Risikopersepsjon",
+    "journal": "Science, 236(4799), 280–285",
+    "doi": "10.1126/science.3563507",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3563507/",
+    "verification": "Indeksert PubMed-bibliografi og sammendrag kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvilke egenskaper ved farer påvirker menneskers subjektive risikovurdering?",
+    "method": "Forskningsoversikt over psykometriske studier av hvordan personer vurderer ulike aktiviteter og teknologier.",
+    "finding": "Opplevd risiko omfatter flere egenskaper enn beregnet sannsynlighet og skadeomfang. Blant sentrale dimensjoner er frykt, opplevd kontroll og hvor ukjent eller vanskelig observerbar faren er.",
+    "limits": "Subjektive vurderinger er ikke objektive estimater av risiko. Historiske utvalg og teknologier begrenser generalisering; dimensjonene kan variere mellom grupper.",
+    "quiz": {
+      "prompt": "Hvorfor kan to farer med samme beregnede sannsynlighet oppleves ulikt?",
+      "options": [
+        "Fordi sannsynlighet aldri har betydning.",
+        "Fordi blant annet opplevd kontroll og usikkerhet kan påvirke vurderingen.",
+        "Fordi mennesker alltid har identiske erfaringer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Sannsynlighet er fortsatt relevant.",
+        "Risikopersepsjon omfatter flere dimensjoner.",
+        "Erfaringer og kontekster varierer."
+      ]
+    }
+  },
+  {
+    "id": "gilbert1995",
+    "authors": "Daniel T. Gilbert og Patrick S. Malone",
+    "year": 1995,
+    "title": "The correspondence bias",
+    "field": "Attribusjonspsykologi",
+    "journal": "Psychological Bulletin, 117(1), 21–38",
+    "doi": "10.1037/0033-2909.117.1.21",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7870861/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvorfor kan observatører tilskrive atferd stabile egenskaper selv når situasjonen gir en tilstrekkelig forklaring?",
+    "method": "Teoretisk forskningsoversikt over korrespondanseskjevhetens historie, mekanismer og konsekvenser.",
+    "finding": "Oversikten skiller mellom fire mulige mekanismer: manglende kjennskap til situasjonen, urealistiske forventninger, overdrevet kategorisering av atferden og utilstrekkelig korrigering for situasjonen.",
+    "limits": "Oversikten er ikke en enkelt eksperimentell test av alle mekanismene. Personlige egenskaper kan også være relevante; skjevheten gjelder ikke enhver disposisjonell forklaring.",
+    "quiz": {
+      "prompt": "Hvilken slutning illustrerer korrespondanseskjevhet?",
+      "options": [
+        "Å undersøke både situasjon og personlige forhold.",
+        "Å avstå fra å tilskrive motiv uten tilstrekkelig informasjon.",
+        "Å slutte at en handling skyldes en stabil egenskap selv om situasjonen kan forklare den."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette kan bidra til en mer balansert vurdering.",
+        "Det er ikke i seg selv en korrespondanseskjevhet.",
+        "Dette beskriver skjevheten som oversikten undersøker."
+      ]
+    }
+  },
+  {
+    "id": "roese1997",
+    "authors": "Neal J. Roese",
+    "year": 1997,
+    "title": "Counterfactual thinking",
+    "field": "Kontrafaktisk tenkning",
+    "journal": "Psychological Bulletin, 121(1), 133–148",
+    "doi": "10.1037/0033-2909.121.1.133",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9000895/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke følelsesmessige og kognitive funksjoner kan forestillinger om alternative fortidige hendelser ha?",
+    "method": "Narrativ forskningsoversikt over utløsere, innhold og konsekvenser av kontrafaktiske tanker.",
+    "finding": "Alternative hendelsesforløp kan forsterke negative følelser gjennom sammenligning med et bedre tenkt utfall, men også gi grunnlag for å identifisere mulige endringer i fremtidige handlinger.",
+    "limits": "Tenkte alternativer beviser ikke faktiske årsaker. Nytte avhenger av situasjonen og muligheten til å handle; repetitiv grubling kan være belastende.",
+    "quiz": {
+      "prompt": "Hvordan kan kontrafaktisk tenkning både være belastende og nyttig?",
+      "options": [
+        "Den kan fremkalle negative følelser og samtidig gi ideer til fremtidige handlinger.",
+        "Den beviser alltid hva som ville skjedd.",
+        "Den eliminerer all usikkerhet om fortiden."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette skiller affektive og inferensielle konsekvenser.",
+        "Alternative utfall kan ikke observeres direkte.",
+        "Fortolkningen kan fortsatt være usikker."
+      ]
+    }
+  },
+  {
+    "id": "festinger1959",
+    "authors": "Leon Festinger og James M. Carlsmith",
+    "year": 1959,
+    "title": "Cognitive consequences of forced compliance",
+    "field": "Kognitiv dissonans",
+    "journal": "Journal of Abnormal and Social Psychology, 58(2), 203–210",
+    "doi": "10.1037/h0041593",
+    "source": "https://psychclassics.yorku.ca/Festinger/index.htm",
+    "verification": "PubMed-bibliografi og utvalgte avsnitt i York Universitys artikkelgjengivelse kontrollert. Vaidis mfl. (2024), DOI 10.1177/25152459231213375, kontrollert som replikasjonskritikk.",
+    "question": "Kan ekstern begrunnelse for en handling i strid med egen holdning påvirke senere holdningsvurdering?",
+    "method": "Eksperiment med kontrollgruppe og to betingelser der deltakere mottok én eller tjue dollar for å beskrive en kjedelig oppgave positivt.",
+    "finding": "Deltakere i éndollarbetingelsen vurderte oppgaven som mer interessant enn deltakere i tjuedollarbetingelsen. En konstruktiv flerlaboratoriereplikasjon i 2024 av et beslektet essayparadigme fant ikke den forventede forskjellen mellom høy og lav valgfrihet.",
+    "limits": "Historisk selektert utvalg og spesifikke forsøksbetingelser. Den nyere studien er ikke en direkte replikasjon av 1959-forsøket, men utfordrer generalisering av paradigmet. Ingen av studiene alene avgjør hele teorien.",
+    "quiz": {
+      "prompt": "Hvordan bør en mislykket konstruktiv replikasjon av et beslektet dissonansparadigme tolkes?",
+      "options": [
+        "Som bevis for at ingen kan oppleve kognitiv dissonans.",
+        "Som grunn til å undersøke robusthet og virkningsbetingelser, uten automatisk å forkaste hele teorien.",
+        "Som en direkte gjentakelse av alle betingelsene fra 1959."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En enkelt paradigmetest avgjør ikke alle fenomener.",
+        "Dette avgrenser hva replikasjonen kan vise.",
+        "Essayparadigmet var forskjellig fra den opprinnelige belønningsmanipulasjonen."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
