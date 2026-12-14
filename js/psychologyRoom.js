@@ -12542,6 +12542,151 @@
         "Forskerne fant variasjon mellom land."
       ]
     }
+  },
+  {
+    "id": "posner1980",
+    "authors": "Michael I. Posner",
+    "year": 1980,
+    "title": "Orienting of attention",
+    "field": "Oppmerksomhetspsykologi",
+    "journal": "Quarterly Journal of Experimental Psychology, 32(1), 3–25",
+    "doi": "10.1080/00335558008248231",
+    "source": "https://journals.sagepub.com/doi/10.1080/00335558008248231",
+    "verification": "PubMed-bibliografi og utgiverens sammendrag kontrollert; PubMed har ikke sammendrag. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan oppmerksomhet orienteres mot et sted uten at blikket flyttes dit?",
+    "method": "Teoretisk og eksperimentelt orientert arbeid om oppmerksomhetsorientering, med reaksjonstid som mål på informasjonsbearbeiding.",
+    "finding": "Arbeidet skiller mellom synlig orientering med øyebevegelse og skjult orientering av oppmerksomheten; forventninger om hvor stimuli opptrer, kan påvirke hvor effektivt de registreres.",
+    "limits": "Reaksjonstid er et indirekte mål. Resultater fra avgrensede laboratorieoppgaver kan ikke uten videre generaliseres til alle former for oppmerksomhet.",
+    "quiz": {
+      "prompt": "Hva menes med skjult orientering av oppmerksomhet?",
+      "options": [
+        "Å rette oppmerksomheten mot et område uten å flytte blikket dit.",
+        "At oppmerksomhet alltid krever øyebevegelser.",
+        "At en stimulus ikke kan påvirke reaksjonstid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet mellom skjult og synlig orientering.",
+        "Oppmerksomhet og blikkretning kan skilles.",
+        "Reaksjonstid er et relevant mål i slike oppgaver."
+      ]
+    }
+  },
+  {
+    "id": "miyake2000",
+    "authors": "Akira Miyake, Naomi P. Friedman, Michael J. Emerson, Alexander H. Witzki, Amy Howerter og Tor D. Wager",
+    "year": 2000,
+    "title": "The Unity and Diversity of Executive Functions and Their Contributions to Complex “Frontal Lobe” Tasks: A Latent Variable Analysis",
+    "field": "Eksekutive funksjoner",
+    "journal": "Cognitive Psychology, 41(1), 49–100",
+    "doi": "10.1006/cogp.1999.0734",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S001002859990734X",
+    "verification": "Utgiverens bibliografi og sammendrag samt PubMed-indeksering kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Er ulike eksekutive funksjoner uttrykk for én felles evne eller delvis forskjellige prosesser?",
+    "method": "Latent variabelanalyse av oppgaver som måler skifte mellom mentale sett, oppdatering av arbeidsminne og hemming av dominerende responser.",
+    "finding": "De tre funksjonene var moderat korrelerte, men kunne skilles statistisk. De bidro på forskjellige måter til prestasjon på mer komplekse eksekutive oppgaver.",
+    "limits": "Latente faktorer avhenger av valgte oppgaver og statistiske modeller. Resultatene etablerer ikke en uttømmende taksonomi eller direkte lokalisering i hjernen.",
+    "quiz": {
+      "prompt": "Hva innebærer enhet og mangfold i eksekutive funksjoner?",
+      "options": [
+        "At alle funksjonene er helt uavhengige.",
+        "At funksjonene har felles varians, men også kan skilles fra hverandre.",
+        "At én enkelt oppgave måler alle funksjonene uten målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Funksjonene var korrelerte.",
+        "Dette gjengir hovedresultatet.",
+        "Komplekse oppgaver involverer flere prosesser."
+      ]
+    }
+  },
+  {
+    "id": "sweller1988",
+    "authors": "John Sweller",
+    "year": 1988,
+    "title": "Cognitive load during problem solving: Effects on learning",
+    "field": "Kognitiv belastning",
+    "journal": "Cognitive Science, 12(2), 257–285",
+    "doi": "10.1016/0364-0213(88)90023-7",
+    "source": "https://www.sciencedirect.com/science/article/pii/0364021388900237",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Alternativ DOI hos Wiley: 10.1207/s15516709cog1202_4; samme artikkel, ikke egen post.",
+    "question": "Hvordan kan kravene ved problemløsning påvirke kapasiteten til å tilegne seg problemløsningsskjemaer?",
+    "method": "Teoretisk argumentasjon, beregningsmodell og eksperimentell evidens om konvensjonell mål–middel-analyse og skjematilegnelse.",
+    "finding": "Søk etter en løsning kan kreve så mye mental kapasitet at mindre kapasitet er tilgjengelig for å lære generelle skjemaer. Å løse et problem og å lære av problemet er derfor ikke nødvendigvis identiske prosesser.",
+    "limits": "Det følger ikke at all problemløsning er ugunstig. Forkunnskaper, oppgavetype og undervisningsdesign påvirker hvor relevant forklaringen er.",
+    "quiz": {
+      "prompt": "Hvorfor kan en elev løse en oppgave uten å lære et godt generelt løsningsskjema?",
+      "options": [
+        "Fordi alle løste oppgaver hindrer læring.",
+        "Fordi læring aldri krever kognitiv kapasitet.",
+        "Fordi søkeprosessen kan belaste kapasitet som ellers kunne brukes til skjematilegnelse."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gir ikke en slik universell regel.",
+        "Kognitiv kapasitet er sentral i forklaringen.",
+        "Dette beskriver hypotesen som undersøkes."
+      ]
+    }
+  },
+  {
+    "id": "baddeley2000",
+    "authors": "Alan Baddeley",
+    "year": 2000,
+    "title": "The episodic buffer: a new component of working memory?",
+    "field": "Arbeidsminneforskning",
+    "journal": "Trends in Cognitive Sciences, 4(11), 417–423",
+    "doi": "10.1016/S1364-6613(00)01538-2",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Teoretisk modellutvidelse.",
+    "question": "Hvordan kan arbeidsminnemodellen forklare integrasjon av informasjon fra ulike modaliteter og langtidsminnet?",
+    "method": "Teoretisk gjennomgang av fenomener den opprinnelige trekomponentmodellen hadde vansker med å forklare, med forslag om en fjerde komponent.",
+    "finding": "Den episodiske bufferen foreslås som et midlertidig, kapasitetsbegrenset system som kan binde sammen informasjon fra ulike delsystemer og langtidsminnet til en helhetlig representasjon.",
+    "limits": "Modellen er en teoretisk forklaring, ikke en direkte anatomisk identifikasjon. Egenskapene ved bufferen må undersøkes gjennom særskilte empiriske studier.",
+    "quiz": {
+      "prompt": "Hva er hovedfunksjonen til den foreslåtte episodiske bufferen?",
+      "options": [
+        "Å integrere informasjon fra ulike kilder midlertidig.",
+        "Å lagre all informasjon permanent.",
+        "Å erstatte alle andre arbeidsminnekomponenter."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon er det sentrale tillegget.",
+        "Bufferen er midlertidig og kapasitetsbegrenset.",
+        "Den er foreslått som en ytterligere komponent."
+      ]
+    }
+  },
+  {
+    "id": "einstein1990",
+    "authors": "Gilles O. Einstein og Mark A. McDaniel",
+    "year": 1990,
+    "title": "Normal aging and prospective memory",
+    "field": "Prospektiv hukommelse",
+    "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition, 16(4), 717–726",
+    "doi": "10.1037/0278-7393.16.4.717",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2142956/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Er det aldersrelaterte forskjeller i evnen til å huske en planlagt handling når en bestemt hendelse inntreffer?",
+    "method": "To laboratorieeksperimenter med yngre og eldre deltakere, hendelsesbasert prospektiv hukommelse og tre retrospektive hukommelsestester.",
+    "finding": "Forsøkene påviste aldersforskjeller i retrospektiv hukommelse, men ikke i den prospektive oppgaven. Eksterne hjelpemidler og uvanlige målhendelser kunne støtte prospektiv hukommelse.",
+    "limits": "Manglende påvist aldersforskjell er ikke bevis for full ekvivalens. Resultatene gjelder de konkrete hendelsesbaserte oppgavene, ikke alle tidsbaserte eller selvinitierte hukommelsesoppgaver.",
+    "quiz": {
+      "prompt": "Hvilken oppgave måler prospektiv hukommelse?",
+      "options": [
+        "Å gjenkjenne et ord fra en tidligere liste.",
+        "Å huske å utføre en planlagt handling når en bestemt hendelse oppstår.",
+        "Å beskrive en barndomsopplevelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er retrospektiv gjenkjenning.",
+        "Dette måler hukommelse for en fremtidig intensjon.",
+        "Dette gjelder retrospektiv selvbiografisk hukommelse."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
