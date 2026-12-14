@@ -12977,6 +12977,151 @@
         "Studien viser at kunnskap ikke alltid brukes, ikke at den er verdiløs."
       ]
     }
+  },
+  {
+    "id": "gerber2018",
+    "authors": "J. P. Gerber, Ladd Wheeler og Jerry Suls",
+    "year": 2018,
+    "title": "A social comparison theory meta-analysis 60+ years on",
+    "field": "Sosial sammenligning",
+    "journal": "Psychological Bulletin, 144(2), 177–197",
+    "doi": "10.1037/bul0000127",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29144145/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvem velger mennesker å sammenligne seg med, og hvordan påvirker sammenligningen selvvurderingen?",
+    "method": "Metaanalyser av forskning på valg av sammenligningsperson og reaksjoner på sosial sammenligning, med moderator- og biasanalyser.",
+    "finding": "Ved valg mellom bedre og dårligere stilte personer var oppadgående sammenligning foretrukket når ingen trussel forelå. Kontrasteffekter dominerte reaksjonsstudiene, særlig ved vurdering av egne evner.",
+    "limits": "Få studier hadde kontrollbetingelser uten sammenligning. Resultatene varierer med oppgave og kontekst og innebærer ikke at oppadgående sammenligning alltid svekker selvvurderingen.",
+    "quiz": {
+      "prompt": "Hva betyr en kontrasteffekt ved sosial sammenligning?",
+      "options": [
+        "Selvvurderingen forskyves i motsatt retning av egenskapen hos sammenligningspersonen.",
+        "Selvvurderingen blir alltid mer lik den andres.",
+        "Sammenligning har ingen betydning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Kontrast innebærer at forskjellen fremheves i selvvurderingen.",
+        "Dette beskriver assimilasjon, ikke kontrast.",
+        "Metaanalysen viser at sammenligning kan påvirke selvvurderingen."
+      ]
+    }
+  },
+  {
+    "id": "sowislo2013",
+    "authors": "Julia Friederike Sowislo og Ulrich Orth",
+    "year": 2013,
+    "title": "Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies",
+    "field": "Selvfølelsespsykologi",
+    "journal": "Psychological Bulletin, 139(1), 213–240",
+    "doi": "10.1037/a0028931",
+    "source": "https://edoc.unibas.ch/entities/publication/e86487d0-7139-411c-9c37-e92abc5e8645",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Universitetet i Basel sitt forskningsregister kontrollert; direkte PubMed-visning begrenset.",
+    "question": "Predikerer lav selvfølelse senere depressive symptomer og angst, eller går sammenhengen i motsatt retning?",
+    "method": "Metaanalyse av longitudinelle data fra 77 studier om depresjon og 18 om angst, med kontroll for tidligere nivå av utfallsvariabelen.",
+    "finding": "Selvfølelse predikerte senere depresjon sterkere (beta = −0,16) enn depresjon predikerte selvfølelse (beta = −0,08). For angst var de to retningene mer balanserte (−0,10 og −0,08).",
+    "limits": "Longitudinell prediksjon er ikke i seg selv kausal evidens. Uobserverte felles årsaker kan bidra, og funnene er ikke diagnostiske eller en direkte test av behandling.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig slutning fra den sterkere prospektive sammenhengen mellom selvfølelse og depresjon?",
+      "options": [
+        "Lav selvfølelse forårsaker alltid depresjon.",
+        "Resultatet støtter sårbarhetsmodellen statistisk, men etablerer ikke alene årsak.",
+        "Depresjon kan aldri påvirke selvfølelsen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Prediksjon er ikke bevis for en universell årsak.",
+        "Dette skiller empirisk støtte fra kausal sikkerhet.",
+        "Også den motsatte retningen viste en sammenheng."
+      ]
+    }
+  },
+  {
+    "id": "bandura1977",
+    "authors": "Albert Bandura",
+    "year": 1977,
+    "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+    "field": "Mestringstro",
+    "journal": "Psychological Review, 84(2), 191–215",
+    "doi": "10.1037/0033-295X.84.2.191",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+    "verification": "Originalbibliografi kontrollert via PubMed; sammendrag kontrollert i utgiverens autoriserte opptrykk fra 1978 (DOI 10.1016/0146-6402(78)90002-4). Opptrykket er ikke en separat forskningspost. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan forventninger om egen evne til å handle bidra til å forklare atferdsendring?",
+    "method": "Teoretisk integrasjon av psykologiske endringsprosesser og drøfting av empirisk evidens for mestringsforventninger.",
+    "finding": "Teorien foreslår at mestringsforventninger påvirker om handling igangsettes, innsatsen som legges ned, og utholdenhet ved motstand. Erfaring med å mestre en oppgave kan videre styrke mestringstroen.",
+    "limits": "Mestringstro er ikke identisk med faktiske ferdigheter eller tilgang til ressurser. Teoretiske antakelser krever empirisk testing; sterk tro garanterer ikke mestring.",
+    "quiz": {
+      "prompt": "Hva skiller mestringstro fra forventning om et bestemt utfall?",
+      "options": [
+        "Mestringstro betyr at alle ytre hindringer er fjernet.",
+        "Mestringstro er det samme som generell selvfølelse.",
+        "Mestringstro gjelder opplevd evne til å utføre handlingen, ikke bare hvorvidt handlingen vil gi ønsket utfall."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ytre hindringer kan fortsatt være til stede.",
+        "Mestringstro er ofte oppgavespesifikk.",
+        "Dette er skillet mellom mestrings- og utfallsforventning."
+      ]
+    }
+  },
+  {
+    "id": "ferrari2019",
+    "authors": "Madeleine Ferrari, Caroline Hunt, Ashish Harrysunker, Maree J. Abbott, Alissa P. Beath og Danielle A. Einstein",
+    "year": 2019,
+    "title": "Self-Compassion Interventions and Psychosocial Outcomes: a Meta-Analysis of RCTs",
+    "field": "Selvmedfølelse",
+    "journal": "Mindfulness, 10(8), 1455–1473",
+    "doi": "10.1007/s12671-019-01134-6",
+    "source": "https://researchers.mq.edu.au/en/publications/self-compassion-interventions-and-psychosocial-outcomes-a-meta-an/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Bibliografi og sammendrag hos Macquarie University kontrollert.",
+    "question": "Kan intervensjoner rettet mot selvmedfølelse forbedre psykososiale utfall?",
+    "method": "Systematisk oversikt og metaanalyse av 27 randomiserte kontrollerte studier med validerte psykososiale mål.",
+    "finding": "Intervensjonene ga gjennomsnittlige forbedringer på 11 utfall sammenlignet med kontrollbetingelser. Blant rapporterte standardiserte effekter var selvmedfølelse g = 0,75, stress g = 0,67 og depresjon g = 0,66.",
+    "limits": "Tiltak og utvalg var heterogene, og mulig publikasjonsbias ble påpekt. Effektstørrelsene er ikke prosentvis forbedring eller garanti for individuelle resultater. Oversikten fastslår ikke hvilken intervensjonstype som er best.",
+    "quiz": {
+      "prompt": "Hvorfor må effektene av selvmedfølelsesintervensjoner tolkes med hensyn til kontrollbetingelser og variasjon mellom tiltak?",
+      "options": [
+        "Fordi disse forholdene påvirker hva den samlede effekten kan fortelle om et konkret tiltak.",
+        "Fordi randomiserte studier alltid gir identiske effekter.",
+        "Fordi en positiv gjennomsnittseffekt garanterer bedring for alle."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette avgrenser generaliseringen fra metaanalysen.",
+        "Randomisering fjerner ikke heterogenitet mellom studier.",
+        "Gjennomsnitt er ikke individuelle garantier."
+      ]
+    }
+  },
+  {
+    "id": "leary1990",
+    "authors": "Mark R. Leary og Robin M. Kowalski",
+    "year": 1990,
+    "title": "Impression management: A literature review and two-component model",
+    "field": "Selvpresentasjon",
+    "journal": "Psychological Bulletin, 107(1), 34–47",
+    "doi": "10.1037/0033-2909.107.1.34",
+    "source": "https://scholars.duke.edu/publication/676864",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Duke University sitt forskningsregister og DOI kontrollert.",
+    "question": "Hvilke prosesser kan forklare hvorfor og hvordan mennesker forsøker å påvirke andres inntrykk av dem?",
+    "method": "Narrativ forskningsoversikt organisert rundt en teoretisk tokomponentmodell for inntrykksstyring.",
+    "finding": "Modellen skiller motivasjonen for å påvirke andres inntrykk fra konstruksjonen av det ønskede inntrykket. Sistnevnte påvirkes blant annet av selvoppfatning, sosiale roller og mottakerens verdier.",
+    "limits": "Modellen er ikke en enkelt kausal test av alle faktorene. Selvpresentasjon innebærer ikke nødvendigvis bedrag; sosial og kulturell kontekst påvirker uttrykksformen.",
+    "quiz": {
+      "prompt": "Hva skiller inntrykksmotivasjon fra inntrykkskonstruksjon?",
+      "options": [
+        "Det første er alltid ubevisst, det andre alltid bevisst.",
+        "Motivasjon gjelder hvorfor og hvor sterkt et inntrykk ønskes, konstruksjon gjelder hvilket inntrykk som forsøkes skapt.",
+        "Begrepene beskriver identiske prosesser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen bygger ikke på dette absolutte skillet.",
+        "Dette gjengir de to komponentenes ulike funksjon.",
+        "Skillet er sentralt i modellen."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
