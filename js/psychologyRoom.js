@@ -12107,6 +12107,151 @@
         "Oversikten fremhever behovet for bedre forskning."
       ]
     }
+  },
+  {
+    "id": "mark2018",
+    "authors": "Kristen P. Mark og Julie A. Lasslo",
+    "year": 2018,
+    "title": "Maintaining Sexual Desire in Long-Term Relationships: A Systematic Review and Conceptual Model",
+    "field": "Seksualpsykologi",
+    "journal": "Journal of Sex Research, 55(4–5), 563–581",
+    "doi": "10.1080/00224499.2018.1437592",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29521522/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått.",
+    "question": "Hvilke forhold kan ha betydning for seksuell lyst i langvarige parforhold?",
+    "method": "Systematisk litteraturoversikt over 64 fagfellevurderte engelskspråklige artikler om ikke-kliniske romantiske forhold, organisert i et sosioøkologisk rammeverk.",
+    "finding": "Forskerne organiserte relevante forhold på individuelt, mellommenneskelig og samfunnsmessig nivå. Lyst kan variere over tid og mellom personer.",
+    "limits": "Oversikten etablerer ikke én felles kausal effekt eller norm for ønsket lystnivå. Kliniske utvalg og ikke-engelskspråklig forskning lå utenfor avgrensningen.",
+    "quiz": {
+      "prompt": "Hvorfor er et sosioøkologisk rammeverk relevant for forskning på seksuell lyst?",
+      "options": [
+        "Fordi individuelle, relasjonelle og samfunnsmessige forhold kan bidra samtidig.",
+        "Fordi lyst bare bestemmes av én biologisk faktor.",
+        "Fordi alle par bør ha identisk lystnivå."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med oversiktens organisering.",
+        "Rammeverket omfatter flere nivåer.",
+        "Variasjon er ikke i seg selv en lidelse."
+      ]
+    }
+  },
+  {
+    "id": "hyde2005",
+    "authors": "Janet Shibley Hyde",
+    "year": 2005,
+    "title": "The Gender Similarities Hypothesis",
+    "field": "Kjønnspsykologi",
+    "journal": "American Psychologist, 60(6), 581–592",
+    "doi": "10.1037/0003-066X.60.6.581",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16173891/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Direkte PubMed-visning var begrenset; bibliografi og indeksert sammendrag samt forfatterens oversikt fra 2014 kontrollert.",
+    "question": "Hvor store er gjennomsnittlige psykologiske forskjeller mellom kjønn i undersøkte egenskaper?",
+    "method": "Forskningsoversikt over 46 metaanalyser av psykologiske kjønnslikheter og -forskjeller.",
+    "finding": "Oversikten støttet hypotesen om betydelig likhet på de fleste, men ikke alle, psykologiske mål. Forskjellenes størrelse kan variere med alder og kontekst.",
+    "limits": "Gruppemidler sier lite om bestemte individers egenskaper. Historiske, ofte binære kategorier og målemetoder begrenser generalisering; oversikten forklarer ikke i seg selv forskjellenes årsaker.",
+    "quiz": {
+      "prompt": "Hva innebærer en liten gjennomsnittsforskjell mellom to grupper?",
+      "options": [
+        "At alle individer i gruppene har identiske egenskaper.",
+        "At gruppenes fordelinger kan overlappe betydelig, slik at gruppetilhørighet gir begrenset informasjon om enkeltpersoner.",
+        "At forskjellen nødvendigvis er medfødt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Små gruppeforskjeller utelukker ikke individuell variasjon.",
+        "Dette skiller gruppemidler fra individuell prediksjon.",
+        "Effektstørrelse fastslår ikke årsak."
+      ]
+    }
+  },
+  {
+    "id": "eastwick2008",
+    "authors": "Paul W. Eastwick og Eli J. Finkel",
+    "year": 2008,
+    "title": "Sex differences in mate preferences revisited: Do people know what they initially desire in a romantic partner?",
+    "field": "Tiltrekningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 94(2), 245–264",
+    "doi": "10.1037/0022-3514.94.2.245",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18211175/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått.",
+    "question": "Samsvarer uttalte idealpreferanser med romantisk interesse for personer man faktisk møter?",
+    "method": "Studie med speed dating og longitudinell oppfølging, der idealpreferanser ble sammenlignet med romantisk interesse for faktiske potensielle partnere.",
+    "finding": "Uttalte preferanser viste tradisjonelle kjønnsforskjeller for attraktivitet og inntektsutsikter. Studien fant ikke tilsvarende kjønnsforskjeller i disse egenskapenes sammenheng med faktisk interesse, og idealpreferansene predikerte ikke interesse ved møtene.",
+    "limits": "Innledende tiltrekning er ikke det samme som langsiktig partnervalg. Utvalg, møteformat og historisk kontekst begrenser generalisering; fravær av påvist forskjell etablerer ikke full ekvivalens.",
+    "quiz": {
+      "prompt": "Hvorfor er det relevant å sammenligne uttalte idealpreferanser med interesse ved faktiske møter?",
+      "options": [
+        "Fordi alle uttalte preferanser er bevisst usanne.",
+        "Fordi innledende tiltrekning alltid avgjør langvarige forhold.",
+        "Fordi selvrapporterte idealer og faktisk respons kan avvike."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avvik kan forekomme uten bevisst feilrapportering.",
+        "Langsiktig partnervalg er et annet utfall.",
+        "Studien undersøker nettopp dette skillet."
+      ]
+    }
+  },
+  {
+    "id": "laurenceau1998",
+    "authors": "Jean-Philippe Laurenceau, Lisa Feldman Barrett og Paula R. Pietromonaco",
+    "year": 1998,
+    "title": "Intimacy as an interpersonal process: The importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges",
+    "field": "Intimitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 74(5), 1238–1251",
+    "doi": "10.1037/0022-3514.74.5.1238",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9599440/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvordan henger selvavsløring og opplevd responsivitet sammen med nærhet i sosiale interaksjoner?",
+    "method": "To studier med hendelsesbaserte dagbøker over henholdsvis én og to uker; deltakerne rapporterte etter interaksjoner om åpenhet, responsivitet og opplevd intimitet.",
+    "finding": "Egen og andres selvavsløring hang sammen med intimitet, delvis via opplevd responsivitet. I den andre studien var deling av følelser mer informativ enn deling av fakta.",
+    "limits": "Selvrapporterte observasjoner og statistisk mediering etablerer ikke alene årsaksretning. Åpenhet må være frivillig og tilpasset relasjonens trygghet og grenser.",
+    "quiz": {
+      "prompt": "Hvorfor må partnerens respons vurderes i tillegg til graden av selvavsløring?",
+      "options": [
+        "Fordi opplevd forståelse og responsivitet kan bidra til opplevelsen av nærhet.",
+        "Fordi enhver selvavsløring automatisk skaper intimitet.",
+        "Fordi fakta aldri kan ha betydning i en relasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Responsivitet var en delvis mediator i studiene.",
+        "Åpenhet garanterer ikke nærhet.",
+        "Funnene innebærer ikke at faktadeling er irrelevant."
+      ]
+    }
+  },
+  {
+    "id": "hawkley2010",
+    "authors": "Louise C. Hawkley og John T. Cacioppo",
+    "year": 2010,
+    "title": "Loneliness Matters: A Theoretical and Empirical Review of Consequences and Mechanisms",
+    "field": "Ensomhetsforskning",
+    "journal": "Annals of Behavioral Medicine, 40(2), 218–227",
+    "doi": "10.1007/s12160-010-9210-8",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20652462/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Direkte PubMed-visning begrenset; indeksert bibliografi og sammendragsopplysninger kontrollert.",
+    "question": "Hvordan kan opplevd sosial isolasjon henge sammen med kognitive prosesser, helse og sosial atferd?",
+    "method": "Teoretisk og empirisk forskningsoversikt som integrerer forskning på ensomhetens følger, mulige mekanismer og intervensjoner.",
+    "finding": "Oversikten beskriver en mulig selvforsterkende prosess der opplevd isolasjon øker sosial trusselberedskap og sårbarhet, samtidig som ønsket om tilknytning øker. Søvn og andre helseutfall kan være berørt.",
+    "limits": "Oversikten dokumenterer ikke én universell årsakskjede. Subjektiv ensomhet må skilles fra objektiv sosial isolasjon og ønsket alenetid; sammenhenger kan være gjensidige.",
+    "quiz": {
+      "prompt": "Hva skiller ensomhet fra objektiv sosial isolasjon?",
+      "options": [
+        "At enhver person som er alene nødvendigvis er ensom.",
+        "At ensomhet gjelder opplevd utilstrekkelig sosial tilknytning, som ikke er identisk med antallet sosiale kontakter.",
+        "At ensomhet bare kan forekomme hos personer uten venner."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Alenetid kan være ønsket.",
+        "Dette er et sentralt begrepsskille.",
+        "Ensomhet kan også oppleves i sosiale omgivelser."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
