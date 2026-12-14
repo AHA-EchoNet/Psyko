@@ -14137,6 +14137,151 @@
         "Den nødvendige kunnskapen kan være fordelt mellom medlemmene."
       ]
     }
+  },
+  {
+    "id": "judge2002",
+    "authors": "Timothy A. Judge, Joyce E. Bono, Remus Ilies og Megan W. Gerhardt",
+    "year": 2002,
+    "title": "Personality and leadership: A qualitative and quantitative review",
+    "field": "Lederskapspsykologi",
+    "journal": "Journal of Applied Psychology, 87(4), 765–780",
+    "doi": "10.1037/0021-9010.87.4.765",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12184579/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger femfaktormodellens personlighetstrekk sammen med lederskap?",
+    "method": "Narrativ forskningsoversikt og metaanalyse av 222 korrelasjoner fra 73 utvalg, med både fremvekst av lederskap og ledereffektivitet som kriterier.",
+    "finding": "Ekstroversjon viste den mest konsistente sammenhengen med lederskap (r = 0,31). Planmessighet (0,28), åpenhet (0,24), nevrotisisme (−0,24) og medmenneskelighet (0,08) viste ulike styrker og retninger.",
+    "limits": "Sammenhenger mellom trekk og lederskap er ikke bevis for kausalitet eller tilstrekkelig grunnlag for individuelle utvelgelsesbeslutninger. Lederskapskriterier og kontekst varierer.",
+    "quiz": {
+      "prompt": "Hva kan man forsvarlig slutte av sammenhengen mellom ekstroversjon og lederskap?",
+      "options": [
+        "Ekstroversjon er en statistisk prediktor i materialet, men er ikke et nødvendig eller tilstrekkelig vilkår for godt lederskap.",
+        "Alle ekstroverte er gode ledere.",
+        "Introverte kan aldri bli effektive ledere."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Korrelasjonen beskriver en tendens, ikke en individuell garanti.",
+        "Personlighet alene avgjør ikke ledereffektivitet.",
+        "Resultatet utelukker ikke effektivt lederskap hos introverte."
+      ]
+    }
+  },
+  {
+    "id": "keltner2003",
+    "authors": "Dacher Keltner, Deborah H. Gruenfeld og Cameron Anderson",
+    "year": 2003,
+    "title": "Power, approach, and inhibition",
+    "field": "Maktpsykologi",
+    "journal": "Psychological Review, 110(2), 265–284",
+    "doi": "10.1037/0033-295X.110.2.265",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12747524/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulik tilgang til makt påvirke motivasjon og informasjonsbearbeiding?",
+    "method": "Teoretisk integrasjon av tilnærmings- og hemmingsprosesser, med utledning av hypoteser og gjennomgang av relevant empirisk evidens.",
+    "finding": "Forfatterne knytter mer makt til større handlingsrom, belønningsorientering og tilnærmingstendenser, og mindre makt til sosial begrensning, oppmerksomhet på trusler og hemming.",
+    "limits": "Dette er en teoretisk modell med kontekstavhengige prediksjoner, ikke en universell lov om makt. Senere kritisk kommentar (Moskowitz, 2004, DOI 10.1037/0033-295X.111.3.808) bør inngå i en fullstendig faglig vurdering.",
+    "quiz": {
+      "prompt": "Hva er en sentral prediksjon i modellen?",
+      "options": [
+        "Makt medfører nødvendigvis moralsk forfall.",
+        "Større handlingsrom kan fremme tilnærming, mens begrensning kan fremme hemming.",
+        "Makt og sosial status er alltid identiske."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen etablerer ikke en slik universell moralsk konsekvens.",
+        "Dette er modellens sentrale motivasjonsskille.",
+        "Makt og status er beslektede, men analytisk forskjellige konstruksjoner."
+      ]
+    }
+  },
+  {
+    "id": "burger2009",
+    "authors": "Jerry M. Burger",
+    "year": 2009,
+    "title": "Replicating Milgram: Would people still obey today?",
+    "field": "Autoritetspsykologi",
+    "journal": "American Psychologist, 64(1), 1–11",
+    "doi": "10.1037/a0010932",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/a0010932",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i EBSCO/PsycInfo og bibliografisk PubMed-oppføring (PMID 19209958); ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan sammenlignes lydighetsatferd i en nyere, etisk avgrenset undersøkelse med Milgrams opprinnelige forskning?",
+    "method": "Delvis replikasjon utført i 2006 med 70 voksne og en tidligere avslutning av forsøksprosedyren av hensyn til deltakerne.",
+    "finding": "Andelen som fulgte instruksjonen ved det undersøkte sammenligningspunktet, var bare noe lavere enn i det opprinnelige forsøket. Det var ikke en fullstendig replikasjon.",
+    "limits": "Etisk avgrensning gjør videre atferd uobservert. Historiske utvalgsforskjeller og forsøkskontekst begrenser tolkningen; resultatene viser ikke at alle mennesker adlyder enhver autoritet.",
+    "quiz": {
+      "prompt": "Hvorfor kan resultatene fra en delvis replikasjon ikke brukes til å fastslå deltakernes atferd gjennom hele den opprinnelige prosedyren?",
+      "options": [
+        "Fordi sammenligning av forsøk aldri er mulig.",
+        "Fordi deltakerne i den nye studien nødvendigvis handlet identisk med de opprinnelige.",
+        "Fordi videre atferd ikke ble observert etter det etisk bestemte avslutningspunktet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avgrensede sammenligninger er mulige.",
+        "Likhet i ett mål etablerer ikke identiske forløp.",
+        "Dette skiller observert atferd fra ekstrapolasjon."
+      ]
+    }
+  },
+  {
+    "id": "anderson2015",
+    "authors": "Cameron Anderson, John Angus D. Hildreth og Laura Howland",
+    "year": 2015,
+    "title": "Is the desire for status a fundamental human motive? A review of the empirical literature",
+    "field": "Statuspsykologi",
+    "journal": "Psychological Bulletin, 141(3), 574–601",
+    "doi": "10.1037/a0038781",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25774679/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken evidens støtter hypotesen om at ønsket om sosial status er en grunnleggende motivasjon?",
+    "method": "Integrerende forskningsoversikt over statusens sammenheng med velvære, statusrettet atferd og variasjon på tvers av mennesker og kontekster.",
+    "finding": "Forfatterne finner støtte for et selvstendig statusmotiv, knyttet til sosial respekt og anerkjennelse, som ikke uten videre kan reduseres til behovet for tilhørighet.",
+    "limits": "En narrativ oversikt gir ikke én samlet effektstørrelse. Støtte for utbredelse innebærer ikke at status verdsettes like høyt av alle.",
+    "quiz": {
+      "prompt": "Hvordan skiller statusbegrepet i oversikten seg fra økonomisk velstand?",
+      "options": [
+        "Status gjelder sosial anerkjennelse og respekt; økonomisk velstand er et annet konstrukt.",
+        "Status måles utelukkende i penger.",
+        "Status betyr nødvendigvis at andre er tvunget til å adlyde."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Økonomiske ressurser kan ha sammenheng med status uten å være identiske med den.",
+        "Definisjonen er relasjonell, ikke rent økonomisk.",
+        "Frivillig anerkjennelse skiller statusbegrepet her fra tvangsmakt."
+      ]
+    }
+  },
+  {
+    "id": "cheng2013",
+    "authors": "Joey T. Cheng, Jessica L. Tracy, Tom Foulsham, Alan Kingstone og Joseph Henrich",
+    "year": 2013,
+    "title": "Two ways to the top: Evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
+    "field": "Dominanspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 104(1), 103–125",
+    "doi": "10.1037/a0030398",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23163747/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan dominans og prestisje forstås som ulike veier til sosial rang og innflytelse?",
+    "method": "To studier: vurdering av innflytelse i nyetablerte grupper og øyesporing under observasjon av gruppesamhandling.",
+    "finding": "Både dominans og prestisje hang sammen med innflytelse og oppmerksomhet. Personer med prestisje ble vurdert som mer sympatiske, mens personer med dominans ikke ble tilsvarende godt likt.",
+    "limits": "Resultatene gjelder avgrensede gruppesituasjoner og dokumenterer ikke universell eller varig rangoppnåelse. Sosial innflytelse er ikke det samme som moralsk legitimitet.",
+    "quiz": {
+      "prompt": "Hva skiller prestisje fra dominans i modellen?",
+      "options": [
+        "Prestisje og dominans er identiske når begge gir innflytelse.",
+        "Prestisje bygger på anerkjennelse av kunnskap eller ferdigheter, mens dominans er knyttet til press og frykt.",
+        "Prestisje utelukker enhver form for sosial innflytelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "De to mekanismene kan gi lignende utfall uten å være identiske.",
+        "Dette gjengir det teoretiske skillet.",
+        "Studiene fant innflytelse knyttet til begge mekanismer."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
