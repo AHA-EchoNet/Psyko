@@ -12832,6 +12832,151 @@
         "Essayparadigmet var forskjellig fra den opprinnelige belønningsmanipulasjonen."
       ]
     }
+  },
+  {
+    "id": "gigerenzer1996",
+    "authors": "Gerd Gigerenzer og Daniel G. Goldstein",
+    "year": 1996,
+    "title": "Reasoning the fast and frugal way: Models of bounded rationality",
+    "field": "Heuristikkforskning",
+    "journal": "Psychological Review, 103(4), 650–669",
+    "doi": "10.1037/0033-295X.103.4.650",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8888650/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan enkle beslutningsregler gi presise slutninger uten å integrere all tilgjengelig informasjon?",
+    "method": "Beregningsmodell og datasimulering som sammenlignet Take The Best med mer informasjonskrevende slutningsmetoder.",
+    "finding": "I de undersøkte simuleringene var den enkle algoritmen konkurransedyktig både i hastighet og nøyaktighet. Resultatet illustrerer at begrenset informasjonsbruk kan være effektiv i bestemte miljøer.",
+    "limits": "Simuleringene beviser ikke at mennesker alltid bruker algoritmen, eller at enkle regler er best i alle miljøer. Resultatene avhenger av datastruktur og oppgaver.",
+    "quiz": {
+      "prompt": "Hva viser simuleringene om heuristikker?",
+      "options": [
+        "Enkel informasjonsbruk kan være effektiv under bestemte betingelser.",
+        "Heuristikker gir alltid korrekte svar.",
+        "All tilgjengelig informasjon må alltid integreres for å treffe gode beslutninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er det avgrensede poenget med simuleringen.",
+        "Ytelsen avhenger av miljøet.",
+        "Studien viser at dette ikke er en nødvendig forutsetning."
+      ]
+    }
+  },
+  {
+    "id": "moore2008",
+    "authors": "Don A. Moore og Paul J. Healy",
+    "year": 2008,
+    "title": "The trouble with overconfidence",
+    "field": "Overkonfidens",
+    "journal": "Psychological Review, 115(2), 502–517",
+    "doi": "10.1037/0033-295X.115.2.502",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18426301/",
+    "verification": "Indeksert bibliografi og sammendrag kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan tilsynelatende motstridende resultater om overkonfidens forstås?",
+    "method": "Teoretisk integrasjon og eksperimentell evidens som skiller overestimering av egen prestasjon, overplassering relativt til andre og overpresisjon i oppfatninger.",
+    "finding": "De tre måtene å måle overkonfidens på beskriver forskjellige fenomener. Over- og undervurdering kan opptre i ulike retninger avhengig av oppgaven og sammenligningsgrunnlaget.",
+    "limits": "Resultatene etablerer ikke en universell persontype. Målemetode og oppgavevanskelighet påvirker fortolkningen.",
+    "quiz": {
+      "prompt": "Hva er overpresisjon?",
+      "options": [
+        "Å prestere bedre enn andre.",
+        "Å uttrykke større sikkerhet i en vurdering enn kunnskapsgrunnlaget tilsier.",
+        "Å anslå sin egen prestasjon korrekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Faktisk prestasjon er ikke det samme som sikkerhet i oppfatninger.",
+        "Dette er den tredje formen for overkonfidens.",
+        "Et korrekt anslag er ikke i seg selv overpresisjon."
+      ]
+    }
+  },
+  {
+    "id": "nickerson1998",
+    "authors": "Raymond S. Nickerson",
+    "year": 1998,
+    "title": "Confirmation bias: A ubiquitous phenomenon in many guises",
+    "field": "Bekreftelsesskjevhet",
+    "journal": "Review of General Psychology, 2(2), 175–220",
+    "doi": "10.1037/1089-2680.2.2.175",
+    "source": "https://doi.org/10.1037/1089-2680.2.2.175",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utgiverens bibliografiske post og sammendrag kontrollert.",
+    "question": "På hvilke måter kan eksisterende antakelser påvirke hvordan vi søker og fortolker evidens?",
+    "method": "Narrativ forskningsoversikt over ulike uttrykk for bekreftelsesskjevhet og anvendelser i praktiske sammenhenger.",
+    "finding": "Skjevheten kan opptre både i valget av informasjon som undersøkes, og i fortolkningen av informasjonen som foreligger.",
+    "limits": "Oversikten gir ingen samlet effektstørrelse. Det å undersøke en hypotese er ikke automatisk en skjevhet; alternative forklaringer og kvaliteten på evidensen må vurderes.",
+    "quiz": {
+      "prompt": "Hvilket eksempel illustrerer bekreftelsesskjevhet?",
+      "options": [
+        "Å revidere en hypotese når god motstridende evidens fremkommer.",
+        "Å undersøke både støttende og motstridende kilder etter samme standard.",
+        "Å prioritere støttende kilder og avvise sammenlignbar motstridende evidens uten faglig grunn."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette er en måte å oppdatere oppfatninger på.",
+        "Dette kan redusere selektiv vurdering.",
+        "Dette beskriver en systematisk skjevhet til fordel for en eksisterende antakelse."
+      ]
+    }
+  },
+  {
+    "id": "fischhoff1975",
+    "authors": "Baruch Fischhoff",
+    "year": 1975,
+    "title": "Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty",
+    "field": "Etterpåklokskap",
+    "journal": "Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299",
+    "doi": "10.1037/0096-1523.1.3.288",
+    "source": "https://doi.org/10.1037/0096-1523.1.3.288",
+    "verification": "Originalbibliografi kontrollert mot National Diet Library og forfatterens universitetsregister; sammendragsopplysninger og opptrykk identifisert. Opptrykk 2003 er ikke en egen forskningspost. Fulltekst ikke gjennomgått.",
+    "question": "Hvordan påvirker kunnskap om utfallet vurderingen av hva som var sannsynlig på forhånd?",
+    "method": "Eksperimentelle vurderingsoppgaver med forskjellig tilgang til informasjon om utfallet; senere replikasjonsarbeider er identifisert.",
+    "finding": "Kjennskap til utfallet kan gjøre at hendelsen fremstår mer forutsigbar i ettertid enn den gjorde før utfallet var kjent.",
+    "limits": "Vurderingene i laboratoriet er ikke identiske med alle reelle beslutninger. Replikasjonsregisteret FORRT rapporterer blandede resultater på tvers av forsøk; effekten må ikke antas å ha samme størrelse i alle situasjoner.",
+    "quiz": {
+      "prompt": "Hvordan kan man redusere risikoen for etterpåklokskap når tidligere beslutninger vurderes?",
+      "options": [
+        "Skille informasjonen som forelå før beslutningen fra informasjon som først ble kjent senere.",
+        "Anta at det faktiske utfallet alltid var det mest sannsynlige.",
+        "Bedømme beslutningen utelukkende ut fra utfallet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette bevarer beslutningens opprinnelige informasjonsgrunnlag.",
+        "Det faktiske utfallet trenger ikke ha vært mest sannsynlig.",
+        "Utfallet alene sier ikke om vurderingen var forsvarlig på beslutningstidspunktet."
+      ]
+    }
+  },
+  {
+    "id": "fazio2015",
+    "authors": "Lisa K. Fazio, Nadia M. Brashier, B. Keith Payne og Elizabeth J. Marsh",
+    "year": 2015,
+    "title": "Knowledge does not protect against illusory truth",
+    "field": "Illusorisk sannhet",
+    "journal": "Journal of Experimental Psychology: General, 144(5), 993–1002",
+    "doi": "10.1037/xge0000098",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan gjentakelse påvirke sannhetsvurderinger selv når en person har relevant faktakunnskap?",
+    "method": "To eksperimenter med sannhetsvurderinger, kunnskapsmål og multinomial modellering av hvordan kunnskap og bearbeidingsflyt brukes.",
+    "finding": "Gjentakelse kunne øke sannhetsvurderingen også for påstander som motsa deltakernes tilgjengelige kunnskap. Lett bearbeiding kan dermed få vekt selv når annen informasjon er tilgjengelig.",
+    "limits": "Effekten gjelder de målte vurderingene, ikke nødvendigvis varige overbevisninger eller handlinger. Studien fastslår ikke at faktakunnskap aldri beskytter mot feilinformasjon.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å skille en påstands gjenkjennelighet fra dens dokumentasjon?",
+      "options": [
+        "Fordi gjentakelse gjør alle påstander objektivt sanne.",
+        "Fordi gjenkjennelighet kan øke opplevd sannhet uten at evidensen er blitt bedre.",
+        "Fordi faktakunnskap aldri har betydning."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gjentakelse endrer ikke faktiske forhold.",
+        "Dette beskriver den illusoriske sannhetseffekten.",
+        "Studien viser at kunnskap ikke alltid brukes, ikke at den er verdiløs."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
