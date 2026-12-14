@@ -11962,6 +11962,151 @@
         "Prediktive sammenhenger dokumenterer ikke en universell behandlingseffekt."
       ]
     }
+  },
+  {
+    "id": "leder2004",
+    "authors": "Helmut Leder, Benno Belke, Andries Oeberst og Dorothee Augustin",
+    "year": 2004,
+    "title": "A model of aesthetic appreciation and aesthetic judgments",
+    "field": "Estetisk psykologi",
+    "journal": "British Journal of Psychology, 95(4), 489–508",
+    "doi": "10.1348/0007126042369811",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15527534/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Teoretisk modell.",
+    "question": "Hvilke kognitive prosesser kan bidra til estetisk erfaring og vurdering?",
+    "method": "Teoretisk informasjonsbearbeidingsmodell som organiserer empirisk estetikk og beskriver fem bearbeidingsstadier.",
+    "finding": "Modellen skiller mellom persepsjon, implisitt og eksplisitt klassifikasjon, kognitiv mestring og evaluering, og mellom estetiske følelser og estetiske vurderinger som utfall.",
+    "limits": "Modellen er ikke en kausal test av alle stadiene. Estetiske erfaringer varierer med kontekst, erfaring og kunstform; sekvensen skal ikke forstås som universelt rigid.",
+    "quiz": {
+      "prompt": "Hvorfor skiller modellen mellom estetisk følelse og estetisk vurdering?",
+      "options": [
+        "Fordi følelsesmessig erfaring og vurdering av et verk kan være forskjellige utfall.",
+        "Fordi kunst aldri vekker følelser.",
+        "Fordi alle betraktere nødvendigvis gir samme vurdering."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen skiller mellom disse utfallene.",
+        "Følelser inngår i estetisk erfaring.",
+        "Vurderinger kan variere med person og kontekst."
+      ]
+    }
+  },
+  {
+    "id": "bolwerk2014",
+    "authors": "Anne Bolwerk, Jessica Mack-Andrick, Frieder R. Lang, Arnd Dörfler og Christian Maihöfner",
+    "year": 2014,
+    "title": "How Art Changes Your Brain: Differential Effects of Visual Art Production and Cognitive Art Evaluation on Functional Brain Connectivity",
+    "field": "Kunstpsykologi",
+    "journal": "PLOS ONE, 9(7), e101035",
+    "doi": "10.1371/journal.pone.0101035",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24983951/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utvalgte metode- og resultatavsnitt i åpen artikkel kontrollert.",
+    "question": "Hvordan kan aktiv visuell kunstproduksjon og betraktning med kognitiv vurdering av kunst påvirke funksjonell hjernekonnektivitet?",
+    "method": "Randomisert studie med 28 pensjonerte voksne, fordelt på to grupper à 14, med ukentlige kunstaktiviteter over ti uker og fMRI før og etter.",
+    "finding": "Kunstproduksjonsgruppen viste større endringer i funksjonell konnektivitet mellom bakre cingulum/precuneus og frontale og parietale områder enn vurderingsgruppen. Konnektivitet var relatert til resiliens etter tiltaket.",
+    "limits": "Lite, selektert utvalg, to aktive betingelser og kort oppfølging. Resultatene etablerer ikke at kunst behandler psykiske lidelser. En signifikant endring i én gruppe, men ikke den andre, er ikke alene evidens for en signifikant mellomgruppeforskjell i resiliens.",
+    "quiz": {
+      "prompt": "Hva kan en sammenligning av to aktive kunstaktiviteter bidra til å undersøke?",
+      "options": [
+        "Om kunst erstatter all klinisk behandling.",
+        "Om de to aktivitetene har ulike sammenhenger med endring i de målte utfallene.",
+        "Om alle mennesker får samme varige hjerneendring."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Klinisk behandling ble ikke undersøkt.",
+        "Dette er relevant for forsøksdesignet.",
+        "Utvalg og oppfølging begrenser generalisering."
+      ]
+    }
+  },
+  {
+    "id": "koelsch2014",
+    "authors": "Stefan Koelsch",
+    "year": 2014,
+    "title": "Brain correlates of music-evoked emotions",
+    "field": "Musikkpsykologi",
+    "journal": "Nature Reviews Neuroscience, 15, 170–180",
+    "doi": "10.1038/nrn3666",
+    "source": "https://www.nature.com/articles/nrn3666",
+    "verification": "Bibliografi og tilgjengelige sammendragsutdrag kontrollert hos PubMed og utgiver; direkte fullteksttilgang var begrenset.",
+    "question": "Hvordan kan musikk fremkalle følelser, og hvilke nevrale systemer er involvert?",
+    "method": "Narrativ nevrovitenskapelig forskningsoversikt over musikkfremkalte følelser og hjerneaktivitet.",
+    "finding": "Forskningen knytter musikalske følelsesopplevelser til flere nevrale systemer som også deltar i andre emosjonelle og belønningsrelaterte prosesser.",
+    "limits": "Nevrale korrelater er ikke alene bevis for kausalitet eller klinisk behandlingseffekt. Musikalsk erfaring, preferanse og kontekst varierer.",
+    "quiz": {
+      "prompt": "Hva innebærer det at flere nevrale systemer er involvert i musikalske følelser?",
+      "options": [
+        "At alle musikalske følelser kan lokaliseres entydig til ett enkelt område.",
+        "At hjerneaktivitet alene beviser en behandlingseffekt.",
+        "At følelsesopplevelsen kan involvere flere samvirkende prosesser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oversikten omfatter flere systemer.",
+        "Klinisk effekt krever egne undersøkelser.",
+        "Dette er forenlig med et distribuert nevralperspektiv."
+      ]
+    }
+  },
+  {
+    "id": "martin2003",
+    "authors": "Rod A. Martin, Patricia Puhlik-Doris, Gwen Larsen, Jeanette Gray og Kelly Weir",
+    "year": 2003,
+    "title": "Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+    "field": "Humorpsykologi",
+    "journal": "Journal of Research in Personality, 37(1), 48–75",
+    "doi": "10.1016/S0092-6566(02)00534-2",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0092656602005342",
+    "verification": "Bibliografi og tilgjengelig indeksert sammendrag kontrollert; direkte fulltekstvisning var begrenset.",
+    "question": "Hvordan kan individuelle forskjeller i humorbruk måles, og hvordan henger de sammen med psykologisk velvære?",
+    "method": "Utvikling og innledende validering av Humor Styles Questionnaire med fire dimensjoner og sammenligning med andre psykologiske mål.",
+    "finding": "Fire humorstiler ble skilt ut: tilhørighetsskapende, selvstyrkende, aggressiv og selvnedsettende humor. Dimensjonene hadde ulike sammenhenger med blant annet humør, selvfølelse og sosial støtte.",
+    "limits": "Selvrapporterte dimensjoner er ikke diagnoser eller gjensidig utelukkende personlighetstyper. Korrelasjoner etablerer ikke at en bestemt humorstil forårsaker bedre eller dårligere helse.",
+    "quiz": {
+      "prompt": "Hvorfor er det relevant å skille mellom humorens ulike funksjoner?",
+      "options": [
+        "Humor kan brukes på forskjellige måter med ulike sammenhenger med velvære og relasjoner.",
+        "All humor har nødvendigvis samme sosiale funksjon.",
+        "Hver person må tilhøre nøyaktig én humorstil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med de fire dimensjonene.",
+        "Funksjonene er ulike.",
+        "Skalaene gir separate dimensjonsskårer."
+      ]
+    }
+  },
+  {
+    "id": "lillard2013",
+    "authors": "Angeline S. Lillard, Matthew D. Lerner, Emily J. Hopkins, Rebecca A. Dore, Eric D. Smith og Carolyn M. Palmquist",
+    "year": 2013,
+    "title": "The impact of pretend play on children's development: A review of the evidence",
+    "field": "Lekpsykologi",
+    "journal": "Psychological Bulletin, 139(1), 1–34",
+    "doi": "10.1037/a0029321",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22905949/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Er fantasilek en nødvendig årsak til positive utviklingsutfall hos barn, én av flere mulige veier, eller et uttrykk for andre utviklingsfaktorer?",
+    "method": "Forskningsoversikt som sammenligner tre kausale forklaringsmodeller på tvers av flere kognitive, språklige og sosioemosjonelle utviklingsområder.",
+    "finding": "Evidensen støttet ikke sterke påstander om fantasilekens unike kausale nødvendighet. Funnene var ulike mellom utviklingsområder og kunne ofte ikke skille konkurrerende forklaringer.",
+    "limits": "Manglende støtte for en unik nødvendig årsak innebærer ikke at lek er verdiløs. Målemetoder, konfundering og uavhengig replikasjon begrenser konklusjonene.",
+    "quiz": {
+      "prompt": "Hva betyr det at flere ulike aktiviteter kan lede til samme positive utviklingsutfall?",
+      "options": [
+        "At fantasilek alltid er skadelig.",
+        "At fantasilek kan være én av flere mulige utviklingsveier.",
+        "At forskning på lek er unødvendig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette følger ikke av oversikten.",
+        "Dette beskriver ekvifinalitet.",
+        "Oversikten fremhever behovet for bedre forskning."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
