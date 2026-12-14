@@ -1,0 +1,592 @@
+{
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "locale": "sw",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "fordypning_klassifikasjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "diagnostisk_klassifikasjon_historie",
+      "title": "Historia ya utambuzi wa kitabibu na uainishaji",
+      "goal": "Kutofautisha kategoria za kihistoria, makubaliano kati ya watathmini na uhalali.",
+      "case": "Watafiti wawili wa kubuniwa wanalinganisha miongozo ya utambuzi wa kitabibu kutoka vipindi tofauti. Wanapata mabadiliko katika majina na mahitaji ya tathmini.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ulinganisho huo unaweza kuthibitisha nini kwa nyaraka?",
+          "options": [
+            "Jinsi kategoria na vigezo vilivyobadilika.",
+            "Kwamba utambuzi wa zamani ulikuwa sahihi kila wakati.",
+            "Kwamba kategoria zina mipaka ya kibayolojia isiyobadilika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Miongozo hiyo ni vyanzo vya vipindi maalumu vinavyoonyesha mabadiliko ya uainishaji.",
+            "Matumizi ya kihistoria si ushahidi wa uhalali.",
+            "Kategoria pekee haiamui mipaka ya kibayolojia."
+          ]
+        },
+        {
+          "prompt": "Watathmini wawili wanatumia kategoria ileile. Hili linaonyesha nini hasa?",
+          "options": [
+            "Kwamba kategoria imethibitishwa kibayolojia.",
+            "Kwamba watathmini wanakubaliana katika hali hii.",
+            "Kwamba hakuna haja ya uchunguzi zaidi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Makubaliano yenyewe si ushahidi wa kibayolojia.",
+            "Makubaliano na uhalali ni maswali tofauti.",
+            "Tafsiri na uhalali vinahitaji tathmini inayojitegemea."
+          ]
+        },
+        {
+          "prompt": "Jaribio fupi la maarifa linaweza kutumiwa kufanya nini hapa?",
+          "options": [
+            "Kutoa utambuzi wa kitabibu.",
+            "Kumweka mwanafunzi mwenzako katika kategoria.",
+            "Kuchunguza uelewa wa historia ya uainishaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Jaribio la maarifa si uchunguzi wa kitabibu.",
+            "Kazi hii inahusu maarifa ya kitaaluma, si kuwaainisha watu.",
+            "Jaribio linaweza kuchunguza uelewa wa dhana."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka mkondo wa ugonjwa hadi uainishaji wa pamoja",
+            "paragraphs": [
+              "Uainishaji hupanga maelezo ya matukio kulingana na mkusanyiko wa vigezo. Katika historia ya tiba ya akili, Kraepelin alisisitiza mifumo ya dalili na mikondo ya magonjwa. Miongozo ya baadaye kama DSM na ICD imewapa wataalamu istilahi sanifu na mahitaji yaliyo wazi zaidi ya tathmini ya kitabibu.",
+              "Istilahi za pamoja zinaweza kurahisisha kulinganisha takwimu na tafiti, lakini hilo halimaanishi kuwa kategoria hazibadiliki. Mabadiliko kati ya matoleo ya miongozo yanaonyesha kwamba maarifa, taasisi na vipaumbele vya kitaaluma pia vina umuhimu."
+            ]
+          },
+          {
+            "title": "Maswali mawili tofauti kuhusu ubora",
+            "paragraphs": [
+              "Utegemevu wa uainishaji unahusu, miongoni mwa mambo mengine, kama watathmini tofauti wanafikia kategoria ileile kwa kutumia taarifa zilezile zinazopatikana. Uhalali unauliza swali tofauti: kategoria na mahitimisho yanayotokana nayo yana msingi mzuri kwa kiwango gani?",
+              "Fikiria mwongozo wa kubuniwa wenye vigezo wazi ambavyo watathmini wote wanafuata. Wanaweza kukubaliana kuhusu uainishaji hata kama hauwezi kutofautisha vizuri taratibu tofauti za msingi. Kwa hiyo makubaliano pekee hayaamui uhalali wa kisayansi wa kategoria."
+            ]
+          },
+          {
+            "title": "Ulinganisho wa kihistoria bila kuhamisha dhana za sasa kwenda zamani",
+            "paragraphs": [
+              "Rekodi za zamani za wagonjwa au miongozo inapochunguzwa, mtafiti lazima achunguze ni dhana gani zilizopatikana wakati husika. Neno lilelile linaweza kuwa lilikuwa na maana tofauti, na maneno tofauti yanaweza kuwa yalieleza uzoefu unaoingiliana kwa sehemu.",
+              "Linganisha matoleo mawili ya kubuniwa ya mwongozo kwa kueleza mahitaji yaliyobadilika na taarifa ambazo zingehitajika kwa tathmini ya kitaaluma. Kazi hiyo inahusu mifumo ya uainishaji, si kutoa utambuzi wa kitabibu kwa watu halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103",
+          "https://www.testingstandards.net/about.html"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykometri_validitet",
+        "shared": "Taaluma zote mbili huchunguza jinsi tathmini za utaratibu zinavyoweza kutoa msingi wa maarifa wenye ushahidi na unaoweza kulinganishwa. Zote zinahitaji kutofautisha makubaliano na uhalali.",
+        "difference": "Uainishaji hupanga kategoria za kitabibu na vigezo vya kufanya maamuzi. Saikometria huchunguza ubora wa vipimo na tafsiri ya alama. Kategoria si sawa na kipengele kinachopimwa kwa kiwango endelevu.",
+        "synthesis": "Tafiti za saikometria zinaweza kufafanua uthabiti wa chombo kinachotumiwa katika tathmini ya kitabibu. Wakati huohuo uhalali wa uainishaji unahitaji hoja zake za kitabibu na za kisayansi.",
+        "question": "Watathmini wawili wanachagua kategoria ileile baada ya kutumia dodoso. Tunaweza kuhitimisha nini kuhusu makubaliano na uhalali?",
+        "model_answer": "Makubaliano yanaonyesha ulinganifu katika hali hii, si lazima utegemevu mzuri katika sampuli kubwa zaidi. Uhalali unahitaji ushahidi huru unaounga mkono tafsiri; mfano huu mfupi pia hautoi msingi wa utambuzi wa kitabibu."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Miongozo kutoka vipindi viwili",
+        "stages": [
+          {
+            "evidence": "Miongozo miwili ya kihistoria inatumia jina lilelile la kategoria, lakini ina mahitaji tofauti ya tathmini.",
+            "prompt": "Data hizi zinalinganishwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Unganisha rekodi zote zenye jina lilelile.",
+                "feedback": "Jina lilelile linaweza kuwa na maana tofauti katika historia."
+              },
+              {
+                "label": "Tambua tarehe za matoleo na linganisha fasili kabla ya kufasiri takwimu.",
+                "feedback": "Hivyo unaepuka kuchukulia vigezo tofauti vya uainishaji kuwa sawa."
+              },
+              {
+                "label": "Waainishe upya watu wote wa kihistoria.",
+                "feedback": "Data zinaweza kukosa taarifa muhimu za kitabibu."
+              }
+            ]
+          },
+          {
+            "evidence": "Watathmini wawili wanafuata mwongozo uleule na mara nyingi wanakubaliana.",
+            "prompt": "Ni nini kinachohitajika ili kuchunguza uhalali?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Nakala zaidi zilizochapishwa za mwongozo.",
+                "feedback": "Upatikanaji wa mwongozo hauelezi uhalali wa kategoria."
+              },
+              {
+                "label": "Makubaliano makubwa zaidi pekee.",
+                "feedback": "Utegemevu na uhalali ni mahitaji tofauti."
+              },
+              {
+                "label": "Ushahidi huru kuhusu maana na matumizi ya kategoria.",
+                "feedback": "Hilo linafafanua uhalali zaidi ya makubaliano kati ya watathmini."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni maelezo gani ni uchunguzi, na yapi ni kategoria au dhana?",
+          "Tathmini yenye sifa za kitaaluma ingehitaji nini zaidi ya kumbukumbu hii?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_klassifikasjon_transfer_01",
+          "prompt": "Wataalamu wawili wanatumia kigezo kilekile cha uainishaji na kupata matokeo yaleyale. Ni nini kilichochunguzwa moja kwa moja?",
+          "options": [
+            "Makubaliano kati ya watathmini katika hali husika.",
+            "Uhalali kamili wa kitabibu wa kigezo.",
+            "Kwamba kategoria haijabadilika katika historia."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Makubaliano kati ya watathmini katika hali husika. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano. Kilichochunguzwa ni makubaliano kati ya watathmini katika hali husika.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano. Kilichochunguzwa ni makubaliano kati ya watathmini katika hali husika."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_transfer_02",
+          "prompt": "Timu ya watafiti inataka kulinganisha makundi ya wagonjwa yaliyoelezwa katika miongozo ya mwaka 1950 na 2020. Inapaswa kufanya nini kabla ya kuhesabu visa?",
+          "options": [
+            "Unganisha makundi moja kwa moja ikiwa majina ya utambuzi yanafanana.",
+            "Chunguza jinsi vigezo na maana za kategoria zilivyobadilika.",
+            "Tumia vigezo vya leo kana kwamba vilitumika pia mwaka 1950."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Jina lilelile linaweza kuwa lilikuwa na maana tofauti ya kitaaluma.",
+            "Majina na vigezo vya kihistoria vinahitaji kuchunguzwa kabla ya kulinganisha makundi.",
+            "Vigezo vya leo havithibitishi kwa nyaraka taratibu za tathmini za zamani."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_klassifikasjon_critical_01",
+          "prompt": "Mkusanyiko mpya wa vigezo unaongeza makubaliano kati ya watathmini. Ni swali gani linalobaki kabla ya kufasiri kigezo kuwa halali zaidi?",
+          "options": [
+            "Kama watathmini wanaweza kufikia makubaliano makubwa zaidi bila uchunguzi mpya.",
+            "Kama kategoria inatoa taarifa zinazofaa na zenye msingi wa ushahidi kwa kusudi la matumizi.",
+            "Kama kategoria mpya ina jina lilelile kama la awali."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Makubaliano kati ya watathmini na uhalali ni sifa tofauti za uainishaji.",
+            "Makubaliano kati ya watathmini na uhalali ni sifa tofauti za uainishaji.",
+            "Pitia tena kikwazo cha utafiti. Makubaliano kati ya watathmini na uhalali ni sifa tofauti za uainishaji."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_02",
+          "prompt": "Marekebisho ya mwongozo yanagawanya kategoria moja kuwa mbili. Baadaye rejista inaonyesha visa vingi zaidi vya mojawapo ya kategoria mpya. Ni nini kinachohitaji kuchunguzwa kabla ya kufasiri hili kama badiliko la kiwango cha kutokea kwa jambo hilo?",
+          "options": [
+            "Kama kategoria mpya ina jina fupi zaidi.",
+            "Kama vigezo na taratibu za kurekodi zilizobadilika zinaweza kueleza tofauti hiyo.",
+            "Kama watathmini wanakubaliana kuhusu kategoria mpya, kama udhibiti pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Urefu wa jina haufafanui jinsi visa vinavyotambuliwa.",
+            "Uainishaji uliobadilika unaweza kuathiri kiwango kilichorekodiwa bila jambo la msingi kubadilika.",
+            "Makubaliano kati ya watathmini hayaamui uwezekano wa kulinganisha vipindi tofauti."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_critical_03",
+          "prompt": "Mifumo miwili ya uainishaji inapanga maelezo yaleyale ya dalili katika makundi tofauti. Manufaa yake ya kisayansi yanawezaje kulinganishwa?",
+          "options": [
+            "Chagua mfumo wenye kategoria nyingi zaidi kwa sababu lazima uwe sahihi zaidi.",
+            "Chagua mfumo ulioanzishwa kwanza katika historia.",
+            "Chunguza ni uchunguzi gani huru na mikondo gani ya maendeleo ambayo kila mfumo unasaidia kueleza au kutabiri."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kategoria nyingi hazihakikishi utabiri bora.",
+            "Kutangulia kihistoria hakuamui manufaa yanayothibitishwa na data.",
+            "Uhalali na manufaa ya kategoria lazima yatathminiwe kwa kuzingatia data na malengo husika."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_klassifikasjon_comparison_01",
+          "prompt": "Mtafiti anatumia dodoso lenye kipimo endelevu cha dalili kuchunguza kategoria ya kitabibu. Uainishaji na saikometria vinatofautianaje?",
+          "options": [
+            "Uainishaji unaweka kategoria na vigezo vya maamuzi, huku saikometria ikichunguza sifa za kipimo na tafsiri yake.",
+            "Alama thabiti inathibitisha moja kwa moja kuwa kategoria ni halali kisayansi.",
+            "Uainishaji na saikometria lazima vitumie mizani ileile ya upimaji kila wakati."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kipengele kinachopimwa na kategoria ya kitabibu vina kazi tofauti; vyote vinahitaji ushahidi wenye msingi.",
+            "Utegemevu pekee si ushahidi wa uhalali wa kategoria.",
+            "Maamuzi ya kategoria na alama za kipimo endelevu si aina sawa za upimaji."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_02",
+          "prompt": "Mkusanyiko wa vigezo unatoa makubaliano makubwa zaidi kati ya watathmini kuliko ule wa zamani, lakini hautabiri vizuri zaidi tokeo huru lenye umuhimu wa kitabibu. Hili linaonyesha nini?",
+          "options": [
+            "Makubaliano bora kati ya watathmini yanathibitisha kuwa kategoria ina uhalali mkubwa zaidi wa kisayansi katika maeneo yote.",
+            "Utabiri kutobadilika kunaonyesha kuwa makubaliano kati ya watathmini hayangeweza kuongezeka.",
+            "Utegemevu bora wa uainishaji, bila uboreshaji uliothibitishwa katika uhalali wa utabiri uliochunguzwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Makubaliano pekee hayathibitishi uhalali kwa malengo mbalimbali.",
+            "Matokeo hayo mawili yanaweza kutokea pamoja.",
+            "Utegemevu na uhalali ni sifa tofauti, na kipimo cha matokeo kinaweka mipaka ya hitimisho."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_klassifikasjon_comparison_03",
+          "prompt": "Timu ya watafiti inataka kuchunguza kama alama ya kipimo endelevu cha dalili inasaidia kutoa msingi wa kategoria ya kitabibu. Saikometria na utafiti wa uainishaji vinaunganishwaje?",
+          "options": [
+            "Chunguza sifa za upimaji za alama, makubaliano kuhusu vigezo vya kategoria na ushahidi huru wa umuhimu wa kategoria.",
+            "Chagua kiwango cha kukata alama na uchukulie wote walio juu yake kuwa kundi moja lililothibitishwa na data.",
+            "Pima tu mara ambazo watathmini wanatumia kategoria."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muunganiko wenye msingi hutofautisha upimaji wa kipengele endelevu, uamuzi wa kategoria na ushahidi wa uhalali.",
+            "Kiwango cha kukata alama pekee hakithibitishi uhalali wa kisayansi wa kategoria.",
+            "Marudio ya matumizi hayathibitishi ubora wa kipimo wala umuhimu wa kategoria."
+          ],
+          "source_module_id": "fordypning_klassifikasjon",
+          "target_theory": "psykometri_validitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_psykoanalyse",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "psykoanalyse",
+      "title": "Uchanganuzi wa kisaikolojia na ufasiri",
+      "goal": "Kutofautisha dhana tete za kihistoria na ushahidi wa ufanisi wa matibabu.",
+      "case": "Kundi la wataalamu wa kubuniwa linasoma simulizi la kihistoria la kisa cha kitabibu na utafiti wa karibuni zaidi kuhusu tiba ya kisaikodinamiki.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Simulizi la kisa linaweza kuchangia nini?",
+          "options": [
+            "Ushahidi wa usababishaji unaotumika kwa wote.",
+            "Ufahamu wa jinsi ufasiri wa kihistoria ulivyoundwa.",
+            "Hitimisho la uhakika kuhusu wagonjwa wote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Simulizi moja haliwezi kuthibitisha sababu inayotumika kwa wote.",
+            "Data za kisa zinaweza kufafanua ufasiri na dhana tete.",
+            "Upeo wa hitimisho unaishia kwenye data na muktadha wake."
+          ]
+        },
+        {
+          "prompt": "Utafiti wa karibuni zaidi wa matibabu unapata matokeo chanya. Ni nini kisichofuata moja kwa moja?",
+          "options": [
+            "Kwamba mbinu za utafiti zinaweza kutathminiwa.",
+            "Kwamba matibabu yanaweza kuchunguzwa zaidi.",
+            "Kwamba nadharia zote za kihistoria za Freud zimethibitishwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tathmini ya mbinu bado inafaa.",
+            "Utafiti zaidi unaweza kufafanua athari za matibabu.",
+            "Ufanisi wa matibabu na miundo ya kihistoria ya maelezo lazima vitathminiwe kando."
+          ]
+        },
+        {
+          "prompt": "Vyanzo hivyo viwili vinaweza kulinganishwaje?",
+          "options": [
+            "Tofautisha umuhimu wa kihistoria, mbinu na kile ambacho kila chanzo kinaunga mkono.",
+            "Vichukulie kama jaribio lilelile.",
+            "Chagua simulizi kwa sababu linashawishi zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Malengo na mbinu tofauti za vyanzo lazima zihifadhiwe.",
+            "Simulizi la kisa na utafiti wa matibabu ni aina tofauti za data.",
+            "Ushawishi wa simulizi hauchukui nafasi ya uhakiki wa vyanzo."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Mabadiliko ya kihistoria kutoka maelezo ya juu juu",
+            "paragraphs": [
+              "Uchanganuzi wa kisaikolojia uliibuka kutokana na uchunguzi wa kitabibu na ufasiri wa uzoefu ambao haukuwa lazima upatikane kwa tafakari ya ufahamu. Breuer na Freud walieleza visa ambavyo walijaribu kuhusisha dalili na uzoefu wa awali. Baadaye Freud aliunda nadharia kuhusu, miongoni mwa mambo mengine, ndoto na migogoro isiyotambuliwa kwa ufahamu.",
+              "Ni muhimu kutofautisha umuhimu wa mapokeo ya kihistoria kwa taaluma ya saikolojia na kiwango ambacho dhana tete zake binafsi zinaungwa mkono na ushahidi wa kiempiria. Ufasiri wa kuvutia wa simulizi si uthibitisho wa moja kwa moja wa sababu ya dalili."
+            ]
+          },
+          {
+            "title": "Visa kama msingi wa maarifa",
+            "paragraphs": [
+              "Kisa cha kitabibu kinaweza kutoa maelezo ya kina kuhusu maendeleo, mwingiliano na mahusiano yanayowezekana ambayo yanaweza kupotea katika muhtasari wa takwimu. Wakati huohuo, ni vigumu kutofautisha uchunguzi, ufasiri wa mtaalamu wa matibabu na maelezo mbadala ikiwa data zimechaguliwa kwa upendeleo na hazina masharti ya kulinganisha.",
+              "Breuer na Freud wenyewe walieleza mipaka ya kuchapisha uchunguzi wa kitabibu ili kulinda utambulisho wa wagonjwa. Hili linaonyesha mvutano halisi kati ya ulinzi wa faragha na uwezekano wa uhakiki huru."
+            ]
+          },
+          {
+            "title": "Ufasiri na ufanisi wa matibabu ni maswali tofauti",
+            "paragraphs": [
+              "Tiba ya kisasa ya kisaikodinamiki inaweza kuchunguzwa kwa majaribio ya kitabibu na mapitio ya utaratibu ya tafiti. Hata ikiwa mpango wa matibabu unatoa matokeo bora chini ya masharti fulani, hilo halithibitishi kuwa nadharia ya kihistoria ya Freud kuhusu ndoto au utaratibu mmoja maalumu wa migogoro ni sahihi.",
+              "Anza na simulizi la kubuniwa lenye ufasiri kadhaa unaowezekana. Eleza ni uchunguzi gani unaounga mkono kila ufasiri na ni nini kingeweza kuupinga. Zoezi linahusu matumizi ya nadharia kwa uhakiki, si uchanganuzi wa misukumo isiyotambuliwa kwa ufahamu ya mtu halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.loc.gov/item/77450592/",
+          "https://www.loc.gov/item/76454571/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Mapokeo yote mawili huchunguza michakato ambayo haiwezi kuonekana moja kwa moja kwa urahisi. Yanahoji wazo kwamba maelezo ya wazi ya watu yanajumuisha maelezo yote ya vitendo vyao.",
+        "difference": "Nadharia ya uchanganuzi wa kisaikolojia hutumia, miongoni mwa mambo mengine, ufasiri wa kitabibu na dhana tete kuhusu migogoro isiyotambuliwa kwa ufahamu. Saikolojia ya utambuzi huchunguza michakato iliyofafanuliwa kama umakini na kumbukumbu kupitia kazi zinazoweza kuhakikiwa.",
+        "synthesis": "Ufasiri unaweza kuhamasisha swali mahsusi la utafiti kuhusu taarifa zinazokumbukwa au kupuuzwa. Hilo linahitaji kufafanua kwa kujitegemea jinsi dhana zitakavyopimwa, na matokeo ya utafiti wa utambuzi kuhusu kumbukumbu hayathibitishi utaratibu wa migogoro wa uchanganuzi wa kisaikolojia.",
+        "question": "Mshiriki wa kubuniwa hakumbuki jambo moja katika simulizi. Tunawezaje kutenganisha ufasiri wa mgogoro na dhana tete ya umakini wenye ukomo?",
+        "model_answer": "Mtafiti anaweza kubadilisha mahitaji ya umakini na kupima urejeshaji wa kumbukumbu baadaye. Ufasiri wa mgogoro lazima utoe matarajio yake yanayoweza kupimwa na utathminiwe dhidi ya maelezo mbadala. Kutokumbuka pekee hakuamui ni maelezo gani yaliyo sahihi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Ufasiri au jaribio?",
+        "stages": [
+          {
+            "evidence": "Wanafunzi wawili wa taaluma wanapendekeza ufasiri tofauti wa migogoro katika simulizi la kihistoria la kisa cha kitabibu.",
+            "prompt": "Mapendekezo hayo yanatathminiwaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Tofautisha uchunguzi na ufasiri, na tafuta maelezo mbadala.",
+                "feedback": "Hivyo msingi wa kila ufasiri unakuwa wazi zaidi."
+              },
+              {
+                "label": "Chagua maelezo yenye kusisimua zaidi.",
+                "feedback": "Simulizi la kuvutia halitoi ushahidi mkubwa zaidi wa kiempiria."
+              },
+              {
+                "label": "Chukulia kutokubaliana kama uthibitisho wa maelezo yote mawili.",
+                "feedback": "Maelezo lazima yaweze kuhojiwa kwa uchunguzi unaofaa."
+              }
+            ]
+          },
+          {
+            "evidence": "Utafiti wa kisasa unapata nafuu baada ya tiba ya kisaikodinamiki.",
+            "prompt": "Matokeo hayo hayawezi kuthibitisha nini peke yake?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Kwamba utafiti ulichunguza matokeo ya matibabu.",
+                "feedback": "Matokeo ndiyo yaliyopimwa katika utafiti."
+              },
+              {
+                "label": "Kwamba utaratibu mmoja maalumu wa kihistoria wa migogoro ni sahihi.",
+                "feedback": "Ufanisi wa matibabu na utaratibu unaosababisha athari ni maswali tofauti ya utafiti."
+              },
+              {
+                "label": "Kwamba kazi za kihistoria na za kisasa zinaweza kulinganishwa.",
+                "feedback": "Ulinganisho unawezekana ikiwa aina za ushahidi zitatenganishwa."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni ufasiri gani unaowezekana bila kudhani misukumo iliyofichika kuwa ukweli?",
+          "Ni aina gani ya taarifa ingeweza kupinga ufasiri fulani?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_psykoanalyse_transfer_01",
+          "prompt": "Kisa cha kihistoria kinatoa ufasiri, huku jaribio la karibuni zaidi likipima matokeo ya matibabu. Vyanzo hivyo vinalinganishwaje?",
+          "options": [
+            "Vichukulie vyote kama aina sawa za tafiti za ufanisi.",
+            "Tofautisha umuhimu wa kihistoria wa ufasiri na muundo wa jaribio pamoja na msingi wa ushahidi wa kiempiria wa ufanisi.",
+            "Tumia matokeo mapya zaidi kama uthibitisho wa nadharia yote ya kihistoria."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Tofautisha umuhimu wa kihistoria wa ufasiri na muundo wa jaribio pamoja na ushahidi wa ufanisi.",
+            "Sahihi. Tofautisha umuhimu wa kihistoria wa ufasiri na muundo wa jaribio pamoja na msingi wa ushahidi wa kiempiria wa ufanisi. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Tofautisha umuhimu wa kihistoria wa ufasiri na muundo wa jaribio pamoja na ushahidi wa ufanisi."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_transfer_02",
+          "prompt": "Utafiti wenye ugawaji nasibu unapata matokeo bora kwa mpango wa tiba ya kisaikodinamiki kuliko kwa kundi linalosubiri matibabu. Matokeo hayo yanaunga mkono nini moja kwa moja zaidi?",
+          "options": [
+            "Kwamba ufasiri wote wa ndoto wa uchanganuzi wa kisaikolojia ni sahihi.",
+            "Kwamba mgogoro mmoja maalumu usiotambuliwa kwa ufahamu unaeleza mabadiliko yote.",
+            "Tofauti ya matokeo kati ya masharti yaliyochunguzwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ufanisi wa matibabu si jaribio la moja kwa moja la nadharia zote za kihistoria.",
+            "Uchunguzi mahsusi unahitajika ili kutenganisha taratibu zinazohusika.",
+            "Utafiti wa ufanisi unaweza kuunga mkono tofauti ya matokeo bila kuamua uhalali wa nadharia ya kihistoria kuhusu utaratibu unaosababisha athari."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_psykoanalyse_critical_01",
+          "prompt": "Utafiti wa kisasa unapata nafuu kutokana na matibabu yanayohusishwa kihistoria na uchanganuzi wa kisaikolojia. Ni tathmini gani sahihi ya uhakiki wa vyanzo?",
+          "options": [
+            "Matokeo yanathibitisha nadharia ya kihistoria ikiwa jina la matibabu limehifadhiwa.",
+            "Visa vya kihistoria vinaweza kuchukua nafasi ya hali ya udhibiti katika utafiti wa kisasa.",
+            "Matokeo yanaweza kufafanua matibabu yaliyochunguzwa, lakini madai ya nadharia za kihistoria yanahitaji majaribio yake yenyewe."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Ufanisi wa matibabu uliopimwa kwa data na uthibitisho wa dhana za kihistoria za kinadharia ni maswali tofauti.",
+            "Pitia tena kikwazo cha utafiti. Ufanisi wa matibabu uliopimwa kwa data na uthibitisho wa dhana za kihistoria za kinadharia ni maswali tofauti.",
+            "Ufanisi wa matibabu uliopimwa kwa data na uthibitisho wa dhana za kihistoria za kinadharia ni maswali tofauti."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_02",
+          "prompt": "Maelezo ya kihistoria ya kisa yanajumuisha tu matukio yanayounga mkono ufasiri unaopendelewa na mtaalamu wa tiba. Ni nini kinachodhoofishwa hasa?",
+          "options": [
+            "Uwezekano wa kutathmini maelezo mbadala na taarifa zilizochaguliwa kwa upendeleo.",
+            "Uwezekano wa kutumia matini kama chanzo cha mawazo ya mtaalamu wa tiba.",
+            "Uwezekano wa kueleza ni nadharia gani aliyopendelea mtaalamu wa tiba."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uteuzi wa data hufanya iwe vigumu kupima ufasiri dhidi ya dhana tete zinazoshindana.",
+            "Matini bado inaweza kufafanua mawazo ya mapokeo ya kitaaluma.",
+            "Ufasiri ulio wazi unaweza kutambuliwa hata kama ushahidi una mipaka."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_critical_03",
+          "prompt": "Ufasiri miwili ya ndoto ya kubuniwa inaendana na simulizi hilo. Ni nini kitakachoufanya uweze kuhakikiwa vizuri zaidi kwa ushahidi wa kiempiria?",
+          "options": [
+            "Chagua ufasiri wenye maelezo mengi zaidi bila uchunguzi mpya.",
+            "Fafanua mapema uchunguzi tofauti ambao ungeunga mkono au kuhoji kila ufasiri.",
+            "Rekebisha ufasiri wote miwili ili kila uchunguzi unaowezekana uuthibitishe."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Maelezo mengi pekee hayatofautishi maelezo yanayoshindana.",
+            "Matarajio tofauti na matokeo yanayoweza kupinga dhana tete huyafanya yaweze kupimwa vizuri zaidi.",
+            "Ikiwa kila tokeo linahesabiwa kuwa uthibitisho, inakuwa vigumu kupima dhana tete."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_psykoanalyse_comparison_01",
+          "prompt": "Mshiriki wa kubuniwa anapuuza taarifa ambazo zinaweza kuwa muhimu kihisia na pia kuwa ngumu kutambua chini ya shinikizo la muda. Ni nini kinachotofautisha maswali ya maelezo ya mapokeo hayo mawili?",
+          "options": [
+            "Ukosefu wa umakini lazima uthibitishe mgogoro usiotambuliwa kwa ufahamu.",
+            "Ufasiri wa mgogoro wa uchanganuzi wa kisaikolojia na dhana tete ya utambuzi kuhusu umakini vinahitaji matarajio yake yenyewe yanayoweza kupimwa.",
+            "Saikolojia ya utambuzi hudhani kwamba michakato yote ya akili inapatikana kwa ufahamu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Matokeo ya utafiti wa utambuzi hayathibitishi utaratibu maalumu wa mgogoro.",
+            "Uchunguzi uleule unaweza kuendana na taratibu tofauti bila kuthibitisha mojawapo peke yake.",
+            "Utafiti wa utambuzi pia unahusisha michakato ambayo hairipotiwi kwa ufahamu."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_02",
+          "prompt": "Katika jaribio lenye udhibiti, kumbukumbu inadhoofika mahitaji ya umakini yanapoongezeka, kwa kiwango sawa kwa maudhui yasiyoegemea hisia na yale ya kihisia. Hili linaunga mkono nini moja kwa moja zaidi?",
+          "options": [
+            "Kwamba kila dhana tete ya uchanganuzi wa kisaikolojia kuhusu michakato isiyotambuliwa kwa ufahamu imebatilishwa.",
+            "Maelezo ya umakini yanayotegemea kazi husika, bila ushahidi mahsusi unaounga mkono ufasiri wa tofauti hiyo kwa msingi wa mgogoro.",
+            "Kwamba tofauti sawa za kumbukumbu zinathibitisha mgogoro usiotambuliwa kwa ufahamu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utafiti mmoja hauwezi kubatilisha dhana tete zote za mapokeo fulani.",
+            "Jaribio linachunguza dhana tete moja mahsusi ya utambuzi; utaratibu wa mgogoro unahitaji ushahidi wake wenyewe.",
+            "Matokeo hayatambui utaratibu wa mgogoro."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_psykoanalyse_comparison_03",
+          "prompt": "Ufasiri wa kitabibu unahamasisha dhana tete kwamba ishara zenye umuhimu wa kihisia huathiri umakini. Uchunguzi wa utambuzi unaweza kuchangiaje?",
+          "options": [
+            "Tumia kila kosa la kumbukumbu kama uthibitisho wa ufasiri wa awali.",
+            "Badilisha dhana tete inayoweza kupimwa kwa tathmini ya mtafiti kuhusu msukumo wa mshiriki usiotambuliwa kwa ufahamu.",
+            "Fafanua kwa kujitegemea jinsi umuhimu wa kihisia utakavyopimwa, toa utabiri tofauti kwa maelezo mbadala na pima umakini na kumbukumbu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kosa linaweza kutokana na michakato kadhaa.",
+            "Ufasiri wa mtafiti si uthibitisho huru wa kiempiria.",
+            "Ufasiri unaweza kuhamasisha jaribio, lakini utaratibu uliopendekezwa lazima utofautishwe na maelezo mbadala."
+          ],
+          "source_module_id": "fordypning_psykoanalyse",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}
