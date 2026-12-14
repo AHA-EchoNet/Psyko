@@ -1,19 +1,36 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "baseline_commit": "25af7ab60b1e1f35e8f7c8859492229ded122f51",
-  "scope": "Strukturell kontroll av 200 registrerte arbeider. Uavhengig ny bibliografisk kontroll av seks poster. Status pending betyr ikke at tidligere kildekontroll mangler, bare at denne revisjonsfasens kontroll ikke er utført. Ingen systematisk fulltekstkontroll godkjent her.",
+  "scope": "Strukturell kontroll av 200 registrerte arbeider. Trinnvis bibliografisk revisjon og foreløpig klassifisering etter forskningsdesign og evidenstype. Pending betyr ikke at tidligere kildekontroll mangler. Ingen systematisk fulltekstkontroll godkjent i denne revisjonen.",
   "summary": {
     "records": 200,
     "fields": 192,
     "structural_pass": 200,
-    "bibliographic_rechecked": 6,
-    "bibliographic_pending": 194,
+    "bibliographic_rechecked": 16,
+    "bibliographic_pending": 184,
     "fulltext_pending": 200,
     "correct_answer_positions": [
       80,
       80,
       40
-    ]
+    ],
+    "classified": 16,
+    "classification_pending": 184,
+    "design_counts": {
+      "experiment": 6,
+      "research_synthesis": 3,
+      "replication_project": 1,
+      "longitudinal_observational": 1,
+      "psychometric_validation": 3,
+      "meta_analysis": 1,
+      "cross_sectional_observational": 1
+    },
+    "evidence_type_counts": {
+      "primary_empirical": 11,
+      "research_synthesis": 3,
+      "quantitative_synthesis": 1,
+      "meta_research": 1
+    }
   },
   "issues": [
     {
@@ -39,71 +56,229 @@
       "id": "asch1956",
       "doi": "10.1037/h0093718",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://doi.org/10.1037/h0093718"
+        ],
+        "note": "Tittel og DOI samsvarer med APA-tidsskriftets bibliografiske opplysninger; design klassifisert fra eksisterende metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "tversky1974",
       "doi": "10.1126/science.185.4157.1124",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/17835457/"
+        ],
+        "note": "PubMed bekrefter tittel, forfattere, år og DOI; sammendrag beskriver tre heuristikker."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "experimental_research_examples"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "loftus1974",
       "doi": "10.1016/S0022-5371(74)80011-3",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0022537174800113"
+        ],
+        "note": "Utgiver bekrefter tittel, DOI, år, tidsskrift og sider."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "roediger2006",
       "doi": "10.1111/j.1467-9280.2006.01693.x",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.2006.01693.x/"
+        ],
+        "note": "PubMed og APS bekrefter referansen."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "osc2015",
       "doi": "10.1126/science.aac4716",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26315443/"
+        ],
+        "note": "PubMed bekrefter publikasjonen; prosjektets design skiller seg fra en ordinær metaanalyse."
+      },
+      "classification": {
+        "design": "replication_project",
+        "evidence_type": "meta_research",
+        "tags": [
+          "direct_replication",
+          "experimental_and_correlational"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "stroop1935",
       "doi": "10.1037/h0054651",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://psychclassics.yorku.ca/Stroop/",
+          "https://forrt.org/flora-replication-atlas/doi/10.1037/h0054651/"
+        ],
+        "note": "Yorks originaltekstgjengivelse og FORRTs DOI-register samsvarer; ikke ny systematisk fulltekstgjennomgang."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "bandura1961",
       "doi": "10.1037/h0045925",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://psychclassics.yorku.ca/Bandura/bobo.htm"
+        ],
+        "note": "PubMed og Yorks originaltekstgjengivelse bekrefter referansen."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "behavioral_observation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "darley1968",
       "doi": "10.1037/h0025589",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/5645600/"
+        ],
+        "note": "PubMed bekrefter referanse og DOI."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "mischel1989",
       "doi": "10.1126/science.2658056",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/2658056/"
+        ],
+        "note": "PubMed bekrefter referansen; sammendrag omfatter både eksperimentelle mekanismer og longitudinelle sammenhenger."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "experimental_research_examples",
+          "longitudinal_observational"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "watts2018",
       "doi": "10.1177/0956797618761661",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29799765/",
+          "https://www.psychologicalscience.org/journals/psychological-science/0956797618761661/"
+        ],
+        "note": "PubMed og APS bekrefter referansen. Konseptuell replikasjon, ikke direkte replikasjon av identisk prosedyre."
+      },
+      "classification": {
+        "design": "longitudinal_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "conceptual_replication",
+          "covariate_adjustment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "ainsworth1970",
@@ -859,6 +1034,16 @@
           "https://journals.sagepub.com/doi/10.1207/S15327957PSPR0702_102-128"
         ],
         "note": "Referanse, DOI og registrert rettelse bekreftet. Rettelsens innhold er fortsatt uavklart."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "critical_review",
+          "meta_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1068,6 +1253,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/5939604/"
         ],
         "note": "Tittel, år, tidsskrift, sider og DOI bekreftet; PubMed har ikke tilgjengelig sammendrag. Ikke en faglig fulltekstkontroll."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "construct_validation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1082,6 +1276,16 @@
           "https://ndlsearch.ndl.go.jp/en/books/R100000136-I1360574094427008000"
         ],
         "note": "ERIC-post og NDLs DOI-post samsvarer. Tre komponenter bekreftet på sammendragsnivå."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "scale_development",
+          "component_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1096,6 +1300,16 @@
           "https://wrap.warwick.ac.uk/id/eprint/27595/"
         ],
         "note": "Institusjonelle forskningsregistre bekrefter referansen og DOI."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "scale_development",
+          "factor_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1145,6 +1359,16 @@
           "https://pubmed.ncbi.nlm.nih.gov/30962369/"
         ],
         "note": "Referanse, DOI og registrert rettelse til tilleggsmaterialet bekreftet. Rettelsens konkrete innhold og utvalgsstørrelse er ikke kontrollert i denne revisjonen."
+      },
+      "classification": {
+        "design": "cross_sectional_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "cross_cultural",
+          "survey"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1221,6 +1445,15 @@
           "https://pubmed.ncbi.nlm.nih.gov/11931516/"
         ],
         "note": "Referanse og DOI bekreftet; sammendrag støtter hovedmønstrene om tverrkulturell gjenkjenning og fordel innen egen gruppe."
+      },
+      "classification": {
+        "design": "meta_analysis",
+        "evidence_type": "quantitative_synthesis",
+        "tags": [
+          "moderator_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
       }
     },
     {
@@ -1474,6 +1707,38 @@
       "structure": "passed",
       "bibliographic_recheck": "pending",
       "fulltext_review": "pending"
+    }
+  ],
+  "taxonomy": {
+    "design": {
+      "experiment": "Kontrollert eksperiment",
+      "research_synthesis": "Forskningssyntese/oversikt",
+      "replication_project": "Replikasjonsprosjekt",
+      "longitudinal_observational": "Longitudinell observasjonsstudie",
+      "psychometric_validation": "Psykometrisk utvikling/validering",
+      "meta_analysis": "Metaanalyse",
+      "cross_sectional_observational": "Tverrsnittsstudie",
+      "theoretical": "Teoretisk arbeid",
+      "case_study": "Kasusstudie",
+      "qualitative": "Kvalitativ undersøkelse",
+      "mixed_methods": "Blandet metode"
+    },
+    "evidence_type": {
+      "primary_empirical": "Primær empirisk forskning",
+      "research_synthesis": "Forskningssyntese",
+      "quantitative_synthesis": "Kvantitativ syntese",
+      "meta_research": "Metaforskning",
+      "conceptual": "Konseptuell/teoretisk forskning"
+    },
+    "note": "Design og evidenstype er beskrivende, ikke en rangering av forskningskvalitet. Klassifisering er foreløpig og bygger på registrert metodebeskrivelse og tilgjengelig bibliografisk kildeinformasjon; fulltekststatus er separat."
+  },
+  "research_links": [
+    {
+      "from": "watts2018",
+      "to": "mischel1989",
+      "relation": "conceptual_replication_of_research_program",
+      "note": "Watts mfl. undersøker sammenhenger fra forskningsprogrammet om utsatt behovstilfredsstillelse med longitudinelle data og bakgrunnsjustering. Ikke direkte replikasjon av identisk prosedyre.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29799765/"
     }
   ]
 }

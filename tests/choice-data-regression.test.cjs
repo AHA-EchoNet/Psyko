@@ -778,3 +778,27 @@ test('research library milestone audit preserves baseline and validates every cu
  assert.equal(audit.records.filter(r=>r.bibliographic_recheck==='pending').length,audit.summary.bibliographic_pending);
  assert.equal(audit.records.filter(r=>r.fulltext_review==='pending').length,audit.summary.fulltext_pending);
 });
+
+test('research library audit classifies designs separately from evidence and fulltext verification', () => {
+ const audit=read('research_library_audit');
+ assert.ok(audit.schema_version>=2);
+ const classified=audit.records.filter(r=>r.classification);
+ assert.equal(classified.length,audit.summary.classified);
+ assert.equal(audit.records.length-classified.length,audit.summary.classification_pending);
+ for(const r of classified){
+  const c=r.classification;
+  assert.ok(Object.hasOwn(audit.taxonomy.design,c.design),r.id);
+  assert.ok(Object.hasOwn(audit.taxonomy.evidence_type,c.evidence_type),r.id);
+  assert.ok(['provisional','fulltext_confirmed'].includes(c.status),r.id);
+  assert.ok(typeof c.basis==='string'&&c.basis.trim(),r.id);
+  assert.ok(Array.isArray(c.tags)&&c.tags.length&&new Set(c.tags).size===c.tags.length&&c.tags.every(x=>typeof x==='string'&&x.trim()),r.id);
+  if(c.status==='fulltext_confirmed')assert.equal(r.fulltext_review,'reviewed');
+ }
+ for(const key of ['design','evidence_type']){
+  const actual={};
+  for(const r of classified){const k=r.classification[key];actual[k]=(actual[k]||0)+1;}
+  assert.deepEqual(actual,audit.summary[key+'_counts']);
+ }
+ const ids=new Set(audit.records.map(r=>r.id));
+ for(const link of audit.research_links){assert.ok(ids.has(link.from)&&ids.has(link.to)&&link.from!==link.to);assert.ok(link.relation&&link.note&&link.source.startsWith('https://'));}
+});
