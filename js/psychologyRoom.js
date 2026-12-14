@@ -14572,6 +14572,151 @@
         "En observert sammenheng er ingen garanti eller kausal dokumentasjon."
       ]
     }
+  },
+  {
+    "id": "mccullough1998",
+    "authors": "Michael E. McCullough, K. Chris Rachal, Steven J. Sandage, Everett L. Worthington Jr., Susan W. Brown og Terry L. Hight",
+    "year": 1998,
+    "title": "Interpersonal forgiving in close relationships: II. Theoretical elaboration and measurement",
+    "field": "Tilgivelse i nære relasjoner",
+    "journal": "Journal of Personality and Social Psychology, 75(6), 1586–1603",
+    "doi": "10.1037/0022-3514.75.6.1586",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9914668/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan endringer i motivasjon etter en mellommenneskelig krenkelse undersøkes?",
+    "method": "Fire undersøkelser av relasjonelle, hendelsesrelaterte og sosialkognitive forhold, inkludert utvikling av et selvrapporteringsinstrument for unngåelse og hevnmotivasjon (TRIM).",
+    "finding": "Selvrapportert tilgivelse hang sammen med blant annet empati, unnskyldninger, grubling og relasjonell nærhet. Måleinstrumentet ga støtte til et skille mellom unngåelses- og hevnmotivasjon.",
+    "limits": "Selvrapportering og observerte sammenhenger etablerer ikke alene kausalitet. Tilgivelse forutsetter ikke at kontakt gjenopptas, at grenser oppheves eller at skade bagatelliseres.",
+    "quiz": {
+      "prompt": "Hvilke to motivasjonskomponenter var sentrale i den opprinnelige TRIM-modellen?",
+      "options": [
+        "Unngåelse og hevnmotivasjon.",
+        "Intelligens og personlighet.",
+        "Sosial status og økonomiske ressurser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er de to komponentene som undersøkes i artikkelen.",
+        "Dette er andre psykologiske konstruksjoner.",
+        "Disse er ikke komponentene i dette måleinstrumentet."
+      ]
+    }
+  },
+  {
+    "id": "shnabel2008",
+    "authors": "Nurit Shnabel og Arie Nadler",
+    "year": 2008,
+    "title": "A needs-based model of reconciliation: Satisfying the differential emotional needs of victim and perpetrator as a key to promoting reconciliation",
+    "field": "Behovsbasert forsoning",
+    "journal": "Journal of Personality and Social Psychology, 94(1), 116–132",
+    "doi": "10.1037/0022-3514.94.1.116",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18179322/",
+    "verification": "Bibliografi og sammendrag kontrollert i PubMed. FLoRA Replication Atlas registrerer én mislykket og én blandet replikasjon: https://forrt.org/flora-replication-atlas/doi/10.1037/0022-3514.94.1.116/. Ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike opplevde psykologiske trusler etter skade påvirke vilje til forsoning?",
+    "method": "Fire undersøkelser av mellommenneskelig forsoning, basert på en modell som skiller mellom trusler mot opplevd handlekraft og moralsk sosial anerkjennelse.",
+    "finding": "De opprinnelige undersøkelsene ga støtte til at gjenopprettet handlekraft hos den som er utsatt for skade, og gjenopprettet moralsk sosial anerkjennelse hos den ansvarlige, kunne øke viljen til forsoning i de undersøkte situasjonene.",
+    "limits": "Senere replikasjoner har gitt blandede og negative resultater. Modellen er ikke en individuell diagnose, og forsoning er ikke en plikt for den som er utsatt for skade. Sikkerhet, ansvarliggjøring og frivillighet må ivaretas.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av modellen?",
+      "options": [
+        "Alle parter har identiske behov etter en krenkelse.",
+        "Ulike psykologiske behov kan påvirke forsoningsvilje, men modellen har usikkert replikasjonsgrunnlag.",
+        "Den utsatte har plikt til å gjenopprette relasjonen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen skiller mellom ulike mulige behov.",
+        "Dette kombinerer modellens hypotese med metodisk forbehold.",
+        "Forsoning må ikke påtvinges."
+      ]
+    }
+  },
+  {
+    "id": "kim2004",
+    "authors": "Peter H. Kim, Donald L. Ferrin, Cecily D. Cooper og Kurt T. Dirks",
+    "year": 2004,
+    "title": "Removing the shadow of suspicion: The effects of apology versus denial for repairing competence- versus integrity-based trust violations",
+    "field": "Tillitsreparasjon",
+    "journal": "Journal of Applied Psychology, 89(1), 104–118",
+    "doi": "10.1037/0021-9010.89.1.104",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14769123/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan avhenger vurdering av responsen på et påstått tillitsbrudd av bruddets karakter og etterfølgende evidens?",
+    "method": "To undersøkelser som sammenlignet unnskyldning og benektelse ved påståtte kompetanse- og integritetsbrudd, samt etterfølgende informasjon om skyld eller uskyld.",
+    "finding": "Responsenes virkning på tillit var avhengig av bruddtype og senere evidens. Unnskyldning fikk bedre resultater ved kompetansebrudd, mens benektelse gjorde det bedre ved påståtte integritetsbrudd i den første sammenligningen.",
+    "limits": "Dette gjelder vurderinger i avgrensede undersøkelsessituasjoner, ikke et råd om å benekte faktiske brudd. Ærlighet, dokumentasjon og ansvar må skilles fra kortsiktige endringer i tillitsvurderinger.",
+    "quiz": {
+      "prompt": "Hvilken konklusjon er metodisk forsvarlig?",
+      "options": [
+        "Benektelse av faktiske brudd er alltid en god strategi.",
+        "En unnskyldning garanterer full gjenoppretting av tillit.",
+        "Tillitsvurderinger avhenger blant annet av bruddtype og etterfølgende evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gir ikke etisk eller empirisk grunnlag for løgn.",
+        "En slik garanti følger ikke av studien.",
+        "Dette gjengir de kontekstavhengige resultatene."
+      ]
+    }
+  },
+  {
+    "id": "tyler1994",
+    "authors": "Tom R. Tyler",
+    "year": 1994,
+    "title": "Psychological models of the justice motive: Antecedents of distributive and procedural justice",
+    "field": "Relasjonell rettferdighet",
+    "journal": "Journal of Personality and Social Psychology, 67(5), 850–863",
+    "doi": "10.1037/0022-3514.67.5.850",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/0022-3514.67.5.850",
+    "verification": "Bibliografi og sammendrag kontrollert i EBSCO/PsycInfo; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvorfor bryr mennesker seg om rettferdighet i møter med myndighetspersoner og ledere?",
+    "method": "To undersøkelser av reaksjoner på erfaringer med juridiske og organisatoriske autoriteter, med sammenligning av ressursorienterte og relasjonelle forklaringsmodeller.",
+    "finding": "Vurderinger av fordelingsrettferdighet hang sammen med både ressursorienterte og relasjonelle forhold, mens vurderinger av prosedyrenes rettferdighet særlig var knyttet til relasjonelle hensyn.",
+    "limits": "Opplevd rettferdighet er ikke identisk med juridisk eller objektiv rettferdighet. Sammenhenger i disse undersøkelsene kan ikke uten videre generaliseres til alle institusjoner.",
+    "quiz": {
+      "prompt": "Hva skiller fordelingsrettferdighet fra prosedyrerettferdighet?",
+      "options": [
+        "Den første gjelder fordeling av utfall, den andre hvordan beslutninger treffes og mennesker behandles.",
+        "De er identiske når et utfall er gunstig.",
+        "Prosedyrerettferdighet gjelder bare mengden ressurser en person får."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er det sentrale analytiske skillet.",
+        "Et gunstig utfall kan følge en urettferdig prosedyre.",
+        "Ressursfordeling er primært et spørsmål om fordelingsrettferdighet."
+      ]
+    }
+  },
+  {
+    "id": "bartal2007",
+    "authors": "Daniel Bar-Tal",
+    "year": 2007,
+    "title": "Sociopsychological Foundations of Intractable Conflicts",
+    "field": "Konflikttransformasjon",
+    "journal": "American Behavioral Scientist, 50(11), 1430–1453",
+    "doi": "10.1177/0002764207302462",
+    "source": "https://cris.tau.ac.il/en/publications/sociopsychological-foundations-of-intractable-conflicts/",
+    "verification": "Bibliografi og sammendrag kontrollert i utgiverens og Tel Aviv Universitys forskningsregister; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan samfunnets psykologiske tilpasninger til langvarig konflikt bidra til at konflikten vedvarer?",
+    "method": "Teoretisk artikkel som utvikler et sosialpsykologisk rammeverk for vedvarende konflikter og deres samfunnsmessige reproduksjon.",
+    "finding": "Rammeverket beskriver hvordan kollektiv hukommelse, konfliktrelaterte samfunnsoppfatninger og kollektive emosjonelle orienteringer kan støtte mestring og identitet, samtidig som de kan bli motstandsdyktige mot endring og bidra til å opprettholde konflikt.",
+    "limits": "Artikkelen utvikler et konseptuelt rammeverk, ikke en kontrollert test av en intervensjon. Materielle, juridiske og politiske konfliktårsaker må også vurderes.",
+    "quiz": {
+      "prompt": "Hva innebærer modellens selvforsterkende konfliktdynamikk?",
+      "options": [
+        "At konflikt alltid har én enkelt psykologisk årsak.",
+        "At konfliktpregede fortolkninger kan bidra til å opprettholde forholdene som ga opphav til dem.",
+        "At all kollektiv hukommelse nødvendigvis hindrer fred."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen omhandler flere mekanismer, ikke én universell årsak.",
+        "Dette beskriver den foreslåtte tilbakekoblingen.",
+        "Kollektiv hukommelse kan ha ulike funksjoner."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
