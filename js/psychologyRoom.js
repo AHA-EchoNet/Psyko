@@ -13847,6 +13847,151 @@
         "Reaksjonene kan variere med individ og situasjon."
       ]
     }
+  },
+  {
+    "id": "petty1981",
+    "authors": "Richard E. Petty, John T. Cacioppo og Rachel Goldman",
+    "year": 1981,
+    "title": "Personal involvement as a determinant of argument-based persuasion",
+    "field": "Overtalelsespsykologi",
+    "journal": "Journal of Personality and Social Psychology, 41(5), 847–855",
+    "doi": "10.1037/0022-3514.41.5.847",
+    "source": "https://www.researchgate.net/publication/229068268_Personal_involvement_as_a_determinant_of_argument-based_persuasion",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirker personlig relevans hvilken informasjon som tillegges vekt ved overtalelse?",
+    "method": "Eksperiment med 145 studenter som mottok et budskap med varierende personlig relevans, argumentstyrke og avsenderekspertise, samt 18 kontrollpersoner.",
+    "finding": "Argumentenes kvalitet hadde størst betydning ved høy personlig relevans, mens avsenderens ekspertise veide tyngre ved lav relevans i dette forsøket.",
+    "limits": "Avgrenset studentutvalg og ett tema. Resultatene betyr ikke at ekspertise aldri er relevant når mottakeren er engasjert.",
+    "quiz": {
+      "prompt": "Hvilken faktor fikk relativt større betydning når temaet var personlig relevant?",
+      "options": [
+        "Argumentenes kvalitet.",
+        "Avsenderens ekspertise uavhengig av argumentene.",
+        "Ingen av faktorene."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med forsøksresultatene.",
+        "Ekspertise hadde relativt større betydning ved lav relevans.",
+        "Både relevans og budskapets egenskaper inngikk i forsøket."
+      ]
+    }
+  },
+  {
+    "id": "glasman2006",
+    "authors": "Laura R. Glasman og Dolores Albarracín",
+    "year": 2006,
+    "title": "Forming attitudes that predict future behavior: A meta-analysis of the attitude-behavior relation",
+    "field": "Holdningsendring",
+    "journal": "Psychological Bulletin, 132(5), 778–822",
+    "doi": "10.1037/0033-2909.132.5.778",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4815429/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Under hvilke betingelser predikerer nyetablerte holdninger senere atferd?",
+    "method": "Metaanalyse av 128 studiebetingelser med 4 598 deltakere; moderatoranalyser av holdningsdannelse og holdningers egenskaper.",
+    "finding": "Stabile og lett tilgjengelige holdninger predikerte atferd bedre. Samlet korrelasjon i modellen med tilfeldige effekter var 0,51 (95 % KI 0,48–0,54).",
+    "limits": "Studiene var hovedsakelig laboratorieundersøkelser med studenter og ofte korte oppfølgingstider. Korrelasjonen innebærer ikke en deterministisk sammenheng.",
+    "quiz": {
+      "prompt": "Hva kan forklare at to like positive holdninger ikke predikerer atferd like godt?",
+      "options": [
+        "Holdningers tilgjengelighet er uten betydning.",
+        "Holdningene kan ha ulik stabilitet og tilgjengelighet i hukommelsen.",
+        "En positiv holdning sikrer alltid tilsvarende handling."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Tilgjengelighet var en relevant faktor.",
+        "Begge egenskaper var knyttet til sterkere holdning–atferd-sammenheng.",
+        "Atferd avhenger også av andre forhold."
+      ]
+    }
+  },
+  {
+    "id": "rains2013",
+    "authors": "Stephen A. Rains",
+    "year": 2013,
+    "title": "The Nature of Psychological Reactance Revisited: A Meta-Analytic Review",
+    "field": "Psykologisk reaktans",
+    "journal": "Human Communication Research, 39(1), 47–73",
+    "doi": "10.1111/j.1468-2958.2012.01443.x",
+    "source": "https://academic.oup.com/hcr/article-abstract/39/1/47/4093682",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan psykologisk reaktans operasjonaliseres og måles?",
+    "method": "Metaanalyse av 20 studier med 4 942 deltakere og sammenligning av modeller for reaktans.",
+    "finding": "Modellen der sinne og motargumenter fungerer som indikatorer på en felles latent reaktansfaktor, passet dataene best blant modellene som ble sammenlignet.",
+    "limits": "Modelltilpasning etablerer ikke at alle reaksjoner på frihetstrusler har samme mekanisme. Sinne alene er ikke et entydig mål på reaktans.",
+    "quiz": {
+      "prompt": "Hvilken modell fikk størst støtte?",
+      "options": [
+        "En modell der reaktans er identisk med fravær av følelser.",
+        "En modell der all motstand skyldes manglende kunnskap.",
+        "En modell der sinne og motargumentasjon er indikatorer på en latent reaktansfaktor."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Følelsesmessige reaksjoner inngikk i modellen.",
+        "Dette ble ikke fastslått i metaanalysen.",
+        "Dette gjengir modellen som hadde best tilpasning."
+      ]
+    }
+  },
+  {
+    "id": "cialdini2004",
+    "authors": "Robert B. Cialdini og Noah J. Goldstein",
+    "year": 2004,
+    "title": "Social influence: Compliance and conformity",
+    "field": "Sosial påvirkning",
+    "journal": "Annual Review of Psychology, 55, 591–621",
+    "doi": "10.1146/annurev.psych.55.090902.142015",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14744228/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan samvirker grunnleggende sosiale mål og situasjonsfaktorer i sosial påvirkning?",
+    "method": "Narrativ forskningsoversikt med hovedvekt på konformitets- og ettergivenhetsforskning publisert 1997–2002.",
+    "finding": "Oversikten organiserer påvirkningsprosesser rundt ønsket om korrekt virkelighetsforståelse, meningsfulle relasjoner og et positivt selvbilde. Påvirkning kan foregå indirekte og uten tydelig bevissthet om prosessen.",
+    "limits": "Oversikten gir ikke en samlet effektstørrelse eller én test av alle mekanismene. Ettergivenhet og konformitet er ikke nødvendigvis varig holdningsendring.",
+    "quiz": {
+      "prompt": "Hvorfor kan en person tilpasse seg andres vurderinger uten å bli eksplisitt bedt om det?",
+      "options": [
+        "Ønsket om korrekt informasjon eller sosial tilhørighet kan bidra til konformitet.",
+        "All sosial påvirkning krever en direkte ordre.",
+        "Konformitet betyr alltid at personen har endret sine private overbevisninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oversikten beskriver både informasjonsrelaterte og relasjonelle motiver.",
+        "Påvirkning kan også være indirekte.",
+        "Ytre tilpasning og privat aksept er ikke nødvendigvis det samme."
+      ]
+    }
+  },
+  {
+    "id": "banas2010",
+    "authors": "John A. Banas og Stephen A. Rains",
+    "year": 2010,
+    "title": "A Meta-Analysis of Research on Inoculation Theory",
+    "field": "Inokulasjonsteori",
+    "journal": "Communication Monographs, 77(3), 281–311",
+    "doi": "10.1080/03637751003758193",
+    "source": "https://experts.arizona.edu/en/publications/a-meta-analysis-of-research-on-inoculation-theory/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan forberedelse på motargumenter styrke motstand mot senere overtalelse?",
+    "method": "Metaanalyse av 54 analyseenheter som undersøkte inokulasjonsbudskap og teoriens mekanismer.",
+    "finding": "Inokulasjonsbudskap ga større motstand mot senere holdningsendring enn rent støttende budskap og ingen intervensjon. Forhåndsgjendrivelse av samme og andre motargumenter hadde sammenlignbar effekt.",
+    "limits": "Motstand mot holdningsendring er ikke i seg selv et mål på sannhet eller god dømmekraft. Effekter kan avhenge av kontekst og tidsintervall.",
+    "quiz": {
+      "prompt": "Hva skiller psykologisk inokulasjon fra et budskap som bare bekrefter en eksisterende holdning?",
+      "options": [
+        "Inokulasjon innebærer at personen aldri vurderer motstridende informasjon.",
+        "Inokulasjon forbereder mottakeren på motargumenter og mulige gjendrivelser.",
+        "Inokulasjon garanterer at den opprinnelige holdningen er sann."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forberedelse innebærer nettopp å forholde seg til motargumenter.",
+        "Dette er en sentral mekanisme i teorien.",
+        "Motstand mot overtalelse fastslår ikke sannhetsverdien."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
