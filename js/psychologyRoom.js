@@ -10657,6 +10657,151 @@
         "Refleksjon støtter, men erstatter ikke, øving."
       ]
     }
+  },
+  {
+    "id": "wixted2017",
+    "authors": "John T. Wixted og Gary L. Wells",
+    "year": 2017,
+    "title": "The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis",
+    "field": "Vitnepsykologi",
+    "journal": "Psychological Science in the Public Interest, 18(1), 10–65",
+    "doi": "10.1177/1529100616686966",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28395650/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Når kan et vitnes uttrykte sikkerhet informere vurderingen av identifikasjonens treffsikkerhet?",
+    "method": "Forskningssyntese av laboratorie- og feltstudier av personidentifikasjon.",
+    "finding": "For voksne kan sikkerhet ved første identifikasjon være informativ når prosedyren er rettferdig og uten påvirkning.",
+    "limits": "Senere sikkerhet, ledende tilbakemelding og skjeve identifikasjonsprosedyrer kan endre sammenhengen. Sikkerhet alene beviser ikke identitet.",
+    "quiz": {
+      "prompt": "Hvilken opplysning er særlig relevant når et vitnes sikkerhet skal tolkes?",
+      "options": [
+        "Sikkerheten ved første identifikasjon under en upåvirket prosedyre.",
+        "Hvor sikkert vitnet uttrykker seg mange måneder senere, uansett prosedyre.",
+        "Om vitnet har høy selvtillit generelt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt og prosedyrekvalitet har betydning.",
+        "Senere sikkerhet kan være påvirket.",
+        "Generell selvtillit er ikke et mål på identifikasjonens riktighet."
+      ]
+    }
+  },
+  {
+    "id": "kassin2008",
+    "authors": "Saul M. Kassin",
+    "year": 2008,
+    "title": "False Confessions: Causes, Consequences, and Implications for Reform",
+    "field": "Rettspsykologi",
+    "journal": "Current Directions in Psychological Science, 17(4), 249–253",
+    "doi": "10.1111/j.1467-8721.2008.00584.x",
+    "source": "https://journals.sagepub.com/doi/10.1111/j.1467-8721.2008.00584.x",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke psykologiske mekanismer kan bidra til falske tilståelser og feilaktig bevisvurdering?",
+    "method": "Forskningsoversikt som skiller frivillige, ettergivende og internaliserte falske tilståelser.",
+    "finding": "Feilaktige mistanker, avhørsbetingelser og individuell sårbarhet kan bidra til falske tilståelser; beslutningstakere kan overvurdere tilståelsesbevis.",
+    "limits": "Oversikten gir ikke en generell prevalens for alle straffesaker og avgjør ikke om en bestemt tilståelse er falsk.",
+    "quiz": {
+      "prompt": "Hva følger av forskningen om falske tilståelser?",
+      "options": [
+        "Alle tilståelser under avhør er falske.",
+        "En tilståelse må vurderes sammen med uavhengig bevis og omstendighetene rundt den.",
+        "En tilståelse er alltid tilstrekkelig til å fastslå skyld."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forskningen viser mulighet for feil, ikke at alle tilståelser er feil.",
+        "Uavhengig kontroll reduserer risikoen for feilslutninger.",
+        "Tilståelser kan være uriktige."
+      ]
+    }
+  },
+  {
+    "id": "meissner2014",
+    "authors": "Christian A. Meissner, Allison D. Redlich, Stephen W. Michael, Jacqueline R. Evans, Catherine R. Camilletti, Sujeeta Bhatt og Susan Brandon",
+    "year": 2014,
+    "title": "Accusatorial and information-gathering interrogation methods and their effects on true and false confessions: a meta-analytic review",
+    "field": "Avhørspsykologi",
+    "journal": "Journal of Experimental Criminology, 10, 459–486",
+    "doi": "10.1007/s11292-014-9207-6",
+    "source": "https://link.springer.com/article/10.1007/s11292-014-9207-6",
+    "verification": "Springer-sammendrag og bibliografi kontrollert; senere oversikt fra 2024 konsultert som kontekst, ikke fulltekstgjennomgått.",
+    "question": "Hvordan påvirker ulike avhørstilnærminger sanne og falske tilståelser?",
+    "method": "To metaanalyser: fem observasjonelle feltstudier og tolv laboratoriestudier der faktisk skyld eller uskyld var kjent.",
+    "finding": "Informasjonsinnhentende metoder reduserte falske tilståelser i eksperimentene, samtidig som muligheten for sanne tilståelser ble bevart eller økt.",
+    "limits": "Få uavhengige utvalg og forskjeller mellom laboratorier og reelle saker begrenser generalisering; feltstudier kan ikke alltid fastslå sannheten.",
+    "quiz": {
+      "prompt": "Hvorfor er det nyttig å skille laboratoriestudier med kjent faktisk hendelse fra feltstudier?",
+      "options": [
+        "Fordi feltstudier alltid er verdiløse.",
+        "Fordi laboratoriefunn automatisk gjelder alle virkelige avhør.",
+        "Fordi det i laboratoriet kan være mulig å skille sanne fra falske tilståelser med en kjent fasit."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Feltstudier bidrar med praksisnær kunnskap.",
+        "Overførbarhet må undersøkes særskilt.",
+        "Kjent fasit gir grunnlag for å måle begge utfall."
+      ]
+    }
+  },
+  {
+    "id": "bonta1998",
+    "authors": "James Bonta, Moira Law og Karl Hanson",
+    "year": 1998,
+    "title": "The prediction of criminal and violent recidivism among mentally disordered offenders: a meta-analysis",
+    "field": "Kriminalpsykologi",
+    "journal": "Psychological Bulletin, 123(2), 123–142",
+    "doi": "10.1037/0033-2909.123.2.123",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9522681/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke faktorer var knyttet til tilbakefall blant lovbrytere med psykiske lidelser i de undersøkte utvalgene?",
+    "method": "Metaanalyse av 64 unike utvalg med 35 prediktorer for generelt tilbakefall og 27 for voldelig tilbakefall.",
+    "finding": "Kriminalhistoriske variabler hadde sterkest sammenheng med tilbakefall i analysen; kliniske variabler hadde mindre effektstørrelser.",
+    "limits": "Utvalgene består av lovbrytere. Funnene gir ikke grunnlag for å anta at personer med psykiske lidelser generelt er farlige, og prediksjon er ikke årsaksforklaring.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av metaanalysen?",
+      "options": [
+        "I de undersøkte lovbryterutvalgene var kriminalhistoriske variabler mer informative enn kliniske variabler alene.",
+        "En psykisk lidelse innebærer i seg selv at personen vil begå lovbrudd.",
+        "En statistisk prediktor beviser årsaken til tilbakefall."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette avgrenser konklusjonen til undersøkte utvalg.",
+        "Det følger ikke av studien.",
+        "Prediksjon og kausalitet er forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "fazel2012",
+    "authors": "Seena Fazel, Jay P. Singh, Helen Doll og Martin Grann",
+    "year": 2012,
+    "title": "Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: systematic review and meta-analysis",
+    "field": "Risikovurderingsforskning",
+    "journal": "BMJ, 345, e4692",
+    "doi": "10.1136/bmj.e4692",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22833604/",
+    "verification": "PubMed og BMJ-sammendrag kontrollert; tittelen oppgir 24 827, resultatavsnittet 24 847. Utvalgsstørrelse derfor ikke harmonisert uten videre kontroll.",
+    "question": "Hvor presist klassifiserer risikovurderingsinstrumenter senere lovbrudd?",
+    "method": "Systematisk oversikt og metaanalyse av 73 utvalg; blant annet positive og negative prediktive verdier.",
+    "finding": "For voldelig tilbakefall var median positiv prediktiv verdi 41 % og negativ prediktiv verdi 91 % i de undersøkte utvalgene.",
+    "limits": "Prediktive verdier varierer med grunnrater, terskler og kontekst. Instrumentene kan ikke alene begrunne frihetsberøvelse eller fastslå en bestemt persons fremtidige atferd.",
+    "quiz": {
+      "prompt": "Hva betyr en positiv prediktiv verdi på 41 % i denne sammenhengen?",
+      "options": [
+        "At enhver person har 41 % risiko for vold.",
+        "At omtrent 41 % av dem som ble klassifisert med moderat eller høy risiko i et typisk undersøkt utvalg, senere hadde et registrert voldelig utfall.",
+        "At verktøyet har 41 % sensitivitet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Verdien gjelder en bestemt klassifisert gruppe, ikke alle personer.",
+        "Dette er den betingede andelen for den aktuelle klassifiseringen.",
+        "Sensitivitet bruker en annen nevner."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
