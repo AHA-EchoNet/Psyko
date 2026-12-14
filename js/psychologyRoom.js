@@ -11672,6 +11672,151 @@
         "En slik generell slutning er ikke dokumentert."
       ]
     }
+  },
+  {
+    "id": "zimbardo1999",
+    "authors": "Philip G. Zimbardo og John N. Boyd",
+    "year": 1999,
+    "title": "Putting time in perspective: A valid, reliable individual-differences metric",
+    "field": "Tidspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 77(6), 1271–1288",
+    "doi": "10.1037/0022-3514.77.6.1271",
+    "source": "https://longevity.stanford.edu/putting-time-in-perspective-a-valid-reliable-individual-differences-metric/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. DOI og bibliografi kontrollert mot forskningsregister.",
+    "question": "Hvordan kan individuelle forskjeller i orientering mot fortid, nåtid og fremtid måles?",
+    "method": "Utvikling og psykometrisk evaluering av Zimbardo Time Perspective Inventory med eksplorativ og konfirmatorisk faktoranalyse, reliabilitets- og validitetsundersøkelser.",
+    "finding": "Fem dimensjoner ble identifisert: negativ og positiv fortidsorientering, hedonistisk og fatalistisk nåtidsorientering samt fremtidsorientering. Målet viste tilfredsstillende reliabilitet i de undersøkte utvalgene.",
+    "limits": "Faktorstrukturen er ikke en universell typologi eller diagnose. Måleinvarians på tvers av kulturer og sammenhenger med atferd må undersøkes særskilt.",
+    "quiz": {
+      "prompt": "Hva er forskjellen mellom tidsorienteringsdimensjoner og en fast personlighetstype?",
+      "options": [
+        "En person kan ha forskjellige skårer på flere dimensjoner samtidig.",
+        "Hver person må tilhøre nøyaktig én tidsorientering.",
+        "Dimensjonene måler objektiv klokketid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dimensjonene beskriver en profil, ikke eksklusive typer.",
+        "Instrumentet gir flere skårer.",
+        "Målet gjelder psykologisk orientering mot tid."
+      ]
+    }
+  },
+  {
+    "id": "lally2010",
+    "authors": "Phillippa Lally, Cornelia H. M. van Jaarsveld, Henry W. W. Potts og Jane Wardle",
+    "year": 2010,
+    "title": "How are habits formed: Modelling habit formation in the real world",
+    "field": "Vanepsykologi",
+    "journal": "European Journal of Social Psychology, 40, 998–1009",
+    "doi": "10.1002/ejsp.674",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.674",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Først publisert på nett i 2009, tidsskriftår 2010.",
+    "question": "Hvordan utvikles automatisering når en handling gjentas i en stabil hverdagssituasjon?",
+    "method": "96 frivillige valgte en daglig handling i en fast kontekst i 12 uker. 82 ga tilstrekkelige data; individuelle ikke-lineære modeller ble tilpasset automatiseringsskårer.",
+    "finding": "Automatisering økte vanligvis med gjentakelse og nærmet seg et platå. Beregnet tid til 95 prosent av platået varierte fra 18 til 254 dager. En enkelt uteblitt anledning hadde liten betydning i analysen.",
+    "limits": "Selvrapportering, selekterte hverdagsvaner og begrenset modelltilpasning. Estimater over 84 dager innebærer ekstrapolering utover observasjonsperioden. Ingen universell tidsfrist for vanedannelse følger av studien.",
+    "quiz": {
+      "prompt": "Hva betyr variasjonen fra 18 til 254 dager i studien?",
+      "options": [
+        "Alle vaner tar nøyaktig 21 dager.",
+        "Tiden til nær full automatisering varierte betydelig mellom de modellerte forløpene.",
+        "Alle deltakere ble observert i 254 dager."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien støtter ingen slik fast regel.",
+        "Dette gjenspeiler individuelle forskjeller og modellens estimater.",
+        "Observasjonsperioden var 84 dager."
+      ]
+    }
+  },
+  {
+    "id": "deridder2012",
+    "authors": "Denise T. D. de Ridder, Gerty Lensvelt-Mulders, Catrin Finkenauer, F. Marijn Stok og Roy F. Baumeister",
+    "year": 2012,
+    "title": "Taking stock of self-control: A meta-analysis of how trait self-control relates to a wide range of behaviors",
+    "field": "Selvkontroll",
+    "journal": "Personality and Social Psychology Review, 16(1), 76–99",
+    "doi": "10.1177/1088868311418749",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21878607/",
+    "verification": "Bibliografi og tilgjengelig indeksert sammendrag kontrollert; direkte PubMed-visning var begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger selvkontroll som individuell forskjell sammen med atferd på ulike livsområder?",
+    "method": "Metaanalyse av 102 studier med 32 648 deltakere og flere etablerte selvkontroll- og impulsivitetsmål.",
+    "finding": "Selvkontroll viste sammenhenger med et bredt spekter av atferdsutfall; sammenhengene varierte mellom målemetoder og atferdstyper.",
+    "limits": "Heterogene mål og hovedsakelig sammenhengsdata gir ikke grunnlag for å anta en entydig årsakseffekt eller tolke selvkontroll som moralsk verdi.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å undersøke flere typer atferd i en metaanalyse av selvkontroll?",
+      "options": [
+        "Fordi alle utfall nødvendigvis er identiske.",
+        "Fordi korrelasjoner beviser årsak.",
+        "Fordi sammenhengen med selvkontroll kan variere mellom atferdsområder og målemetoder."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Utfallene har forskjellige egenskaper.",
+        "Korrelasjon alene etablerer ikke årsak.",
+        "Variasjonen er sentral for tolkningen."
+      ]
+    }
+  },
+  {
+    "id": "steel2007",
+    "authors": "Piers Steel",
+    "year": 2007,
+    "title": "The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure",
+    "field": "Prokrastineringsforskning",
+    "journal": "Psychological Bulletin, 133(1), 65–94",
+    "doi": "10.1037/0033-2909.133.1.65",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17201571/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke forhold henger systematisk sammen med utsettelsesatferd?",
+    "method": "Teoretisk forskningsoversikt og metaanalyse basert på 691 korrelasjoner fra forskningen om prokrastinering.",
+    "finding": "Ubehag ved oppgaven, forsinkelse, mestringstro, impulsivitet og flere aspekter ved planmessighet var sentrale prediktorer. Funnene var forenlige med temporal motivasjonsteori.",
+    "limits": "Sammenhenger er ikke nødvendigvis årsaker. Prokrastinering må skilles fra strategisk eller nødvendig utsettelse, og teorien etablerer ikke én behandling for alle.",
+    "quiz": {
+      "prompt": "Hvilken forklaring er mest forenlig med oversikten?",
+      "options": [
+        "Utsettelse kan henge sammen med oppgaveubehag, forventninger om mestring og avstand til belønning.",
+        "Utsettelse skyldes alltid opprørskhet.",
+        "Alle utsettelser er nødvendigvis dysfunksjonelle."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samler sentrale prediktorer og teoretiske mekanismer.",
+        "Opprørskhet viste bare svak sammenheng.",
+        "Planlagt eller nødvendig utsettelse kan være hensiktsmessig."
+      ]
+    }
+  },
+  {
+    "id": "michie2011",
+    "authors": "Susan Michie, Maartje M. van Stralen og Robert West",
+    "year": 2011,
+    "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+    "field": "Atferdsendringspsykologi",
+    "journal": "Implementation Science, 6, 42",
+    "doi": "10.1186/1748-5908-6-42",
+    "source": "https://link.springer.com/article/10.1186/1748-5908-6-42",
+    "verification": "Bibliografi, sammendrag og utvalgte metode- og resultatavsnitt hos utgiver kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan atferdsintervensjoner klassifiseres og kobles til en analyse av atferdens forutsetninger?",
+    "method": "Systematisk gjennomgang av 19 rammeverk, utvikling av en integrerende modell og reliabilitetsprøving gjennom klassifisering av eksisterende folkehelsetiltak.",
+    "finding": "COM-B beskriver kapasitet, mulighet og motivasjon som samvirkende forutsetninger for atferd. Hjulet knytter disse til ni intervensjonsfunksjoner og sju politikkategorier.",
+    "limits": "Klassifiseringsreliabilitet dokumenterer ikke i seg selv at bruk av modellen gir bedre tiltakseffekt. Modellen er dynamisk og kontekstavhengig, ikke en lineær årsakskjede.",
+    "quiz": {
+      "prompt": "En person ønsker å utføre en handling, men mangler nødvendig tilgang til utstyr. Hvilken COM-B-komponent bør vurderes?",
+      "options": [
+        "Motivasjon alene.",
+        "Fysisk mulighet.",
+        "Ingen, fordi intensjonen er tilstrekkelig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Motivasjonen kan være til stede selv om omgivelsene hindrer handling.",
+        "Tilgang til utstyr er en ytre fysisk forutsetning.",
+        "Intensjon garanterer ikke at handling er mulig."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
