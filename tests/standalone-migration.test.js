@@ -395,3 +395,19 @@ test('atlas cross references resolve and do not point to themselves',()=>{
  }
  assert.ok(edges>=42);
 });
+
+
+test('sourced phenomenon articles include English terms, reference and evidence limitations',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const sourced=atlas.phenomena.filter(p=>p.source_status);
+ assert.ok(atlas.phenomena.length>=161);
+ assert.ok(sourced.length>=15);
+ for(const p of sourced){
+  for(const field of ['english_term','reference','evidence_note','evidence_type','reading_suggestion'])assert.ok(typeof p[field]==='string'&&p[field].trim(),p.id+' '+field);
+  assert.match(p.reading_suggestion,/^https:\/\//);
+ }
+ const z=atlas.phenomena.find(p=>p.id==='zeigarnik_effect');
+ const o=atlas.phenomena.find(p=>p.id==='ovsiankina_effect');
+ assert.equal(z.effect_group,'memory');assert.equal(o.effect_group,'motivation');
+ assert.ok(z.related_phenomena.includes(o.id)&&o.related_phenomena.includes(z.id));
+});
