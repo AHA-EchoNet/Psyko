@@ -6,29 +6,32 @@
     "records": 200,
     "fields": 192,
     "structural_pass": 200,
-    "bibliographic_rechecked": 16,
-    "bibliographic_pending": 184,
+    "bibliographic_rechecked": 26,
+    "bibliographic_pending": 174,
     "fulltext_pending": 200,
     "correct_answer_positions": [
       80,
       80,
       40
     ],
-    "classified": 16,
-    "classification_pending": 184,
+    "classified": 26,
+    "classification_pending": 174,
     "design_counts": {
-      "experiment": 6,
+      "experiment": 9,
       "research_synthesis": 3,
       "replication_project": 1,
       "longitudinal_observational": 1,
-      "psychometric_validation": 3,
-      "meta_analysis": 1,
-      "cross_sectional_observational": 1
+      "psychometric_validation": 4,
+      "meta_analysis": 2,
+      "cross_sectional_observational": 2,
+      "case_study": 2,
+      "structured_observation": 1,
+      "longitudinal_intervention": 1
     },
     "evidence_type_counts": {
-      "primary_empirical": 11,
+      "primary_empirical": 20,
       "research_synthesis": 3,
-      "quantitative_synthesis": 1,
+      "quantitative_synthesis": 2,
       "meta_research": 1
     }
   },
@@ -49,6 +52,15 @@
       "status": "open",
       "record_id": "thomson2018",
       "description": "Rettelse til tilleggsmateriale registrert, innhold ikke kontrollert i revisjonen."
+    },
+    {
+      "id": "deci1999-commentaries",
+      "status": "open",
+      "record_id": "deci1999",
+      "description": "PubMed registrerer to fagkommentarer til metaanalysen, PMID 10589298 og 10589299. Innholdet og eventuelle metodiske implikasjoner må vurderes separat.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+      ]
     }
   ],
   "records": [
@@ -284,71 +296,241 @@
       "id": "ainsworth1970",
       "doi": "10.2307/1127388",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://www.jstor.org/stable/i247279"
+        ],
+        "note": "PubMed bekrefter forfattere, tittel, år, tidsskrift og sider; JSTOR bekrefter DOI 10.2307/1127388. PubMed har ikke sammendrag; design basert på registrert metode."
+      },
+      "classification": {
+        "design": "structured_observation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "structured_observation",
+          "attachment_behavior"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "hazan1987",
       "doi": "10.1037/0022-3514.52.3.511",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/3572722/"
+        ],
+        "note": "Indeksert PubMed-post bekrefter bibliografi og DOI (eldre dobbelskråstrek normalisert). Sammendraget beskriver to spørreskjemaundersøkelser og anvendelse av tilknytningsteori på romantisk kjærlighet."
+      },
+      "classification": {
+        "design": "cross_sectional_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "survey",
+          "attachment_self_report"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "gross1998",
       "doi": "10.1037/0022-3514.74.1.224",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://spl.stanford.edu/papers"
+        ],
+        "note": "Indeksert PubMed-bibliografi og Stanford-laboratoriets publikasjonsside bekrefter referanse og normalisert DOI. Design basert på registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "emotion_regulation",
+          "physiological_measures"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "mccrae1987",
       "doi": "10.1037/0022-3514.52.1.81",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/3820081/",
+          "https://scholars.duke.edu/publication/1458392"
+        ],
+        "note": "PubMed og Duke bekrefter referansen. Sammendraget oppgir 738 observatørvurderinger av 275 voksne, to instrumenter og sammenligning med selvrapport."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "factor_analysis",
+          "cross_observer_validation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "deci1999",
       "doi": "10.1037/0033-2909.125.6.627",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+        ],
+        "note": "PubMed bekrefter tittel, forfattere, DOI og metaanalyse av 128 studier. To publiserte fagkommentarer er registrert separat som oppfølgingsbehov, ikke replikasjoner."
+      },
+      "classification": {
+        "design": "meta_analysis",
+        "evidence_type": "quantitative_synthesis",
+        "tags": [
+          "experimental_study_synthesis",
+          "moderator_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "scoville1957",
       "doi": "10.1136/jnnp.20.1.11",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/13406589/"
+        ],
+        "note": "PubMed bekrefter referanse og DOI; ingen tilgjengelig sammendrag i posten. Design er foreløpig basert på registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "case_study",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "clinical_case_series",
+          "lesion_observation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "owen2006",
       "doi": "10.1126/science.1130197",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+          "https://orbi.uliege.be/handle/2268/130307"
+        ],
+        "note": "Indeksert PubMed-post og Université de Liège bekrefter referanse; design basert på registrert metodebeskrivelse. Klinisk enkeltkasus med oppgavestyrt MR, ikke en populasjonsstudie."
+      },
+      "classification": {
+        "design": "case_study",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "single_clinical_case",
+          "functional_mri",
+          "comparison_group"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "simons1999",
       "doi": "10.1068/p281059",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/10694957/",
+          "https://journals.sagepub.com/doi/10.1068/p281059"
+        ],
+        "note": "PubMed og utgiversiden bekrefter bibliografi og DOI. Sammendrag støtter temaet uoppmerksomhetsblindhet."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "inattentional_blindness"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "mcgurk1976",
       "doi": "10.1038/264746a0",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://www.nature.com/articles/264746a0",
+          "https://pubmed.ncbi.nlm.nih.gov/1012311/"
+        ],
+        "note": "Nature og PubMed bekrefter tittel, DOI, år og forfattere. Design foreløpig klassifisert fra registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "multisensory_perception"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "draganski2004",
       "doi": "10.1038/427311a",
       "structure": "passed",
-      "bibliographic_recheck": "pending",
-      "fulltext_review": "pending"
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/14737157/",
+          "https://www.nature.com/articles/427311a?trk=article-ssr-frontend-pulse_little-text-block"
+        ],
+        "note": "PubMed og Nature bekrefter DOI, tittel og bibliografi. Utgiverens sammendragsopplysninger støtter forbigående, selektive MR-endringer. Randomiseringsstatus ikke verifisert i revisjonen."
+      },
+      "classification": {
+        "design": "longitudinal_intervention",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "training_intervention",
+          "comparison_group",
+          "structural_mri"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
     },
     {
       "id": "smith1977",
@@ -1721,7 +1903,9 @@
       "theoretical": "Teoretisk arbeid",
       "case_study": "Kasusstudie",
       "qualitative": "Kvalitativ undersøkelse",
-      "mixed_methods": "Blandet metode"
+      "mixed_methods": "Blandet metode",
+      "structured_observation": "Strukturert observasjonsstudie",
+      "longitudinal_intervention": "Longitudinell intervensjonsstudie"
     },
     "evidence_type": {
       "primary_empirical": "Primær empirisk forskning",
@@ -1739,6 +1923,23 @@
       "relation": "conceptual_replication_of_research_program",
       "note": "Watts mfl. undersøker sammenhenger fra forskningsprogrammet om utsatt behovstilfredsstillelse med longitudinelle data og bakgrunnsjustering. Ikke direkte replikasjon av identisk prosedyre.",
       "source": "https://pubmed.ncbi.nlm.nih.gov/29799765/"
+    },
+    {
+      "from": "hazan1987",
+      "to": "ainsworth1970",
+      "relation": "theoretical_extension",
+      "note": "Hazan og Shaver anvender tilknytningsperspektivet fra spedbarns omsorgsrelasjoner på romantisk kjærlighet. Forbindelse på teorinivå, ikke direkte replikasjon av Ainsworth og Bells observasjonsprotokoll.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/3572722/"
+    },
+    {
+      "from": "deci1999",
+      "to": "ryandeci2000",
+      "relation": "thematic_evidence_and_theory",
+      "note": "Metaanalysen undersøker ytre belønninger og indre motivasjon; den senere selvbestemmelsesteoretiske oversikten behandler indre motivasjon og psykologiske behov. Tematisk forbindelse, ikke verifisert direkte sitasjonsforhold eller replikasjon.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+      "additional_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+      ]
     }
   ]
 }
