@@ -10947,6 +10947,151 @@
         "Oppfølgingen var 15 dager."
       ]
     }
+  },
+  {
+    "id": "valkenburg2013",
+    "authors": "Patti M. Valkenburg og Jochen Peter",
+    "year": 2013,
+    "title": "The Differential Susceptibility to Media Effects Model",
+    "field": "Mediepsykologi",
+    "journal": "Journal of Communication, 63(2), 221–243",
+    "doi": "10.1111/jcom.12024",
+    "source": "https://academic.oup.com/joc/article-abstract/63/2/221/4085964",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvorfor påvirkes mennesker ulikt av de samme mediene?",
+    "method": "Teoretisk syntese og videreutvikling av tidligere teorier om medieeffekter.",
+    "finding": "Modellen skiller mellom disposisjonell, utviklingsmessig og sosial mottakelighet, og foreslår kognitive, emosjonelle og aktiveringsrelaterte responsprosesser som mellomledd.",
+    "limits": "Modellen angir hypoteser om betingede effekter, ikke universelle effektstørrelser. De enkelte sammenhengene krever empirisk testing.",
+    "quiz": {
+      "prompt": "Hvorfor er det ifølge modellen utilstrekkelig å kjenne bare medieinnholdet?",
+      "options": [
+        "Mottakeligheten og responsprosessene varierer mellom personer og situasjoner.",
+        "Medier har aldri noen psykologisk effekt.",
+        "Alle mottakere reagerer likt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver nettopp slike forskjeller.",
+        "Modellen undersøker betingelsene for effekter.",
+        "Lik eksponering innebærer ikke nødvendigvis lik respons."
+      ]
+    }
+  },
+  {
+    "id": "suler2004",
+    "authors": "John Suler",
+    "year": 2004,
+    "title": "The online disinhibition effect",
+    "field": "Cyberpsykologi",
+    "journal": "CyberPsychology & Behavior, 7(3), 321–326",
+    "doi": "10.1089/1094931041291295",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15257832/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvilke forhold kan gjøre mennesker mindre hemmet i digital kommunikasjon?",
+    "method": "Teoretisk analyse av seks samvirkende faktorer, blant annet anonymitet, usynlighet og asynkronitet.",
+    "finding": "Modellen forklarer hvordan digitale forhold kan fremme både åpen selvavsløring og mer fiendtlig atferd. Personlighet kan påvirke graden av hemningsreduksjon.",
+    "limits": "Artikkelen etablerer ikke kausale effektstørrelser for hver faktor. Digitale plattformer og normer varierer.",
+    "quiz": {
+      "prompt": "Hva innebærer asynkronitet i denne modellen?",
+      "options": [
+        "At brukere alltid er anonyme.",
+        "At kommunikasjonen ikke krever umiddelbar respons fra samtalepartneren.",
+        "At all digital kommunikasjon skjer i sanntid."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Anonymitet er en separat faktor.",
+        "Tidsforskyvning kan endre opplevelsen av sosial respons.",
+        "Det beskriver synkron kommunikasjon."
+      ]
+    }
+  },
+  {
+    "id": "schmidt2015",
+    "authors": "Susanne Schmidt og Martin Eisend",
+    "year": 2015,
+    "title": "Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising",
+    "field": "Reklamepsykologi",
+    "journal": "Journal of Advertising, 44(4), 415–428",
+    "doi": "10.1080/00913367.2015.1018460",
+    "source": "https://ucrisportal.univie.ac.at/en/publications/advertising-repetition-a-meta-analysis-on-effective-frequency-in-/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan varierer responsen på reklame med gjentatt eksponering?",
+    "method": "Metaanalyse av studier om reklamegjentakelse og forbrukerrespons, inkludert hukommelse og holdninger.",
+    "finding": "Gjentakelse kan styrke hukommelse og holdninger, men responsforløpet varierer etter utfallsmål og betingelser; mer eksponering gir ikke nødvendigvis proporsjonalt bedre respons.",
+    "limits": "Resultatene avhenger av eksponeringsmåte, kontekst og utfall. Eksperimentelle gjennomsnitt kan ikke brukes som universelle regler for kampanjer eller kjøpsatferd.",
+    "quiz": {
+      "prompt": "Hvorfor bør reklamens hukommelseseffekt og holdningseffekt vurderes separat?",
+      "options": [
+        "Fordi hukommelse alltid er identisk med kjøpsatferd.",
+        "Fordi reklame aldri påvirker holdninger.",
+        "Fordi gjentakelse kan påvirke de to utfallene forskjellig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Hukommelse og kjøp er forskjellige utfall.",
+        "Det er en ubegrunnet generalisering.",
+        "Separate utfallsmål gir en mer presis tolkning."
+      ]
+    }
+  },
+  {
+    "id": "scheibehenne2010",
+    "authors": "Benjamin Scheibehenne, Rainer Greifeneder og Peter M. Todd",
+    "year": 2010,
+    "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+    "field": "Forbrukerpsykologi",
+    "journal": "Journal of Consumer Research, 37(3), 409–425",
+    "doi": "10.1086/651235",
+    "source": "https://academic.oup.com/jcr/article-abstract/37/3/409/1827647",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Gir flere valgmuligheter generelt mindre beslutningsmotivasjon eller tilfredshet?",
+    "method": "Metaanalyse av 63 betingelser fra 50 publiserte og upubliserte eksperimenter, med til sammen 5036 deltakere.",
+    "finding": "Gjennomsnittseffekten var nær null, med betydelig variasjon mellom studiene. Ingen tilstrekkelig betingelse for valgoverbelastning ble identifisert.",
+    "limits": "En nær null gjennomsnittseffekt utelukker ikke effekter i bestemte kontekster. Moderatoranalyser og utfallsmål krever særskilt vurdering.",
+    "quiz": {
+      "prompt": "Hvordan bør en gjennomsnittseffekt nær null med betydelig variasjon tolkes?",
+      "options": [
+        "Som grunn til å undersøke hvilke betingelser som kan forklare variasjonen.",
+        "Som bevis på at valgoverbelastning aldri forekommer.",
+        "Som bevis på at store utvalg alltid er skadelige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Gjennomsnittet kan skjule kontekstavhengige forskjeller.",
+        "Enkelte studier kan vise effekter selv om gjennomsnittet er nær null.",
+        "Studiene gir ikke grunnlag for en universell negativ effekt."
+      ]
+    }
+  },
+  {
+    "id": "kahneman1990",
+    "authors": "Daniel Kahneman, Jack L. Knetsch og Richard H. Thaler",
+    "year": 1990,
+    "title": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+    "field": "Økonomisk psykologi",
+    "journal": "Journal of Political Economy, 98(6), 1325–1348",
+    "doi": "10.1086/261737",
+    "source": "https://www.journals.uchicago.edu/doi/10.1086/261737",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan eierskap påvirke hvor mye mennesker krever for å gi fra seg en gjenstand sammenlignet med betalingsvilligheten?",
+    "method": "Kontrollerte markedseksperimenter med tildelte forbruksgoder og muligheter for handel og læring.",
+    "finding": "Eierskapseffekten vedvarte i flere av de undersøkte markedssituasjonene: selgeres kompensasjonskrav kunne overstige kjøperes betalingsvillighet.",
+    "limits": "Eksperimentelle gjenstander, markedsregler og erfaring kan påvirke resultatene. Effekten er ikke en universell verdsettingsregel og identifiserer ikke alene alle underliggende mekanismer.",
+    "quiz": {
+      "prompt": "Hva beskriver eierskapseffekten i disse forsøkene?",
+      "options": [
+        "At selgere alltid kjenner markedsprisen bedre enn kjøpere.",
+        "At eierskap kan påvirke verdsettingen av et gode, slik at kompensasjonskravet overstiger betalingsvilligheten.",
+        "At alle goder har identisk subjektiv verdi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette følger ikke av verdsettingsforskjellen.",
+        "Dette beskriver den observerte forskjellen mellom eier og kjøper.",
+        "Subjektiv verdsetting kan variere."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
