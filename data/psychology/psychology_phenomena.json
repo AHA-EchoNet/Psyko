@@ -10036,11 +10036,11 @@
       "short": "En hendelses anslåtte sannsynlighet kan endre seg når dens mulige delutfall beskrives eksplisitt.",
       "description": "En hendelses anslåtte sannsynlighet kan endre seg når dens mulige delutfall beskrives eksplisitt.",
       "example": "Et anslag for transportforsinkelser kan bli høyere dersom kø, tekniske problemer og vær nevnes hver for seg.",
-      "evidence_note": "Støtteteorien skiller mellom utspesifisering av målhendelsen og utspesifisering av alternativet. Effekten avhenger av hvilke delutfall som blir fremtredende; den er ikke identisk med tilgjengelighetsheuristikken.",
+      "evidence_note": "Støtteteorien skiller mellom utspesifisering av målhendelsen og utspesifisering av alternativet. Effekten avhenger av hvilke delutfall som blir fremtredende; den er ikke identisk med tilgjengelighetsheuristikken. Sloman mfl. (2004) fant ingen økning ved typiske delutfall og en reduksjon ved atypiske delutfall i sine forsøk. Utspesifisering gir derfor ikke nødvendigvis høyere sannsynlighetsanslag.",
       "evidence_type": "Teoretisk og eksperimentell forskning",
       "reference": "Tversky og Koehler (1994), Support theory: A nonextensional representation of subjective probability",
       "reading_suggestion": "https://doi.org/10.1037/0033-295X.101.4.547",
-      "source_status": "bibliografisk oppføring og relevante søkeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
       "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
       "appears_when": [],
       "common_signs": [],
@@ -10055,6 +10055,10 @@
         {
           "reference": "Unpacking, repacking, and anchoring: advances in support theory",
           "url": "https://pubmed.ncbi.nlm.nih.gov/9127585/"
+        },
+        {
+          "reference": "Sloman, Rottenstreich, Wisniewski, Hadjichristidis og Fox (2004), Typical versus atypical unpacking and superadditive probability judgment",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15099126/"
         }
       ]
     },
