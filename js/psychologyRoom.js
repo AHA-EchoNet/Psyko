@@ -11237,6 +11237,151 @@
         "Studien etablerer ikke genetisk determinisme."
       ]
     }
+  },
+  {
+    "id": "brown2017",
+    "authors": "Daniel J. Brown og David Fletcher",
+    "year": 2017,
+    "title": "Effects of Psychological and Psychosocial Interventions on Sport Performance: A Meta-Analysis",
+    "field": "Idrettspsykologi",
+    "journal": "Sports Medicine, 47(1), 77–99",
+    "doi": "10.1007/s40279-016-0552-7",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27241124/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan påvirker psykologiske og psykososiale intervensjoner idrettsprestasjoner?",
+    "method": "Metaanalyse av randomiserte kontrollerte studier; 35 studier med 997 deltakere ved avsluttet tiltak og åtte med 189 deltakere ved oppfølging.",
+    "finding": "Ved avsluttet tiltak var Hedges' g 0,57 (95 % KI 0,22–0,92). Ved oppfølging etter én til fire uker var estimatet 1,16 (95 % KI 0,25–2,08).",
+    "limits": "Tiltak og prestasjonsmål varierer. Det brede intervallet og færre oppfølgingsstudier gir usikkerhet om varighet. Ingen rent sosiale intervensjoner inngikk.",
+    "quiz": {
+      "prompt": "Hvorfor bør den større effektstørrelsen ved oppfølging tolkes forsiktig?",
+      "options": [
+        "Oppfølgingsgrunnlaget var mindre og konfidensintervallet bredere.",
+        "Alle randomiserte studier er ugyldige.",
+        "En standardisert effektstørrelse er alltid en prosentandel."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Færre studier gir et mer usikkert estimat.",
+        "Randomisering er en styrke, men eliminerer ikke all usikkerhet.",
+        "Hedges' g uttrykker en standardisert forskjell."
+      ]
+    }
+  },
+  {
+    "id": "hatzigeorgiadis2011",
+    "authors": "Antonis Hatzigeorgiadis, Nikos Zourbanos, Evangelos Galanis og Yiannis Theodorakis",
+    "year": 2011,
+    "title": "Self-Talk and Sports Performance: A Meta-Analysis",
+    "field": "Prestasjonspsykologi",
+    "journal": "Perspectives on Psychological Science, 6(4), 348–356",
+    "doi": "10.1177/1745691611413136",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26167788/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan strukturert indre dialog forbedre utførelsen av idrettsoppgaver?",
+    "method": "Metaanalyse av 32 studier med 62 effektstørrelser og moderatoranalyser av oppgavetype og intervensjon.",
+    "finding": "Gjennomsnittlig standardisert effektstørrelse var 0,48. Effektene var blant annet større for nye oppgaver og oppgaver med finmotoriske krav.",
+    "limits": "Gjennomsnittet sier ikke hvilken strategi som er best for enhver utøver. Oppgaver, tiltak og målemetoder varierer; moderatorfunn bør etterprøves.",
+    "quiz": {
+      "prompt": "Hva tilsier forskjellene mellom oppgavetyper i metaanalysen?",
+      "options": [
+        "Samme indre dialog er alltid optimal.",
+        "Mentale strategier bør vurderes i lys av oppgavens krav.",
+        "Indre dialog erstatter fysisk øving."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Effekten varierer med oppgaven.",
+        "Oppgavespesifikke forskjeller er relevante for valg av strategi.",
+        "Studien etablerer ikke at fysisk øving er overflødig."
+      ]
+    }
+  },
+  {
+    "id": "lochbaum2026",
+    "authors": "Marc Lochbaum og Fanny Arendt",
+    "year": 2026,
+    "title": "A Meta-Analysis of the CSAI-2 and CSAI-2R with Objective Sport Performance from 1985–2026",
+    "field": "Konkurransepsykologi",
+    "journal": "Sports, 14(8), 334",
+    "doi": "10.3390/sports14080334",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42646872/",
+    "verification": "PubMed, tidsskriftets bibliografi og sammendrag samt utvalgte metode- og resultatavsnitt kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger kognitiv angst, somatisk angst og selvtillit før konkurranse sammen med objektive idrettsprestasjoner?",
+    "method": "Systematisk oversikt og metaanalyse med tilfeldige effekter av 48 studier med 3 659 utøvere; standardiserte gruppeforskjeller og korrelasjoner.",
+    "finding": "Samlede sammenhenger var små til moderate i forventet retning, men prediksjonsintervallene var brede. Noen idrettsspesifikke undergrupper viste mer konsistente mønstre.",
+    "limits": "Studiene omfattet hovedsakelig individuelle idretter og brukte oftest det opprinnelige måleinstrumentet. Brede prediksjonsintervaller og observasjonelle sammenhenger begrenser individuell og kausal tolkning.",
+    "quiz": {
+      "prompt": "Hva viser et bredt prediksjonsintervall i en metaanalyse?",
+      "options": [
+        "At alle enkeltstudier gir samme resultat.",
+        "At den samlede sammenhengen nødvendigvis er kausal.",
+        "At resultater fra fremtidige sammenlignbare studier kan variere betydelig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Et bredt intervall uttrykker tvert imot variasjon.",
+        "Prediksjonsintervaller etablerer ikke årsakssammenheng.",
+        "Dette er relevant når et gjennomsnittsresultat overføres til nye utvalg."
+      ]
+    }
+  },
+  {
+    "id": "rhodes2015",
+    "authors": "Ryan E. Rhodes og Andrew Kates",
+    "year": 2015,
+    "title": "Can the Affective Response to Exercise Predict Future Motives and Physical Activity Behavior? A Systematic Review of Published Evidence",
+    "field": "Treningspsykologi",
+    "journal": "Annals of Behavioral Medicine, 49(5), 715–731",
+    "doi": "10.1007/s12160-015-9704-5",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25921307/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Henger følelsesmessige reaksjoner under og etter trening sammen med senere fysisk aktivitet?",
+    "method": "Systematisk litteraturoversikt etter PRISMA med 24 inkluderte studier.",
+    "finding": "Mer positiv følelsesmessig endring under moderat intensitet hang sammen med senere fysisk aktivitet, mens følelsesrespons etter trening ikke viste tilsvarende sammenheng.",
+    "limits": "Sammenhenger er ikke bevis på at endring av følelsesrespons alene gir varig aktivitetsøkning. Intensitet, måletidspunkt og utvalg varierer.",
+    "quiz": {
+      "prompt": "Hvilket skille er sentralt i oversikten?",
+      "options": [
+        "Følelsesrespons under trening versus etter trening.",
+        "Fysisk aktivitet versus all annen atferd, uten måling av følelser.",
+        "At alle følelser måles identisk uansett tidspunkt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Måletidspunktet var relevant for sammenhengene.",
+        "Følelsesrespons var et sentralt mål.",
+        "Responsen under og etter aktivitet kan ha ulik sammenheng med senere atferd."
+      ]
+    }
+  },
+  {
+    "id": "kellmann2018",
+    "authors": "Michael Kellmann, Maurizio Bertollo, Laurent Bosquet, Michel Brink, Aaron J. Coutts, Rob Duffield, Daniel Erlacher, Shona L. Halson, Anne Hecksteden, Jahan Heidari, K. Wolfgang Kallus, Romain Meeusen, Iñigo Mujika, Claudio Robazza, Sabrina Skorski, Ranel Venter og Jürgen Beckmann",
+    "year": 2018,
+    "title": "Recovery and Performance in Sport: Consensus Statement",
+    "field": "Restitusjonspsykologi",
+    "journal": "International Journal of Sports Physiology and Performance, 13(2), 240–245",
+    "doi": "10.1123/ijspp.2017-0759",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29345524/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Konsensusuttalelse, ikke en enkelt effektstudie.",
+    "question": "Hvordan kan fysisk og psykisk belastning og restitusjon forstås samlet i idrett?",
+    "method": "Tverrfaglig ekspertkonsensus etter et symposium i 2016, med definisjoner, teoretiske rammer og praktiske implikasjoner fra forskningen.",
+    "finding": "Konsensus fremhever at treningsbelastning, konkurranse og øvrige livskrav må vurderes sammen med restitusjon, og at responsen varierer mellom og innen individer.",
+    "limits": "Konsensusuttalelsen gir ikke en samlet kausal effektstørrelse eller en universell restitusjonsplan. Praktiske tiltak må vurderes ut fra utøver og kontekst.",
+    "quiz": {
+      "prompt": "Hvorfor bør restitusjon vurderes sammen med øvrige livsbelastninger?",
+      "options": [
+        "Fordi bare treningsmengden påvirker restitusjon.",
+        "Fordi belastninger utenfor idretten også kan påvirke balansen mellom belastning og restitusjon.",
+        "Fordi alle utøvere trenger identisk hviletid."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Konsensus omfatter også belastning utenfor trening.",
+        "Samlet belastning er sentral i rammeverket.",
+        "Restitusjonsbehov kan variere."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
