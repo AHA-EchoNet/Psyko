@@ -13557,6 +13557,151 @@
         "Den justerte sammenhengen med hedonisk velvære ble ikke påvist."
       ]
     }
+  },
+  {
+    "id": "frith2006",
+    "authors": "Chris D. Frith og Uta Frith",
+    "year": 2006,
+    "title": "The neural basis of mentalizing",
+    "field": "Mentalisering",
+    "journal": "Neuron, 50(4), 531–534",
+    "doi": "10.1016/j.neuron.2006.05.001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16701204/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke kognitive og nevrale prosesser bidrar til å forstå andres mentale tilstander?",
+    "method": "Kort teoretisk oversikt og kommentar til nevrovitenskapelig forskning.",
+    "finding": "Forfatterne skiller mellom prosesser knyttet til deling av følelser, perspektivtaking og representasjon av egne og andres mentale tilstander. Mentalisering omfatter flere nevrale prosesser.",
+    "limits": "Dette er en forskningskommentar, ikke en ny eksperimentell studie. En antakelse om en annens mentale tilstand er ikke direkte tilgang til denne tilstanden.",
+    "quiz": {
+      "prompt": "Hva innebærer mentalisering?",
+      "options": [
+        "Å forsøke å forstå egne og andres handlinger i lys av mulige mentale tilstander.",
+        "Å vite med sikkerhet hva alle andre tenker.",
+        "Å dele alle andres følelser uten å tolke dem."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Mentalisering omfatter blant annet fortolkning av tanker, følelser og intensjoner.",
+        "Slutninger om andres mentale tilstander kan være feil.",
+        "Følelsesdeling er ikke identisk med mentalisering."
+      ]
+    }
+  },
+  {
+    "id": "adolphs2009",
+    "authors": "Ralph Adolphs",
+    "year": 2009,
+    "title": "The Social Brain: Neural Basis of Social Knowledge",
+    "field": "Sosial kognisjon",
+    "journal": "Annual Review of Psychology, 60, 693–716",
+    "doi": "10.1146/annurev.psych.60.110707.163514",
+    "source": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.60.110707.163514",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan sosiale slutninger forstås gjennom kognitive og nevrale prosesser?",
+    "method": "Narrativ forskningsoversikt som knytter sosialpsykologiske prosesser til kognitiv nevrovitenskap.",
+    "finding": "Oversikten skiller mellom relativt automatiske, stimulusdrevne prosesser og mer kontrollerte prosesser som er følsomme for kontekst og strategi. Flere nevrale systemer bidrar til sosial informasjonsbearbeiding.",
+    "limits": "Oversikten etablerer ikke en entydig lokalisering av sosial kognisjon. Aktivering i et hjerneområde alene beviser ikke hvilken psykologisk prosess som foregår.",
+    "quiz": {
+      "prompt": "Hvilken beskrivelse passer best til sosial kognisjon i denne oversikten?",
+      "options": [
+        "Den foregår bare i ett isolert hjernesenter.",
+        "Den omfatter både relativt automatiske og mer kontrollerte prosesser.",
+        "Den er uavhengig av sosial kontekst."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Oversikten beskriver flere prosesser og nevrale systemer.",
+        "Dette gjengir det sentrale prosesskillet.",
+        "Kontrollerte prosesser kan være kontekstfølsomme."
+      ]
+    }
+  },
+  {
+    "id": "wellman2001",
+    "authors": "Henry M. Wellman, David Cross og Julanne Watson",
+    "year": 2001,
+    "title": "Meta-analysis of theory-of-mind development: The truth about false belief",
+    "field": "Mental tilstandstilskrivning",
+    "journal": "Child Development, 72(3), 655–684",
+    "doi": "10.1111/1467-8624.00304",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11405571/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan utvikler barns forståelse av at andre kan ha feilaktige oppfatninger av virkeligheten?",
+    "method": "Metaanalyse av 178 separate studier av oppgaver om feilaktige oppfatninger. Modellen inkluderte alder, land og fire oppgavefaktorer.",
+    "finding": "Prestasjonene endret seg fra under til over tilfeldighetsnivå i førskoleårene. Den kombinerte modellen forklarte 55 prosent av variasjonen i oppgaveprestasjonene.",
+    "limits": "Oppgavene måler bestemte uttrykk for forståelse av mentale tilstander. Resultatene fastslår ikke at all slik forståelse oppstår ved én bestemt alder.",
+    "quiz": {
+      "prompt": "Et barn vet at en gjenstand er flyttet, men en annen person så ikke flyttingen. Hva må barnet ta hensyn til for å løse en klassisk oppgave om feilaktige oppfatninger?",
+      "options": [
+        "Bare gjenstandens faktiske plassering.",
+        "At begge personer nødvendigvis vet det samme.",
+        "At den andre personen kan ha en oppfatning som avviker fra virkeligheten."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Egen kunnskap om virkeligheten er ikke tilstrekkelig.",
+        "Personer kan ha ulik informasjon.",
+        "Dette er kjernen i en oppgave om feilaktige oppfatninger."
+      ]
+    }
+  },
+  {
+    "id": "elfenbein2002",
+    "authors": "Hillary Anger Elfenbein og Nalini Ambady",
+    "year": 2002,
+    "title": "On the universality and cultural specificity of emotion recognition: A meta-analysis",
+    "field": "Emosjonsgjenkjenning",
+    "journal": "Psychological Bulletin, 128(2), 203–235",
+    "doi": "10.1037/0033-2909.128.2.203",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11931516/?dopt=Abstract",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor godt gjenkjennes emosjonelle uttrykk innenfor og på tvers av kulturelle grupper?",
+    "method": "Metaanalyse av studier som sammenlignet nøyaktighet i emosjonsgjenkjenning på tvers av kulturelle grupper.",
+    "finding": "Emosjoner kunne gjenkjennes over tilfeldighetsnivå på tvers av grupper, men det var en fordel når uttrykk og fortolkning kom fra samme kulturelle gruppe.",
+    "limits": "Gjenkjenningsoppgaver er ikke det samme som ufeilbarlig forståelse av følelser i naturlige situasjoner. Funnene gir ikke grunnlag for å anta at alle individer i en kultur uttrykker følelser likt.",
+    "quiz": {
+      "prompt": "Hvordan kan tverrkulturell gjenkjenning og en fordel innenfor egen kulturell gruppe eksistere samtidig?",
+      "options": [
+        "Noen emosjonelle signaler kan forstås på tvers av kulturer, mens kjennskap til kulturelle uttrykksformer kan øke nøyaktigheten.",
+        "Hvis kultur har betydning, kan ingen forstå følelser på tvers av grupper.",
+        "En fordel innen egen gruppe betyr at alle gruppemedlemmer tolker følelser identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette forener de to hovedmønstrene i metaanalysen.",
+        "Kulturelle forskjeller utelukker ikke felles trekk.",
+        "Gruppegjennomsnitt fastslår ikke individuell identitet."
+      ]
+    }
+  },
+  {
+    "id": "ickes1993",
+    "authors": "William Ickes",
+    "year": 1993,
+    "title": "Empathic Accuracy",
+    "field": "Mellommenneskelig nøyaktighet",
+    "journal": "Journal of Personality, 61(4), 587–610",
+    "doi": "10.1111/j.1467-6494.1993.tb00783.x",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-6494.1993.tb00783.x",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan forskning på presis forståelse av andres tanker og følelser supplere forskning på vurdering av personlighetstrekk?",
+    "method": "Narrativ forskningsoversikt over empatisk nøyaktighet og vurdering av andre mennesker.",
+    "finding": "Oversikten fremhever relasjonshistorie, relasjonelle mål og begrenset innsikt i egen nøyaktighet som relevante forskningstemaer. Motivasjon for å forstå andre kan variere med situasjonen.",
+    "limits": "Oversikten gir ikke en samlet effektstørrelse for faktorene. Andres selvrapporterte mentale tilstander er dessuten et ufullkomment kriterium for måling av nøyaktighet.",
+    "quiz": {
+      "prompt": "Hva skiller empatisk nøyaktighet fra opplevelsen av å være empatisk?",
+      "options": [
+        "De to begrepene er alltid identiske.",
+        "Nøyaktighet gjelder samsvar med den andres rapporterte tanker og følelser, ikke bare egen opplevelse av forståelse.",
+        "Nøyaktighet innebærer at man føler nøyaktig det samme som den andre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En subjektiv følelse av forståelse garanterer ikke presisjon.",
+        "Dette skiller faktisk målt samsvar fra subjektiv overbevisning.",
+        "Følelsesmessig samsvar er ikke det samme som presis fortolkning."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
