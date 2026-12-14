@@ -13809,6 +13809,400 @@
       "related_phenomena": [
         "speaker_gaze_word_learning"
       ]
+    },
+    {
+      "id": "vertical_horizontal_illusion",
+      "title": "Vertikal–horisontal-illusjonen",
+      "english_term": "Vertical-horizontal illusion",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "perception",
+      "short": "En vertikal og en horisontal linje med identisk lengde kan oppleves som forskjellige i lengde.",
+      "description": "En vertikal og en horisontal linje med identisk lengde kan oppleves som forskjellige i lengde.",
+      "example": "En T-form består av to like lange streker, men den loddrette kan se lengre ut.",
+      "evidence_note": "Künnapas undersøkte illusjonen i 1955 og senere betydningen av synsfeltets form. Øyesporingsforskning fra 2017 undersøkte også stabilitet ved fiksering. Orientering, ramme og geometrisk oppdeling påvirker effekten; den er ikke en konstant størrelsesforskjell.",
+      "evidence_type": "Psykofysiske eksperimenter",
+      "reference": "Künnapas (1955), An analysis of the vertical-horizontal illusion",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/14354121/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "ponzo_illusion"
+      ],
+      "additional_references": [
+        {
+          "reference": "Eye-Tracking Reveals that the Strength of the Vertical-Horizontal Illusion Increases as the Retinal Image Becomes More Stable with Fixation (2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5364142/"
+        }
+      ]
+    },
+    {
+      "id": "salient_distractor_suppression",
+      "title": "Aktiv hemming av fremtredende distraktorer",
+      "english_term": "Active suppression of salient distractors",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "attention",
+      "short": "En visuelt fremtredende, men irrelevant gjenstand kan under bestemte betingelser få mindre oppmerksomhet enn mindre fremtredende distraktorer.",
+      "description": "En visuelt fremtredende, men irrelevant gjenstand kan under bestemte betingelser få mindre oppmerksomhet enn mindre fremtredende distraktorer.",
+      "example": "Under søk etter en bestemt form blir en avvikende farge ignorert selv om den skiller seg tydelig ut.",
+      "evidence_note": "Gaspelin, Leonard og Luck fant at bokstaver på en irrelevant avvikende gjenstand ble rapportert sjeldnere enn bokstaver på andre distraktorer når søkebetingelsene motvirket oppmerksomhetsfangst. Senere forskning har undersøkt om effekten skyldes perseptuell hemming eller beslutningsprosesser. Det er ikke en generell evne til å ignorere alle distraksjoner.",
+      "evidence_type": "Kontrollerte oppmerksomhetsforsøk",
+      "reference": "Gaspelin, Leonard og Luck (2015), Direct Evidence for Active Suppression of Salient-but-Irrelevant Sensory Inputs",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/26420441/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "salient_distractor_capture"
+      ],
+      "additional_references": [
+        {
+          "reference": "Does attentional suppression occur at the level of perception or decision-making? (2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36094666/"
+        }
+      ]
+    },
+    {
+      "id": "memory_conformity",
+      "title": "Hukommelseskonformitet",
+      "english_term": "Memory conformity",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "memory",
+      "short": "Minner eller rapporter om en hendelse kan bli påvirket av hva andre som observerte hendelsen, forteller.",
+      "description": "Minner eller rapporter om en hendelse kan bli påvirket av hva andre som observerte hendelsen, forteller.",
+      "example": "To personer så en hendelse fra forskjellige steder. Etter å ha snakket sammen kan én rapportere detaljer som bare den andre hadde sett.",
+      "evidence_note": "Gabbert, Memon og Allan lot deltakere se forskjellige opptak av samme hendelse og deretter diskutere den. Paradigmet undersøker sosial overføring av informasjon til senere hukommelsesrapporter. Samsvar mellom rapporter kan også skyldes sosial ettergivenhet, og er ikke i seg selv bevis på identiske minner. Dette er en sosialt formidlet variant av etterfølgende feilinformasjon.",
+      "evidence_type": "Kontrollerte hukommelsesforsøk",
+      "reference": "Gabbert, Memon og Allan (2003), Memory conformity: can eyewitnesses influence each other's memories for an event?",
+      "reading_suggestion": "https://onlinelibrary.wiley.com/doi/10.1002/acp.885",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "misinformation_effect"
+      ]
+    },
+    {
+      "id": "causality_illusion",
+      "title": "Årsaksillusjonen",
+      "english_term": "Illusion of causality",
+      "category": "skjevhet",
+      "kind": "skjevhet",
+      "effect_group": "thinking",
+      "short": "Mennesker kan oppfatte en årsakssammenheng mellom hendelser som i virkeligheten ikke påvirker hverandre.",
+      "description": "Mennesker kan oppfatte en årsakssammenheng mellom hendelser som i virkeligheten ikke påvirker hverandre.",
+      "example": "En person mener at et bestemt ritual fører til et ønsket utfall, selv om utfallet er like sannsynlig uten ritualet.",
+      "evidence_note": "Matute og kolleger gjennomgår hvordan tilsynelatende sammenfall kan feiltolkes som kausale forbindelser. Vurdering av utfall både med og uten den antatte årsaken er sentralt. Fenomenet skiller seg fra kontrollillusjonen ved at det også omfatter årsakstilskrivning uten egen handling.",
+      "evidence_type": "Forskningsoversikt",
+      "reference": "Matute mfl. (2015), Illusions of causality: how they bias our everyday thinking and how they could be reduced",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/26191014/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "illusory_correlation"
+      ]
+    },
+    {
+      "id": "choice_blindness",
+      "title": "Valgblindhet",
+      "english_term": "Choice blindness",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "decision",
+      "short": "Personer kan unnlate å oppdage at utfallet de får presentert, ikke er det alternativet de nettopp valgte, og likevel forklare valget.",
+      "description": "Personer kan unnlate å oppdage at utfallet de får presentert, ikke er det alternativet de nettopp valgte, og likevel forklare valget.",
+      "example": "En forsøksdeltaker velger ett av to bilder, men får umerkelig presentert det andre og blir bedt om å begrunne valget.",
+      "evidence_note": "Johansson og kolleger demonstrerte manglende registrering av enkelte slike bytter i en enkel valgsituasjon. Begrunnelser etter et uoppdaget bytte viser at verbal rapport ikke nødvendigvis gjenspeiler den opprinnelige valgprosessen. Dette betyr ikke at alle begrunnelser er etterrasjonaliseringer.",
+      "evidence_type": "Kontrollert beslutningseksperiment",
+      "reference": "Johansson, Hall, Sikström og Olsson (2005), Failure to detect mismatches between intention and outcome in a simple decision task",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/16210542/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "choice_induced_preference_change"
+      ]
+    },
+    {
+      "id": "emotion_situation_selection",
+      "title": "Situasjonsvalg som følelsesregulering",
+      "english_term": "Situation selection in emotion regulation",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "emotion",
+      "short": "Mennesker kan regulere følelser ved å velge hvilke situasjoner de går inn i, ut fra forventede følelsesmessige konsekvenser.",
+      "description": "Mennesker kan regulere følelser ved å velge hvilke situasjoner de går inn i, ut fra forventede følelsesmessige konsekvenser.",
+      "example": "En person velger å møte en venn i et rolig miljø fremfor et støyende sted etter en belastende dag.",
+      "evidence_note": "Webb og kolleger undersøkte situasjonsvalg i en korrelasjonell studie med 301 deltakere og et feltforsøk med 125. Resultatene tyder på at nytten kan variere med emosjonell reaktivitet og andre reguleringsferdigheter. Situasjonsvalg er ikke det samme som vedvarende unngåelse; konsekvensene av valget avhenger av mål og kontekst.",
+      "evidence_type": "Korrelasjonell studie og feltforsøk",
+      "reference": "Webb, Lindquist, Jones, Avishai og Sheeran (2018), Situation selection is a particularly effective emotion regulation strategy for people who need help regulating their emotions",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/28278735/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "regulatory_flexibility"
+      ]
+    },
+    {
+      "id": "acute_stress_executive_functions",
+      "title": "Akutt stress og eksekutive funksjoner",
+      "english_term": "Acute stress effects on executive functions",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "stress",
+      "short": "Akutt stress kan påvirke arbeidsminne, kognitiv fleksibilitet og ulike former for inhibisjonskontroll på forskjellige måter.",
+      "description": "Akutt stress kan påvirke arbeidsminne, kognitiv fleksibilitet og ulike former for inhibisjonskontroll på forskjellige måter.",
+      "example": "Under en krevende situasjon kan det bli vanskeligere å holde flere opplysninger aktive og skifte mellom problemløsningsstrategier.",
+      "evidence_note": "Shields, Sazma og Yonelinas sammenstilte forskning på akutt stress og eksekutive funksjoner. Mønsteret varierer mellom funksjonene og må skilles fra virkninger på episodisk gjenhenting. Stress innebærer ikke en ensartet svekkelse av all kontroll, og isolerte kortisolmålinger er ikke et fullstendig mål på stressreaksjonen.",
+      "evidence_type": "Metaanalyse",
+      "reference": "Shields, Sazma og Yonelinas (2016), The effects of acute stress on core executive functions: A meta-analysis and comparison with cortisol",
+      "reading_suggestion": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5003767/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "acute_stress_retrieval"
+      ]
+    },
+    {
+      "id": "self_monitoring",
+      "title": "Sosial selvmonitorering",
+      "english_term": "Self-monitoring of expressive behavior",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "self",
+      "short": "Personer varierer i tilbøyeligheten til å observere og tilpasse sin uttrykksatferd og selvpresentasjon til sosiale signaler.",
+      "description": "Personer varierer i tilbøyeligheten til å observere og tilpasse sin uttrykksatferd og selvpresentasjon til sosiale signaler.",
+      "example": "En person tilpasser talemåte og uttrykk tydelig til ulike sosiale situasjoner, mens en annen gjør mindre slike tilpasninger.",
+      "evidence_note": "Snyder introduserte selvmonitorering som et sosialpsykologisk konstrukt. Begrepet gjelder regulering av sosial fremtoning og skiller seg fra selvoppmerksomhet rettet mot egne standarder. Høy eller lav selvmonitorering er ikke i seg selv tegn på uærlighet eller psykiske vansker. Den opprinnelige målemodellens psykometriske egenskaper trenger videre gjennomgang.",
+      "evidence_type": "Teoretisk modell og individuell forskjellsforskning",
+      "reference": "Snyder (1974), Self-monitoring of expressive behavior",
+      "reading_suggestion": "https://sdlab.fas.harvard.edu/sites/g/files/omnuum5291/files/sdlab/files/snyder_1974_self_monitoring.pdf",
+      "source_status": "bibliografisk oppføring og relevante søkeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "objective_self_awareness"
+      ],
+      "additional_references": [
+        {
+          "reference": "Self-Monitoring Processes",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0065260108602609"
+        }
+      ]
+    },
+    {
+      "id": "relationship_attributions",
+      "title": "Relasjonelle årsaks- og ansvarstilskrivninger",
+      "english_term": "Attributions in close relationships",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "relations",
+      "short": "Hvordan en partner forklarer den andres handlinger, kan henge sammen med måten de samhandler på og vurderingen av forholdet.",
+      "description": "Hvordan en partner forklarer den andres handlinger, kan henge sammen med måten de samhandler på og vurderingen av forholdet.",
+      "example": "En glemt avtale kan fortolkes som uttrykk for likegyldighet eller som et resultat av en midlertidig belastning.",
+      "evidence_note": "Bradbury og Fincham undersøkte attribusjoner i parforhold og deres sammenheng med atferd under problemløsningssamtaler. Det er viktig å skille forklaring av årsak fra vurdering av ansvar. Sammenhengene er ikke bevis på at negative fortolkninger alltid er feil eller at en partner er ansvarlig for den andres skadelige handlinger.",
+      "evidence_type": "Relasjonsforskning og forskningsoversikt",
+      "reference": "Bradbury og Fincham (1992), Attributions and behavior in marital interaction",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/1447688/",
+      "source_status": "bibliografisk oppføring og relevante søkeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "additional_references": [
+        {
+          "reference": "Bradbury og Fincham (1990), Attributions in marriage: review and critique",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2404292/"
+        }
+      ]
+    },
+    {
+      "id": "secondary_contact_transfer",
+      "title": "Sekundær overføring av mellomgruppekontakt",
+      "english_term": "Secondary transfer effect of intergroup contact",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "group",
+      "short": "Kontakt med én utgruppe kan henge sammen med mer positive holdninger til andre utgrupper som ikke deltok i kontakten.",
+      "description": "Kontakt med én utgruppe kan henge sammen med mer positive holdninger til andre utgrupper som ikke deltok i kontakten.",
+      "example": "En person som får gode erfaringer med én tidligere ukjent sosial gruppe, blir også mer åpen overfor en annen gruppe.",
+      "evidence_note": "Tausch og kolleger undersøkte tre tverrsnittsstudier og én longitudinell studie. Resultatene viste sammenhenger også etter kontroll for kontakt med den sekundære gruppen. Holdningsgeneralisering fikk støtte som en mulig mekanisme. Det er ikke en garanti for at kontakt generaliserer til alle grupper, og observasjonsdata alene gir ikke sikker kausal identifikasjon.",
+      "evidence_type": "Tverrsnittlige og longitudinelle studier",
+      "reference": "Tausch mfl. (2010), Secondary transfer effects of intergroup contact: Alternative accounts and underlying processes",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/20658844/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "intergroup_contact_effect"
+      ]
+    },
+    {
+      "id": "self_concordant_goals",
+      "title": "Selvkongruente mål",
+      "english_term": "Self-concordance model",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "motivation",
+      "short": "Mål som samsvarer med egne verdier og interesser, kan være knyttet til mer vedvarende innsats og større trivsel ved måloppnåelse.",
+      "description": "Mål som samsvarer med egne verdier og interesser, kan være knyttet til mer vedvarende innsats og større trivsel ved måloppnåelse.",
+      "example": "En student arbeider mot et faglig mål som oppleves personlig meningsfullt fremfor et mål som bare er pålagt utenfra.",
+      "evidence_note": "Sheldon og Elliot undersøkte modellen i tre longitudinelle datasett. Behovstilfredsstillelse knyttet til autonomi, kompetanse og tilhørighet var en foreslått formidlende mekanisme. Modellen beskriver samsvar med egne verdier, ikke bare indre interesse for selve aktiviteten. Funnene betyr ikke at ytre forpliktelser nødvendigvis er skadelige.",
+      "evidence_type": "Longitudinell modelltesting",
+      "reference": "Sheldon og Elliot (1999), Goal striving, need satisfaction, and longitudinal well-being: the self-concordance model",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/10101878/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "intrinsic_motivation"
+      ]
+    },
+    {
+      "id": "gesture_learning",
+      "title": "Gestbasert læringsstøtte",
+      "english_term": "Gesture-supported learning",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "learning",
+      "short": "Relevante håndbevegelser under forklaring eller øving kan støtte forståelse og senere bruk av faglige prinsipper.",
+      "description": "Relevante håndbevegelser under forklaring eller øving kan støtte forståelse og senere bruk av faglige prinsipper.",
+      "example": "En elev bruker håndbevegelser for å vise hvordan to sider i en matematisk likning balanseres.",
+      "evidence_note": "Cook, Mitchell og Goldin-Meadow sammenlignet undervisningsbetingelser med tale og gest i matematikkoppgaver. Resultater tydet på bedre bevaring av læring i enkelte gestbetingelser. Senere forskning rapporterer også avgrensninger og varierende resultater. Det er innholdet og oppgaven, ikke bare bevegelse i seg selv, som er relevant.",
+      "evidence_type": "Kontrollerte undervisningsforsøk",
+      "reference": "Cook, Mitchell og Goldin-Meadow (2008), Gesturing makes learning last",
+      "reading_suggestion": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2265003/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "enactment_effect"
+      ],
+      "additional_references": [
+        {
+          "reference": "Gesturing May Not Always Make Learning Last",
+          "url": "https://escholarship.org/uc/item/0cr5f1jz"
+        }
+      ]
+    },
+    {
+      "id": "expectation_taste_preference",
+      "title": "Forventningspåvirkning ved smaksopplevelse",
+      "english_term": "Expectation effects on taste preferences",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "expectation",
+      "short": "Opplysninger før en smaksprøve kan påvirke hvordan produktet vurderes, på en annen måte enn tilsvarende opplysninger etter prøven.",
+      "description": "Opplysninger før en smaksprøve kan påvirke hvordan produktet vurderes, på en annen måte enn tilsvarende opplysninger etter prøven.",
+      "example": "En deltaker vurderer en ukjent drikk ulikt avhengig av om en uventet ingrediens blir nevnt før eller etter smaking.",
+      "evidence_note": "Lee, Frederick og Ariely sammenlignet blind smaking med opplysning om ingrediensen før og etter smaking. I forsøket var reduksjonen i preferanse statistisk signifikant når informasjonen kom før smaking, noe som støtter en mulig påvirkning på selve opplevelsen. Preferanse er et subjektivt mål, ikke en fysisk endring i produktet.",
+      "evidence_type": "Kontrollert forbrukereksperiment",
+      "reference": "Lee, Frederick og Ariely (2006), Try it, you'll like it: the influence of expectation, consumption, and revelation on preferences for beer",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/17201787/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "expectation_disconfirmation_satisfaction"
+      ]
+    },
+    {
+      "id": "native_language_social_preference",
+      "title": "Språkbasert sosial preferanse i tidlig utvikling",
+      "english_term": "Native-language social preference",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "development",
+      "short": "Spedbarn og småbarn kan vise forskjellige sosiale orienteringsresponser til personer som snakker et kjent eller ukjent språk eller med ulike aksenter.",
+      "description": "Spedbarn og småbarn kan vise forskjellige sosiale orienteringsresponser til personer som snakker et kjent eller ukjent språk eller med ulike aksenter.",
+      "example": "Et spedbarn ser lenger på en person som tidligere snakket språket barnet vanligvis hører.",
+      "evidence_note": "Kinzler, Dupoux og Spelke undersøkte blikkpreferanser hos spedbarn og sosiale valg hos eldre barn. Språk og aksent kunne påvirke responsene i de undersøkte oppgavene. Blikkpreferanse er ikke et mål på moralsk vurdering eller en medfødt fordom; språkerfaring og sosial kontekst har betydning.",
+      "evidence_type": "Kontrollerte utviklingspsykologiske eksperimenter",
+      "reference": "Kinzler, Dupoux og Spelke (2007), The native language of social cognition",
+      "reading_suggestion": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941511/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "perceptual_narrowing"
+      ]
     }
   ],
   "effect_groups": [
