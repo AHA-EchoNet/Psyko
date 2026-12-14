@@ -11382,6 +11382,151 @@
         "Restitusjonsbehov kan variere."
       ]
     }
+  },
+  {
+    "id": "pargament1998",
+    "authors": "Kenneth I. Pargament, Bruce W. Smith, Harold G. Koenig og Lisa Perez",
+    "year": 1998,
+    "title": "Patterns of Positive and Negative Religious Coping with Major Life Stressors",
+    "field": "Religionspsykologi",
+    "journal": "Journal for the Scientific Study of Religion, 37(4), 710–724",
+    "doi": "10.2307/1388152",
+    "source": "https://scholars.duke.edu/publication/752176",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike former for religiøs mestring skilles empirisk?",
+    "method": "Eksplorative og konfirmatoriske faktoranalyser i tre utvalg med betydelige livsbelastninger; utvikling av Brief RCOPE med 14 ledd.",
+    "finding": "Forskerne identifiserte mønstre av positiv religiøs mestring, som å søke åndelig støtte, og negativ religiøs mestring, som å oppleve åndelig konflikt. Mønstrene hadde ulike sammenhenger med helse og tilpasning.",
+    "limits": "Faktoranalyser og sammenhenger dokumenterer ikke kausalitet. Utvalgenes religiøse og kulturelle kontekst begrenser generalisering til andre trosretninger og livssyn.",
+    "quiz": {
+      "prompt": "Hva er hovedbegrunnelsen for å skille positiv og negativ religiøs mestring?",
+      "options": [
+        "Ulike religiøse mestringsmønstre kan ha forskjellige sammenhenger med tilpasning.",
+        "All religiøs mestring har identisk virkning.",
+        "Religiøs tilhørighet alene forklarer alle mestringsstrategier."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med de empirisk identifiserte mønstrene.",
+        "Studien skiller nettopp mellom ulike mønstre.",
+        "Tilhørighet alene beskriver ikke hvordan en person håndterer belastning."
+      ]
+    }
+  },
+  {
+    "id": "garssen2021",
+    "authors": "Bert Garssen, Anja Visser og Grieteke Pool",
+    "year": 2021,
+    "title": "Does Spirituality or Religion Positively Affect Mental Health? Meta-analysis of Longitudinal Studies",
+    "field": "Spiritualitetsforskning",
+    "journal": "International Journal for the Psychology of Religion, 31(1), 4–20",
+    "doi": "10.1080/10508619.2020.1729570",
+    "source": "https://doi.org/10.1080/10508619.2020.1729570",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Universitetets forskningsregister og tidsskriftets sammendrag kontrollert.",
+    "question": "Hvordan henger religiøsitet og spiritualitet sammen med senere psykisk helse?",
+    "method": "Metaanalyse med tilfeldige effekter av 48 longitudinelle studier og 59 uavhengige utvalg, med flere mål på psykisk helse.",
+    "finding": "Den samlede sammenhengen var liten: r = 0,08 (95 % KI 0,06–0,10). Blant åtte kategorier av religiøsitet og spiritualitet var offentlig religiøs deltakelse og religionens betydning signifikant forbundet med utfallet.",
+    "limits": "Longitudinelle observasjoner etablerer ikke alene årsak. Analysen fokuserte på positive aspekter ved religiøsitet og spiritualitet, ikke religiøs konflikt eller negative mestringsmønstre.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av r = 0,08?",
+      "options": [
+        "Spiritualitet forklarer 8 prosent av all psykisk helse.",
+        "Det ble funnet en liten gjennomsnittlig positiv sammenheng, uten sikker kausal konklusjon.",
+        "Alle religiøse personer har bedre psykisk helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En korrelasjonskoeffisient kan ikke tolkes slik.",
+        "Dette skiller effektens størrelse fra kausalitet.",
+        "Gjennomsnittlige sammenhenger gjelder ikke alle individer."
+      ]
+    }
+  },
+  {
+    "id": "chen2025",
+    "authors": "Lihan Chen, Rachele Benjamin, Yingchi Guo, Addison Lai og Steven J. Heine",
+    "year": 2025,
+    "title": "Managing the terror of publication bias: A systematic review of the mortality salience hypothesis",
+    "field": "Dødspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 129(1), 20–41",
+    "doi": "10.1037/pspa0000438",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40193452/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Nyere replikasjonsstudier fra 2022 og 2023 kontrollert som kontekst.",
+    "question": "Hvor robust er den empiriske støtten for hypotesen om virkninger av påminnelser om egen dødelighet?",
+    "method": "Systematisk forskningsoversikt og metaanalyser med flere metoder for vurdering og korreksjon av publikasjonsbias; 643–825 studier avhengig av analyse.",
+    "finding": "Analysemetodene ga delvis motstridende resultater. Syntesen tyder på at enkelte effekter kan være reelle, men variasjonen var stor, mange studier hadde lav statistisk styrke, og flere funn kan være tilfeldige.",
+    "limits": "Biasjusteringer bygger på ulike antakelser. Funnene gir ikke grunnlag for å anta at påminnelser om dødelighet alltid fører til verdensbildeforsvar. Replikasjoner med tilstrekkelig statistisk styrke er nødvendige.",
+    "quiz": {
+      "prompt": "Hvorfor brukte forskerne flere metoder for å vurdere publikasjonsbias?",
+      "options": [
+        "Fordi alle metodene nødvendigvis gir samme resultat.",
+        "Fordi publikasjonsbias alltid kan fjernes fullstendig.",
+        "Fordi metodene bygger på ulike antakelser og kan gi forskjellige konklusjoner."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Resultatene var delvis motstridende.",
+        "Ingen enkeltmetode garanterer full korreksjon.",
+        "Flere metoder kan synliggjøre usikkerhet og følsomhet for antakelser."
+      ]
+    }
+  },
+  {
+    "id": "stroebe1999",
+    "authors": "Margaret Stroebe og Henk Schut",
+    "year": 1999,
+    "title": "The dual process model of coping with bereavement: rationale and description",
+    "field": "Sorgpsykologi",
+    "journal": "Death Studies, 23(3), 197–224",
+    "doi": "10.1080/074811899201046",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk modell.",
+    "question": "Hvordan kan mestring av sorg forstås som en dynamisk prosess?",
+    "method": "Teoretisk modellutvikling med drøfting av tidligere sorgteorier og relevant empirisk forskning.",
+    "finding": "Modellen skiller mellom tapsorienterte og gjenoppbyggingsorienterte belastninger og beskriver veksling mellom å møte og midlertidig unngå disse. Pauser kan inngå i adaptiv mestring.",
+    "limits": "Modellen er ikke en universell tidsplan eller en direkte effektstudie. Sorgforløp varierer mellom individer og kulturelle kontekster.",
+    "quiz": {
+      "prompt": "Hva er et sentralt kjennetegn ved den tosporede sorgmodellen?",
+      "options": [
+        "Veksling mellom å forholde seg til tapet og å håndtere hverdagens nye krav.",
+        "Alle sørgende gjennomgår identiske stadier i samme rekkefølge.",
+        "Enhver pause fra sorgbearbeiding er skadelig."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver en dynamisk reguleringsprosess.",
+        "Den forutsetter ikke en fast stadiesekvens.",
+        "Pauser kan være en del av mestringen."
+      ]
+    }
+  },
+  {
+    "id": "hobfoll2007",
+    "authors": "Stevan E. Hobfoll, Patricia Watson, Carl C. Bell, Richard A. Bryant, Melissa J. Brymer, Matthew J. Friedman, Merle Friedman, Berthold P. R. Gersons, Joop T. V. M. de Jong, Christopher M. Layne, Shira Maguen, Yuval Neria, Ann E. Norwood, Robert S. Pynoos, Dori Reissman, Josef I. Ruzek, Arieh Y. Shalev, Zahava Solomon, Alan M. Steinberg og Robert J. Ursano",
+    "year": 2007,
+    "title": "Five essential elements of immediate and mid-term mass trauma intervention: empirical evidence",
+    "field": "Krisepsykologi",
+    "journal": "Psychiatry, 70(4), 283–315; discussion 316–369",
+    "doi": "10.1521/psyc.2007.70.4.283",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Ekspertkonsensus og forskningsoversikt, ikke en enkelt effektstudie.",
+    "question": "Hvilke overordnede prinsipper kan veilede tidlig og mellomlangsiktig psykososial støtte etter katastrofer?",
+    "method": "Internasjonalt ekspertpanel som sammenfattet og ekstrapolerte forskning fra relevante fagområder for å utvikle konsensus om støtteprinsipper.",
+    "finding": "Panelet fremhevet trygghet, ro, individuell og kollektiv mestringstro, sosial tilknytning og håp som fem sentrale prinsipper.",
+    "limits": "Rammeverket er ikke en randomisert test av en samlet intervensjon. Tiltak må tilpasses lokale forhold, behov og tilgjengelige ressurser.",
+    "quiz": {
+      "prompt": "Hvordan bør de fem prinsippene forstås?",
+      "options": [
+        "Som en identisk behandlingsprotokoll for alle kriser.",
+        "Som overordnede, forskningsinformerte prinsipper for kontekstsensitiv støtte.",
+        "Som bevis på at spesialisert behandling aldri trengs."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Rammeverket må tilpasses situasjonen.",
+        "Dette gjenspeiler konsensusarbeidets formål.",
+        "Noen personer kan ha behov for ytterligere faglig hjelp."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
