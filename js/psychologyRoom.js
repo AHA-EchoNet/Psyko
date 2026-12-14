@@ -4531,7 +4531,7 @@
         summary:t.teaching_view?.idea||t.idea||"",limit:t.teaching_view?.limit||t.limit||"",
         terms:[t.founders,t.chapter_id,t.id],catalogPath:"data/psychology/psychology_theories.json",source:t})),
       ...(catalog.phenomena||[]).map(t=>({id:t.id,kind:"phenomenon",title:t.title,
-        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description,t.kind,t.effect_group,t.example],catalogPath:"data/psychology/psychology_phenomena.json",source:t})),
+        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description,t.kind,t.effect_group,t.example,t.english_term],catalogPath:"data/psychology/psychology_phenomena.json",source:t})),
       ...(catalog.tools||[]).map(t=>({id:t.id,kind:"tool",title:t.title,
         summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],catalogPath:"data/psychology/cbt_tools.json",source:t})),
       ...(catalog.academyModules||[]).map(t=>({id:t.id,kind:"academy",title:t.title,summary:t.goal||"",limit:"Introduksjon til fagstoff, ikke formell utdanning.",terms:[t.id,t.theory,t.chapter,t.goal],catalogPath:"data/psychology/psykoakademiet.json",source:t}))
@@ -5333,7 +5333,7 @@
       const terms = normalize(query.value).split(/\s+/).filter(Boolean);
       const matches = phenomena.filter(p=>{
         const group = groups.find(g=>g.id===groupFor(p));
-        const hay = normalize([p.id.replace(/_/g," "),p.title,p.short,p.description,p.example,p.kind,p.category,group?.title,group?.description].join(" "));
+        const hay = normalize([p.id.replace(/_/g," "),p.title,p.english_term,p.short,p.description,p.example,p.kind,p.category,group?.title,group?.description].join(" "));
         return (!active||groupFor(p)===active)&&(!kind.value||(p.kind||p.category||"fenomen")===kind.value)&&terms.every(t=>hay.includes(t));
       });
       count.textContent = `${matches.length} av ${phenomena.length} fenomener`;
@@ -5394,6 +5394,7 @@
     setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
       <div class="psychology-room-kicker">${escapeHtml(dataCache?.phenomenaEffectGroups?.find(g=>g.id===item.effect_group)?.title || "Fenomen")} · ${escapeHtml(item.kind || item.category || "fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
+      ${item.english_term ? `<p class="psychology-room-muted" lang="en">${escapeHtml(item.english_term)}</p>` : ""}
       ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
       ${item.description && item.description!==item.short ? `<p>${escapeHtml(item.description)}</p>` : ""}
@@ -5407,7 +5408,8 @@
       ${renderRelatedActions("Prøv en kort øvelse", item.related_exercises, dataCache?.exercises || [], "exercise")}
       ${renderRelatedActions("Undersøk en innsjekk", item.related_tests, dataCache?.tests || [], "test")}
       </section>` : ""}
-      ${item.reading_suggestion && /^https:\/\//.test(item.reading_suggestion) ? `<section class="psychology-room-section"><h4>Videre lesning</h4><p>Generell fagressurs for virkningsområdet. Individuell kildekontroll gjenstår.</p><a href="${escapeHtml(item.reading_suggestion)}" target="_blank" rel="noopener noreferrer">Åpne fagressurs</a></section>` : ""}
+      ${item.evidence_note ? `<section class="psyko-atlas-evidence psychology-room-section"><h4>Forskningsgrunnlag og begrensninger</h4><p><strong>${escapeHtml(item.evidence_type || "Forskningsgrunnlag")}</strong></p><p>${escapeHtml(item.evidence_note)}</p></section>` : ""}
+      ${item.reading_suggestion && /^https:\/\//.test(item.reading_suggestion) ? `<section class="psychology-room-section"><h4>${item.reference ? "Forskningsreferanse" : "Videre lesning"}</h4><p>${escapeHtml(item.reference || "Generell fagressurs for virkningsområdet. Individuell kildekontroll gjenstår.")}</p>${item.source_status ? `<p class="psychology-room-muted">${escapeHtml(item.source_status)}</p>` : ""}<a href="${escapeHtml(item.reading_suggestion)}" target="_blank" rel="noopener noreferrer">Åpne fagressurs</a></section>` : ""}
       ${item.history_go_angle ? `<p class="psychology-room-guidance">${escapeHtml(item.history_go_angle)}</p>` : ""}
       ${relatedPhenomena.length ? `<section class="psychology-room-section"><h4>Beslektede fenomener</h4><div class="psychology-room-theory-links">${relatedPhenomena.map(p=>`<button type="button" class="psychology-room-mini-action" data-atlas-related="${escapeHtml(p.id)}">${escapeHtml(p.title)} →</button>`).join("")}</div></section>` : ""}
       ${renderTheoryCrossLinks(item)}
