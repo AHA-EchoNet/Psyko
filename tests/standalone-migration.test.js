@@ -381,3 +381,17 @@ test('phenomenon atlas has unique IDs, valid effect groups and complete draft ex
  }
  for(const id of ['katastrofetanke','tankelesing','bekreftelsesbias','arbeidsminne','spotlight_effekten'])assert.ok(ids.has(id),id);
 });
+
+
+test('atlas cross references resolve and do not point to themselves',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const ids=new Set(atlas.phenomena.map(p=>p.id));
+ assert.ok(ids.size>=146);
+ let edges=0;
+ for(const p of atlas.phenomena){
+  const refs=p.related_phenomena||[];
+  assert.equal(new Set(refs).size,refs.length,p.id);
+  for(const ref of refs){assert.ok(ids.has(ref),p.id+' -> '+ref);assert.notEqual(ref,p.id);edges++;}
+ }
+ assert.ok(edges>=42);
+});
