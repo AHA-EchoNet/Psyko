@@ -13702,6 +13702,151 @@
         "Følelsesmessig samsvar er ikke det samme som presis fortolkning."
       ]
     }
+  },
+  {
+    "id": "fiske2002",
+    "authors": "Susan T. Fiske, Amy J. C. Cuddy, Peter Glick og Jun Xu",
+    "year": 2002,
+    "title": "A model of (often mixed) stereotype content: Competence and warmth respectively follow from perceived status and competition",
+    "field": "Stereotypiforskning",
+    "journal": "Journal of Personality and Social Psychology, 82(6), 878–902",
+    "doi": "10.1037/0022-3514.82.6.878",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12051578/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Rettelsesnotis publisert på nett 2019 og i tidsskriftutgave 2024 (DOI 10.1037/pspa0000163, PMID 31021105) korrigerer rapporteringen av korrelasjoner mellom konkurranse og varme. Ikke telt separat.",
+    "question": "Hvordan kan innholdet i gruppestereotypier organiseres langs ulike vurderingsdimensjoner?",
+    "method": "Ni varierte utvalg vurderte oppfatninger av ulike sosiale grupper. Forskerne undersøkte sammenhenger med opplevd status og konkurranse.",
+    "finding": "Mange stereotypier kombinerte positive vurderinger på én dimensjon med negative på den andre. Opplevd status hang sammen med tilskrevet kompetanse, mens konkurranse hang sammen med lavere tilskrevet varme.",
+    "limits": "Målene gjelder stereotypiske oppfatninger, ikke gruppenes faktiske egenskaper. Sammenhengene er ikke i seg selv kausale.",
+    "quiz": {
+      "prompt": "Hvorfor kan en stereotypi være ambivalent i denne modellen?",
+      "options": [
+        "En gruppe kan tilskrives høy kompetanse, men lav varme, eller omvendt.",
+        "Varme og kompetanse er alltid identiske.",
+        "Alle stereotypier er utelukkende negative."
+      ],
+      "correct": 0,
+      "feedback": [
+        "De to dimensjonene kan kombineres på forskjellige måter.",
+        "Modellen skiller dimensjonene.",
+        "Blandede vurderinger er et sentralt funn."
+      ]
+    }
+  },
+  {
+    "id": "sibley2008",
+    "authors": "Chris G. Sibley og John Duckitt",
+    "year": 2008,
+    "title": "Personality and prejudice: A meta-analysis and theoretical review",
+    "field": "Fordomspsykologi",
+    "journal": "Personality and Social Psychology Review, 12(3), 248–279",
+    "doi": "10.1177/1088868308319226",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18641385/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger personlighetstrekk, autoritære holdninger, sosial dominansorientering og fordommer sammen?",
+    "method": "Metaanalyse av 71 studier med 22 068 deltakere og teoretisk vurdering av en dobbelprosessmodell.",
+    "finding": "Lav åpenhet var særlig knyttet til høyreorientert autoritarianisme, mens lav medmenneskelighet var særlig knyttet til sosial dominansorientering. Begge ideologiske orienteringer inngikk i statistiske medieringsmodeller for fordommer.",
+    "limits": "Medieringsmodeller basert på korrelasjoner fastslår ikke kausal rekkefølge. Personlighetstrekk kan ikke brukes til å klassifisere enkeltpersoner som fordomsfulle.",
+    "quiz": {
+      "prompt": "Hva innebærer statistisk mediering i denne oversikten?",
+      "options": [
+        "At personlighet bestemmer alle holdninger uavhengig av kontekst.",
+        "At sammenhengen mellom trekk og fordommer statistisk kan gå via ideologiske orienteringer, uten at årsak er bevist.",
+        "At fordommer og personlighet er samme konstrukt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen slik determinisme følger av dataene.",
+        "Dette skiller en statistisk modell fra kausal dokumentasjon.",
+        "Konstruktene er analytisk forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "greenwald1998",
+    "authors": "Anthony G. Greenwald, Debbie E. McGhee og Jordan L. K. Schwartz",
+    "year": 1998,
+    "title": "Measuring individual differences in implicit cognition: The implicit association test",
+    "field": "Implisitte holdninger",
+    "journal": "Journal of Personality and Social Psychology, 74(6), 1464–1480",
+    "doi": "10.1037/0022-3514.74.6.1464",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9654756/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan relative assosiasjoner mellom kategorier og egenskaper måles gjennom reaksjonstid?",
+    "method": "Tre eksperimenter med kategoriseringsoppgaver der ulike kombinasjoner av målkategorier og vurderingsattributter delte svartast.",
+    "finding": "Responstidene var følsomme for styrken på relative kategoriassosiasjoner, også i enkelte tilfeller der eksplisitte vurderinger ikke samsvarte med testmønsteret.",
+    "limits": "IAT-resultater er relative mål og ikke en direkte avlesning av skjulte intensjoner. Den opprinnelige studien etablerer ikke individuell diagnostisk presisjon eller sikker prediksjon av atferd.",
+    "quiz": {
+      "prompt": "Hva måler den opprinnelige IAT-prosedyren direkte?",
+      "options": [
+        "En persons moralske verdi.",
+        "Sikker sannsynlighet for fremtidig diskriminering.",
+        "Forskjeller i prestasjon mellom ulike kombinasjoner av kategorier og attributter."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Testen er ikke en moralsk vurdering.",
+        "Individuell atferd kan ikke fastslås slik.",
+        "Relative prestasjonsforskjeller er operasjonaliseringen."
+      ]
+    }
+  },
+  {
+    "id": "haslam2006",
+    "authors": "Nick Haslam",
+    "year": 2006,
+    "title": "Dehumanization: An integrative review",
+    "field": "Dehumanisering",
+    "journal": "Personality and Social Psychology Review, 10(3), 252–264",
+    "doi": "10.1207/s15327957pspr1003_4",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike former for fornektelse av menneskelighet organiseres teoretisk?",
+    "method": "Integrerende narrativ forskningsoversikt og utvikling av en todelt teoretisk modell.",
+    "finding": "Modellen skiller mellom å frata mennesker egenskaper som oppfattes som særskilt menneskelige, og å frata dem egenskaper som oppfattes som grunnleggende menneskelig natur. Den andre formen innebærer en objektliknende fremstilling.",
+    "limits": "Dette er en teoretisk syntese, ikke én eksperimentell test av alle modellens antakelser. Ulike former kan opptre samtidig.",
+    "quiz": {
+      "prompt": "Hvilken form illustreres når mennesker behandles som om de var følelsesløse maskiner?",
+      "options": [
+        "Mekanistisk dehumanisering.",
+        "Animalistisk dehumanisering er den eneste mulige formen.",
+        "En nøytral måling av personlighet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver dette som fornektelse av grunnleggende menneskelig natur.",
+        "Modellen skiller to former, og eksemplet passer best med den mekanistiske.",
+        "Det er en reduksjon av tilskrevet menneskelighet."
+      ]
+    }
+  },
+  {
+    "id": "stephan1985",
+    "authors": "Walter G. Stephan og Cookie White Stephan",
+    "year": 1985,
+    "title": "Intergroup Anxiety",
+    "field": "Intergruppeangst",
+    "journal": "Journal of Social Issues, 41(3), 157–175",
+    "doi": "10.1111/j.1540-4560.1985.tb01134.x",
+    "source": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/j.1540-4560.1985.tb01134.x",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke forhold kan henge sammen med angst ved kontakt mellom medlemmer av ulike grupper?",
+    "method": "Teoretisk modell kombinert med regresjonsanalyser av data fra latinamerikanske studenter i USA.",
+    "finding": "Høyere intergruppeangst var knyttet til mindre kontakt, mer stereotypisering og antatt ulikhet. Modellen foreslår at frykt for negative konsekvenser eller vurderinger kan påvirke sosial informasjonsbearbeiding.",
+    "limits": "Regresjonsresultatene fastslår ikke årsaksretning. Utvalget og den historiske konteksten begrenser generalisering.",
+    "quiz": {
+      "prompt": "Hva kan intergruppeangst innebære i modellen?",
+      "options": [
+        "At enhver kontakt nødvendigvis fører til konflikt.",
+        "Bekymring for negative konsekvenser eller vurderinger i møte med medlemmer av en annen gruppe.",
+        "At alle mennesker har identiske reaksjoner i slike møter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er ikke en nødvendig konsekvens av kontakt.",
+        "Frykt for slike konsekvenser står sentralt i modellen.",
+        "Reaksjonene kan variere med individ og situasjon."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
