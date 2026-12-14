@@ -9469,6 +9469,484 @@
       "related_phenomena": [
         "object_permanence"
       ]
+    },
+    {
+      "id": "auditory_stream_segregation",
+      "title": "Auditiv strømsegregering",
+      "english_term": "Auditory stream segregation",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "perception",
+      "short": "Hørselen kan organisere lyder i separate perceptuelle strømmer ut fra akustiske egenskaper.",
+      "description": "Hørselen kan organisere lyder i separate perceptuelle strømmer ut fra akustiske egenskaper.",
+      "example": "En serie vekslende høye og lave toner kan høres som to separate melodiske forløp.",
+      "evidence_note": "Frekvensavstand, tidsforløp og andre lydkjennetegn påvirker organiseringen. Dette beskriver perceptuell gruppering, ikke bare valg av hvilken samtale man følger.",
+      "evidence_type": "Eksperimentell persepsjonsforskning",
+      "reference": "Auditory Stream Segregation and the Perception of Across-Frequency Synchrony (2010)",
+      "reading_suggestion": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4315665/",
+      "source_status": "bibliografisk oppføring og relevante kildeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "cocktail_party"
+      ]
+    },
+    {
+      "id": "attentional_control_theory",
+      "title": "Oppmerksomhetskontrollteorien",
+      "english_term": "Attentional control theory",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "attention",
+      "short": "Angst kan redusere effektiviteten i målrettet oppmerksomhetskontroll og øke påvirkningen fra trusselrelatert informasjon.",
+      "description": "Angst kan redusere effektiviteten i målrettet oppmerksomhetskontroll og øke påvirkningen fra trusselrelatert informasjon.",
+      "example": "En person bruker mer mental innsats på å holde fokus under en krevende oppgave når bekymring opptar oppmerksomheten.",
+      "evidence_note": "Teorien skiller mellom bearbeidingseffektivitet og faktisk prestasjonsnivå. Økt innsats kan i noen situasjoner kompensere for redusert effektivitet.",
+      "evidence_type": "Teoretisk forskningsoversikt",
+      "reference": "Eysenck mfl. (2007), Anxiety and cognitive performance: attentional control theory",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/17516812/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "oppmerksomhetsbias"
+      ]
+    },
+    {
+      "id": "survival_processing_effect",
+      "title": "Overlevelsesbearbeidingseffekten",
+      "english_term": "Survival processing effect",
+      "category": "effekt",
+      "kind": "effekt",
+      "effect_group": "memory",
+      "short": "Vurdering av informasjon i lys av et forestilt overlevelsesscenario kan støtte senere hukommelse.",
+      "description": "Vurdering av informasjon i lys av et forestilt overlevelsesscenario kan støtte senere hukommelse.",
+      "example": "Deltakere vurderer hvor nyttige ord ville være i en tenkt situasjon med behov for mat og ly, og testes senere på ordene.",
+      "evidence_note": "De opprinnelige eksperimentene fant en fordel ved flere testformer. Resultatene etablerer ikke alene at fordelen skyldes en særskilt evolusjonær hukommelsesmekanisme.",
+      "evidence_type": "Eksperimentell studieserie",
+      "reference": "Nairne, Thompson og Pandeirada (2007), Adaptive memory: survival processing enhances retention",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/17352610/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "generation_effect"
+      ]
+    },
+    {
+      "id": "choice_supportive_memory",
+      "title": "Valgstøttende hukommelse",
+      "english_term": "Choice-supportive memory",
+      "category": "skjevhet",
+      "kind": "skjevhet",
+      "effect_group": "memory",
+      "short": "Erindring av tidligere alternativer kan forskyves slik at det valgte alternativet fremstår gunstigere i ettertid.",
+      "description": "Erindring av tidligere alternativer kan forskyves slik at det valgte alternativet fremstår gunstigere i ettertid.",
+      "example": "Etter å ha valgt mellom to produkter kan en person feilaktig huske en fordel ved det forkastede produktet som en egenskap ved det valgte.",
+      "evidence_note": "Forskningen undersøker blant annet feilattribusjon av egenskaper til alternativer. Dette skiller fenomenet fra korrekt gjenkalling av reelle fordeler.",
+      "evidence_type": "Eksperimentell forskning",
+      "reference": "Mather, Shafir og Johnson (2000), Misremembrance of options past: source monitoring and choice",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/11273420/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "source_monitoring"
+      ]
+    },
+    {
+      "id": "processing_fluency",
+      "title": "Bearbeidingsflyt",
+      "english_term": "Processing fluency",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "thinking",
+      "short": "Opplevd letthet ved bearbeiding av informasjon kan fungere som en ledetråd i vurderinger.",
+      "description": "Opplevd letthet ved bearbeiding av informasjon kan fungere som en ledetråd i vurderinger.",
+      "example": "En tydelig formulert påstand kan kjennes mer troverdig enn en tunglest påstand med samme innhold.",
+      "evidence_note": "Forskningsoversikten omfatter ulike former for flyt. Opplevd letthet er ikke bevis for at en påstand er sann; gjentakelse er bare én mulig kilde til flyt.",
+      "evidence_type": "Forskningsoversikt",
+      "reference": "Alter og Oppenheimer (2009), Uniting the tribes of fluency to form a metacognitive nation",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/19638628/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "illusory_truth_effect"
+      ]
+    },
+    {
+      "id": "cognitive_reflection",
+      "title": "Kognitiv refleksjon",
+      "english_term": "Cognitive reflection",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "thinking",
+      "short": "En umiddelbar intuitiv respons kan bli undersøkt på nytt før et endelig svar avgis.",
+      "description": "En umiddelbar intuitiv respons kan bli undersøkt på nytt før et endelig svar avgis.",
+      "example": "En person oppdager at et tilsynelatende enkelt regnestykke krever en annen fremgangsmåte enn den første innskytelsen.",
+      "evidence_note": "Den opprinnelige testen har tre oppgaver og måler en avgrenset prestasjon. Resultater kan påvirkes av regneferdighet og kjennskap til oppgavene; testen må ikke brukes som et helhetlig intelligensmål.",
+      "evidence_type": "Testutvikling og beslutningsforskning",
+      "reference": "Frederick (2005), Cognitive Reflection and Decision Making",
+      "reading_suggestion": "https://www.aeaweb.org/articles?id=10.1257%2F089533005775196732",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "belief_bias"
+      ]
+    },
+    {
+      "id": "attribute_evaluability",
+      "title": "Egenskapers vurderbarhet",
+      "english_term": "Attribute evaluability",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "decision",
+      "short": "Hvor lett en egenskap er å vurdere isolert, kan påvirke vekten den får når alternativer vurderes separat eller sammen.",
+      "description": "Hvor lett en egenskap er å vurdere isolert, kan påvirke vekten den får når alternativer vurderes separat eller sammen.",
+      "example": "En kjøper kan vurdere lagringskapasitet annerledes når to produkter sammenlignes direkte enn når bare ett vises.",
+      "evidence_note": "Hypotesen forklarer en bestemt familie av preferansereverseringer. Den er ikke et synonym for alle preferansereverseringer eller mindre-er-bedre-effekten.",
+      "evidence_type": "Eksperimentell modell",
+      "reference": "Hsee (1996), The Evaluability Hypothesis: An Explanation for Preference Reversals between Joint and Separate Evaluations of Alternatives",
+      "reading_suggestion": "https://www.sciencedirect.com/science/article/abs/pii/S0749597896900771",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "less_is_better"
+      ]
+    },
+    {
+      "id": "probability_matching",
+      "title": "Sannsynlighetsmatching",
+      "english_term": "Probability matching",
+      "category": "tendens",
+      "kind": "tendens",
+      "effect_group": "decision",
+      "short": "Ved gjentatte valg kan mennesker fordele svarene omtrent etter observerte utfallshyppigheter fremfor alltid å velge det mest sannsynlige utfallet.",
+      "description": "Ved gjentatte valg kan mennesker fordele svarene omtrent etter observerte utfallshyppigheter fremfor alltid å velge det mest sannsynlige utfallet.",
+      "example": "Ved uavhengige utfall med sannsynlighet 70 og 30 prosent kan en deltaker velge alternativene omtrent 70 og 30 prosent av gangene.",
+      "evidence_note": "Ved uavhengige stabile utfall gir maksimering høyere forventet treffandel. Fire forhåndsregistrerte eksperimenter fra 2022 viser at matching avhenger av oppgavebetingelsene, ikke en universell standardstrategi.",
+      "evidence_type": "Forhåndsregistrerte eksperimenter",
+      "reference": "Probability matching is not the default decision making strategy in human and non-human primates (2022)",
+      "reading_suggestion": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338980/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "gamblers_fallacy"
+      ]
+    },
+    {
+      "id": "opponent_process_theory",
+      "title": "Motprosessteorien om følelser",
+      "english_term": "Opponent-process theory of emotion",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "emotion",
+      "short": "Teorien foreslår at en primær affektiv reaksjon kan etterfølges eller motvirkes av en motsatt affektiv prosess.",
+      "description": "Teorien foreslår at en primær affektiv reaksjon kan etterfølges eller motvirkes av en motsatt affektiv prosess.",
+      "example": "Etter at en ubehagelig, kortvarig situasjon opphører, kan en person kjenne lettelse.",
+      "evidence_note": "Dette er en historisk modell for affektens tidsforløp. Ikke enhver følelsesendring eller lettelsesreaksjon er bevis for den foreslåtte mekanismen.",
+      "evidence_type": "Teoretisk modell",
+      "reference": "Solomon og Corbit (1974), An opponent-process theory of motivation. I. Temporal dynamics of affect",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/4817611/",
+      "source_status": "bibliografisk oppføring og relevante kildeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "hedonic_adaptation"
+      ],
+      "additional_references": [
+        {
+          "reference": "APA Dictionary of Psychology, opponent process theory of acquired motivation",
+          "url": "https://dictionary.apa.org/opponent-process-theory-of-acquired-motivation"
+        }
+      ]
+    },
+    {
+      "id": "job_demand_control",
+      "title": "Krav–kontroll-modellen",
+      "english_term": "Job demands–control model",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "stress",
+      "short": "Arbeidskrav og mulighet til å påvirke eget arbeid kan ha betydning for opplevd belastning og velvære.",
+      "description": "Arbeidskrav og mulighet til å påvirke eget arbeid kan ha betydning for opplevd belastning og velvære.",
+      "example": "En arbeidstaker møter høye krav samtidig som vedkommende har begrenset innflytelse over arbeidsmåten.",
+      "evidence_note": "Modellen skiller mellom krav og kontroll. En nyere bayesiansk metaanalyse undersøker evidensen mot den antatte interaksjonen; en enkel universell buffereffekt bør ikke legges til grunn.",
+      "evidence_type": "Arbeidspsykologisk modell og metaanalyse",
+      "reference": "Karasek (1979), Job Demands, Job Decision Latitude, and Mental Strain",
+      "reading_suggestion": "https://eric.ed.gov/?id=EJ201358",
+      "source_status": "bibliografisk oppføring og relevante kildeutdrag kontrollert – full kildegjennomgang gjenstår",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "effort_reward_imbalance"
+      ],
+      "additional_references": [
+        {
+          "reference": "Quantifying the evidence for the absence of the job demands and job control interaction on workers' well-being: A Bayesian meta-analysis (2022)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36442031/"
+        }
+      ]
+    },
+    {
+      "id": "self_expansion",
+      "title": "Selvutvidelse",
+      "english_term": "Self-expansion",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "self",
+      "short": "Mennesker kan søke å utvide egne perspektiver, ferdigheter og handlingsmuligheter, blant annet gjennom nære relasjoner.",
+      "description": "Mennesker kan søke å utvide egne perspektiver, ferdigheter og handlingsmuligheter, blant annet gjennom nære relasjoner.",
+      "example": "To venner utforsker en ny aktivitet sammen og får erfaringer de ikke ville oppsøkt hver for seg.",
+      "evidence_note": "Modellen skiller motivasjonen for selvutvidelse fra opplevd inkludering av andre i selvet. Utvidelse er ikke det samme som å miste egen identitet.",
+      "evidence_type": "Oppdatert forskningsoversikt",
+      "reference": "Aron mfl. (2022), Self-expansion motivation and inclusion of others in self: An updated review",
+      "reading_suggestion": "https://journals.sagepub.com/doi/10.1177/02654075221110630",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "self_complexity"
+      ]
+    },
+    {
+      "id": "chameleon_effect",
+      "title": "Kameleoneffekten",
+      "english_term": "Chameleon effect",
+      "category": "fenomen",
+      "kind": "fenomen",
+      "effect_group": "relations",
+      "short": "Mennesker kan ubevisst etterligne samspillspartneres kroppsstilling, bevegelser eller andre atferdstrekk.",
+      "description": "Mennesker kan ubevisst etterligne samspillspartneres kroppsstilling, bevegelser eller andre atferdstrekk.",
+      "example": "En samtalepartner endrer sittestilling på en måte som ligner den andres uten bevisst å planlegge det.",
+      "evidence_note": "Etterligning påvirkes av motivasjon og sosial kontekst. Den er ikke et sikkert tegn på sympati, tiltrekning eller en bestemt intensjon.",
+      "evidence_type": "Eksperimentell forskning og forskningsoversikt",
+      "reference": "Chartrand og Bargh (1999), The chameleon effect: the perception-behavior link and social interaction",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/10402679/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "interpersonal_synchrony"
+      ],
+      "additional_references": [
+        {
+          "reference": "The antecedents and consequences of human behavioral mimicry",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23020640/"
+        }
+      ]
+    },
+    {
+      "id": "collective_intelligence",
+      "title": "Kollektiv intelligens",
+      "english_term": "Collective intelligence",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "group",
+      "short": "Gruppers prestasjoner på forskjellige oppgaver kan delvis beskrives gjennom en felles gruppefaktor.",
+      "description": "Gruppers prestasjoner på forskjellige oppgaver kan delvis beskrives gjennom en felles gruppefaktor.",
+      "example": "Et team som samarbeider effektivt om en problemløsningsoppgave, kan også prestere godt på andre samarbeidsoppgaver.",
+      "evidence_note": "En analyse av 22 studier med 1356 grupper støtter en felles faktor og fremhever samarbeidsprosesser. Faktoren er en statistisk modell, ikke et mål på en bokstavelig felles bevissthet.",
+      "evidence_type": "Metaanalytisk flerstudieundersøkelse",
+      "reference": "Riedl mfl. (2021), Quantifying collective intelligence in human groups",
+      "reading_suggestion": "https://pubmed.ncbi.nlm.nih.gov/34001598/",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "collective_efficacy"
+      ],
+      "additional_references": [
+        {
+          "reference": "Woolley mfl. (2010), Evidence for a collective intelligence factor in the performance of human groups",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20929725/"
+        }
+      ]
+    },
+    {
+      "id": "autonomy_support",
+      "title": "Autonomistøtte",
+      "english_term": "Autonomy support",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "motivation",
+      "short": "Støtte til opplevelsen av frivillighet, egne valg og meningsfulle begrunnelser kan henge sammen med mer selvbestemt motivasjon.",
+      "description": "Støtte til opplevelsen av frivillighet, egne valg og meningsfulle begrunnelser kan henge sammen med mer selvbestemt motivasjon.",
+      "example": "En lærer forklarer hvorfor en oppgave er viktig og lytter til elevens perspektiv innenfor tydelige rammer.",
+      "evidence_note": "En metaanalyse av 153 studier finner positive sammenhenger med flere læringsutfall. Autonomistøtte er ikke fravær av struktur, og sammenhengene dokumenterer ikke alene årsak.",
+      "evidence_type": "Metaanalyse",
+      "reference": "A meta-analytic review of the relationships between autonomy support and positive learning outcomes (2023)",
+      "reading_suggestion": "https://doi.org/10.1016/j.cedpsych.2023.102235",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "choice_provision_effect"
+      ],
+      "additional_references": [
+        {
+          "reference": "Patzak og Zhang (2025), Blending Teacher Autonomy Support and Provision of Structure in the Classroom for Optimal Motivation",
+          "url": "https://link.springer.com/article/10.1007/s10648-025-09994-2"
+        }
+      ]
+    },
+    {
+      "id": "worked_example_fading",
+      "title": "Gradvis utfasing av løsningsstøtte",
+      "english_term": "Worked-example fading",
+      "category": "strategi",
+      "kind": "strategi",
+      "effect_group": "learning",
+      "short": "Overgangen fra å studere ferdige løsninger til å løse oppgaver selv kan organiseres ved at løsningstrinn gradvis fjernes.",
+      "description": "Overgangen fra å studere ferdige løsninger til å løse oppgaver selv kan organiseres ved at løsningstrinn gradvis fjernes.",
+      "example": "En elev ser først en komplett matematisk løsning, fyller deretter inn ett manglende trinn og løser til slutt hele oppgaven.",
+      "evidence_note": "Tre undersøkelser fant støtte til gradvis utfasing særlig ved nær overføring. Optimal rekkefølge og støtte avhenger av oppgaven og elevens forkunnskaper.",
+      "evidence_type": "Eksperimentell undervisningsforskning",
+      "reference": "Renkl mfl. (2002), From Example Study to Problem Solving: Smooth Transitions Help Learning",
+      "reading_suggestion": "https://www.tandfonline.com/doi/abs/10.1080/00220970209599510",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "worked_example_effect"
+      ]
+    },
+    {
+      "id": "elaboration_likelihood_model",
+      "title": "Elaborasjonssannsynlighetsmodellen",
+      "english_term": "Elaboration likelihood model",
+      "category": "modell",
+      "kind": "modell",
+      "effect_group": "expectation",
+      "short": "Hvor grundig en person bearbeider argumenter, kan påvirke hvordan et budskap endrer vedkommendes holdning.",
+      "description": "Hvor grundig en person bearbeider argumenter, kan påvirke hvordan et budskap endrer vedkommendes holdning.",
+      "example": "En mottaker undersøker dokumentasjonen i et viktig budskap nøye, mens andre budskap vurderes mer overflatisk.",
+      "evidence_note": "Modellen beskriver en grad av argumentbearbeiding, ikke to uforanderlige persontyper. Ytre ledetråder kan ha forskjellige funksjoner avhengig av kontekst.",
+      "evidence_type": "Teoretisk forskningsoversikt",
+      "reference": "Petty og Cacioppo (1986), The Elaboration Likelihood Model of Persuasion",
+      "reading_suggestion": "https://www.sciencedirect.com/science/article/pii/S0065260108602142",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "source_credibility_effect"
+      ]
+    },
+    {
+      "id": "speech_perceptual_specialization",
+      "title": "Perseptuell spesialisering for språklyder",
+      "english_term": "Speech perceptual narrowing",
+      "category": "prosess",
+      "kind": "prosess",
+      "effect_group": "development",
+      "short": "Erfaring med språk i første leveår kan endre spedbarns følsomhet for forskjeller mellom språklyder.",
+      "description": "Erfaring med språk i første leveår kan endre spedbarns følsomhet for forskjeller mellom språklyder.",
+      "example": "Et barn kan etter hvert bli mer spesialisert på lydkontrastene i språket det hører regelmessig.",
+      "evidence_note": "Tidspunkt og forløp varierer mellom kontraster og språkmiljøer. Dette er språklig spesialisering, ikke et generelt tap av hørsel eller et individuelt utviklingskrav.",
+      "evidence_type": "Eksperimentell utviklingsforskning og oversikt",
+      "reference": "Werker og Tees (1984), Cross-language speech perception: Evidence for perceptual reorganization during the first year of life",
+      "reading_suggestion": "https://www.sciencedirect.com/science/article/pii/S0163638384800223",
+      "source_status": "oppføringsspesifikk kilde kontrollert mot tilgjengelig sammendrag eller artikkelutdrag",
+      "editorial_status": "kildekoblet grunntekst – full faglig gjennomgang gjenstår",
+      "appears_when": [],
+      "common_signs": [],
+      "helpful_questions": [],
+      "related_tools": [],
+      "related_tests": [],
+      "related_exercises": [],
+      "related_phenomena": [
+        "infant_face_discrimination_specialization"
+      ],
+      "additional_references": [
+        {
+          "reference": "Perceptual narrowing during infancy: a comparison of language and faces",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24519366/"
+        }
+      ]
     }
   ],
   "effect_groups": [
