@@ -11527,6 +11527,151 @@
         "Noen personer kan ha behov for ytterligere faglig hjelp."
       ]
     }
+  },
+  {
+    "id": "brewin2000",
+    "authors": "Chris R. Brewin, Bernice Andrews og John D. Valentine",
+    "year": 2000,
+    "title": "Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults",
+    "field": "Traumepsykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 68(5), 748–766",
+    "doi": "10.1037/0022-006X.68.5.748",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11068961/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvilke forhold er forbundet med PTSD etter traumatiske hendelser?",
+    "method": "Metaanalyser av 14 risikofaktorer med undersøkelser av variasjon mellom utvalg og studiemetoder.",
+    "finding": "De enkelte risikofaktorene hadde beskjedne effektstørrelser. Hendelsens alvorlighet, manglende sosial støtte og ytterligere belastninger hadde noe sterkere sammenhenger enn forhold før traumet.",
+    "limits": "Statistiske sammenhenger fastslår ikke individuelle utfall eller årsak. Målemetoder, utvalg og tidspunkt varierer.",
+    "quiz": {
+      "prompt": "Hvorfor er en enkelt risikofaktor utilstrekkelig til å forutsi PTSD hos en bestemt person?",
+      "options": [
+        "Effektene var beskjedne og flere kontekstuelle forhold kan bidra.",
+        "Alle personer reagerer identisk på traumer.",
+        "Risikofaktorer er det samme som diagnostiske kriterier."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjenspeiler usikkerheten og variasjonen i funnene.",
+        "Reaksjoner varierer mellom personer.",
+        "Prediktorer og diagnostiske kriterier er forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "wade2014",
+    "authors": "Nathaniel G. Wade, William T. Hoyt, Julia E. M. Kidwell og Everett L. Worthington Jr.",
+    "year": 2014,
+    "title": "Efficacy of psychotherapeutic interventions to promote forgiveness: A meta-analysis",
+    "field": "Tilgivelsespsykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 82(1), 154–170",
+    "doi": "10.1037/a0035268",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24364794/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan psykoterapeutiske intervensjoner utformet for å fremme tilgivelse påvirke selvrapportert tilgivelse?",
+    "method": "Metaanalyse med tilfeldige effekter av 54 forskningsrapporter, med 53 effektstørrelser etter tiltak (N = 2323) og 41 ved oppfølging.",
+    "finding": "Tiltakene ga større rapportert tilgivelse enn ingen behandling (standardisert effekt 0,56; 95 % KI 0,43–0,68) og alternative tiltak (0,45; 95 % KI 0,21–0,69).",
+    "limits": "Tiltak, krenkelser og mål varierer. Tilgivelse innebærer ikke nødvendigvis forsoning, kontakt, tillit eller opphevelse av ansvar; ingen skal presses til å tilgi.",
+    "quiz": {
+      "prompt": "Hva kan man slutte av at et tiltak øker selvrapportert tilgivelse?",
+      "options": [
+        "At alle deltakere bør gjenoppta kontakt med den som krenket dem.",
+        "At tiltaket kan påvirke tilgivelse uten at forsoning eller gjenopptatt kontakt følger av det.",
+        "At krenkelsen ikke lenger har betydning."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Kontakt er et separat valg, blant annet avhengig av trygghet.",
+        "Tilgivelse og relasjonell forsoning er forskjellige utfall.",
+        "Et endret psykologisk utfall opphever ikke hendelsen eller ansvar."
+      ]
+    }
+  },
+  {
+    "id": "dedreu2003",
+    "authors": "Carsten K. W. De Dreu og Laurie R. Weingart",
+    "year": 2003,
+    "title": "Task versus relationship conflict, team performance, and team member satisfaction: A meta-analysis",
+    "field": "Konfliktpsykologi",
+    "journal": "Journal of Applied Psychology, 88(4), 741–749",
+    "doi": "10.1037/0021-9010.88.4.741",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12940412/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger oppgavekonflikt og relasjonskonflikt sammen med gruppers prestasjon og tilfredshet?",
+    "method": "Metaanalyse av sammenhenger mellom to konflikttyper og mål på teamprestasjon og tilfredshet; moderatorer omfattet oppgavekompleksitet og samvariasjon mellom konflikttypene.",
+    "finding": "Begge konflikttypene hadde negative gjennomsnittlige sammenhenger med prestasjon og tilfredshet. Oppgavekonflikt hadde svakere negativ sammenheng med prestasjon når den i mindre grad hang sammen med relasjonskonflikt.",
+    "limits": "Korrelasjoner fastslår ikke årsak. Resultatene viser ikke at all faglig uenighet er skadelig; konflikttype, intensitet og kontekst må skilles.",
+    "quiz": {
+      "prompt": "Hva utfordrer metaanalysen ved den enkle antakelsen om at oppgavekonflikt alltid er gunstig?",
+      "options": [
+        "At faglig uenighet aldri forekommer.",
+        "At oppgavekonflikt og relasjonskonflikt er identiske.",
+        "At også oppgavekonflikt hadde negative gjennomsnittlige sammenhenger med prestasjon og tilfredshet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Uenighet inngår i fenomenet som undersøkes.",
+        "Analysen skiller mellom konflikttypene.",
+        "Dette er et sentralt resultat, uten at all uenighet dermed er skadelig."
+      ]
+    }
+  },
+  {
+    "id": "pettigrew2006",
+    "authors": "Thomas F. Pettigrew og Linda R. Tropp",
+    "year": 2006,
+    "title": "A meta-analytic test of intergroup contact theory",
+    "field": "Fredspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 90(5), 751–783",
+    "doi": "10.1037/0022-3514.90.5.751",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Nyere forskningskritikk: Paluck, Green og Green (2019), DOI 10.1017/bpp.2018.25, kontrollert som kontekst.",
+    "question": "Hvordan henger kontakt mellom grupper sammen med fordommer?",
+    "method": "Metaanalyse av 713 uavhengige utvalg fra 515 studier, med undersøkelser av metodisk kvalitet og kontaktbetingelser.",
+    "finding": "Kontakt var vanligvis forbundet med mindre fordommer. Gunstige kontaktbetingelser som likeverdig status, samarbeid, felles mål og institusjonell støtte samlet var knyttet til sterkere reduksjon.",
+    "limits": "Forskningsdesign og grupper varierer. En nyere oversikt over 27 randomiserte studier med forsinkede utfall påpeker særlig mangel på forskning om voksnes etniske fordommer og usikkerhet om virkningsbetingelser.",
+    "quiz": {
+      "prompt": "Hvorfor bør kontakthypotesen ikke tolkes som at enhver kontakt automatisk reduserer fordommer?",
+      "options": [
+        "Effekten varierer med betingelser, grupper og forskningsdesign.",
+        "Kontakt har aldri noen effekt.",
+        "Metaanalysen fastslår at alle grupper reagerer identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er i tråd med variasjon og begrensninger i evidensen.",
+        "Gjennomsnittsfunnene støtter hypotesen.",
+        "Gjennomsnittsfunn er ikke universelle individuelle regler."
+      ]
+    }
+  },
+  {
+    "id": "paluck2009",
+    "authors": "Elizabeth Levy Paluck",
+    "year": 2009,
+    "title": "Reducing intergroup prejudice and conflict using the media: A field experiment in Rwanda",
+    "field": "Forsoningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 96(3), 574–587",
+    "doi": "10.1037/a0011989",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19254104/",
+    "verification": "Bibliografi og sammendrag kontrollert mot Princeton Universitys forskningsregister og PubMed-indeksering; ikke fulltekstgjennomgått.",
+    "question": "Kan et radiodrama om konflikt og forsoning påvirke opplevde sosiale normer og atferd?",
+    "method": "Ettårig felteksperiment i Rwanda som sammenlignet et forsoningsorientert radiodrama med et helserelatert program.",
+    "finding": "Intervensjonen påvirket opplevde normer og enkelte former for sosial atferd, men ga lite endring i personlige overbevisninger. Studien skiller dermed mellom sosial normendring og privat holdningsendring.",
+    "limits": "Resultatene er kontekstavhengige og fastslår ikke at medieintervensjoner alene skaper varig fred eller endrer alle holdninger. Normer, atferd og overbevisninger må måles separat.",
+    "quiz": {
+      "prompt": "Hva illustrerer forskjellen mellom endring i sosiale normer og personlige overbevisninger?",
+      "options": [
+        "At sosial atferd alltid er identisk med private holdninger.",
+        "At atferd og opplevde forventninger kan endres uten tilsvarende endring i private overbevisninger.",
+        "At forsoning automatisk følger av medieeksponering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien viser at disse utfallene kan være forskjellige.",
+        "Dette er en sentral implikasjon av forsøket.",
+        "En slik generell slutning er ikke dokumentert."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}

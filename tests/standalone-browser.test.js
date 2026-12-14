@@ -953,61 +953,64 @@ for(const [name,engine,options] of [
     assert.equal(await page.evaluate(()=>window.PsychologyRoom.getAcademyResearchTheoryStatus().passed),true);
     await page.locator('[data-psych-back="research-academy"]').click();assert.match(await page.locator('[data-research-theory]').innerText(),/Teoriutviklingsmerke oppnådd/);
     await page.locator('[data-open-research-library]').click();assert.ok(await page.locator('[data-rlb-exam]').isDisabled());
-    assert.equal(await page.locator('[data-rlb-entry]').count(),90);await page.locator('[data-rlb-query]').fill('Karpicke');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-query]').fill('');
+    assert.equal(await page.locator('[data-rlb-entry]').count(),95);await page.locator('[data-rlb-query]').fill('Karpicke');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-query]').fill('');
     await page.locator('[data-rlb-field]').selectOption('Hukommelsespsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),2);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['asch1956',0],['tversky1974',1],['loftus1974',2],['roediger2006',0],['osc2015',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/5 av 90.*5 av 5/);assert.ok(await page.locator('[data-rlb-exam]').isEnabled());
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/5 av 95.*5 av 5/);assert.ok(await page.locator('[data-rlb-exam]').isEnabled());
     await page.locator('[data-rlb-field]').selectOption('Utviklingspsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),3);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['stroop1935',0],['bandura1961',1],['darley1968',2],['mischel1989',0],['watts2018',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/10 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/10 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Tilknytningspsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),2);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['ainsworth1970',0],['hazan1987',1],['gross1998',2],['mccrae1987',0],['deci1999',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/15 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/15 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Nevropsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['scoville1957',0],['owen2006',1],['simons1999',2],['mcgurk1976',0],['draganski2004',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/20 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/20 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Psykoterapiforskning');assert.equal(await page.locator('[data-rlb-entry]').count(),2);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['smith1977',0],['cohen1991',1],['kroenke2001',2],['kessler2005',0],['cuijpers2023',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/25 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/25 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Organisasjonspsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['karasek1979',0],['edmondson1999',1],['latane1979',2],['tajfel1971',0],['markus1991',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/30 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/30 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Moralpsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['greene2001',0],['singer2004',1],['batson1981',2],['guth1982',0],['jost2003',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/35 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/35 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Meningsforskning');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['vos2015',0],['seligman2005',1],['diener1985',2],['steger2006',0],['bonanno2004',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/40 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/40 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Metakognisjon');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['amabile1982',0],['deary2007',1],['gick1980',2],['koriat1997',0],['macnamara2014',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/45 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/45 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Atferdsgenetikk');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['buss1989',0],['polderman2015',1],['kagan1988',2],['brosnan2003',0],['salthouse2009',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/50 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/50 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Drømmeforskning');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['rasch2013',0],['siclari2017',1],['czeisler1999',2],['kirschbaum1993',0],['kreibig2010',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/55 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/55 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Selvregulert læring');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [['dunlosky2013',0],['black1998',1],['ehri2001',2],['ashcraft2001',0],['zimmerman2002',1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/60 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/60 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Vitnepsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["wixted2017",0],["kassin2008",1],["meissner2014",2],["bonta1998",0],["fazel2012",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/65 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/65 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Miljøpsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["berman2008",0],["ulrich1984",1],["strayer2001",2],["endsley1995",0],["robertson2013",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/70 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/70 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Mediepsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["valkenburg2013",0],["suler2004",1],["schmidt2015",2],["scheibehenne2010",0],["kahneman1990",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/75 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/75 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Familiepsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["cox1997",0],["karney1995",1],["pinquart2017",2],["mchale2012",0],["verhage2016",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/80 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/80 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Idrettspsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["brown2017",0],["hatzigeorgiadis2011",1],["lochbaum2026",2],["rhodes2015",0],["kellmann2018",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/85 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/85 av 95.*5 av 5/);
     await page.locator('[data-rlb-field]').selectOption('Sorgpsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
     for(const [id,key] of [["pargament1998",0],["garssen2021",1],["chen2025",2],["stroebe1999",0],["hobfoll2007",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
-    assert.match(await page.locator('[data-rlb-progress]').innerText(),/90 av 90.*5 av 5/);
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/90 av 95.*5 av 5/);
+    await page.locator('[data-rlb-field]').selectOption('Fredspsykologi');assert.equal(await page.locator('[data-rlb-entry]').count(),1);await page.locator('[data-rlb-field]').selectOption('all');
+    for(const [id,key] of [["brewin2000",0],["wade2014",1],["dedreu2003",2],["pettigrew2006",0],["paluck2009",1]]){const entry=page.locator('[data-rlb-entry="'+id+'"]');await entry.locator('summary').click();await entry.locator('[data-rlb-choice="'+key+'"]').click();}
+    assert.match(await page.locator('[data-rlb-progress]').innerText(),/95 av 95.*5 av 5/);
     await page.locator('[data-rlb-exam]').click();const libraryForm=page.locator('#academy-exam-form');
     assert.equal(await libraryForm.locator('[data-exam-question]').count(),9);await libraryForm.locator('[data-question-all]').click();
     for(let i=0;i<9;i++)await libraryForm.locator('input[name="exam_'+i+'"][value="'+(i%3)+'"]').check();
