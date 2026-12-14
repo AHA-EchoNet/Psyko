@@ -13992,6 +13992,151 @@
         "Motstand mot overtalelse fastslår ikke sannhetsverdien."
       ]
     }
+  },
+  {
+    "id": "isenberg1986",
+    "authors": "Daniel J. Isenberg",
+    "year": 1986,
+    "title": "Group polarization: A critical review and meta-analysis",
+    "field": "Gruppepolarisering",
+    "journal": "Journal of Personality and Social Psychology, 50(6), 1141–1151",
+    "doi": "10.1037/0022-3514.50.6.1141",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1986-24477-001",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke mekanismer bidrar til at gruppediskusjoner kan forsterke deltakernes opprinnelige holdningstendenser?",
+    "method": "Forskningsoversikt og metaanalytisk sammenstilling av 33 uavhengige effekter fra 21 publiserte artikler om sosial sammenligning og overbevisende argumentasjon.",
+    "finding": "Begge mekanismene bidro til polarisering; effektene knyttet til argumentasjon var gjennomgående større i materialet.",
+    "limits": "Materialet stammer fra en avgrenset historisk periode og oppgavetyper. Gruppepolarisering innebærer ikke at alle grupper blir mer ekstreme.",
+    "quiz": {
+      "prompt": "En gruppe med en svak felles preferanse utvikler en sterkere preferanse i samme retning etter diskusjon. Hvilket fenomen illustreres?",
+      "options": [
+        "Gruppepolarisering.",
+        "Sosial loffing.",
+        "Tilfeldig fordeling av holdninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Forsterkning av en opprinnelig tendens er kjernen i gruppepolarisering.",
+        "Loffing gjelder individuell innsats i kollektive oppgaver.",
+        "Eksemplet beskriver en systematisk forskyvning."
+      ]
+    }
+  },
+  {
+    "id": "esser1998",
+    "authors": "James K. Esser",
+    "year": 1998,
+    "title": "Alive and Well after 25 Years: A Review of Groupthink Research",
+    "field": "Gruppetenkning",
+    "journal": "Organizational Behavior and Human Decision Processes, 73(2–3), 116–141",
+    "doi": "10.1006/obhd.1998.2758",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9705799/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken empirisk støtte og hvilke metodiske utfordringer kjennetegner forskningen på gruppetenkning?",
+    "method": "Narrativ forskningsoversikt som sammenligner historiske kasusstudier av svake gruppebeslutninger med laboratorietester av gruppetenkning.",
+    "finding": "Forfatteren vurderte teorien som en fruktbar kilde til hypoteser, men understreket at evidensgrunnlaget var begrenset og flere teoretiske ideer fortsatt utestet.",
+    "limits": "Historiske kasus kan være utsatt for etterpåklokskap og seleksjon. Oversikten etablerer ikke at samhold alene fører til dårlige beslutninger.",
+    "quiz": {
+      "prompt": "Hva er en metodisk forsvarlig vurdering av gruppetenkningsteorien?",
+      "options": [
+        "Enhver enstemmig beslutning viser gruppetenkning.",
+        "Teorien kan gi nyttige hypoteser, men mekanismene må testes empirisk.",
+        "Sterkt samhold beviser i seg selv at en beslutning er dårlig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enstemmighet alene er ikke et tilstrekkelig kriterium.",
+        "Dette gjengir skillet mellom teoretisk nytte og empirisk støtte.",
+        "Samhold er ikke tilstrekkelig til å fastslå utfallet."
+      ]
+    }
+  },
+  {
+    "id": "karau1993",
+    "authors": "Steven J. Karau og Kipling D. Williams",
+    "year": 1993,
+    "title": "Social loafing: A meta-analytic review and theoretical integration",
+    "field": "Sosial loffing",
+    "journal": "Journal of Personality and Social Psychology, 65(4), 681–706",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/0022-3514.65.4.681",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Under hvilke betingelser reduserer mennesker individuell innsats når de arbeider kollektivt?",
+    "method": "Metaanalyse av 78 studier og teoretisk integrasjon gjennom en modell for kollektiv innsats.",
+    "finding": "Redusert individuell innsats i kollektive oppgaver forekom på tvers av oppgaver og utvalg. Muligheten for evaluering, forventet innsats fra andre, oppgavens betydning og kulturell kontekst modererte fenomenet.",
+    "limits": "Resultatene betyr ikke at gruppeoppgaver alltid svekker motivasjon eller samlet ytelse. Innsats må skilles fra koordinasjonstap.",
+    "quiz": {
+      "prompt": "Hva skiller sosial loffing fra koordinasjonstap?",
+      "options": [
+        "De er identiske i alle gruppeoppgaver.",
+        "Koordinasjonstap innebærer alltid at ingen forsøker å bidra.",
+        "Sosial loffing gjelder redusert individuell innsats, mens koordinasjonstap kan oppstå selv når alle yter stor innsats."
+      ],
+      "correct": 2,
+      "feedback": [
+        "De beskriver forskjellige mekanismer.",
+        "Koordinasjonsproblemer kan oppstå ved høy innsats.",
+        "Dette skiller motivasjonstap fra organisering av innsats."
+      ]
+    }
+  },
+  {
+    "id": "bond1983",
+    "authors": "Charles F. Bond Jr. og Linda J. Titus",
+    "year": 1983,
+    "title": "Social facilitation: A meta-analysis of 241 studies",
+    "field": "Sosial fasilitering",
+    "journal": "Psychological Bulletin, 94(2), 265–292",
+    "doi": "10.1037/0033-2909.94.2.265",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6356198/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirker andres tilstedeværelse utførelse av enkle og komplekse oppgaver?",
+    "method": "Metaanalyse av 241 studier med nær 24 000 deltakere, inkludert prestasjons- og fysiologiske mål.",
+    "finding": "Andres tilstedeværelse økte hastigheten i enkle oppgaver og reduserte hastighet og nøyaktighet i komplekse oppgaver. Effektene forklarte om lag 0,3–3 prosent av variansen i et typisk eksperiment.",
+    "limits": "Effektene var små. Den observerte forbedringen i nøyaktighet ved enkle oppgaver var sårbar for mulig publikasjonsbias. Individuelle reaksjoner kan variere.",
+    "quiz": {
+      "prompt": "Hvorfor bør sosial fasilitering ikke forstås som at et publikum alltid forbedrer prestasjonen?",
+      "options": [
+        "Fordi virkningen kan variere med oppgavens kompleksitet og hvilket prestasjonsmål som brukes.",
+        "Fordi tilstedeværelse av andre aldri har noen målbar effekt.",
+        "Fordi alle komplekse oppgaver blir enklere med publikum."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjengir moderatorene i metaanalysen.",
+        "Små, men målbare effekter ble funnet.",
+        "Komplekse oppgaver viste tvert imot prestasjonstap i flere mål."
+      ]
+    }
+  },
+  {
+    "id": "stasser1985",
+    "authors": "Garold Stasser og William Titus",
+    "year": 1985,
+    "title": "Pooling of unshared information in group decision making: Biased information sampling during discussion",
+    "field": "Kollektiv beslutningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 48(6), 1467–1478",
+    "doi": "10.1037/0022-3514.48.6.1467",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1985-28037-001",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Klarer grupper å kombinere informasjon som er fordelt ulikt mellom medlemmene?",
+    "method": "Eksperiment med 156 studenter i firepersoners grupper som vurderte tre fiktive kandidater under ulike fordelinger av informasjon.",
+    "finding": "Gruppediskusjonene favoriserte ofte informasjon og kandidater som allerede hadde støtte før diskusjonen, fremfor å samle alle unike opplysninger og identifisere kandidaten som samlet informasjon støttet.",
+    "limits": "Forsøket brukte fiktive kandidater og konsensuskrav. Resultatene kan ikke uten videre generaliseres til alle beslutningsformer.",
+    "quiz": {
+      "prompt": "En gruppe overser viktig informasjon som bare ett medlem kjenner til. Hva illustrerer dette?",
+      "options": [
+        "At felles informasjon alltid er feil.",
+        "Skjev informasjonsdeling, der felles eller preferansestøttende informasjon får mer plass enn unik informasjon.",
+        "At gruppen nødvendigvis mangler relevant kunnskap."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Felles informasjon kan være korrekt, men ufullstendig.",
+        "Dette er mekanismen studien undersøkte.",
+        "Den nødvendige kunnskapen kan være fordelt mellom medlemmene."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
