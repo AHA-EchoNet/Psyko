@@ -185,7 +185,8 @@ for(const [name,engine,options] of [
    await openDirectory(page);
    const beforeKnowledge=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-knowledge]').click();
-   assert.match(await page.locator('#knowledge-count').innerText(),/112 fagoppføringer/);
+   const knowledgeTotal = [['psychology_theories.json','theories'],['psychology_phenomena.json','phenomena'],['cbt_tools.json','tools'],['psykoakademiet.json','modules']].reduce((sum,[file,key])=>sum+require('../data/psychology/'+file)[key].length,0);
+   assert.equal(await page.locator('#knowledge-count').innerText(),knowledgeTotal+' fagoppføringer tilgjengelig');
    await page.locator('[data-knowledge-tutor]').click();
    assert.equal(await page.locator('#tutor-module option').count(),35);
    assert.equal(await page.locator('[data-tutor-mode]').count(),8);
