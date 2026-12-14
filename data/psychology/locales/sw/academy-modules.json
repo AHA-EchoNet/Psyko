@@ -2831,6 +2831,588 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "sorg_dobbelprosessmodell",
+      "title": "Huzuni ya msiba na kujirekebisha kwa muda",
+      "goal": "Kuelewa muundo wa michakato miwili bila kufanya huzuni ya msiba kuwa mfululizo wa hatua za lazima.",
+      "case": "Mtu wa kubuniwa anabadilishana kati ya kumkumbuka rafiki aliyefariki na kutunza ratiba za kila siku. Siku nyingine kumkosa rafiki kunakuwa jambo kuu, siku nyingine shughuli za vitendo.",
+      "questions": [
+        {
+          "prompt": "Ni mtazamo gani unaolingana na muundo wa michakato miwili?",
+          "options": [
+            "Huzuni ya msiba lazima ifuate hatua tano maalumu kila wakati.",
+            "Umakini unaweza kubadilika kati ya msiba na maisha ya kila siku.",
+            "Shughuli za vitendo zinaonyesha kwamba huzuni ya msiba imekwisha."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Muundo huo haudhani mfululizo usiobadilika wa hatua.",
+            "Kubadilishana kati ya kuelekeza umakini kwenye msiba na kujenga upya maisha ni jambo kuu.",
+            "Kuweza kufanya shughuli za vitendo hakuthibitishi kuwa hisia za kumkosa marehemu zimetoweka."
+          ]
+        },
+        {
+          "prompt": "Tunaweza kuhitimisha nini kutokana na mtu huyo kucheka siku moja?",
+          "options": [
+            "Kwamba mtu huyo hana huzuni ya msiba.",
+            "Kwamba kwa uhakika mtu huyo anaficha huzuni yake.",
+            "Kwamba uchunguzi mmoja hauonyeshi uzoefu wote wa mtu huyo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Furaha na huzuni vinaweza kutokea katika kipindi kilekile cha maisha.",
+            "Usemi wa nje hauamui hisia zilizofichika.",
+            "Uchunguzi mmoja hutoa taarifa zenye mipaka."
+          ]
+        },
+        {
+          "prompt": "Muundo huo unapaswa kutumiwaje katika ufundishaji?",
+          "options": [
+            "Kama mtazamo kuhusu utofauti, si kikomo cha muda.",
+            "Kama sharti kwamba kila mtu lazima aitikie kwa namna sawa.",
+            "Kama mtihani unaoamua hatua ya huzuni ya mtu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo unaeleza mchakato unaowezekana, si wajibu.",
+            "Miitikio ya huzuni hutofautiana.",
+            "Muundo huo si mtihani wa aina hiyo wa utambuzi wa kitabibu."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Huzuni ya msiba kama mabadiliko, si ratiba isiyobadilika",
+            "paragraphs": [
+              "Huzuni ya msiba inaweza kujumuisha kumkosa marehemu, kumbukumbu, mabadiliko ya vitendo na miitikio ya kihisia inayobadilika. Miundo ya kihistoria ya hatua za huzuni imeathiri namna huzuni inavyojadiliwa, lakini haipaswi kueleweka kama mfululizo wa lazima kwa wote waliofiwa.",
+              "Kazi ya Kübler-Ross ilitokana na mazungumzo yanayohusiana na kifo na msiba. Baadhi ya miitikio kutambuliwa katika maelezo mengi hakuthibitishi kwamba watu wote hupitia hatua zilezile kwa namna ileile."
+            ]
+          },
+          {
+            "title": "Mielekeo miwili katika muundo wa michakato miwili",
+            "paragraphs": [
+              "Stroebe na Schut wanaeleza mwelekeo unaolenga msiba, ambapo umakini unaweza kuelekezwa kwenye kumbukumbu na kumkosa marehemu, na mwelekeo wa kujenga upya maisha, ambapo majukumu yaliyobadilika na shughuli za kila siku huwa jambo kuu.",
+              "Muundo huo unaruhusu umakini kubadilishana kati ya mielekeo hiyo. Mtu wa kubuniwa anaweza kuzingatia kumbukumbu siku moja na shughuli za vitendo siku nyingine. Huo si lazima uwe mpito kutoka hatua ya awali hadi hatua ya baadaye ya huzuni."
+            ]
+          },
+          {
+            "title": "Muundo huo unaweza kuchunguzwaje?",
+            "paragraphs": [
+              "Mtafiti anaweza kuwafuatilia washiriki kwa muda na kuchunguza jinsi umakini, shughuli na uzoefu unaoripotiwa vinavyobadilika. Ili kufasiri matokeo, ni lazima pia kuzingatia uhusiano na marehemu, mazingira ya msiba na muktadha wa kitamaduni.",
+              "Muundo huo ni mfumo wa kinadharia, si kanuni ya jinsi mtu anavyopaswa kuomboleza. Katika mfano wa ufundishaji tunaweza kujadili maelezo mbadala bila kupanga huzuni kwa madaraja, kutoa utambuzi wa kitabibu au kuagiza matibabu ya mtu binafsi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Mitazamo yote miwili huchunguza jinsi watu wanavyokabiliana na misukosuko mikubwa kwa muda. Yote inahitaji tahadhari kuhusu kujumlisha mkondo wa mtu mmoja kwa kila mtu.",
+        "difference": "Muundo wa michakato miwili unaeleza kubadilishana kati ya shughuli zinazolenga msiba na zinazolenga kujenga upya maisha. Utafiti wa ustahimilivu huchunguza urekebishaji kwa kuzingatia hatari, vipindi vya muda na mambo ya ulinzi yaliyofafanuliwa.",
+        "synthesis": "Watafiti wanaweza kuchunguza jinsi rasilimali za vitendo na msaada wa kijamii zinavyohusiana na uwezekano wa kufanya shughuli mbalimbali baada ya msiba. Utendaji mzuri katika eneo moja hauondoi hisia za kumkosa marehemu au matatizo katika eneo jingine.",
+        "question": "Mtu wa kubuniwa anarejea kazini huku akiendelea kumkosa marehemu sana. Je, uchunguzi huu hauendani na miundo hiyo?",
+        "model_answer": "Hapana. Muundo wa michakato miwili unaruhusu kubadilishana kati ya mwelekeo unaolenga msiba na ule wa kujenga upya maisha, na utafiti wa ustahimilivu hutofautisha maeneo mbalimbali ya urekebishaji. Uchunguzi mmoja hautoi tathmini kamili."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Pande mbili za maisha ya kila siku",
+        "stages": [
+          {
+            "evidence": "Shajara ya kubuniwa inaeleza kubadilishana kati ya kumbukumbu na shughuli za vitendo baada ya msiba.",
+            "prompt": "Data hizo zinachanganuliwaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Chunguza mwelekeo unaolenga msiba na ule wa kujenga upya maisha.",
+                "feedback": "Hii inatumia muundo wa michakato miwili bila kuweka ratiba ya huzuni."
+              },
+              {
+                "label": "Weka kila siku katika hatua ya lazima.",
+                "feedback": "Muundo hauelezi mfululizo wa lazima."
+              },
+              {
+                "label": "Tumia kazi kama kipimo cha kutokuwepo kwa huzuni.",
+                "feedback": "Utendaji na kumkosa marehemu vinaweza kuwepo kwa wakati mmoja."
+              }
+            ]
+          },
+          {
+            "evidence": "Mshiriki mwingine wa kubuniwa ana mpangilio tofauti wa shughuli, lakini pia anaeleza hisia za kumkosa marehemu.",
+            "prompt": "Mwanafunzi anapaswa kufanya nini?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Hitimisha kwamba mtu huyo anaomboleza vibaya.",
+                "feedback": "Hakuna mkondo mmoja wa jumla ambao wote wanapaswa kufuata."
+              },
+              {
+                "label": "Chunguza uhusiano, hali na utofauti bila kupanga watu kwa madaraja.",
+                "feedback": "Hii inaheshimu mipaka ya muundo na tofauti za hali."
+              },
+              {
+                "label": "Wape wote utambuzi uleule wa kitabibu.",
+                "feedback": "Maandishi ya shajara hayatoi msingi wa uainishaji wa kitabibu."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni vipengele gani tofauti vya maisha ya kila siku ninavyoeleza bila kuvipanga kwa madaraja?",
+          "Ni hali gani za vitendo na za kimahusiano zinazoweza kuwa muhimu kwa utofauti huo?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sorg_transfer_01",
+          "prompt": "Katika simulizi la kubuniwa, mtu aliyefiwa anabadilishana kati ya kumkumbuka marehemu na kushughulikia mambo ya vitendo. Ni uelewa gani unaofaa?",
+          "options": [
+            "Shughuli za vitendo zinaonyesha kuwa huzuni imekwisha.",
+            "Kubadilishana kati ya mwelekeo unaolenga msiba na kujenga upya maisha kunaweza kuwa sehemu ya urekebishaji.",
+            "Urekebishaji lazima ufuate mfululizo wa hatua usiobadilika unaotumika kwa wote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Kubadilishana kati ya mwelekeo unaolenga msiba na kujenga upya maisha kunaweza kuwa sehemu ya urekebishaji.",
+            "Sahihi. Kubadilishana kati ya mwelekeo unaolenga msiba na kujenga upya maisha kunaweza kuwa sehemu ya urekebishaji. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Kubadilishana kati ya mwelekeo unaolenga msiba na kujenga upya maisha kunaweza kuwa sehemu ya urekebishaji."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_transfer_02",
+          "prompt": "Mtu wa kubuniwa aliyefiwa anatumia siku kupanga ratiba mpya za vitendo. Hili linaweza kuelezwa vipi katika muundo wa michakato miwili?",
+          "options": [
+            "Kama hatua ya mwisho katika mfululizo wa lazima wa huzuni.",
+            "Kama mwelekeo wa kujenga upya maisha, bila kumaanisha kuwa mwelekeo unaolenga msiba umekwisha.",
+            "Kama ushahidi kwamba mtu huyo ameacha kumkosa marehemu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Mabadiliko ya vitendo yanaweza kuwa sehemu ya mwelekeo wa kujenga upya maisha, na mielekeo inaweza kubadilishana.",
+            "Mabadiliko ya vitendo yanaweza kuwa sehemu ya mwelekeo wa kujenga upya maisha, na mielekeo inaweza kubadilishana.",
+            "Pitia tena tofauti hiyo. Mabadiliko ya vitendo yanaweza kuwa sehemu ya mwelekeo wa kujenga upya maisha, na mielekeo inaweza kubadilishana."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sorg_critical_01",
+          "prompt": "Utafiti unapima huzuni kwa wakati mmoja tu na unaeleza kuwa wote wanafuata mfululizo mmoja wa hatua. Ni pingamizi gani linalofaa zaidi?",
+          "options": [
+            "Kundi kubwa zaidi lililopimwa wakati uleule litathibitisha peke yake mikondo ya watu binafsi.",
+            "Mfululizo usiobadilika wa wakati unahitajika ili kuwalinganisha washiriki kisayansi.",
+            "Kipimo kimoja hakiwezi kufafanua kubadilishana au maendeleo; uchunguzi unaorudiwa unahitajika."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Mtazamo wa michakato miwili unaruhusu utofauti kwa muda, ambao utafiti wa wakati mmoja hauwezi kuonyesha.",
+            "Pitia tena kikwazo cha utafiti. Mtazamo wa michakato miwili unaruhusu utofauti kwa muda, ambao utafiti wa wakati mmoja hauwezi kuonyesha.",
+            "Mtazamo wa michakato miwili unaruhusu utofauti kwa muda, ambao utafiti wa wakati mmoja hauwezi kuonyesha."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_02",
+          "prompt": "Mtafiti anaona kuwa katika siku moja ya upimaji washiriki wanazingatia shughuli za vitendo zaidi kuliko kumkosa marehemu. Je, hilo linaweza kuonyesha kwamba wameacha hatua inayolenga msiba?",
+          "options": [
+            "Ndiyo, shughuli za vitendo zinathibitisha kuwa hatua ya awali imekwisha.",
+            "Ndiyo, ikiwa wengi wa washiriki wanafanya shughuli za vitendo.",
+            "Hapana, utafiti unahitaji vipimo vinavyorudiwa ili kuchunguza uwezekano wa kubadilishana kati ya mielekeo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Shughuli za vitendo haziondoi uwezekano wa kuelekeza umakini kwenye msiba baadaye.",
+            "Muundo wa kundi hauthibitishi mfululizo wa hatua za mtu binafsi.",
+            "Muundo wa michakato miwili unaruhusu kubadilishana; wakati mmoja hauonyeshi mkondo mzima."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_critical_03",
+          "prompt": "Makundi mawili ya watu waliofiwa yanaeleza mikondo tofauti ya huzuni. Makundi hayo pia yanatofautiana katika mazingira ya msiba na muktadha wa kitamaduni. Ni uchambuzi gani unaoweza kutetewa?",
+          "options": [
+            "Chunguza tofauti za muktadha na mikondo ya watu binafsi kabla ya kuhusisha tofauti hizo na utaratibu mmoja wa kinadharia.",
+            "Panga makundi kwa kiwango ambacho yanaomboleza kwa usahihi.",
+            "Eleza tofauti zote kwa muundo mmoja usiobadilika wa hatua bila kuchunguza mazingira."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mazingira ya msiba na muktadha wa kitamaduni ni maelezo mbadala yanayofaa.",
+            "Miundo ya huzuni si kanuni za kimaadili za jinsi watu wanavyopaswa kuomboleza.",
+            "Muundo wa hatua pekee hauamui nini kinachoeleza utofauti."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sorg_comparison_01",
+          "prompt": "Mtu anabadilishana kati ya kumbukumbu za msiba na shughuli za vitendo. Wakati huohuo utendaji kazini na katika mahusiano unachunguzwa kwa muda. Miundo hiyo inatofautianaje?",
+          "options": [
+            "Yote inahitaji hisia za kumkosa marehemu zitoweke kabla ya utendaji wa vitendo kuboreka.",
+            "Muundo wa michakato miwili unafafanua kubadilishana kati ya mielekeo, huku utafiti wa ustahimilivu ukichunguza mikondo iliyofafanuliwa ya urekebishaji.",
+            "Utafiti wa ustahimilivu unaondoa haja ya kuchunguza utofauti wa miitikio ya huzuni."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Muundo wala mfano hauhitaji mfululizo huo usiobadilika.",
+            "Miundo hiyo ina maswali tofauti ya utafiti ambayo kwa sehemu yanaingiliana.",
+            "Vipimo vya urekebishaji havitoi maelezo kamili ya uzoefu wa huzuni."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_02",
+          "prompt": "Utafiti wa shajara unaonyesha kubadilishana mara kwa mara kati ya shughuli zinazolenga msiba na shughuli za vitendo, lakini hakuna tofauti dhahiri katika utendaji shuleni au kazini wakati wa ufuatiliaji. Ni hitimisho gani lililo sahihi zaidi?",
+          "options": [
+            "Shajara inafafanua kubadilishana katika muundo wa michakato miwili, huku matokeo yaliyopimwa ya urekebishaji hayaonyeshi tofauti inayolingana.",
+            "Kubadilishana kati ya mielekeo lazima kuthibitishe utendaji bora katika maeneo yote.",
+            "Kutokuwepo kwa tofauti ya utendaji kunabatilisha kwamba washiriki walibadilishana kati ya shughuli."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mwelekeo na matokeo ya urekebishaji ni vipimo tofauti vya utafiti.",
+            "Mpangilio wa shughuli pekee si kipimo cha urekebishaji wa jumla.",
+            "Uchunguzi wa shajara unaweza kuwa muhimu bila kutegemea matokeo ya baadaye."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sorg_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza jinsi upatikanaji wa msaada wa vitendo unavyoweza kuhusiana na kubadilishana kati ya mielekeo ya huzuni na utendaji wa baadaye. Ni muunganiko gani unaofaa?",
+          "options": [
+            "Panga washiriki kulingana na kasi wanayoacha kuzungumzia msiba.",
+            "Fuatilia rasilimali za msaada, shughuli zinazolenga msiba na kujenga upya maisha, na matokeo yaliyofafanuliwa ya urekebishaji kwa muda.",
+            "Tumia idadi ya shughuli za vitendo kama kipimo pekee cha msaada na urekebishaji."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Miundo hiyo haiagizi kwamba hisia za kumkosa marehemu lazima ziishe kwa mfululizo fulani.",
+            "Miundo inaweza kuunganishwa kupitia dhana tete zinazoweza kupimwa kuhusu rasilimali, shughuli na matokeo.",
+            "Shughuli zilizokamilishwa si sawa na msaada unaopatikana au utendaji."
+          ],
+          "source_module_id": "fordypning_sorg",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_allianse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "terapeutisk_allianse_og_terapirom",
+      "title": "Ushirikiano wa kimatibabu na kufanya kazi pamoja",
+      "goal": "Kutofautisha uhusiano, malengo na majukumu na madai kuhusu ufanisi wa matibabu uliothibitishwa.",
+      "case": "Katika data za utafiti wa kubuniwa, wateja wanaripoti kuhusu ushirikiano na mtaalamu wa matibabu na kuhusu mabadiliko wakati wa matibabu.",
+      "questions": [
+        {
+          "prompt": "Ni vipengele gani muhimu katika dhana ya ushirikiano wa kimatibabu?",
+          "options": [
+            "Mpangilio wa chumba pekee.",
+            "Idadi ya mazungumzo pekee.",
+            "Ushirikiano kuhusu malengo, majukumu na uhusiano kati ya watu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chumba pekee hakielezi ushirikiano.",
+            "Idadi ya mikutano haielezi jinsi ushirikiano unavyohisiwa.",
+            "Malengo, majukumu na uhusiano ni sehemu za muundo wa Bordin."
+          ]
+        },
+        {
+          "prompt": "Uhusiano kati ya ushirikiano wa kimatibabu na matokeo hauthibitishi nini?",
+          "options": [
+            "Kwamba ushirikiano pekee ulisababisha mabadiliko.",
+            "Kwamba watafiti wanaweza kueleza jinsi vipimo vinavyobadilika pamoja.",
+            "Kwamba uhusiano huo unaweza kuchunguzwa zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kubadilika pamoja pekee hakuthibitishi usababishaji.",
+            "Kubadilika pamoja kunaweza kuelezwa katika data.",
+            "Inawezekana kuchunguza maelezo mbadala."
+          ]
+        },
+        {
+          "prompt": "Tunahitaji nini ili kuelewa uzoefu wa mteja fulani?",
+          "options": [
+            "Picha ya chumba cha matibabu pekee.",
+            "Taarifa zinazofaa kuhusu ushirikiano na uzoefu wa mteja mwenyewe.",
+            "Dhana kwamba wateja wote wana uzoefu uleule."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Picha ya chumba haitoi ufahamu wa uzoefu wa kimahusiano.",
+            "Mtazamo wa mteja ni muhimu kuelewa ushirikiano huo mahsusi.",
+            "Uzoefu hutofautiana na haupaswi kudhaniwa kuwa sawa."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kufanya kazi pamoja katika uhusiano wa kitaaluma",
+            "paragraphs": [
+              "Ushirikiano wa kimatibabu unaeleza ubora wa kufanya kazi pamoja kuhusu matibabu. Msisitizo wa Rogers juu ya uelewa wa hisia za mwingine na kukubalika, na maelezo ya Bordin kuhusu ushirikiano wa kazi, ni mitazamo inayohusiana, lakini dhana hizo hazipaswi kuchukuliwa kuwa sawa.",
+              "Bordin anatofautisha makubaliano kuhusu malengo, makubaliano kuhusu majukumu na uhusiano kati ya watu. Kwa hiyo mazungumzo ya kirafiki pekee si lazima yawe sawa na ushirikiano unaofanya kazi vizuri kuhusu kile ambacho matibabu yanapaswa kufanikisha."
+            ]
+          },
+          {
+            "title": "Mitazamo tofauti kuhusu ushirikiano wa kimatibabu",
+            "paragraphs": [
+              "Mteja, mtaalamu wa tiba na mtazamaji huru wanaweza kueleza mazungumzo kwa namna tofauti. Kwa hiyo utafiti wa ushirikiano wa kimatibabu lazima uweke wazi ni nani anayetathmini, tathmini inafanywa lini, na ni vipengele gani vya ushirikiano ambavyo chombo kinajaribu kupima.",
+              "Katika mfano wa kubuniwa pande zote mbili zinaweza kukubaliana kuhusu lengo, lakini zikatofautiana kuhusu namna ya kufanya kazi. Hili linaonyesha kwa nini malengo na majukumu ni tofauti katika uchambuzi, na kwa nini kutazama chumba pekee hakuamui jinsi ushirikiano unavyohisiwa."
+            ]
+          },
+          {
+            "title": "Uhusiano si maelezo ya kisababishi yaliyokamilika",
+            "paragraphs": [
+              "Uchanganuzi wa pamoja wa tafiti wa Flückiger na wenzake ulichunguza uhusiano kati ya ushirikiano wa kimatibabu na matokeo ya matibabu. Kubadilika pamoja kwa mwelekeo chanya kunaweza kuendana na wazo kuwa ushirikiano una umuhimu, lakini pia na uwezekano kuwa nafuu ya mapema inaathiri tathmini za baadaye za ushirikiano.",
+              "Kazi ya kitaaluma ni kupendekeza vipimo katika nyakati kadhaa na kujadili maelezo mbadala. Matini hii ya ufundishaji haipaswi kutumiwa kumtathmini mtaalamu halisi wa tiba au mteja kutokana na uchunguzi mfupi, wala kuchagua matibabu ya mtu binafsi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_terapi",
+        "shared": "Mitazamo yote miwili inafaa kwa utafiti wa tiba ya kisaikolojia na inaweza kuchunguzwa kupitia uzoefu wa wagonjwa, ushirikiano na matokeo ya matibabu.",
+        "difference": "Tiba ya utambuzi inaeleza miundo na mbinu maalumu za matibabu. Ushirikiano wa kimatibabu unaeleza kufanya kazi pamoja kuhusu malengo, majukumu na uhusiano, pia katika mikabala tofauti ya tiba.",
+        "synthesis": "Utafiti unaweza kuchunguza kama ushirikiano kuhusu majukumu unahusiana na ushiriki katika mpango maalumu wa matibabu. Hiyo ni dhana tete kuhusu mwingiliano, si ushahidi kwamba ushirikiano au mbinu pekee inaeleza matokeo.",
+        "question": "Alama ya ushirikiano wa kimatibabu na matokeo ya matibabu vinaboreka wakati mmoja. Mtafiti anawezaje kuchunguza mielekeo inayowezekana ya usababishaji?",
+        "model_answer": "Pima ushirikiano na matokeo mara kadhaa, chunguza kama badiliko katika kimoja linatangulia jingine, na tathmini nafuu ya mapema pamoja na maelezo mengine. Mpangilio wa matukio kwa muda pekee pia hautoshi kuthibitisha usababishaji."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kufanya kazi pamoja kuhusu matibabu",
+        "stages": [
+          {
+            "evidence": "Katika data za kubuniwa, wateja na wataalamu wa matibabu wanakubaliana kuhusu malengo lakini wanatofautiana kuhusu majukumu.",
+            "prompt": "Ni nini kinachopaswa kupimwa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Jinsi mazungumzo yalivyokuwa ya kirafiki pekee.",
+                "feedback": "Uhusiano, malengo na majukumu ya kazi ni vipengele tofauti vya ushirikiano."
+              },
+              {
+                "label": "Tathmini ya mtaalamu wa tiba pekee.",
+                "feedback": "Mtazamo wa mteja unaweza kutoa taarifa nyingine muhimu."
+              },
+              {
+                "label": "Malengo, majukumu na uhusiano kutoka mitazamo kadhaa.",
+                "feedback": "Hii inatoa msingi unaotofautisha vipengele vya kuchunguza ushirikiano."
+              }
+            ]
+          },
+          {
+            "evidence": "Alama ya ushirikiano wa kimatibabu inapanda baada ya nafuu ya mapema katika utafiti.",
+            "prompt": "Ni nini kisichoweza kuthibitishwa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Kwamba ushirikiano pekee ulisababisha nafuu.",
+                "feedback": "Nafuu ya mapema inaweza kuathiri ushirikiano; utaratibu unaohusika unahitaji uchunguzi wake."
+              },
+              {
+                "label": "Kwamba vipimo vilifanywa kwa mfululizo fulani.",
+                "feedback": "Mpangilio wa matukio kwa muda umetolewa, lakini si ushahidi wa usababishaji."
+              },
+              {
+                "label": "Kwamba washiriki waliripoti mabadiliko.",
+                "feedback": "Hilo linaonekana katika data za kubuniwa."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ninawezaje kutofautisha makubaliano kuhusu malengo, majukumu ya kazi na uhusiano?",
+          "Ni taarifa gani zinazokosekana nikijua tathmini ya upande mmoja pekee kuhusu ushirikiano?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_allianse_transfer_01",
+          "prompt": "Utafiti unaona kuwa ushirikiano mzuri kuhusu malengo na majukumu unahusiana na nafuu ya baadaye. Ni hitimisho gani linaloweza kutetewa?",
+          "options": [
+            "Kwa hiyo imethibitishwa kuwa ushirikiano ndio jambo pekee lenye athari.",
+            "Nafuu inaonyesha kuwa washiriki wote walihisi ubora uleule wa uhusiano.",
+            "Uhusiano huo ni muhimu, lakini pekee hauamui mwelekeo wa usababishaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Uhusiano huo ni muhimu, lakini pekee hauamui mwelekeo wa usababishaji.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Uhusiano huo ni muhimu, lakini pekee hauamui mwelekeo wa usababishaji.",
+            "Sahihi. Uhusiano huo ni muhimu, lakini pekee hauamui mwelekeo wa usababishaji. Hii inatumia kanuni ya lengo la moduli."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_transfer_02",
+          "prompt": "Katika mkondo wa matibabu wa kubuniwa pande zote zinakubaliana kuhusu lengo linalotakiwa, lakini zinatofautiana kuhusu namna ya kufanya kazi. Ni tofauti gani inayoonyeshwa?",
+          "options": [
+            "Makubaliano kuhusu malengo pia yanathibitisha makubaliano kuhusu majukumu.",
+            "Uhusiano wa kirafiki hufanya kutokubaliana kuhusu majukumu kusiwe na umuhimu wa kitaaluma.",
+            "Makubaliano kuhusu malengo na makubaliano kuhusu majukumu ni vipengele tofauti vya ushirikiano wa kimatibabu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Muundo wa Bordin hutofautisha malengo, majukumu na uhusiano kati ya watu. Vinaweza kutathminiwa kando.",
+            "Pitia tena tofauti hiyo. Muundo wa Bordin hutofautisha malengo, majukumu na uhusiano kati ya watu. Vinaweza kutathminiwa kando.",
+            "Muundo wa Bordin hutofautisha malengo, majukumu na uhusiano kati ya watu. Vinaweza kutathminiwa kando."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_allianse_critical_01",
+          "prompt": "Wateja wanaohisi ushirikiano mzuri pia wanaripoti nafuu ya mapema. Ni uchambuzi gani unaohoji dai kwamba ushirikiano pekee ulisababisha nafuu?",
+          "options": [
+            "Chunguza kama nafuu ya mapema inaweza kuathiri ushirikiano na udhibiti mambo muhimu yanayoweza kueleza yote mawili.",
+            "Pima ushirikiano mwishoni mwa matibabu na uchukulie mpangilio wa matukio kwa muda kuwa umeamuliwa.",
+            "Bakiza wateja waliopata nafuu pekee na linganisha alama zao za ushirikiano."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mwelekeo wa kinyume wa usababishaji na sababu za pamoja vinaweza kueleza uhusiano huo.",
+            "Pitia tena kikwazo cha utafiti. Mwelekeo wa kinyume wa usababishaji na sababu za pamoja vinaweza kueleza uhusiano huo.",
+            "Pitia tena kikwazo cha utafiti. Mwelekeo wa kinyume wa usababishaji na sababu za pamoja vinaweza kueleza uhusiano huo."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_02",
+          "prompt": "Mtaalamu wa tiba na mteja wanatathmini ushirikiano kwa namna tofauti sana. Mtafiti anapaswa kushughulikiaje tathmini hizo?",
+          "options": [
+            "Tumia tathmini ya mtaalamu wa tiba kama jibu sahihi moja kwa moja.",
+            "Zihifadhi kama mitazamo tofauti na uchunguze ni vipengele gani vya ushirikiano vinavyopimwa.",
+            "Kokotoa wastani na udhani kwamba kutokubaliana kumeelezwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Wadhifa wa kitaaluma hauhakikishi kwamba tathmini ya mtaalamu inaeleza uzoefu wa mteja.",
+            "Mtazamo wa mtathmini na vipengele vya ushirikiano ni maswali tofauti ya utafiti.",
+            "Wastani unaweza kuficha asili ya kutokubaliana."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_critical_03",
+          "prompt": "Chombo cha kupima ushirikiano kinapima tu jinsi mazungumzo yanavyohisiwa kuwa ya kirafiki. Watafiti wanataka kuchunguza ushirikiano wa kazi wa Bordin. Ni nini kinachopaswa kuongezwa kwenye chombo hicho?",
+          "options": [
+            "Matoleo zaidi ya swali lilelile kuhusu urafiki kama nyongeza pekee.",
+            "Matokeo ya matibabu kama mbadala wa viashiria vyote vya ushirikiano.",
+            "Viashiria vya makubaliano kuhusu malengo ya matibabu na majukumu ya kazi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Maswali zaidi yanayofanana si lazima yajumuishe vipengele vingine.",
+            "Matokeo na ushirikiano ni dhana tofauti.",
+            "Muundo wa Bordin unajumuisha uhusiano, malengo na majukumu kama vipengele tofauti."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_allianse_comparison_01",
+          "prompt": "Utafiti wa tiba ya utambuzi unapima utekelezaji wa majukumu ya matibabu na ushirikiano kuhusu malengo. Ni tofauti gani ya kiuchambuzi iliyo muhimu?",
+          "options": [
+            "Ushirikiano mzuri pekee unathibitisha athari za mbinu zote za utambuzi.",
+            "Tiba ya utambuzi inamaanisha kwamba ushirikiano kuhusu malengo hauna umuhimu wa kitaaluma.",
+            "Tiba ya utambuzi inaeleza miundo na mbinu za matibabu, huku dhana ya ushirikiano ikieleza kufanya kazi pamoja, pia katika mikabala tofauti ya tiba."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Alama ya ushirikiano haithibitishi athari ya mbinu maalumu.",
+            "Ushirikiano unaweza pia kuwa muhimu katika tiba ya utambuzi.",
+            "Mbinu na ushirikiano vinaweza kuchunguzwa kama mambo tofauti yanayoweza kuingiliana."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_02",
+          "prompt": "Katika jaribio la matibabu, mbinu ya utambuzi inabadilisha kipimo maalumu cha mawazo, huku alama za ushirikiano zikiwa karibu sawa kati ya makundi. Ni hitimisho gani lenye mipaka?",
+          "options": [
+            "Kwa hiyo ushirikiano hauna umuhimu katika aina yoyote ya tiba.",
+            "Badiliko katika kipimo cha mawazo linathibitisha kwamba ushirikiano ndio uliosababisha nafuu.",
+            "Tofauti imeonekana katika kipimo cha mawazo lakini si tofauti inayolingana kati ya makundi katika ushirikiano uliopimwa; utaratibu unaosababisha athari ya jumla bado haujaamuliwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kutokuwepo kwa tofauti kati ya makundi hakuondoi umuhimu wa ushirikiano katika uchambuzi mwingine.",
+            "Badiliko la maudhui ya mawazo halitambui moja kwa moja utaratibu wa ushirikiano.",
+            "Vipimo vinaweza kutofautisha baadhi ya matokeo yanayohusiana na mbinu na kipengele cha ushirikiano."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_allianse_comparison_03",
+          "prompt": "Dhana tete inasema kuwa makubaliano kuhusu majukumu ya matibabu yanaweza kuchangia utekelezaji wa mazoezi ya utambuzi na hivyo kuathiri matokeo. Ni uchunguzi gani unaoweza kufafanua uhusiano huu?",
+          "options": [
+            "Pima makubaliano kuhusu majukumu, utekelezaji halisi na matokeo katika nyakati kadhaa, kwa kuzingatia nafuu ya mapema na maelezo mengine.",
+            "Tumia idadi ya mazoezi yaliyokamilishwa kama kipimo kamili cha ushirikiano na athari za matibabu.",
+            "Pima ushirikiano baada ya matibabu kuisha tu na udhani ulitangulia mabadiliko yote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muunganiko huo unatofautisha ushirikiano wa kimahusiano, utekelezaji wa mbinu na matokeo, na unawezesha kupima taratibu zinazohusika.",
+            "Marudio ya mazoezi pekee hayaelezi ushirikiano wala matokeo.",
+            "Kipimo cha mwisho hakithibitishi mpangilio wa matukio kwa muda unaohitajika."
+          ],
+          "source_module_id": "fordypning_allianse",
+          "target_theory": "kognitiv_terapi",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
