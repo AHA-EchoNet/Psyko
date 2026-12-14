@@ -2248,6 +2248,589 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_motivasjon",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "selvbestemmelsesteori",
+      "title": "Motisha na kujitawala",
+      "goal": "Kutofautisha sababu mbalimbali za kutenda na kuchunguza umuhimu wa mazingira ya ujifunzaji.",
+      "case": "Wanafunzi watatu wa kubuniwa wanafanya kazi ileile: mmoja ili kupata zawadi, mwingine kwa sababu mada ni muhimu kwake, na mwingine kwa sababu anaogopa kukosolewa.",
+      "questions": [
+        {
+          "prompt": "Tofauti kati ya sababu za wanafunzi hawa inaonyesha nini?",
+          "options": [
+            "Wote wana motisha inayofanana kabisa.",
+            "Zawadi za nje pekee ndizo zinazoweza kuhamasisha.",
+            "Kitendo kilekile kinaweza kuwa na misingi tofauti ya motisha."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kitendo sawa hakimaanishi sababu sawa.",
+            "Motisha inaweza pia kuhusishwa na shauku binafsi au umuhimu unaotambuliwa.",
+            "Nadharia ya kujitawala huchunguza, miongoni mwa mambo mengine, kwa nini vitendo vinafanywa."
+          ]
+        },
+        {
+          "prompt": "Uhuru wa kujiamulia si sawa na nini?",
+          "options": [
+            "Kutokuwepo kwa kanuni zote.",
+            "Uwezekano wa kuhisi kwamba uchaguzi umefanywa kwa hiari.",
+            "Kipengele muhimu cha motisha."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uhuru wa kujiamulia unaweza kuwepo ndani ya mipaka iliyo wazi.",
+            "Hisia ya kujitawala ni muhimu.",
+            "Uhuru wa kujiamulia ni dhana kuu katika nadharia hiyo."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachohitaji kuchunguzwa kabla ya kutoa hitimisho kuhusu athari ya zawadi?",
+          "options": [
+            "Bei ya zawadi pekee.",
+            "Kazi, mazingira ya ujifunzaji na jinsi zawadi inavyotumiwa.",
+            "Kama wanafunzi wana umri unaolingana, bila kuzingatia jambo jingine."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Bei pekee inaeleza kidogo kuhusu motisha.",
+            "Athari ya zawadi lazima ieleweke katika muktadha wake.",
+            "Umri pekee haujumuishi masharti yote muhimu."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kwa nini tunafanya tunachofanya?",
+            "paragraphs": [
+              "Nadharia ya kujitawala hutofautisha nguvu ya motisha na ubora wake. Mtu anaweza kufanya kazi kwa bidii kwa sababu ya shauku, kwa sababu anaona kazi ina maana, au kwa sababu anatarajia zawadi au mwitikio mbaya iwapo hatafanya kazi hiyo.",
+              "Kwa hiyo motisha ya nje si kundi moja lenye sifa zinazofanana. Shughuli isiyofurahisha yenyewe bado inaweza kuonekana kuwa imechaguliwa kwa hiari ikiwa mtu anatambua umuhimu wake."
+            ]
+          },
+          {
+            "title": "Mahitaji matatu katika nadharia",
+            "paragraphs": [
+              "Uhuru wa kujiamulia unamaanisha kuhisi kuwa vitendo ni vya hiari yako, umahiri ni kuhisi kuwa unaweza kumudu changamoto zinazohusika, na hisia ya kuwa sehemu ya jamii ni kuhisi uhusiano na wengine. Nadharia ya kujitawala huchunguza jinsi hali za mazingira zinavyoweza kusaidia au kuzuia utimizaji wa mahitaji hayo.",
+              "Muundo wenye mipaka iliyo wazi unaweza kuwepo pamoja na uhuru wa kujiamulia. Katika ufundishaji, mwalimu anaweza kueleza sababu za mahitaji na kutoa nafasi ya kuchagua ndani ya mipaka hiyo. Hata hivyo, nadharia haitoi mwongozo unaofanya kazi kwa namna sawa kwa kila mwanafunzi."
+            ]
+          },
+          {
+            "title": "Chunguza tofauti kati ya wanafunzi",
+            "paragraphs": [
+              "Wanafunzi watatu wa kubuniwa wanakamilisha kazi ileile kwa sababu tofauti. Hatuwezi kuamua ubora wa motisha kwa kurekodi tu kwamba wote wamewasilisha kazi. Uchunguzi lazima pia ufafanue jinsi wanafunzi wanavyohisi kuhusu kazi na mazingira yake.",
+              "Utafiti kuhusu zawadi na usaidizi wa mahitaji unahusisha kazi, vipimo na miundo mbalimbali ya utafiti. Tofautisha kile utafiti wenye udhibiti unaweza kueleza kuhusu sharti maalumu na kile dodoso linaweza kueleza kuhusu mahusiano shuleni."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Mitazamo yote miwili huchunguza kwa nini watu wanaweza kushiriki katika kazi na jinsi uzoefu na mazingira ya ujifunzaji yanavyoweza kuwa muhimu.",
+        "difference": "Imani katika uwezo wa kutekeleza kazi inaeleza matarajio ya kuweza kufanya kitendo maalumu. Nadharia ya kujitawala huchunguza ubora wa motisha na, miongoni mwa mambo mengine, hisia ya uhuru wa kujiamulia, umahiri na kuwa sehemu ya jamii.",
+        "synthesis": "Mwanafunzi anaweza kuamini kuwa ataweza kufanya kazi lakini akahisi kwamba anaifanya kwa shinikizo. Mwingine anaweza kuhisi kuwa amechagua kazi kwa hiari lakini akawa na shaka kuhusu stadi zake. Mitazamo hiyo inaweza kutofautisha hali hizi.",
+        "question": "Ni maswali gani mawili yanayoweza kumsaidia mtafiti kutofautisha imani katika uwezo wa kutekeleza kazi na uhuru wa kujiamulia unaotambuliwa?",
+        "model_answer": "Uliza kando kama mshiriki anatarajia kumudu kazi maalumu na kama anahisi kwamba uamuzi wa kuifanya ni wake mwenyewe. Hakuna jibu moja linalotosha kupima kipengele kingine."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Uchaguzi au zawadi?",
+        "stages": [
+          {
+            "evidence": "Kozi inaanzisha uchaguzi wa mada wakati huohuo inapoanzisha zawadi kwa kushiriki.",
+            "prompt": "Utachunguzaje ubora wa motisha?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Hesabu kazi zilizowasilishwa pekee.",
+                "feedback": "Utekelezaji sawa unaweza kuwa na sababu tofauti."
+              },
+              {
+                "label": "Uliza tu kama wanafunzi wanapenda zawadi.",
+                "feedback": "Hilo halipimi hisia ya kujitawala wala umahiri."
+              },
+              {
+                "label": "Badilisha zawadi na nafasi ya kuchagua kando; pima sababu za kushiriki.",
+                "feedback": "Hii inaweza kutenganisha masharti ya motisha na ushiriki unaoonekana."
+              }
+            ]
+          },
+          {
+            "evidence": "Ushiriki ni mkubwa katika makundi yote mawili, lakini sababu zinatofautiana.",
+            "prompt": "Hili linafasiriwaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Kitendo kilekile kinaweza kuwa na misingi tofauti ya motisha.",
+                "feedback": "Ubora wa motisha lazima uchunguzwe pamoja na kiasi cha shughuli."
+              },
+              {
+                "label": "Wote wana motisha ya ndani.",
+                "feedback": "Ushiriki mkubwa hauonyeshi aina ya motisha."
+              },
+              {
+                "label": "Zawadi daima zina madhara.",
+                "feedback": "Jaribio halithibitishi athari ya zawadi inayotumika katika hali zote."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni nini kilichokuwa muhimu kuhusu kazi hiyo, bila kujali kama ilikuwa ya kuvutia?",
+          "Uhuru wa kuchagua, msaada na umahiri unaotambuliwa vinaweza kuwa na umuhimu gani?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_motivasjon_transfer_01",
+          "prompt": "Wanafunzi wawili wanafanya mazoezi kwa kiwango sawa; mmoja anaona kazi inavutia, mwingine anataka kupata zawadi. Hili linaonyesha nini?",
+          "options": [
+            "Mazoezi sawa yanaonyesha kwamba motisha ni ileile.",
+            "Zawadi daima inaondoa shauku kwa kazi.",
+            "Tabia sawa inaweza kuwa na misingi tofauti ya motisha."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano. Tabia sawa inaweza kuwa na misingi tofauti ya motisha.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano. Tabia sawa inaweza kuwa na misingi tofauti ya motisha.",
+            "Sahihi. Tabia sawa inaweza kuwa na misingi tofauti ya motisha. Hii inatumia kanuni ya lengo la moduli."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_transfer_02",
+          "prompt": "Mwanafunzi anafanya mazoezi ya kazi isiyovutia sana kwa sababu yeye mwenyewe anatambua thamani yake. Hili linaonyesha nini?",
+          "options": [
+            "Shughuli zote zisizofurahisha lazima ziongozwe na shinikizo la nje.",
+            "Kujitawala kunamaanisha kwamba shughuli ina motisha ya ndani katika kila hali.",
+            "Motisha ya nje inaweza kuwa ya hiari zaidi wakati shughuli inaonekana kuwa na maana."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Nadharia ya kujitawala hutofautisha aina mbalimbali za motisha ya nje na shauku kwa shughuli yenyewe.",
+            "Pitia tena tofauti hiyo. Nadharia ya kujitawala hutofautisha aina mbalimbali za motisha ya nje na shauku kwa shughuli yenyewe.",
+            "Nadharia ya kujitawala hutofautisha aina mbalimbali za motisha ya nje na shauku kwa shughuli yenyewe."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_motivasjon_critical_01",
+          "prompt": "Shule inaanzisha zawadi na ushiriki mkubwa zaidi wa wanafunzi katika maamuzi kwa wakati mmoja. Shauku inaongezeka. Mtafiti anawezaje kutenganisha maelezo hayo?",
+          "options": [
+            "Badilisha zawadi na ushiriki katika maamuzi kando, na pima shauku pamoja na ushiriki halisi.",
+            "Husisha mabadiliko na zawadi kwa sababu ni rahisi kuzirekodi.",
+            "Pima ushiriki pekee na uutumie kama kipimo cha uhakika cha motisha ya ndani."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vitendo sawa vinaweza kuwa na sababu tofauti; masharti na vipimo lazima vitenganishwe.",
+            "Pitia tena kikwazo cha utafiti. Vitendo sawa vinaweza kuwa na sababu tofauti; masharti na vipimo lazima vitenganishwe.",
+            "Pitia tena kikwazo cha utafiti. Vitendo sawa vinaweza kuwa na sababu tofauti; masharti na vipimo lazima vitenganishwe."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_02",
+          "prompt": "Utafiti unapima uhuru wa kujiamulia kwa kuhesabu nafasi za kuchagua zinazotolewa kwa wanafunzi. Ni kikwazo gani muhimu zaidi?",
+          "options": [
+            "Uhuru wa kujiamulia unaweza kupimwa tu kwa kuondoa mipaka yote ya ufundishaji.",
+            "Idadi ya chaguo si lazima ilingane na hisia kwamba kitendo ni cha hiari ya mtu mwenyewe.",
+            "Chaguo nyingi huthibitisha moja kwa moja motisha kubwa ya ndani."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Muundo wenye mipaka iliyo wazi unaweza kuendana na uhuru wa kujiamulia.",
+            "Uhuru wa kujiamulia unahusu hisia ya kujitawala; idadi ya chaguo ni kiashiria kinachowezekana cha mazingira.",
+            "Nafasi za kuchagua na ubora wa motisha ni dhana tofauti."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_critical_03",
+          "prompt": "Dodoso la hiari linaonyesha kuwa wanafunzi wanaohisi kupata msaada pia wanaripoti motisha kubwa zaidi. Ni uchunguzi gani zaidi ungeimarisha dhana tete ya kisababishi?",
+          "options": [
+            "Fasiri uhusiano huo kama ushahidi wa kutosha kwamba msaada unafanya kazi kwa namna sawa kwa wote.",
+            "Tumia alama za masomo kama mbadala pekee wa kipimo cha motisha.",
+            "Badilisha sharti maalumu la msaada chini ya hali zinazolingana na pima motisha kwa muda."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Washiriki kujichagua wenyewe na mambo mengine vinaweza kuathiri uhusiano huo.",
+            "Alama za masomo si kipimo cha moja kwa moja cha ubora wa motisha.",
+            "Mpangilio wenye udhibiti unaweza kusaidia kutenganisha athari ya msaada na maelezo mbadala."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_motivasjon_comparison_01",
+          "prompt": "Mwanafunzi anaamini anaweza kutatua kazi lakini anahisi anaifanya kwa shinikizo. Hali hii inaelezwaje kwa imani katika uwezo wa kutekeleza kazi na nadharia ya kujitawala?",
+          "options": [
+            "Imani kubwa katika uwezo wa kutekeleza kazi inathibitisha kwamba motisha ni ya hiari.",
+            "Uhuru mdogo wa kujiamulia unamaanisha kwamba mwanafunzi lazima akose stadi zinazohitajika.",
+            "Matarajio makubwa ya kumudu kazi yanaweza kuwepo pamoja na hisia ndogo ya uhuru wa kujiamulia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Imani katika uwezo wa kutekeleza kitendo haiamui kwa nini mtu anatenda.",
+            "Shinikizo linalohisiwa si kipimo cha moja kwa moja cha stadi.",
+            "Matarajio ya kumudu kazi na hisia ya kufanya kitendo kwa hiari ni vipengele tofauti."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_02",
+          "prompt": "Hatua inayotoa nafasi za kuchagua huongeza hisia ya uhuru wa kujiamulia, huku matarajio ya kumudu kazi yakibaki bila kubadilika. Hili linafasiriwaje kwa nadharia hizo mbili?",
+          "options": [
+            "Nadharia ya kujitawala inahitaji imani katika uwezo wa kutekeleza kazi iongezeke daima kwa kiwango sawa na uhuru wa kujiamulia.",
+            "Imani katika uwezo wa kutekeleza kazi imeongezeka kwa sababu wanafunzi wanahisi uhuru mkubwa wa kuchagua.",
+            "Matokeo yanaonyesha badiliko katika kipengele kilichopimwa cha uhuru wa kujiamulia bila badiliko lililothibitishwa katika imani ya kumudu kazi maalumu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dhana za nadharia hizo si sawa na si lazima zibadilike pamoja kikamilifu.",
+            "Uhuru wa kuchagua si kiashiria cha moja kwa moja cha matarajio ya kumudu kazi.",
+            "Uhuru wa kujiamulia na matarajio ya kumudu kazi yanaweza kuitikia sharti lilelile kwa namna tofauti."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_motivasjon_comparison_03",
+          "prompt": "Kozi inatoa kazi zinazozidi kuwa ngumu hatua kwa hatua na nafasi za kuchagua zinazoambatana na maelezo ya sababu zake. Mtafiti anawezaje kuchunguza kama masharti haya yanachangia kuendelea kujitahidi kupitia michakato tofauti?",
+          "options": [
+            "Pima imani katika uwezo wa kumudu kazi maalumu na uhuru wa kujiamulia unaotambuliwa kando, badilisha masharti ya kozi na rekodi kuendelea kujitahidi kwa vitendo.",
+            "Tumia kuendelea kujitahidi kama kipimo pekee cha uhuru wa kujiamulia na imani katika uwezo wa kumudu kazi.",
+            "Dhani kuwa kuongezeka kwa ugumu huathiri tu uhuru wa kujiamulia na uchaguzi huathiri tu imani katika uwezo wa kumudu kazi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vipimo tofauti huruhusu kuchunguza dhana tete kuhusu taratibu mbalimbali bila kuamua matokeo mapema.",
+            "Tabia ileile inaweza kuwa na sababu na matarajio tofauti.",
+            "Masharti ya kozi yanaweza kuathiri michakato kadhaa; hili lazima lipimwe."
+          ],
+          "source_module_id": "fordypning_motivasjon",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_grupper",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "sosial_identitet",
+      "title": "Uanachama wa makundi na uainishaji wa kijamii",
+      "goal": "Kuchunguza uainishaji bila kutoa hitimisho la uhakika kupita kiasi kuhusu watu binafsi.",
+      "case": "Katika jaribio la kubuniwa, washiriki wanagawanywa kwa nasibu katika makundi mawili. Kisha wanagawa alama kati ya wanachama wasiotajwa majina.",
+      "phenomenon": "sosial_sammenligning",
+      "questions": [
+        {
+          "prompt": "Mpangilio kama huu unaweza kuchunguza nini?",
+          "options": [
+            "Kama uainishaji katika makundi unaathiri ugawaji wa alama.",
+            "Kama wanachama wote wana haiba sawa.",
+            "Kama lazima kuwe na mgogoro wa muda mrefu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mpangilio huo unaweza kufafanua uhusiano kati ya uainishaji na uchaguzi.",
+            "Uanachama wa kundi haumaanishi haiba sawa.",
+            "Makundi yameundwa muda mfupi uliopita; mgogoro wa muda mrefu hauwezi kudhaniwa."
+          ]
+        },
+        {
+          "prompt": "Ni nini kisichoweza kuhitimishwa kutokana na muundo wa wastani wa kundi?",
+          "options": [
+            "Kwamba muundo huo unaweza kuchunguzwa zaidi.",
+            "Kwamba tunajua kwa uhakika jinsi mshiriki fulani atakavyotenda.",
+            "Kwamba masharti ya jaribio yana umuhimu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uchunguzi zaidi unaweza kutoa taarifa muhimu.",
+            "Muundo wa kundi hauamui kitendo cha mtu binafsi.",
+            "Masharti ya jaribio lazima yajumuishwe katika tafsiri."
+          ]
+        },
+        {
+          "prompt": "Uhamishaji wa matokeo kwa migogoro halisi unaweza kutathminiwaje?",
+          "options": [
+            "Dhani kwamba maabara inaeleza kila kitu.",
+            "Puuza hali za kihistoria.",
+            "Chunguza miktadha halisi na maelezo mengine kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Majaribio yaliyobuniwa yana mipaka ya matumizi.",
+            "Hali za kihistoria na kijamii zinaweza kuwa muhimu.",
+            "Uhamishaji wa matokeo unahitaji uchunguzi wake wenyewe."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka utambulisho binafsi hadi utambulisho wa kijamii",
+            "paragraphs": [
+              "Utambulisho wa kijamii unahusu jinsi uanachama wa kundi unavyoweza kuwa sehemu ya uelewa wetu kuhusu sisi ni nani. Uainishaji wa kijamii hufanya watu waonekane katika hali fulani kama wanachama wa makundi badala ya watu binafsi pekee.",
+              "Kundi linalokuwa muhimu hutegemea hali. Mtu yuleyule anaweza kujitambulisha na darasa la shule katika muktadha mmoja na timu ya michezo katika mwingine. Uanachama wa kundi pekee hauamui jinsi mtu atakavyotenda."
+            ]
+          },
+          {
+            "title": "Majaribio ya makundi madogo yaliyoundwa kwa vigezo rahisi huchunguza nini?",
+            "paragraphs": [
+              "Katika utafiti wa makundi ya aina hii, washiriki huainishwa kwa kigezo chenye mipaka au kilichochaguliwa bila sababu maalumu. Watafiti wanaweza kisha kuchunguza kama uainishaji unaathiri ugawaji wa manufaa kati ya wanachama wa kundi lao na wa makundi mengine.",
+              "Majaribio hayo yanawezesha uchunguzi wa uainishaji wa makundi bila kudhani mgogoro wa muda mrefu. Hata hivyo, hayaonyeshi kwamba makundi yote yanaendeleza uhasama au kwamba kila tofauti kati ya makundi inatokana na utambulisho wa kijamii."
+            ]
+          },
+          {
+            "title": "Kutoka makundi ya majaribio hadi maisha ya kila siku",
+            "paragraphs": [
+              "Katika jumuiya halisi, mambo kadhaa yanaingiliana, kama kanuni za kundi, historia, mahusiano ya mamlaka na maslahi ya vitendo. Tafiti za nyanjani zinaweza kuchunguza mambo haya, lakini lazima zitofautishe uanachama wa hiari na athari ya hali.",
+              "Changanua ushirikiano wa kubuniwa ambapo makundi mawili yanapewa lengo la pamoja. Eleza nini mtafiti angeweza kurekodi ili kuchunguza mabadiliko ya utambulisho wa kundi na kwa nini uchaguzi mmoja hautoshi kutoa hukumu kuhusu mitazamo ya mtu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "femfaktormodellen",
+        "shared": "Mitazamo yote miwili inaweza kusaidia kueleza tofauti za vitendo na tathmini kati ya watu, lakini inapanga maswali ya maelezo kwa njia tofauti.",
+        "difference": "Muundo wa Vipengele Vitano vya Haiba unaeleza vipimo vya sifa ambazo ni thabiti kwa kiasi. Nadharia ya utambulisho wa kijamii huchunguza jinsi kategoria za makundi na kujitambulisha nayo vinavyoweza kuathiri vitendo katika miktadha maalumu.",
+        "synthesis": "Mtafiti anaweza kuchunguza kama ugawaji katika makundi unabadilisha tathmini hata miongoni mwa washiriki wenye mifumo inayofanana ya sifa za haiba. Hivyo michango inayowezekana ya hali inatenganishwa na mifumo ya tofauti kati ya watu binafsi.",
+        "question": "Watu wawili wenye mifumo inayofanana ya sifa za haiba wanatathmini dai kwa namna tofauti wanapowekwa katika makundi tofauti. Ni nini kinachoweza kuchunguzwa zaidi?",
+        "model_answer": "Chunguza kama uanachama wa kundi unabadilika kweli kupitia ugawaji nasibu na kama tathmini inafuata badiliko hilo. Mifumo ya sifa za haiba pekee haielezi athari ya hali, na uchunguzi mmoja hauamui utaratibu unaohusika."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Timu zilizoundwa kwa nasibu",
+        "stages": [
+          {
+            "evidence": "Washiriki wanagawanywa katika timu mbili za kubuniwa kabla ya kazi ya ugawaji wa alama bila kutaja majina.",
+            "prompt": "Ni nini kinachotoa msingi bora wa ulinganisho?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Waache marafiki wachague timu.",
+                "feedback": "Mahusiano ya awali yanaweza kuathiri ugawaji."
+              },
+              {
+                "label": "Tumia ugawaji nasibu na hali ya udhibiti.",
+                "feedback": "Umuhimu wa uainishaji unaweza kuchunguzwa kwa utaratibu zaidi."
+              },
+              {
+                "label": "Ipe timu moja alama nyingi zaidi mapema.",
+                "feedback": "Tofauti ya rasilimali inakuwa maelezo mbadala."
+              }
+            ]
+          },
+          {
+            "evidence": "Washiriki kadhaa wanalipa kundi lao alama nyingi zaidi kwa kiasi fulani.",
+            "prompt": "Ni tafsiri gani inayoweza kutetewa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Wote wana uhasama dhidi ya kundi jingine.",
+                "feedback": "Tofauti ya ugawaji haithibitishi uhasama wa mtu binafsi."
+              },
+              {
+                "label": "Haiba ndiyo maelezo yote.",
+                "feedback": "Hali ya kundi inaweza pia kuwa muhimu."
+              },
+              {
+                "label": "Muundo huo unaweza kuunga mkono athari ya uainishaji inayotegemea hali.",
+                "feedback": "Matokeo lazima yawekwe ndani ya mipaka ya kazi na yapimwe dhidi ya maelezo mbadala."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni jumuiya na kanuni gani zilizokuwa muhimu katika hali hiyo?",
+          "Ni nini kingeweza kuwa tofauti kama uanachama wa kundi usingesisitizwa?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_grupper_transfer_01",
+          "prompt": "Watafiti wanagawa washiriki kwa nasibu katika timu mbili na kuchunguza jinsi wanavyogawa alama. Matokeo yanaweza kufafanua nini?",
+          "options": [
+            "Kama uainishaji huo maalumu wa makundi unaathiri ugawaji.",
+            "Kama wanachama wote wa kila timu wana haiba sawa.",
+            "Kama kila mgogoro halisi unatokana na utaratibu huu mmoja."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Kuchunguza kama uainishaji huo maalumu wa makundi unaathiri ugawaji kunatumia kanuni ya lengo la moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza kama uainishaji huo maalumu wa makundi unaathiri ugawaji.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha. Chunguza kama uainishaji huo maalumu wa makundi unaathiri ugawaji."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_transfer_02",
+          "prompt": "Mtu anasisitiza timu ya michezo katika hali moja na darasa la shule katika nyingine. Hili linaonyesha nini?",
+          "options": [
+            "Uanachama wa kundi unaokuwa muhimu unaweza kutegemea muktadha.",
+            "Uanachama mmoja tu unaweza kuwa sehemu ya utambulisho wa mtu.",
+            "Uanachama wa kundi daima huamua vitendo maalumu vya mtu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Utambulisho wa kijamii hutegemea hali, na uanachama pekee hauamui jinsi mtu anavyotenda.",
+            "Pitia tena tofauti hiyo. Utambulisho wa kijamii hutegemea hali, na uanachama pekee hauamui jinsi mtu anavyotenda.",
+            "Pitia tena tofauti hiyo. Utambulisho wa kijamii hutegemea hali, na uanachama pekee hauamui jinsi mtu anavyotenda."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_grupper_critical_01",
+          "prompt": "Tofauti ya makundi katika ugawaji wa alama inaonekana wazi katika jaribio la maabara. Ni nini kinachopaswa kuchunguzwa kabla ya kuitumia kueleza mgogoro wa kijamii?",
+          "options": [
+            "Kama washiriki wa maabara walipenda kundi lao kwa wastani, kama ushahidi wa kutosha.",
+            "Umuhimu wa hali za kihistoria, kitaasisi na za muktadha katika mgogoro husika.",
+            "Kama muundo uleule wa kundi unaweza kuhusishwa na kila mtu katika mgogoro."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Kuhamisha matokeo ya jaribio lenye mipaka kwa mgogoro changamano kunahitaji ushahidi mahsusi.",
+            "Kuhamisha matokeo ya jaribio lenye mipaka kwa mgogoro changamano kunahitaji ushahidi mahsusi.",
+            "Pitia tena kikwazo cha utafiti. Kuhamisha matokeo ya jaribio lenye mipaka kwa mgogoro changamano kunahitaji ushahidi mahsusi."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_02",
+          "prompt": "Utafiti wa makundi yaliyoundwa kwa vigezo rahisi unaona tofauti katika ugawaji wa alama. Watafiti wanataka kujua kama athari inatokana na jina la kundi au kufahamiana kwa washiriki kabla ya jaribio. Ni nini kinachoimarisha mpangilio huo?",
+          "options": [
+            "Gawa washiriki kwa nasibu na udhibiti au uchunguze kufahamiana kwao hapo awali.",
+            "Waache washiriki wachague kundi wenyewe na upuuze mahusiano ya awali.",
+            "Fasiri kila tofauti ya alama kama uhasama wa makundi uliothibitishwa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uainishaji wa nasibu na udhibiti wa mahusiano vinaweza kupunguza maelezo mbadala.",
+            "Makundi yaliyochaguliwa na washiriki wenyewe yanaweza kutofautiana kwa utaratibu.",
+            "Ugawaji wa alama si lazima upime uhasama."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_critical_03",
+          "prompt": "Utafiti unaona ushirikiano mkubwa zaidi timu mbili zinapopewa lengo la pamoja. Ni nini kinachohitajika kuchunguza kama badiliko la utambulisho wa kundi lilichangia athari hiyo?",
+          "options": [
+            "Tumia ushirikiano pekee kama ushahidi wa utambulisho mpya wa pamoja.",
+            "Pima kujitambulisha na kundi na ushirikiano kando, na uchunguze maelezo mbadala kama vivutio vya vitendo.",
+            "Dhani kwamba uanachama wa awali wa kundi umetoweka kwa kila mtu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mwingiliano unaweza kubadilika bila utambulisho kubadilika.",
+            "Vipimo tofauti na maelezo mbadala vinahitajika kwa dhana tete kuhusu utaratibu.",
+            "Uanachama wa makundi kadhaa unaweza kuwepo wakati mmoja."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_grupper_comparison_01",
+          "prompt": "Mshiriki anabadilisha tathmini uanachama wa kundi unapobadilika, huku kipimo cha sifa ya haiba kikibaki thabiti. Nadharia hizo zinawezaje kukamilishana?",
+          "options": [
+            "Muundo wa sifa za haiba unaeleza mifumo ya tofauti kati ya watu, huku nadharia ya utambulisho wa kijamii ikiweza kuchunguza athari ya kundi inayotegemea hali.",
+            "Sifa thabiti zinaondoa uwezekano wa mabadiliko yoyote yanayotegemea hali.",
+            "Tathmini iliyobadilika inathibitisha kuwa sifa za haiba hazipo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tofauti ambazo ni thabiti kwa kiasi zinaweza kuwepo pamoja na athari za hali.",
+            "Uthabiti wa kipimo cha sifa haumaanishi tabia inayofanana katika hali zote.",
+            "Athari ya hali haibatilishi muundo mzima wa upimaji."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_02",
+          "prompt": "Katika utafiti, sifa ya uchangamfu na kupenda kushirikiana na wengine inatabiri ushiriki katika timu mbalimbali, huku ugawaji nasibu wa makundi ukibadilisha watu ambao washiriki wanashirikiana nao. Ulinganisho unaonyesha nini?",
+          "options": [
+            "Athari ya kundi inaonyesha kuwa sifa hiyo haiwezi kutabiri kitendo chochote.",
+            "Muundo unaohusiana na sifa ya haiba na athari ya kundi inayotegemea hali vinaweza kuwa muhimu, lakini vinaeleza matokeo tofauti.",
+            "Kipimo cha sifa kinafanya uchambuzi wa ugawaji nasibu wa makundi usiwe wa lazima."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Athari za hali haziondoi mahusiano yanayohusiana na sifa za haiba.",
+            "Muundo huu unatoa msingi wa kuchunguza tofauti binafsi na michakato ya makundi kando.",
+            "Tofauti thabiti ya sifa haielezi moja kwa moja athari ya kundi katika jaribio."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_grupper_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama kujitambulisha na timu kunaathiri ushirikiano kwa namna tofauti kwa watu wenye mifumo tofauti ya sifa za haiba. Ni mpangilio gani unaofaa zaidi?",
+          "options": [
+            "Gawa washiriki katika makundi kulingana na sifa za haiba na ufasiri tofauti zote kama utambulisho wa kundi.",
+            "Pima wastani wa ushirikiano pekee bila data za watu binafsi au makundi.",
+            "Pima sifa za haiba kwa chombo chenye msingi, badilisha hali ya kundi na uchunguze utambulisho, ushirikiano na mwingiliano kati ya vigezo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Hapo uanachama wa kundi na sifa za haiba vinachanganywa.",
+            "Wastani wa jumla unaweza kuficha tofauti zinazopendekezwa.",
+            "Muunganiko huo unawezesha kupima uhusiano unaotegemea hali kati ya sifa za haiba na hali ya kundi."
+          ],
+          "source_module_id": "fordypning_grupper",
+          "target_theory": "femfaktormodellen",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
