@@ -13267,6 +13267,151 @@
         "Uavhengighet og autonomi er ikke det samme."
       ]
     }
+  },
+  {
+    "id": "baumeister1995",
+    "authors": "Roy F. Baumeister og Mark R. Leary",
+    "year": 1995,
+    "title": "The need to belong: Desire for interpersonal attachments as a fundamental human motivation",
+    "field": "Tilhørighetspsykologi",
+    "journal": "Psychological Bulletin, 117(3), 497–529",
+    "doi": "10.1037/0033-2909.117.3.497",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. DOI også kontrollert i Duke Universitys forskningsregister.",
+    "question": "Hvilken evidens støtter tilhørighet som en grunnleggende menneskelig motivasjon?",
+    "method": "Narrativ forskningsoversikt over etablering og opprettholdelse av sosiale bånd, emosjonelle reaksjoner og konsekvenser av manglende tilhørighet.",
+    "finding": "Forfatterne fant bred støtte for motivasjonen til å etablere vedvarende relasjoner med gjentatt positiv eller ikke-aversiv kontakt. Manglende bånd var forbundet med flere negative utfall.",
+    "limits": "En narrativ oversikt gir ikke en enkelt samlet effektstørrelse eller kausalt bevis. Behovets uttrykk kan variere med individ og kultur.",
+    "quiz": {
+      "prompt": "Hva skiller tilhørighetshypotesen fra antakelsen om at enhver sosial kontakt er tilstrekkelig?",
+      "options": [
+        "Den fremhever gjentatt kontakt innenfor vedvarende relasjonelle bånd.",
+        "Den forutsetter at alle trenger like mange venner.",
+        "Den sier at tilfeldige møter alltid erstatter nære bånd."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Både kontakt og relasjonell kontinuitet er sentrale.",
+        "Teorien krever ikke et universelt antall venner.",
+        "Tilfeldig kontakt er ikke nødvendigvis tilstrekkelig."
+      ]
+    }
+  },
+  {
+    "id": "cohenwills1985",
+    "authors": "Sheldon Cohen og Thomas A. Wills",
+    "year": 1985,
+    "title": "Stress, social support, and the buffering hypothesis",
+    "field": "Sosial støtte",
+    "journal": "Psychological Bulletin, 98(2), 310–357",
+    "doi": "10.1037/0033-2909.98.2.310",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3901065/",
+    "verification": "Bibliografi kontrollert i PubMed; DOI og tilgjengelig sammendrag kontrollert via bibliografiske utgiver-/indekskilder. Ikke systematisk fulltekstgjennomgått.",
+    "question": "Har sosial støtte en generell sammenheng med velvære, eller reduserer den spesielt belastningen ved stress?",
+    "method": "Forskningsoversikt som sammenligner direkteffektmodellen og buffermodellen på tvers av måter å måle støtte på.",
+    "finding": "Opplevd tilgang til behovstilpasset støtte ga evidens for en buffereffekt. Mål på sosial nettverksintegrasjon ga evidens for en mer generell sammenheng med velvære.",
+    "limits": "Støttebegrepet og målemetodene varierer mellom studier. Oversikten etablerer ikke at enhver støtteform reduserer alle typer stress.",
+    "quiz": {
+      "prompt": "Hva innebærer en statistisk buffereffekt av sosial støtte?",
+      "options": [
+        "At støtte bare virker når ingen er stresset.",
+        "At sammenhengen mellom stress og negative utfall kan være svakere når relevant støtte er tilgjengelig.",
+        "At støtte og stress er identiske størrelser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette beskriver ikke stressbuffering.",
+        "Bufferhypotesen handler om moderering av stressens sammenheng med utfall.",
+        "Støtte og stress er forskjellige konstruksjoner."
+      ]
+    }
+  },
+  {
+    "id": "rusbult2003",
+    "authors": "Caryl E. Rusbult og Paul A. M. Van Lange",
+    "year": 2003,
+    "title": "Interdependence, Interaction, and Relationships",
+    "field": "Mellommenneskelig avhengighet",
+    "journal": "Annual Review of Psychology, 54, 351–375",
+    "doi": "10.1146/annurev.psych.54.101601.145059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12415073/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utgiverens sammendrag og DOI kontrollert.",
+    "question": "Hvordan påvirker strukturen i gjensidig avhengige situasjoner menneskers samhandling?",
+    "method": "Teoretisk forskningsoversikt over avhengighetsteori, situasjonsstruktur, motivasjon og relasjonell tilpasning.",
+    "finding": "Teorien organiserer mellommenneskelige situasjoner langs seks dimensjoner. Motivasjon kan transformeres når mennesker tar hensyn til langsiktige mål eller den andres velferd, fremfor bare umiddelbar egeninteresse.",
+    "limits": "Rammeverket er ikke en enkelt empirisk test av alle mekanismer. Relasjonell avhengighet må ikke forveksles med klinisk avhengighet eller manglende autonomi.",
+    "quiz": {
+      "prompt": "En person velger å samarbeide selv om et kortsiktig alternativ gir større egen gevinst, fordi relasjonen er viktig. Hvilken prosess illustrerer dette?",
+      "options": [
+        "At alle relasjoner er uten avhengighet.",
+        "At individuelle preferanser aldri endres.",
+        "Motivasjonstransformasjon gjennom hensyn til relasjonelle og langsiktige mål."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Valget oppstår nettopp i en gjensidig avhengig situasjon.",
+        "Teorien åpner for at motivasjonen påvirkes av bredere hensyn.",
+        "Dette er et sentralt eksempel på transformasjon i avhengighetsteorien."
+      ]
+    }
+  },
+  {
+    "id": "thomson2018",
+    "authors": "Robert Thomson, Masaki Yuki, Thomas Talhelm mfl.",
+    "year": 2018,
+    "title": "Relational mobility predicts social behaviors in 39 countries and is tied to historical farming and threat",
+    "field": "Relasjonell mobilitet",
+    "journal": "Proceedings of the National Academy of Sciences, 115(29), 7521–7526",
+    "doi": "10.1073/pnas.1713191115",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29959208/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Åpen artikkelmetadata og metodeopplysninger kontrollert; registrert erratum (10.1073/pnas.1904483116) er ikke en egen forskningspost.",
+    "question": "Hvordan varierer opplevde muligheter til å velge sosiale relasjoner mellom samfunn, og hvilke sosiale mønstre henger sammen med dette?",
+    "method": "Nettbasert spørreundersøkelse med 16 939 rekrutterte personer i 39 samfunn, kombinert med samfunnsvariabler.",
+    "finding": "Høyere relasjonell mobilitet hang sammen med blant annet større selvavsløring og tillit. Forskerne fant også sammenhenger med historiske livsgrunnlag og trusler.",
+    "limits": "Nettutvalget var ikke nødvendigvis representativt. Samfunnsnivåkorrelasjoner kan ikke uten videre overføres til enkeltindivider, og historiske sammenhenger beviser ikke årsak.",
+    "quiz": {
+      "prompt": "Hva betyr høy relasjonell mobilitet i denne studien?",
+      "options": [
+        "At mennesker opplever større mulighet til å etablere, velge og avslutte sosiale relasjoner.",
+        "At alle flytter geografisk oftere.",
+        "At et samfunn nødvendigvis har sterkere familieforpliktelser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Begrepet gjelder relasjonelle valgmuligheter.",
+        "Geografisk mobilitet er et annet fenomen.",
+        "Familiære forpliktelser kan ikke utledes direkte av begrepet."
+      ]
+    }
+  },
+  {
+    "id": "stajkovic2009",
+    "authors": "Alexander D. Stajkovic, Dongseop Lee og Anthony J. Nyberg",
+    "year": 2009,
+    "title": "Collective efficacy, group potency, and group performance: Meta-analyses of their relationships, and test of a mediation model",
+    "field": "Kollektiv mestringstro",
+    "journal": "Journal of Applied Psychology, 94(3), 814–828",
+    "doi": "10.1037/a0015659",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19450017/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger kollektiv mestringstro, generell gruppetillit til egne evner og gruppeprestasjon sammen?",
+    "method": "Metaanalyser og modelltesting basert på 96 studier, 6 128 grupper og 31 019 individer.",
+    "finding": "Kollektiv mestringstro var positivt korrelert med gruppeprestasjoner (r = 0,35). Måten mestringstro ble målt på og graden av oppgaveavhengighet hadde betydning for sammenhengen.",
+    "limits": "Korrelasjon og metaanalytisk mediering etablerer ikke alene kausalitet. Gruppens tro på mestring er ikke det samme som faktiske ressurser og ferdigheter.",
+    "quiz": {
+      "prompt": "Hvordan skal korrelasjonen på 0,35 mellom kollektiv mestringstro og gruppeprestasjon tolkes?",
+      "options": [
+        "Som bevis på at økt mestringstro alltid gir bedre prestasjoner.",
+        "Som en positiv statistisk sammenheng, ikke et selvstendig bevis for årsak.",
+        "Som at alle grupper forbedret prestasjonen med 35 prosent."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Sammenhengen kan ha flere forklaringer.",
+        "Dette er en forsvarlig tolkning av korrelasjonen.",
+        "Korrelasjon er ikke prosentvis prestasjonsøkning."
+      ]
+    }
   }
 ];}
   function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
