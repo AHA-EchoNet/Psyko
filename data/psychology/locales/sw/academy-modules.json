@@ -4581,6 +4581,590 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tilknytning",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "tilknytning",
+      "title": "Uhusiano wa kiambatano na uchunguzi wa mazingira kwa hisia ya usalama",
+      "goal": "Kutofautisha dhana za utafiti kuhusu mahusiano na aina zisizobadilika za haiba.",
+      "case": "Katika mfano wa kufundishia uliobuniwa, uchunguzi wa mazingira unaofanywa na watoto na mawasiliano yao na mlezi wanayemfahamu huangaliwa kwa utaratibu uliosanifishwa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ni swali gani kuu katika nadharia ya kiambatano?",
+          "options": [
+            "Mtoto ana aina gani ya haiba isiyobadilika.",
+            "Jinsi hisia ya usalama na uchunguzi wa mazingira vinavyohusiana katika uhusiano.",
+            "Ikiwa wazazi wa kibaolojia pekee wanaweza kutoa hisia ya usalama."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kiambatano hueleweka katika muktadha wa uhusiano, si kama aina isiyobadilika.",
+            "Uhusiano na mlezi unaweza kuwa msingi salama wa kuchunguza mazingira.",
+            "Nadharia haihitaji mlezi mmoja maalumu wa kibaolojia."
+          ]
+        },
+        {
+          "prompt": "Strange Situation ni nini katika maudhui ya moduli?",
+          "options": [
+            "Mwongozo wa utambuzi wa kitabibu.",
+            "Tathmini kamili ya familia.",
+            "Mbinu ya utafiti iliyosanifishwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mbinu hii si mfumo wa kuainisha matatizo ya kitabibu.",
+            "Uchunguzi wenye mipaka haujumuishi familia nzima.",
+            "Utaratibu huu hutumiwa kuchunguza kutengana na kukutana tena."
+          ]
+        },
+        {
+          "prompt": "Ni mambo gani yanayopaswa kuzingatiwa wakati wa kufasiri matokeo?",
+          "options": [
+            "Umri, utamaduni, hali na uzoefu wa baadaye.",
+            "Tabia moja tu iliyoonekana.",
+            "Dhana kwamba ukuaji hauwezi kubadilika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Matokeo yanapaswa kueleweka katika muktadha wa ukuaji na mazingira ya kijamii.",
+            "Tendo moja linatoa msingi wenye mipaka wa kutoa hitimisho.",
+            "Mifumo ya kiambatano inaweza kubadilika katika kipindi cha ukuaji."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kiambatano kama mchakato wa kimahusiano",
+            "paragraphs": [
+              "Bowlby alieleza kiambatano kama mwingiliano kati ya matendo ya mtoto ya kutafuta ukaribu na mwitikio wa mlezi. Dhana hii haihusu ukaribu wa kimwili pekee, bali pia jinsi uhusiano unavyoweza kuchangia hisia ya usalama ya mtoto na uchunguzi wake wa mazingira.",
+              "Mtoto anayechunguza chumba asichokifahamu kisha anamrudia mlezi anaweza kumpa mtafiti fursa ya kuchunguza mwingiliano kati ya uchunguzi wa mazingira na ukaribu. Hata hivyo, uchunguzi mmoja hautoi maelezo kamili ya uhusiano."
+            ]
+          },
+          {
+            "title": "Uangalizi wa kimfumo badala ya aina za haiba",
+            "paragraphs": [
+              "Utaratibu wa Strange Situation wa Ainsworth ulibuniwa kama utaratibu wa uangalizi uliosanifishwa wenye vipindi vya uwepo wa mlezi, kutengana na kukutana tena. Miongoni mwa mambo mengine, watafiti walirekodi jinsi matendo ya mtoto yalivyopangwa katika mwingiliano wake na mlezi.",
+              "Makundi hayo yanaeleza mifumo iliyoonekana chini ya hali maalumu. Utaratibu huu si jaribio la matibabu lenye ugawaji nasibu, wala mifumo hiyo si kipimo cha thamani ya watu. Muktadha wa kitamaduni pia unapaswa kuzingatiwa."
+            ]
+          },
+          {
+            "title": "Ukuaji, uthabiti na mabadiliko",
+            "paragraphs": [
+              "Utafiti wa kiambatano kwa muda huchunguza mwendelezo na mabadiliko. Ni muhimu kutofautisha mbinu ya kuchunguza uhusiano, hali zinazoweza kubadilisha mazingira ya malezi, na kiwango cha uthabiti wa mifumo iliyoonekana katika sampuli tofauti.",
+              "Katika kisa cha kubuniwa, mwanafunzi anaweza kupendekeza mambo ya kuangaliwa katika nyakati mbalimbali na jinsi hali tofauti zinavyoweza kuathiri matendo ya mtoto. Zoezi hili la kielimu halitoi msingi wa kuainisha watoto, watu wazima au walezi halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Nadharia zote mbili huchunguza ukuaji kupitia mwingiliano na watu wengine. Uzoefu na walezi unaweza kuwa muhimu kwa matarajio ya kimahusiano na kwa matendo yaliyojifunzwa.",
+        "difference": "Nadharia ya kiambatano huchunguza, miongoni mwa mambo mengine, kutafuta ukaribu na kuchunguza mazingira kwa hisia ya usalama. Nadharia ya ujifunzaji wa kijamii huchunguza kuangalia mifano ya tabia, kutekeleza matendo na matarajio ya kuweza kuyamudu.",
+        "synthesis": "Mlezi anaweza kuwa chanzo cha usalama katika mazingira yasiyofahamika na pia kuonyesha jinsi kazi inavyofanywa. Kazi hizi mbili zinaweza kuchangia kwa njia tofauti, lakini zinapaswa kupimwa kando.",
+        "question": "Mtoto anakisogelea kichezeo kipya baada ya kumwona mtu mzima akikitumia. Ni taarifa gani zingetofautisha ujifunzaji kwa kuiga mfano na nadharia tete kuhusu uchunguzi wa mazingira kwa hisia ya usalama?",
+        "model_answer": "Chunguza athari ya onyesho la tendo na upatikanaji wa mlezi kila moja kivyake, kwa uangalizi unaozingatia maadili. Tukio moja la kucheza haliwezi kuainisha kiambatano cha mtoto."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Uangalizi na uhusiano",
+        "stages": [
+          {
+            "evidence": "Uangalizi wa kubuniwa unaeleza uchunguzi wa mazingira na kukutana tena katika utaratibu uliosanifishwa.",
+            "prompt": "Mwanafunzi anapaswa kuchanganua nini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Mwingiliano kati ya matendo ya mtoto na upatikanaji wa mlezi.",
+                "feedback": "Hili linaweka mipaka ya kiambatano kama mchakato wa kimahusiano."
+              },
+              {
+                "label": "Tumia tabasamu la mtoto kama kipimo pekee.",
+                "feedback": "Ishara moja haitoi uangalizi kamili wa uhusiano."
+              },
+              {
+                "label": "Panga walezi kuanzia aliye bora zaidi hadi aliye mbaya zaidi.",
+                "feedback": "Utaratibu huu hautoi tathmini kamili ya malezi."
+              }
+            ]
+          },
+          {
+            "evidence": "Uangalizi wa baadaye unaonyesha mfumo tofauti baada ya mazingira kubadilika.",
+            "prompt": "Mabadiliko yanafasiriwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Mfumo wa kwanza lazima ulikuwa wa uongo.",
+                "feedback": "Mifumo inayoonekana inaweza kubadilika kutokana na ukuaji na hali."
+              },
+              {
+                "label": "Chunguza muktadha, upimaji na mfululizo wa matukio.",
+                "feedback": "Hili linatambua mwendelezo na mabadiliko bila kuweka lebo ya kudumu."
+              },
+              {
+                "label": "Mtoto lazima sasa apewe utambuzi wa kitabibu.",
+                "feedback": "Utaratibu huu si zana ya utambuzi wa kitabibu."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni hali gani za kimahusiano zinazochangia usalama na uchunguzi wa mazingira zinazoweza kuelezwa kwa mifano halisi?",
+          "Ni taarifa gani zinazokosekana kabla ya kutoa hitimisho kuhusu mfumo wa uhusiano kwa muda?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tilknytning_transfer_01",
+          "prompt": "Mtafiti anaangalia jinsi watoto wanavyochunguza mazingira katika hali tofauti za kimahusiano. Ufasiri unapaswa kuzingatia mambo gani?",
+          "options": [
+            "Aina isiyobadilika ya haiba ya kila mtoto.",
+            "Uhusiano, umri, hali na uzoefu mwingine unaohusika.",
+            "Utabiri wa uhakika kuhusu mahusiano yote ya baadaye."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia uhusiano, umri, hali na uzoefu mwingine unaohusika.",
+            "Sahihi. Uhusiano, umri, hali na uzoefu mwingine unaohusika. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia uhusiano, umri, hali na uzoefu mwingine unaohusika."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_transfer_02",
+          "prompt": "Mtoto anaangaliwa kabla na baada ya mabadiliko makubwa katika mazingira ya malezi. Mtafiti anapaswa kuchunguzaje mabadiliko katika mfumo wa mwingiliano?",
+          "options": [
+            "Kuchukulia uangalizi wa kwanza kuwa aina isiyobadilika ya mtoto.",
+            "Kueleza mabadiliko kwa umri wa mtoto pekee bila taarifa zaidi.",
+            "Kulinganisha uangalizi huo kwa kuzingatia muktadha wa uhusiano na mabadiliko katika hali za maisha."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Uangalizi mmoja si lebo isiyobadilika ya haiba.",
+            "Umri unaweza kuwa muhimu, lakini maelezo hayo yanahitaji ushahidi zaidi.",
+            "Utafiti wa kiambatano huchunguza mifumo ya kimahusiano, mwendelezo na mabadiliko."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tilknytning_critical_01",
+          "prompt": "Mbinu ya uangalizi iliyobuniwa katika muktadha mmoja wa kitamaduni itatumika katika muktadha mwingine. Ni nini kinapaswa kuchunguzwa kabla ya kulinganisha matokeo?",
+          "options": [
+            "Ikiwa maelekezo yale yale ya kazi pekee yanahakikisha maana ileile.",
+            "Ikiwa watoto wote wanaonyesha tabia ileile ya kuchunguza mazingira katika miktadha yote miwili.",
+            "Ikiwa hali na vigezo vya uangalizi vina maana inayoweza kulinganishwa katika miktadha yote miwili."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Usanifishaji ni muhimu, lakini umri, utamaduni na hali vinaweza kuathiri ufasiri.",
+            "Fikiria tena mipaka ya utafiti. Usanifishaji ni muhimu, lakini umri, utamaduni na hali vinaweza kuathiri ufasiri.",
+            "Usanifishaji ni muhimu, lakini umri, utamaduni na hali vinaweza kuathiri ufasiri."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_02",
+          "prompt": "Utafiti unaangalia mtoto yuleyule akishirikiana na walezi wawili na kubaini mifumo tofauti. Ni uchanganuzi gani ulio sahihi zaidi?",
+          "options": [
+            "Kuchunguza tofauti za uhusiano na hali za uangalizi bila kumweka mtoto katika aina moja isiyobadilika.",
+            "Kuchagua uangalizi mmoja kuwa unaowakilisha haiba halisi ya mtoto.",
+            "Kukokotoa wastani wa mifumo na kutoa hitimisho kuhusu ubora wa mahusiano yote mawili."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mifumo inaelezwa katika miktadha ya kimahusiano na ya hali husika.",
+            "Uangalizi mmoja hauelezi kikamilifu sifa za haiba.",
+            "Wastani unaweza kuficha tofauti muhimu kati ya mahusiano."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_critical_03",
+          "prompt": "Utafiti wa uangalizi unaonyesha uhusiano kati ya mifumo ya awali ya mwingiliano na uchunguzi wa mazingira wa baadaye. Ni nini kinahitajika kabla ya kufasiri uhusiano huo kama wa kisababishi?",
+          "options": [
+            "Kudhani kwamba utaratibu uliosanifishwa wa uangalizi ni sawa na ugawaji nasibu.",
+            "Kuchunguza mfululizo wa matukio kwa muda, hali za malezi na sababu nyingine zinazoweza kueleza matokeo yote mawili.",
+            "Kutumia uhusiano huo kama utabiri wa uhakika kwa watoto wote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Usanifishaji si sawa na ugawaji nasibu.",
+            "Tafiti za uangalizi zinahitaji kutathmini maelezo mengine yanayowezekana kuhusu sababu.",
+            "Mahusiano yanayoonekana katika vikundi hayatoi utabiri wa uhakika kwa kila mtu."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tilknytning_comparison_01",
+          "prompt": "Katika hali ya kucheza inayozingatia maadili, mtu mzima anayefahamika anapatikana kwa mtoto na pia anaonyesha shughuli mpya. Nadharia hizi zinaweza kufafanua nini?",
+          "options": [
+            "Kuiga tendo lililoonyeshwa kunatosha kuainisha kiambatano cha mtoto.",
+            "Nadharia ya kiambatano inaweza kufafanua uchunguzi wa mazingira kwa hisia ya usalama, ilhali ujifunzaji wa kijamii unaweza kufafanua kujifunza matendo kwa kutazama.",
+            "Nadharia ya kiambatano na ujifunzaji wa kijamii lazima zichunguze utaratibu uleule wa kimahusiano."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uigaji si njia ya kuainisha kiambatano.",
+            "Upatikanaji wa mlezi na onyesho la tendo vinaweza kuwa na kazi tofauti zinazopaswa kuchunguzwa kando.",
+            "Zote mbili huchunguza ukuaji katika mwingiliano, lakini kwa kutumia dhana tofauti."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_02",
+          "prompt": "Katika uangalizi wa michezo ya kawaida, watafiti wanabaini kwamba watoto huiga matendo yaliyoonyeshwa mara nyingi zaidi baada ya kuona mfano, ilhali mifumo ya uchunguzi wa mazingira hutofautiana kulingana na upatikanaji wa mlezi. Ni hitimisho gani linalofaa?",
+          "options": [
+            "Kuiga tendo lililoonyeshwa kunathibitisha kwamba mtoto ana kundi fulani la kiambatano.",
+            "Mfumo huu unatoa msingi wa nadharia tete tofauti kuhusu ujifunzaji kwa mfano na uchunguzi wa mazingira kwa hisia ya usalama, lakini uangalizi pekee hauamui sababu wala kundi la kiambatano.",
+            "Uchunguzi wa mazingira unathibitisha kwamba matendo yote yaliyoonekana yalijifunzwa kwa kuiga."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uangalizi wa tendo la kuiga si uainishaji wa kiambatano.",
+            "Uangalizi tofauti unaweza kufafanua mitazamo hiyo miwili bila kuamua taratibu zinazosababisha matokeo.",
+            "Uchunguzi wa mazingira unaweza kutegemea mambo mengine zaidi ya kuonyeshwa mfano."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tilknytning_comparison_03",
+          "prompt": "Mradi unakusudia kuchunguza jinsi upatikanaji wa mtu mzima anayefahamika na onyesho lake la shughuli mpya vinavyohusiana na mchezo wa mtoto. Nadharia hizi zinawezaje kuunganishwa kwa njia inayofaa kitaaluma na kimaadili?",
+          "options": [
+            "Kutumia idadi ya matendo mapya pekee kama kipimo cha moja kwa moja cha kiambatano na ujifunzaji kwa uangalizi.",
+            "Kumweka kila mtoto katika kundi lisilobadilika kwa kutegemea uangalizi mmoja mfupi.",
+            "Kutumia hali salama za kucheza kwa kawaida na kurekodi upatikanaji, kutafuta ukaribu, uchunguzi wa mazingira na uigaji wa matendo yaliyoonyeshwa kama viashiria tofauti."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Matendo mapya yanaweza kutokana na michakato tofauti.",
+            "Tukio fupi la kucheza halitoi msingi wa kumweka mtu katika kundi lisilobadilika.",
+            "Viashiria tofauti vinaweza kufafanua kazi tofauti zinazohusiana na mahusiano na ujifunzaji."
+          ],
+          "source_module_id": "fordypning_tilknytning",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_ensomhet",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "ensomhet_sosial_tilhorighet",
+      "title": "Hisia ya upweke, mitandao ya kijamii na hisia ya kuwa sehemu ya jamii",
+      "goal": "Kutofautisha uzoefu binafsi wa uhusiano wa kijamii na ukubwa wa mtandao unaoweza kuangaliwa.",
+      "case": "Utafiti uliobuniwa unalinganisha maelezo ya washiriki wenyewe kuhusu uhusiano wa kijamii na idadi ya watu wanaowasiliana nao waliorekodiwa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Vipimo hivyo viwili vinatofautianaje?",
+          "options": [
+            "Daima hupima kitu kilekile hasa.",
+            "Idadi ya watu wanaowasiliana na mtu hutoa utambuzi wa kitabibu moja kwa moja.",
+            "Hisia ya upweke inayoripotiwa na mtu mwenyewe na ukubwa wa mtandao vinaeleza mambo tofauti."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vinaweza kuhusiana bila kuwa sawa.",
+            "Ukubwa wa mtandao si taarifa ya utambuzi wa kitabibu.",
+            "Uzoefu binafsi na ukubwa wa mtandao unaoweza kuangaliwa vinapaswa kutofautishwa."
+          ]
+        },
+        {
+          "prompt": "Tunaweza kujua nini kuhusu mtu aliyeketi peke yake?",
+          "options": [
+            "Bila taarifa zaidi, hatuwezi kujua kwa uhakika kama anahisi upweke.",
+            "Kwamba lazima anahisi upweke.",
+            "Kwamba hataki kuwa na mahusiano."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muda wa kuwa peke yako hauonyeshi wenyewe uzoefu wako binafsi.",
+            "Kuwa peke yako si sawa na kuhisi upweke.",
+            "Matakwa na mahitaji hayawezi kufahamika kwa uangalizi huo pekee."
+          ]
+        },
+        {
+          "prompt": "Utafiti unabaini uhusiano kati ya msaada wa kijamii na afya. Ni nini bado kinahitajika?",
+          "options": [
+            "Kudhani kwamba hatua moja ya msaada itawafaa wote.",
+            "Kuchunguza maelezo mengine yanayowezekana na athari za hatua mahususi za msaada.",
+            "Kutumia ukubwa wa mtandao kama alama ya afya."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uhusiano kati ya mambo mawili hauthibitishi kwamba hatua moja itawafaa wote.",
+            "Athari za hatua ya msaada zinahitaji utafiti wake wenyewe.",
+            "Takwimu za mtandao haziwezi kutumiwa hapa kama kiashiria cha afya ya mtu binafsi."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Hisia ya kuwa sehemu ya jamii ina vipengele kadhaa",
+            "paragraphs": [
+              "Weiss alitofautisha upweke wa kihisia, unaohusu hisia ya kukosa ukaribu, na upweke wa kijamii, unaohusu kukosa ujumuishaji katika jumuiya. Tofauti hii inafanya iwezekane kuuliza maswali mahususi zaidi kuhusu aina za mahusiano ambayo watu huyaona kuwa ya maana.",
+              "Kwa upande mwingine, kutengwa kijamii kunahusu hali zinazoonekana za mahusiano ya kijamii. Mtu anaweza kuwa na watu wengi anaowasiliana nao lakini bado akakosa uhusiano wa karibu wenye kuaminiana. Mwingine anaweza kuchagua kuwa peke yake bila kuhisi upweke."
+            ]
+          },
+          {
+            "title": "Kwa hakika tunapima nini?",
+            "paragraphs": [
+              "Watafiti wanaweza kutumia mbinu tofauti kurekodi idadi ya watu ambao mtu anawasiliana nao, mara anazokutana nao, msaada anaohisi kupata na hisia yake binafsi ya upweke. Vipimo hivi vinaweza kuhusiana, lakini haviwezi kubadilishwa kimoja kwa kingine na havipaswi kuunganishwa bila msingi wa kitaaluma.",
+              "Katika mfano uliobuniwa, kikundi kinapata fursa ya kutumia mahali pa kukutana. Ikiwa mahudhurio yanaongezeka, hilo linaonyesha mabadiliko katika ushiriki, lakini si lazima liashirie mabadiliko katika hisia ya kuwa sehemu ya jamii. Kuchunguza hisia hiyo kunahitaji vipimo tofauti."
+            ]
+          },
+          {
+            "title": "Kutoka mitandao hadi mahusiano yenye maana",
+            "paragraphs": [
+              "Baumeister na Leary waliunganisha matokeo ya tafiti kuhusu hitaji la kuwa sehemu ya jamii. Mtazamo huu unaweza kutumiwa kuuliza maswali kuhusu muda na ubora wa mahusiano, huku mtafiti akizingatia matakwa, hali za maisha na matarajio ya kitamaduni yanayotofautiana.",
+              "Pendekeza jinsi mpango wa kijamii uliobuniwa unavyoweza kutathminiwa kwa kutumia vipimo vya mtandao na maelezo ya washiriki wenyewe. Epuka kutoa hitimisho kuhusu upweke kwa kutegemea mwonekano, idadi ya marafiki au uangalizi mmoja wa mtu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mitazamo yote miwili inachunguza uhusiano wa binadamu na jumuiya za kijamii na sababu zinazofanya mahusiano yawe na umuhimu wa kisaikolojia.",
+        "difference": "Nadharia ya utambulisho wa kijamii huchunguza, miongoni mwa mambo mengine, kuwa sehemu ya kikundi na kujiainisha katika makundi. Utafiti wa upweke huchunguza hisia binafsi ya kukosa mahusiano yanayotamaniwa, ambayo si sawa na idadi ya watu unaowasiliana nao au uanachama wa kikundi.",
+        "synthesis": "Jumuiya inaweza kumpa mtu hisia thabiti ya kujitambulisha na kikundi bila kutimiza hitaji lake la ukaribu wenye kuaminiana. Utafiti unaweza kuchunguza kujitambulisha na kikundi, mtandao wa kijamii na ukaribu unaohisiwa kama vipengele tofauti.",
+        "question": "Mshiriki anajitambulisha kwa nguvu na timu ya michezo, lakini anaripoti kuhisi upweke. Kwa nini jambo hili halipingani na nadharia hizo mbili?",
+        "model_answer": "Kujitambulisha na kikundi hakuelezi moja kwa moja kiwango cha kuridhika na mahusiano ya karibu. Chunguza kile ambacho mshiriki anahisi kinakosekana, badala ya kudhani kwamba kuwa sehemu ya kikundi kunaondoa upweke."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mahali pa kukutana",
+        "stages": [
+          {
+            "evidence": "Mahali pa kukutana palipobuniwa katika mfano huu panaripoti ongezeko la ushiriki, lakini ubora wa mahusiano haujachunguzwa.",
+            "prompt": "Tathmini inahitaji vipimo gani?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Idadi ya watu waliorekodiwa kuwa wanawasiliana pekee.",
+                "feedback": "Ukubwa wa mtandao pekee hauonyeshi jinsi watu wanavyoyahisi mahusiano yao."
+              },
+              {
+                "label": "Idadi ya shughuli pekee.",
+                "feedback": "Ukubwa wa mpango hautoi ushahidi kuhusu hisia binafsi ya kuwa sehemu ya jamii."
+              },
+              {
+                "label": "Ushiriki, mtandao wa kijamii na hisia ya kuwa sehemu ya jamii, kila moja kivyake.",
+                "feedback": "Hili linatofautisha mawasiliano yanayoonekana na uzoefu binafsi."
+              }
+            ]
+          },
+          {
+            "evidence": "Ushiriki unaongezeka, lakini wastani wa hisia ya upweke haubadiliki.",
+            "prompt": "Ni taarifa gani inayofaa zaidi?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Ushiriki uliongezeka; hakuna mabadiliko yaliyothibitishwa katika hisia ya upweke.",
+                "feedback": "Hili linatofautisha matokeo na kutoa nafasi ya kuchunguza tofauti kati ya watu binafsi."
+              },
+              {
+                "label": "Hatua hiyo ya msaada iliondoa upweke.",
+                "feedback": "Ushiriki hauwezi kuchukua nafasi ya kipimo cha upweke."
+              },
+              {
+                "label": "Hakuna aliyenufaika na mpango huo.",
+                "feedback": "Wastani hauelezi jinsi kila mshiriki alivyouona mpango huo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Katika maelezo haya, kuna tofauti gani kati ya mawasiliano, hisia ya kuwa sehemu ya jamii na ukaribu wenye kuaminiana?",
+          "Ni uzoefu gani ambao hauwezi kufahamika kwa kuhesabu tu idadi ya mahusiano ya kijamii?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_ensomhet_transfer_01",
+          "prompt": "Watu wawili wana idadi sawa ya watu wanaowasiliana nao, lakini wanaeleza viwango tofauti vya ukaribu wenye kuaminiana. Mfano huu unaonyesha nini?",
+          "options": [
+            "Mitandao yenye ukubwa sawa husababisha hisia sawa za upweke.",
+            "Ukaribu wenye kuaminiana unaweza kubainishwa kwa uhakika kutokana na idadi ya watu wanaowasiliana na mtu.",
+            "Ukubwa wa mtandao na uzoefu binafsi wa uhusiano wa kijamii vinapaswa kuchunguzwa kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Ukubwa wa mtandao na uzoefu binafsi wa uhusiano wa kijamii vinapaswa kuchunguzwa kando.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Ukubwa wa mtandao na uzoefu binafsi wa uhusiano wa kijamii vinapaswa kuchunguzwa kando.",
+            "Sahihi. Ukubwa wa mtandao na uzoefu binafsi wa uhusiano wa kijamii vinapaswa kuchunguzwa kando. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_transfer_02",
+          "prompt": "Mahali pa kukutana panaongeza mara ambazo washiriki huwasiliana. Watafiti wanataka kujua kama pia panapunguza upweke. Wanapaswa kupima nini?",
+          "options": [
+            "Mara ambazo watu huwasiliana na kiwango cha ukaribu au hisia ya kuwa sehemu ya jamii, kila kimoja kivyake.",
+            "Idadi ya ziara zilizorekodiwa pekee kama kipimo cha upweke.",
+            "Ukubwa wa orodha ya wanachama wa mahali hapo pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vipimo vya mtandao vinavyotegemea mambo yanayoonekana na hisia binafsi ya upweke vinaweza kubadilika kwa namna tofauti.",
+            "Ziara zinaonyesha mawasiliano, lakini si lazima zionyeshe hisia ya kuunganishwa na wengine.",
+            "Orodha ya wanachama inatoa taarifa chache kuhusu uzoefu wa kila mshiriki."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_ensomhet_critical_01",
+          "prompt": "Hatua ya msaada inaongeza idadi ya mikutano ya kijamii, lakini haipimi hisia ya kuunganishwa na wengine. Ni hitimisho gani lenye msingi bora wa ushahidi?",
+          "options": [
+            "Shughuli za kukutana ziliongezeka; kujua kama hisia ya upweke ilibadilika kunahitaji kipimo mahususi kinachofaa.",
+            "Lazima upweke uwe umepungua kwa kiwango kilekile ambacho shughuli za kukutana ziliongezeka.",
+            "Hatua hiyo haikufanikiwa kwa sababu hisia ya upweke haikupimwa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mawasiliano yanayoonekana na hisia binafsi ya upweke vinapaswa kuchunguzwa kando.",
+            "Fikiria tena mipaka ya utafiti. Mawasiliano yanayoonekana na hisia binafsi ya upweke vinapaswa kuchunguzwa kando.",
+            "Fikiria tena mipaka ya utafiti. Mawasiliano yanayoonekana na hisia binafsi ya upweke vinapaswa kuchunguzwa kando."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_02",
+          "prompt": "Dodoso linaunganisha idadi ya watu ambao mtu anawasiliana nao na hisia ya kukosa ukaribu wenye kuaminiana kuwa alama moja. Kuna hatari gani?",
+          "options": [
+            "Lazima alama hiyo iwe halali zaidi kwa sababu ina viashiria vingi.",
+            "Alama hiyo hupima moja kwa moja upweke wa kihisia pekee.",
+            "Alama hiyo inaweza kuficha tofauti kati ya kutengwa kijamii na hisia binafsi ya upweke."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kuongeza viashiria hakuboresha moja kwa moja uhalali wa kipimo cha dhana inayochunguzwa.",
+            "Idadi ya watu ambao mtu anawasiliana nao si kipimo cha moja kwa moja cha upweke wa kihisia.",
+            "Vipimo hivyo viwili vinaweza kutofautiana bila kutegemeana na kila kimoja kinapaswa kuwa na msingi wake."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_critical_03",
+          "prompt": "Mpango wa kijamii wa hiari unawavutia hasa washiriki ambao tayari wana mitandao mikubwa. Kwa nini tathmini inayotegemea washiriki pekee inaweza kupotosha?",
+          "options": [
+            "Kujichagua kushiriki kunaweza kuweka mipaka ya kile ambacho matokeo yanaeleza kuhusu watu wenye mitandao na mahitaji tofauti.",
+            "Ushiriki wa hiari hufanya kujichagua kushiriki kusiwezekane.",
+            "Uzoefu mzuri wa washiriki unathibitisha kwamba makundi yote yaliyolengwa yamefikiwa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo wa sampuli unaathiri upeo wa tathmini.",
+            "Mipango ya hiari inaweza kuvutia makundi fulani.",
+            "Uzoefu wa waliohudhuria hauthibitishi kwamba wengine waliweza kupata huduma."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_ensomhet_comparison_01",
+          "prompt": "Mwanachama wa chama anaeleza kwamba anajitambulisha kwa nguvu na jumuiya hiyo, lakini anakosa uhusiano wa karibu wenye kuaminiana. Ulinganisho wa nadharia unaonyesha nini?",
+          "options": [
+            "Utambulisho thabiti wa kikundi unaondoa uwezekano wa upweke wa kihisia.",
+            "Upweke unaweza kupimwa kikamilifu kila wakati kwa kuhesabu uanachama wa vikundi.",
+            "Kujitambulisha na kikundi na hisia ya upweke ni vipengele tofauti vinavyoweza kuwepo kwa wakati mmoja."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kuwa sehemu ya kikundi hakuhakikishi ukaribu wenye kuaminiana.",
+            "Idadi ya uanachama si kipimo cha moja kwa moja cha hisia ya kukosa ukaribu.",
+            "Utambulisho wa kijamii na ukaribu unaotamaniwa katika mahusiano hujibu maswali tofauti."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_02",
+          "prompt": "Mahali pa kukutana panaongeza kiwango ambacho washiriki wanajitambulisha na kikundi, huku hisia inayoripotiwa ya kukosa ukaribu wenye kuaminiana ikibaki bila kubadilika. Matokeo yanaunga mkono nini?",
+          "options": [
+            "Mabadiliko katika kiwango kilichopimwa cha kujitambulisha na kikundi bila mabadiliko yaliyothibitishwa katika kipengele hicho cha upweke.",
+            "Kwamba upweke umepungua kwa sababu washiriki wote ni sehemu ya jumuiya.",
+            "Kwamba ongezeko la kujitambulisha na kikundi haliwezi kuwa mabadiliko halisi ikiwa upweke haupungui."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kuwa sehemu ya kikundi na hisia binafsi ya kukosa uhusiano unaotamaniwa vinaweza kubadilika kwa njia tofauti.",
+            "Kuwa sehemu ya jumuiya hakuhakikishi ukaribu unaotamaniwa.",
+            "Dhana hizo mbili zinazopimwa si sawa."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_ensomhet_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza ikiwa kujitambulisha kwa nguvu zaidi na kikundi kunachangia kupungua kwa upweke wa kijamii kupitia mahusiano mapya. Ni vipimo gani vinapaswa kuunganishwa?",
+          "options": [
+            "Kutumia uanachama katika shirika kama kiashiria pekee cha mambo yote matatu.",
+            "Kupima kujitambulisha na kikundi, mabadiliko ya mtandao na hisia za upweke wa kijamii na wa kihisia kila kimoja kivyake kwa muda.",
+            "Kupima idadi ya mikutano pekee na kudhani kwamba inaeleza hisia zote za ukaribu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uanachama hauwakilishi moja kwa moja mabadiliko ya mtandao wala upweke.",
+            "Kuunganisha mitazamo hii kunaweza kusaidia kuchunguza uhusiano unaowezekana kati ya kujitambulisha na kikundi, mahusiano na uzoefu binafsi.",
+            "Mara ambazo watu huwasiliana na ubora wa mahusiano wanayotamani ni vipengele tofauti."
+          ],
+          "source_module_id": "fordypning_ensomhet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
