@@ -5165,6 +5165,588 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_krisetrygghet",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "trygghet_tillit_krisehjelp",
+      "title": "Usalama, msaada na huduma wakati wa majanga",
+      "goal": "Kutofautisha hisia ya usalama, ulinzi halisi na upatikanaji wa msaada.",
+      "case": "Katika tathmini iliyobuniwa, huduma moja inarekodi kuwa mpango wa msaada umeanzishwa. Watafiti pia wanachunguza kama walioathiriwa wanaweza kuufikia kwa kweli.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Kuanzishwa kwa mpango wa msaada kunaonyesha nini?",
+          "options": [
+            "Kwamba mpango upo, lakini si lazima mahitaji yametimizwa.",
+            "Kwamba wote walioathiriwa wamepokea msaada.",
+            "Kwamba athari za mpango zimethibitishwa kwa uhakika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Upatikanaji ulioandikwa kwenye karatasi unapaswa kutofautishwa na upatikanaji halisi.",
+            "Kuanzishwa kwa mpango hakuonyeshi ni nani anayepokea msaada.",
+            "Athari zinapaswa kuchunguzwa kando."
+          ]
+        },
+        {
+          "prompt": "Usalama unapaswa kuchunguzwaje?",
+          "options": [
+            "Kwa kuhesabu tu simu zilizopigwa kuomba msaada.",
+            "Kwa kutofautisha hisia ya usalama na ulinzi halisi pamoja na msaada.",
+            "Kwa kudhani kuwa mwonekano wa utulivu unathibitisha usalama."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Rekodi za mawasiliano pekee hazijumuishi vipengele vyote vya usalama.",
+            "Vipengele tofauti vya usalama vinaweza kuchunguzwa kila kimoja kivyake.",
+            "Utulivu unaoonekana si ushahidi wa usalama wa kimwili."
+          ]
+        },
+        {
+          "prompt": "Ni mpaka gani muhimu wa huduma ya kwanza ya kisaikolojia na kijamii?",
+          "options": [
+            "Kwamba inachukua nafasi ya huduma zote.",
+            "Kwamba mwongozo unathibitisha athari halisi.",
+            "Kwamba si sawa na tiba ya kisaikolojia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Msaada wa vitendo hauchukui nafasi ya aina zote za msaada.",
+            "Utendaji unaopendekezwa na athari zilizothibitishwa ni masuala tofauti.",
+            "Huduma ya kwanza na tiba zina malengo tofauti."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Usalama ni zaidi ya hisia",
+            "paragraphs": [
+              "Katika utafiti wa majanga, ni muhimu kutofautisha ulinzi halisi dhidi ya hatari na hisia ya kuwa salama. Upatikanaji wa taarifa za kutegemewa, rasilimali za vitendo na huduma zinazoweza kufikiwa pia unaweza kuwa sehemu muhimu ya hali hiyo.",
+              "Hobfoll na wenzake walieleza kanuni tano za jumla za msaada baada ya matukio yenye madhara makubwa: usalama, utulivu, uwezo wa mtu binafsi na wa pamoja wa kukabiliana na hali, uhusiano wa kijamii na matumaini. Kanuni hizi ni mfumo wa kitaaluma, si hakikisho la matokeo maalumu kwa mtu binafsi."
+            ]
+          },
+          {
+            "title": "Msaada wa vitendo na msingi wa utafiti",
+            "paragraphs": [
+              "Mwongozo wa WHO unaeleza huduma ya kwanza ya kisaikolojia na kijamii kama msaada wa kibinadamu na wa vitendo unaoheshimu mahitaji na uhuru wa watu wa kuchagua. Huduma hii inapaswa kutofautishwa na tiba mahususi ya kisaikolojia, utambuzi wa kitabibu na ulazimishaji wa kupitia upya matukio yenye kuumiza kisaikolojia.",
+              "Wakati wa kutathmini huduma, mtafiti anaweza kuchunguza kama taarifa ziliwafikia walengwa, kama mahitaji ya msingi yalishughulikiwa na jinsi watu walivyoupokea msaada. Mwongozo unaeleza kanuni zinazopendekezwa, lakini wenyewe si utafiti wa athari za kila hatua ya msaada."
+            ]
+          },
+          {
+            "title": "Changanua hali ya huduma iliyobuniwa",
+            "paragraphs": [
+              "Fikiria kwamba mpango wa msaada umewapa taarifa washiriki wote waliosajiliwa, lakini baadhi yao bado hawana njia ya kupata msaada huo kwa vitendo. Hii inaonyesha kwa nini mawasiliano yaliyorekodiwa na upatikanaji halisi yanapaswa kuchunguzwa kando.",
+              "Eleza kipimo kimoja cha upatikanaji halisi na kingine cha hisia ya usalama. Jadili makundi ambayo huenda hayajawakilishwa katika data. Zoezi hili linahusu tathmini ya huduma, si kuhukumu jinsi mtu halisi aliyeathiriwa na janga anavyopaswa kuitikia."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kollektiv_krise_flerniva",
+        "shared": "Mitazamo yote miwili inachunguza jinsi matukio yenye madhara yanavyoathiri upatikanaji wa rasilimali, huduma na msaada wa kijamii.",
+        "difference": "Utafiti wa majanga ya pamoja huchunguza ngazi mbalimbali na mabadiliko baada ya tukio lililoathiri watu kwa pamoja. Mtazamo wa usalama unaelekeza umakini kwenye ulinzi, hisia ya usalama, taarifa na msaada wa vitendo.",
+        "synthesis": "Tathmini ya huduma ya msaada ya manispaa iliyobuniwa inaweza kuchunguza upatikanaji kwa ujumla na jinsi makundi tofauti yanavyohisi usalama na kupokea msaada kwa kweli. Hii inaweza kufichua tofauti kati ya msaada uliopangwa na msaada walioupata watu.",
+        "question": "Mpango wa msaada umeanzishwa rasmi katika manispaa nzima. Mtafiti anawezaje kuchunguza kama pia umechangia usalama?",
+        "model_answer": "Chunguza upatikanaji halisi, hali halisi za usalama na uzoefu wa wakazi kila kimoja kivyake katika nyakati tofauti. Ufunikaji rasmi wa huduma si ushahidi kwamba mahitaji yametimizwa au usalama umeimarika."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Usalama baada ya tukio la asili",
+        "stages": [
+          {
+            "evidence": "Manispaa iliyobuniwa imefungua kituo cha msaada, lakini baadhi ya walioathiriwa hawana usafiri wa kufika huko.",
+            "prompt": "Tathmini inapaswa kuchunguza nini?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Idadi ya vipeperushi vilivyosambazwa.",
+                "feedback": "Wingi wa taarifa hauthibitishi upatikanaji halisi wa msaada."
+              },
+              {
+                "label": "Usalama halisi, hisia ya usalama na upatikanaji, kila kimoja kivyake.",
+                "feedback": "Hili linatofautisha hali mbalimbali ambazo si lazima zibadilike kwa wakati mmoja."
+              },
+              {
+                "label": "Jinsi waliofika kituoni wanavyoonekana watulivu pekee.",
+                "feedback": "Tabia inayoonekana si kipimo cha kutosha cha usalama."
+              }
+            ]
+          },
+          {
+            "evidence": "Baada ya wiki moja, watu wengi zaidi wanaripoti kupokea taarifa nzuri, lakini mahitaji ya vitendo bado hayajatimizwa.",
+            "prompt": "Matokeo yanafasiriwaje?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Taarifa hizo zinaonyesha kuwa mahitaji yote yametimizwa.",
+                "feedback": "Taarifa nzuri zinaweza kuwepo wakati rasilimali bado hazipatikani."
+              },
+              {
+                "label": "Mpango wa msaada hauna thamani yoyote.",
+                "feedback": "Matokeo yanaweza kuonyesha ubora wa taarifa na udhaifu katika upatikanaji wa msaada."
+              },
+              {
+                "label": "Ripoti maboresho na mapungufu kama matokeo tofauti.",
+                "feedback": "Hili linawezesha kuchunguza sehemu za msaada ambazo bado hazifanyi kazi."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni hali gani halisi, rasilimali zipi zinazopatikana na uzoefu gani vinapaswa kutenganishwa katika uchanganuzi?",
+          "Ni hali gani za vitendo ambazo bado hazijafafanuliwa katika maelezo haya?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_krisetrygghet_transfer_01",
+          "prompt": "Shirika linaanzisha mpango wa msaada, lakini halijui ni nani anayeufikia kwa kweli. Ni nini kinapaswa kutathminiwa?",
+          "options": [
+            "Upatikanaji, ulinzi halisi na hisia ya usalama kama vipengele tofauti.",
+            "Kuanzishwa kwa mpango pekee.",
+            "Idadi ya matangazo ya mpango pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Upatikanaji, ulinzi halisi na hisia ya usalama ni vipengele tofauti. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Tofautisha upatikanaji, ulinzi halisi na hisia ya usalama.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Tofautisha upatikanaji, ulinzi halisi na hisia ya usalama."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_transfer_02",
+          "prompt": "Kituo cha msaada kinatoa taarifa sahihi kuhusu mahali salama pa kukaa, lakini hakuna usafiri wa kufika huko. Hali hiyo inapaswa kutathminiwaje?",
+          "options": [
+            "Kurekodi taarifa zilizosambazwa kama ushahidi wa usalama wa kimwili.",
+            "Kutofautisha taarifa na uwezekano wa vitendo wa kufikia ulinzi halisi.",
+            "Kupima kuridhika na taarifa kama kigezo pekee cha upatikanaji."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Taarifa zinaweza kuwa muhimu hata kama ulinzi hauwezi kufikiwa.",
+            "Ulinzi halisi na upatikanaji kwa vitendo vinapaswa kuchunguzwa kando.",
+            "Kuridhika hakuonyeshi kama kikwazo cha usafiri kimeondolewa."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_krisetrygghet_critical_01",
+          "prompt": "Kituo cha msaada wakati wa majanga kinaripoti kuridhika kwa kiwango cha juu miongoni mwa watumiaji, lakini watu wengi ambao wangeweza kukitumia hawakuwahi kuingia. Tathmini inapaswa kuongezewa nini?",
+          "options": [
+            "Vipimo zaidi vya kuridhika miongoni mwa watumiaji wale wale pekee.",
+            "Uchunguzi wa vikwazo vya kufikia huduma, watu waliopata msaada kwa kweli na hali za ulinzi.",
+            "Kuhesabu saa za ufunguzi kama kipimo pekee cha usalama."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Kuridhika kwa watumiaji wa sasa pekee hakufafanui mahitaji ambayo hayajatimizwa wala ulinzi halisi.",
+            "Kuridhika kwa watumiaji wa sasa pekee hakufafanui mahitaji ambayo hayajatimizwa wala ulinzi halisi.",
+            "Fikiria tena mipaka ya utafiti. Kuridhika kwa watumiaji wa sasa pekee hakufafanui mahitaji ambayo hayajatimizwa wala ulinzi halisi."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_02",
+          "prompt": "Hatua ya msaada inategemea kanuni zinazopendekezwa za msaada wa kisaikolojia na kijamii. Ripoti inadai kuwa jambo hilo pekee linathibitisha athari zake katika eneo husika. Pingamizi ni lipi?",
+          "options": [
+            "Mapendekezo ya kitaaluma hayana thamani katika kupanga huduma.",
+            "Mapendekezo yanaweka msingi wa hatua ya msaada, lakini matokeo katika eneo husika na jinsi ilivyotekelezwa vinapaswa kuchunguzwa.",
+            "Athari katika eneo husika zinaweza kuthibitishwa kwa kuhesabu kanuni zilizotajwa katika ripoti."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mapendekezo yanaweza kutoa mwelekeo wa kitaaluma bila kuwa utafiti wa athari katika eneo husika.",
+            "Mwongozo na tathmini inayotegemea data hujibu maswali tofauti.",
+            "Idadi ya kanuni zilizotajwa haipimi matokeo halisi."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_critical_03",
+          "prompt": "Tathmini inabaini kiwango cha juu cha hisia ya usalama katika mpango wa msaada uliobuniwa, lakini haina data kuhusu ulinzi halisi. Hitimisho linapaswa kuwekewa mpaka gani?",
+          "options": [
+            "Kwamba hatari zote zinazohusika zimeondolewa.",
+            "Kwamba hisia ya usalama haina umuhimu wakati wa kuchunguza ulinzi.",
+            "Hisia ya usalama iliyoripotiwa na washiriki, huku ulinzi halisi ukihitaji kuchunguzwa kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Taarifa ambazo watu hutoa kuhusu uzoefu wao wenyewe hazithibitishi peke yake hali za nje za usalama.",
+            "Uzoefu huo una umuhimu, lakini hauwezi kuchukua nafasi ya data za ulinzi.",
+            "Hisia ya usalama na usalama halisi ni vipengele tofauti vya tathmini."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_krisetrygghet_comparison_01",
+          "prompt": "Baada ya tukio la asili lililobuniwa, manispaa inafungua vituo kadhaa vya msaada. Utafiti wa majanga ya pamoja na mtazamo wa usalama vinaweza kufafanua maswali gani tofauti?",
+          "options": [
+            "Utafiti wa majanga ya pamoja unaweza kuchunguza mabadiliko katika taasisi na kwa watu binafsi, ilhali mtazamo wa usalama unaweza kuchunguza ulinzi na hisia ya usalama.",
+            "Idadi ya vituo vilivyofunguliwa inapima kikamilifu mabadiliko ya jamii na usalama wa kila mtu.",
+            "Mtazamo wa usalama unafanya upatikanaji wa huduma za taasisi usiwe muhimu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ngazi hizo zinaweza kuchunguzwa pamoja bila kuchukulia ufunikaji rasmi, ulinzi halisi na uzoefu kuwa kitu kimoja.",
+            "Kufungua vituo pekee hakuthibitishi usalama wala matokeo kwa watu binafsi.",
+            "Upatikanaji wa msaada pia una umuhimu kwa usalama halisi."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_02",
+          "prompt": "Baada ya tukio la asili, rekodi za manispaa zinaonyesha ufunikaji sawa wa huduma katika maeneo mawili, lakini wakazi wanaripoti hisia tofauti za usalama na vikwazo tofauti vya usafiri. Mitazamo hiyo inaweza kufafanua nini?",
+          "options": [
+            "Ufunikaji sawa wa huduma unathibitisha kwamba wakazi wote wana hali sawa za usalama.",
+            "Hisia tofauti za usalama zinathibitisha kwamba rekodi zote za manispaa si sahihi.",
+            "Ufunikaji rasmi ulio sawa unaweza kuwepo pamoja na tofauti katika upatikanaji halisi na hisia ya usalama; ngazi hizo zinapaswa kuchanganuliwa kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Huduma rasmi pekee hazielezi upatikanaji au hatari kwa kila mtu.",
+            "Data za rekodi na data za uzoefu zinaweza zote kuwa sahihi bila kupima jambo lilelile.",
+            "Utafiti wa majanga ya pamoja na mtazamo wa usalama hufafanua mambo tofauti lakini yanayohusiana."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_krisetrygghet_comparison_03",
+          "prompt": "Manispaa iliyobuniwa inawezaje kutathmini kama kurejesha usafiri baada ya tukio la asili kunachangia usalama kwa kuboresha upatikanaji wa msaada?",
+          "options": [
+            "Kufuatilia ufunikaji wa usafiri, matumizi halisi ya huduma, hali zinazohusika za usalama na uzoefu wa wakazi kwa muda, huku ikizingatia mabadiliko mengine yanayotokea wakati huo.",
+            "Kutumia idadi ya barabara zilizofunguliwa tena kama kipimo cha moja kwa moja cha usalama wa wakazi wote.",
+            "Kupima usalama miongoni mwa watumiaji wa huduma ya msaada pekee na kudhani kwamba wote walioathiriwa wanawakilishwa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uchanganuzi wa ngazi mbalimbali unaweza kuchunguza uhusiano unaowezekana kati ya miundombinu, upatikanaji na usalama.",
+            "Miundombinu ni hali inayoweza kuchangia usalama, si kipimo kamili cha usalama.",
+            "Sampuli ya watumiaji inaweza kuwaacha watu ambao hawafikii huduma."
+          ],
+          "source_module_id": "fordypning_krisetrygghet",
+          "target_theory": "kollektiv_krise_flerniva",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_medvirkning",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "pasientrolle_medvirkning_historie",
+      "title": "Nafasi ya mgonjwa, haki na ushiriki katika maamuzi",
+      "goal": "Kutofautisha taarifa rasmi, maamuzi yaliyoandikwa na uzoefu wa kushiriki.",
+      "case": "Katika mfano uliobuniwa, mtafiti analinganisha mipango ya matibabu na mahojiano kuhusu jinsi wagonjwa walivyoshiriki katika maamuzi kwa mujibu wa uzoefu wao.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Maamuzi yaliyoandikwa na mahojiano ya wagonjwa yanaweza kufafanua nini?",
+          "options": [
+            "Kwamba wote walipitia maamuzi kwa namna ileile.",
+            "Vipengele tofauti vya ushiriki katika maamuzi.",
+            "Kwamba mipango daima huleta matokeo mazuri ya matibabu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uzoefu unaweza kutofautiana.",
+            "Nyaraka na uzoefu wa kushiriki ni vyanzo tofauti vya maarifa.",
+            "Mpango pekee hauthibitishi athari za matibabu."
+          ]
+        },
+        {
+          "prompt": "Ushiriki katika maamuzi unamaanisha nini katika maudhui ya moduli?",
+          "options": [
+            "Kwamba mgonjwa anapokea kijitabu cha taarifa pekee.",
+            "Kwamba mgonjwa mmoja anawakilisha wengine wote.",
+            "Zaidi ya taarifa; uzoefu na ushiriki wa mgonjwa ni muhimu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Taarifa pekee hazithibitishi ushiriki halisi.",
+            "Simulizi moja haliwezi kuwawakilisha wote.",
+            "Mgonjwa ana haki na pia ni chanzo cha maarifa kuhusu mchakato wa matibabu yake mwenyewe."
+          ]
+        },
+        {
+          "prompt": "Je, utendaji wa mpango unapaswa kutathminiwaje?",
+          "options": [
+            "Kuchunguza utendaji halisi, uzoefu wa wagonjwa na matokeo yanayohusika kila kimoja kivyake.",
+            "Kudhani kuwa mpango unafanya kazi kwa sababu umeelezwa rasmi.",
+            "Kutumia muundo mmoja kama ushahidi wa matokeo yote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Maswali tofauti yanahitaji vyanzo vinavyofaa.",
+            "Malengo rasmi na utendaji halisi vinapaswa kutofautishwa.",
+            "Muundo wa dhana pekee hauwezi kuthibitisha athari."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka nafasi ya mpokeaji hadi ushirikiano",
+            "paragraphs": [
+              "Nafasi ya mgonjwa imeeleweka kwa njia tofauti katika historia ya taaluma na taasisi. Parsons alichanganua nafasi ya mtu mgonjwa kwa kuzingatia matarajio ya kijamii, ilhali kazi za baadaye kuhusu kufanya maamuzi kwa pamoja zinasisitiza jinsi maarifa ya kitaaluma, chaguo mbalimbali na malengo ya mtu yanavyoweza kujumuishwa katika uamuzi.",
+              "Mitazamo hii iliendelezwa katika miktadha maalumu ya kihistoria na kitabibu. Inaweza kutumiwa kuchunguza mgawanyo wa majukumu, lakini si kudai kwamba wagonjwa wote wa zamani walikuwa wapokeaji wasio na ushiriki au kwamba huduma zote za kisasa zinatoa ushiriki halisi."
+            ]
+          },
+          {
+            "title": "Vipengele vitatu vya ushiriki katika maamuzi",
+            "paragraphs": [
+              "Fursa rasmi za kushiriki, ushawishi halisi katika uamuzi na hisia ya mtu kwamba amesikilizwa ni mambo tofauti katika uchanganuzi. Mpango uliotiwa saini unarekodi hatua fulani ya uamuzi, lakini si lazima ueleze jinsi mazungumzo yalivyoendeshwa.",
+              "Katika kisa kilichobuniwa, chaguo kadhaa zinaweza kuwasilishwa bila mtu kuhisi kwamba ameelewa tofauti zake. Mtafiti anaweza kuchunguza hatua za maamuzi zilizoandikwa na maelezo ya washiriki kila moja kivyake ili kufafanua pande zote mbili."
+            ]
+          },
+          {
+            "title": "Kutoka uzoefu hadi tathmini",
+            "paragraphs": [
+              "Mahojiano ya kiubora yanaweza kutoa maarifa kuhusu jinsi watu wanavyopitia ushirikiano. Uchunguzi wa rekodi za matibabu unaweza kuonyesha kilichoandikwa, ilhali dodoso zinaweza kubaini mifumo katika makundi makubwa zaidi. Hakuna mbinu moja inayojibu maswali yote kuhusu ushiriki katika maamuzi.",
+              "Ikiwa tunataka kuchunguza kama zana mpya ya kusaidia maamuzi inaathiri matokeo ya matibabu, tunahitaji muundo wa utafiti unaozingatia maelezo mbadala na uteuzi wa washiriki. Zoezi hili linahusu uchanganuzi wa kitaaluma wa ushiriki, si maamuzi ya kisheria au kitabibu kuhusu watu binafsi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behandling_omsorg_relationshistorie",
+        "shared": "Mitazamo yote miwili inachunguza ubora wa huduma za afya, ikiwemo jinsi watu wanavyopokelewa na jinsi ushirikiano unavyopangwa.",
+        "difference": "Mtazamo wa utunzaji huchunguza, miongoni mwa mambo mengine, msaada wa vitendo, uhusiano na mwendelezo wa huduma. Mtazamo wa ushiriki huchunguza taarifa zinazoeleweka, malengo ya mtu na ushawishi wake katika maamuzi.",
+        "synthesis": "Huduma inaweza kuwa na mwendelezo mzuri bila mtu kupata ushawishi wa kutosha juu ya maudhui yake. Vilevile, mazungumzo mazuri ya kufanya uamuzi yanaweza kufuatiwa na ukosefu wa ufuatiliaji. Vipengele vyote viwili vya ubora vinapaswa kuchunguzwa.",
+        "question": "Mpango wa ufuatiliaji umetiwa saini na kutekelezwa. Ni taarifa gani zinazokosekana ili kuweza kutathmini ushiriki halisi katika maamuzi?",
+        "model_answer": "Chunguza chaguo zilizowasilishwa, kama taarifa zilieleweka na jinsi malengo na matakwa ya mtu yalivyoathiri uamuzi. Utekelezaji wa mpango na hisia ya kuwa na ushawishi ni vipimo tofauti."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Nani alipata nafasi ya kuamua?",
+        "stages": [
+          {
+            "evidence": "Kituo cha huduma kilichobuniwa kina rekodi za mipango iliyotiwa saini, lakini hakijachunguza jinsi chaguo zilivyofanywa.",
+            "prompt": "Mtafiti anapaswa kuongeza nini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Mahojiano kuhusu chaguo, uelewa na ushawishi halisi katika maamuzi.",
+                "feedback": "Hili linafafanua ushiriki zaidi ya kuwepo kwa mpango ulioandikwa."
+              },
+              {
+                "label": "Nakala zaidi za mipango iliyotiwa saini.",
+                "feedback": "Wingi wa nyaraka si lazima utoe maarifa mapya kuhusu mchakato wa maamuzi."
+              },
+              {
+                "label": "Maoni ya wafanyakazi kuhusu mikutano pekee.",
+                "feedback": "Maoni hayo ni muhimu, lakini hayawezi kuchukua nafasi ya mtazamo wa mtumiaji wa huduma."
+              }
+            ]
+          },
+          {
+            "evidence": "Mtu anaeleza kwamba taarifa zilikuwa wazi, lakini matakwa yake hayakuathiri uamuzi.",
+            "prompt": "Mfano huu unaonyesha nini?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Lazima ushiriki katika maamuzi ulikuwa kamili.",
+                "feedback": "Taarifa zinazoeleweka si sawa na ushawishi halisi."
+              },
+              {
+                "label": "Taarifa na ushawishi katika maamuzi vinapaswa kuchunguzwa kando.",
+                "feedback": "Hili linatoa picha sahihi zaidi ya vipengele vya ushiriki vilivyohakikishwa."
+              },
+              {
+                "label": "Nyaraka zote hazina thamani.",
+                "feedback": "Nyaraka zinaweza kufafanua hatua rasmi, hata kama hazijumuishi uzoefu wote."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Kulikuwa na tofauti gani kati ya kupata taarifa na kuwa na ushawishi halisi?",
+          "Ni chaguo na malengo gani yaliyojadiliwa kwa kweli?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_medvirkning_transfer_01",
+          "prompt": "Hospitali inatoa taarifa zilizoandikwa kabla ya uamuzi. Ni nini kingine kinahitajika kuchunguza ushiriki katika maamuzi?",
+          "options": [
+            "Uthibitisho pekee kwamba karatasi ya taarifa ilichapishwa.",
+            "Taarifa kuhusu ushiriki halisi na jinsi mgonjwa alivyouhisi ushawishi wake.",
+            "Dhana kwamba taarifa hutoa ushawishi moja kwa moja."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Taarifa kuhusu ushiriki halisi na uzoefu wa mgonjwa kuhusu ushawishi wake zinahitajika.",
+            "Sahihi. Taarifa kuhusu ushiriki halisi na jinsi mgonjwa alivyouhisi ushawishi wake. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Taarifa kuhusu ushiriki halisi na uzoefu wa mgonjwa kuhusu ushawishi wake zinahitajika."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_transfer_02",
+          "prompt": "Timu ya wataalamu inabaini kwamba watumiaji wote wa huduma wametia saini mpango. Inataka kuchunguza kama vipaumbele vya watumiaji viliathiri maamuzi kwa kweli. Ni taarifa gani za ziada zinazofaa zaidi?",
+          "options": [
+            "Kuhesabu tena saini.",
+            "Kurekodi urefu wa mipango kama kipimo cha moja kwa moja cha ushiriki.",
+            "Kuchunguza mazungumzo ya maamuzi na maelezo ya watumiaji kuhusu ushawishi wao wenyewe."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kuhesabu kiashiria kilekile mara zaidi hakufafanui mchakato wa maamuzi.",
+            "Urefu wa mpango si kipimo cha moja kwa moja cha ushawishi.",
+            "Nyaraka na ushawishi unaohisiwa au halisi ni vipengele tofauti vya ushiriki."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_medvirkning_critical_01",
+          "prompt": "Mradi unabaini kwamba karibu rekodi zote za matibabu zina ridhaa iliyoandikwa. Ni nini kinachohitajika kuchunguza ushiriki halisi katika maamuzi?",
+          "options": [
+            "Kutumia ridhaa iliyorekodiwa kama kipimo kamili cha ushawishi.",
+            "Kuhesabu kurasa za taarifa ambazo wagonjwa walipokea.",
+            "Kuchunguza chaguo zilizotolewa kwa kweli na jinsi wagonjwa walivyoueleza uzoefu wao wa kushiriki."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Nyaraka za chaguo, uelewa na hisia ya kuwa na ushawishi hufafanua vipengele tofauti vya ushiriki.",
+            "Fikiria tena mipaka ya utafiti. Nyaraka za chaguo, uelewa na hisia ya kuwa na ushawishi hufafanua vipengele tofauti vya ushiriki.",
+            "Nyaraka za chaguo, uelewa na hisia ya kuwa na ushawishi hufafanua vipengele tofauti vya ushiriki."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_02",
+          "prompt": "Zana mpya ya kusaidia maamuzi inatolewa katika idara moja. Wagonjwa wake wana matokeo mazuri zaidi kuliko wale wa idara nyingine. Athari zinazowezekana za zana zinapaswa kutathminiwaje?",
+          "options": [
+            "Kuchunguza tofauti za makundi ya wagonjwa, huduma na namna ya kuanzisha zana kabla ya kuhusisha matokeo na zana hiyo.",
+            "Kuhusisha tofauti nzima na zana kwa sababu ni mpya.",
+            "Kutumia idadi ya fomu zilizojazwa badala ya matokeo yanayoweza kulinganishwa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tofauti kati ya idara na uteuzi wa washiriki vinaweza kuwa maelezo mbadala.",
+            "Upya wa zana si ushahidi wa athari ya kisababishi.",
+            "Vipimo vya utekelezaji si sawa na matokeo ya matibabu."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_critical_03",
+          "prompt": "Uangalizi wa mazungumzo unaonyesha kwamba chaguo tatu zinawasilishwa, ilhali mtumiaji anaeleza kuwa tofauti zake zilikuwa ngumu kuelewa. Data hizo zinapaswa kufasiriwaje?",
+          "options": [
+            "Kama ushahidi kwamba maelezo ya mtumiaji si sahihi kwa sababu chaguo ziliwasilishwa.",
+            "Kama viashiria tofauti vya uwasilishaji wa chaguo na uelewa wa mtumiaji.",
+            "Kama ushahidi kwamba chaguo hazikuwahi kutajwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kuwasilisha taarifa hakuhakikishi uelewa.",
+            "Taarifa rasmi na uelewa wa mtu zinaweza kutofautiana.",
+            "Hisia ya kutokuelewa si lazima ipingane na uangalizi kwamba chaguo ziliwasilishwa."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_medvirkning_comparison_01",
+          "prompt": "Mgonjwa anapata ufuatiliaji wa mara kwa mara kutoka huduma ileile, lakini anahisi kuwa na ushawishi mdogo juu ya maamuzi. Ni tofauti gani muhimu?",
+          "options": [
+            "Mwendelezo wa huduma lazima uthibitishe kwamba mapendeleo ya mgonjwa yanaamua chaguo zote.",
+            "Mwendelezo wa utunzaji na ushiriki halisi katika maamuzi ni vipengele tofauti vya ubora.",
+            "Hisia ya ushiriki mdogo inaonyesha kwamba hakuna ufuatiliaji uliofanyika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ufuatiliaji wa mara kwa mara hauthibitishi ushawishi katika maamuzi.",
+            "Mtazamo wa utunzaji na mtazamo wa ushiriki huchunguza vipengele tofauti vya huduma.",
+            "Ukosefu wa ushawishi na ufuatiliaji halisi vinaweza kuwepo kwa wakati mmoja."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_02",
+          "prompt": "Zana ya kusaidia maamuzi inaongeza ushawishi unaoripotiwa, ilhali ukatizaji wa ufuatiliaji uliorekodiwa haubadiliki. Ni hitimisho gani sahihi zaidi?",
+          "options": [
+            "Utunzaji umekuwa wenye mwendelezo kwa sababu ushawishi umeongezeka.",
+            "Ushiriki uliopimwa umeimarika bila mabadiliko yaliyothibitishwa katika kiashiria cha mwendelezo kilichochunguzwa.",
+            "Ushiriki haujabadilika kwa sababu ukatizaji wa ufuatiliaji bado unatokea."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ushawishi zaidi katika maamuzi hauthibitishi ufuatiliaji wa baadaye.",
+            "Ushiriki na mwendelezo ni vipengele tofauti vya ubora.",
+            "Kiashiria cha mwendelezo kisichobadilika hakikanushi mabadiliko katika ushawishi."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_medvirkning_comparison_03",
+          "prompt": "Timu inataka kuchunguza kama malengo ya wagonjwa wenyewe yanazingatiwa katika maamuzi na kisha kufuatiliwa kati ya idara. Ni muundo gani wa utafiti unaojumuisha mitazamo yote miwili?",
+          "options": [
+            "Kutumia saini katika mpango kama ushahidi wa ushawishi na utekelezaji.",
+            "Kurekodi muda wa kusubiri kati ya idara pekee.",
+            "Kuunganisha uangalizi wa mazungumzo ya maamuzi, maelezo ya wagonjwa kuhusu ushawishi wao na data za ufuatiliaji halisi wa malengo yaliyokubaliwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Saini si lazima ithibitishe uelewa au ufuatiliaji.",
+            "Muda wa kusubiri pekee unaeleza machache kuhusu ushawishi katika maamuzi au ufuatiliaji wa malengo.",
+            "Muundo huu unafuatilia mchakato wa maamuzi na jinsi utunzaji unavyoendelezwa kwa kweli."
+          ],
+          "source_module_id": "fordypning_medvirkning",
+          "target_theory": "behandling_omsorg_relationshistorie",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
