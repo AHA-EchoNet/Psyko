@@ -1,0 +1,1669 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_reference_supports",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "reference_links": [
+        {
+          "title": "History of nosology and the rise of DSM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "supports": "克雷佩林及精神病学分类发展的历史综述；并非每条历史诊断界限的效度证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "American Psychiatric Association – DSM History",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "supports": "1952年DSM-I及后续修订的机构一手来源；从出版者视角描述历史。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – ICD History",
+          "url": "https://www.who.int/standards/classifications/classification-of-diseases",
+          "supports": "记录ICD-11于2019年通过、2022年生效等国际历史；不能确定各国实施状态。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2024) – Clinical Descriptions and Diagnostic Requirements for ICD-11",
+          "url": "https://www.who.int/publications/b/68103",
+          "supports": "专业诊断与评估要求的权威临床手册，并非在应用程序中诊断的依据。",
+          "canonical_claim_ids": [
+            "fti-06",
+            "fti-07"
+          ],
+          "canonical_source_ids": [
+            "src-who-icd11-cddr"
+          ]
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "测量效度、公平性及负责任解释测验的权威来源，并非诊断手册。",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "reference_links": [
+        {
+          "title": "Freud Museum – historisk grunnlegger og museumsarkiv",
+          "url": "https://www.freud.org.uk/about-us/",
+          "supports": "历史身份与学科遗产；并非临床有效性。",
+          "canonical_claim_ids": [
+            "fti-08"
+          ],
+          "canonical_source_ids": [
+            "src-freud-museum-about"
+          ]
+        },
+        {
+          "title": "Library of Congress – Die Traumdeutung (1900-utgave)",
+          "url": "https://www.loc.gov/item/77450592/",
+          "supports": "原著书目信息及出版历史；不验证模型效度。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Freud Museum – fagkritisk undervisningsopplegg",
+          "url": "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+          "supports": "解释为何必须分别评估历史意义、研究现状与局限。",
+          "canonical_claim_ids": [
+            "fti-09"
+          ],
+          "canonical_source_ids": [
+            "src-freud-legacy"
+          ]
+        },
+        {
+          "title": "Library of Congress – Freuds forsknings- og publikasjonskronologi",
+          "url": "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "supports": "一手档案的时间线记录1895年布洛伊尔与弗洛伊德、1896年术语使用及1899–1900年的Die Traumdeutung；并非有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Library of Congress – Breuer og Freud, Studien über Hysterie (1895)",
+          "url": "https://www.loc.gov/item/76454571/",
+          "supports": "含临床病例的数字化初版；书目和历史证据，并非受控试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Leichsenring mfl. (2023) – psykodynamisk psykoterapi, umbrella review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "supports": "Leichsenring等（2023），开放全文：对特定成人精神障碍心理动力学治疗的伞形综述及GRADE评价。包含较陈旧或质量较弱的试验及不同诊断组；不能证明弗洛伊德历史机制。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Breuer og Freud (1895) – Studien über Hysterie, originalt forord (transkripsjon)",
+          "url": "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+          "supports": "原序言描述1893年前期工作、私人诊疗病例、患者身份识别顾虑及其对病例选择的影响；确立选择局限，而非理论因果效度。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Sigmund Freud Edition – Breuer og Freud (1895), originalutgavens forord",
+          "url": "https://www.freudedition.net/werke/vorwort/druckschrift-24",
+          "supports": "基于1895年原始印刷本的学术文本版，序言第III–IV页：记录病例来自私人诊疗、为保护身份而选择病例及作者承认证据有限。并非因果或有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "reference_links": [
+        {
+          "title": "Watson (1913) – Psychology as the Behaviorist Views It",
+          "url": "https://doi.org/10.1037/h0074428",
+          "supports": "关于客观行为研究的一手文本；出版日期及早期行为主义。",
+          "canonical_claim_ids": [
+            "fti-10"
+          ],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Harvard – B. F. Skinners operante forskning",
+          "url": "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "supports": "实验学习条件、强化、行为记录和历史背景。",
+          "canonical_claim_ids": [
+            "fti-11",
+            "fti-12"
+          ],
+          "canonical_source_ids": [
+            "src-harvard-skinner"
+          ]
+        },
+        {
+          "title": "B. F. Skinner Foundation – Science and Human Behavior (1953)",
+          "url": "https://www.bfskinner.org/publications/books/",
+          "supports": "研究者主要著作的书目核实，并非独立有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "reference_links": [
+        {
+          "title": "William James (1890) – The Principles of Psychology, historisk originaltekst",
+          "url": "https://psychclassics.yorku.ca/James/Principles/",
+          "supports": "詹姆斯主观体验与意识流描述的历史基础；非现代神经生理实验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baars (2005) – Global Workspace Theory of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "supports": "巴尔斯描述理论自1988年著作以来的发展及对意识通达的预测。理论综述本身不证明普遍效度。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Naccache (2001) – Towards a Cognitive Neuroscience of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "supports": "全局神经工作空间及可报告意识通达的理论与实证综述，并非关于所有体验形式的结论。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Changeux (2011) – Experimental and Theoretical Approaches to Conscious Processing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "supports": "掩蔽范式、神经生理相关指标及意识通达竞争解释的综述。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stanford Encyclopedia – Consciousness, canonical fagverksanker",
+          "url": "https://plato.stanford.edu/entries/consciousness/",
+          "supports": "区分不同视角及承认竞争性概念框架的权威依据；并非验证单一理论。",
+          "canonical_claim_ids": [
+            "fti-04",
+            "fti-24"
+          ],
+          "canonical_source_ids": [
+            "src-sep-consciousness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "reference_links": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy – Cognitive Science",
+          "url": "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "supports": "认知转向的历史、心理表征、实验与模型检验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Salk Library – Neisser, Cognitive Psychology (1967)",
+          "url": "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239",
+          "supports": "奈瑟主要著作的书目记录；非有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "reference_links": [
+        {
+          "title": "APA Dictionary – humanistisk perspektiv (Maslow og Rogers)",
+          "url": "https://dictionary.apa.org/humanistic-perspective",
+          "supports": "描述有关体验、选择自由与成长的人本主义假设，将马斯洛和罗杰斯联系到该传统。学科定义，不是临床有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Carl Rogers (1957) – The Necessary and Sufficient Conditions of Therapeutic Personality Change",
+          "url": "https://doi.org/10.1037/h0045357",
+          "supports": "罗杰斯关于共情、无条件积极关注及治疗关系假设的原始论文；历史理论主张，并非决定性的有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Abraham Maslow (1943) – A Theory of Human Motivation",
+          "url": "https://doi.org/10.1037/h0054346",
+          "supports": "马斯洛动机理论的一手发表。年份及著作可核实；不能由书目推出普遍需要层次或临床有效性。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "APA Handbook of Humanistic and Existential Psychology (2026)",
+          "url": "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology",
+          "supports": "记录兼具历史、理论、质性与应用视角的活跃研究领域；发表本身不能证实所有人本主义假设。",
+          "canonical_claim_ids": [
+            "fti-16"
+          ],
+          "canonical_source_ids": [
+            "src-apa-humanistic-handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "reference_links": [
+        {
+          "title": "McCrae og John (1992) – An Introduction to the Five-Factor Model and Its Applications",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "supports": "关于五个广泛维度、特质结构、因素分析及理论范围的同行评审文章；描述维度而非五种人格类型。",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pubmed-ffm"
+          ]
+        },
+        {
+          "title": "Widiger og Crego (2019) – The Five Factor Model of Personality Structure: An Update",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "supports": "五项特质领域及其细节的同行评审更新。支持维度模型，而非个人诊断或标签。",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pmc-ffm"
+          ]
+        },
+        {
+          "title": "Ashton og Lee (2007) – HEXACO som alternativ til femfaktormodellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18453460/",
+          "supports": "六因素模型结构与所提解释优势的同行评审讨论；确立相关替代模型，不证明HEXACO总是最好。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "reference_links": [
+        {
+          "title": "Spearman (1904) – General Intelligence, Objectively Determined and Measured",
+          "url": "https://www.jstor.org/stable/1412107",
+          "supports": "关于协变及一般因素解释的原始研究。表现相关不能证明一种穷尽人类能力的解释。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach (1951) – Coefficient Alpha and the Internal Structure of Tests",
+          "url": "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "supports": "α系数及测验内部结构的原始出版记录；系数本身不能确立构念效度。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach og Meehl (1955) – Construct Validity in Psychological Tests",
+          "url": "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "supports": "历史一手文本阐明构念效度是依据多类证据的论证，而非单一接受标准。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing (2014) – kanonisk kilde",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "测验解释的效度、公平性、可及性和责任方面的权威课程标准。",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "reference_links": [
+        {
+          "title": "Gross (1998) – The Emerging Field of Emotion Regulation",
+          "url": "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "supports": "介绍过程模型五个调节点的历史综述；理论综合本身不是普遍模型检验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (1998) – Antecedent- and Response-Focused Emotion Regulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "supports": "原始实验室实验，120名参与者、影片诱发厌恶及自述、观察与生理指标；不能自动推广至所有情绪。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (2002) – Emotion Regulation: Affective, Cognitive, and Social Consequences",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "supports": "认知重评与表达抑制及其对体验、行为与社会功能可能后果的研究综述；非临床治疗有效性。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Neuroscience – Emotions and the Brain (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10917/",
+          "supports": "情绪作为多个神经系统、主观体验与身体反应互动的权威教学来源；不是格罗斯模型的特定验证。",
+          "canonical_claim_ids": [
+            "fti-19"
+          ],
+          "canonical_source_ids": [
+            "src-ncbi-emotions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "reference_links": [
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty: Heuristics and Biases",
+          "url": "https://doi.org/10.1126/science.185.4157.1124",
+          "supports": "不确定条件下判断的可得性、代表性和锚定一手文章；发现涉及明确实验任务。",
+          "canonical_claim_ids": [
+            "kfa-13"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Berthet (2021) – The Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "关于个体偏差测量信度问题和情境的综述与实证研究；支持谨慎地从单个任务作个人推论。",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        },
+        {
+          "title": "Tversky og Kahneman (1981) – The Framing of Decisions and the Psychology of Choice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "supports": "关于决策不同表述下框架与偏好变化的一手文章；确立假设框架示例的理论联系。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gigerenzer og Gaissmaier (2011) – Heuristic Decision Making",
+          "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+          "supports": "适应性启发法及生态理性作为替代研究计划的同行评审综述；不确立普遍优越性规则。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "reference_links": [
+        {
+          "title": "Baddeley og Hitch (1974) – Working Memory",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "supports": "包含并行记忆要求、推理与语言理解实验的原始章节；摘要可得，全文未重新验证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2000) – The Episodic Buffer: A New Component of Working Memory?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "supports": "第四成分与工作记忆信息整合的历史提议；模型扩展而非决定性证明。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2012) – Working Memory: Theories, Models, and Controversies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "supports": "多成分视角与替代模型综述，包括实验任务向日常生活迁移的局限。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Attention System of the Human Brain: 20 Years After – kanonisk fagverk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/",
+          "supports": "注意、控制和工作记忆相互作用的权威依据，并非巴德利—希奇模型的特定验证。",
+          "canonical_claim_ids": [
+            "kfa-07"
+          ],
+          "canonical_source_ids": [
+            "src-attention-system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "reference_links": [
+        {
+          "title": "Gibson (1979) – The Ecological Approach to Visual Perception, historisk bibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "supports": "吉布森生态理论及1979年著作的同行评审历史综述，包括对表征模型的批评；并非原书全文。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Walsh mfl. (2020) – Evaluating the Neurophysiological Evidence for Predictive Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "supports": "讨论亥姆霍兹、神经预测与替代模型的权威同行评审方法综述。",
+          "canonical_claim_ids": [
+            "kfa-02"
+          ],
+          "canonical_source_ids": [
+            "src-predictive-perception"
+          ]
+        },
+        {
+          "title": "How Visual Spatial Attention Alters Perception – kanonisk review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "supports": "记录特定任务中的注意如何影响视觉知觉，并未检验普遍推断机制。",
+          "canonical_claim_ids": [
+            "kfa-01",
+            "kfa-05"
+          ],
+          "canonical_source_ids": [
+            "src-attention-perception"
+          ]
+        },
+        {
+          "title": "Stanford Encyclopedia – Perception and mental representations",
+          "url": "https://plato.stanford.edu/entries/perception-problem/",
+          "supports": "知觉与心理表征的哲学及概念背景，非实验证明。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "reference_links": [
+        {
+          "title": "Heider (1958) – The Psychology of Interpersonal Relations",
+          "url": "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "supports": "包含原因、行为、意图及情境历史章节的原著；目录记录著作而非后续实证效应。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty",
+          "url": "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "supports": "不确定性判断的一手文章；仅与启发式解释有关，并非全部日常生活。",
+          "canonical_claim_ids": [
+            "kfa-17"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Heuristic Decision Making in Medicine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "supports": "启发法与生态理性的权威综述，说明简化不一定意味着错误。",
+          "canonical_claim_ids": [
+            "kfa-10"
+          ],
+          "canonical_source_ids": [
+            "src-heuristics"
+          ]
+        },
+        {
+          "title": "A Review and Analysis of Habit in Understanding Behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "supports": "重复、情境与刺激—反应关系的权威研究；支持不对人分类的行为分析。",
+          "canonical_claim_ids": [
+            "kfa-17",
+            "kfa-18"
+          ],
+          "canonical_source_ids": [
+            "src-habit-review"
+          ]
+        },
+        {
+          "title": "Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "关于信度及从单个测验结果过度推广到稳定个体差异的方法论批评。",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "reference_links": [
+        {
+          "title": "Folkman, Lazarus mfl. (1986) – Dynamics of a Stressful Encounter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "supports": "研究初级评价、感知应对选项、应对及结局关系的一手研究；在研究设计范围内支持交互式压力评价。",
+          "canonical_claim_ids": [
+            "kfa-26"
+          ],
+          "canonical_source_ids": [
+            "src-stress-appraisal"
+          ]
+        },
+        {
+          "title": "WHO – Stress (helseinformasjon)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+          "supports": "压力的身体和心理反应及个体差异的专业介绍；世界卫生组织网页不确立某一种理论机制。",
+          "canonical_claim_ids": [
+            "kfa-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-stress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "reference_links": [
+        {
+          "title": "Early Childhood Attachment Stability and Change – metaanalyse (2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "supports": "Opie等：2020年在线发表，2021年期刊卷。早期儿童陌生情境测量的荟萃分析（安全/不安全稳定性r=0.28；四分类κ=0.23），有发表偏倚迹象。不能从一次事件分类个体。",
+          "canonical_claim_ids": [
+            "uol-04",
+            "uol-05",
+            "uol-06"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-early-meta"
+          ]
+        },
+        {
+          "title": "Pinquart, Feussner og Ahnert (2013) – Meta-analytic Evidence for Stability in Attachments",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+          "supports": "从儿童期至成年早期的荟萃分析（约21000次依恋测量），显示中等稳定性和显著时间、情境差异；不是个人命运预测。",
+          "canonical_claim_ids": [
+            "uol-05",
+            "uol-26"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-lifespan-meta"
+          ]
+        },
+        {
+          "title": "Rosmalen mfl. (2015) – opprinnelsen til Ainsworths Strange Situation",
+          "url": "https://doi.org/10.1002/jhbs.21729",
+          "supports": "关于工具发展、先前方法和研究背景的历史论文；补充稳定性荟萃分析，但不是个体诊断。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome – Bowlby, The Nature of the Child's Tie to his Mother (1958)",
+          "url": "https://wellcomecollection.org/works/ebjjsja2",
+          "supports": "鲍尔比原始论文的历史档案记录；书目，而非纵向效应证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – Attachment, exploration and separation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "supports": "陌生情境相关观察研究的原始发表（Child Development 41:49–67）；记录确立设计传统，而非诊断用途。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Blehar, Waters og Wall – Patterns of Attachment",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+          "supports": "出版商描述巴尔的摩研究的观察、方法与分析。当前出版商列1979年，其他书目列1978年；这是日期差异，不是两项独立原始研究。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958), The Nature of the Child's Tie to His Mother – PubMed originalbibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+          "supports": "1958年原始发表，Int J Psychoanal 39(5):350–373；PubMed无摘要。原文包含照护者概念及五种假设行为成分，并非个人诊断或随机对照试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970), Child Development originalutgave hos JSTOR",
+          "url": "https://www.jstor.org/stable/1127388",
+          "supports": "JSTOR原始书目及文章复制件：N=56，23+33子样本，八个环节；信度在4、8、14的小子样本中考察。历史数据限于白人中产阶级儿童。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – full originalartikkel s. 49–67, lesbar reproduksjon",
+          "url": "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "supports": "JSTOR原始印刷本的20页第三方复制件，Child Development 41:49–67；页码、表1及图与PubMed/JSTOR核对。第53页：56名儿童/23+33；第54页：4例共同观察、8例频率评分；第56页：14例社会行为评分及存档程序/编码手册NAPS 00762；第64–65页：警告解释短期测试和量化依恋强度。复制件不由出版商托管，NAPS手册尚未阅读。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Bell og Stayton (1969) – ERIC ED056742, opprinnelig forskningsmanuskript",
+          "url": "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+          "supports": "1969年7月38页研究手稿，ERIC扫描PDF共39页（含独立封面）。方法与分类标准（印刷页4–8）描述A/B/C、八个亚组及56名儿童中仅23名的家庭观察；讨论（第26–27页）反对按依恋强度排名。并非NAPS 00762，也不一定等同于1971年编辑后的章节。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome Collection – Bowlbys arkivkopi av Ainsworth, Bell og Staytons manuskript, ca. 1969",
+          "url": "https://wellcomecollection.org/works/r7t3nned",
+          "supports": "独立档案目录记录鲍尔比文件PP/BOW/J.1/13中约1969年的手稿草稿。Wellcome版本未逐页核查；目录仅独立证明草稿存在。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Routledge – Patterns of Attachment, 2015 Classic Edition med appendiks I–III",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+          "supports": "出版商自己的著作描述记录母亲指令、频率编码及社会行为评分附录。2015年目录列于印刷页316、319及336。全书未审阅，与NAPS 00762的等同性未核查。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment, 2015 – kontrollert bokutdrag og innholdsfortegnelse",
+          "url": "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "第三方Mindsplain网站148页PDF，包含2015年序言对新附录的解释、经典版目录及附录I–III涉及程序/编码的信息。不包含印刷附录第316–355页，不能支持具体编码规则。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment (2015 Classic Edition) – originalforord fra 1978 og nytt forord, faktisk lest",
+          "url": "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "148页第三方节选含完整1978年原序言（第xxxvii–xlvi页）及2015年新序言。直接核查原第xli页（无随机实验或顺序控制）、第xliii–xliv页（跨文化谨慎、全书样本106及三类分析/编码）与2015年序言第x页（重刊的家庭观察量表）。第2、3章及附录I–III未阅读；NAPS 00762未比较。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Everett Waters (2002) – The Ainsworth Strange Situation, kodingsveiledning og klassifikasjon",
+          "url": "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+          "supports": "石溪大学研究网站的18页PDF。第1页将编码描述归于安斯沃思等（1978），与沃特斯2002年评论和相似度矩阵区分。第1页：四项七点重聚评分、视频、专家一致性及对儿童痛苦的适应；第11页：行为证据汇合与无法分类；第14页：D组明确不属于原系统。并非NAPS 00762。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958) – full 24-siders originaltrykk-reproduksjon, International Journal of Psycho-Analysis",
+          "url": "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf",
+          "supports": "The Nature of the Child's Tie to His Mother原始印刷复制件，39:350–373，书目与PubMed及Wellcome核对。第350页脚注2将母亲定义为实际照护者；第350–351页概述四种竞争理论及五项假设行为成分；第365–366页称动物行为学取向仍是待检验假设；第370页定义monotropy为描述性而非因果解释。完整文档可得，关键页已目视核查；没有独立定量研究或完整独立方法验证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "reference_links": [
+        {
+          "title": "Bandura, Ross og Ross (1961) – Transmission of Aggression Through Imitation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "supports": "有限实验中儿童观察与模仿的一手研究；记录榜样研究史，而非所有学校与家庭情境的自动效应。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bandura (1977) – Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+          "supports": "自我效能作为理论机制的原始论文。发表本身不能确立对所有个体行为的预测或因果性。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "reference_links": [
+        {
+          "title": "Deci (1971) – Effects of Externally Mediated Rewards on Intrinsic Motivation",
+          "url": "https://doi.org/10.1037/h0030644",
+          "supports": "关于奖励与任务兴趣的原始研究，含两项实验室实验及一项实地研究。发现涉及特定条件，并不证明所有奖励削弱动机。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Deci og Ryan (2000) – The 'What' and 'Why' of Goal Pursuits",
+          "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+          "supports": "自主性、胜任感、关系联结及不同外在调节形式的历史核心文本；模型假设本身不为每个教育环境提供因果证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ryan og Deci (2020) – Intrinsic and Extrinsic Motivation",
+          "url": "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "supports": "解释外在动机为何具有不同自我决定程度及教育中自主支持如何运作的综述；理论概述，非单一结局试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Student Motivation and Associated Outcomes – metaanalyse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+          "supports": "学生不同动机形式及其与成就、坚持和幸福感关联的荟萃分析；观察关联不能理解为普遍个体因果解释。",
+          "canonical_claim_ids": [
+            "uol-13"
+          ],
+          "canonical_source_ids": [
+            "src-student-motivation"
+          ]
+        },
+        {
+          "title": "Pathways to Student Motivation – forskningsoversikt",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35330866/",
+          "supports": "学校自主支持、胜任感、联结与动机关系的来源；适用于教育背景，不是学生价值或潜力的通用测量。",
+          "canonical_claim_ids": [
+            "uol-14"
+          ],
+          "canonical_source_ids": [
+            "src-motivation-pathways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "reference_links": [
+        {
+          "title": "Ebbinghaus (1885) – Über das Gedächtnis",
+          "url": "https://www.loc.gov/item/e11000616/",
+          "supports": "原版确立艾宾浩斯将记忆作为实验研究对象；历史方法不直接检验现代课堂教学。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Roediger og Karpicke (2006) – Test-Enhanced Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "supports": "比较不同保持间隔下提取测试与重读材料的一手研究；实验效应限于特定材料及测试条件。",
+          "canonical_claim_ids": [
+            "uol-10"
+          ],
+          "canonical_source_ids": [
+            "src-retrieval-practice"
+          ]
+        },
+        {
+          "title": "Cepeda mfl. (2006) – Distributed Practice in Verbal Recall Tasks",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "supports": "言语记忆任务间隔练习的定量综合，包括会谈间隔与目标保持时期的重要性；不规定所有知识的唯一最佳间隔。",
+          "canonical_claim_ids": [
+            "uol-11"
+          ],
+          "canonical_source_ids": [
+            "src-spacing"
+          ]
+        },
+        {
+          "title": "Karpicke og Roediger (2008) – The Critical Importance of Retrieval for Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+          "supports": "外语词汇提取练习与延迟保持的实验；显示具体学习结果，而非任何情境中的所有测验均改善学习。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "reference_links": [
+        {
+          "title": "Erikson (1968) – Identity: Youth and Crisis",
+          "url": "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "supports": "身份认同及心理社会发展原著的书目记录；不能确立实证普遍性。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Development and Validation of Ego-Identity Status",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "supports": "1966年介绍状态模型的原始研究；推广时须考虑样本构成与访谈方法。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Abstract og designinformasjon hos APA",
+          "url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "supports": "原始发表的登记摘要描述86名男性学生、访谈及研究指标；不是个人诊断依据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Branje mfl. (2021) – Dynamics of Identity Development in Adolescence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34820948/",
+          "supports": "关于成熟、稳定、变化、关系和人生转折的权威教学综合，包含个人预测局限。",
+          "canonical_claim_ids": [
+            "uol-22",
+            "uol-23",
+            "uol-25"
+          ],
+          "canonical_source_ids": [
+            "src-identity-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "reference_links": [
+        {
+          "title": "Tajfel, Billig, Bundy og Flament (1971) – Social Categorization and Intergroup Behaviour",
+          "url": "https://doi.org/10.1002/ejsp.2420010202",
+          "supports": "最小群体分配任务中分类及内群体偏好的原始研究；历史先驱，并非社会认同理论所有后续主张的证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "规范、群体认同及社会影响的同行评审综述，包括情境调节因素；不支持个人刻板化。",
+          "canonical_claim_ids": [
+            "sns-01"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Sherif mfl. (1954/1961) – Intergroup Conflict and Cooperation, forskningsdesign",
+          "url": "https://www.yorku.ca/pclassic/Sherif/chap2.htm",
+          "supports": "关于群际冲突、合作与竞争目标的数字化一手著作；记录独立分析研究计划，而非每个群体的结果。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "konformitet",
+      "reference_links": [
+        {
+          "title": "Solomon Asch (1956) – Studies of Independence and Conformity",
+          "url": "https://doi.org/10.1037/h0093718",
+          "supports": "特定实验室条件下群体压力与回答的原始实验；复现、跨文化推广和现代网络情境需要独立文献。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "比较社会认同、规范性与信息性影响，并讨论匿名性与情境的综述；支持群体认同作为调节因素，而非普遍服从。",
+          "canonical_claim_ids": [
+            "sns-06"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Bond og Smith (1996) – Culture and Conformity, metaanalyse",
+          "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+          "supports": "17国133项阿希式研究的荟萃分析，考察时间与文化变异；涉及特定任务而非普遍个人比率。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "reference_links": [
+        {
+          "title": "Weiss (1973) – Loneliness, NLM Catalog",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "supports": "情感及社会隔离原著书目记录；目录不是新的因果研究。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baumeister og Leary (1995) – The Need to Belong",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "supports": "将持久积极关系作为人类动机的原始研究综述；具有理论局限的综合。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Social Connection",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "supports": "主观孤独、客观社会隔离及社会联结质量定义的权威来源。",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26"
+          ],
+          "canonical_source_ids": [
+            "src-who-social-connection"
+          ]
+        },
+        {
+          "title": "WHO – Commission on Social Connection",
+          "url": "https://www.who.int/publications/b/79027",
+          "supports": "公共卫生层面社会联结的权威报告；干预评价不是个体诊断。",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26",
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-who-commission"
+          ]
+        },
+        {
+          "title": "Loneliness Interventions – Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/",
+          "supports": "干预与测量综述，涵盖效应和方法差异；不能自动确立每处聚会场所有效。",
+          "canonical_claim_ids": [
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-loneliness-interventions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "reference_links": [
+        {
+          "title": "Goffman (1963) – Stigma: Notes on the Management of Spoiled Identity",
+          "url": "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "supports": "1963年社会身份与应对社会贬损原著的书目记录；目录本身不能确定当代流行程度。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Link og Phelan (2001) – Conceptualizing Stigma",
+          "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "supports": "阐明污名成分与社会权力重要性的同行评审理论综述；综合而非单一受控实验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Mental Illness Stigma: Concepts, Consequences and Initiatives – World Psychiatry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "supports": "关于污名、歧视及分析层次的权威教学来源；界定理论范围，而非具体个人属性。",
+          "canonical_claim_ids": [
+            "sns-19"
+          ],
+          "canonical_source_ids": [
+            "src-stigma-framework"
+          ]
+        },
+        {
+          "title": "Structural Stigma and Health Inequalities – Social Science & Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27977256/",
+          "supports": "法律、规范和组织如何促成结构性污名的综述；结构关系不是个人意图证据。",
+          "canonical_claim_ids": [
+            "sns-22"
+          ],
+          "canonical_source_ids": [
+            "src-structural-stigma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "1944年9月急性哀伤反应原始发表，已作书目核查；历史临床观察而非现代代表性队列试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements of Immediate and Mid-Term Mass Trauma Intervention",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "大规模创伤后心理社会随访五项原则的历史研究综合；基于专家共识，并非普遍有效性的保证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "危机同时影响社会、生活条件、精神健康与服务的权威来源。",
+          "canonical_claim_ids": [
+            "tkr-13"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Utøya 22. juli, tredje intervjurunde",
+          "url": "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "supports": "挪威权威纵向研究揭示反应、支持和服务差异，不对具体个人作诊断。",
+          "canonical_claim_ids": [
+            "tkr-14"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-utoya3"
+          ]
+        },
+        {
+          "title": "22. juli-senteret – mandat",
+          "url": "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "supports": "记录、纪念与教育的权威职责说明，明确区别于心理评估。",
+          "canonical_claim_ids": [
+            "tkr-15"
+          ],
+          "canonical_source_ids": [
+            "src-22july-mandate"
+          ]
+        },
+        {
+          "title": "Kollektiv traumeforskning – flernivå meta-syntese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41255188/",
+          "supports": "关系、个体及社会文化视角的近期权威研究综述，非个体风险指标。",
+          "canonical_claim_ids": [
+            "tkr-23"
+          ],
+          "canonical_source_ids": [
+            "src-collective-resilience-meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resiliens",
+      "reference_links": [
+        {
+          "title": "Ann S. Masten (2001) – Ordinary Magic: Resilience Processes in Development",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "supports": "关于保护性发展系统及韧性作为普通适应过程的历史论文，而非道德力量或无敌状态。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Zalta mfl. (2021) – Social Support and Self-Reported PTSD Symptoms: Meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+          "supports": "创伤暴露成人社会支持与自述PTSD症状关联的荟萃分析；异质性与研究设计限制因果及个人推论。",
+          "canonical_claim_ids": [
+            "tkr-20",
+            "tkr-24"
+          ],
+          "canonical_source_ids": [
+            "src-social-support-meta"
+          ]
+        },
+        {
+          "title": "Werner og Smith (1982) – Vulnerable, but Invincible",
+          "url": "https://wellcomecollection.org/works/wxaez2sy",
+          "supports": "沃纳与史密斯1982年McGraw-Hill考艾岛儿童及青少年著作的书目记录。不可引用该书证明32岁随访；完整方法及结果尚未审阅。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1989) – dokumentert opptrykk av 1982-boken",
+          "url": "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+          "supports": "CiNii大学目录确认Adams, Bannister, Cox（1989），ISBN 0937431036，为1982年McGraw-Hill版重印。沃纳在1997年Acta Paediatrica论文参考文献中列出两个年份。这不是新的32岁研究；重印本完整方法和结果未核查。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Masten (2018) – Resilience Theory and Research on Children and Families",
+          "url": "https://doi.org/10.1111/jftr.12255",
+          "supports": "将韧性理解为系统内适应的同行评审历史综合，而非单一明确的个体特质。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Australian Institute of Family Studies – Kauai Longitudinal Study",
+          "url": "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+          "supports": "澳大利亚公开研究概述，确认1955年考艾岛纵向研究、698人队列和纵向设计；记录历史而非保护因素的因果效应。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – High-Risk Children in Young Adulthood, oppfølging til 32 år",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+          "supports": "American Journal of Orthopsychiatry 59:72–81的原始论文，1989年1月发表；出版商原始摘要涉及1955年队列及不同年龄和性别的风险/保护关系变化。无记录的因果干预。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – Risk, resilience, and recovery – Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "supports": "沃纳（1993），Development and Psychopathology 5:503–515（出版商元数据及可读原文复制件）：初始队列698，高风险组201，有韧性轨迹72，成年亚组随访88/90/80%。第508–510页描述潜变量路径分析；第513–514页限定未经评价干预与文化推广的结论。成年随访及路径图指向沃纳与史密斯（1992），而非1982年著作；没有随机效应证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1982) – originalutgaven hos Google Books",
+          "url": "https://books.google.com/books?id=1YqZAAAAIAAJ",
+          "supports": "独立书目核查完整书名、两位作者、McGraw-Hill 1982年、229页及有限内容预览；不能获取完整方法或原始表格。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – lesbar reproduksjon av originaltrykket",
+          "url": "https://www.scribd.com/document/799482252/Werner-1993",
+          "supports": "印刷第503–515页的第三方复制件，与Cambridge书目信息比较。第508–510页描述潜变量路径分析；第513–514页包含作者对干预效应和文化迁移的限定。复制件未获出版商认证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1992) – Overcoming the Odds, Cornell University Press",
+          "url": "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+          "supports": "出版商对沃纳与史密斯独立1992年著作的原始书目记录，描述成年调查505人。出版商列有开放版本，但完整方法附录与路径图尚未查阅；N=505不能自动解释为整体保留人数。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "US National Library of Medicine – katalogomtale av Overcoming the Odds (1992)",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+          "supports": "NLM目录描述505名成人并列614名出生者，与沃纳1993年论文的698不同。差异尚未获得方法论解释；目录不是队列流失的独立重建。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Lohmöller (1989) – Latent Variable Path Modeling with Partial Least Squares",
+          "url": "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+          "supports": "Springer对Lohmöller的PLS方法家族的介绍。沃纳（1993，第508页）引用Lohmöller（1984）进行潜变量路径分析；后续方法书提供PLS历史背景，而非考艾岛实际估计程序或系数。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – Children of the Garden Island, Scientific American",
+          "url": "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "supports": "埃米·沃纳关于考艾岛研究的同期报告，Scientific American 260(4)，第106–111页。直接目视核查UNC Wilmington的六页复制件：第106页区分1954–1956年妊娠2203例、出生1963例与1955年儿童队列698名；第110页报告找到545名成员及72名有韧性高风险个体中的62名。并非经过审计的流失说明或1992年附录。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner, Bierman mfl. (1968) – tiårsoppfølging i Pediatrics",
+          "url": "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT",
+          "supports": "AAP原始发表摘要，Pediatrics 42(1):112–127，描述1955年出生者及独立1956年样本合并分析的866名儿童。使用登记数据、教师评估、测验、心理检查及环境评估。全文未核查；866不是1955年出生队列规模（698）。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "reference_links": [
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "安全、安抚、效能、联结与希望原则的原始同行评审综述；共识与综合，非单一随机试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO mfl. (2011) – Psychological First Aid: Guide for Field Workers",
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "supports": "关于无压力倾听、具体需要及社会和实际援助的权威实践指南；并非心理治疗。",
+          "canonical_claim_ids": [
+            "tkr-08"
+          ],
+          "canonical_source_ids": [
+            "src-who-pfa"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "物理保护、实际帮助与分层支持的权威危机背景，非个人评估。",
+          "canonical_claim_ids": [
+            "tkr-07",
+            "tkr-16"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Early Outreach to Survivors of 22 July 2011",
+          "url": "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/",
+          "supports": "危机后实际主动联系帮助与未满足需要的挪威权威研究；不保证对所有人有效。",
+          "canonical_claim_ids": [
+            "tkr-09"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-outreach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "reference_links": [
+        {
+          "title": "Evan Stark (2007) – Coercive Control",
+          "url": "https://academic.oup.com/book/54159",
+          "supports": "Oxford University Press关于强制控制作为行动自由受限、隔离与威胁模式的原著；不是个案证据规则或诊断。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "NKVTS – Fortsettelsesvold etter samlivsbrudd",
+          "url": "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "supports": "正式分离后逆境与生活质量的近期挪威权威研究，不推广至所有关系破裂情形。",
+          "canonical_claim_ids": [
+            "tkr-05"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-continuing-violence"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "支持理解威胁、社会条件及有限服务如何加重逆境并限制安全的权威来源。",
+          "canonical_claim_ids": [
+            "tkr-04",
+            "tkr-21"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Traumer og posttraumatisk stresslidelse",
+          "url": "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/",
+          "supports": "解释非特异反应本身不能确立暴露或临床诊断的权威来源。",
+          "canonical_claim_ids": [
+            "tkr-06"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "reference_links": [
+        {
+          "title": "Kübler-Ross (1969) – On Death and Dying, historisk bakgrunn",
+          "url": "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "supports": "关于原著及临终患者访谈的历史描述；访谈不能确立阶段的普遍规范。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (1999) – Dual Process Model of Coping with Bereavement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "supports": "双过程模型原始发表：丧失取向与恢复取向之间的交替；理论提议，不是普遍治疗方案。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (2010) – Dual Process Model: A Decade On",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "supports": "讨论理论发展、实证挑战和更严谨检验需要的学术更新。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Grief and Bereavement: A Global Perspective",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+          "supports": "关于文化差异、哀伤及延长哀伤的权威教学来源；支持推广局限及普通哀伤与临床情况的区分。",
+          "canonical_claim_ids": [
+            "tkr-10"
+          ],
+          "canonical_source_ids": [
+            "src-grief-global-review"
+          ]
+        },
+        {
+          "title": "Stroebe mfl. – Cautioning Health-Care Professionals on Stages of Grief",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/",
+          "supports": "对流行线性哀伤阶段理解的历史和方法论批评，而非单一替代阶段顺序的证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "reference_links": [
+        {
+          "title": "Beck, Rush, Shaw og Emery (1979) – Cognitive Therapy of Depression",
+          "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "supports": "出版商关于1979年原版及认知治疗传统的书目记录；目录本身不能确立治疗效应量。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – veiledet eBehandling basert på kognitiv atferdsterapi",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "挪威实际治疗计划的权威描述，涉及转介与治疗师随访；并非History Go自助工具构成治疗的证据。",
+          "canonical_claim_ids": [
+            "phi-07"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Cuijpers mfl. (2023) – CBT for depresjon, metaanalyse av 409 studier",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "supports": "Cuijpers等（2023），World Psychiatry全文：409项随机试验、518项比较、52702名参与者。认知行为治疗相较对照g=0.79（I²=85%），低偏倚亚组g=0.60，调整发表偏倚后g=0.47；相较其他心理治疗g=0.06，大多数敏感性分析没有稳健差异。无关于其他诊断或History Go普遍有效性的主张。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – Thinking and Depression I: Idiosyncratic Content and Cognitive Distortions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "supports": "原始论文记录理论发展及1963年发表；书目本身不是随机对照试验或有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Kovacs, Rush, Beck og Hollon (1981) – kontrollert oppfølging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+          "supports": "科瓦奇等（1981）：44名成年抑郁门诊患者接受认知治疗与丙米嗪的12周受控比较，35名完成方案者自然一年随访。认知治疗组自述抑郁症状显著较低，但其他组间差异不显著；推广有限。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Albert Ellis (1958) – Rational Psychotherapy",
+          "url": "https://doi.org/10.1080/00221309.1958.9710170",
+          "supports": "Journal of General Psychology 59:35–49原始文章确立埃利斯独立理性治疗传统；文章历史存在不证明治疗有效性。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963), Thinking and Depression I – JAMA Psychiatry originalpublikasjon",
+          "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+          "supports": "贝克（1963）的原始期刊发表与DOI。出版商网页不提供完整方法；亦通过已识别的第三方复制件查阅原印刷本。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – originaltrykk, lesbar tredjepartsreproduksjon",
+          "url": "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+          "supports": "Archives of General Psychiatry 9:324–333原文复制件；第325页涉及50名抑郁及31名精神科对照患者，第332–333页涉及自我批评的方法局限、结论与因果假设。第三方托管，原始书目与JAMA核对。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Kovacs, Beck, Weissenburger og Hollon (1981) – Differential effects of cognitive therapy and pharmacotherapy on depressive symptoms",
+          "url": "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+          "supports": "Elsevier原始发表摘要，Journal of Affective Disorders 3(3):221–229，DOI 10.1016/0165-0327(81)90024-0。35名抑郁门诊患者；治疗第1–4周症状变化交叉滞后面板分析；认知治疗中绝望、自我概念、心境变化通常先于植物神经性及动机变化。作者呼吁安慰剂/等待名单对照以确定治疗特异性。全文、模型矩阵及参与者重叠尚未核查。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs og Hollon (1977) – full originalartikkel om CBT versus imipramin",
+          "url": "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "supports": "原始印刷本21页扫描件，Cognitive Therapy and Research 1(1):17–37，DOI 10.1007/BF01173502；目视核查关键页：第17页（N=41；19/22），第22–25页（评估110人、分配受治疗师可用性限制、未设盲评估者、接触不等），第25–27页（流失1比8及分析），第32–35页（自我批评及接触混杂）。历史N=41尚未验证与科瓦奇1981年N=44相同。没有特定认知机制的因果证明。额外直接核查第24–27页：丙米嗪计划剂量及最后两周减量、认知治疗完成者平均15.3次会谈、手册/督导/录音及第27页作者对减量的顾虑。并非实际剂量因果效应证明。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs, Weissenburger og Hollon (1982) – håpløshet og selvoppfatning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7091401/",
+          "supports": "American Journal of Psychiatry 139(7):862–866原始发表摘要，DOI 10.1176/ajp.139.7.862，PMID 7091401。约11周内35名非精神病性单相抑郁患者：认知治疗对比丙米嗪，认知治疗组绝望改善更多、自我概念改善更广。全文访问受限。未经完整参与者关联，不得将N=35等同于1981年两项N=35样本或1977年32名完成者。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "reference_links": [
+        {
+          "title": "Gaustad sykehus – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "supports": "有日期的机构史，涉及规划、赫尔曼·韦德尔·马约尔、海因里希·恩斯特·席尔默及1855年开放。",
+          "canonical_claim_ids": [
+            "phi-19"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-gaustad"
+          ]
+        },
+        {
+          "title": "Dikemark psykiatriske sykehusmuseum – Oslo universitetssykehus",
+          "url": "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "supports": "机构自己的博物馆文献，记录1905年起医院生活、劳动、隔离设施和治疗史。",
+          "canonical_claim_ids": [
+            "phi-20"
+          ],
+          "canonical_source_ids": [
+            "src-ous-dikemark"
+          ]
+        },
+        {
+          "title": "Psykiatrisk avdeling, Vinderen – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "supports": "1926年开放诊所及大学教学从高斯塔德转移的历史概述。",
+          "canonical_claim_ids": [
+            "phi-21"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-vinderen"
+          ]
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "以人为中心、基于权利和社区组织的规范指南；不能确立某一挪威改革的因果效应。",
+          "canonical_claim_ids": [
+            "phi-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        },
+        {
+          "title": "Psykisk helsevernloven – kanonisk rettskilde",
+          "url": "https://lovdata.no/dokument/NL/lov/1999-07-02-62",
+          "supports": "区分现代法律保障及强制规定与历史实践的法律；不是个案法律评估。",
+          "canonical_claim_ids": [
+            "phi-16"
+          ],
+          "canonical_source_ids": [
+            "src-phvl-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "reference_links": [
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "Science原始论文论述医学解释为何应纳入生物、心理与社会维度；理论框架，而非经过检验的普遍因果模型。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "以人为中心和基于权利的精神卫生服务规范指南；支持服务与社会背景，并非恩格尔模型本身的实证验证。",
+          "canonical_claim_ids": [
+            "phi-03"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "reference_links": [
+        {
+          "title": "Peplau (1952) – Interpersonal Relations in Nursing",
+          "url": "https://archive.org/details/interpersonalrel00pepl",
+          "supports": "1952年原版书目记录；护理关系理论，非一般临床有效性证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "倡导生物—心理—社会理解的原始论文；理论框架，而非普遍验证的治疗方案。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "权利与服务规范指南，非证实所有本地干预有效的研究。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "国家患者路径中评估、治疗及协调的权威描述；目的与过程，不保证患者结局。",
+          "canonical_claim_ids": [
+            "phi-06"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "急性哀伤的历史原始观察工作；并非所有危机轨迹的代表性依据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gerald Caplan (1964) – Principles of Preventive Psychiatry",
+          "url": "https://wellcomecollection.org/works/mzxhk64x",
+          "supports": "图书馆记录确立1964年版本和卡普兰预防精神病学传统；原书完整论证未详细验证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "大规模逆境支持的研究综合与专家共识；并非每项计划的随机证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Mental Health Crisis Services",
+          "url": "https://www.who.int/publications/i/item/9789240025721",
+          "supports": "以人为中心、基于权利的危机服务权威规范描述；并非个人分诊。",
+          "canonical_claim_ids": [
+            "phi-23"
+          ],
+          "canonical_source_ids": [
+            "src-who-crisis"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "涉及协调与持续随访的权威国家患者路径；规范性系统基础。",
+          "canonical_claim_ids": [
+            "phi-24"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "reference_links": [
+        {
+          "title": "Talcott Parsons (1951) – Illness and the Role of the Physician",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "supports": "社会学角色分析的历史发表，而非解释每种实际患者体验的模型。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Charles, Gafni og Whelan (1997) – Shared Decision-Making",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "supports": "共同决策原始概念工作，源自一般医疗决策情境，而非心理治疗结局试验。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "以人为中心服务的规范性权利框架；并非实际发生参与的证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – Hjelp og behandling ved psykiske problemer",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+          "supports": "关于信息提供、选择和参与的挪威权威患者信息；无已取得治疗效果的主张。",
+          "canonical_claim_ids": [
+            "phi-10"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-hjelp"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Medvirkning i behandlingsplan",
+          "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne",
+          "supports": "治疗计划中记录合作的权威指标；不是患者体验到的决策权的直接测量。",
+          "canonical_claim_ids": [
+            "phi-12"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-medvirkning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "reference_links": [
+        {
+          "title": "Carl Rogers (1957) – Necessary and Sufficient Conditions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "supports": "罗杰斯关系条件阐述的原始发表；理论假设，而非临床有效性的普遍保证。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Edward Bordin (1979) – Working Alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "supports": "目标、任务和纽带作为模型成分的原始论文；本身不是实验因果证据。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Flückiger mfl. (2018) – The Alliance in Adult Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "supports": "295项独立研究及超过30000名患者的荟萃分析；正相关，因果方向仍有疑问。",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – eBehandling",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "有关专业人员随访的有指导网络治疗的权威信息；展示服务形式，而非特定联盟效应。",
+          "canonical_claim_ids": [
+            "phi-15"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – første samtale i nasjonalt pasientforløp",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten",
+          "supports": "有关沟通与合作期望的权威国家指南；非联盟的直接测量。",
+          "canonical_claim_ids": [
+            "phi-14"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-utredning"
+          ]
+        }
+      ]
+    }
+  ]
+}

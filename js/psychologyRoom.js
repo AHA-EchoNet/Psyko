@@ -324,6 +324,9 @@
   }
 
   function setContent(html) {
+    theoryLocaleView = null;
+    phenomenonLocaleView = null;
+    academyLocaleView = null;
     const overlay = mountApp();
     const content = overlay.querySelector(".psychology-room-content");
     if (content) {
@@ -2586,7 +2589,9 @@
     const modules=dataCache?.academyModules||[];
     return `<section class="psychology-room-section" data-academy-learning-plan><h4>Din neste læringsaktivitet</h4><p>Forslag basert på faglig progresjon og eventuelle temaer fra siste kapittelprøve i denne økten. Ufullført betyr ikke manglende kunnskap. Private refleksjoner brukes ikke.</p>${plan.length?`<div class="academy-grid">${plan.map(p=>`<div class="psychology-room-section"><button type="button" class="psychology-room-list-item academy-module" data-learning-kind="${p.kind}" data-learning-id="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${escapeHtml(p.reason)}</span><span>${p.kind==="exam"?"Ta kapittelprøven":p.kind==="review"?"Repeter fagstoff":"Åpne fagmodul"} →</span></button>${p.kind==="review"&&findById(modules,p.id)?.transfer_questions?.length?`<button type="button" class="psychology-room-back" data-learning-application="${escapeHtml(p.id)}">Øv med ny anvendelsesoppgave →</button>`:""}</div>`).join("")}</div>`:"<p>Ingen utestående aktiviteter i det ordinære studieprogrammet. Velg frivillig repetisjon eller fordypning.</p>"}<p class="psychology-room-muted">Repetisjonstips fra prøvesvar lagres ikke og forsvinner når siden lastes på nytt.</p></section>`;
   }
-  function renderAcademy() {
+  function renderAcademy(bundle=null,originalOnly=false) {
+    if(bundle)return renderLocalizedAcademy(bundle);
+    if(!originalOnly&&["en","fr","pt","es"].includes(selectedTheoryLocale())&&!dataCache?.errors?.academy&&window.PsykoTheoryLocale?.loadAcademy)return requestAcademyLocale({id:null});
     setActiveSection("academy", "academy");
     const modules = dataCache?.academyModules || [];
     if (dataCache?.errors?.academy) {
@@ -2621,6 +2626,7 @@
       </div>
       <section class="academy-directory" aria-label="Finn en fagmodul"><h4>Finn en fagmodul</h4><div class="research-filters"><label>Fagområde<select id="academy-chapter-filter"><option value="">Alle seks fagområder</option>${(dataCache?.theoryChapters||[]).map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.title)}</option>`).join("")}</select></label><label>Progresjon<select id="academy-status-filter"><option value="">Alle moduler</option><option value="remaining">Ikke fullført</option><option value="completed">Fullført</option></select></label></div><p data-academy-filter-count role="status"></p>
       <section class="academy-grid psyko-academy-module-list" aria-label="Fagmoduler">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"FORDYPNING":"GRUNNMODUL"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Åpne modul →</span></button>`).join("") || '<p>Fagmodulene kunne ikke lastes. Prøv igjen senere.</p>'}</section><p data-academy-empty hidden>Ingen moduler samsvarer med filteret.</p></section></div>`));
+    academyLocaleView={id:null};
     bindBack();
     document.querySelectorAll("[data-topic-open]").forEach(button=>button.addEventListener("click",()=>{
       const m=findById(modules,button.dataset.topicOpen);if(m)renderAcademyModule(m,"academy");
@@ -2654,7 +2660,7 @@
     }));
     document.querySelectorAll("[data-spaced-module]").forEach(button=>button.addEventListener("click",()=>{
       const m=findById(modules,button.dataset.spacedModule);
-      if(m&&getAcademySpacedReview().some(p=>p.id===m.id&&p.due))renderAcademyTutor(m.id,"transfer",true);
+      if(m&&getAcademySpacedReview().some(p=>p.id===m.id&&p.due))renderAcademyTutor(m.id,"transfer",true,true);
     }));
     document.querySelectorAll("[data-learning-application]").forEach(button=>button.addEventListener("click",()=>{
       const m=findById(modules,button.dataset.learningApplication);
@@ -2722,7 +2728,8 @@
       next: ordered.find(m => !completed.has(m.id)) || null};
   }
 
-  function renderAcademyStudy(){
+  function renderAcademyStudy(originalOnly=false){
+    if(originalOnly!==true&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyProgram)return requestAcademyLocale({kind:"study"});
     const program=dataCache?.academyStudy;
     if(!program){renderAcademy();return;}
     setActiveSection("academy", "academy");
@@ -2734,6 +2741,7 @@
     const routeMap=`<nav class="psyko-study-route" aria-label="Studieprogrammets fagområder">${route.chapters.map(({chapter,entries,done},i)=>`<button type="button" data-study-jump="${escapeHtml(chapter.chapter)}" ${nextChapter?.chapter===chapter?'aria-current="step"':""}><span class="psyko-study-number">${i+1}</span><span><strong>${escapeHtml(chapter.title)}</strong><small>${done} av ${entries.length} fullført</small><progress aria-label="Moduler fullført" max="${entries.length||1}" value="${done}"></progress></span></button>`).join("")}</nav>`;
     setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYKOAKADEMIET · STUDIEPROGRAM</div><h3>${escapeHtml(program.title)}</h3><p>En anbefalt rekkefølge gjennom seks fagområder. Les undervisningsteksten, sammenlign teoriene, gjennomfør kasusverkstedet og svar på modulens kunnskapskontroll. Ta kapittelprøven etterpå.</p><p>Selvstudium, ikke en formell utdanning. Undervisningsinnholdet er ikke uavhengig fagvurdert.</p><label data-study-progress>Fullførte moduler: ${done} av ${ordered.length}<progress max="${ordered.length||1}" value="${done}"></progress></label>${next?`<button type="button" class="psychology-room-primary" data-study-next="${escapeHtml(next.id)}">Fortsett: ${escapeHtml(next.title)} →</button>`:"<p>Alle fagmodulene er registrert som fullført. Bruk kapittelprøvene og repetisjonsoppgavene videre.</p>"}<p>Du kan åpne alle fagmoduler i valgfri rekkefølge. Fullførte moduler og beståtte kapittelprøver lagres lokalt. Kasusvalg og individuelle prøvesvar lagres ikke.</p></section>
       ${routeMap}${chapters.map(c=>{const item=route.chapters.find(item=>item.chapter===c),ms=item.entries,count=item.done,e=findById(exams,c.exam_id);return `<section class="psychology-room-section" data-study-chapter="${escapeHtml(c.chapter)}"><h4>${c.order}. ${escapeHtml(c.title)}</h4><p>${escapeHtml(c.introduction)}</p><p data-study-chapter-progress>${count} av ${ms.length} moduler fullført</p><progress max="${ms.length||1}" value="${count}"></progress><details><summary>Læringsmål og modulrekkefølge</summary><ul>${c.outcomes.map(o=>`<li>${escapeHtml(o)}</li>`).join("")}</ul><div class="academy-grid">${ms.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-study-module="${escapeHtml(m.id)}"><span>${i+1}. ${completed.has(m.id)?"Fullført":"Ikke fullført"}</span><strong>${escapeHtml(m.title)}</strong></button>`).join("")}</div><h5>Avsluttende refleksjon</h5>${c.reflection_choice?`<form class="psychology-room-form" data-chapter-choice="${escapeHtml(c.chapter)}"><fieldset class="psychology-room-question"><legend>${escapeHtml(c.reflection_choice.prompt)}</legend>${c.reflection_choice.options.map((o,i)=>`<label><input type="radio" name="chapter_answer" value="${i}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset><details><summary>Utdyp frivillig (lagres ikke)</summary><p>${escapeHtml(c.reflection)}</p><label class="psychology-room-textarea-label">Din utdyping<textarea rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label></details><button type="submit" class="psychology-room-primary">Sjekk svar</button><p data-chapter-feedback role="status"></p></form>`:`<p>${escapeHtml(c.reflection)}</p>`}${e?`<button type="button" class="psychology-room-back" data-study-exam="${escapeHtml(e.id)}">Ta kapittelprøven →</button>`:""}</details></section>`;}).join("")}`));
+    academyLocaleView={kind:"study"};
     bindBack();
     document.querySelectorAll("[data-chapter-choice]").forEach(form=>form.addEventListener("submit",event=>{
       event.preventDefault();
@@ -4042,18 +4050,22 @@
     }));
   }
 
-  function renderAcademyAdvanced(){
+  function renderAcademyAdvanced(originalOnly=false){
+    if(originalOnly!==true&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyAdvanced)return requestAcademyLocale({kind:"advanced"});
     setActiveSection("academy", "academy");
     const projects=dataCache?.academyAdvanced||[],chapters=dataCache?.theoryChapters||[];
     const mastery=getAcademyAdvancedMastery();
     setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><h3>Videregående fordypningsstudier</h3><p>Velg det best begrunnede svaret på hvert fiktive forskningsspørsmål. Sammenlign deretter med vurderingskriteriene og et eksempel på syntese. Dette er ikke formell utdanning eller individuell helsevurdering.</p><p>Bare beståttstatus lagres lokalt, aldri individuelle svar eller utdyping. Undervisningsutkastene er ikke uavhengig fagvurdert.</p><p data-advanced-mastery-count>${mastery.filter(m=>m.mastered).length} av ${mastery.length} fordypningsmerker oppnådd</p><progress aria-label="Fordypningsmerker oppnådd" max="${mastery.length||1}" value="${mastery.filter(m=>m.mastered).length}"></progress><p>Merket krever alle tilknyttede fagmoduler fullført og alle spørsmål riktig. Det er et internt læringsmerke, ikke en formell kvalifikasjon.</p></section>${chapters.map(ch=>`<section class="psychology-room-section"><h4>${escapeHtml(ch.title)}</h4><div class="academy-grid">${projects.filter(p=>p.chapter===ch.id).map(p=>`<button type="button" class="psychology-room-list-item academy-module" data-advanced-project="${escapeHtml(p.id)}"><strong>${escapeHtml(p.title)}</strong><span>${p.tasks.length} faglige oppgaver · ${p.module_ids.length} tilknyttede moduler</span><span data-advanced-badge>${mastery.find(m=>m.id===p.id)?.mastered?"Fordypningsmerke oppnådd":mastery.find(m=>m.id===p.id)?.passed?"Prøve bestått · moduler gjenstår":"Ikke bestått"}</span><span>Åpne fordypningsstudium →</span></button>`).join("")}</div></section>`).join("")}`));
+    academyLocaleView={kind:"advanced"};
     bindBack();
     document.querySelectorAll("[data-advanced-project]").forEach(button=>button.addEventListener("click",()=>{const p=findById(projects,button.dataset.advancedProject);if(p)renderAcademyProject(p);}));
   }
-  function renderAcademyProject(project,returnTo="advanced"){
+  function renderAcademyProject(project,returnTo="advanced",originalOnly=false){
+    if(!originalOnly&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyAdvanced)return requestAcademyLocale({kind:"project",projectId:project.id,returnTo});
     setActiveSection("academy", "academy");
     const modules=(project.module_ids||[]).map(id=>findById(dataCache?.academyModules||[],id)).filter(Boolean);
     setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><div class="psychology-room-eyebrow">PSYKOAKADEMIET · FORDYPNINGSSTUDIUM</div><h3>${escapeHtml(project.title)}</h3><p>Fiktiv fagoppgave – ikke uavhengig fagvurdert. Velg svaralternativer. Du kan utdype frivillig, men trenger ikke skrive. Individuelle svar og utdyping lagres ikke. Bare beståttstatus lagres når alle svar er riktige.</p><section><h4>Forskningssituasjon</h4><p>${escapeHtml(project.scenario)}</p></section><section><h4>Flervalgsoppgaver og vurderingskriterier</h4><form id="advanced-choice-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${project.tasks.map((t,i)=>`<section data-advanced-task><fieldset class="psychology-room-question"><legend>${i+1}. ${escapeHtml(t.choice_prompt || t.prompt)}</legend><div style="display:grid;gap:.6rem">${(t.options||[]).map((option,k)=>`<label style="display:flex;align-items:center;gap:.65rem"><input type="radio" name="advanced_${i}" value="${k}" required><span>${escapeHtml(option)}</span></label>`).join("")}</div></fieldset><p data-advanced-feedback="${i}" role="status"></p><details data-advanced-criterion><summary>Vis faglig vurderingskriterium</summary><p>${escapeHtml(t.criterion)}</p></details></section>`).join("")}<details><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Din faglige utdyping (lagres ikke)<textarea rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label></details>${academyQuestionPagerNavigation()}<button type="submit" class="psychology-room-primary">Sjekk svar</button><p data-advanced-score role="status" aria-live="polite"></p><p data-advanced-pass role="status"></p></form></section><section><h4>Faglig syntese</h4><details data-advanced-model><summary>Vis eksempel på sammenhengende analyse</summary><p>${escapeHtml(project.model)}</p></details></section><section><h4>Les videre og kontroller kildene</h4><p>Modulene inneholder registrerte forskningsreferanser. Disse er ikke kontrollert på nytt for fordypningsoppgaven.</p><div class="academy-grid">${modules.map(m=>`<button type="button" class="psychology-room-list-item" data-advanced-module="${escapeHtml(m.id)}">${escapeHtml(m.title)} →</button>`).join("")}</div></section></article>`));
+    academyLocaleView={kind:"project",projectId:project.id,returnTo};
     bindBack();
     const form = document.getElementById("advanced-choice-form");
     const pager=form?bindAcademyQuestionPager(form,"[data-advanced-task]"):null;
@@ -4077,7 +4089,8 @@
   }
 
   // Local study guide: only authored curriculum content. No generative model, transmission or new storage.
-  function renderAcademyTutor(preferredId,preferredMode,spaced=false){
+  function renderAcademyTutor(preferredId,preferredMode,originalOnly=false,spaced=false){
+    if(!originalOnly&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyAdvanced)return requestAcademyLocale({kind:"tutor",moduleId:preferredId,mode:preferredMode,spaced});
     setActiveSection("academy", "knowledge");
     const modules=dataCache?.academyModules||[],chapters=dataCache?.theoryChapters||[];
     const completed=academyCompleted();
@@ -4085,12 +4098,14 @@
     const recommended=(order.length?order:modules).find(m=>!completed.has(m.id));
     const initial=findById(modules,preferredId)||recommended||modules[0];
     setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYKOAI · LOKAL LÆRINGSASSISTENT</div><h3>Hva vil du lære i dag?</h3><p>Velg en fagmodul og hvordan du vil arbeide. Assistenten viser ferdigskrevet fagstoff fra PsykoAkademiet, ikke genererte svar eller personlig helsehjelp. Ingen fritekst eller individuelle svar lagres eller sendes til en ekstern tjeneste. Ved planlagt repetisjon kan du frivillig lagre bestått repetisjonstrinn lokalt.</p>${recommended?`<p data-tutor-recommendation>Anbefalt neste modul: ${escapeHtml(recommended.title)}</p>`:"<p>Alle fagmodulene er registrert som fullført. Repeter et tema du ønsker å fordype deg i.</p>"}<label>Fagmodul<select id="tutor-module">${chapters.map(ch=>`<optgroup label="${escapeHtml(ch.title)}">${modules.filter(m=>m.chapter===ch.id).map(m=>`<option value="${escapeHtml(m.id)}" ${m.id===initial?.id?"selected":""}>${escapeHtml(m.title)}</option>`).join("")}</optgroup>`).join("")}</select></label><div class="life-actions" aria-label="Læringsmåte">${[["explain","Forklar"],["compare","Sammenlign"],["practice","Øv på kasus"],["recall","1 · Begrepsforståelse"],["transfer","2 · Anvend kunnskapen"],["critical","3 · Kritisk analyse"],["comparison","4 · Teorisammenligning"],["deepen","Fordyp deg"]].map(([id,label])=>`<button type="button" class="psychology-room-back" data-tutor-mode="${id}" aria-pressed="${id==="explain"}">${label}</button>`).join("")}</div></section><section id="tutor-content" class="psychology-room-detail" aria-label="Veiledet fagstoff"></section>`));
+    academyLocaleView={kind:"tutor",moduleId:preferredId,mode:preferredMode,spaced};
     bindBack();
     const select=document.getElementById("tutor-module"),host=document.getElementById("tutor-content");
     let mode=["explain","compare","practice","recall","transfer","critical","comparison","deepen"].includes(preferredMode)?preferredMode:"explain",qIndex=0;
     document.querySelectorAll("[data-tutor-mode]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.tutorMode===mode)));
     const draw=()=>{
       const m=findById(modules,select.value);
+      academyLocaleView={kind:"tutor",moduleId:select.value,mode,spaced:spaced&&select.value===preferredId&&mode==="transfer"};
       if(!m){host.textContent="Velg en tilgjengelig fagmodul.";return;}
       const theory=findById(dataCache?.theories||[],m.theory),reading=theory?.teaching_view||theory,c=m.comparison;
       const paired=modules.find(n=>n.theory===c?.target_theory);
@@ -4126,11 +4141,13 @@
     draw();
   }
 
-  function renderAcademyExams(){
+  function renderAcademyExams(originalOnly=false){
+    if(originalOnly!==true&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyProgram)return requestAcademyLocale({kind:"exams"});
     setActiveSection("academy", "academy");
     const exams=dataCache?.academyExams||[];
     const title=e=>findById(dataCache?.theoryChapters||[],e.chapter)?.title||e.chapter;
     setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro"><h3>Kapittelprøver</h3><p>Velg fagområde. Du får faglige forklaringer og forslag til repetisjon etter innsending. Prøvene er frivillige, ikke formell vurdering. Alle svar må være riktige for beståttstatus. Bare beståttstatus lagres lokalt.</p></section><section class="academy-grid">${exams.map(e=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-exam="${escapeHtml(e.id)}"><strong>${escapeHtml(title(e))}</strong><span>${e.questions.length} spørsmål</span><span>Start prøve →</span></button>`).join("")}</section>`));
+    academyLocaleView={kind:"exams"};
     bindBack();
     document.querySelectorAll("[data-academy-exam]").forEach(button=>button.addEventListener("click",()=>{const e=findById(exams,button.dataset.academyExam);if(e)renderAcademyExam(e);}));
   }
@@ -4170,7 +4187,8 @@
     return {review(){all=true;update();}};
   }
 
-  function renderAcademyExam(exam,returnTo="academy"){
+  function renderAcademyExam(exam,returnTo="academy",originalOnly=false){
+    if(!originalOnly&&selectedTheoryLocale()==="en"&&window.PsykoTheoryLocale?.loadAcademyProgram)return requestAcademyLocale({kind:"exam",examId:exam.id,returnTo});
     const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization);
     if(isSpecial&&!getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademySpecialization(exam.specialization);return;}
     if(isLevel&&!getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademyLevelExams();return;}
@@ -4179,6 +4197,7 @@
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
     setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    academyLocaleView={kind:"exam",examId:exam.id,returnTo};
     bindBack();
     document.querySelector("[data-exam-list]")?.addEventListener("click",isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
@@ -4264,7 +4283,8 @@
     update();
   }
 
-  function renderAcademyModule(module,returnTo="academy") {
+  function renderAcademyModule(module,returnTo="academy",originalOnly=false) {
+    if(!originalOnly&&(["academy","study"].includes(returnTo)||returnTo.startsWith("project:")||returnTo.startsWith("tutor:"))&&["en","fr","pt","es"].includes(selectedTheoryLocale())&&window.PsykoTheoryLocale?.loadAcademy)return requestAcademyLocale({id:module.id,returnTo});
     setActiveSection("academy", "academy");
     const theory=findById(dataCache?.theories || [],module.theory);
     const reading=theory?.teaching_view || theory;
@@ -4303,6 +4323,7 @@
       ${phenomenon||tool?`<section><h4>Fra teori til anvendelse</h4><p>Frivillige fordypninger, ikke en del av kunnskapskontrollen.</p>${phenomenon?'<button type="button" class="psychology-room-back" data-academy-phenomenon="1">'+escapeHtml(phenomenon.title)+' →</button>':""} ${tool?'<button type="button" class="psychology-room-back" data-academy-tool="1">'+escapeHtml(tool.title)+' →</button>':""}</section>`:""}
       ${guided?"</div>":""}${guided?`<div class="psyko-lesson-nav"><button type="button" class="psychology-room-back" data-lesson-prev>← Forrige</button><button type="button" class="psychology-room-primary" data-lesson-next>Neste fase →</button></div>`:""}
       </article>`));
+    if(["academy","study"].includes(returnTo)||returnTo.startsWith("project:")||returnTo.startsWith("tutor:"))academyLocaleView={id:module.id,returnTo};
     bindBack();
     if(guided)bindStudyAcademyLesson(phases);else bindGuidedAcademyLesson();
     document.querySelectorAll("[data-academy-theory]").forEach(button=>button.addEventListener("click",()=>{
@@ -4478,20 +4499,21 @@
     draw();
   }
 
-  function bindAcademyPractice(practice) {
+  function bindAcademyPractice(practice,english=false) {
+    const fr=english==="fr",pt=english==="pt",es=english==="es";
     const host=document.querySelector("[data-practice-content]");
     if(!host||!Array.isArray(practice.stages)||!practice.stages.length)return;
     let step=0,selected=null,finished=false;
     const draw=(moveFocus=false)=>{
       if(finished){
-        host.innerHTML='<h5 tabindex="-1" data-practice-heading>Kasuset er gjennomført</h5><p>Du har vurdert begge beslutningene. Gå gjerne tilbake til teorisammenligningen og begrunn valgene med egne ord.</p><button type="button" class="psychology-room-back" data-practice-reset>Prøv på nytt</button>';
+        host.innerHTML=es?'<h5 tabindex="-1" data-practice-heading>Caso completado</h5><p>Has analizado las dos decisiones. Vuelve a la comparación de teorías y explica tus elecciones con tus propias palabras.</p><button type="button" class="psychology-room-back" data-practice-reset>Volver a intentarlo</button>':pt?'<h5 tabindex="-1" data-practice-heading>Caso concluído</h5><p>Você analisou as duas decisões. Retome a comparação entre as teorias e explique suas escolhas com suas próprias palavras.</p><button type="button" class="psychology-room-back" data-practice-reset>Tentar novamente</button>':fr?'<h5 tabindex="-1" data-practice-heading>Cas terminé</h5><p>Vous avez examiné les deux décisions. Revenez à la comparaison des théories et expliquez vos choix avec vos propres mots.</p><button type="button" class="psychology-room-back" data-practice-reset>Réessayer</button>':english?'<h5 tabindex="-1" data-practice-heading>Case completed</h5><p>You have considered both decisions. Revisit the theory comparison and explain your choices in your own words.</p><button type="button" class="psychology-room-back" data-practice-reset>Try again</button>':'<h5 tabindex="-1" data-practice-heading>Kasuset er gjennomført</h5><p>Du har vurdert begge beslutningene. Gå gjerne tilbake til teorisammenligningen og begrunn valgene med egne ord.</p><button type="button" class="psychology-room-back" data-practice-reset>Prøv på nytt</button>';
         host.querySelector("[data-practice-reset]").addEventListener("click",()=>{step=0;selected=null;finished=false;draw(true);});
       }else{
         const stage=practice.stages[step];
-        host.innerHTML=`<h5 tabindex="-1" data-practice-heading data-practice-step>Beslutning ${step+1} av ${practice.stages.length}</h5><p>${escapeHtml(stage.evidence)}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(stage.prompt)}</legend>${stage.options.map((option,i)=>`<label><input type="radio" name="academy_practice_choice" value="${i}" ${selected===i?"checked":""}> <span>${escapeHtml(option.label)}</span></label>`).join("")}</fieldset><p data-practice-feedback role="status">${selected===null?"":escapeHtml((selected===stage.best?"Godt begrunnet valg. ":"Vurder dette videre. ")+stage.options[selected].feedback)}</p><button type="button" class="psychology-room-primary" data-practice-next ${selected===null?"disabled":""}>${step+1===practice.stages.length?"Avslutt kasus":"Neste beslutning"}</button>`;
+        host.innerHTML=`<h5 tabindex="-1" data-practice-heading data-practice-step>${es?"Decisión":pt?"Decisão":fr?"Décision":english?"Decision":"Beslutning"} ${step+1} ${es?"de":pt?"de":fr?"sur":english?"of":"av"} ${practice.stages.length}</h5><p>${escapeHtml(stage.evidence)}</p><fieldset class="psychology-room-question"><legend>${escapeHtml(stage.prompt)}</legend>${stage.options.map((option,i)=>`<label><input type="radio" name="academy_practice_choice" value="${i}" ${selected===i?"checked":""}> <span>${escapeHtml(option.label)}</span></label>`).join("")}</fieldset><p data-practice-feedback role="status">${selected===null?"":escapeHtml((selected===stage.best?(es?"Elección bien fundamentada. ":pt?"Escolha bem fundamentada. ":fr?"Choix bien étayé. ":english?"Well-supported choice. ":"Godt begrunnet valg. "):(es?"Reflexiona un poco más. ":pt?"Reflita um pouco mais. ":fr?"À approfondir. ":english?"Consider this further. ":"Vurder dette videre. "))+stage.options[selected].feedback)}</p><button type="button" class="psychology-room-primary" data-practice-next ${selected===null?"disabled":""}>${step+1===practice.stages.length?(es?"Finalizar caso":pt?"Concluir caso":fr?"Terminer le cas":english?"Finish case":"Avslutt kasus"):(es?"Siguiente decisión":pt?"Próxima decisão":fr?"Décision suivante":english?"Next decision":"Neste beslutning")}</button>`;
         host.querySelectorAll('input[name="academy_practice_choice"]').forEach(input=>input.addEventListener("change",()=>{
           selected=Number(input.value);
-          host.querySelector("[data-practice-feedback]").textContent=(selected===stage.best?"Godt begrunnet valg. ":"Vurder dette videre. ")+stage.options[selected].feedback;
+          host.querySelector("[data-practice-feedback]").textContent=(selected===stage.best?(es?"Elección bien fundamentada. ":pt?"Escolha bem fundamentada. ":fr?"Choix bien étayé. ":english?"Well-supported choice. ":"Godt begrunnet valg. "):(es?"Reflexiona un poco más. ":pt?"Reflita um pouco mais. ":fr?"À approfondir. ":english?"Consider this further. ":"Vurder dette videre. "))+stage.options[selected].feedback;
           host.querySelector("[data-practice-next]").disabled=false;
         }));
         host.querySelector("[data-practice-next]").addEventListener("click",()=>{
@@ -4643,7 +4665,429 @@
     filter();
   }
 
-  function renderTheoryList() {
+  // Localized public theory views only. All other workspaces retain Norwegian.
+  let theoryLocaleView = null;
+
+  let phenomenonLocaleView = null;
+  let academyLocaleView = null;
+  function academyCoverageNotice(bundle,moduleId){
+    const missing=bundle.coverage?.missingQuestions||[];
+    const count=moduleId?missing.filter(q=>q.module_id===moduleId).length:missing.length;
+    if(!count)return "";
+    const phrases={
+      en:n=>n+" new assessment questions are not yet translated. The complete current Norwegian Academy remains available.",
+      fr:n=>n+" nouvelles questions d’évaluation ne sont pas encore traduites. L’académie norvégienne actuelle reste disponible dans son intégralité.",
+      pt:n=>n+" novas questões de avaliação ainda não foram traduzidas. A academia norueguesa atual continua disponível na íntegra.",
+      es:n=>n+" preguntas de evaluación nuevas aún no están traducidas. La academia noruega actual sigue disponible en su totalidad."
+    };
+    return '<p role="status" class="psychology-room-muted" data-academy-translation-gap="'+count+'">'+escapeHtml(phrases[bundle.code]?.(count)||"")+'</p>';
+  }
+  function academyLocaleFrame(body,code="en"){
+    const lang=["fr","pt","es"].includes(code)?code:"en";
+    return '<div class="psyko-localized-theory" data-academy-locale="'+lang+'" lang="'+lang+'" dir="ltr">'+body+'</div>';
+  }
+  function requestAcademyLocale(view){
+    const api=window.PsykoTheoryLocale,base=dataCache?.academyModules||[],code=selectedTheoryLocale();
+    if(["fr","pt","es"].includes(code)&&view.kind)return requestAcademyLocale({id:null});
+    setActiveSection("academy","academy");
+    setContent(shell(academyLocaleFrame('<button type="button" class="psychology-room-back psychology-room-back-nav" data-psych-back="'+(view.id?"academy":"home")+'" aria-label="'+(code==="es"?"Volver":code==="pt"?"Voltar":code==="fr"?"Retour":"Back")+'">←</button><p role="status">'+(code==="es"?"Cargando los módulos…":code==="pt"?"Carregando os módulos…":code==="fr"?"Chargement des modules…":"Loading English Academy modules…")+'</p>',code)));
+    bindBack();
+    academyLocaleView=view;
+    api.loadAcademy(code,base,fetch,dataRoot).then(async bundle=>{
+      const program=["study","exams","exam"].includes(view.kind)?await api.loadAcademyProgram("en",dataCache.academyStudy,dataCache.academyExams,fetch,dataRoot):null;
+      const advanced=["advanced","project","tutor"].includes(view.kind)?await api.loadAcademyAdvanced("en",dataCache.academyAdvanced,fetch,dataRoot):null;
+      const theories=view.kind==="tutor"?await api.load("en",dataCache.theories,fetch,dataRoot):null;
+      if(academyLocaleView!==view||selectedTheoryLocale()!==code)return;
+      if(["fr","pt","es"].includes(code)){if(view.id)renderLocalizedAcademyModule(bundle,view.id,"academy");else renderTranslatedAcademy(bundle);}
+      else if(view.kind==="tutor")renderLocalizedAcademyTutor(bundle,advanced,theories,view.moduleId,view.mode,view.spaced);
+      else if(view.kind==="advanced")renderLocalizedAcademyAdvanced(bundle,advanced);
+      else if(view.kind==="project")renderLocalizedAcademyProject(bundle,advanced,view.projectId,view.returnTo);
+      else if(view.kind==="study")renderLocalizedAcademyStudy(bundle,program);
+      else if(view.kind==="exams")renderLocalizedAcademyExams(bundle,program);
+      else if(view.kind==="exam")renderLocalizedAcademyExam(bundle,program,view.examId,view.returnTo);
+      else if(view.id)renderLocalizedAcademyModule(bundle,view.id,view.returnTo);
+      else renderLocalizedAcademy(bundle);
+    }).catch(()=>{
+      if(academyLocaleView!==view||selectedTheoryLocale()!==code)return;
+      renderOriginalAcademyView(view);
+      academyLocaleView=view;
+      const host=document.getElementById("psykorom-content");
+      if(host){const p=document.createElement("p");p.lang=code;p.dir="ltr";p.dataset.academyLocaleError=code;p.setAttribute("role","status");p.textContent=code==="es"?"No se pudieron cargar los módulos en español. Se muestra el contenido en noruego.":code==="pt"?"Não foi possível carregar os módulos em português. O conteúdo em norueguês será exibido.":code==="fr"?"Les modules français n’ont pas pu être chargés. Le contenu norvégien est affiché.":"English modules could not be loaded. Norwegian content is shown.";host.prepend(p);}
+    });
+  }
+  function renderOriginalAcademyView(view){
+    if(view.kind==="tutor")renderAcademyTutor(view.moduleId,view.mode,true,view.spaced);
+    else if(view.kind==="advanced")renderAcademyAdvanced(true);
+    else if(view.kind==="project"){const p=findById(dataCache?.academyAdvanced||[],view.projectId);if(p)renderAcademyProject(p,view.returnTo,true);else renderAcademyAdvanced(true);}
+    else if(view.kind==="study")renderAcademyStudy(true);
+    else if(view.kind==="exams")renderAcademyExams(true);
+    else if(view.kind==="exam"){const e=findById(dataCache?.academyExams||[],view.examId);if(e)renderAcademyExam(e,view.returnTo,true);else renderAcademyExams(true);}
+    else if(view.id){const m=findById(dataCache?.academyModules||[],view.id);if(m)renderAcademyModule(m,view.returnTo||"academy",true);else renderAcademy(null,true);}
+    else renderAcademy(null,true);
+    academyLocaleView=view;
+  }
+  function renderLocalizedCompetency(bundle){
+    const areas=getAcademyMastery().map(a=>({...a,title:bundle.labels.chapters[a.chapter]||a.title}));
+    if(!areas.length)return "";
+    const state=academyProgramCompetency(areas);
+    return '<section class="psychology-room-section" data-academy-mastery><h4>Academic mastery</h4><p data-mastery-count>'+state.earned+' of '+state.required+' subject areas mastered</p><p>Every linked module must be completed and all answers on the current chapter exam must be correct. These are local learning badges, not accredited qualifications.</p><div class="academy-grid">'+areas.map(a=>'<article class="psychology-room-list-item" data-mastery-area="'+escapeHtml(a.chapter)+'"><strong>'+escapeHtml(a.title)+'</strong><span>'+a.count+' of '+a.total+' modules · '+(a.passed?'Exam passed':'Exam not passed')+'</span><span>'+(a.mastered?'Mastery badge earned':'In progress')+'</span></article>').join("")+'</div></section><section class="psychology-room-section" data-program-competency><h4>Internal certificate of completion</h4><p data-program-status>'+(state.eligible?'All six subject areas mastered — internal certificate available.':state.earned+' of '+state.required+' mastery badges earned')+'</p><progress aria-label="Mastery badges earned" max="'+state.required+'" value="'+state.earned+'"></progress><p>'+state.modules+' of '+state.moduleTotal+' modules completed. Pass all six current chapter exams to earn the certificate.</p>'+(state.eligible?'<details data-program-certificate><summary>View internal certificate</summary><h5>PsychoAcademy — self-study</h5><p>All six subject areas are marked mastered on this device.</p><ul>'+areas.map(a=>'<li>'+escapeHtml(a.title)+' — '+a.total+' modules and chapter exam passed</li>').join("")+'</ul><p>This record is local, self-reported and not identity-verified. It is not an academic degree, professional license or clinical qualification.</p></details>':'<p>Continue with remaining modules or chapter exams.</p>')+'<p>Private reflections do not count toward mastery. No information is sent to another service.</p></section>';
+  }
+  function renderLocalizedAcademy(bundle){
+    setActiveSection("academy","academy");
+    const modules=bundle.modules,completed=academyCompleted(),chapters=dataCache?.theoryChapters||[];
+    const order=(dataCache?.academyStudy?.chapters||[]).flatMap(c=>c.module_ids).map(id=>bundle.byId.get(id)).filter(Boolean);
+    const next=(order.length?order:modules).find(m=>!completed.has(m.id));
+    const label=id=>bundle.labels.chapters[id]||id;
+    const body=localizedBack(bundle)+`<div class="psyko-academy-hub"><section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYCHOACADEMY · ENGLISH PREVIEW</div><h3>Psychology as a discipline</h3><p>Self-study through teaching texts, fictional examples and knowledge checks. Not formal education or clinical assessment. Teaching drafts have not been independently reviewed.</p><label>Completed modules: ${completed.size} of ${modules.length}<progress max="${modules.length||1}" value="${completed.size}"></progress></label>${next?`<button type="button" class="psychology-room-primary" data-academy-continue="${escapeHtml(next.id)}">Continue: ${escapeHtml(next.title)} →</button>`:""}<p>Only module completion and passed assessments are saved locally, not individual answers.</p><div class="academy-entry-actions"><button type="button" class="psychology-room-primary" data-open-study>Start or continue study program →</button><button type="button" class="psychology-room-back" data-open-exams>Chapter exams →</button><button type="button" class="psychology-room-back" data-open-advanced>Advanced studies →</button><button type="button" class="psychology-room-back" data-open-tutor>PsykoAI · Local study assistant →</button></div><button type="button" class="psychology-room-back" data-academy-original>Open full Norwegian Academy →</button></section>
+      ${renderLocalizedCompetency(bundle)}
+      <section class="academy-directory" aria-label="Find a module"><h4>Find a module</h4><div class="research-filters"><label>Subject area<select id="academy-chapter-filter"><option value="">All subject areas</option>${chapters.map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(label(ch.id))}</option>`).join("")}</select></label><label>Progress<select id="academy-status-filter"><option value="">All modules</option><option value="remaining">Not completed</option><option value="completed">Completed</option></select></label></div><p data-academy-filter-count role="status"></p><section class="academy-grid psyko-academy-module-list" aria-label="Modules">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?"ADVANCED":"FOUNDATION"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?"Completed":"Not completed"}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>Open module →</span></button>`).join("")}</section><p data-academy-empty hidden>No modules match the filters.</p></section>${renderLocalizedSpacedReview(bundle)}</div>`;
+    setContent(shell(academyLocaleFrame(academyCoverageNotice(bundle)+body)));academyLocaleView={id:null};bindBack();
+    const open=id=>renderLocalizedAcademyModule(bundle,id);
+    document.querySelector("[data-academy-continue]")?.addEventListener("click",()=>{if(next)open(next.id);});
+    document.querySelector("[data-academy-original]")?.addEventListener("click",()=>renderAcademy(null,true));
+    document.querySelector("[data-open-study]")?.addEventListener("click",()=>renderAcademyStudy());
+    document.querySelector("[data-open-exams]")?.addEventListener("click",()=>renderAcademyExams());
+    document.querySelector("[data-open-advanced]")?.addEventListener("click",()=>renderAcademyAdvanced());
+    document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
+    document.querySelectorAll("[data-academy-module]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.academyModule)));
+    document.querySelectorAll("[data-spaced-module]").forEach(b=>b.addEventListener("click",()=>{if(getAcademySpacedReview().some(p=>p.id===b.dataset.spacedModule&&p.due))renderAcademyTutor(b.dataset.spacedModule,"transfer",false,true);}));
+    const chapter=document.getElementById("academy-chapter-filter"),status=document.getElementById("academy-status-filter");
+    const filter=()=>{let n=0;document.querySelectorAll("[data-academy-module]").forEach(b=>{const m=bundle.byId.get(b.dataset.academyModule);const done=completed.has(m.id);b.hidden=Boolean((chapter.value&&chapter.value!==m.chapter)||(status.value&&(status.value==="completed")!==done));if(!b.hidden)n++;});document.querySelector("[data-academy-filter-count]").textContent=n+" of "+modules.length+" modules";document.querySelector("[data-academy-empty]").hidden=n>0;};
+    chapter.addEventListener("change",filter);status.addEventListener("change",filter);filter();
+  }
+
+  // French and Portuguese modules are complete drafts. Other study resources are not yet localized.
+  function renderTranslatedAcademy(bundle){
+    const pt=bundle.code==="pt",es=bundle.code==="es",t=(fr,br,sp)=>es?sp:pt?br:fr;
+    setActiveSection("academy","academy");
+    const modules=bundle.modules,completed=academyCompleted(),chapters=dataCache?.theoryChapters||[];
+    const done=modules.filter(m=>completed.has(m.id)).length,next=modules.find(m=>!completed.has(m.id)),areas=getAcademyMastery();
+    const body=localizedBack(bundle)+`<div class="psyko-academy-hub"><section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">${t("ACADÉMIE DE PSYCHOLOGIE · APERÇU FRANÇAIS","ACADEMIA DE PSICOLOGIA · PRÉVIA EM PORTUGUÊS","ACADEMIA DE PSICOLOGÍA · VERSIÓN PRELIMINAR EN ESPAÑOL")}</div><h3>${t("La psychologie comme discipline","A psicologia como disciplina","La psicología como disciplina")}</h3><p>${t("Autoformation à partir de textes pédagogiques, d’exemples fictifs et de questionnaires. Ni formation diplômante ni évaluation clinique. Contenus non relus indépendamment.","Estudo autônomo com textos didáticos, exemplos fictícios e questionários. Não é formação certificada nem avaliação clínica. Conteúdos ainda sem revisão independente.","Autoformación mediante textos didácticos, ejemplos ficticios y cuestionarios. No es formación acreditada ni evaluación clínica. Contenidos sin revisión independiente.")}</p><label>${t("Modules terminés : ","Módulos concluídos: ","Módulos completados: ")}${done} ${t("sur","de","de")} ${modules.length}<progress max="${modules.length}" value="${done}"></progress></label>${next?`<button type="button" class="psychology-room-primary" data-academy-continue="${escapeHtml(next.id)}">${t("Continuer : ","Continuar: ","Continuar: ")}${escapeHtml(next.title)} →</button>`:""}<p>${t("Seuls les modules terminés et les évaluations réussies sont enregistrés localement, pas les réponses individuelles.","Apenas os módulos concluídos e as avaliações aprovadas são registrados localmente, não as respostas individuais.","Solo se guardan localmente los módulos completados y las evaluaciones superadas, no las respuestas individuales.")}</p><p>${t("Le programme d’études, les examens, les projets avancés et l’assistant ne sont pas encore disponibles en français.","O programa de estudos, os exames, os projetos avançados e o assistente ainda não estão disponíveis em português.","El programa de estudios, los exámenes, los proyectos avanzados y el asistente aún no están disponibles en español.")}</p><button type="button" class="psychology-room-back" data-academy-original>${t("Ouvrir l’académie en norvégien","Abrir a academia em norueguês","Abrir la academia en noruego")} →</button></section>
+    <section class="psychology-room-section" data-academy-mastery><h4>${t("Progression par domaine","Progresso por área","Progreso por área")}</h4><div class="academy-grid">${areas.map(a=>`<article class="psychology-room-list-item" data-mastery-area="${escapeHtml(a.chapter)}"><strong>${escapeHtml(bundle.labels.chapters[a.chapter]||a.title)}</strong><span>${a.count} ${t("sur","de","de")} ${a.total} ${t("modules","módulos","módulos")} · ${a.passed?t("Examen réussi","Exame aprovado","Examen superado"):t("Examen non réussi","Exame não aprovado","Examen no superado")}</span><span>${a.mastered?t("Badge interne obtenu","Distintivo interno obtido","Insignia interna obtenida"):t("En cours","Em andamento","En curso")}</span></article>`).join("")}</div><p>${t("Ces badges locaux ne sont pas des qualifications reconnues.","Esses distintivos locais não são qualificações reconhecidas.","Estas insignias locales no son titulaciones reconocidas.")}</p></section>
+    <section class="academy-directory" aria-label="${t("Trouver un module","Encontrar um módulo","Encontrar un módulo")}"><h4>${t("Trouver un module","Encontrar um módulo","Encontrar un módulo")}</h4><div class="research-filters"><label>${t("Domaine","Área","Área")}<select id="academy-chapter-filter"><option value="">${t("Tous les domaines","Todas as áreas","Todas las áreas")}</option>${chapters.map(ch=>`<option value="${escapeHtml(ch.id)}">${escapeHtml(bundle.labels.chapters[ch.id]||ch.id)}</option>`).join("")}</select></label><label>${t("Progression","Progresso","Progreso")}<select id="academy-status-filter"><option value="">${t("Tous les modules","Todos os módulos","Todos los módulos")}</option><option value="remaining">${t("À terminer","A concluir","Pendientes")}</option><option value="completed">${t("Terminés","Concluídos","Completados")}</option></select></label></div><p data-academy-filter-count role="status"></p><section class="academy-grid psyko-academy-module-list" aria-label="${t("Modules","Módulos","Módulos")}">${modules.map((m,i)=>`<button type="button" class="psychology-room-list-item academy-module" data-academy-module="${escapeHtml(m.id)}"><span>${m.level==="advanced"?t("APPROFONDISSEMENT","APROFUNDAMENTO","PROFUNDIZACIÓN"):"BASE"} ${String(i+1).padStart(2,"0")} · ${completed.has(m.id)?t("Terminé","Concluído","Completado"):t("À terminer","A concluir","Pendientes")}</span><strong>${escapeHtml(m.title)}</strong><span>${escapeHtml(m.goal)}</span><span>${t("Ouvrir le module","Abrir módulo","Abrir módulo")} →</span></button>`).join("")}</section><p data-academy-empty hidden>${t("Aucun module ne correspond aux filtres.","Nenhum módulo corresponde aos filtros.","Ningún módulo coincide con los filtros.")}</p></section></div>`;
+    setContent(shell(academyLocaleFrame(academyCoverageNotice(bundle)+body,bundle.code)));academyLocaleView={id:null};bindBack();
+    const open=id=>renderLocalizedAcademyModule(bundle,id);
+    document.querySelector("[data-academy-continue]")?.addEventListener("click",()=>{if(next)open(next.id);});
+    document.querySelector("[data-academy-original]")?.addEventListener("click",()=>renderAcademy(null,true));
+    document.querySelectorAll("[data-academy-module]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.academyModule)));
+    const chapter=document.getElementById("academy-chapter-filter"),status=document.getElementById("academy-status-filter");
+    const filter=()=>{let n=0;document.querySelectorAll("[data-academy-module]").forEach(b=>{const m=bundle.byId.get(b.dataset.academyModule);const done=completed.has(m.id);b.hidden=Boolean((chapter.value&&chapter.value!==m.chapter)||(status.value&&(status.value==="completed")!==done));if(!b.hidden)n++;});document.querySelector("[data-academy-filter-count]").textContent=n+t(" sur "," de "," de ")+modules.length+t(" modules"," módulos"," módulos");document.querySelector("[data-academy-empty]").hidden=n>0;};
+    chapter.addEventListener("change",filter);status.addEventListener("change",filter);filter();
+  }
+  function renderLocalizedAcademyModule(bundle,id,returnTo="academy"){
+    const fr=bundle.code==="fr",pt=bundle.code==="pt",es=bundle.code==="es",t=(en,translated,br,sp)=>es?sp:pt?br:fr?translated:en;
+    const m=bundle.byId.get(id);if(!m){if(fr||pt||es)renderTranslatedAcademy(bundle);else renderLocalizedAcademy(bundle);return;}
+    setActiveSection("academy","academy");
+    const original=findById(dataCache?.academyModules||[],id);
+    const theory=findById(dataCache?.theories||[],m.theory);
+    const comparison=m.comparison,related=bundle.modules.find(x=>x.theory===comparison?.target_theory);
+    const sections=m.lesson?.sections||[],questions=m.questions||[];
+    const sources=(theory?.reference_links||[]).filter(r=>m.lesson?.source_urls?.includes(r.url)&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||"")));
+    const quizMarkup=(qs,name)=>qs.map((q,i)=>`<fieldset class="psychology-room-question academy-question"><legend>${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="${name}_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}<p data-academy-feedback="${i}" role="status"></p></fieldset>`).join("");
+    const optional=(qs,name,title)=>qs?.length?`<section><h4>${title}</h4><form class="psychology-room-form" data-optional-quiz="${name}">${quizMarkup(qs,name)}<button type="submit" class="psychology-room-primary">${t("Check answers","Vérifier les réponses","Verificar respostas","Comprobar respuestas")}</button><p data-optional-result role="status"></p></form></section>`:"";
+    const body=localizedBack(bundle,returnTo)+`<article class="academy-lesson psychology-room-detail" data-lesson-root><div class="psychology-room-eyebrow">${t("PSYCHOACADEMY","ACADÉMIE DE PSYCHOLOGIE","ACADEMIA DE PSICOLOGIA","ACADEMIA DE PSICOLOGÍA")} · ${m.level==="advanced"?t("ADVANCED","APPROFONDISSEMENT","APROFUNDAMENTO","PROFUNDIZACIÓN"):t("FOUNDATION","BASE","BASE","BASE")}</div><h3>${escapeHtml(m.title)}</h3>${renderChapterIllustration(m.chapter)}<p>${escapeHtml(m.goal)}</p><p>${t("Editorial teaching draft — not independently reviewed. Fictional examples, not clinical assessment.","Texte pédagogique provisoire, non relu indépendamment. Exemples fictifs, sans évaluation clinique.","Material didático provisório, sem revisão independente. Exemplos fictícios, não avaliações clínicas.","Borrador didáctico sin revisión independiente. Ejemplos ficticios, no evaluación clínica.")}</p>
+      <section class="academy-teaching-text" data-academy-reading><h4>${t("Teaching text","Texte pédagogique","Texto didático","Texto didáctico")}</h4>${sections.map(s=>`<section><h5>${escapeHtml(s.title)}</h5>${s.paragraphs.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section>`).join("")}<details><summary>${t("Registered sources","Sources enregistrées","Fontes registradas","Fuentes registradas")}</summary><p>${t("References from the associated theory, not checked again for this text.","Références de la théorie associée, non vérifiées de nouveau pour ce texte.","Referências da teoria associada, não verificadas novamente para este texto.","Referencias de la teoría asociada, no verificadas de nuevo para este texto.")}</p><ul>${sources.map(r=>`<li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.title)} ↗</a></li>`).join("")}</ul></details></section>
+      ${comparison?`<section data-academy-comparison><h4>${t("Compare theories","Comparer les théories","Comparar teorias","Comparar teorías")}</h4>${[[t("Similarities","Similarités","Semelhanças","Similitudes"),comparison.shared],[t("Differences","Différences","Diferenças","Diferencias"),comparison.difference],[t("How the perspectives may complement one another","Comment les perspectives peuvent se compléter","Como as perspectivas podem se complementar","Cómo pueden complementarse las perspectivas"),comparison.synthesis]].map(([k,v])=>`<h5>${k}</h5><p>${escapeHtml(v)}</p>`).join("")}<h5>${t("Think for yourself","Réfléchir par soi-même","Reflita por conta própria","Reflexiona por tu cuenta")}</h5><p>${escapeHtml(comparison.question)}</p><details><summary>${t("Show a possible answer","Afficher une réponse possible","Mostrar uma resposta possível","Mostrar una posible respuesta")}</summary><p>${escapeHtml(comparison.model_answer)}</p></details>${related?`<button type="button" class="psychology-room-back" data-comparison-module="${escapeHtml(related.id)}">${t("Read: ","Lire : ","Leia: ","Leer: ")}${escapeHtml(related.title)} →</button>`:""}</section>`:""}
+      <section><h4>${t("Fictional teaching example","Exemple pédagogique fictif","Exemplo didático fictício","Ejemplo didáctico ficticio")}</h4><p>${escapeHtml(m.case)}</p></section>
+      ${m.practice?`<section class="academy-practice" data-academy-practice><h4>${t("Practical case workshop","Atelier de cas pratique","Oficina de caso prático","Taller de caso práctico")}</h4><p>${t("Fictional exercise. Choices do not affect quiz results or saved progress.","Exercice fictif. Les choix ne modifient ni les résultats du questionnaire ni la progression enregistrée.","Exercício fictício. As escolhas não afetam os resultados do questionário nem o progresso salvo.","Ejercicio ficticio. Las decisiones no afectan a los resultados del cuestionario ni al progreso guardado.")}</p><details data-practice-workshop><summary>${escapeHtml(m.practice.title)}${t(" — start case"," — commencer le cas"," — iniciar caso"," — iniciar caso")}</summary><div data-practice-content></div></details></section>`:""}
+      <form id="academy-quiz" class="psychology-room-form"><h4>${t("Knowledge check","Vérification des connaissances","Verificação de conhecimentos","Comprobación de conocimientos")}</h4>${quizMarkup(questions,"academy")}<button class="psychology-room-primary" type="submit" ${questions.length?"":"disabled"}>${t("Check answers","Vérifier les réponses","Verificar respostas","Comprobar respuestas")}</button><p id="academy-result" role="status"></p></form>
+      ${optional(m.transfer_questions,"transfer",t("Apply your knowledge","Appliquer ses connaissances","Aplique seus conhecimentos","Aplica tus conocimientos"))}${optional(m.critical_questions,"critical",t("Critical analysis","Analyse critique","Análise crítica","Análisis crítico"))}${optional(m.comparison_questions,"comparison",t("Theory comparison questions","Questions de comparaison des théories","Questões de comparação de teorias","Preguntas de comparación de teorías"))}
+      ${m.reflection_lens?.questions?.length?`<section data-academy-reflection><h4>${t("Reflect on the theory","Réfléchir à la théorie","Refletir sobre a teoria","Reflexiona sobre la teoría")}</h4><p>${t("Optional questions for academic reflection. No response is recorded here.","Questions facultatives de réflexion scientifique. Aucune réponse n’est enregistrée ici.","Perguntas opcionais para reflexão acadêmica. Nenhuma resposta é registrada aqui.","Preguntas opcionales de reflexión académica. Aquí no se registra ninguna respuesta.")}</p><ul>${m.reflection_lens.questions.map(q=>`<li>${escapeHtml(q)}</li>`).join("")}</ul></section>`:""}
+      ${theory?`<button type="button" class="psychology-room-back" data-academy-theory="${escapeHtml(theory.id)}">${t("Read the associated theory","Lire la théorie associée","Ler a teoria associada","Leer la teoría asociada")} →</button>`:""}
+      <button type="button" class="psychology-room-back" data-academy-original>${t("Read this module in Norwegian","Lire ce module en norvégien","Ler este módulo em norueguês","Leer este módulo en noruego")} →</button></article>`;
+    setContent(shell(academyLocaleFrame(academyCoverageNotice(bundle,id)+body,bundle.code)));academyLocaleView={id,returnTo};bindBack();
+    document.querySelector("[data-academy-original]")?.addEventListener("click",()=>{if(original)renderAcademyModule(original,returnTo,true);});
+    document.querySelector("[data-comparison-module]")?.addEventListener("click",()=>renderLocalizedAcademyModule(bundle,related.id,returnTo));
+    document.querySelector("[data-academy-theory]")?.addEventListener("click",()=>{if(theory)renderTheoryDetail(theory);});
+    if(m.practice)bindAcademyPractice(m.practice,es?"es":pt?"pt":fr?"fr":true);
+    const score=(form,qs,name)=>{let correct=0;qs.forEach((q,i)=>{const value=Number(form.querySelector('input[name="'+name+'_'+i+'"]:checked')?.value??-1);if(value===q.correct)correct++;const feedback=form.querySelector('[data-academy-feedback="'+i+'"]');if(feedback)feedback.textContent=(value===q.correct?t("Correct. ","Exact. ","Correto. ","Correcto. "):t("Consider further. ","À approfondir. ","Reflita um pouco mais. ","Reflexiona un poco más. "))+(q.feedback?.[value]||t("Choose an answer.","Choisissez une réponse.","Escolha uma resposta.","Elige una respuesta."));});return correct;};
+    const form=document.getElementById("academy-quiz");
+    form?.addEventListener("submit",e=>{e.preventDefault();const n=score(form,questions,"academy");const result=document.getElementById("academy-result");result.textContent=n===questions.length&&questions.length?(original&&completeAcademyModule(original)?t("Module completed. You can continue to the next module.","Module terminé. Vous pouvez passer au module suivant.","Módulo concluído. Você pode continuar para o próximo módulo.","Módulo completado. Puedes continuar con el siguiente módulo."):t("All answers are correct, but progress could not be saved.","Toutes les réponses sont correctes, mais la progression n’a pas pu être enregistrée.","Todas as respostas estão corretas, mas não foi possível salvar o progresso.","Todas las respuestas son correctas, pero no se pudo guardar el progreso.")):n+t(" of "," sur "," de "," de ")+questions.length+t(" correct. Read the explanations and try again."," réponses correctes. Lisez les explications et réessayez."," corretas. Leia as explicações e tente novamente."," respuestas correctas. Lee las explicaciones y vuelve a intentarlo.");});
+    for(const [name,qs] of [["transfer",m.transfer_questions],["critical",m.critical_questions],["comparison",m.comparison_questions]]){const f=document.querySelector('[data-optional-quiz="'+name+'"]');f?.addEventListener("submit",e=>{e.preventDefault();f.querySelector("[data-optional-result]").textContent=score(f,qs,name)+t(" of "," sur "," de "," de ")+qs.length+t(" correct. Answers are not saved."," réponses correctes. Les réponses ne sont pas enregistrées."," corretas. As respostas não são salvas."," respuestas correctas. No se guardan las respuestas.");});}
+  }
+  function renderLocalizedAcademyStudy(bundle,programBundle){
+    const program=programBundle.program,completed=academyCompleted();
+    const route=academyStudyRoute(program,bundle.modules,completed),mastery=getAcademyMastery();
+    const body=localizedBack(bundle,"academy")+'<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYCHOACADEMY · STUDY PROGRAM</div><h3>'+escapeHtml(program.title)+'</h3><p>Follow the six subject areas in order or revisit any module. Read the teaching text, compare theories, work through fictional cases and complete the knowledge check before taking the chapter exam.</p><p>Self-study, not formal education or clinical assessment. Teaching drafts have not been independently reviewed.</p><label data-study-progress>Completed modules: '+route.done+' of '+route.ordered.length+'<progress max="'+(route.ordered.length||1)+'" value="'+route.done+'"></progress></label>'+(route.next?'<button type="button" class="psychology-room-primary" data-study-next="'+escapeHtml(route.next.id)+'">Continue: '+escapeHtml(route.next.title)+' →</button>':'<p>All modules are completed. Review the chapter exams.</p>')+'<p>Only completion and passed exams are stored locally. Individual answers and reflections are not stored.</p></section>'+
+      route.chapters.map(({chapter:ch,entries,done})=>{
+        const task=ch.reflection_choice,state=mastery.find(m=>m.chapter===ch.chapter);
+        return '<section class="psychology-room-section" data-study-chapter="'+escapeHtml(ch.chapter)+'"><h4>'+ch.order+'. '+escapeHtml(ch.title)+'</h4><p>'+escapeHtml(ch.introduction)+'</p><p data-study-chapter-progress>'+done+' of '+entries.length+' modules completed · '+(state?.passed?'Exam passed':'Exam not passed')+'</p><progress max="'+(entries.length||1)+'" value="'+done+'"></progress><details><summary>Learning outcomes and module sequence</summary><ul>'+ch.outcomes.map(o=>'<li>'+escapeHtml(o)+'</li>').join("")+'</ul><div class="academy-grid">'+entries.map((m,i)=>'<button type="button" class="psychology-room-list-item academy-module" data-study-module="'+escapeHtml(m.id)+'"><span>'+(i+1)+'. '+(completed.has(m.id)?'Completed':'Not completed')+'</span><strong>'+escapeHtml(m.title)+'</strong></button>').join("")+'</div><h5>Concluding reflection</h5><p>'+escapeHtml(ch.reflection)+'</p>'+(task?'<form class="psychology-room-form" data-chapter-choice="'+escapeHtml(ch.chapter)+'"><fieldset class="psychology-room-question"><legend>'+escapeHtml(task.prompt)+'</legend>'+task.options.map((o,i)=>'<label><input type="radio" name="chapter_answer" value="'+i+'" required> <span>'+escapeHtml(o)+'</span></label>').join("")+'</fieldset><button type="submit" class="psychology-room-primary">Check answer</button><p data-chapter-feedback role="status"></p></form>':'')+'<button type="button" class="psychology-room-back" data-study-exam="'+escapeHtml(ch.exam_id)+'">Take chapter exam →</button></details></section>';
+      }).join("");
+    setActiveSection("academy","academy");setContent(shell(academyLocaleFrame(body)));academyLocaleView={kind:"study"};bindBack();
+    const open=id=>renderLocalizedAcademyModule(bundle,id,"study");
+    document.querySelector("[data-study-next]")?.addEventListener("click",e=>open(e.currentTarget.dataset.studyNext));
+    document.querySelectorAll("[data-study-module]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.studyModule)));
+    document.querySelectorAll("[data-study-exam]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyExam(bundle,programBundle,b.dataset.studyExam,"study")));
+    document.querySelectorAll("[data-chapter-choice]").forEach(form=>form.addEventListener("submit",e=>{e.preventDefault();const task=program.chapters.find(ch=>ch.chapter===form.dataset.chapterChoice)?.reflection_choice;const v=Number(form.querySelector('input[name="chapter_answer"]:checked')?.value??-1);if(!task||!task.options[v])return;form.querySelector("[data-chapter-feedback]").textContent=(v===task.correct?"Correct. ":"Review: "+task.options[task.correct]+". ")+task.feedback;}));
+  }
+  function renderLocalizedAcademyExams(bundle,programBundle){
+    const mastery=getAcademyMastery();
+    const body=localizedBack(bundle,"academy")+'<section class="psychology-room-section academy-intro"><h3>Chapter exams</h3><p>All answers must be correct to pass. Only passed status is stored locally. Not a formal qualification.</p></section><section class="academy-grid">'+programBundle.exams.map(exam=>'<button type="button" class="psychology-room-list-item academy-module" data-academy-exam="'+escapeHtml(exam.id)+'"><strong>'+escapeHtml(programBundle.program.chapters.find(ch=>ch.exam_id===exam.id)?.title||exam.chapter)+'</strong><span>'+exam.questions.length+' questions · '+(mastery.find(m=>m.chapter===exam.chapter)?.passed?'Passed':'Not passed')+'</span><span>Start exam →</span></button>').join("")+'</section>';
+    setActiveSection("academy","academy");setContent(shell(academyLocaleFrame(body)));academyLocaleView={kind:"exams"};bindBack();
+    document.querySelectorAll("[data-academy-exam]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyExam(bundle,programBundle,b.dataset.academyExam)));
+  }
+  function renderLocalizedAcademyExam(bundle,programBundle,id,returnTo="academy"){
+    const exam=programBundle.exams.find(e=>e.id===id),original=findById(dataCache?.academyExams||[],id);
+    if(!exam||!original){renderLocalizedAcademyExams(bundle,programBundle);return;}
+    const questions=exam.questions,title=programBundle.program.chapters.find(ch=>ch.exam_id===id)?.title||exam.chapter;
+    const body=localizedBack(bundle,returnTo)+'<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>All chapter exams</button><h3>'+escapeHtml(title)+'</h3><p>Editorial teaching draft — not independently reviewed. Only a pass is stored locally, never individual answers.</p><form id="academy-exam-form" class="psychology-room-form">'+questions.map((q,i)=>'<fieldset class="psychology-room-question" data-exam-question><legend>'+(i+1)+'. '+escapeHtml(q.prompt)+'</legend>'+q.options.map((o,j)=>'<label><input type="radio" name="exam_'+i+'" value="'+j+'" required> <span>'+escapeHtml(o)+'</span></label>').join("")+'</fieldset>').join("")+'<button class="psychology-room-primary" type="submit">Submit exam</button></form><section id="academy-exam-result" aria-live="polite"></section></article>';
+    setActiveSection("academy","academy");setContent(shell(academyLocaleFrame(body)));academyLocaleView={kind:"exam",examId:id,returnTo};bindBack();
+    document.querySelector("[data-exam-list]")?.addEventListener("click",()=>renderLocalizedAcademyExams(bundle,programBundle));
+    const form=document.getElementById("academy-exam-form");
+    form?.addEventListener("submit",event=>{
+      event.preventDefault();
+      const answers=questions.map((q,i)=>Number(form.querySelector('input[name="exam_'+i+'"]:checked')?.value??-1));
+      if(answers.some(a=>a<0)||!questions.length)return;
+      const score=questions.filter((q,i)=>q.correct===answers[i]).length;
+      // Record the canonical assessment signature so language changes never invalidate a pass.
+      const passed=score===questions.length&&recordAcademyExamPass(original,answers);
+      const missed=[...new Set(questions.filter((q,i)=>q.correct!==answers[i]).map(q=>q.module_id).filter(id=>bundle.byId.has(id)))];
+      if(missed.length)academyReviewTopics.set(id,missed);else academyReviewTopics.delete(id);
+      const result=document.getElementById("academy-exam-result");
+      result.innerHTML='<h4 tabindex="-1" data-exam-score>'+score+' of '+questions.length+' correct</h4><p data-exam-pass>'+(passed?'Chapter exam passed and saved.':score===questions.length?'All answers are correct, but the pass could not be saved.':'Not passed yet. Review and try again.')+'</p><p>This result is not a formal grade or a measure of mental health.</p>'+questions.map((q,i)=>{const m=bundle.byId.get(q.module_id),ok=q.correct===answers[i];return '<section data-exam-review><h5>'+(i+1)+'. '+(ok?'Correct':'Review this topic')+'</h5><p>'+escapeHtml(q.feedback[answers[i]])+'</p>'+(ok?'':'<p>Best-supported answer: '+escapeHtml(q.options[q.correct])+'. '+escapeHtml(q.feedback[q.correct])+'</p>')+(m&&!ok?'<button type="button" class="psychology-room-back" data-exam-module="'+escapeHtml(m.id)+'">Review: '+escapeHtml(m.title)+' →</button>':'')+'</section>';}).join("")+'<button type="button" class="psychology-room-back" data-exam-retry>Retake exam</button>';
+      form.hidden=true;result.querySelector("[data-exam-score]")?.focus();
+      result.querySelector("[data-exam-retry]")?.addEventListener("click",()=>renderLocalizedAcademyExam(bundle,programBundle,id,returnTo));
+      result.querySelectorAll("[data-exam-module]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyModule(bundle,b.dataset.examModule,returnTo)));
+    });
+  }
+  function renderLocalizedAcademyAdvanced(bundle,advanced){
+    const mastery=getAcademyAdvancedMastery(),earned=mastery.filter(m=>m.mastered).length;
+    const body=localizedBack(bundle,"academy")+'<section class="psychology-room-section academy-intro"><h3>Advanced studies</h3><p>Choose the best-supported answer to each fictional research question. Compare your reasoning with the criteria and model synthesis. Teaching drafts are not independently reviewed; this is not formal education or individual health assessment.</p><p>Only passed status is saved locally. Individual answers are not stored.</p><p data-advanced-mastery-count>'+earned+' of '+mastery.length+' advanced badges earned</p><progress aria-label="Advanced badges earned" max="'+(mastery.length||1)+'" value="'+earned+'"></progress><p>Each internal learning badge requires completion of the linked modules and every answer correct. It is not an accredited qualification.</p></section>'+
+      (dataCache?.theoryChapters||[]).map(ch=>'<section class="psychology-room-section"><h4>'+escapeHtml(bundle.labels.chapters[ch.id]||ch.title)+'</h4><div class="academy-grid">'+advanced.projects.filter(p=>p.chapter===ch.id).map(p=>{const state=mastery.find(m=>m.id===p.id);return '<button type="button" class="psychology-room-list-item academy-module" data-advanced-project="'+escapeHtml(p.id)+'"><strong>'+escapeHtml(p.title)+'</strong><span>'+p.tasks.length+' research tasks · '+p.module_ids.length+' linked modules</span><span data-advanced-badge>'+(state?.mastered?'Advanced badge earned':state?.passed?'Passed · modules remaining':'Not passed')+'</span><span>Open advanced study →</span></button>';}).join("")+'</div></section>').join("");
+    setActiveSection("academy","academy");setContent(shell(academyLocaleFrame(body)));academyLocaleView={kind:"advanced"};bindBack();
+    document.querySelectorAll("[data-advanced-project]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyProject(bundle,advanced,b.dataset.advancedProject)));
+  }
+  function renderLocalizedAcademyProject(bundle,advanced,id,returnTo="advanced"){
+    const project=advanced.byId.get(id),original=findById(dataCache?.academyAdvanced||[],id);
+    if(!project||!original){renderLocalizedAcademyAdvanced(bundle,advanced);return;}
+    const modules=project.module_ids.map(id=>bundle.byId.get(id)).filter(Boolean);
+    const body=localizedBack(bundle,returnTo)+'<article class="academy-lesson psychology-room-detail"><div class="psychology-room-eyebrow">PSYCHOACADEMY · ADVANCED STUDY</div><h3>'+escapeHtml(project.title)+'</h3><p>Fictional research exercise, not independently reviewed. Not formal education or individual assessment. Only passed status is saved locally when every answer is correct.</p><section><h4>Research scenario</h4><p>'+escapeHtml(project.scenario)+'</p></section><section><h4>Research questions and assessment criteria</h4><form id="advanced-choice-form" class="psychology-room-form">'+project.tasks.map((task,i)=>'<section data-advanced-task><fieldset class="psychology-room-question"><legend>'+(i+1)+'. '+escapeHtml(task.choice_prompt||task.prompt)+'</legend>'+task.options.map((option,j)=>'<label><input type="radio" name="advanced_'+i+'" value="'+j+'" required> <span>'+escapeHtml(option)+'</span></label>').join("")+'</fieldset><p data-advanced-feedback="'+i+'" role="status"></p><details data-advanced-criterion><summary>Show assessment criterion</summary><p>'+escapeHtml(task.prompt)+'</p><p>'+escapeHtml(task.criterion)+'</p></details></section>').join("")+'<details><summary>Optional elaboration (not saved)</summary><label class="psychology-room-textarea-label">Your analysis<textarea rows="3" maxlength="2400" placeholder="You do not need to write anything"></textarea></label></details><button type="submit" class="psychology-room-primary">Check answers</button><p data-advanced-score role="status" aria-live="polite"></p><p data-advanced-pass role="status"></p></form></section><section><h4>Academic synthesis</h4><details data-advanced-model><summary>Show an example of an integrated analysis</summary><p>'+escapeHtml(project.model)+'</p></details></section><section><h4>Further reading and sources</h4><p>The modules contain registered research references. These have not been checked again for the advanced study.</p><div class="academy-grid">'+modules.map(m=>'<button type="button" class="psychology-room-list-item" data-advanced-module="'+escapeHtml(m.id)+'">'+escapeHtml(m.title)+' →</button>').join("")+'</div></section></article>';
+    setActiveSection("academy","academy");setContent(shell(academyLocaleFrame(body)));academyLocaleView={kind:"project",projectId:id,returnTo};bindBack();
+    const form=document.getElementById("advanced-choice-form");
+    form?.addEventListener("submit",event=>{
+      event.preventDefault();
+      const answers=project.tasks.map((_,i)=>Number(form.querySelector('input[name="advanced_'+i+'"]:checked')?.value??-1));
+      if(!project.tasks.length||answers.some((a,i)=>!project.tasks[i].options[a]))return;
+      let score=0;
+      project.tasks.forEach((task,i)=>{const ok=answers[i]===task.correct;if(ok)score++;form.querySelector('[data-advanced-feedback="'+i+'"]').textContent=(ok?"Correct. ":"Review. Best-supported answer: "+task.options[task.correct]+". ")+(task.feedback||task.criterion);});
+      form.querySelector("[data-advanced-score]").textContent=score+" of "+project.tasks.length+" correct";
+      // Store the original study signature and unchanged answer indices, never translations or responses.
+      const saved=score===project.tasks.length&&recordAdvancedStudyPass(original,answers);
+      const state=getAcademyAdvancedMastery().find(m=>m.id===id);
+      form.querySelector("[data-advanced-pass]").textContent=saved?(state?.mastered?"Advanced badge earned.":"Passed and saved. Complete the linked modules to earn the badge."):score===project.tasks.length?"The pass could not be saved.":"Not passed yet. Review and try again.";
+    });
+    document.querySelectorAll("[data-advanced-module]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyModule(bundle,b.dataset.advancedModule,"project:"+id+(returnTo==="advanced"?"":"|"+returnTo))));
+  }
+  function renderLocalizedAcademyTutor(bundle,advanced,theories,preferredId,preferredMode,spaced=false){
+    const modules=bundle.modules,completed=academyCompleted(),chapters=dataCache?.theoryChapters||[];
+    const order=(dataCache?.academyStudy?.chapters||[]).flatMap(ch=>ch.module_ids).map(id=>bundle.byId.get(id)).filter(Boolean);
+    const recommended=(order.length?order:modules).find(m=>!completed.has(m.id));
+    const initial=bundle.byId.get(preferredId)||recommended||modules[0];
+    const modes=[["explain","Explain"],["compare","Compare"],["practice","Practice a case"],["recall","1 · Recall concepts"],["transfer","2 · Apply knowledge"],["critical","3 · Critical analysis"],["deepen","Explore further"]];
+    const body=localizedBack(bundle,"academy")+'<section class="psychology-room-section academy-intro"><div class="psychology-room-eyebrow">PSYKOAI · LOCAL STUDY ASSISTANT</div><h3>What would you like to learn today?</h3><p>Choose a module and a learning activity. This assistant uses authored PsychoAcademy content, not generative AI or personal healthcare advice. Individual answers and free text are neither stored nor transmitted. During scheduled review you may explicitly save a passed review stage locally.</p>'+(recommended?'<p data-tutor-recommendation>Recommended next module: '+escapeHtml(recommended.title)+'</p>':'<p>All modules are marked complete. Choose a topic for review.</p>')+'<label>Module<select id="tutor-module">'+chapters.map(ch=>'<optgroup label="'+escapeHtml(bundle.labels.chapters[ch.id]||ch.title)+'">'+modules.filter(m=>m.chapter===ch.id).map(m=>'<option value="'+escapeHtml(m.id)+'" '+(m.id===initial?.id?'selected':'')+'>'+escapeHtml(m.title)+'</option>').join("")+'</optgroup>').join("")+'</select></label><div class="life-actions" aria-label="Learning activity">'+modes.map(([id,label])=>'<button type="button" class="psychology-room-back" data-tutor-mode="'+id+'" aria-pressed="false">'+label+'</button>').join("")+'</div></section><section id="tutor-content" class="psychology-room-detail" aria-label="Guided study material"></section>';
+    setActiveSection("academy","knowledge");setContent(shell(academyLocaleFrame(academyCoverageNotice(bundle)+body)));bindBack();
+    const select=document.getElementById("tutor-module"),host=document.getElementById("tutor-content");
+    let mode=modes.some(([id])=>id===preferredMode)?preferredMode:"explain",qIndex=0;
+    const draw=()=>{
+      academyLocaleView={kind:"tutor",moduleId:select.value,mode,spaced:spaced&&select.value===preferredId&&mode==="transfer"};
+      document.querySelectorAll("[data-tutor-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tutorMode===mode)));
+      const m=bundle.byId.get(select.value);if(!m){host.textContent="Choose an available module.";return;}
+      const theory=theories.byId.get(m.theory),reading=theory?.teaching_view||theory,c=m.comparison,paired=modules.find(n=>n.theory===c?.target_theory);
+      const sources=(theory?.reference_links||[]).filter(r=>r?.title&&r.supports&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))&&(m.lesson?.source_urls||[]).includes(r.url));
+      const section=(title,value)=>'<section><h5>'+title+'</h5><p>'+escapeHtml(value||"")+'</p></section>';
+      const projects=advanced.projects.filter(p=>p.module_ids.includes(m.id));
+      const questions=mode==="critical"?(m.critical_questions||[]):mode==="transfer"?(m.transfer_questions||[]):(m.questions||[]),question=questions[qIndex];
+      const review=spaced&&mode==="transfer"&&m.id===preferredId&&qIndex===0&&getAcademySpacedReview().some(p=>p.id===m.id&&p.due);
+      let body="";
+      if(mode==="explain")body=section("Learning goal",m.goal)+section("Core idea",reading?.idea)+section("How is this studied?",reading?.method)+section("What can we not conclude?",reading?.limit)+(m.lesson?.sections||[]).map(s=>'<details><summary>'+escapeHtml(s.title)+'</summary>'+s.paragraphs.map(p=>'<p>'+escapeHtml(p)+'</p>').join("")+'</details>').join("");
+      else if(mode==="compare"&&c)body=section("Similarities",c.shared)+section("Differences",c.difference)+section("Possible synthesis",c.synthesis)+section("Think for yourself",c.question)+'<details><summary>Show a possible answer</summary><p>'+escapeHtml(c.model_answer)+'</p></details>'+(paired?'<button type="button" class="psychology-room-back" data-tutor-paired="'+escapeHtml(paired.id)+'">Switch to: '+escapeHtml(paired.title)+' →</button>':'');
+      else if(mode==="practice"&&m.practice)body='<p>'+escapeHtml(m.practice.title)+'</p><div data-practice-content></div>';
+      else if(["recall","transfer","critical"].includes(mode)&&question)body='<p data-tutor-question-count>Question '+(qIndex+1)+' of '+questions.length+'</p><fieldset class="psychology-room-question"><legend>'+escapeHtml(question.prompt)+'</legend>'+question.options.map((o,i)=>'<label><input type="radio" name="tutor_answer" value="'+i+'"> <span>'+escapeHtml(o)+'</span></label>').join("")+'</fieldset><p role="status" data-tutor-feedback></p>'+(review?'<button type="button" class="psychology-room-primary" data-spaced-save disabled>Save completed review</button><p role="status" data-spaced-result></p>':'')+'<details data-tutor-elaboration><summary>Optional elaboration in your own words</summary><label class="psychology-room-textarea-label">Your analysis<textarea rows="3" maxlength="2400" placeholder="You do not need to write anything"></textarea></label><p>The text is not saved and disappears when you move on or change the activity.</p></details><button type="button" class="psychology-room-back" data-tutor-next-question disabled>'+(qIndex+1===questions.length?'Restart review':'Next question')+'</button>';
+      else if(mode==="deepen")body='<h5>Advanced studies</h5>'+(projects.map(p=>'<section><h5>'+escapeHtml(p.title)+'</h5><p>'+escapeHtml(p.scenario)+'</p><button type="button" class="psychology-room-back" data-tutor-project="'+escapeHtml(p.id)+'">Open advanced study →</button></section>').join("")||'<p>No advanced study is linked to this module.</p>');
+      else body='<p>This material is not available in the selected module.</p>';
+      host.innerHTML='<h4>'+escapeHtml(m.title)+'</h4><p>Editorial teaching draft — not independently reviewed.</p>'+body+'<details data-tutor-sources><summary>Registered sources and limitations</summary><p>References have not been independently rechecked for this material.</p><ul>'+sources.map(r=>'<li><a href="'+escapeHtml(r.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(r.title)+' ↗</a><p>'+escapeHtml(r.supports)+'</p></li>').join("")+'</ul></details><button type="button" class="psychology-room-back" data-tutor-full-module>Open complete module →</button>';
+      if(mode==="practice"&&m.practice)bindAcademyPractice(m.practice,true);
+      if(["recall","transfer","critical"].includes(mode)&&question){
+        const next=host.querySelector("[data-tutor-next-question]");
+        host.querySelectorAll('input[name="tutor_answer"]').forEach(input=>input.addEventListener("change",()=>{const i=Number(input.value);host.querySelector("[data-tutor-feedback]").textContent=(i===question.correct?"Correct. ":"Consider further. ")+question.feedback[i];next.disabled=false;const save=host.querySelector("[data-spaced-save]");if(save)save.disabled=i!==question.correct;}));
+        host.querySelector("[data-spaced-save]")?.addEventListener("click",()=>{const input=host.querySelector('input[name="tutor_answer"]:checked');const original=findById(dataCache?.academyModules||[],m.id);const saved=input&&original&&recordAcademySpacedReview(original,Number(input.value));host.querySelector("[data-spaced-result]").textContent=saved?"Review stage saved.":"The review stage could not be saved.";if(saved)host.querySelector("[data-spaced-save]").remove();});
+        next.addEventListener("click",()=>{qIndex=(qIndex+1)%questions.length;draw();});
+      }
+      host.querySelector("[data-tutor-full-module]").addEventListener("click",()=>renderLocalizedAcademyModule(bundle,m.id,"tutor:"+m.id+":"+mode));
+      host.querySelector("[data-tutor-paired]")?.addEventListener("click",()=>{if(paired){select.value=paired.id;qIndex=0;draw();}});
+      host.querySelectorAll("[data-tutor-project]").forEach(b=>b.addEventListener("click",()=>renderLocalizedAcademyProject(bundle,advanced,b.dataset.tutorProject,"tutor:"+m.id+":"+mode)));
+    };
+    select.addEventListener("change",()=>{qIndex=0;draw();});
+    document.querySelectorAll("[data-tutor-mode]").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.tutorMode;qIndex=0;draw();}));
+    draw();
+  }
+  function renderLocalizedSpacedReview(bundle){
+    const plan=getAcademySpacedReview(),due=plan.filter(p=>p.due),upcoming=plan.find(p=>p.dueAt!==null&&!p.due);
+    return '<section class="psychology-room-section" data-spaced-review><h4>Review over time</h4><p>Optional practice after 1, 3, 7, 14 and 30 days since the previous completion or review. Suggested intervals are not a guarantee of long-term learning.</p><p data-spaced-count>'+due.length+' modules ready for review</p>'+due.slice(0,4).map(p=>'<button type="button" class="psychology-room-back" data-spaced-module="'+escapeHtml(p.id)+'">Review '+escapeHtml(bundle.byId.get(p.id)?.title||p.title)+' · stage '+(p.stage+1)+'/'+p.total+' →</button>').join("")+(upcoming?'<p>Next suggested review: '+escapeHtml(new Date(upcoming.dueAt).toLocaleDateString("en-GB"))+'</p>':'')+'<p>'+plan.filter(p=>p.stage===p.total).length+' of '+plan.length+' completed modules have finished the review sequence.</p><p>Only passed review stage and date are saved locally. Individual answers and elaboration are not saved. Competency badges are unaffected.</p></section>';
+  }
+  function requestPhenomenonLocale(view) {
+    const code=selectedTheoryLocale(), api=window.PsykoTheoryLocale;
+    if(code==="nb"||!api||dataCache?.errors?.phenomena||!api.strings(code))return;
+    api.loadPhenomena(code,dataCache.phenomena,fetch,dataRoot).then(bundle=>{
+      if(phenomenonLocaleView!==view||selectedTheoryLocale()!==code)return;
+      if(view.id)renderPhenomenonDetail(findById(dataCache.phenomena,view.id),view.context,bundle);
+      else renderPhenomenaList(view.fromWorkbench,bundle);
+    }).catch(()=>{
+      if(phenomenonLocaleView!==view||selectedTheoryLocale()!==code)return;
+      const host=document.getElementById("psykorom-content");
+      if(!host||host.querySelector("[data-phenomenon-locale-error]"))return;
+      const notice=document.createElement("p");notice.dataset.phenomenonLocaleError=code;
+      notice.lang=code;notice.dir=api.strings(code).dir;notice.setAttribute("role","status");
+      notice.textContent=api.strings(code).error;host.prepend(notice);
+    });
+  }
+  function phenomenonFrame(bundle,body){
+    if(!bundle)return body;
+    return '<div class="psyko-localized-theory" data-phenomenon-locale="'+escapeHtml(bundle.code)+'" lang="'+escapeHtml(bundle.code)+'" dir="'+bundle.labels.dir+'">'+body+'</div>';
+  }
+
+  function selectedTheoryLocale() {
+    return window.PsykoLocale?.getCurrent?.() || "nb";
+  }
+  function requestTheoryLocale(view) {
+    const code = selectedTheoryLocale(), api = window.PsykoTheoryLocale;
+    if (code === "nb" || !api || dataCache?.errors?.theories) return;
+    const language = api.strings(code);
+    if (!language) return;
+    api.load(code, dataCache.theories, fetch, dataRoot).then(bundle => {
+      if (theoryLocaleView !== view || selectedTheoryLocale() !== code) return;
+      if (view.id) renderTheoryDetail(findById(dataCache.theories, view.id), view.returnTo, bundle);
+      else renderTheoryList(bundle);
+    }).catch(() => {
+      if (theoryLocaleView !== view || selectedTheoryLocale() !== code) return;
+      const host = document.getElementById("psykorom-content");
+      if (!host || host.querySelector("[data-theory-locale-error]")) return;
+      const notice = document.createElement("p");
+      notice.dataset.theoryLocaleError = code;
+      notice.lang = code; notice.dir = language.dir;
+      notice.setAttribute("role", "status");
+      notice.textContent = language.error;
+      host.prepend(notice);
+    });
+  }
+  function refreshTheoryLocale() {
+    const academy=academyLocaleView;
+    if(academy){
+      if(["en","fr","pt","es"].includes(selectedTheoryLocale()))requestAcademyLocale(academy);
+      else renderOriginalAcademyView(academy);
+      return;
+    }
+    const view = theoryLocaleView;
+    if (!view) {
+      const p=phenomenonLocaleView;
+      if(!p)return; // Never redraw a private workspace.
+      if(p.id){const item=findById(dataCache?.phenomena||[],p.id);if(item)renderPhenomenonDetail(item,p.context);}
+      else renderPhenomenaList(p.fromWorkbench);
+      return;
+    }
+    if (view.id) {
+      const theory = findById(dataCache?.theories || [], view.id);
+      if (theory) renderTheoryDetail(theory, view.returnTo);
+    } else renderTheoryList();
+  }
+  function localizedTheoryFrame(bundle, body) {
+    return '<div class="psyko-localized-theory" data-theory-locale="' + escapeHtml(bundle.code) +
+      '" lang="' + escapeHtml(bundle.code) + '" dir="' + bundle.labels.dir + '">' + body + '</div>';
+  }
+  function localizedBack(bundle, target = "home") {
+    return '<button type="button" class="psychology-room-back psychology-room-back-nav" data-psych-back="' +
+      escapeHtml(target) + '" aria-label="' + escapeHtml(bundle.labels.back) + '">' +
+      (bundle.labels.dir === "rtl" ? "→" : "←") + '</button>';
+  }
+  function renderLocalizedTheoryList(bundle) {
+    setActiveSection("theories", "theories");
+    const l = bundle.labels;
+    const sections = (dataCache?.theoryChapters || []).map(chapter => {
+      const items = bundle.theories.filter(t => t.chapter_id === chapter.id);
+      if (!items.length) return "";
+      return '<section class="psychology-room-theory-group"><div class="psychology-room-theory-head"><h4>' +
+        escapeHtml(l.chapters[chapter.id] || chapter.title) + '</h4></div><div class="psychology-room-list">' +
+        items.map(t => '<button type="button" class="psychology-room-list-item psychology-room-card" data-theory-id="' +
+          escapeHtml(t.id) + '"><strong>' + escapeHtml(t.title) + '</strong><span>' +
+          escapeHtml(t.teaching_view.idea) + '</span></button>').join("") + '</div></section>';
+    }).join("");
+    setContent(localizedTheoryFrame(bundle, localizedBack(bundle) +
+      '<section class="psychology-room-section"><h3>' + escapeHtml(l.title) + '</h3><p>' + escapeHtml(l.draft) +
+      '</p><button type="button" class="psychology-room-primary" data-open-library="1">' + escapeHtml(l.library) +
+      '</button></section><div class="psyko-directory-search"><label for="psyko-directory-query">' +
+      escapeHtml(l.search) + '</label><input id="psyko-directory-query" type="search" autocomplete="off"><p id="psyko-directory-count" role="status"></p></div>' +
+      '<div class="psyko-compact-directory">' + sections + '</div>'));
+    theoryLocaleView = {id:null};
+    bindBack();
+    const input = document.getElementById("psyko-directory-query"), count = document.getElementById("psyko-directory-count");
+    const items = Array.from(document.querySelectorAll("[data-theory-id]"));
+    const groups = Array.from(document.querySelectorAll(".psychology-room-theory-group"));
+    const filter = () => {
+      const query = input.value.trim().toLocaleLowerCase(bundle.code);
+      let visible = 0;
+      for (const item of items) { item.hidden = !item.textContent.toLocaleLowerCase(bundle.code).includes(query); if (!item.hidden) visible++; }
+      for (const group of groups) group.hidden = !Array.from(group.querySelectorAll("[data-theory-id]")).some(item => !item.hidden);
+      count.textContent = visible + " / " + items.length;
+    };
+    input.addEventListener("input", filter); filter();
+    document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
+    items.forEach(button => button.addEventListener("click", () => {
+      const theory = findById(dataCache.theories, button.dataset.theoryId);
+      if (theory) renderTheoryDetail(theory, "theories", bundle);
+    }));
+  }
+  function renderLocalizedTheoryDetail(original, returnTo, bundle) {
+    const theory = bundle.byId.get(original.id);
+    if (!theory) return;
+    setActiveSection("theories", "theories");
+    const l = bundle.labels, reading = theory.teaching_view;
+    const section = (heading, value, field) => '<section data-theory-field="' + field + '"><h4>' +
+      escapeHtml(heading) + '</h4><p>' + escapeHtml(value) + '</p></section>';
+    const overview = section(l.period,reading.period,"teaching-period") + section(l.idea,reading.idea,"teaching-idea") +
+      section(l.method,reading.method,"teaching-method") + section(l.limit,reading.limit,"teaching-limit");
+    const extended = section(l.period,theory.period,"period") + section(l.idea,theory.idea,"idea") +
+      section(l.method,theory.method,"method") + section(l.limit,theory.limit,"limit") +
+      section(l.example,theory.example,"example") + section(l.example2,theory.example_secondary,"example_secondary");
+    const comparison = bundle.byId.get(theory.compare_with);
+    const compare = section(l.compare,theory.contrast,"contrast") +
+      (comparison ? '<button type="button" class="psychology-room-mini-action" data-theory-compare="' +
+        escapeHtml(comparison.id) + '">' + escapeHtml(comparison.title) + '</button>' : "");
+    const related = (theory.related_phenomena || []).map(id=>findById(dataCache?.phenomena || [],id)).filter(Boolean);
+    const phenomena = related.length ? '<section><h4>' + escapeHtml(l.phenomena) + '</h4><div class="psychology-room-theory-links" lang="nb" dir="ltr">' +
+      related.map(item=>'<button type="button" class="psychology-room-mini-action" data-theory-phenomenon="' +
+        escapeHtml(item.id) + '">' + escapeHtml(item.title) + '</button>').join("") + '</div></section>' : "";
+    const references = theory.reference_links.filter(item => /^https:\/\/[^\s"'<>]+$/.test(item.url));
+    const sources = '<section class="psychology-room-theory-source"><h4>' + escapeHtml(l.sources) +
+      '</h4><ul class="psychology-room-theory-references">' + references.map(item=>'<li><a dir="auto" href="' +
+        escapeHtml(item.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.title) +
+        ' ↗</a><span data-theory-reference-support>' + escapeHtml(item.supports) + '</span></li>').join("") + '</ul></section>';
+    const extra = (theory.related_emne_links || []).filter(item=>item?.emne_id && item.title && item.why && item.emne_id !== theory.emne_id);
+    const further = '<section class="psychology-room-theory-source"><h4>' + escapeHtml(l.further) +
+      '</h4><div lang="nb" dir="ltr"><a class="psychology-room-fagverk-link" href="' + escapeHtml(theoryChapterLink(theory.chapter_id)) +
+      '">Les fagverkskapittelet ↗</a><p><a class="psychology-room-fagverk-link" href="' + escapeHtml(theoryEmneLink(theory.emne_id)) +
+      '">Åpne tilknyttet fagverksemne ↗</a></p>' + extra.map(item=>'<p><a href="' +
+        escapeHtml(theoryEmneLink(item.emne_id)) + '">' + escapeHtml(item.title) + ' ↗</a> ' + escapeHtml(item.why) + '</p>').join("") + '</div></section>';
+    setContent(localizedTheoryFrame(bundle, localizedBack(bundle,returnTo) +
+      '<article class="psychology-room-detail psychology-room-theory-detail" data-localized-theory-id="' + escapeHtml(theory.id) +
+      '"><div class="psychology-room-kicker">' + escapeHtml(l.chapters[theory.chapter_id] || l.title) +
+      '</div><h3>' + escapeHtml(theory.title) + '</h3><p class="psychology-room-muted" data-theory-field="founders">' +
+      escapeHtml(theory.founders) + '</p><p class="psychology-room-safety-note">' + escapeHtml(l.draft) +
+      '</p>' + renderChapterIllustration(theory.chapter_id) + '<details open><summary>' + escapeHtml(l.overview) +
+      '</summary>' + overview + '</details><details open><summary>' + escapeHtml(l.extended) +
+      '</summary>' + extended + compare + '</details>' + phenomena + sources + further + '</article>'));
+    theoryLocaleView = {id:theory.id, returnTo};
+    bindBack();
+    document.querySelector("[data-theory-compare]")?.addEventListener("click",()=>{
+      const item=findById(dataCache.theories,comparison?.id); if(item)renderTheoryDetail(item,returnTo,bundle);
+    });
+    document.querySelectorAll("[data-theory-phenomenon]").forEach(button=>button.addEventListener("click",()=>{
+      const item=findById(dataCache?.phenomena||[],button.dataset.theoryPhenomenon);
+      if(item)renderPhenomenonDetail(item,{type:"theory",theoryId:theory.id});
+    }));
+  }
+
+  function renderTheoryList(bundle = null) {
+    if (bundle && bundle.code === selectedTheoryLocale()) return renderLocalizedTheoryList(bundle);
     setActiveSection("theories", "theories");
     const chapters = dataCache?.theoryChapters || [];
     const theories = dataCache?.theories || [];
@@ -4664,6 +5108,8 @@
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '')));
     bindBack();
     bindDirectorySearch("[data-theory-id]", ".psychology-room-theory-group");
+    theoryLocaleView = {id:null};
+    requestTheoryLocale(theoryLocaleView);
     document.querySelector("[data-open-library]")?.addEventListener("click", renderResearchLibrary);
     document.querySelectorAll("[data-theory-id]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -4673,7 +5119,8 @@
     });
   }
 
-  function renderTheoryDetail(theory, returnTo = "theories") {
+  function renderTheoryDetail(theory, returnTo = "theories", bundle = null) {
+    if (bundle && bundle.code === selectedTheoryLocale()) return renderLocalizedTheoryDetail(theory,returnTo,bundle);
     setActiveSection("theories", "theories");
     const theories = dataCache?.theories || [];
     const chapter = (dataCache?.theoryChapters || []).find((item) => item.id === theory.chapter_id);
@@ -4745,6 +5192,8 @@
       (dataCache?.theorySafetyNote ? '<p class="psychology-room-safety-note">' + escapeHtml(dataCache.theorySafetyNote) + '</p>' : '') +
       '</article>'));
     bindBack();
+    theoryLocaleView = {id:theory.id, returnTo};
+    requestTheoryLocale(theoryLocaleView);
     document.querySelector("[data-theory-compare]")?.addEventListener("click", () => {
       if (comparison) renderTheoryDetail(comparison, returnTo);
     });
@@ -5308,18 +5757,22 @@
     });
   }
 
-  function renderPhenomenaList(fromWorkbench = false) {
+  function renderPhenomenaList(fromWorkbench = false, bundle = null) {
+    if(bundle?.code!==selectedTheoryLocale())bundle=null;
+    const l=bundle?.labels;
     fromWorkbench = fromWorkbench === true;
     setActiveSection("phenomena", "phenomena");
-    const phenomena = dataCache?.phenomena || [];
-    const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
-    setContent(shell(`${backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>Fenomenleksikon</h3><p class="psychology-room-muted">Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.</p></section>${dataCache?.errors?.phenomena ? "" : directorySearch("Søk i fenomenene")}<section class="psychology-room-list psyko-compact-directory">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`));
+    const phenomena = bundle?.phenomena || dataCache?.phenomena || [];
+    const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next" lang="nb" dir="ltr"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
+    setContent(shell(phenomenonFrame(bundle,`${bundle?localizedBack(bundle,fromWorkbench?"workbench":"home"):backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>${escapeHtml(l?.title||"Fenomenleksikon")}</h3><p class="psychology-room-muted">${escapeHtml(bundle?.description||"Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.")}</p></section>${dataCache?.errors?.phenomena ? "" : directorySearch(l?.search||"Søk i fenomenene")}<section class="psychology-room-list psyko-compact-directory">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`)));
+    phenomenonLocaleView={id:null,fromWorkbench};
+    if(!bundle)requestPhenomenonLocale(phenomenonLocaleView);
     bindBack();
     bindDirectorySearch("[data-phenomenon-id]");
     document.querySelectorAll("[data-phenomenon-id]").forEach((button) => {
       button.addEventListener("click", () => {
         const item = findById(phenomena, button.dataset.phenomenonId);
-        if (item) renderPhenomenonDetail(item, fromWorkbench ? { type: "workbench" } : null);
+        if (item) renderPhenomenonDetail(findById(dataCache.phenomena,item.id), fromWorkbench ? { type: "workbench" } : null,bundle);
       });
     });
   }
@@ -5356,29 +5809,35 @@
     return `<figure class="psyko-phenomenon-art" data-phenomenon-art="${id}"><svg viewBox="0 0 320 120" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${d.art}</g></svg><div class="psyko-phenomenon-labels"><span>${escapeHtml(d.labels[0])}</span><span>${escapeHtml(d.labels[1])}</span></div><figcaption><small>Prinsippskisse</small> ${escapeHtml(d.caption)}</figcaption></figure>`;
   }
 
-  function renderPhenomenonDetail(item, context = null) {
+  function renderPhenomenonDetail(item, context = null, bundle = null) {
+    if(bundle?.code!==selectedTheoryLocale())bundle=null;
+    const original=findById(dataCache?.phenomena||[],item.id)||item;
+    item=bundle?.byId.get(original.id)||original;
+    const l=bundle?.labels;
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
     const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "phenomena");
-    setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
-      <div class="psychology-room-kicker">${escapeHtml(item.category || "fenomen")}</div>
+    setContent(shell(phenomenonFrame(bundle,`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail" data-localized-phenomenon-id="${escapeHtml(item.id)}">
+      <div class="psychology-room-kicker">${escapeHtml(l?.title||item.category||"fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
-      ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
+      ${context?.type === "workbench" ? '<p class="psychology-room-privacy" lang="nb" dir="ltr">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
       <p>${escapeHtml(item.description || "")}</p>
-      ${renderPhenomenonIllustration(item.id)}
+      ${bundle?`<div lang="nb" dir="ltr">${renderPhenomenonIllustration(item.id)}</div>`:renderPhenomenonIllustration(item.id)}
       ${renderTags(item.appears_when)}
-      ${renderLinkedList("Vanlige tegn", item.common_signs, [])}
-      ${renderLinkedList("Spørsmål å undersøke", item.helpful_questions, [])}
-      <section class="psychology-room-next"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
+      ${renderLinkedList(l?.signs||"Vanlige tegn", item.common_signs, [])}
+      ${renderLinkedList(l?.questions||"Spørsmål å undersøke", item.helpful_questions, [])}
+      ${bundle?`<h4>${escapeHtml(l.related)}</h4>`:""}<section class="psychology-room-next" lang="nb" dir="ltr"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
       ${renderRelatedActions("Prøv et refleksjonsverktøy", item.related_tools, dataCache?.tools || [], "tool")}
       ${renderRelatedActions("Prøv en kort øvelse", item.related_exercises, dataCache?.exercises || [], "exercise")}
       ${renderRelatedActions("Undersøk en innsjekk", item.related_tests, dataCache?.tests || [], "test")}
       </section>
       ${item.history_go_angle ? `<p class="psychology-room-guidance">${escapeHtml(item.history_go_angle)}</p>` : ""}
-      ${renderTheoryCrossLinks(item)}
-      ${dataCache?.phenomenaSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.phenomenaSafetyNote)}</p>` : ""}
-      </article>`));
+      <div lang="nb" dir="ltr">${renderTheoryCrossLinks(original)}</div>
+      ${(bundle?.safety||dataCache?.phenomenaSafetyNote) ? `<p class="psychology-room-safety-note">${escapeHtml(bundle?.safety||dataCache.phenomenaSafetyNote)}</p>` : ""}
+      </article>`)));
+    phenomenonLocaleView={id:original.id,context};
+    if(!bundle)requestPhenomenonLocale(phenomenonLocaleView);
     bindBack();
     document.querySelectorAll("[data-psych-related]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -6106,6 +6565,7 @@
   }
 
   window.PsychologyRoom = {
+    refreshTheoryLocale,
     open,
     getProfile,
     getAcademyMastery,

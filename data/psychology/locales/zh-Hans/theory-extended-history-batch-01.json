@@ -1,0 +1,567 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "诊断分类——克雷佩林、DSM 与 ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1899年：埃米尔·克雷佩林的教科书发展了更加重视疾病病程的精神病学分类。1948年：世界卫生组织接管ICD的修订。1952年：美国第一版DSM出版。1980年：DSM-III转向明确的诊断标准。2019年：ICD-11获通过；2022年：在国际层面生效；2024年：世界卫生组织发布临床描述与诊断要求（CDDR）。",
+      "idea": "克雷佩林研究疾病病程与症状组合；DSM和ICD随后将临床术语与标准加以规范。分类使研究、治疗与统计具有可比性，但并不意味着所有类别都有明确的生物学边界。从1952年的DSM-I到2024年的ICD-11临床手册的变化，说明诊断也具有学科和制度历史。",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "精神分析",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1895年：布洛伊尔与弗洛伊德出版Studien über Hysterie（《癔症研究》）；1896年：弗洛伊德使用精神分析一词；1899/1900年：Die Traumdeutung（《梦的解析》）。",
+      "idea": "精神分析在特定历史背景中形成临床与解释传统。布洛伊尔和弗洛伊德分析病例，弗洛伊德后来将梦与症状联系到无意识冲突。这些机制解释必须与当代心理动力学治疗的效果证据分别检验。",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "行为主义与操作性学习",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "自1913年起，尤其是20世纪30至60年代。",
+      "idea": "华生的方法论行为主义将可观察行为作为科学研究对象。斯金纳进一步发展操作性分析，研究后果和强化条件如何影响行动的重复频率。负强化并不等于惩罚。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "意识——从詹姆斯到全局工作空间",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1890年：威廉·詹姆斯出版The Principles of Psychology，将意识描述为体验之流。1988年：伯纳德·巴尔斯发展全局工作空间理论，将其作为信息可及性的认知模型。2001年和2011年：德阿纳、尚热等研究者考察有限的信息如何成为可有意识报告的内容。",
+      "idea": "意识既包含主观体验，也涉及报告信息并在不同任务中使用信息的能力。詹姆斯描述主观体验的连续性；巴尔斯提出，信息进入共享功能系统后，可以被原本各自专门化的多个过程使用。神经版本研究这种可及性与远距离脑活动的联系。意识通达模型不一定解释体验为何具有主观性质。",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "认知心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "尤其自20世纪50至60年代起。",
+      "idea": "从信息加工和心理表征角度研究知觉、记忆、语言与问题解决。",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "人本主义心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "尤其自20世纪50年代起。",
+      "idea": "罗杰斯的以人为中心视角强调主观体验、共情和治疗关系；马斯洛的动机理论强调需要与成长可能性。两者相关但贡献不同。",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "五因素人格模型（大五人格）",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "在20世纪人格特质研究中发展。",
+      "idea": "五因素模型以五个连续特质维度描述人格：外向性、宜人性、尽责性、神经质（情绪不稳定性）和经验开放性。这些是统计维度，而非五种固定的人。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "心理测量学——从智力测量到构念效度",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1904年：斯皮尔曼分析任务表现的关联，提出一般因素。1951年：克龙巴赫发表反映测验内部结构的α系数。1955年：克龙巴赫与米尔阐述构念效度。2014年的Standards for Educational and Psychological Testing汇总测验解释、公平性与使用要求。",
+      "idea": "心理测量学研究无法直接观察的特征如何与任务或问卷回答相关联。斯皮尔曼表明协变可以通过统计方法研究，但因素是数据模式的模型，并非个人价值或全部智力的直接表达。信度关注测量的一致性；效度要求为分数的具体解释与使用提供论证和证据。克龙巴赫与米尔将此类论证联系到理论及预期关系的网络。",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "情绪调节——格罗斯的过程模型",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1998年：格罗斯发表认知重评与表达抑制的实验比较，以及介绍情绪调节过程模型的综述；2002年：进一步阐述认知与社会后果。",
+      "idea": "情绪调节包括影响何种情绪产生、何时产生，以及如何体验和表达情绪的尝试。格罗斯的过程模型区分情境选择或改变、注意分配、解释改变以及情绪激活后的反应调节。认知重评与表达抑制是后果不同的策略。模型描述可能的过程，而不是要求控制每一种情绪。",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "启发法与认知偏差",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "自20世纪70年代起。",
+      "idea": "特沃斯基与卡尼曼展示了可得性、代表性和锚定启发法如何在特定任务中产生系统性判断偏差。其他研究计划探讨简单启发法何时准确且具有适应性。",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "工作记忆——巴德利与希奇",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1974年：巴德利与希奇将工作记忆介绍为推理、语言等活动中临时储存和加工的系统。2000年：巴德利提出情景缓冲器。2012年：综述多成分模型及替代解释。",
+      "idea": "工作记忆指解决任务时使有限信息保持可用的过程。巴德利与希奇区分控制功能以及言语和视觉空间材料的子系统。模型是对单一被动短时储存观点的替代。后来提出情景缓冲器，以描述来自多个来源的信息如何暂时结合。",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "知觉——吉布森、预期与预测加工",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "19世纪60年代：亥姆霍兹发展知觉中的无意识推断思想。1979年：吉布森出版The Ecological Approach to Visual Perception，强调环境中的信息和直接知觉。自21世纪初：预测加工成为重要的模型家族。2020年：沃尔什及同事综述支持及与之冲突的神经生理研究。",
+      "idea": "感觉系统记录信号，但知觉还取决于信号之间的关系、既往经验、行动与环境。亥姆霍兹强调不确定条件下的解释；吉布森认为环境结构可直接提供行动所需信息，无须对所有体验进行内部重建。预测模型提出，大脑将预期与传入信息比较，并在两者不一致时更新模型。这些框架部分相互竞争，预测加工并不是单一已证实定律。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "日常心理学——海德、启发法与习惯",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958年：海德出版The Psychology of Interpersonal Relations，分析日常因果解释。1974年：特沃斯基与卡尼曼发表Judgment under Uncertainty。自20世纪90年代起，吉格伦泽等发展启发法生态理性研究。较新的研究将习惯视为对稳定情境线索的重复反应。",
+      "idea": "日常心理学研究人们如何自发解释他人行为并发展自己的日常惯例。海德指出，人们从个人与情境中寻找原因，但归因可能有误。特沃斯基与卡尼曼表明快速启发法可在特定任务中导致偏差；后续研究还强调，简单规则与环境匹配时可能有效。习惯不同于深思熟虑的选择：情境线索可以触发习得的行动。",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "压力与认知评价",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "尤其在20世纪60至80年代。",
+      "idea": "在拉扎勒斯与福尔克曼的交互模型中，压力和应对与对利害关系的评价（初级评价）、对感知行动机会的评价（次级评价）以及情境的实际要求有关。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "依恋理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958年：鲍尔比阐述儿童依恋理论；20世纪60年代：安斯沃思的实地研究；1969年7月：安斯沃思、贝尔与斯泰顿在ERIC存档的独立研究手稿中描述A/B/C及八个亚组，后来修订为1971年的书籍章节；1970年：安斯沃思与贝尔在Child Development发表行为分析；1978/1979年：安斯沃思、布莱哈尔、沃特斯与沃尔出版Patterns of Attachment（Erlbaum；目录年份不一致）；2015年：Classic Edition以新页码收录程序及编码附录。2002年：1978年著作的共同作者埃弗里特·沃特斯发布独立专业编码指南，包含原书节选、后续评论及独立相似度矩阵；它并非1970年的NAPS 00762文件。",
+      "idea": "鲍尔比（1958）将依恋描述为儿童寻求亲近的行为与照护者反应之间的互动。他明确指出，文中的母亲是实际提供照护的人，不一定是生母。他提出吮吸、依附身体、跟随、哭泣和微笑五个成分，这是一项理论假设。安斯沃思随后通过观察研究探索、分离和重聚，而非不可改变的儿童类型。鲍尔比在原文（1958，第370页）用单一主要依恋倾向（monotropy）描述依恋反应集中于某一照护者的模式，并指出该术语本身不能解释原因。这并不是依恋只能指向生母的主张。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "社会学习与自我效能感",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "自20世纪60年代起。",
+      "idea": "班杜拉的观察学习描述榜样如何在观察者尚未获得强化时影响学习。自我效能感指对自己完成特定行动能力的预期。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "自我决定理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "从德西1971年的动机实验，经20世纪80年代理论发展，到德西与瑞安2000年的综合论述。",
+      "idea": "自我决定理论区分活动本身是否有趣，以及人出于其他理由从事活动的原因。外在动机可能受控制，也可能内化并具有自我决定性。自主性、胜任感和关系联结是理论中的核心心理需要。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "记忆、提取练习与间隔练习",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "从1885年艾宾浩斯的记忆实验，到21世纪初关于提取与间隔练习的系统研究。",
+      "idea": "记忆涉及信息编码、保持和提取。艾宾浩斯证明记忆可以用实验研究；后续研究显示主动提取与分散练习可能有助于后续保持。反复阅读时觉得熟悉并不等于持久学习。",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "身份认同发展——埃里克森与马西亚",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1966年：马西亚发表基于访谈的身份认同状态研究。1968年：埃里克森出版Identity: Youth and Crisis，汇集身份认同与心理社会发展研究。自21世纪初起，纵向研究进一步揭示稳定性、探索与变化。",
+      "idea": "埃里克森将身份认同视为心理社会发展的核心问题，描述青春期身份认同与角色混乱的张力。马西亚尝试通过教育、职业与世界观等领域的探索和承诺开展实证研究。四种身份认同状态描述特定操作化下的模式，不是给个人贴上的永久标签。后续研究将身份认同视为由关系及生活事件塑造的过程。",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "社会认同理论",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "自20世纪70年代起。",
+      "idea": "社会认同理论研究社会分类与认同如何影响对内群体和外群体的判断；最小群体研究表明，即使没有长期竞争，分类也可能发挥作用。",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "从众与社会影响",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "尤其自20世纪50年代起。",
+      "idea": "即使任务看似简单，群体规范和感知到的社会压力也可能影响回答与决策。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "孤独感与归属感——魏斯、鲍迈斯特和利里",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1973年：罗伯特·魏斯出版Loneliness: The Experience of Emotional and Social Isolation。1995年：鲍迈斯特与利里发表关于归属需要的广泛理论与实证综述。21世纪20年代，世界卫生组织继续将社会联结、孤独和社会隔离作为公共卫生问题研究。",
+      "idea": "魏斯区分缺乏亲密关系所致的情感孤独与社会融入不足所致的社会孤独。鲍迈斯特与利里（1995）汇总支持人类普遍具有建立持久积极关系动机的研究。世界卫生组织区分主观孤独与可以通过实际社会联系描述的社会隔离。因此，联系众多仍可能感到孤独，而自主选择独处并不一定意味着孤独。",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "污名——戈夫曼、林克与费兰",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1963年：戈夫曼出版Stigma: Notes on the Management of Spoiled Identity；2001年：林克与费兰提出将标签、刻板印象、分隔、地位丧失和歧视与权力联系起来的模型。",
+      "idea": "戈夫曼研究人们如何在与他人互动中处理受到社会贬损的身份。林克与费兰扩展了分析：在权力不平等条件下，标签、刻板印象、社会分隔、地位丧失和歧视共同作用而产生污名。因此需要区分公众污名、个人内化污名以及造成排斥的制度安排。",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "集体危机——从林德曼到7月22日相关研究",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944年：林德曼发表急性哀伤的临床观察研究，属于早期灾害与危机研究史。2007年：霍布福尔及国际研究小组综合灾害与大规模暴力后的心理社会支持原则。2011年7月22日：奥斯陆与于特岛发生恐怖袭击。NKVTS后续多轮访谈研究反应、支持和服务需要如何随时间变化。",
+      "idea": "集体危机是共同的历史事件，并非单一共同心理反应。灾害可以同时影响物理安全、家庭、就业、社会信任与服务。林德曼的早期工作属于有限的临床观察传统，霍布福尔及同事后来提出广泛的心理社会支持原则。7月22日后NKVTS重复研究说明应在分析中区分暴露、社会支持、支持需要、回忆与时间变化。纪念中心记录历史，并不评估访客的健康。",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "心理韧性与保护性因素",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1955年：建立由698名儿童组成的考艾岛出生队列；1968年：沃纳、比尔曼及同事发表对866名十岁儿童的独立追踪研究，包含1955年出生者和1956年的独立样本；1982年：沃纳与史密斯出版Vulnerable, but Invincible（儿童期与青春期）；1989年：该书重印，沃纳另文报告追踪至32岁；1992年：两人出版Overcoming the Odds（成年随访的独立著作）；1993年：沃纳汇总成年轨迹及分析；2001年：马斯滕发表Ordinary Magic。",
+      "idea": "心理韧性指重大逆境下的适应过程，通过发展轨迹和资源、关系与社会的相互作用进行研究。沃纳与史密斯的考艾岛研究推动了纵向研究传统。沃纳（1993）描述发展结果在不同生命阶段如何改变；马斯滕后来强调普通的保护性发展系统，而非固定的先天特质。心理韧性须联系明确的风险、时期和适应标准理解。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "危机后的安全——霍布福尔与心理急救",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007年：霍布福尔及国际专家小组发表灾害后早期和中期支持的五项原则。2011年：世界卫生组织及伙伴发布Psychological First Aid: Guide for Field Workers。2011年7月22日后，挪威研究还考察主动联系支持、服务可及性和未满足的需要。",
+      "idea": "安全包括可测量的多个条件：实际免受危险保护、感知安全、可获得的信息、基本需要的帮助以及服务的可信赖程度。霍布福尔等讨论五项原则：安全、安抚、个人与集体效能、社会联结和希望。心理急救是一种人道而务实的支持：不施压地倾听、明确具体需要并帮助联系适当援助。它不是特定心理治疗，也不能保证安全或迅速恢复。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "暴力与困境——强制控制与持续暴露",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007年：斯塔克出版Coercive Control，系统阐述亲密关系中隔离、威胁、行动自由受限及控制的模式视角。较新的挪威NKVTS研究考察关系破裂后持续的暴力，以及正式结束关系后仍然存在的困境和安全忧虑。",
+      "idea": "暴力负担不能仅理解为孤立身体事件的集合。斯塔克的强制控制概念揭示随时间形成的威胁、隔离、资源控制和行动自由丧失模式。持续暴力研究区分正式分离与有害或控制行为实际停止。心理影响随暴露程度、可用支持和物质安全而变化。责任归于行为及施暴者，而非受影响者的反应。",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "哀伤——从阶段模型到双过程模型",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1969年：库布勒-罗斯基于与临终患者的谈话出版On Death and Dying；1999年：斯特罗贝与舒特发表丧亲应对的双过程模型；2010年：研究者讨论后续实证证据及进一步检验。",
+      "idea": "哀伤并非必须按固定阶段推进。库布勒-罗斯主要根据关于死亡和重大丧失的谈话描述可能的反应；如果把流行的五阶段说法当成普遍时间表，就会产生误导。双过程模型描述人如何在面向丧失的活动（如思念、回忆）与面向恢复的任务（如建立新惯例与角色）之间交替。",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "认知治疗与认知行为治疗",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "20世纪50年代：埃利斯的理性情绪取向；1963年：贝克论述抑郁中的认知歪曲；1977年：拉什、贝克、科瓦奇与霍隆发表早期受控治疗比较，N=41（认知治疗19人，丙米嗪22人）；1979年：Cognitive Therapy of Depression；1981年1月：科瓦奇等报告12周治疗后一年随访；1981年9月：拉什等采用交叉滞后面板分析考察治疗第1–4周认知、情感与身体变化的时间顺序；1982年7月：拉什、贝克、科瓦奇、魏森伯格和霍隆发表约11周内绝望感和自我概念的独立比较，N=35；2023年：大型认知行为治疗荟萃分析。",
+      "idea": "1963年，贝克研究50名抑郁患者和31名非抑郁精神科对照患者的临床访谈，描述负性自我评价、自责和认知歪曲等模式，并提出抑郁情感的认知解释。材料未确立思想与感受之间的因果方向。埃利斯自20世纪50年代起发展独立的理性情绪传统。当代认知行为治疗包含不同认知及行为干预。历史理论论文或观察到的思维模式本身不能证明因果机制或临床治疗效果。",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "精神病学机构史——高斯塔德、迪克马克和温德伦",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1848年：挪威通过管理精神疾病和建立精神病院的法律。1855年：高斯塔德作为挪威第一座专门建造的精神病院开放。1905年：迪克马克作为克里斯蒂安尼亚市立医院开放。1926年：温德伦大学精神科诊所开放。此后治疗方法、法律框架及支持服务组织发生变化。",
+      "idea": "精神病学史描述医疗、建筑、行政、患者生活条件和决策权的分配。历史精神病院形成于新治疗理想与公共控制密切联系的时期。高斯塔德、迪克马克和温德伦展示机构建筑与功能如何改变。现代基于权利和社区的服务代表不同组织模式，但不能据此认为所有机构、患者体验或历史时期都相同。本卡关注机构与学科历史，不是人格心理理论。",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "生物—心理—社会模型",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "自1977年起。",
+      "idea": "恩格尔的生物—心理—社会模型是综合性医学视角，将生物、心理和社会条件结合考虑。它是提出问题与分析的框架，而非单一经过检验的因果定律。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "治疗与照护——从护理关系到协调服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1952年：佩普劳出版Interpersonal Relations in Nursing，使患者与护士互动成为专业研究对象。1977年：恩格尔在Science提出生物—心理—社会模型。2021年：世界卫生组织描述以人为中心、基于权利与社区的精神卫生服务。挪威修订后的国家患者照护路径于2025年1月开始使用。",
+      "idea": "治疗通常具有明确专业目标与方法，而照护还涵盖尊重、实际帮助与连续性。佩普劳关注护理关系，而不是某种心理治疗效果。恩格尔试图把医学理解扩展到生物、心理和社会条件。现代患者路径将随访与明确责任和服务间转接相联系。但记录完善的路径本身不能显示照护体验如何。",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "危机干预——从林德曼和卡普兰到现代危机服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944年：林德曼在临床研究中描述急性哀伤反应。1964年：卡普兰出版Principles of Preventive Psychiatry，将危机支持置于预防性、社区导向的精神病学中。2007年：霍布福尔及同事总结大规模创伤事件后支持的五项原则。2011年：世界卫生组织发布心理急救指南。2021年：发布以人为中心的危机服务独立指南。",
+      "idea": "危机干预既不是单一治疗，也不是诊断。历史上，该领域从描述哀伤与心理负担转向有组织的情境特定援助及服务间责任分配。林德曼的临床材料、卡普兰的预防计划和后来的国际指南必须区分。实际支持、专业风险评估与心理治疗有不同目的；事件本身不能确定个人反应。",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "患者角色与参与——从病人角色到共同决策",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1951年：帕森斯从社会学角度描述疾病与医生角色。1997年：查尔斯、加夫尼与惠兰分析医疗会面中共同决策所需条件。1999年：进一步发展适用于不同决策情境的模型。2021年：世界卫生组织发布以人为中心、基于权利的精神卫生服务指南。挪威患者权利强调信息与参与。",
+      "idea": "历史上患者可能主要被描述为专业判断的接受者。后来的共同决策理论询问知识、选择与个人目标如何共享。患者体验是了解服务如何被体验的重要信息来源，而受控有效性研究回答不同问题。签署计划并不一定说明参与是真实的。",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "治疗联盟——罗杰斯、博尔丁与治疗关系",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1957年：罗杰斯发表治疗性人格改变条件的理论论文。1979年：博尔丁以目标、任务与关系纽带描述工作联盟。2018年：弗吕基格及同事发表295项独立研究的荟萃分析，涉及面对面及互联网治疗中的联盟与结局。现代有指导的网络治疗扩展了治疗接触的实际场景。",
+      "idea": "治疗联盟描述临床专业人员与来访者的合作，而不只是彼此投缘的感觉。罗杰斯讨论共情、接纳与治疗师真诚性；博尔丁区分目标、任务与关系纽带上的一致。联盟可以由来访者、治疗师或观察者描述。物理空间、数字接触、隐私及专业角色塑造情境，但本身无法揭示关系如何被体验。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

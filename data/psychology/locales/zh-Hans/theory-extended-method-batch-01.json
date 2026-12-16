@@ -1,0 +1,568 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_method_and_limit",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "诊断分类——克雷佩林、DSM 与 ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "学科史研究者分析分类的不同版本、有日期的定义、临床记录背景以及公开发表的修订理由。临床研究分别考察评估者的一致性和所评估内容的效度。世界卫生组织ICD-11临床要求适用于合格专业人员的评估，而非在应用程序或教学场景中对人作出草率判断的工具。",
+      "limit": "诊断编码不能证明特定生物学原因或人与人之间的自然界限。评估者高度一致不等于有效。照片、单一事件或简短教学练习并不包含临床诊断所需信息。比较类别之前必须明确历史变化发生的时间。",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "精神分析",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "布洛伊尔与弗洛伊德的早期分析依据经过选择的临床病例及解释，未采用随机分配或独立对照组。他们在原著序言中解释，患者身份可能被识别的顾虑影响了可发表病例的选择。相比之下，当代心理动力学治疗通过临床试验和系统综述进行研究；治疗结局不能直接检验弗洛伊德历史性的机制主张。",
+      "limit": "在Studien über Hysterie（1895）序言中，两位作者说明病例来自私人诊疗实践，身份识别的伦理顾虑使他们不能发表所有认为重要的观察。这限制了病例选择和独立验证。Leichsenring等（2023）发现证据支持当代心理动力学治疗某些成人精神障碍，但也指出部分试验陈旧或质量较弱，诊断群体混杂。治疗有效性不证实弗洛伊德最初对梦及冲突的解释。",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "行为主义与操作性学习",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "受控学习实验、系统观察和行为频率测量。",
+      "limit": "实验学习原理可以描述特定条件下的行为，但本身不能提供主观体验、生物倾向或社会情境的全部信息；推广应用需要进一步研究。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "意识——从詹姆斯到全局工作空间",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "在掩蔽和短暂刺激呈现实验中，研究者比较相同信息变得可报告或仍未被检测到的试次，记录反应、准确率、反应时间与神经信号来检验意识通达假设。巴尔斯1988年的著作提出理论，德阿纳与尚热随后综合实验与神经生理发现。自我报告和脑活动图像都不应与对主观体验的完整解释混淆。",
+      "limit": "报告需要注意、语言或行动，不能自动等同于全部意识体验。全局工作空间理论与其他意识理论竞争；特定任务的实验室发现不能确定哪种理论解释所有意识状态。没有反应或单一测量不足以主张一个人没有体验。",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "认知心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "反应时间实验、记忆与注意任务，以及明确的加工模型与数据的比较；心理表征是通过间接方法研究的理论实体。",
+      "limit": "加工模型与实验任务的拟合不能证明它是唯一可能的机制或描述某人的全部思维。必须检验不同任务和竞争模型。",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "人本主义心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "概念与思想史分析、质性描述，以及关系和动机研究。罗杰斯提出的治疗改变条件属于假设，须与后续实证结局研究区分。",
+      "limit": "罗杰斯1957年的六项条件是关于治疗改变的理论主张，不证明这些条件总是充分。马斯洛1943年的需要层次同样没有确立人人遵循的实证普遍顺序。成长等概念需要操作化。",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "五因素人格模型（大五人格）",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "对人格描述与问卷数据进行因素分析，检验信度、构念效度、不同报告者之间的差异，以及特质结构能否在不同样本中复现。",
+      "limit": "特质是统计描述。得分不是诊断，也不能单独解释具体情境中的行为。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "心理测量学——从智力测量到构念效度",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "斯皮尔曼比较不同任务的表现指标并分析其相关性。克龙巴赫（1951）分析测验项目间的关系，说明α系数与内部结构的联系；该文发展统计方法，并未通过实验验证所有问卷。克龙巴赫与米尔（1955）讨论主张测验测量某理论构念所需的实证支持。现代测验标准要求考虑目的、样本、误差、公平性及潜在后果。",
+      "limit": "即使量表没有测到所声称的构念，α也可能很高；α本身不证明单维性。斯皮尔曼的一般因素对协变建模，不能解决关于学习、文化、遗传或能力评估方式的争论。应用程序的简短练习回答不能用于临床、教育或个体诊断及排名。",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "情绪调节——格罗斯的过程模型",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "格罗斯（1998）向120名参与者播放可能诱发厌恶的影片片段。参与者被要求重新评价情境、隐藏情绪表达或在无特殊指令下观看。研究者记录自述体验、可观察表达和生理反应。同年发表的过程模型是不同研究方向的理论整合。因此，短暂实验室任务与综述提供不同类型的证据。",
+      "limit": "在实验室中，重评减少了自述厌恶；表达抑制减少了可观察表达，但增加了交感神经激活。这些发现涉及特定实验条件，不意味着隐藏表达总是有害或重评在所有情绪、年龄及文化中最好。情感的神经指标不能用于个人诊断，也不能从单一脑区直接读取某种情绪。",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "启发法与认知偏差",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "采用明确规范模型、锚定数值或替代表述的受控判断与决策实验；结果须结合测量信度与实际决策环境考虑。",
+      "limit": "锚定和框架效应取决于任务、样本与决策环境。群体研究中的系统偏差不能作为给个人观点贴上非理性标签或假定简单启发法总是错误的理由。",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "工作记忆——巴德利与希奇",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "巴德利与希奇（1974）使用并行任务实验，研究增加记忆负荷是否以相同方式影响推理、语言理解与学习。比较不同负荷下的表现提供有关子过程的间接证据，而非直接观察大脑中的独立区域。2000年提出的缓冲器是旨在解释原模型难以处理现象的理论扩展。较新的综述评估竞争模型和不同任务的结果。",
+      "limit": "多成分模型并非彼此独立、固定脑区的解剖图。单一双任务表现不佳可能来自指令、既往知识、视觉、语言或负荷，并不单独表明一般记忆能力弱。子系统及中央控制是有竞争性解释的理论构念；一次实验的协变不能确定模型的全部细节。",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "知觉——吉布森、预期与预测加工",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "知觉研究采用视觉歧义、受控视觉刺激、注意操纵、反应测量及神经生理记录等方法。生态取向考察与环境实际互动中的信息。预测模型通过操纵预期并记录可能的误差与预测信号得到更具体检验。沃尔什等（2020）评估神经生理资料是否真正将这类模型与前馈解释及适应区分开。",
+      "limit": "预期影响知觉并不证明所有知觉由相同预测机制驱动。对意外刺激的反应可能源自预测误差以外的因素。歧义图形与实验室任务不能单独确定某个具体的人是否准确判断现实。吉布森与亥姆霍兹的取向预测不同机制，均须结合任务和环境特定资料评估。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "日常心理学——海德、启发法与习惯",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "归因研究改变观察者获得的关于某人情境的信息，并测量他们对行为原因的解释。决策研究先明确刺激、选项与相关规范，再评估启发法是否有用或容易出错。习惯研究考察重复练习及使行动容易发生的情境。任何单一简短测验都不能确定个体行为原因或人格特质。",
+      "limit": "合理的行为解释不一定是经过检验的因果假设。启发法并非总是偏差，习惯也不是不可改变的特征。一次迟到或选择不足以给人贴上懒惰、操控或冲动的标签。应将记忆、情境、备选行动与观察到的行为同动机假设区分。",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "压力与认知评价",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "日记与问卷研究，以及对同一个体内部情境评价、应对策略与结果关联的分析；关联并不自动确立因果效应。",
+      "limit": "评价模型不替代压力生理学研究，也不意味着逆境只是一个想法。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "依恋理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "鲍尔比1958年的文章依据临床、动物行为学和观察论证发展理论，而非受控结局试验。安斯沃思、贝尔与斯泰顿1969年7月原始手稿（ERIC ED056742，尤其印刷页4–8及26–27）已经描述主要A/B/C组和八个亚组，主要根据重聚行为编码。其中明确指出56名儿童只有23名有可与实验室分类比较的长期家庭观察，其余33名在实验室分析。这不是另一批56名儿童的新研究，也不是独立存档的NAPS 00762手册。安斯沃思与贝尔（1970）研究56名49–51周龄白人中产阶级儿童，23名来自此前纵向研究，33名来自另一项目。采用八个标准化在场、分离及重聚环节。观察资料按不同指标编码；信度计算使用4、8、14个案例的子样本。原文（1970，第54–56页）用4个案例进行观察者共同复核，随机选8个进行频率编码，14个进行社会互动行为评分。该研究报告五种七点评分量表，并明确引用存档文件NAPS 00762作为完整程序与编码说明。后来的Patterns of Attachment有可识别的编码附录（2015版：附录I第316页，给母亲的指令；II第319页，频率编码；III第336页，社会互动评分）。1978和2015年序言已在Classic Edition的148页节选中查阅，但相关附录全文及其与NAPS 00762的对应关系尚未验证。原序言（1978，第xli、xliv页）说明陌生情境不是随机实验：所有儿童按相同顺序经历各环节。书中方法章节描述多个子样本的106名婴儿，并非仅1970年论文的56名；编码区分行为频率、互动行为评分与依恋分类。石溪大学公开的沃特斯18页编码指南（引用Waters 2002）重刊原材料并补充后续经验，描述第5及第8重聚环节的四项核心七点评分：寻求亲近、保持接触、回避和抗拒；仍需考虑全部八个环节。指南要求可反复查看关键行为序列的视频、专门培训及与有经验编码者的一致性记录。这四项量表并不等同于1970年文章的全部五项社会行为指标。直接查阅鲍尔比原始印刷论文的24页复制件（1958，第350–373页）表明，他比较四种已有解释模型后才提出相互作用的先天行为成分。这是基于临床报告、动物行为学与婴儿观察的论证性理论综合，没有单独报告的随机婴儿样本、新测量表或效应分析。",
+      "limit": "陌生情境是研究程序，不是诊断或全面照护评价。1978年序言（第xli页）指出这是标准化观察，而非随机干预或控制顺序效应的实验。第xliii–xliv页还强调该程序可能不适合其他文化或家庭中的儿童，不应迫使担忧或不愿参与的父母参加。书中106名婴儿的总样本不能与1970年文章N=56或家庭观察比较N=23混淆。1969年手稿印刷页26–27拒绝沿单一强弱尺度对A/B/C排序，强调独立重复、统一操作定义及其他年龄和文化中的检验。后续著作附录I–III已通过书目识别，但内容未核查，也未与NAPS 00762比较。原NAPS 00762编码材料仍未阅读；存档论文或手稿并非这一组指令。1970年样本仅56名白人中产阶级儿童，部分观察者或评分信度估计仅基于4、8或14个案例；高信度相关不能自动证明跨家庭和文化的效度。作者在第64–65页指出短期观察可能误导，并警告过早量化依恋强度。独立同期编码手册NAPS 00762已识别但未取得，因此论文不能确立适用于所有儿童的普遍诊断分数或标准分类。Opie等（2021）发现群体层面稳定性有限：安全/不安全r=0.28（95% CI 0.21–0.35），四分类κ=0.23（95% CI 0.17–0.29），并有发表偏倚迹象。这不是可靠的个体预后。沃特斯2002年指南（第1、11页）允许在记录或程序受干扰或不足时不作分类，决策不能只依据一种反应。D类（紊乱型依恋）明确为后续增补，不属于安斯沃思原A/B/C系统。这是共同作者后来的方法评论和节选，并非重建原NAPS手册或个人诊断证据。鲍尔比（1958，第365–366页）强调动物行为学模型仍是待检验的研究提议；monotropy是描述性概念，没有声称解释因果（第370页）。关于一个偏好照护者的历史假设并不证明儿童只能依恋生母，亦不能依据一次测验决定居住或探视安排。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "社会学习与自我效能感",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "班杜拉1961年的榜样实验在特定条件下研究儿童对特定成人榜样的模仿。自我效能感后来被阐述为独立理论概念（1977），需要任务特定测量；这两项贡献不能视为同一实验。",
+      "limit": "实验室模仿发现不能证明儿童在其他情境自动复制所观察的行为。自我效能感取决于任务、经验与情境，不是一般人格特质。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "自我决定理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "德西1971年的实验比较特定任务中的奖励条件。后续理论发展、问卷研究与荟萃分析研究动机形式、感知到的心理需要支持及教育结果。荟萃分析中的协变不能自动确立某个课堂的因果效应。",
+      "limit": "自主性意味着感知到自己拥有行动的决定权，而非没有教师指导或规则。理论并不意味着所有奖励有害或所有学生反应相同。在迁移结果之前须考虑动机测量、学习环境、发展、情境和替代解释。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "记忆、提取练习与间隔练习",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "艾宾浩斯发展了系统记忆实验。罗迪格与卡皮克（2006）比较反复阅读和提取测试，随后在不同时间进行评估。塞佩达等（2006）在定量研究综合中考察间隔练习。实验、综合研究及向课堂迁移具有不同证据要求。",
+      "limit": "练习后立即表现良好不等于长期保持。提取练习的效果随任务、既往知识、反馈及后续评估时间而变化。间隔练习也没有单一普遍最佳间隔。文本或词汇实验不能自动推广至全部技能或学生能力。",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "身份认同发展——埃里克森与马西亚",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "马西亚（1966）对86名男性学生进行个别访谈，按危机或探索与承诺标准分组回答，并研究与任务、目标及态度的联系。样本不支持有关性别、文化或生命历程的普遍定律。埃里克森的著作是理论和历史综合，而非纵向实验。近期综述综合追踪研究，探讨稳定及变化的身份认同过程。",
+      "limit": "身份认同状态不是诊断、人格类型或终身标签。马西亚原始样本范围狭窄，指标涉及职业、意识形态等领域，并非整个身份认同。文化、社会角色、关系和生活事件都可能改变发展轨迹；埃里克森阶段理论不应理解为所有人都遵循的固定时间表。",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "社会认同理论",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "最小群体实验研究任意分类如何影响内群体与外群体之间的奖励分配。实地研究与调查在其他情境检验群体认同和规范；推广须独立实证验证。",
+      "limit": "群体效应取决于情境；群体过程理论不能使针对个人的刻板印象合理化。",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "从众与社会影响",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "阿希式实验测量面对意见一致的多数人时的回答。邦德与史密斯（1996）综合17国133组可比任务，考察时间和文化差异；这些不是所有形式的服从或社会影响。",
+      "limit": "阿希经典结果不是固定的普遍从众比例。阿希式任务的荟萃分析展示不同国家与时期的差异；群体发现不能描述具体个人。",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "孤独感与归属感——魏斯、鲍迈斯特和利里",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "魏斯结合关系分析与社会学描述隔离形式。鲍迈斯特与利里在理论综述中评估多个研究领域的结果，而不是用一次实验检验普遍定律。当代研究分别测量主观孤独、网络规模、支持与关系质量。干预研究除参与情况之外，还必须考察体验的变化。",
+      "limit": "朋友数量本身不能揭示归属体验。社会测量受文化、期待、措辞和时间影响。孤独与健康的关联不能自动归为单一原因，也不能未经评价便假定聚会场所对所有人有益。独处、表情或照片不能证明孤独。",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "污名——戈夫曼、林克与费兰",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "戈夫曼1963年的著作是关于互动与分类的社会学解释分析，并非受控实验。林克与费兰（2001）综述研究并细化概念模型。后续结构性污名研究分别分析态度、歧视与规则。不同数据不能混淆；模型应使用特定指标与社会情境检验。",
+      "limit": "理论框架不能证明每种刻板印象都造成实际歧视，或某人已经内化污名。诊断既可能提供获得帮助的机会，也可能引发负面观念，情境至关重要。污名不等同于诊断、社会偏离或任何意见分歧；群体模式不能自动应用到个体。",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "集体危机——从林德曼到7月22日相关研究",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "历史文献分析区分有记录的事件、当时的评价及后来回忆。纵向研究比较不同时点的访谈和测量；样本应说明响应率、流失情况、量表及实际参与者。霍布福尔等（2007）的五项原则基于研究综合与国际专家共识，而非一次证明全部干预的随机试验。NKVTS于特岛研究考察群体模式，并非个人诊断。",
+      "limit": "林德曼1944年的观察不是所有创伤轨迹的普遍模型。受同一事件影响的人可能有非常不同的经历；均值或比例不是个人预后。纪念场所、新闻档案与叙述是历史记录，不是临床测量。获得服务不等于需要得到满足，没有获得帮助也不能证明没有痛苦。",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "心理韧性与保护性因素",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "沃纳与史密斯的考艾岛纵向队列起始于1955年出生的698名儿童。沃纳、比尔曼等较早的研究（1968）分析866名十岁儿童；原出版商摘要说明其中包括1955年出生者及1956年出生的独立样本。因此这与698名原始出生队列是不同的分析样本。沃纳1989年的同期研究报告（Scientific American，第106页）区分1954–1956年的2203例登记妊娠、240例胎儿死亡与1963例活产；698专指1955年出生儿童。第110页报告自1985年开始寻找参与者后，研究者找到545名队列成员，包括先前被划为有韧性的72名高风险儿童中的62名。沃纳（1993，第504–507页）描述定义明确的201名高风险儿童，其中72名具有良好发展轨迹。从出生追踪至1、2、10、18和32岁，采用成人半结构化访谈与公共记录。沃纳（1993，第505–506页）用参与者对工作、关系和幸福感的评价及社区记录对成年适应进行操作化。这是历史复合结局指标，并非普遍韧性量表。第508–510页还描述早期条件、支持与适应关系的潜变量路径分析，引用属于PLS潜变量建模传统的Lohmöller（1984）。引用识别方法家族，但不能确定考艾岛模型的估计量、控制指标或参数。1982年原著不涵盖32岁结果；详细路径图指向沃纳与史密斯（1992）。康奈尔大学出版社描述1992年书中成年调查有505人，但不能自动视为每次评估中的存活或受访人数。研究是观察性的，而非随机干预试验。相较之下，Zalta等（2021）研究经历创伤的成人中支持与PTSD的关联。",
+      "limit": "考艾岛研究中，698指1955年出生队列（1968年十岁分析包括1955年与选定1956年出生者共866人），201指明确的高风险组，72指该组内有韧性的儿童；72/698并非研究中有韧性儿童的比例。沃纳（1993）报告成年随访数据覆盖高风险有韧性组的88%、青少年母亲的90%及先前有严重问题的高风险青年80%；这是特定亚组比例，不是整个队列的随访率。路径分析是观察性的，不能分离支持、气质或学校的因果作用。若无沃纳与史密斯（1992）附录I全文，无法验证PLS实现、模型拟合、模型选择、缺失数据处理或路径系数。沃纳（1993，第513–514页）强调轨迹并非经过评价的干预所致，文化相关的童年条件限制推广。必须考虑流失、风险和结局标准以及潜在混杂因素。成功成年适应标准也把有记录的违法行为、未履行抚养义务、物质使用问题及精神障碍视为不利结局（1993，第506页）。这些指标测量效度各异，受历史制度和价值观影响，不能用于诊断、排名或预测个人韧性。1992年著作出版社介绍505名成人；美国国家医学图书馆目录将614标为出生人数，而沃纳1993年原文报告698名出生儿童。二手学位论文称614名存活、505名随访，但原书方法章节尚未证实。从这些数字无法确定总保留率或死亡数。沃纳同期文章（1989，第110页）报告较早成人随访找到545人，并不一定等于1992年分析的505名成人，也未提供完整流失说明。Zalta等（2021）：成人支持与PTSD横断面相关r=−0.27，纵向r=−0.25，异质性高；不是儿童韧性的因果证据。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "危机后的安全——霍布福尔与心理急救",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "服务研究可以区分实际身体风险、自述安全感、信息可预期的体验及帮助是否真正到达。指标须分别研究。霍布福尔2007年框架依据关于一般原则的综述与共识，而非每项原则的随机检验。世界卫生组织2011年指南提供规范性实践指导；7月22日后NKVTS研究报告具体主动联系及未满足需要。",
+      "limit": "礼貌沟通不能代替实际安全或可用服务。即使观察到的风险降低，人仍可能感到不安全，反之亦然。心理急救不能与创伤暴露治疗、强制性心理复盘或个人诊断混淆。指南不能证明某一干预对所有受影响者有效。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "暴力与困境——强制控制与持续暴露",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "研究者必须分别记录有日期的事件、可能反复的模式、安全条件和可用服务。斯塔克2007年的著作是涉及病例及制度分析的实证与理论工作；其框架不是个案的自动证据规则。NKVTS通过健康与生活质量研究持续暴力，世界卫生组织来源将逆境置于更广泛的安全与服务背景中。模式分析需要有记录的来源和替代解释。",
+      "limit": "强制控制概念不能用于直接宣布某个具体的人为施暴者；不存在某种伤害不能证明没有其他伤害。沉默、警觉或愤怒等行为不具特异性，不能证明暴露、诊断或责任。心理健康分析不能取代紧急保护、调查或法律证据评价。不能声称所有受影响者具有相同反应或预后。",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "哀伤——从阶段模型到双过程模型",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "库布勒-罗斯1969年著作来自质性谈话，具有历史重要性，但未确立丧亲者普遍时间表。斯特罗贝与舒特（1999）综述早期哀伤和应对文献提出理论模型，后续工作讨论支持及挑战模型的实证结果。检验需要时间追踪、文化特定研究，以及区分与丧失有关的哀伤和创伤反应。",
+      "limit": "双过程模型是一个框架，不能证明每个人都必须以特定方式交替。反应随关系、文化和丧失情境而显著不同。普通哀伤不自动构成精神障碍；持续严重困难需要独立临床评估。教学情境不能用于评判或排列真实丧亲者。",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "认知治疗与认知行为治疗",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "贝克（1963）比较50名抑郁患者（16男、34女，18–48岁）与31名非抑郁精神科对照患者。资料主要来自其心理治疗和精神分析期间的手写记录，包括患者回顾性陈述。这是临床观察研究，不是随机治疗试验。科瓦奇等（1981）研究44名成人抑郁患者接受12周认知治疗或丙米嗪；35名完成方案者参与自然情境的一年随访。Cuijpers等（2023）分析409项随机抑郁试验。拉什、科瓦奇、贝克、魏森伯格与霍隆的另一项原始研究（1981，Journal of Affective Disorders 3:221–229）考察35名接受认知治疗或丙米嗪的患者，采用交叉滞后面板分析评估治疗第1–4周自我概念、绝望、心境、动机及植物神经性症状改变的时间顺序。这分析治疗中可能机制，不是科瓦奇等的自然一年随访设计。拉什、贝克、科瓦奇与霍隆1977年原文（Cognitive Therapy and Research 1(1):17–37）报告41人，分配19/22。入组时详细评估110名申请者，纳入41人（第22–23页）。分配被描述为随机，但受治疗师可用性限制且在完整临床评估前进行（第23页）。评估者未设盲；接触强度不同（认知治疗最多20次50分钟会谈，药物咨询最多12次约20分钟会谈，第24页）。原文（第25页）显示认知组19人中18人、丙米嗪组22人中14人完成治疗，共32人。然而科瓦奇等（1981，出版商原始摘要）报告44人开始、35人完成并进行一年随访。没有招募和排除的记录联系，就不能将41/32和44/35视为完全相同的起始与完成样本。拉什、贝克、科瓦奇、魏森伯格与霍隆（1982，American Journal of Psychiatry 139:862–866）在原始出版商摘要中报告35名非精神病性单相抑郁患者约11周的认知治疗与丙米嗪比较，以绝望与自我概念为核心结局。这是同一研究团队第三篇独立分析发表，区别于1981年的一年结局和症状顺序研究。1977年原文中认知治疗完成者在10.90周内平均15.3次会谈，药物完成者治疗10.86周，每周咨询更短。历史丙米嗪方案规定调整剂量及最后两周逐步减量（第24页）；这是计划而非个体实际剂量，不是处方指导。认知治疗会谈有录音，治疗师每周接受督导，选定录音独立检查手册依从性（第25页）；不能替代设盲结局评估。",
+      "limit": "贝克（1963）的临床样本社会范围狭窄，主要为中上阶层心理治疗患者。他本人指出手写治疗记录存在偏倚和影响风险；思想内容差异不能确立思想导致抑郁。Cuijpers等（2023）发现认知行为治疗与对照相比g=0.79，但异质性高（I²=85%），低偏倚风险研究效应较小（g=0.60），调整发表偏倚后g=0.47。与其他心理治疗的差异很小（g=0.06），主分析统计显著但大多数敏感性分析不稳健。科瓦奇等（1981）小型试验仅44人中的35人进入一年随访；一项自述差异显著，其他组间差异不显著。这些结果不能确立普遍有效性或History Go提供治疗。拉什等（1981）报告认知治疗患者的绝望、自我概念和心境变化通常先于动机与身体症状变化。他们认为与认知机制假设相符但不是证明，明确要求安慰剂或等待名单对照。两项1981年研究均提及35人；未经全文与招募流程表核查，不能确认完全相同子样本。1977年论文中认知组19人中1人退出，丙米嗪组22人中8人退出；抑郁得分差异须结合不同流失、未设盲评估与不等接触解释。作者在第32–35页讨论这些潜在偏倚。1977年N=41，科瓦奇等1981年N=44；未记录是否同一完整招募样本，不能自动视为三个新患者或特定流失。两报告起始与完成均相差9人，不证明流失原因或参与者身份相同。1977年分组完成数18和14；1981年分组起始与完成数无法从摘要验证。1982年原始摘要报告认知治疗比丙米嗪更大程度改善绝望及更广泛改善自我概念。即使与两篇1981年论文同为N=35，患者重叠仍未证实。原始组别人数、选择、结局变异、流失处理和测量模型未在全文核查；统计差异不证明思想改变是独立因果机制。拉什等（1977）在终点分析中将早期退出者最后记录的抑郁分数前移，各量表有效测量人数不同。报告约三、六个月追踪38人，须与32名治疗完成者及后续35人样本区分。1977年原文丙米嗪停药与12周结局评估最后部分重合。第27页研究者指出药物组平均BDI从第10周至12周增加2.43，主要因一例恶化，并询问减量是否影响轨迹。这是药物比较的具体不确定性，不是减量造成差异的证据。基于手册的督导和录音提供一定治疗完整性支持，但不消除接触强度不等、评估者未设盲或不同流失。",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ],
+      "translation_note": "历史药物剂量方案以摘要呈现，并非处方指导；档案细节请参见原始来源。"
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "精神病学机构史——高斯塔德、迪克马克和温德伦",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "利用建筑史、法律文本、档案资料、博物馆物件和有日期的来源研究历史背景中的机构。Oslo byleksikon记录高斯塔德1855年开放，迪克马克博物馆展示1905年起的运行，温德伦历史与1926年起的大学教学相关。世界卫生组织指南作为服务组织的规范建议分析，而非每项改革效果的实证证据。机构档案须辅以患者视角及独立研究。",
+      "limit": "建筑或法律显示计划或规范的内容，并不一定说明每名患者得到怎样的治疗或体验。历史治疗不应被当成当前标准。可以在教学中描述法律权利而不裁定个案强制措施是否合法。机构历史模型不能诊断个人或未经记录给患者归属特定经历。",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "生物—心理—社会模型",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "跨学科评估与测量具体生物、心理、社会变量的研究；在实证检验前，须将框架转化成可检验假设。",
+      "limit": "恩格尔1977年原文提出综合研究和临床框架，而非三类因素因果影响的已证实分配。每个具体因果或治疗主张需要独立资料与明确模型检验。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "治疗与照护——从护理关系到协调服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "学科史比较佩普劳1952年理论、恩格尔1977年纲领性文章及后续服务组织。实际实践研究必须明确谁提供何种帮助、连续性、合作中断、患者体验及可测结局。世界卫生组织指南和挪威患者路径描述推荐框架，而非每种照护形式的随机结局研究。",
+      "limit": "护理理论不能视为所有患者改善的已证实原因。治疗与照护有重叠但不可互换，善意也不能证明质量。法律责任、专业实践和体验到的尊严需分别评估。本卡不提供个人治疗建议，也不裁定强制措施合法性。",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "危机干预——从林德曼和卡普兰到现代危机服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "比较原始发表日期及每种来源提供的知识类型：林德曼的临床观察、卡普兰的专业计划、霍布福尔的研究综合与专家共识、世界卫生组织的规范指南。服务评估需要安全、可及性、同意、实际帮助、转介、流失及时间轨迹的独立资料。描述联系路径并非个人临床分诊。",
+      "limit": "危机概念或发表的原则均不构成个人诊断或所有人需要什么的规则。标准化强制情绪处理不能等同于心理急救。短期联系指标不能确立长期效果。世界卫生组织指南具有规范性，不能替代临床能力、本地服务或可验证的效果研究。",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "患者角色与参与——从病人角色到共同决策",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "帕森斯的角色分析及查尔斯等的概念工作被视为历史、规范与社会学模型研究。质性访谈揭示患者体验；记录和照护计划研究记录决策步骤；问卷研究模式。主张参与影响治疗结局需要处理选择及替代解释的独立设计。",
+      "limit": "帕森斯病人角色描述特定社会及专业理想，并非所有患者或文化。1997年模型在医疗决策情境中发展，不能自动解释为精神卫生临床结局研究。感知参与、实际决策权和正式权利是三个不同问题。本卡不确定个人同意能力或需要。",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "治疗联盟——罗杰斯、博尔丁与治疗关系",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "罗杰斯1957年论文是理论阐述，而非六项条件的随机检验。博尔丁（1979）提供概念框架。弗吕基格等（2018）综合涉及超过30000名患者的295项独立研究，发现联盟与结局正相关。探究时间顺序需要纵向评估并控制早期改善。挪威有关有指导网络治疗的描述说明服务形式，而非个人体验的关系质量。",
+      "limit": "联盟与结局的关系主要是相关性的，不能确立仅联盟导致改善。早期改善也可能影响联盟分数。不同指标与治疗形式造成异质性。家具、视频通话或缺乏参与者视角的观察均不能确定特定治疗关系质量。本卡不评价具体治疗师或患者。",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

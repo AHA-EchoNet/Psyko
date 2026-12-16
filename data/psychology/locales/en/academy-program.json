@@ -1,0 +1,765 @@
+{
+  "locale": "en",
+  "editorial_state": "draft_not_independently_reviewed",
+  "study_program": {
+    "id": "psyko_study_12",
+    "title": "Psychology — a continuous self-study program",
+    "editorial_state": "draft_not_independently_reviewed",
+    "chapters": [
+      {
+        "chapter": "fagtradisjoner-teori-og-sinnet",
+        "title": "The foundations of psychological knowledge",
+        "introduction": "Begin with what counts as evidence. Then follow the development from historical explanations to newer models of action, thinking, personality and consciousness.",
+        "outcomes": [
+          "Distinguish measurement, classification and theoretical constructs.",
+          "Compare clinical interpretation and experimental explanations.",
+          "Discuss what different models of mental processes can and cannot explain."
+        ],
+        "module_ids": [
+          "metode",
+          "fordypning_klassifikasjon",
+          "fordypning_psykoanalyse",
+          "fordypning_atferd",
+          "fordypning_kognisjon",
+          "fordypning_humanisme",
+          "fordypning_trekk",
+          "fordypning_bevissthet",
+          "fordypning_emosjoner"
+        ],
+        "reflection": "Choose a fictional observation and explain how two theoretical traditions would investigate it. Distinguish observation, interpretation and testable hypothesis.",
+        "exam_id": "exam_fagtradisjoner-teori-og-sinnet",
+        "order": 1,
+        "reflection_choice": {
+          "prompt": "A student repeatedly chooses the same task. How could two theoretical traditions investigate this observation?",
+          "options": [
+            "Record the choice, formulate different hypotheses about consequences and perceived meaning, and investigate what supports them.",
+            "Use the student's choice as sufficient evidence of one particular motive.",
+            "Choose the theory that describes the student most convincingly without testing alternative explanations."
+          ],
+          "correct": 0,
+          "feedback": "Observation must be distinguished from interpretation. Alternative hypotheses must be testable."
+        }
+      },
+      {
+        "chapter": "kognisjon-folelser-og-atferd",
+        "title": "How people process and interpret information",
+        "introduction": "First examine judgments and mental limitations. Then relate sensory impressions, everyday interpretations and stress to specific situations and alternative explanations.",
+        "outcomes": [
+          "Distinguish heuristics from attributions and habits.",
+          "Distinguish perception from active processing in working memory.",
+          "Investigate stress as an interplay between situational demands and resources."
+        ],
+        "module_ids": [
+          "kognisjon",
+          "fordypning_arbeidsminne",
+          "fordypning_persepsjon",
+          "fordypning_attribusjon",
+          "fordypning_stress"
+        ],
+        "reflection": "Design a fictional experiment in which two interpretations of an event generate different expectations about behavior. Describe a relevant control condition.",
+        "exam_id": "exam_kognisjon-folelser-og-atferd",
+        "order": 2,
+        "reflection_choice": {
+          "prompt": "How could an experiment investigate whether different interpretations of the same event influence expectations about behavior?",
+          "options": [
+            "Compare different events and different interpretations without controls.",
+            "Use the same event, vary the interpretation systematically and include a comparable control condition.",
+            "Ask participants to describe their expectations after the experiment without recording the conditions."
+          ],
+          "correct": 1,
+          "feedback": "Keeping the event constant while varying interpretation helps distinguish its effect from other differences."
+        }
+      },
+      {
+        "chapter": "utvikling-oppvekst-og-laring",
+        "title": "Learning, development and identity",
+        "introduction": "Build from how knowledge is remembered to how learning environments, relationships, models and personal choices can contribute to developmental processes.",
+        "outcomes": [
+          "Distinguish lasting learning from immediate performance.",
+          "Compare motivation, self-efficacy and observational learning.",
+          "Understand attachment and identity as contextual developmental processes."
+        ],
+        "module_ids": [
+          "laring",
+          "fordypning_sosial_laring",
+          "fordypning_motivasjon",
+          "fordypning_tilknytning",
+          "fordypning_identitet"
+        ],
+        "reflection": "Plan a fictional teaching program. Explain how you would measure skill, later retention and motivation separately without classifying students into types.",
+        "exam_id": "exam_utvikling-oppvekst-og-laring",
+        "order": 3,
+        "reflection_choice": {
+          "prompt": "Which measures distinguish skill, retention and motivation in a teaching experiment?",
+          "options": [
+            "Use one satisfaction score to assess all three.",
+            "Measure performance immediately after teaching and also use it as a measure of motivation.",
+            "Measure independent performance, retrieval after a time interval and motivation separately."
+          ],
+          "correct": 2,
+          "feedback": "The three outcomes are distinct and require separate indicators. None provides a basis for fixed labels of individuals."
+        }
+      },
+      {
+        "chapter": "sosialpsykologi-normalitet-og-stigma",
+        "title": "People in social communities",
+        "introduction": "Move from specific social influence to group membership, subjective belonging and institutional power relations.",
+        "outcomes": [
+          "Distinguish conformity from social identification.",
+          "Distinguish network size from experienced loneliness.",
+          "Analyze stigma at both interactional and institutional levels."
+        ],
+        "module_ids": [
+          "sosial",
+          "fordypning_grupper",
+          "fordypning_ensomhet",
+          "fordypning_stigma"
+        ],
+        "reflection": "Describe a fictional community in which some people participate less frequently than others. Suggest data that could distinguish group norms, barriers to access and subjective experiences.",
+        "exam_id": "exam_sosialpsykologi-normalitet-og-stigma",
+        "order": 4,
+        "reflection_choice": {
+          "prompt": "Some people participate less frequently in a community. Which data distinguish group norms, access and subjective experiences?",
+          "options": [
+            "Examine norms, actual conditions of access and participants' experiences separately.",
+            "Use the number of visits as a direct measure of both belonging and access.",
+            "Investigate only the experiences of the most frequent participants."
+          ],
+          "correct": 0,
+          "feedback": "Participation alone does not reveal the barriers or experiences behind it. Separate measures reduce confounding."
+        }
+      },
+      {
+        "chapter": "traume-krise-resiliens-og-omsorg",
+        "title": "Adversity, safety and adaptation",
+        "introduction": "Investigate differences between adversity, adaptation, practical resources and actual safety. Compare individual trajectories with group and community levels.",
+        "outcomes": [
+          "Distinguish stress and adaptation outcomes from moral judgments about people.",
+          "Understand grief without a fixed sequence of stages.",
+          "Distinguish documented safety conditions from subjective strain and service coverage."
+        ],
+        "module_ids": [
+          "krise",
+          "fordypning_sorg",
+          "fordypning_kollektiv_krise",
+          "fordypning_krisetrygghet",
+          "fordypning_tvangskontroll"
+        ],
+        "reflection": "Outline an evaluation of support following a fictional natural hazard event. Distinguish actual access, perceived safety and change over time; this is not an individual health assessment.",
+        "exam_id": "exam_traume-krise-resiliens-og-omsorg",
+        "order": 5,
+        "reflection_choice": {
+          "prompt": "How should a support service following a fictional natural hazard event be evaluated?",
+          "options": [
+            "Use the number of open services as the sole measure of safety.",
+            "Investigate actual access, perceived safety and change at several points in time separately.",
+            "Use average stress after the event to establish every resident's needs."
+          ],
+          "correct": 1,
+          "feedback": "Access, safety and change over time must be kept distinct. The results are not an individual health assessment."
+        }
+      },
+      {
+        "chapter": "psykisk-helse-institusjoner-og-behandling",
+        "title": "Mental health, explanatory models and services",
+        "introduction": "Connect levels of explanation, the history of psychiatry, treatment research and how assistance is organized and experienced.",
+        "outcomes": [
+          "Distinguish explanatory models, treatment methods and documented effectiveness.",
+          "Critically evaluate historical institutional sources and modern service data.",
+          "Distinguish collaboration, participation, care and continuity as separate dimensions of quality."
+        ],
+        "module_ids": [
+          "helse",
+          "fordypning_institusjoner",
+          "fordypning_kognitiv_terapi",
+          "fordypning_allianse",
+          "fordypning_medvirkning",
+          "fordypning_omsorg",
+          "fordypning_kriseintervensjon"
+        ],
+        "reflection": "Compare two fictional courses of care. Describe what information is needed about treatment, participation, relationships and actual follow-up without giving individual treatment advice.",
+        "exam_id": "exam_psykisk-helse-institusjoner-og-behandling",
+        "order": 6,
+        "reflection_choice": {
+          "prompt": "Which evidence provides an academically grounded comparison of two fictional courses of care?",
+          "options": [
+            "Compare numbers of planned consultations and assume they occurred.",
+            "Use the final outcome alone to assess both relationships and participation.",
+            "Record treatment, perceived participation, collaborative relationships and actual follow-up separately."
+          ],
+          "correct": 2,
+          "feedback": "Planned and delivered assistance may differ. Multiple sources of information are needed to compare trajectories without giving individual treatment advice."
+        }
+      }
+    ]
+  },
+  "chapter_exams": [
+    {
+      "id": "exam_fagtradisjoner-teori-og-sinnet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "metode",
+          "prompt": "A test gives the same ranking when repeated, but the ranking changes when its text is simplified. What is the main question?",
+          "correct": 1,
+          "options": [
+            "Is the test long enough?",
+            "Does the reading requirement affect interpretation of the score?",
+            "Is stability sufficient?"
+          ],
+          "feedback": [
+            "Length may influence precision but does not clarify the significance of language demands.",
+            "This investigates construct validity and possible irrelevant variation.",
+            "Reliability alone does not document validity."
+          ]
+        },
+        {
+          "module_id": "fordypning_atferd",
+          "prompt": "An action becomes less frequent after an attractive stimulus is removed. How is the consequence classified?",
+          "correct": 1,
+          "options": [
+            "Negative reinforcement.",
+            "Negative punishment.",
+            "Positive reinforcement."
+          ],
+          "feedback": [
+            "Reinforcement involves an increase in the frequency of an action.",
+            "Removal of a stimulus together with decreased frequency fits this functional term.",
+            "No stimulus is added here, and the action does not increase."
+          ]
+        },
+        {
+          "module_id": "fordypning_klassifikasjon",
+          "prompt": "Two historical manuals use the same name for different criteria. What must the researcher do?",
+          "correct": 1,
+          "options": [
+            "Combine the figures directly.",
+            "Compare the criteria and historical contexts.",
+            "Rediagnose people from the names."
+          ],
+          "feedback": [
+            "Identical terminology does not guarantee comparable categories.",
+            "This makes changes in the content of the classification visible.",
+            "Names alone do not provide sufficient clinical information."
+          ]
+        },
+        {
+          "module_id": "fordypning_psykoanalyse",
+          "prompt": "A treatment is effective in a controlled trial. What is needed to test a historical conflict-based explanation?",
+          "correct": 2,
+          "options": [
+            "Only a larger effect size.",
+            "A more convincing case narrative.",
+            "Separate operationalized mechanism hypotheses and data."
+          ],
+          "feedback": [
+            "The size of the effect does not determine which mechanism operated.",
+            "Interpretation requires testable expectations.",
+            "Claims about mechanisms must be investigated separately from treatment effectiveness."
+          ]
+        },
+        {
+          "module_id": "fordypning_trekk",
+          "prompt": "A trait questionnaire functions differently in two languages. What is most relevant?",
+          "correct": 0,
+          "options": [
+            "Investigate whether scores have comparable meanings.",
+            "Rank the personalities of the language groups.",
+            "Force both samples to produce the same result."
+          ],
+          "feedback": [
+            "Measurement invariance and translation are relevant to comparison.",
+            "Different measurement properties provide no basis for ranking worth.",
+            "This may conceal differences in measurement."
+          ]
+        },
+        {
+          "module_id": "fordypning_bevissthet",
+          "prompt": "A participant performs above chance on a stimulus task without reporting the impression. What must be distinguished?",
+          "correct": 0,
+          "options": [
+            "Processing, reporting and subjective experience.",
+            "All neural signals and all behavior.",
+            "Consciousness and personality type."
+          ],
+          "feedback": [
+            "They may be related without one task making them identical.",
+            "Both are relevant data, but interpretation must be limited.",
+            "The task provides no basis for personality types."
+          ]
+        },
+        {
+          "module_id": "fordypning_kognisjon",
+          "prompt": "Two models predict the same mean but different errors. What is a good test?",
+          "correct": 1,
+          "options": [
+            "Measure only the mean again.",
+            "Investigate the distribution of errors under controlled conditions.",
+            "Choose the model with the most parameters."
+          ],
+          "feedback": [
+            "This will not necessarily distinguish the models.",
+            "It can provide different empirical support for the models.",
+            "More parameters do not automatically provide a better explanation."
+          ]
+        },
+        {
+          "module_id": "fordypning_humanisme",
+          "prompt": "A student reports more meaning without a change in attendance. How should the finding be interpreted?",
+          "correct": 2,
+          "options": [
+            "Meaning cannot have changed.",
+            "The entire hierarchy of needs is confirmed.",
+            "Experience and participation can develop differently."
+          ],
+          "feedback": [
+            "Attendance is not a direct measure of subjective meaning.",
+            "One measure of experience does not test a universal sequence of needs.",
+            "Humanistic concepts must be investigated with relevant measures."
+          ]
+        },
+        {
+          "module_id": "fordypning_emosjoner",
+          "prompt": "Two groups report the same emotion but express it differently. What does this demonstrate?",
+          "correct": 0,
+          "options": [
+            "Expression and experience are different measures.",
+            "One group has no emotion.",
+            "One strategy is always best."
+          ],
+          "feedback": [
+            "The result provides a basis for analyzing different aspects of regulation.",
+            "Visible expression does not document the absence of experience.",
+            "Limited outcomes do not establish a strategy's effects in every situation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_kognisjon-folelser-og-atferd",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "kognisjon",
+          "prompt": "A price judgment changes with a randomly assigned reference value. Which interpretation is most precise?",
+          "correct": 2,
+          "options": [
+            "All participants are irrational.",
+            "The reference value must be the market price.",
+            "The condition may have influenced the judgment."
+          ],
+          "feedback": [
+            "One task does not provide a basis for a general description of a person.",
+            "A random reference is not necessarily relevant price information.",
+            "A controlled difference may support anchoring in this particular task."
+          ]
+        },
+        {
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "A concurrent task impairs number recall but not reading. What should you control for?",
+          "correct": 2,
+          "options": [
+            "Only how interesting the texts are.",
+            "Whether participants have a memory-related diagnosis.",
+            "Performance on each task separately and concurrently."
+          ],
+          "feedback": [
+            "Interest may play a role, but performance on both tasks must be investigated.",
+            "The experiment provides no basis for clinical classification.",
+            "This provides a comparison for possible trade-offs between demands."
+          ]
+        },
+        {
+          "module_id": "fordypning_persepsjon",
+          "prompt": "An unexpected stimulus produces a stronger neural response. Which question remains?",
+          "correct": 1,
+          "options": [
+            "Whether the signal exists in the dataset.",
+            "Whether the response distinguishes prediction error from alternative mechanisms.",
+            "Whether all experiences have now been explained."
+          ],
+          "feedback": [
+            "The observed difference has already been specified.",
+            "Attention and adaptation may also explain response differences.",
+            "One task does not settle all theories of perception."
+          ]
+        },
+        {
+          "module_id": "fordypning_attribusjon",
+          "prompt": "An observer attributes a delay to laziness without information about the journey. What is this?",
+          "correct": 1,
+          "options": [
+            "A documented cause.",
+            "A person-based attribution that must be tested against alternatives.",
+            "A direct measure of personality."
+          ],
+          "feedback": [
+            "The actual cause has not been investigated.",
+            "Attribution is an explanation, not automatically a verified cause.",
+            "A single event does not provide a reliable trait measure."
+          ]
+        },
+        {
+          "module_id": "fordypning_stress",
+          "prompt": "Workload is unchanged, but employees receive more practical support. What is the model's relevant question?",
+          "correct": 2,
+          "options": [
+            "Whether all strain is imagined.",
+            "Whether employees have one fixed coping type.",
+            "Whether appraised and actual opportunities for action change."
+          ],
+          "feedback": [
+            "Actual demands and resources are part of the model.",
+            "Appraisal and coping can vary with context.",
+            "This can illuminate the interplay between resource conditions and stress appraisal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_utvikling-oppvekst-og-laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "laring",
+          "prompt": "Two practice methods produce equal immediate performance but different performance after a month. What does this show?",
+          "correct": 0,
+          "options": [
+            "The timing of measurement matters for learning outcomes.",
+            "The methods are identical.",
+            "The students' motivation has thereby been explained."
+          ],
+          "feedback": [
+            "Immediate performance and later retention can yield different results.",
+            "The delayed test shows a difference that the first did not capture.",
+            "Memory outcomes must not be confused with the quality of motivation."
+          ]
+        },
+        {
+          "module_id": "fordypning_motivasjon",
+          "prompt": "A student completes a boring task because it feels personally important. Which concept fits best?",
+          "correct": 0,
+          "options": [
+            "Relatively autonomous extrinsic motivation.",
+            "Intrinsic motivation by definition.",
+            "Always controlled motivation."
+          ],
+          "feedback": [
+            "The activity is not necessarily interesting in itself, but the reason may be internalized.",
+            "Personal significance is not identical to interest in the activity itself.",
+            "Extrinsic motivation can have different degrees of autonomy."
+          ]
+        },
+        {
+          "module_id": "fordypning_tilknytning",
+          "prompt": "A child explores differently in two standardized situations. What can be concluded?",
+          "correct": 2,
+          "options": [
+            "The child's personality has permanently changed.",
+            "The quality of caregiving has been fully established.",
+            "Context and relational conditions should be investigated."
+          ],
+          "feedback": [
+            "The observations provide no basis for a stable personality label.",
+            "A limited procedure is not a complete assessment of caregiving.",
+            "Attachment research requires interpretation of patterns and situations."
+          ]
+        },
+        {
+          "module_id": "fordypning_sosial_laring",
+          "prompt": "A student can demonstrate a solution but expects to fail next time. What should be distinguished?",
+          "correct": 0,
+          "options": [
+            "Skill and task-specific self-efficacy.",
+            "Learning and all social contact.",
+            "Self-efficacy and general human worth."
+          ],
+          "feedback": [
+            "Performance and expectations differ, although they may influence each other.",
+            "Observational learning occurs precisely through information from others.",
+            "Self-efficacy concerns specific actions, not a person's worth."
+          ]
+        },
+        {
+          "module_id": "fordypning_identitet",
+          "prompt": "A student has committed to a career choice but is exploring worldviews. What is most precise?",
+          "correct": 1,
+          "options": [
+            "A person must have the same status in every domain.",
+            "Exploration and commitment must be linked to each domain.",
+            "Identity development has stopped."
+          ],
+          "feedback": [
+            "Identity processes can vary across life domains.",
+            "This preserves the scope of the model and allows for change.",
+            "A choice in one domain does not end all development."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_sosialpsykologi-normalitet-og-stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "sosial",
+          "prompt": "A group changes its answers more often in public than in private. Which follow-up is most relevant?",
+          "correct": 1,
+          "options": [
+            "Assign the group an obedience score.",
+            "Investigate private beliefs and perceived norms separately.",
+            "Assume private answers are never influenced."
+          ],
+          "feedback": [
+            "A situation-dependent response does not provide a general personality score.",
+            "This can illuminate informational and normative influence without equating them.",
+            "Private response conditions do not rule out social influence."
+          ]
+        },
+        {
+          "module_id": "fordypning_grupper",
+          "prompt": "Random group assignment influences point allocation without a known conflict over resources. What does the finding illuminate?",
+          "correct": 1,
+          "options": [
+            "That all groups are hostile.",
+            "That categorization may matter in the task.",
+            "That trait models are invalid."
+          ],
+          "feedback": [
+            "A difference in allocation does not document universal hostility.",
+            "This is consistent with a limited minimal-group finding.",
+            "Situational effects do not disprove models of individual differences."
+          ]
+        },
+        {
+          "module_id": "fordypning_ensomhet",
+          "prompt": "A person has many contacts but misses a close, trusting relationship. What does the example illuminate?",
+          "correct": 0,
+          "options": [
+            "Social contact and emotional loneliness are distinct.",
+            "The person cannot be lonely.",
+            "A specific psychiatric diagnosis."
+          ],
+          "feedback": [
+            "Network size does not necessarily capture desired closeness.",
+            "Many contacts do not rule out subjective loneliness.",
+            "The account of relationships provides no basis for diagnosis."
+          ]
+        },
+        {
+          "module_id": "fordypning_stigma",
+          "prompt": "A rule restricts access for a social category without using negative words. What should be investigated?",
+          "correct": 2,
+          "options": [
+            "Only how polite the language is.",
+            "Whether every employee has the same motive.",
+            "The rule's consequences, status differences and power."
+          ],
+          "feedback": [
+            "Politeness does not rule out institutional barriers.",
+            "A rule does not document an individual's motive.",
+            "The stigma perspective can illuminate structural processes beyond attitudes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_traume-krise-resiliens-og-omsorg",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "krise",
+          "prompt": "A project finds that school functioning improves while other outcomes remain unchanged. How should adaptation be described?",
+          "correct": 2,
+          "options": [
+            "Adaptation has failed in every domain.",
+            "All participants are now resilient.",
+            "Adaptation is domain-specific in the data."
+          ],
+          "feedback": [
+            "Different outcomes can develop differently.",
+            "The group pattern provides no certain individual prognosis.",
+            "Resilience must be linked to defined outcomes and time periods."
+          ]
+        },
+        {
+          "module_id": "fordypning_sorg",
+          "prompt": "A person in fictional material alternates between memories and practical activities. Which interpretation fits?",
+          "correct": 2,
+          "options": [
+            "Grief must have ended when the person is working.",
+            "The trajectory must follow five fixed stages.",
+            "Alternation can be understood through loss-oriented and restoration-oriented processes."
+          ],
+          "feedback": [
+            "Practical activity does not rule out longing.",
+            "The dual process model requires no fixed timetable.",
+            "The concepts describe possible processes, not a compulsory individual trajectory."
+          ]
+        },
+        {
+          "module_id": "fordypning_krisetrygghet",
+          "prompt": "A support center has a high attendance rate, but some people lack physical access. What should be reported?",
+          "correct": 1,
+          "options": [
+            "All needs are met.",
+            "Use and accessibility are distinct outcomes.",
+            "Perceived safety has automatically improved."
+          ],
+          "feedback": [
+            "Attendance does not document coverage among those who are not reached.",
+            "This reveals barriers that attendance data alone overlook.",
+            "Perceived safety must be investigated separately."
+          ]
+        },
+        {
+          "module_id": "fordypning_kollektiv_krise",
+          "prompt": "A municipality reopens all services, but the sample of residents at follow-up is biased. What is the main problem?",
+          "correct": 0,
+          "options": [
+            "Institutional outcomes and representative individual follow-up must be distinguished.",
+            "Reopening proves good health for everyone.",
+            "All earlier data must be discarded."
+          ],
+          "feedback": [
+            "Service status and individual experiences require separate data.",
+            "Community-level measures cannot replace individual outcomes.",
+            "Attrition requires assessment, not automatic deletion of earlier observations."
+          ]
+        },
+        {
+          "module_id": "fordypning_tvangskontroll",
+          "prompt": "A service study finds reduced stress but lacks data on controlling actions. What cannot be established?",
+          "correct": 1,
+          "options": [
+            "That the stress measure changed.",
+            "That harmful actions and actual danger have ceased.",
+            "That further documentation is relevant."
+          ],
+          "feedback": [
+            "The change is specified as a measured outcome.",
+            "Psychological strain and safety are separate matters.",
+            "Missing information makes further investigation particularly relevant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam_psykisk-helse-institusjoner-og-behandling",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "questions": [
+        {
+          "module_id": "helse",
+          "prompt": "A study finds associations between sleep, working hours and social support. What does the biopsychosocial model contribute?",
+          "correct": 0,
+          "options": [
+            "A framework for investigating interactions between levels.",
+            "A diagnosis based on three variables.",
+            "An equal causal share for each level."
+          ],
+          "feedback": [
+            "The model organizes hypotheses but does not establish causal direction.",
+            "Group data are not an individual clinical assessment.",
+            "The framework provides no universal percentage allocation."
+          ]
+        },
+        {
+          "module_id": "fordypning_allianse",
+          "prompt": "Clients rate goals highly and tasks poorly. What is most precise?",
+          "correct": 0,
+          "options": [
+            "The dimensions of the alliance can be rated differently.",
+            "The alliance is unequivocally good.",
+            "The treatment has demonstrated effectiveness."
+          ],
+          "feedback": [
+            "Bordin's framework distinguishes goals, tasks and bonds.",
+            "A high goal rating cannot replace assessment of tasks.",
+            "Assessment of the alliance is not the same as a treatment outcome."
+          ]
+        },
+        {
+          "module_id": "fordypning_medvirkning",
+          "prompt": "A patient understands a plan, but alternatives were not discussed. What remains unclear?",
+          "correct": 2,
+          "options": [
+            "Whether the plan exists.",
+            "Whether information is always unnecessary.",
+            "How much actual influence the person had."
+          ],
+          "feedback": [
+            "The documentation has already been specified.",
+            "Understandable information is an important but not the only aspect of participation.",
+            "Participation requires more than understanding a completed decision."
+          ]
+        },
+        {
+          "module_id": "fordypning_kognitiv_terapi",
+          "prompt": "Two therapies produce similar outcomes but measure different processes. What is the academically appropriate conclusion?",
+          "correct": 2,
+          "options": [
+            "They have proven the same mechanism.",
+            "One must be unscientific.",
+            "Effectiveness and mechanisms must be investigated separately."
+          ],
+          "feedback": [
+            "Similar outcomes do not establish identical causal processes.",
+            "Different models can be investigated with separate empirical designs.",
+            "Process measures and outcomes answer different questions."
+          ]
+        },
+        {
+          "module_id": "fordypning_institusjoner",
+          "prompt": "Historical regulations prescribe free access to the garden, but patient accounts describe restrictions. What should researchers do?",
+          "correct": 0,
+          "options": [
+            "Compare norms and practice through critical evaluation of sources.",
+            "Automatically choose the regulations as the truth.",
+            "Generalize one account to all hospitals."
+          ],
+          "feedback": [
+            "Different source types can reveal the gap between planning and experience.",
+            "Formal regulations do not document all actual practice.",
+            "One source provides no basis for a universal history."
+          ]
+        },
+        {
+          "module_id": "fordypning_omsorg",
+          "prompt": "A service has a documented referral but no recorded follow-up contact. Which question is relevant?",
+          "correct": 1,
+          "options": [
+            "Whether the document uses the correct font.",
+            "Whether responsibility and the actual transition were maintained.",
+            "Whether the patient necessarily declined assistance."
+          ],
+          "feedback": [
+            "Document design does not establish continuity of care.",
+            "Planned referral and assistance received must be investigated separately.",
+            "Missing contact does not document the cause of the interruption."
+          ]
+        },
+        {
+          "module_id": "fordypning_kriseintervensjon",
+          "prompt": "Guidance recommends an intervention and a report counts contacts. What is missing when assessing effectiveness?",
+          "correct": 2,
+          "options": [
+            "A new title for the guidance.",
+            "Only more recorded contacts.",
+            "Relevant outcomes, trajectories over time and consideration of alternatives."
+          ],
+          "feedback": [
+            "The publication's name provides no effectiveness data.",
+            "Contact is a process measure, not evidence of a lasting outcome.",
+            "Normative recommendations and process data must be supplemented with appropriate evaluation."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "locale": "fr",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 15,
+    "total": 26
+  },
+  "description": "Phénomènes psychologiques, schémas cognitifs et notions d’auto-assistance pour Psyko.",
+  "safety_note": "Ce contenu est destiné à l’auto-assistance, à la psychoéducation et à la réflexion. Il ne remplace pas des soins de santé.",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "Pensée catastrophique",
+      "category": "kognitivt_monster",
+      "short": "Quand l’esprit saute directement au pire scénario possible.",
+      "description": "La pensée catastrophique peut ressembler à une alarme mentale : un problème éventuel est rapidement interprété comme une crise imminente. L’incertitude peut alors être perçue comme un danger, même si l’issue reste inconnue.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "tankelesing",
+      "title": "Lecture de pensée",
+      "category": "kognitivt_monster",
+      "short": "Supposer ce que les autres pensent sans preuve claire.",
+      "description": "Ce schéma peut être lié à une insécurité sociale : vous comblez les lacunes par vos propres suppositions sur les pensées d’autrui. Il peut être utile de distinguer ce qui a réellement été dit de votre interprétation.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "Pensée tout ou rien",
+      "category": "kognitivt_monster",
+      "short": "Interpréter une situation comme une réussite totale ou un échec complet.",
+      "description": "Ce schéma peut prendre la forme de jugements en noir et blanc, sans nuances. De petites erreurs peuvent alors sembler prouver que tout a échoué.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "Surgénéralisation",
+      "category": "kognitivt_monster",
+      "short": "Faire d’un événement une règle valable « toujours » ou « jamais ».",
+      "description": "La surgénéralisation peut refléter un poids explicatif excessif accordé à une expérience isolée. Il peut être utile de rechercher des exceptions.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "negativt_filter",
+      "title": "Filtre négatif",
+      "category": "kognitivt_monster",
+      "short": "Accorder toute son attention aux signaux négatifs en écartant les nuances.",
+      "description": "Le filtre négatif peut ressembler à une attention sélective qui minimise ce qui fonctionne. Il peut être lié au stress, à l’autocritique ou à une vigilance prolongée.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "Pensées de type « je dois »",
+      "category": "kognitivt_monster",
+      "short": "Lorsque des règles intérieures deviennent des exigences rigides sans égard au contexte.",
+      "description": "Ce schéma peut refléter des normes inflexibles. Il peut être utile de se demander si ces exigences vous aident à avancer ou vous maintiennent dans une impasse.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "Raisonnement émotionnel",
+      "category": "kognitivt_monster",
+      "short": "Interpréter une émotion comme une preuve factuelle.",
+      "description": "Les émotions sont des signaux, non des vérités définitives. Le raisonnement émotionnel peut confondre l’activation corporelle et l’évaluation de la réalité.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "personalisering",
+      "title": "Personnalisation",
+      "category": "kognitivt_monster",
+      "short": "Assumer une responsabilité excessive pour les réactions d’autrui.",
+      "description": "La personnalisation peut amener à interpréter des événements neutres comme étant de votre faute. Elle peut être liée à un sentiment de responsabilité excessif.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "Prédiction négative",
+      "category": "kognitivt_monster",
+      "short": "Présumer une issue future négative comme si elle était certaine.",
+      "description": "Ce schéma peut ressembler à un jugement anticipé : vous vous préparez à l’échec avant d’avoir éprouvé la situation.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "Biais de confirmation",
+      "category": "bias",
+      "short": "Chercher des indices qui confortent ce que l’on croit déjà.",
+      "description": "Le biais de confirmation peut conduire à négliger les preuves contraires. Il peut être utile d’examiner les éléments qui soutiennent et ceux qui contredisent votre interprétation.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "Biais de négativité",
+      "category": "bias",
+      "short": "Accorder davantage de poids aux événements négatifs qu’aux positifs.",
+      "description": "Ce biais peut refléter une priorité accordée à l’évaluation des menaces plutôt qu’à l’apprentissage. Il peut être associé à une activation prolongée.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "Heuristique de disponibilité",
+      "category": "bias",
+      "short": "Estimer plus probable ce qui revient facilement en mémoire.",
+      "description": "Des souvenirs marquants peuvent dominer les jugements. Il peut être utile d’examiner la fréquence de base : à quelle fréquence cela se produit-il réellement ?",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "Dissonance cognitive",
+      "category": "mestring",
+      "short": "Lorsque les pensées, les choix et les valeurs ne concordent pas.",
+      "description": "La dissonance peut être ressentie comme une tension intérieure. La réflexion sur soi peut aider à réexaminer plus honnêtement ses actions ou ses interprétations.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "ruminasjon",
+      "title": "Rumination",
+      "category": "kognitivt_monster",
+      "short": "Répéter des pensées en boucle sans résoudre le problème.",
+      "description": "La rumination peut ressembler à une répétition mentale du même sujet qui ne débouche pas sur une action. Un journal de rumination peut aider à observer ce schéma dans le temps.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "Renforcement de l’évitement",
+      "category": "mestring",
+      "short": "Lorsque l’évitement apporte un soulagement à court terme mais impose des limites à long terme.",
+      "description": "Ce schéma peut relever du renforcement négatif : l’inconfort diminue sur le moment, mais la peur peut persister ou augmenter. De petits pas sûrs et adaptés vers une situation redoutée peuvent être explorés.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    }
+  ]
+}

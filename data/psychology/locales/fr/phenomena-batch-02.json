@@ -1,0 +1,376 @@
+{
+  "locale": "fr",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 11,
+    "total": 26
+  },
+  "description": "Phénomènes psychologiques, schémas cognitifs et notions d’auto-assistance pour Psyko.",
+  "safety_note": "Ce contenu est destiné à l’auto-assistance, à la psychoéducation et à la réflexion. Il ne remplace pas des soins de santé.",
+  "phenomena": [
+    {
+      "id": "trygghetssokende_atferd",
+      "title": "Comportements de sécurité",
+      "category": "mestring",
+      "short": "Utiliser des rituels pour réduire l’incertitude dans l’immédiat.",
+      "description": "Ces comportements peuvent aider à court terme, mais aussi empêcher d’apprendre que l’on peut faire face à une situation réellement sûre.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "laert_hjelpeloshet",
+      "title": "Impuissance apprise",
+      "category": "mestring",
+      "short": "Lorsque des échecs répétés conduisent à renoncer à essayer.",
+      "description": "Ce schéma peut se manifester par le sentiment que tout effort est inutile. De petites actions mesurables peuvent être utiles à explorer.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "sosial_sammenligning",
+      "title": "Comparaison sociale",
+      "category": "relasjon",
+      "short": "Évaluer sa propre valeur à partir de ce que les autres montrent extérieurement.",
+      "description": "La comparaison sociale peut être liée à la honte et au sentiment d’insuffisance, surtout en période de forte pression.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "spotlight_effekten",
+      "title": "Effet de projecteur",
+      "category": "relasjon",
+      "short": "Surestimer à quel point les autres nous remarquent.",
+      "description": "Cet effet peut accroître la pression sociale. Il peut être utile de considérer à quel point les autres sont absorbés par leurs propres préoccupations.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "fundamental_attribusjonsfeil",
+      "title": "Erreur fondamentale d’attribution",
+      "category": "relasjon",
+      "short": "Expliquer les actes d’autrui par sa personnalité plutôt que par la situation.",
+      "description": "Cela peut figer les conflits. Il peut être utile d’envisager une explication situationnelle avant de conclure.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "stressrespons",
+      "title": "Réponse au stress",
+      "category": "stress",
+      "short": "Le système de mobilisation du corps face à une exigence ou à un danger perçu.",
+      "description": "La réponse au stress peut accélérer le rythme cardiaque, augmenter la tension et rétrécir le champ attentionnel. Sommeil, charge et récupération peuvent être étroitement liés.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "toleransevindu",
+      "title": "Fenêtre de tolérance",
+      "category": "stress",
+      "short": "La plage d’activation permettant de fonctionner sans être en hyperactivation ou en hypoactivation.",
+      "description": "L’hyperactivation peut ressembler à de l’agitation, de la précipitation ou un état d’alarme. L’hypoactivation peut se traduire par un engourdissement, du vide ou un sentiment de déconnexion. Il peut être utile de repérer les deux.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "affektregulering",
+      "title": "Régulation des affects",
+      "category": "affekt",
+      "short": "La capacité de reconnaître, de tolérer et de moduler des émotions fortes.",
+      "description": "Il ne s’agit pas de supprimer les émotions, mais de les accueillir sans laisser les impulsions tout diriger.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "oppmerksomhetsbias",
+      "title": "Biais attentionnel",
+      "category": "oppmerksomhet",
+      "short": "Lorsque l’attention est attirée par les menaces, les erreurs ou les interruptions.",
+      "description": "Cela peut refléter une priorité accordée au danger plutôt qu’à la concentration. Il peut être utile d’explorer des pauses structurées.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "arbeidsminne",
+      "title": "Mémoire de travail",
+      "category": "oppmerksomhet",
+      "short": "La capacité de maintenir et d’utiliser des informations dans l’instant.",
+      "description": "Lorsque la mémoire de travail est surchargée, on peut perdre le fil et passer d’une tâche à l’autre. Des aides externes peuvent réduire la charge.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    },
+    {
+      "id": "eksekutiv_funksjon",
+      "title": "Fonctions exécutives",
+      "category": "oppmerksomhet",
+      "short": "Les capacités d’initiation des tâches, de planification, de priorisation et d’autorégulation.",
+      "description": "Elles concernent l’organisation de l’action, notamment sous pression. Les difficultés peuvent prendre la forme de démarrages et d’arrêts répétés, de procrastination ou de changements impulsifs de tâche.",
+      "appears_when": [
+        "incertitude",
+        "forte pression mentale",
+        "manque de vue d’ensemble"
+      ],
+      "common_signs": [
+        "Ce schéma apparaît automatiquement dans la vie quotidienne.",
+        "Il peut devenir difficile de distinguer un signal de son interprétation."
+      ],
+      "helpful_questions": [
+        "Qu’est-ce qui relève de l’observation et qu’est-ce qui relève de l’interprétation ?",
+        "Que pourrait-on utilement explorer à petite échelle cette semaine ?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considérez ce schéma comme une information dont vous pouvez tirer des enseignements. De petits exercices peuvent modifier votre expérience au fil du temps."
+    }
+  ]
+}

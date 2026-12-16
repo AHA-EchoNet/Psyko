@@ -1,0 +1,523 @@
+{
+  "locale": "es",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psicología cognitiva",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Desde los años cincuenta, los procesos mentales volvieron al centro de la psicología experimental. Cognitive Psychology, de Ulric Neisser (1967), contribuyó a unificar esta tradición.",
+        "idea": "La psicología cognitiva estudia la percepción, la memoria, el lenguaje y la resolución de problemas. Las representaciones mentales y el procesamiento de información son modelos, no objetos directamente visibles.",
+        "method": "Se comparan tiempos de reacción, tareas de memoria y pruebas de atención con modelos específicos de procesamiento. Distintos modelos pueden ajustarse a los mismos datos.",
+        "limit": "Una tarea concreta no demuestra que un modelo sea la única explicación del pensamiento. Los hallazgos deben comprobarse en otras situaciones y muestras.",
+        "featured_reference_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psicología humanista",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Maslow publicó su teoría de la motivación en 1943. Rogers desarrolló la terapia centrada en la persona y en 1957 propuso seis condiciones relacionales del cambio terapéutico.",
+        "idea": "La tradición humanista estudia la experiencia subjetiva, el sentido personal, la motivación y las relaciones. La teoría de necesidades de Maslow y el enfoque terapéutico de Rogers son aportaciones relacionadas pero distintas.",
+        "method": "Se combinan análisis conceptuales y estudios cualitativos con investigaciones sobre motivación y relaciones terapéuticas. Las condiciones de Rogers se distinguen de los estudios posteriores de resultados.",
+        "limit": "La jerarquía de necesidades no es una secuencia universal demostrada, ni se ha probado que las seis condiciones sean suficientes en toda terapia. El crecimiento y el sentido deben definirse antes de medirlos.",
+        "featured_reference_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346",
+          "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+        ]
+      }
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modelo de los cinco factores (Big Five)",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Durante el siglo XX Goldberg, Costa y McCrae desarrollaron descripciones estadísticas de los rasgos de personalidad. McCrae y John sintetizaron el modelo en 1992.",
+        "idea": "Describe cinco dimensiones continuas de rasgos. No divide a las personas en cinco tipos fijos ni una puntuación predice todas las acciones de alguien.",
+        "method": "Mediante análisis factorial se estudian patrones de respuestas a cuestionarios y descripciones de personalidad. Se examinan fiabilidad, informantes, lengua y replicación en diferentes muestras.",
+        "limit": "Un modelo estadístico de rasgos no es un diagnóstico ni una explicación causal completa. HEXACO ilustra otras divisiones científicamente relevantes.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psicometría – de la medición de la inteligencia a la validez de constructo",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Spearman estudió relaciones entre rendimientos en 1904. Cronbach desarrolló métodos de medición en 1951 y explicó con Meehl en 1955 cómo fundamentar la validez.",
+        "idea": "Una prueba puede dar respuestas estables sin medir lo que afirma medir. La psicometría estudia cómo se calculan las puntuaciones y para qué pueden utilizarse justificadamente.",
+        "method": "Se examinan la covariación entre tareas, la consistencia entre ítems y las relaciones con otras medidas, además de la equidad de las pruebas entre grupos.",
+        "limit": "Una alta consistencia interna no equivale a buena validez. Una sola puntuación no determina quién es una persona ni qué diagnóstico tiene.",
+        "featured_reference_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Regulación emocional – modelo procesual de Gross",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "En 1998 James Gross estudió la reevaluación y la supresión expresiva en el laboratorio y describió un modelo procesual de regulación emocional, ampliado posteriormente.",
+        "idea": "Podemos influir en las emociones antes de que se desarrollen plenamente y después de que surjan. Reinterpretar una situación es distinto de intentar ocultar lo que sentimos.",
+        "method": "En un experimento, 120 personas vieron un fragmento de película desagradable. Se compararon sus experiencias subjetivas, expresiones y reacciones fisiológicas bajo distintas instrucciones.",
+        "limit": "Los experimentos sobre asco y películas no establecen qué estrategia conviene a toda situación vital. Una expresión tranquila no implica que la emoción haya desaparecido.",
+        "featured_reference_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+        ]
+      }
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heurísticas y sesgos cognitivos",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Tversky y Kahneman describieron heurísticos de juicio en 1974 y efectos de encuadre en 1981. Gigerenzer y Gaissmaier sintetizaron un enfoque alternativo sobre heurísticos adaptativos en 2011.",
+        "idea": "Las heurísticas simplifican los juicios y las decisiones. Algunas tareas revelan sesgos sistemáticos; en otros entornos, una regla sencilla puede producir buenas decisiones.",
+        "method": "Los experimentos varían anclajes y encuadres y comparan las respuestas con un modelo normativo explícito. La tarea y el entorno influyen en los resultados.",
+        "limit": "Un sesgo grupal no implica que una persona piense irracionalmente. Los heurísticos deben evaluarse según las demandas concretas y la información disponible.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Memoria de trabajo – Baddeley y Hitch",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "En 1974 Baddeley y Hitch mostraron cómo estudiar el almacenamiento temporal y el procesamiento activo mediante tareas simultáneas. El modelo se amplió en 2000.",
+        "idea": "Permite mantener información mientras la utilizamos. Comprender una frase mientras recordamos números puede exigir distintos componentes de esta capacidad.",
+        "method": "Se comparó el rendimiento en razonamiento y lenguaje con y sin una tarea adicional de memoria. Los efectos diferenciales fundamentaron un modelo con varias funciones.",
+        "limit": "Los componentes explican patrones de rendimiento; no son compartimentos físicos del cerebro. Una prueba no describe de forma fiable las capacidades generales de una persona.",
+        "featured_reference_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+        ]
+      }
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Percepción – Gibson, expectativas y procesamiento predictivo",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Helmholtz estudió la interpretación perceptiva en el siglo XIX. Gibson desarrolló el enfoque ecológico, conocido por su libro de 1979. Estudios recientes examinan la influencia de las expectativas en el procesamiento sensorial.",
+        "idea": "Nuestra percepción del mundo depende de la información sensorial y el contexto. Los investigadores discrepan sobre cuánto requiere inferencias y predicciones internas.",
+        "method": "Los experimentos modifican expectativas, contexto y estímulos visuales para comprobar si los resultados son específicos de los modelos predictivos o admiten otras explicaciones.",
+        "limit": "La influencia de las expectativas no demuestra una teoría unificada de la percepción. Una ilusión óptica tampoco revela nada definitivo sobre la comprensión general de la realidad de alguien.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Psicología cotidiana – Heider, heurísticas y hábitos",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "En 1958 Heider investigó cómo explicamos las acciones ajenas. Desde 1974 Tversky y Kahneman estudiaron reglas rápidas de juicio; trabajos posteriores examinaron la racionalidad ecológica y los hábitos.",
+        "idea": "Generamos rápidamente explicaciones de las acciones ajenas. A veces olvidamos el contexto de la acción o aplicamos una regla de decisión poco adecuada para la tarea.",
+        "method": "Se modifican la información situacional, las tareas de decisión y las señales contextuales estables. Las hipótesis deben poder distinguirse de alternativas mediante datos.",
+        "limit": "Una acción no revela motivos ocultos ni personalidad. El pensamiento rápido puede ser eficaz y los hábitos dependen de los entornos donde se aprenden y repiten.",
+        "featured_reference_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/"
+        ]
+      }
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Estrés y evaluación cognitiva",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Lazarus y Folkman desarrollaron la concepción transaccional del estrés entre los años sesenta y ochenta. En 1986 estudiaron con colaboradores la valoración y el afrontamiento.",
+        "idea": "El estrés surge de la interacción entre las demandas de la situación, su evaluación y los recursos disponibles para afrontarlas. Esto no significa que las dificultades solo existan en nuestros pensamientos.",
+        "method": "Diarios, entrevistas y cuestionarios documentan valoraciones, afrontamiento y resultados en situaciones concretas. Las asociaciones no establecen automáticamente causalidad.",
+        "limit": "El modelo no sustituye la investigación fisiológica ni el análisis de circunstancias externas. No mide fortaleza personal ni atribuye culpa por adversidades prolongadas.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      }
+    },
+    {
+      "id": "tilknytning",
+      "title": "Teoría del apego",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Bowlby presentó el apego como teoría del desarrollo en 1958. En los años sesenta y setenta Ainsworth desarrolló métodos de observación, incluida la Situación Extraña.",
+        "idea": "Los niños buscan seguridad en quienes los cuidan y utilizan las relaciones cercanas como base para explorar el entorno. El apego se refiere a interacciones en relaciones concretas, no a tipos fijos de personalidad ni a la necesidad de un progenitor biológico.",
+        "method": "Bowlby sintetizó observaciones clínicas y etológicas. Ainsworth estudió a niños en casa y en situaciones estandarizadas de separación y reencuentro. Estudios posteriores examinan cambios durante el desarrollo.",
+        "limit": "La Situación Extraña es un método de investigación, no un diagnóstico ni una evaluación integral de una familia. Las primeras muestras fueron limitadas; importan edad, cultura, situación y experiencias posteriores.",
+        "featured_reference_urls": [
+          "https://wellcomecollection.org/works/ebjjsja2",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Aprendizaje social y autoeficacia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Bandura, Ross y Ross estudiaron la imitación infantil de modelos adultos en 1961. En 1977 Bandura publicó la teoría de la autoeficacia como contribución diferenciada.",
+        "idea": "Podemos aprender observando a otros sin recibir primero una recompensa. La autoeficacia se refiere a la expectativa de poder realizar una tarea concreta, no a un rasgo general de personalidad.",
+        "method": "Los experimentos de modelado examinaron la imitación en condiciones específicas de laboratorio. La autoeficacia requiere medidas independientes y específicas de cada tarea; las teorías no se basan en un único experimento.",
+        "limit": "Los niños no reproducen automáticamente toda conducta observada. Los resultados deben comprobarse en otros contextos y la autoeficacia varía con la tarea y la experiencia.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      }
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Teoría de la autodeterminación",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Desde los experimentos de Deci sobre recompensas en 1971 hasta la teoría de Deci y Ryan sobre autonomía, competencia y vinculación, el enfoque se amplió mediante investigación educativa en los años 2000.",
+        "idea": "La motivación abarca tanto la intensidad del deseo como sus razones. Un estudiante puede trabajar por una recompensa, por temor al castigo, por interés o porque considera importante aprender. La motivación extrínseca puede ser más o menos autodeterminada.",
+        "method": "Se comparan situaciones de enseñanza y motivos de los estudiantes, y se examinan relaciones entre motivación, aprendizaje, bienestar y persistencia. Experimentos y metaanálisis responden a preguntas distintas.",
+        "limit": "Autonomía no significa ausencia de normas. Las recompensas pueden tener efectos distintos según su uso. No se demuestra que un estudiante reaccione siempre igual; importan el entorno y la tarea.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "https://pubmed.ncbi.nlm.nih.gov/33593153/"
+        ]
+      }
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Memoria, recuperación y práctica espaciada",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Ebbinghaus estudió experimentalmente la memoria en 1885. Desde los años 2000 Roediger, Karpicke y Cepeda investigaron los efectos de la recuperación activa y la práctica espaciada en la memoria posterior.",
+        "idea": "Releer puede hacer que algo parezca familiar, pero el aprendizaje duradero debe evaluarse más tarde. Recuperar conocimientos sin mirar la respuesta y espaciar la práctica puede fortalecer la memoria en muchas situaciones.",
+        "method": "Se comparan métodos de práctica y se mide el recuerdo inmediato y diferido. Los experimentos varían la frecuencia de lectura y recuperación y la distribución de la práctica.",
+        "limit": "Ningún método es automáticamente óptimo para toda tarea. Importan el momento de evaluación, la dificultad, la retroalimentación y los conocimientos previos. Un buen rendimiento durante la práctica no garantiza retención duradera.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      }
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Desarrollo de la identidad – Erikson y Marcia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Erikson describió el desarrollo de la identidad en 1968. En 1966 Marcia había estudiado exploración y compromiso mediante entrevistas con adultos jóvenes.",
+        "idea": "La identidad implica explorar posibilidades, elegir compromisos y considerar cómo las relaciones y experiencias influyen en esas elecciones.",
+        "method": "Marcia entrevistó a 86 estudiantes varones sobre profesión y visión del mundo. Investigaciones posteriores siguieron a adolescentes a lo largo del tiempo para estudiar estabilidad y cambio.",
+        "limit": "Los estados de identidad son conceptos de investigación, no etiquetas asignables tras una charla breve. El desarrollo no sigue un calendario fijo de edades.",
+        "featured_reference_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Teoría de la identidad social",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Tajfel y colaboradores publicaron experimentos de grupos mínimos en 1971. Tajfel y Turner desarrollaron la teoría durante los años setenta junto a otras tradiciones de investigación sobre conflictos.",
+        "idea": "La categorización y la identificación sociales pueden influir en cómo las personas valoran su grupo y otros grupos. La categorización puede tener efectos incluso sin una competencia prolongada.",
+        "method": "Los experimentos examinan la asignación de recursos entre grupos formados al azar. Los estudios de campo comprueban si los patrones se mantienen en otras condiciones sociales.",
+        "limit": "La pertenencia grupal no determina la conducta individual. Los resultados de situaciones artificiales no se trasladan automáticamente a conflictos reales.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      }
+    },
+    {
+      "id": "konformitet",
+      "title": "Conformidad e influencia social",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Asch estudió la presión grupal en experimentos recogidos en una publicación de 1956. En 1996 Bond y Smith sintetizaron 133 conjuntos de tareas de tipo Asch de 17 países.",
+        "idea": "La conformidad implica que las respuestas o decisiones se ven influidas por otras personas del grupo. Su grado varía según la situación, las normas y el diseño de la tarea.",
+        "method": "Los experimentos clásicos comparan respuestas bajo presión grupal con respuestas sin esa presión. Los metaanálisis examinan variaciones entre años, países y diseños.",
+        "limit": "No existe un porcentaje fijo de conformidad aplicable a toda persona y situación. La presión sobre las respuestas en los experimentos de Asch no equivale a todas las formas de obediencia o coacción.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      }
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Soledad y pertenencia – Weiss, Baumeister y Leary",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Weiss distinguió formas de aislamiento social y emocional en 1973. Baumeister y Leary revisaron la necesidad de pertenecer en 1995. La OMS continuó esta perspectiva en salud pública.",
+        "idea": "La soledad percibida se refiere a una conexión social insuficiente. No equivale necesariamente a estar solo o tener pocos amigos.",
+        "method": "Se compara la soledad autoinformada con el tamaño de las redes, el apoyo y la calidad de las relaciones. Son medidas diferentes.",
+        "limit": "Ni una multitud, ni los amigos, ni el tiempo visible a solas revelan de forma fiable los sentimientos. Una asociación entre relaciones y salud no demuestra que una intervención funcione para todos.",
+        "featured_reference_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://www.who.int/publications/b/79027"
+        ]
+      }
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Estigma – Goffman, Link y Phelan",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Goffman describió el estigma en la interacción social en 1963. Link y Phelan mostraron en 2001 cómo interactúan el etiquetado, los estereotipos, la pérdida de estatus, la discriminación y el poder.",
+        "idea": "El estigma va más allá de las palabras hirientes y los prejuicios personales. Puede influir en quién recibe oportunidades, es creído o encuentra obstáculos institucionales.",
+        "method": "Goffman examinó la interacción y la identidad social. Estudios posteriores analizan por separado el estigma público, el autoestigma y las reglas sociales.",
+        "limit": "Una etiqueta no es un diagnóstico y las personas que sufren prejuicios no reaccionan todas igual. Las afirmaciones de discriminación deben vincularse a acontecimientos o patrones documentados.",
+        "featured_reference_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      }
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Crisis colectivas – de Lindemann a la investigación sobre el 22 de julio",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Lindemann describió el duelo agudo en 1944. Hobfoll y colaboradores sintetizaron principios de apoyo ante desastres en 2007. Tras el 22 de julio de 2011, NKVTS realizó varias rondas de entrevistas a supervivientes.",
+        "idea": "Un acontecimiento puede afectar a muchas personas, pero cada una lo vive y afronta de forma diferente. La investigación examina reacciones individuales, vínculos sociales y servicios.",
+        "method": "Se estudian fuentes del acontecimiento y se sigue a distintos grupos a lo largo del tiempo. Influyen las tasas de respuesta, el abandono, el contexto social y las formas de medir las reacciones.",
+        "limit": "La exposición compartida no implica el mismo diagnóstico ni futuro. Un centro conmemorativo transmite hechos históricos, no el estado de salud mental de sus visitantes.",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat"
+        ]
+      }
+    },
+    {
+      "id": "resiliens",
+      "title": "Resiliencia y factores protectores",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "El estudio de Kauai siguió a niños desde 1955 hasta la edad adulta. Werner y Smith publicaron trabajos importantes desde los años ochenta; Masten amplió esta perspectiva.",
+        "idea": "La resiliencia describe cómo las personas pueden adaptarse o recuperarse tras adversidades importantes. Surge de la interacción entre recursos personales, relaciones estables y condiciones del entorno; no es un rasgo inmutable.",
+        "method": "Se compararon experiencias, apoyo y circunstancias vitales posteriores durante muchos años. Otros estudios examinan factores protectores asociados a trayectorias favorables en distintos grupos.",
+        "limit": "Las observaciones longitudinales muestran asociaciones, pero no determinan concluyentemente las causas de resultados individuales. Los factores protectores varían entre entornos; la resiliencia no sirve para clasificar personas ni predecir su futuro.",
+        "featured_reference_urls": [
+          "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/"
+        ]
+      }
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Seguridad tras una crisis – Hobfoll y primeros auxilios psicológicos",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Hobfoll y colaboradores describieron cinco principios de apoyo ante desastres en 2007. La OMS publicó una guía práctica de primeros auxilios psicológicos en 2011.",
+        "idea": "La seguridad implica protección física, información comprensible y ayuda fiable. Sentirse seguro y estar realmente protegido del peligro no siempre son lo mismo.",
+        "method": "Se comparan seguridad percibida, servicios disponibles y acceso real al apoyo. Las guías de buenas prácticas deben distinguirse de estudios de eficacia.",
+        "limit": "Los primeros auxilios psicológicos no son terapia. Una llamada o una oferta registrada no demuestra que se haya recibido la ayuda necesaria.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      }
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Violencia y adversidad – control coercitivo y exposición continuada",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Evan Stark describió el control coercitivo como patrón de acciones en su libro de 2007. NKVTS investigó posteriormente las consecuencias para la salud de la violencia continuada tras la separación.",
+        "idea": "La violencia puede incluir amenazas reiteradas, aislamiento y restricciones de autonomía, no solo un incidente físico aislado. La adversidad puede continuar tras una separación formal.",
+        "method": "Se examinan acontecimientos documentados y cambios temporales, además de seguridad, condiciones de vida y acceso a ayuda. Las fuentes deben distinguirse de suposiciones sobre motivos y salud.",
+        "limit": "Las reacciones psicológicas no prueban un acto concreto de maltrato. Estos conceptos no sustituyen la evaluación jurídica de pruebas, el diagnóstico individual ni las medidas de protección.",
+        "featured_reference_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      }
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Duelo – de los modelos por etapas al modelo de proceso dual",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kübler-Ross publicó On Death and Dying en 1969. Stroebe y Schut presentaron en 1999 el modelo de proceso dual, que describe la variación y oscilación del duelo.",
+        "idea": "Tras una pérdida, se puede echar de menos a la persona fallecida y tratar de mantener la vida cotidiana. El modelo describe la alternancia entre recuerdos de la pérdida y nuevas rutinas.",
+        "method": "Kübler-Ross se basó en conversaciones con pacientes moribundos. Stroebe y Schut revisaron investigaciones y propusieron un modelo que debe contrastarse con estudios longitudinales de personas diversas.",
+        "limit": "No hay cinco etapas obligatorias ni calendario fijo para el duelo. El trabajo, la alegría o la ausencia de lágrimas no revelan por sí solos cómo se encuentra una persona.",
+        "featured_reference_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "https://pubmed.ncbi.nlm.nih.gov/37854407/"
+        ]
+      }
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Terapia cognitiva y terapia cognitivo-conductual",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Beck publicó trabajos sobre patrones cognitivos en la depresión en 1963. Rush, Beck y colaboradores compararon terapia cognitiva y medicación en 1977. Cognitive Therapy of Depression presentó el método en 1979; metaanálisis posteriores examinaron la eficacia.",
+        "idea": "La terapia cognitiva examina cómo interactúan interpretaciones, pensamientos, emociones y acciones. En el tratamiento se exploran patrones de pensamiento poco útiles y se prueban otras formas de comprender y afrontar situaciones.",
+        "method": "El trabajo suele incluir colaboración en problemas concretos, reflexión, ejercicios y experimentos entre sesiones. La eficacia se examina en estudios clínicos y revisiones, incluidos estudios sobre depresión.",
+        "limit": "La terapia cognitivo-conductual cuenta con apoyo empírico para varios problemas, pero los efectos dependen del problema, método y comparación. Un resultado positivo no demuestra que cambiar pensamientos fuera la única causa de mejora. Los primeros estudios tenían limitaciones metodológicas.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Historia institucional de la psiquiatría – Gaustad, Dikemark y Vinderen",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Gaustad abrió en 1855, Dikemark en 1905 y la clínica psiquiátrica universitaria de Vinderen en 1926. Sus edificios reflejan distintas épocas de la psiquiatría noruega.",
+        "idea": "La historia de los hospitales va más allá del tratamiento. La arquitectura, las leyes, la vida de los pacientes, los profesionales y la organización influyeron en quién recibía ayuda y cómo.",
+        "method": "Se estudian leyes, planos arquitectónicos, archivos hospitalarios y materiales museísticos, comparándolos con documentación de pacientes y prácticas históricamente situadas.",
+        "limit": "Un edificio no revela cómo vivieron las personas. Los métodos históricos no son el estándar actual y una ley por sí sola no prueba cómo se aplicó.",
+        "featured_reference_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modelo biopsicosocial",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Engel presentó el modelo biopsicosocial en Science en 1977. En 2021 la OMS publicó orientaciones para servicios de salud mental centrados en la persona y basados en derechos.",
+        "idea": "El modelo de Engel pide considerar conjuntamente los factores biológicos, psicológicos y sociales. Plantea preguntas que investigar, no una distribución predeterminada de las causas.",
+        "method": "Un estudio debe medir variables definidas en varios niveles y contrastar explicaciones específicas. La perspectiva amplia del modelo no constituye por sí misma un ensayo controlado de eficacia.",
+        "limit": "El modelo no cuantifica cuánto aporta cada factor a una situación. Las orientaciones de la OMS no prueban directamente la validación empírica del modelo de Engel.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Tratamiento y cuidados – de la relación de enfermería a los servicios coordinados",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Peplau describió las relaciones en enfermería en 1952; Engel formuló un modelo médico más amplio en 1977. La OMS recomendó servicios basados en derechos en 2021. Los itinerarios asistenciales noruegos revisados en 2024 entraron en vigor en enero de 2025.",
+        "idea": "El tratamiento se refiere a intervenciones profesionales; los cuidados incluyen también apoyo práctico, dignidad y continuidad. Están relacionados, pero son distintos.",
+        "method": "Se comparan investigación e historia institucional con estudios de itinerarios asistenciales, fallos de coordinación, experiencias y resultados. Las directrices describen objetivos, no necesariamente la práctica.",
+        "limit": "Las teorías históricas no demuestran que un paciente concreto recibiera buena atención. Los resultados terapéuticos, los derechos y las experiencias requieren fuentes diferentes.",
+        "featured_reference_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      }
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Intervención en crisis – de Lindemann y Caplan a los servicios modernos",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Lindemann publicó sobre duelo agudo en 1944. Caplan describió la psiquiatría preventiva en 1964. Hobfoll sintetizó principios de intervención en crisis en 2007 y la OMS publicó orientaciones sobre servicios de crisis en 2021.",
+        "idea": "La ayuda en crisis incluye apoyo práctico, evaluación profesional y seguimiento. Ningún método único describe todas las crisis.",
+        "method": "Se estudia la historia mediante observaciones clínicas, modelos teóricos, síntesis de investigación y directrices. La eficacia de los servicios requiere estudios separados.",
+        "limit": "Una crisis no es un diagnóstico. Las orientaciones no sustituyen la atención sanitaria y un contacto registrado no demuestra que se hayan satisfecho las necesidades.",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721"
+        ]
+      }
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Rol del paciente y participación – del rol de enfermo a las decisiones compartidas",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Parsons describió el rol de enfermo en 1951. Charles, Gafni y Whelan desarrollaron modelos de decisiones compartidas en 1997 y 1999. La OMS destacó los servicios basados en derechos en 2021.",
+        "idea": "El paciente es titular de derechos y fuente de conocimiento sobre su propio proceso. Participar implica más que recibir información.",
+        "method": "Se comparan conversaciones, planes terapéuticos y entrevistas. Las decisiones documentadas y la participación percibida pueden ofrecer respuestas distintas.",
+        "limit": "El relato de un paciente no representa a todos. Un plan formal no demuestra participación real y un modelo conceptual no establece eficacia terapéutica.",
+        "featured_reference_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/"
+        ]
+      }
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Alianza terapéutica – Rogers, Bordin y la relación terapéutica",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Rogers formuló condiciones relacionales en 1957; Bordin describió metas, tareas y vínculos en 1979. Flückiger y colaboradores sintetizaron estudios de alianza en 2018.",
+        "idea": "La alianza terapéutica abarca la colaboración sobre objetivos y tareas y el vínculo relacional entre cliente y terapeuta.",
+        "method": "Se mide la alianza desde la perspectiva del paciente, terapeuta y observadores. El metaanálisis de Flückiger y colaboradores de 2018 encontró una asociación positiva con los resultados de psicoterapia presencial (r = 0,278).",
+        "limit": "La asociación no demuestra causalidad. Los espacios físicos, formatos digitales y observaciones externas no permiten establecer por sí solos cómo se vive una relación concreta.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    }
+  ]
+}

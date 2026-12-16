@@ -1,0 +1,740 @@
+{
+  "locale": "es",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Clasificación diagnóstica – Kraepelin, DSM y CIE",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emil Kraepelin; Asociación Estadounidense de Psiquiatría; Organización Mundial de la Salud",
+      "example": "Situación didáctica: Una clase compara los índices de dos manuales diagnósticos ficticios de épocas distintas. El alumnado examina cómo cambian las denominaciones y los requisitos sin diagnosticar a las personas de los ejemplos.",
+      "example_secondary": "Situación didáctica: Un caso ficticio describe algunos síntomas, pero carece de información sobre duración, gravedad y funcionamiento cotidiano. El alumnado identifica los datos que faltan y explica por qué ni siquiera puede establecerse una categoría plausible.",
+      "contrast": "La psicometría examina, entre otras cuestiones, si las mediciones son válidas y pueden interpretarse equitativamente. La clasificación clínica es un sistema de categorías y requisitos de decisión. Las puntuaciones y las categorías diagnósticas no son el mismo objeto científico.",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psicoanálisis",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Josef Breuer y Sigmund Freud; tradiciones psicoanalíticas y psicodinámicas posteriores",
+      "example": "Situación didáctica: Un estudiante se pone nervioso antes de un examen oral. El enfoque psicodinámico pregunta qué evoca la situación y qué expectativas relacionales se activan.",
+      "example_secondary": "Situación didáctica: Una investigadora lee un caso histórico anonimizado del psicoanálisis temprano y distingue las declaraciones del paciente de las interpretaciones posteriores del analista. El grupo debate qué afirmaciones podrían verificarse independientemente.",
+      "contrast": "El psicoanálisis investiga, entre otras cuestiones, conflictos inconscientes mediante conversaciones clínicas e interpretación. La psicología cognitiva contrasta modelos más delimitados de memoria y atención mediante tareas medibles. La interpretación de casos y las predicciones experimentales aportan evidencias distintas; ninguna establece por sí sola una explicación universal.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Conductismo y aprendizaje operante",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John B. Watson y B. F. Skinner",
+      "example": "Situación didáctica: Una notificación interrumpe la lectura. El análisis conductual examina lo que sucede inmediatamente antes y después de abrir el teléfono.",
+      "example_secondary": "Situación didáctica: En una tarea controlada de aprendizaje, un sonido desagradable cesa cuando el participante realiza una acción determinada. El alumnado analiza si el aumento de su frecuencia indica refuerzo negativo y por qué no es castigo.",
+      "contrast": "El conductismo operante estudia cómo las consecuencias de las acciones modifican la probabilidad de repetirlas. La teoría del aprendizaje social también estudia el aprendizaje por observación antes de experimentar personalmente las consecuencias. Los experimentos de refuerzo e imitación ponen a prueba mecanismos distintos pero potencialmente compatibles.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Conciencia – de James al espacio de trabajo global",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "William James; Bernard J. Baars; Stanislas Dehaene y Jean-Pierre Changeux",
+      "example": "Situación didáctica: Un investigador presenta una palabra durante tan poco tiempo que algunos participantes pueden leerla y otros no. El alumnado distingue el estímulo, el rendimiento medido, los informes de los participantes y las inferencias admisibles sobre el acceso a la información.",
+      "example_secondary": "Situación didáctica: Dos laboratorios ficticios registran respectivamente pulsaciones de botones y EEG durante la misma tarea. La clase examina qué revela cada medida, sus posibles fuentes de error y por qué ninguna resuelve por sí sola la cuestión de la experiencia subjetiva.",
+      "contrast": "La psicología cognitiva estudia la representación, la memoria y el procesamiento de información incluso cuando no se informa conscientemente de los procesos. La teoría del espacio de trabajo global pregunta en qué condiciones la información queda disponible para su uso coordinado y el informe consciente. Las teorías rivales pueden interpretar de modo distinto los mismos hallazgos neuronales.",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psicología cognitiva",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Ulric Neisser e investigadores del giro cognitivo",
+      "example": "Situación didáctica: Dos personas recuerdan detalles distintos de una misma conferencia. En una tarea controlada se varían las exigencias atencionales y las condiciones de evocación.",
+      "example_secondary": "Situación didáctica: Dos grupos experimentales recuerdan palabras de la misma lista, pero solo uno realiza una tarea distractora entre el aprendizaje y la prueba. El alumnado distingue el resultado observado de las teorías alternativas de la memoria.",
+      "contrast": "El conductismo investiga las relaciones entre condiciones y acciones observables. La psicología cognitiva también contrasta modelos de procesamiento mental mediante tiempos de reacción y errores de memoria. Un patrón de medidas indirectas puede ajustarse a varios modelos y no permite acceder directamente a los pensamientos.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psicología humanista",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl Rogers y Abraham Maslow",
+      "example": "Situación didáctica: Una estudiante elige entre una trayectoria académica segura y una disciplina que le apasiona. La pregunta es cómo experimenta y justifica la elección.",
+      "example_secondary": "Situación didáctica: Dos estudiantes comparan las seis condiciones de cambio terapéutico propuestas por Rogers con la teoría de las necesidades de Maslow. Formulan hipótesis comprobables e identifican lo que los textos históricos no demuestran.",
+      "contrast": "El conductismo estudia cómo las condiciones y consecuencias del aprendizaje modifican las acciones. Los modelos humanistas examinan también el significado subjetivo, la libertad de elección percibida y las relaciones. Las condiciones terapéuticas de Rogers y los principios de Skinner responden a preguntas diferentes que requieren pruebas empíricas adecuadas.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modelo de los cinco factores (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Lewis Goldberg, Paul Costa y Robert McCrae",
+      "example": "Situación didáctica: Una investigadora compara autoinformes a lo largo del tiempo y controla el error de medición en lugar de asignar tipos a las personas.",
+      "example_secondary": "Situación didáctica: Un alumno obtiene puntuaciones diferentes de responsabilidad en su autoinforme y en la evaluación docente. La clase debate los errores de medición, las diferencias situacionales y por qué un perfil de rasgos no es un diagnóstico.",
+      "contrast": "El modelo de los cinco factores describe diferencias relativamente estables en dimensiones de rasgos. La teoría de la identidad social estudia cómo la pertenencia y la categorización grupales influyen en los juicios incluso con rasgos individuales similares. HEXACO es una estructura alternativa de rasgos, no una variante de la identidad social.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psicometría – de la medición de la inteligencia a la validez de constructo",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Charles Spearman; Lee J. Cronbach; Paul E. Meehl",
+      "example": "Situación didáctica: Una escuela quiere utilizar un nuevo cuestionario de concentración para la admisión. El alumnado examina primero la estabilidad de las puntuaciones, después su relación con la tarea pertinente y finalmente si el idioma y las adaptaciones afectan a la equidad.",
+      "example_secondary": "Situación didáctica: Dos cuestionarios hipotéticos tienen una consistencia interna igualmente alta, pero solo uno presenta relaciones documentadas con el constructo que pretende investigar. La clase explica por qué la fiabilidad y la validez deben evaluarse por separado.",
+      "contrast": "El modelo de los cinco factores describe una estructura de dimensiones de personalidad; la investigación psicométrica pregunta si instrumentos concretos respaldan las interpretaciones previstas por el modelo. Un modelo estadístico de diferencias individuales no equivale a una prueba validada.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Regulación emocional – modelo procesual de Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "James J. Gross; investigaciones posteriores, entre ellas las de Oliver P. John",
+      "example": "Situación didáctica: Dos estudiantes reciben comentarios difíciles. Uno intenta ocultar su expresión facial; el otro considera si puede entender la crítica como un consejo concreto. La clase distingue conducta visible, emoción experimentada y posibles cambios interpretativos.",
+      "example_secondary": "Situación didáctica: Una investigadora compara dos estrategias tras un fragmento inesperado de una película. El alumnado diseña un experimento hipotético sencillo con instrucciones distintas, autoinformes anónimos y observación facial, explicando por qué una medida no revela todo el proceso emocional.",
+      "contrast": "La teoría de la evaluación cognitiva de Lazarus estudia cómo se interpretan las exigencias y las posibilidades de afrontamiento bajo estrés. El modelo procesual de Gross se centra en cuándo se aplica una estrategia de regulación durante la respuesta emocional. Ambos procesos pueden interactuar, pero no son idénticos.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heurísticas y sesgos cognitivos",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Amos Tversky y Daniel Kahneman",
+      "example": "Situación didáctica: Dos grupos asignados al azar reciben formulaciones diferentes de una misma decisión: una destaca posibles ganancias y otra pérdidas. Se comparan las distribuciones de respuestas sin diagnosticar el juicio individual.",
+      "example_secondary": "Situación didáctica: Otro experimento varía un número aleatorio antes de estimar una cantidad desconocida. Se investiga el anclaje por separado del efecto de encuadre y se comparan las tareas con teorías de heurísticas adaptativas.",
+      "contrast": "La investigación de heurísticas examina reglas que simplifican el juicio; la racionalidad ecológica pregunta cuándo funcionan bien en determinados entornos. La identidad social investiga la influencia de pertenencia y normas grupales sobre esos juicios. El anclaje no demuestra por sí mismo identificación grupal.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Memoria de trabajo – Baddeley y Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Alan Baddeley y Graham Hitch; posteriormente Alan Baddeley",
+      "example": "Situación didáctica: Un alumno sigue una explicación oral mientras recuerda una secuencia numérica. La clase lo compara con dibujar un mapa sencillo durante la explicación y debate cómo las distintas exigencias informativas compiten por recursos.",
+      "example_secondary": "Situación didáctica: En un laboratorio hipotético, el alumnado resuelve una tarea de razonamiento con y sin una tarea simultánea de memoria. Antes de interpretar los tiempos y errores, especifica instrucciones, orden, efectos de práctica y conclusiones admisibles.",
+      "contrast": "La investigación de memoria y recuperación estudia cómo se retienen conocimientos y se recuperan en pruebas posteriores. El modelo de memoria de trabajo examina la capacidad limitada del procesamiento activo presente. Un bajo rendimiento con atención dividida no implica automáticamente un hallazgo sobre la memoria a largo plazo.",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Percepción – Gibson, expectativas y procesamiento predictivo",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann von Helmholtz; James J. Gibson; investigadores contemporáneos del procesamiento predictivo, entre ellos Andy Clark",
+      "example": "Situación didáctica: Una fotografía muestra un objeto con iluminación inusual. El alumnado compara cómo el contexto, la experiencia previa y la luz pueden influir en las formas que dice ver, distinguiendo el rendimiento de las suposiciones sobre características personales.",
+      "example_secondary": "Situación didáctica: El alumnado diseña un experimento con patrones sonoros o luminosos esperados e inesperados. Define de antemano las predicciones del modelo predictivo, lo que explicaría un modelo de adaptación más sencillo y qué medidas distinguirían ambas hipótesis.",
+      "contrast": "La memoria de trabajo estudia qué puede mantenerse y manipularse durante el pensamiento. Las teorías de percepción investigan cómo se usa la información sensorial para formar u obtener una comprensión del entorno; esa impresión no tiene por qué almacenarse conscientemente en la memoria de trabajo.",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Psicología cotidiana – Heider, heurísticas y hábitos",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Fritz Heider; Amos Tversky y Daniel Kahneman; Gerd Gigerenzer; investigadores de hábitos y contexto",
+      "example": "Situación didáctica: Una persona llega tarde a un evento ficticio. El alumnado compara la afirmación de que no le importa con hipótesis sobre el transporte, cambios de horario laboral e información recibida, y propone observaciones que permitan diferenciarlas.",
+      "example_secondary": "Situación didáctica: Dos grupos escolares introducen distintas rutinas de separación de residuos. La clase examina si la accesibilidad de los contenedores, la repetición o la información sobre opciones explica mejor la conducta, sin atribuir rasgos estables a los grupos.",
+      "contrast": "Las heurísticas estudian reglas simplificadoras de juicio y decisión. La tradición de atribución de Heider pregunta cómo explicamos las causas de las acciones; el estudio de hábitos examina la repetición ante señales contextuales estables. Inferir motivos o hábitos automáticos requiere evidencias y diseños diferentes.",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Estrés y evaluación cognitiva",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Richard Lazarus y Susan Folkman",
+      "example": "Situación didáctica: Dos participantes reciben la misma tarea exigente, pero distinta información sobre el apoyo disponible.",
+      "example_secondary": "Situación didáctica: Un estudio mediante diarios sigue cómo la misma persona evalúa exigencias, apoyo y posibilidades de actuación en distintas situaciones académicas. Las asociaciones entre evaluación y estrés informado se interpretan sin inferir causalidad automáticamente.",
+      "contrast": "El modelo de Lazarus y Folkman estudia cómo se interpretan las exigencias y opciones de afrontamiento de una situación concreta. La investigación de resiliencia sigue las variaciones del apoyo y la adaptación durante la vida. Ambas perspectivas deben considerar la adversidad real; la evaluación no mide culpa ni fortaleza personal.",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Teoría del apego",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "John Bowlby (teoría evolutiva del apego) y Mary Ainsworth (observación de campo y Situación Extraña)",
+      "example": "Situación didáctica: Investigadores analizan observaciones de una breve separación y reunión estandarizadas sin concluir a partir de una sesión cómo ha sido la historia de cuidados de un niño concreto.",
+      "example_secondary": "Situación didáctica: Una clase de metodología compara una clasificación estandarizada de la Situación Extraña con una medida independiente de seguimiento en la infancia. El alumnado considera la estabilidad grupal, el sesgo de publicación y por qué esos datos no predicen por sí solos el futuro individual.",
+      "contrast": "El apego estudia cómo los niños buscan proximidad y seguridad ante el malestar y desarrollan expectativas relacionales. El aprendizaje social estudia también cómo aprenden observando a adultos. Las respuestas a la separación y la imitación observada son datos distintos; ninguno basta para diagnosticar.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Aprendizaje social y autoeficacia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Albert Bandura",
+      "example": "Situación didáctica: Un alumno nuevo observa cómo un compañero resuelve un problema difícil antes de intentarlo por sí mismo.",
+      "example_secondary": "Situación didáctica: En dos grupos de aprendizaje un compañero demuestra el mismo método, pero varía si los participantes realizan la tarea. La clase distingue el aprendizaje observacional de la autoeficacia autoinformada.",
+      "contrast": "El conductismo operante estudia cambios tras las consecuencias de las propias acciones. Bandura estudia también el aprendizaje por modelos antes del refuerzo directo; la autoeficacia es la expectativa de poder realizar una tarea concreta. La imitación, el refuerzo y las medidas de autoeficacia responden a preguntas diferentes.",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Teoría de la autodeterminación",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Edward L. Deci y Richard M. Ryan",
+      "example": "Situación didáctica: Dos alumnos resuelven el mismo problema matemático. Uno evita una reprimenda y el otro considera importante la materia para un objetivo elegido personalmente. La clase analiza por qué ambos pueden tener motivación extrínseca pero distinta autodeterminación.",
+      "example_secondary": "Situación didáctica: Un docente asigna a dos clases la misma tarea difícil. Una recibe una explicación de su finalidad, opciones y apoyo concreto a la competencia; la otra solo puntos y penalizaciones por errores. El alumnado discute las predicciones teóricas y las observaciones necesarias para contrastarlas.",
+      "contrast": "La autoeficacia de Bandura enfatiza las expectativas de realizar acciones específicas y se relaciona con el aprendizaje observacional. La autodeterminación investiga además la calidad de la motivación y las experiencias de autonomía y vinculación. Los conceptos se solapan, pero no son idénticos.",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Memoria, recuperación y práctica espaciada",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hermann Ebbinghaus; Henry L. Roediger III y Jeffrey D. Karpicke; Nicholas J. Cepeda y colaboradores",
+      "example": "Situación didáctica: Dos grupos estudian el mismo material histórico. Uno lee el texto tres veces; el otro una vez y luego intenta recuperar los puntos principales sin mirarlo. La clase compara la evocación inmediata y diferida.",
+      "example_secondary": "Situación didáctica: El alumnado aprende unas palabras extranjeras. Un grupo concentra toda la práctica en un día y otro distribuye el mismo tiempo entre varios días. Antes de la prueba diferida ambos indican su confianza. El diseño distingue retención real, dominio percibido y rendimiento inmediato.",
+      "contrast": "La autodeterminación estudia por qué un alumno se implica y siente que su aprendizaje le pertenece. La investigación de recuperación y espaciamiento estudia cómo se recuerda información después de practicar. Motivación y memoria se influyen mutuamente, pero son niveles explicativos distintos.",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Desarrollo de la identidad – Erikson y Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erik H. Erikson; James E. Marcia; investigaciones longitudinales posteriores sobre identidad",
+      "example": "Situación didáctica: Un adolescente ficticio cambia de trayectoria académica al conocer comunidades educativas diferentes. El alumnado distingue la exploración de posibilidades del compromiso con una elección sin clasificar a la persona como madura o inmadura.",
+      "example_secondary": "Situación didáctica: Dos entrevistas hipotéticas muestran la misma elección profesional por motivos distintos. Se examina qué se conoce realmente sobre exploración y compromiso y por qué una conversación no establece un estatus de identidad permanente.",
+      "contrast": "La identidad social se ocupa de la influencia de pertenencia y procesos intergrupales en la autocomprensión. Erikson y Marcia se centran más en la exploración personal, los compromisos y el desarrollo temporal. Pueden iluminar a una misma persona en niveles distintos sin ser equivalentes.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Teoría de la identidad social",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Henri Tajfel y John Turner",
+      "example": "Situación didáctica: Dos grupos de estudiantes asignados aleatoriamente evalúan las mismas propuestas bajo distintas etiquetas grupales.",
+      "example_secondary": "Situación didáctica: Una clase recibe dos etiquetas grupales aleatorias y distribuye puntos entre destinatarios anónimos. El alumnado examina si el reparto respalda un efecto de grupo mínimo sin concluir que todos los conflictos reales tienen la misma causa.",
+      "contrast": "La teoría del conflicto realista de Sherif estudia cómo la competencia y las metas comunes afectan a los grupos; la identidad social examina también la categorización sin conflicto de recursos. Los cinco factores se refieren a rasgos individuales y no predicen por sí solos cambios de juicio tras asignar grupos.",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Conformidad e influencia social",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Solomon Asch y psicólogos sociales posteriores",
+      "example": "Situación didáctica: Un participante escucha a varias personas dar la misma respuesta manifiestamente incorrecta antes de su turno.",
+      "example_secondary": "Situación didáctica: Un ejercicio de replicación compara respuestas a una tarea sencilla de líneas cuando la mayoría responde en voz alta o anónimamente. Se examina la composición grupal y el diseño de medición, no un porcentaje universal de obediencia.",
+      "contrast": "Los experimentos de conformidad de tipo Asch verifican si respuestas concretas cambian ante presión grupal, por ejemplo cuando una mayoría unánime se equivoca. La identidad social investiga cómo identificarse con un grupo vuelve significativas sus normas. Seguir a la mayoría no demuestra automáticamente una fuerte identidad grupal.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Soledad y pertenencia – Weiss, Baumeister y Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Robert S. Weiss; Roy F. Baumeister; Mark R. Leary; Comisión de la OMS sobre Conexión Social",
+      "example": "Situación didáctica: Dos estudiantes ficticios tienen el mismo número de conocidos, pero describen niveles de apoyo muy distintos. La clase distingue número de contactos, intimidad relacional y deseos personales, y considera qué debe preguntarse antes de describir la soledad.",
+      "example_secondary": "Situación didáctica: Un municipio ficticio abre un lugar de encuentro y lo considera exitoso por el número de visitantes. El alumnado propone medir por separado a lo largo del tiempo participación efectiva, voluntariedad, soledad y pertenencia.",
+      "contrast": "La identidad social estudia cómo pertenecer a grupos y compararlos afecta a la autopercepción y las relaciones intergrupales. Las teorías de soledad examinan más directamente calidad, cercanía y diferencia entre contacto y experiencia subjetiva. Pertenecer a un grupo no implica ausencia de soledad.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Estigma – Goffman, Link y Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erving Goffman; Bruce G. Link y Jo C. Phelan",
+      "example": "Situación didáctica: Dos artículos periodísticos describen un mismo programa de apoyo con lenguajes diferentes. Se examinan categorías, supuestos y relaciones de poder sin concluir nada sobre la salud de las personas mencionadas.",
+      "example_secondary": "Situación didáctica: Un edificio público utiliza un formulario electrónico inaccesible para algunos visitantes. El grupo distingue una posible exclusión estructural, la actitud de un empleado y la experiencia individual, preguntando qué evidencia respalda cada afirmación.",
+      "contrast": "La identidad social estudia cómo la pertenencia y las comparaciones intergrupales influyen en los juicios. La teoría del estigma analiza además descrédito social, diferencias de estatus, discriminación y poder institucional. Diferenciar grupos no equivale automáticamente a estigmatizar.",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Crisis colectivas – de Lindemann a la investigación sobre el 22 de julio",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Stevan E. Hobfoll y colaboradores; investigadores de NKVTS que siguieron a supervivientes de Utøya",
+      "example": "Situación didáctica: La clase examina cómo el Centro del 22 de Julio comunica hechos documentados y cómo NKVTS estudió distintas reacciones posteriores. Se construyen cronologías separadas del acontecimiento y de las investigaciones sin inferir la salud de supervivientes concretos.",
+      "example_secondary": "Situación didáctica: Un municipio ficticio pierde acceso a escuelas, transporte público y servicios sanitarios tras un desastre. Se distinguen niveles materiales, sociales e individuales de causalidad y se debate por qué un programa no puede evaluarse solo por la participación.",
+      "contrast": "La resiliencia estudia factores protectores y adaptación temporal. Las crisis colectivas investigan además cómo los sucesos alteran servicios, vida pública y distintas poblaciones. La resiliencia no es una medida moral de las personas afectadas.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Resiliencia y factores protectores",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Emmy E. Werner y Ruth S. Smith (estudios longitudinales de Kauai); Ann S. Masten (sistemas del desarrollo)",
+      "example": "Situación didáctica: Un estudio sigue cómo el entorno escolar y el apoyo adulto covarían con el desarrollo tras un acontecimiento adverso.",
+      "example_secondary": "Situación didáctica: En un estudio escolar longitudinal hipotético se siguen tanto las adversidades como el acceso a apoyo adulto. El alumnado distingue resultados del desarrollo de medidas de síntomas de TEPT autoinformados por adultos y debate posibles factores de confusión.",
+      "contrast": "El modelo de evaluación del estrés estudia exigencias y posibilidades de actuar en una situación concreta. La resiliencia sigue cambios y factores protectores durante años. Incluso las asociaciones longitudinales no establecen automáticamente causas del desarrollo de una persona ni un pronóstico individual.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Seguridad tras una crisis – Hobfoll y primeros auxilios psicológicos",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Stevan E. Hobfoll, Patricia Watson y colaboradores; OMS, War Trauma Foundation y World Vision International",
+      "example": "Situación didáctica: Un centro ficticio de evacuación tiene vigilantes y puertas cerradas, pero información poco clara sobre el destino de las familias. Se distingue protección física, flujo real de información y confianza percibida, considerando los datos necesarios.",
+      "example_secondary": "Situación didáctica: Un municipio registra que casi todos los participantes de un programa ficticio de emergencia recibieron una llamada. La clase formula preguntas separadas sobre contacto, ayuda práctica, derivación y necesidades insatisfechas, sin considerar la cobertura prueba de seguimiento eficaz.",
+      "contrast": "Las crisis colectivas explican cómo los sucesos afectan a distintos niveles y momentos. La perspectiva de seguridad examina más específicamente las condiciones de protección y apoyo que hacen manejable la situación y si los servicios se perciben como previsibles.",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Violencia y adversidad – control coercitivo y exposición continuada",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Evan Stark; Centro Noruego de Estudios sobre Violencia y Estrés Traumático (NKVTS)",
+      "example": "Situación didáctica: Dos resúmenes de investigación ficticios sobre un caso inventado mencionan respectivamente un incidente físico y varias supuestas acciones de control a lo largo del tiempo. Se distingue lo documentado, lo controvertido y las preguntas diferenciadas de los sistemas sanitario y jurídico.",
+      "example_secondary": "Situación didáctica: Un servicio ficticio registra que una persona se ha mudado y supone que terminó la adversidad. La clase examina por qué también debe investigarse el acceso real a información, protección, vivienda y ayuda posterior sin extraer conclusiones diagnósticas.",
+      "contrast": "La evaluación del estrés analiza cómo se interpreta y afronta la adversidad. El enfoque de patrones de violencia examina además acciones concretas, responsabilidad, amenazas, control material y condiciones que mantienen el peligro. Evaluar el afrontamiento no sustituye documentar lo que realmente ocurre.",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Duelo – de los modelos por etapas al modelo de proceso dual",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Elisabeth Kübler-Ross; Margaret Stroebe y Henk Schut",
+      "example": "Situación didáctica: Tras una muerte, una persona quiere mirar fotografías, pero también necesita gestionar facturas y establecer nuevas rutinas. El alumnado utiliza el modelo para describir las dos clases de tareas y por qué la atención puede alternar normalmente.",
+      "example_secondary": "Situación didáctica: Un docente encuentra un cartel que afirma que todo doliente debe pasar por cinco etapas en orden fijo. El alumnado compara la afirmación con el libro histórico de 1969 y estudios sobre variabilidad, y propone un texto educativo más preciso.",
+      "contrast": "La resiliencia estudia diferencias en adaptación y circunstancias protectoras a lo largo del tiempo tras la adversidad. El proceso dual describe cómo pueden alternarse demandas cotidianas y reacciones a la pérdida. Funcionar bien en la vida diaria no demuestra ausencia de duelo.",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Terapia cognitiva y terapia cognitivo-conductual",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Aaron T. Beck (investigación cognitiva de la depresión) y Albert Ellis (tradición racional-emotiva diferenciada); Beck, Rush, Shaw y Emery (1979)",
+      "example": "Situación didáctica: Un estudiante contrasta explicaciones alternativas de una situación académica específica sin formular conclusiones diagnósticas.",
+      "example_secondary": "Situación didáctica: Un ejercicio metodológico compara dos ensayos aleatorizados publicados sobre depresión con grupos de control diferentes. Se estudia cómo el riesgo de sesgo y los tratamientos de comparación afectan a las estimaciones metaanalíticas, sin dar recomendaciones terapéuticas.",
+      "contrast": "Las terapias psicodinámicas estudian patrones relacionales y procesamiento emocional, entre otras cuestiones; la TCC suele utilizar métodos cognitivos y conductuales estructurados. Ambas cuentan con investigación de resultados clínicos, pero un efecto terapéutico no demuestra todas las explicaciones psicoanalíticas ni el modelo causal cognitivo completo de Beck.",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Historia institucional de la psiquiatría – Gaustad, Dikemark y Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Herman Wedel Major; Heinrich Ernst Schirmer; Victor Nordan; psiquiatras, pacientes y autoridades sanitarias posteriores",
+      "example": "Situación didáctica: La clase compara el plano de un manicomio histórico con un servicio municipal ficticio. Se estudian las funciones de ubicación, acceso, responsabilidad y participación del paciente, distinguiendo ideales jurídicos de prácticas documentadas.",
+      "example_secondary": "Situación didáctica: Dos descripciones museísticas ficticias presentan un hospital histórico exclusivamente como lugar de tratamiento o exclusivamente de control. Se utilizan fechas, planos, fuentes sobre trabajo y tratamiento y posibles testimonios de pacientes para elaborar una descripción más precisa y matizada.",
+      "contrast": "El modelo biopsicosocial explica interacciones entre condiciones biológicas, psicológicas y sociales. La historia institucional pregunta qué autoridades, profesiones, edificios y reglas jurídicas organizaron el tratamiento en distintas épocas. Un marco no documenta automáticamente el otro.",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modelo biopsicosocial",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "George L. Engel",
+      "example": "Situación didáctica: Un investigador examina cómo los patrones de sueño, las condiciones laborales y el apoyo social pueden influir en un mismo problema informado.",
+      "example_secondary": "Situación didáctica: Se comparan dos diseños sobre la misma dificultad de sueño: uno registra solo fisiología y otro también horarios laborales y presión social. La clase debate qué variables pueden contrastarse y por qué el marco no basta para establecer causalidad.",
+      "contrast": "La psicología humanista enfatiza experiencia subjetiva, autonomía y significado. Engel propone medir condiciones biológicas, psicológicas y sociales concretas en relación entre sí. Ambas perspectivas amplían una comprensión estrecha de la enfermedad, pero su amplitud no demuestra efectos causales sin estudios específicos.",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Tratamiento y cuidados – de la relación de enfermería a los servicios coordinados",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Hildegard E. Peplau; George L. Engel; OMS y autoridades sanitarias noruegas",
+      "example": "Situación didáctica: En una trayectoria ambulatoria ficticia se registran consultas realizadas, pero no se produce seguimiento municipal tras el alta. Se distinguen método terapéutico, cuidados, reparto de responsabilidad y continuidad real.",
+      "example_secondary": "Situación didáctica: Dos notas hospitalarias ficticias de décadas distintas describen la misma tarea de enfermería con lenguajes diferentes sobre autoridad y cooperación. El alumnado distingue ideales profesionales históricos de datos sobre experiencias de pacientes.",
+      "contrast": "La historia institucional analiza edificios, normas, profesiones y autoridad en salud mental. La investigación de tratamiento y cuidados examina además la ayuda realmente prestada, la continuidad y la experiencia del paciente. Los textos legales y planes organizativos históricos no prueban el éxito de una trayectoria asistencial.",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Intervención en crisis – de Lindemann y Caplan a los servicios modernos",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Erich Lindemann; Gerald Caplan; Stevan E. Hobfoll y colaboradores; OMS",
+      "example": "Situación didáctica: Un municipio ficticio informa que completó el 90 % de los contactos proactivos tras un acontecimiento. Antes de evaluar el servicio se identifican datos independientes sobre ayuda práctica, seguimiento y necesidades insatisfechas.",
+      "example_secondary": "Situación didáctica: Dos archivos ficticios de crisis contienen cronologías separadas del acontecimiento y de los servicios de apoyo. Se comparan para demostrar por qué la documentación histórica del suceso no describe por sí sola las reacciones individuales.",
+      "contrast": "La perspectiva de seguridad examina protección física, seguridad percibida, información y apoyo real tras una crisis. La historia de la intervención pregunta también quién asume responsabilidad y cómo continúa la asistencia tras el contacto inicial. Un principio de seguridad no es un protocolo clínico ni prueba de eficacia.",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Rol del paciente y participación – del rol de enfermo a las decisiones compartidas",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Talcott Parsons; Cathy Charles, Amiram Gafni y Tim Whelan; movimientos de pacientes y usuarios de servicios",
+      "example": "Situación didáctica: Un registro clínico ficticio indica que el paciente fue informado, pero no documenta alternativas ni metas personales. Se formulan preguntas que distinguen información y decisiones compartidas sin decidir qué tratamiento elegir.",
+      "example_secondary": "Situación didáctica: La clase recibe dos entrevistas ficticias de pacientes del mismo tipo de servicio con experiencias distintas de haber sido escuchados. Se debate muestreo, idioma y contexto antes de generalizar.",
+      "contrast": "La investigación de cuidados examina acciones, organización y continuidad de los servicios. El estudio del rol del paciente pregunta quién recibe información comprensible e influencia real en las decisiones, incluidas medidas desde su perspectiva. Documentar un plan terapéutico no basta para establecer participación genuina.",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Alianza terapéutica – Rogers, Bordin y la relación terapéutica",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "Carl R. Rogers; Edward S. Bordin; Christoph Flückiger y colaboradores",
+      "example": "Situación didáctica: En una conversación ficticia, paciente y terapeuta coinciden en la meta pero discrepan sobre cómo alcanzarla. Se aplican los tres componentes de Bordin para describir la diferencia sin inferir el resultado terapéutico.",
+      "example_secondary": "Situación didáctica: Dos trayectorias ficticias de terapia digital tienen sesiones de igual duración, pero diferente acceso a privacidad y seguimiento entre sesiones. La clase propone medidas independientes de privacidad, accesibilidad, alianza y eficacia.",
+      "contrast": "La terapia cognitiva describe métodos concretos y examina efectos en estudios de resultados. La alianza terapéutica concierne a la colaboración sobre metas, tareas y vínculo en distintos enfoques. Una asociación entre alianza y resultado no demuestra que el vínculo causara la mejora; la influencia puede operar en sentido inverso.",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

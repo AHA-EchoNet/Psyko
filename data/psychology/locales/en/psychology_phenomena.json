@@ -1,0 +1,866 @@
+{
+  "version": 1,
+  "kind": "history_go_psychology_phenomena",
+  "description": "Psychological phenomena, cognitive patterns and self-help concepts for Psyko.",
+  "safety_note": "This content is intended for self-help, psychoeducation and reflection. It is not a substitute for healthcare.",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "Catastrophizing",
+      "category": "kognitivt_monster",
+      "short": "When your mind jumps straight to the worst possible outcome.",
+      "description": "Catastrophizing can resemble a mental alarm in which a possible problem is quickly interpreted as an impending crisis. Uncertainty may be interpreted as danger even when the outcome is unclear.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "tankelesing",
+      "title": "Mind reading",
+      "category": "kognitivt_monster",
+      "short": "Assuming what other people think without clear evidence.",
+      "description": "Mind reading can be associated with social uncertainty, when you fill in other people's thoughts with your own assumptions. It may help to examine what was actually said and distinguish it from your interpretation.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "All-or-nothing thinking",
+      "category": "kognitivt_monster",
+      "short": "Interpreting something as either complete success or total failure.",
+      "description": "This pattern can resemble black-and-white judgments that leave out nuance. Small mistakes may then feel like evidence that everything has failed.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "Overgeneralization",
+      "category": "kognitivt_monster",
+      "short": "Using one event to establish a rule about what always or never happens.",
+      "description": "Overgeneralization can occur when individual experiences are given too much explanatory weight. It may help to look for exceptions.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "negativt_filter",
+      "title": "Mental filtering",
+      "category": "kognitivt_monster",
+      "short": "Giving negative signals all your attention while filtering out nuances.",
+      "description": "Mental filtering can resemble selective attention in which what is going well is downplayed. It may be associated with stress, self-criticism or prolonged vigilance.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "Should and must statements",
+      "category": "kognitivt_monster",
+      "short": "When internal rules become rigid demands with no room for context.",
+      "description": "This pattern can reflect inflexible standards. It may help to examine whether these demands support your progress or keep you stuck.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "Emotional reasoning",
+      "category": "kognitivt_monster",
+      "short": "Interpreting a feeling as proof of a fact.",
+      "description": "Feelings are signals, not definitive answers. Emotional reasoning can involve confusing bodily arousal with an assessment of reality.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "personalisering",
+      "title": "Personalization",
+      "category": "kognitivt_monster",
+      "short": "Taking too much responsibility for other people's reactions.",
+      "description": "Personalization can occur when you interpret neutral events as being caused by you. It may be associated with feeling excessive responsibility.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "Fortune telling",
+      "category": "kognitivt_monster",
+      "short": "Assuming a negative future outcome as though it were already certain.",
+      "description": "Fortune telling can involve prejudging an event and preparing for failure before the situation has been tested.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "Confirmation bias",
+      "category": "bias",
+      "short": "Looking for signs that support what you already believe.",
+      "description": "Confirmation bias can lead to overlooking contrary evidence. It may help to examine evidence both for and against your interpretation.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "Negativity bias",
+      "category": "bias",
+      "short": "Giving more weight to negative events than positive ones.",
+      "description": "Negativity bias can involve prioritizing possible threats over other learning opportunities. It may be associated with prolonged arousal.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "Availability heuristic",
+      "category": "bias",
+      "short": "Judging what is easiest to remember as most likely.",
+      "description": "Vivid memories can dominate judgments. It may help to examine the base rate: how often does this actually happen?",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "Cognitive dissonance",
+      "category": "mestring",
+      "short": "When thoughts, choices and values do not fit together.",
+      "description": "Dissonance can feel like inner friction. Reflection may help you reconsider your actions or interpretations more honestly.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "ruminasjon",
+      "title": "Rumination",
+      "category": "kognitivt_monster",
+      "short": "Repetitive thinking that goes in circles without resolving a problem.",
+      "description": "Rumination can resemble mental repetition in which the same topic is revisited without leading to action. A rumination log can help you observe the pattern over time.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "Reinforcement of avoidance",
+      "category": "mestring",
+      "short": "When avoidance provides short-term relief but creates longer-term restrictions.",
+      "description": "This pattern may involve negative reinforcement: discomfort decreases now, but fear may persist or grow later. Small, safe and appropriate steps toward feared situations may be worth exploring.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "trygghetssokende_atferd",
+      "title": "Safety-seeking behavior",
+      "category": "mestring",
+      "short": "Using rituals to reduce uncertainty in the moment.",
+      "description": "Safety-seeking strategies may help in the short term but can also prevent learning that a genuinely safe situation is manageable. Real protective measures should not be confused with unnecessary safety behaviors.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "laert_hjelpeloshet",
+      "title": "Learned helplessness",
+      "category": "mestring",
+      "short": "When repeated setbacks lead you to stop trying.",
+      "description": "This can resemble a pattern in which effort seems pointless. Small, measurable actions may be worth exploring.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "sosial_sammenligning",
+      "title": "Social comparison",
+      "category": "relasjon",
+      "short": "Measuring your own worth against the outward appearance of other people's lives.",
+      "description": "Social comparison may be associated with shame and feelings of inadequacy, especially during periods of considerable strain.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "spotlight_effekten",
+      "title": "Spotlight effect",
+      "category": "relasjon",
+      "short": "Overestimating how much other people notice you.",
+      "description": "The spotlight effect can create additional social pressure. It may help to consider how much attention other people actually devote to their own concerns.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "fundamental_attribusjonsfeil",
+      "title": "Fundamental attribution error",
+      "category": "relasjon",
+      "short": "Explaining other people's actions through personality rather than circumstances.",
+      "description": "This can entrench conflicts. It may help to explore a situational explanation before drawing conclusions.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "stressrespons",
+      "title": "Stress response",
+      "category": "stress",
+      "short": "The body's readiness system when it perceives a demand or danger.",
+      "description": "The stress response may increase heart rate and tension and narrow attention. Sleep, strain and recovery can be closely related.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "toleransevindu",
+      "title": "Window of tolerance",
+      "category": "stress",
+      "short": "The range of arousal in which you can function without becoming over- or under-aroused.",
+      "description": "Hyperarousal can resemble restlessness, urgency or alarm. Hypoarousal can resemble numbness, emptiness or disconnection. Both may be useful to notice.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "affektregulering",
+      "title": "Affect regulation",
+      "category": "affekt",
+      "short": "The ability to notice, tolerate and adjust strong emotions.",
+      "description": "Affect regulation is not about eliminating feelings, but about responding to them without letting impulses determine everything.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "oppmerksomhetsbias",
+      "title": "Attentional bias",
+      "category": "oppmerksomhet",
+      "short": "When attention is drawn toward threats, mistakes or interruptions.",
+      "description": "This can involve the mind prioritizing potential danger over other tasks. Structured breaks may be worth exploring.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "arbeidsminne",
+      "title": "Working memory",
+      "category": "oppmerksomhet",
+      "short": "The ability to hold and use information in the moment.",
+      "description": "When working memory is under pressure, you may lose track of what you are doing or switch between tasks. External supports can reduce cognitive load.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    },
+    {
+      "id": "eksekutiv_funksjon",
+      "title": "Executive function",
+      "category": "oppmerksomhet",
+      "short": "Skills involved in starting tasks, planning, prioritizing and self-regulation.",
+      "description": "Executive function concerns how actions are organized, including under pressure. Difficulties may involve repeatedly starting and stopping, postponing tasks or switching impulsively.",
+      "appears_when": [
+        "uncertainty",
+        "high mental strain",
+        "limited overview"
+      ],
+      "common_signs": [
+        "The pattern arises automatically in everyday life.",
+        "It can become difficult to distinguish a signal from an interpretation."
+      ],
+      "helpful_questions": [
+        "What is an observation, and what is an interpretation?",
+        "What might be useful to explore on a small scale this week?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Consider the pattern as information you can learn from. Small exercises may change your experience over time."
+    }
+  ]
+}

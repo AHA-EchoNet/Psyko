@@ -1,0 +1,567 @@
+{
+  "locale": "ur",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "تشخیصی درجہ بندی – کریپلن، DSM اور ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1899: ایمل کریپلن کی کتاب بیماری کے دوران پر زیادہ توجہ دینے والی نفسیاتی درجہ بندی کو ترقی دیتی ہے۔ 1948: عالمی ادارہ صحت ICD کی نظرثانی سنبھالتا ہے۔ 1952: پہلا امریکی DSM شائع ہوتا ہے۔ 1980: DSM-III واضح تشخیصی معیار اپناتا ہے۔ 2019: ICD-11 منظور؛ 2022: بین الاقوامی نفاذ؛ 2024: طبی تفصیلات اور تشخیصی تقاضوں (CDDR) کی اشاعت۔",
+      "idea": "کریپلن نے بیماری کے دوران اور علامات کے مجموعوں کا مطالعہ کیا؛ DSM اور ICD نے بعد میں اصطلاحات اور طبی معیار کو معیاری بنایا۔ درجہ بندی تحقیق، علاج اور اعدادوشمار کا موازنہ ممکن بناتی ہے، بغیر یہ فرض کیے کہ ہر زمرے کی واضح حیاتیاتی حد ہے۔ 1952 کے DSM-I اور 2024 کی ICD-11 رہنمائی کے درمیان تبدیلیاں تشخیص کی پیشہ ورانہ اور ادارہ جاتی تاریخ بھی دکھاتی ہیں۔",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "تحلیل نفسی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1895: بروئر اور فرائڈ کی Studien über Hysterie (ہسٹیریا پر مطالعات) شائع ہوتی ہے؛ 1896: فرائڈ تحلیل نفسی کی اصطلاح استعمال کرتا ہے؛ 1899/1900: Die Traumdeutung (خوابوں کی تعبیر)۔",
+      "idea": "تحلیل نفسی مخصوص تاریخی ماحول میں طبی اور تشریحی روایت کے طور پر ابھری۔ بروئر اور فرائڈ نے کیسوں کا تجزیہ کیا؛ فرائڈ نے بعد میں خوابوں اور علامات کو لاشعوری تنازعات سے جوڑا۔ ان توضیحی عملوں کو جدید نفسی حرکی علاج کی مؤثریت کے شواہد سے الگ جانچنا چاہیے۔",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رویّہ پسندی اور نتیجہ پر مبنی سیکھنا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1913 سے، خصوصاً 1930 سے 1960 کی دہائیوں تک۔",
+      "idea": "واٹسن کی طریقہ کار پر مبنی رویہ پسندی نے مشاہدہ پذیر رویے کو سائنسی تحقیق کا موضوع بنایا۔ سکنر نے نتیجہ پر مبنی تجزیہ آگے بڑھایا جس میں عمل کے نتائج اور تقویت کی شرائط اس کی تکرار کو متاثر کرتی ہیں۔ منفی تقویت سزا نہیں ہے۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "شعور – جیمز سے عالمی عملی میدان تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1890: ولیم جیمز The Principles of Psychology شائع کرتے اور شعور کو تجربے کا بہاؤ کہتے ہیں۔ 1988: برنارڈ بارز معلومات تک رسائی کا ادراکی عالمی عملی میدان ماڈل بناتے ہیں۔ 2001 اور 2011: ڈی ہین اور شانژو سمیت محققین دیکھتے ہیں کہ محدود معلومات شعوری استعمال اور رپورٹ کے لیے کیسے دستیاب ہوتی ہیں۔",
+      "idea": "شعور میں ذاتی تجربہ اور مختلف کاموں میں معلومات استعمال کرنے اور رپورٹ کرنے کی صلاحیت شامل ہیں۔ جیمز نے ذاتی تجربے کا تسلسل بیان کیا۔ بارز کے مطابق معلومات مشترکہ عملی نظام میں آنے پر متعدد مخصوص عملوں کو دستیاب ہوتی ہیں۔ عصبی ماڈل اس رسائی کے دماغ کے دور دراز حصوں کی مربوط سرگرمی سے تعلق کو جانچتا ہے۔ شعوری رسائی کا ماڈل لازماً نہیں بتاتا کہ تجربے کی ذاتی کیفیت کیوں ہوتی ہے۔",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "ادراکی نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً 1950 اور 1960 کی دہائیوں سے۔",
+      "idea": "ادراک، یادداشت، زبان اور مسئلہ حل کرنے کو معلومات کی پراسیسنگ اور ذہنی نمائندگی کے لحاظ سے دیکھا جاتا ہے۔",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "انسان دوست نفسیات",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً 1950 کی دہائی سے۔",
+      "idea": "راجرز کا فرد مرکز نقطۂ نظر ذاتی تجربے، ہمدردانہ فہم اور علاجی تعلق پر زور دیتا ہے؛ میسلو کا ترغیبی نظریہ ضروریات اور نشوونما کے امکانات پر توجہ دیتا ہے۔ دونوں متعلق مگر الگ علمی خدمات ہیں۔",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "شخصیت کا پانچ عوامل کا ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "بیسویں صدی میں شخصیت کی صفات کی تحقیق کے ذریعے ترقی ہوئی۔",
+      "idea": "پانچ عوامل کا ماڈل شخصیت کو پانچ مسلسل ابعاد میں بیان کرتا ہے: سماجی میل جول، موافقت پسندی، ذمہ داری اور نظم، جذباتی عدم استحکام (نیوروٹیسزم)، اور نئے تجربات کے لیے کشادگی۔ یہ شماریاتی ابعاد ہیں، لوگوں کی پانچ مقررہ قسمیں نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "نفسی پیمائش – ذہانت کی پیمائش سے نظریاتی تصور کی درستگی تک",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1904: اسپیئرمن مختلف کاموں کی کارکردگی میں تعلقات سے عمومی عامل تجویز کرتے ہیں۔ 1951: کرونباخ آزمائش کی داخلی ساخت کے متعلق الفا عددی پیمانہ شائع کرتے ہیں۔ 1955: کرونباخ اور میہل نظریاتی تصور کی درستگی کو ترقی دیتے ہیں۔ 2014 کے Standards for Educational and Psychological Testing تشریح، انصاف اور استعمال کے تقاضے جمع کرتے ہیں۔",
+      "idea": "نفسی پیمائش براہ راست نظر نہ آنے والی خصوصیات کا کاموں یا سوال ناموں کے جوابات سے تعلق دیکھتی ہے۔ اسپیئرمن نے دکھایا کہ مشترکہ تغیر شماریاتی طور پر جانچا جا سکتا ہے، مگر عامل اعداد کے نمونوں کا ماڈل ہے، فرد کی قدر یا پوری ذہانت کا براہ راست اظہار نہیں۔ پائیداری پیمائش کے تسلسل سے متعلق ہے؛ درستگی مخصوص تشریح اور استعمال کے لیے دلیل اور شواہد مانگتی ہے۔ کرونباخ اور میہل نے اسے نظریے اور متوقع تعلقات کے جال سے جوڑا۔",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "جذبات کی تنظیم – گروس کا عمل پر مبنی ماڈل",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1998: گروس ادراکی ازسرنو جائزے اور اظہار دبانے کا تجرباتی موازنہ اور جذبات کی تنظیم کا عمل پر مبنی ماڈل شائع کرتے ہیں؛ 2002: ادراکی اور سماجی نتائج کے مطالعے سے ماڈل آگے بڑھتا ہے۔",
+      "idea": "جذبات کی تنظیم میں یہ کوشش شامل ہے کہ کون سا جذبہ پیدا ہو، کب پیدا ہو اور کیسے محسوس اور ظاہر ہو۔ گروس کا ماڈل صورت حال کے انتخاب یا تبدیلی، توجہ کی سمت، تشریح کی تبدیلی اور جذبے کے فعال ہونے کے بعد ردعمل کی تنظیم میں فرق کرتا ہے۔ ادراکی ازسرنو جائزہ اور اظہار دبانا مختلف نتائج والی حکمت عملیاں ہیں۔ ماڈل ممکنہ عمل بیان کرتا ہے، ہر جذبے کو قابو کرنے کا فرض نہیں۔",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "ذہنی مختصر راستے اور ادراکی تعصبات",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1970 کی دہائی سے۔",
+      "idea": "ٹورسکی اور کاہنمن نے دکھایا کہ مثالوں کی آسان دستیابی، نمائندہ نمونے سے مشابہت اور ابتدائی عدد پر انحصار مخصوص کاموں میں منظم تعصب پیدا کر سکتے ہیں۔ دیگر تحقیقات دیکھتی ہیں کہ سادہ ذہنی مختصر راستے کب درست اور ماحول کے مطابق ہوتے ہیں۔",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "عملی یادداشت – بیڈلی اور ہچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1974: بیڈلی اور ہچ عملی یادداشت کو استدلال اور زبان میں عارضی ذخیرے اور پراسیسنگ کا نظام بتاتے ہیں۔ 2000: بیڈلی واقعاتی عارضی ذخیرہ (episodic buffer) تجویز کرتے ہیں۔ 2012: کثیر اجزائی ماڈل اور متبادل وضاحتوں کا جائزہ۔",
+      "idea": "عملی یادداشت ایسے عمل ہیں جو کام حل کرتے ہوئے محدود معلومات دستیاب رکھتے ہیں۔ بیڈلی اور ہچ نے کنٹرول کے کام اور لفظی و بصری مکانی معلومات کے ذیلی نظام الگ کیے۔ یہ ایک غیر فعال مختصر مدتی ذخیرے کے تصور کا متبادل تھا۔ واقعاتی ذخیرہ مختلف ذرائع کی معلومات کے عارضی انضمام کی وضاحت کے لیے بعد میں تجویز ہوا۔",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گبسن، توقعات اور پیش گوئی پر مبنی پراسیسنگ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1860 کی دہائی: ہیلم ہولٹز ادراک میں لاشعوری استنباط کا تصور بڑھاتے ہیں۔ 1979: گبسن The Ecological Approach to Visual Perception میں ماحول میں موجود معلومات اور براہ راست ادراک پر زور دیتے ہیں۔ 2000 کی دہائی سے پیش گوئی پر مبنی پراسیسنگ اہم ماڈلوں کا خاندان بنتی ہے۔ 2020: والش اور ساتھی موافق اور مخالف عصبی فعلی شواہد کا جائزہ لیتے ہیں۔",
+      "idea": "حواس اشارے درج کرتے ہیں، مگر ادراک ان اشاروں کے تعلق، سابقہ تجربے، عمل اور ماحول پر بھی منحصر ہے۔ ہیلم ہولٹز نے غیر یقینی میں تشریح پر زور دیا؛ گبسن کا خیال تھا کہ ماحول کی ساخت عمل کے لیے براہ راست معلومات دے سکتی ہے اور ہر تجربے کی ذہنی تعمیر ضروری نہیں۔ پیش گوئی کے ماڈل کہتے ہیں کہ دماغ توقعات اور آنے والی معلومات کا موازنہ کر کے فرق پر ماڈل بدلتا ہے۔ یہ وضاحتیں جزوی طور پر متبادل ہیں؛ پیش گوئی پر مبنی پراسیسنگ کوئی ایک ثابت شدہ قانون نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روزمرہ نفسیات – ہائیڈر، ذہنی مختصر راستے اور عادتیں",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: ہائیڈر The Psychology of Interpersonal Relations میں روزمرہ سببی وضاحتوں کا تجزیہ کرتے ہیں۔ 1974: ٹورسکی اور کاہنمن Judgment under Uncertainty شائع کرتے ہیں۔ 1990 کی دہائی سے گیگرینزر اور دیگر ماحولیاتی عقلیت پر تحقیق بڑھاتے ہیں۔ نئی تحقیق مستحکم سیاقی اشاروں پر دہرائے جانے والے ردعمل کے طور پر عادتیں دیکھتی ہے۔",
+      "idea": "روزمرہ نفسیات جانچتی ہے کہ لوگ بے ساختہ دوسروں کے اعمال کی تشریح اور اپنی عادتیں کیسے بناتے ہیں۔ ہائیڈر نے دکھایا کہ ہم فرد اور صورت حال میں سبب تلاش کرتے ہیں مگر نسبت غلط ہو سکتی ہے۔ ٹورسکی اور کاہنمن نے مخصوص کاموں میں ذہنی مختصر راستوں کے تعصب دکھائے؛ بعد کی تحقیق ماحول سے مطابقت رکھنے والے سادہ قواعد کی افادیت بھی دیکھتی ہے۔ عادت سوچا سمجھا انتخاب نہیں؛ حالات کے اشارے سیکھی ہوئی حرکت چلا سکتے ہیں۔",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "دباؤ اور ادراکی جائزہ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً 1960 سے 1980 کی دہائیوں تک۔",
+      "idea": "لیزرس اور فولک مین کے تعاملی ماڈل میں دباؤ اور مقابلے کا تعلق اس بات کے جائزے سے ہے کہ کیا اہم یا خطرے میں ہے (ابتدائی جائزہ)، عمل کے محسوس امکانات (ثانوی جائزہ)، اور صورت حال کے حقیقی تقاضے کیا ہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "وابستگی کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: بولبی بچوں کی وابستگی کا نظریہ بناتے ہیں؛ 1960 کی دہائی: اینس ورتھ کے میدانی مطالعات؛ جولائی 1969: اینس ورتھ، بیل اور اسٹےٹن ERIC میں محفوظ الگ مسودے میں A/B/C اور آٹھ ذیلی گروہ بیان کرتے ہیں، جو بعد میں 1971 کا کتابی باب بنا؛ 1970: Child Development میں رویے کا تجزیہ؛ 1978/1979: اینس ورتھ، بلیہار، واٹرز اور وال کی Patterns of Attachment (Erlbaum؛ فہرستوں میں سال مختلف ہیں)؛ 2015: Classic Edition میں طریقہ اور کوڈنگ کے ضمیمے نئے صفحہ نمبروں کے ساتھ۔ 2002 میں شریک مصنف ایورٹ واٹرز الگ کوڈنگ رہنما شائع کرتے ہیں جس میں اصل اقتباسات، بعد کے تبصرے اور مشابہت کی الگ میٹرکس ہے؛ یہ 1970 کی NAPS 00762 دستاویز نہیں۔",
+      "idea": "بولبی (1958) نے وابستگی کو بچے کے قربت تلاش کرنے والے رویے اور نگہداشت کرنے والے کے ردعمل کا تعامل کہا۔ ان کے متن میں ماں کا مطلب اصل نگہداشت کرنے والا تھا، لازماً حیاتیاتی ماں نہیں۔ انہوں نے چوسنے، لپٹنے، پیچھے چلنے، رونے اور مسکرانے کے پانچ اجزا بطور نظریاتی مفروضہ تجویز کیے۔ اینس ورتھ نے بعد میں دریافت، جدائی اور ملاپ کا مشاہدہ کیا، بچوں کی مقررہ اقسام نہیں بنائیں۔ بولبی نے اصل مقالے (1958، ص 370) میں یک مرکزی وابستگی (monotropy) کو مخصوص نگہداشت کرنے والے پر ردعمل کے ارتکاز کی وضاحتی اصطلاح کہا؛ لفظ خود سبب نہیں بتاتا۔ یہ دعویٰ نہیں کہ وابستگی صرف حیاتیاتی ماں سے ہو سکتی ہے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "سماجی سیکھنا اور اپنی صلاحیت پر یقین",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1960 کی دہائی سے۔",
+      "idea": "بینڈورا کا مشاہداتی سیکھنا بتاتا ہے کہ نمونے دیکھنے والے کی اپنی ابتدائی تقویت کے بغیر بھی سیکھنے پر اثرانداز ہو سکتے ہیں۔ اپنی صلاحیت پر یقین مخصوص اعمال انجام دینے کی اپنی استعداد کے بارے میں توقع ہے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "خود اختیاری کا نظریہ",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1971 کے ڈیسی کے ترغیبی تجربات سے، 1980 کی دہائی کی نظریاتی ترقی سے ہوتے ہوئے، 2000 میں ڈیسی اور ریان کے وسیع جائزوں تک۔",
+      "idea": "خود اختیاری کا نظریہ سرگرمی میں بذات خود دلچسپی اور کسی بیرونی مقصد کے لیے اسے کرنے کی وجہ الگ کرتا ہے۔ بیرونی ترغیب باہر سے کنٹرول شدہ یا اندر قبول ہو کر خود اختیاری والی ہو سکتی ہے۔ اختیار، قابلیت اور تعلق تین اہم نفسیاتی ضروریات ہیں۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "یادداشت، بازیافت اور وقفوں سے مشق",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1885 میں ایبنگ ہاؤس کی یادداشت کی تجرباتی تحقیق سے 2000 کی دہائی کی بازیافت اور وقفوں سے مشق کی منظم تحقیق تک۔",
+      "idea": "یادداشت معلومات کو رمز بند کرنے، برقرار رکھنے اور بازیافت کرنے کا عمل ہے۔ ایبنگ ہاؤس نے اس کی تجرباتی جانچ ممکن دکھائی؛ بعد کی تحقیق بتاتی ہے کہ فعال بازیافت اور وقت میں تقسیم شدہ مشق بعد میں یاد رکھنے میں مدد دے سکتی ہیں۔ دوبارہ پڑھنے میں مانوسیت کا احساس پائیدار سیکھنا نہیں۔",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "شناخت کی نشوونما – ایرکسن اور مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1966: مارسیا انٹرویوز پر مبنی شناختی حیثیت کا مطالعہ شائع کرتے ہیں۔ 1968: ایرکسن Identity: Youth and Crisis میں شناخت اور نفسی سماجی نشوونما کے کام جمع کرتے ہیں۔ 2000 کی دہائی سے طولی تحقیقات استحکام، تلاش اور تبدیلی کی زیادہ مفصل تصویر دیتی ہیں۔",
+      "idea": "ایرکسن نے شناخت کو نفسی سماجی نشوونما کا اہم مسئلہ کہا اور نوجوانی میں شناخت اور کردار کی الجھن کی کشمکش بیان کی۔ مارسیا نے تعلیم، پیشے اور عالمی نقطۂ نظر میں تلاش اور وابستگی کے ذریعے اسے تجرباتی طور پر جانچنے کی کوشش کی۔ چار شناختی حیثیتیں مخصوص عملی تعریف کے تحت نمونے ہیں، لوگوں کی مستقل قسمیں نہیں۔ بعد کی تحقیق شناخت کو تعلقات اور زندگی کے واقعات سے بننے والا عمل سمجھتی ہے۔",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "سماجی شناخت کا نظریہ",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1970 کی دہائی سے۔",
+      "idea": "سماجی شناخت کا نظریہ دیکھتا ہے کہ سماجی درجہ بندی اور گروہی شناخت اپنے اور دوسرے گروہوں کے بارے میں فیصلے کیسے بدل سکتی ہے۔ کم سے کم گروہوں کی تحقیق بتاتی ہے کہ سابقہ دشمنی کے بغیر بھی درجہ بندی اہم ہو سکتی ہے۔",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "مطابقت اور سماجی اثر",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً 1950 کی دہائی سے۔",
+      "idea": "گروہی اصول اور محسوس شدہ سماجی دباؤ جوابات اور فیصلوں پر اثر ڈال سکتے ہیں، خواہ کام سادہ دکھائی دے۔",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنہائی اور وابستگی کا احساس – وائس، باؤمائستر اور لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1973: وائس Loneliness: The Experience of Emotional and Social Isolation شائع کرتے ہیں۔ 1995: باؤمائستر اور لیری تعلق کی ضرورت کا وسیع نظریاتی اور تجرباتی جائزہ دیتے ہیں۔ 2020 کی دہائی میں عالمی ادارہ صحت سماجی روابط، تنہائی اور سماجی علیحدگی کو عوامی صحت کے مسائل کے طور پر آگے بڑھاتا ہے۔",
+      "idea": "وائس نے قریبی تعلقات کی کمی سے وابستہ جذباتی تنہائی اور کمزور سماجی شمولیت سے وابستہ سماجی تنہائی میں فرق کیا۔ باؤمائستر اور لیری نے 1995 میں مثبت اور دیرپا تعلقات کی وسیع انسانی ترغیب کی تحقیق جمع کی۔ عالمی ادارہ صحت محسوس شدہ تنہائی اور حقیقی سماجی روابط سے بیان ہونے والی علیحدگی میں فرق کرتا ہے۔ بہت سے روابط کے ساتھ تنہائی ہو سکتی ہے؛ اپنی مرضی سے اکیلے رہنا لازماً تنہائی نہیں۔",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "بدنامی اور سماجی داغ – گوفمین، لنک اور فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1963: گوفمین Stigma: Notes on the Management of Spoiled Identity شائع کرتے ہیں؛ 2001: لنک اور فیلن لیبل، دقیانوسی تصور، علیحدگی، مرتبے میں کمی اور امتیاز کو طاقت سے جوڑنے والا ماڈل بناتے ہیں۔",
+      "idea": "گوفمین نے دیکھا لوگ معاشرتی طور پر کم قدر شناخت کو دوسروں سے تعامل میں کیسے سنبھالتے ہیں۔ لنک اور فیلن نے اسے بڑھایا: سماجی داغ تب بنتا ہے جب لیبل، دقیانوسی تصور، علیحدگی، مرتبے میں کمی اور امتیاز غیر مساوی طاقت کے حالات میں ساتھ عمل کریں۔ عوامی داغ، اندر قبول کیا گیا داغ اور ادارہ جاتی اخراج میں فرق ضروری ہے۔",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "اجتماعی بحران – لنڈیمن سے 22 جولائی کی تحقیق تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: لنڈیمن شدید غم کا طبی مشاہداتی مطالعہ شائع کرتے ہیں جو آفات اور بحران کی ابتدائی تحقیق کا حصہ ہے۔ 2007: ہوبفول اور بین الاقوامی گروہ آفات اور بڑے پیمانے کے تشدد کے بعد نفسی سماجی مدد کے اصول جمع کرتے ہیں۔ 22 جولائی 2011: اوسلو اور اوٹویا میں دہشت گرد حملے۔ NKVTS کے بعد کے انٹرویوز وقت کے ساتھ مختلف ردعمل، مدد اور خدمات کی ضرورت جانچتے ہیں۔",
+      "idea": "اجتماعی بحران مشترکہ تاریخی واقعہ ہے، ایک جیسا نفسیاتی ردعمل نہیں۔ آفت جسمانی تحفظ، خاندان، روزگار، سماجی اعتماد اور خدمات کو بیک وقت متاثر کر سکتی ہے۔ لنڈیمن کی ابتدائی تحقیق محدود طبی مشاہدے کی روایت تھی؛ ہوبفول اور ساتھیوں نے بعد میں عمومی نفسی سماجی اصول بنائے۔ 22 جولائی کے بعد NKVTS کے بار بار مطالعات دکھاتے ہیں کہ سامنا، سماجی مدد، ضروریات، یاد اور وقتی تبدیلی کو الگ دیکھنا چاہیے۔ یادگاری مرکز تاریخ درج کرتا ہے، آنے والوں کی صحت نہیں جانچتا۔",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "نفسیاتی لچک اور حفاظتی عوامل",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1955: کاؤائی میں پیدا ہونے والے 698 بچوں کا طولی گروہ قائم؛ 1968: ورنر، بیئرمن اور ساتھی 866 دس سالہ بچوں کا الگ مطالعہ شائع کرتے ہیں، جس میں 1955 کے بچے اور 1956 کا الگ نمونہ شامل ہے؛ 1982: ورنر اور اسمتھ کی Vulnerable, but Invincible (بچپن اور نوجوانی)؛ 1989: کتاب کی دوبارہ اشاعت اور ورنر کا 32 سال تک پیروی کا الگ مقالہ؛ 1992: Overcoming the Odds بالغ عمر کی پیروی کی الگ کتاب؛ 1993: ورنر نشوونمائی راستے اور بالغ عمر کے تجزیے جمع کرتی ہیں؛ 2001: ماسٹن Ordinary Magic شائع کرتی ہیں۔",
+      "idea": "نفسیاتی لچک بڑی مشکلات کے سامنے موافقت کے عمل ہیں جنہیں نشوونمائی راستوں اور وسائل، تعلقات اور معاشرے کے تعامل سے جانچا جاتا ہے۔ ورنر اور اسمتھ کی کاؤائی تحقیق نے طولی روایت میں حصہ لیا۔ ورنر (1993) نے زندگی کے مختلف مرحلوں میں نتائج کی تبدیلی بیان کی؛ ماسٹن نے بعد میں پیدائشی مستقل صفت کے بجائے معمول کے حفاظتی نشوونمائی نظاموں پر زور دیا۔ لچک کو متعین خطرے، مدت اور موافقت کے معیار کے لحاظ سے سمجھنا چاہیے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "بحران کے بعد تحفظ – ہوبفول اور نفسیاتی ابتدائی امداد",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: ہوبفول اور بین الاقوامی ماہرین آفات کے بعد ابتدائی اور درمیانی مدت کی مدد کے پانچ اصول شائع کرتے ہیں۔ 2011: عالمی ادارہ صحت اور شراکت دار Psychological First Aid: Guide for Field Workers شائع کرتے ہیں۔ 22 جولائی 2011 کے بعد ناروے کی تحقیق پیش قدم مدد، رسائی اور نامکمل ضروریات بھی دیکھتی ہے۔",
+      "idea": "تحفظ میں خطرے سے حقیقی حفاظت، محسوس تحفظ، دستیاب معلومات، بنیادی ضروریات کی مدد اور قابل اعتماد خدمات جیسے قابل پیمائش حالات شامل ہیں۔ ہوبفول کے پانچ اصول تحفظ، سکون، انفرادی و اجتماعی صلاحیت پر یقین، سماجی روابط اور امید ہیں۔ نفسیاتی ابتدائی امداد انسانی اور عملی مدد ہے: دباؤ ڈالے بغیر سننا، ٹھوس ضروریات واضح کرنا اور مناسب مدد سے جوڑنا۔ یہ مخصوص نفسیاتی علاج یا فوری صحت یابی اور تحفظ کی ضمانت نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "تشدد اور مشکلات – جبری کنٹرول اور مسلسل سامنا",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: اسٹارک Coercive Control میں قریبی تعلقات میں علیحدگی، دھمکی، آزادی کی پابندی اور کنٹرول کے نمونوں کو منظم کرتے ہیں۔ ناروے کی جدید NKVTS تحقیق علیحدگی کے بعد مسلسل تشدد اور باضابطہ تعلق ختم ہونے کے باوجود مشکلات اور تحفظ کے خدشات جانچتی ہے۔",
+      "idea": "تشدد کا بوجھ صرف الگ جسمانی واقعات کا مجموعہ نہیں۔ اسٹارک کا جبری کنٹرول کا تصور وقت کے ساتھ دھمکی، علیحدگی، وسائل پر قبضہ اور آزادی کی کمی کے نمونے واضح کرتا ہے۔ مسلسل تشدد کی تحقیق رسمی علیحدگی اور نقصان دہ یا کنٹرول کرنے والے اعمال کے اصل خاتمے میں فرق کرتی ہے۔ نفسیاتی نتائج سامنا، مدد اور مادی تحفظ کے مطابق مختلف ہیں۔ ذمہ داری اعمال اور تشدد کرنے والے کی ہے، متاثرہ فرد کے ردعمل کی نہیں۔",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "غم – مراحل کے ماڈل سے دوہرے عمل کے ماڈل تک",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1969: کیوبلر راس مرنے کے قریب مریضوں سے گفتگو کی بنیاد پر On Death and Dying شائع کرتی ہیں؛ 1999: اسٹروبی اور شٹ سوگ سے موافقت کا دوہرا عمل شائع کرتے ہیں؛ 2010: بعد کے تجرباتی شواہد اور مزید جانچ پر بحث۔",
+      "idea": "سوگ مقررہ مراحل سے گزرنے کا لازمی سفر نہیں۔ کیوبلر راس نے موت اور بڑے نقصان سے متعلق گفتگو سے ممکنہ ردعمل بیان کیے؛ پانچ مراحل کی عام تشریح سب کے لیے مقررہ وقت سمجھنے پر گمراہ کن ہے۔ دوہرے عمل کا ماڈل نقصان پر مرکوز سرگرمیوں، مثلاً یاد اور تڑپ، اور زندگی کی بحالی کے کاموں، مثلاً نئے معمول اور کردار بنانے، کے درمیان باری باری توجہ بیان کرتا ہے۔",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "ادراکی علاج اور ادراکی رویہ جاتی علاج",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1950 کی دہائی: ایلس کا عقلی جذباتی طریقہ؛ 1963: بیک افسردگی میں ادراکی تحریفات پر لکھتے ہیں؛ 1977: رش، بیک، کوواکس اور ہولن کا ابتدائی کنٹرول شدہ علاجی موازنہ N = 41 (19 ادراکی علاج، 22 امیپرامین)؛ 1979: Cognitive Therapy of Depression؛ جنوری 1981: 12 ہفتے علاج کے بعد کوواکس کا ایک سالہ مطالعہ؛ ستمبر 1981: رش کا متقاطع تاخیری پینل تجزیہ، ہفتے 1–4 میں ادراکی، جذباتی اور جسمانی تبدیلی کی ترتیب؛ جولائی 1982: رش، بیک، کوواکس، وائزن برگر اور ہولن کا تقریباً 11 ہفتوں میں ناامیدی اور خود تصور کا الگ موازنہ، N = 35؛ 2023: CBT کا بڑا مجموعی تجزیہ۔",
+      "idea": "بیک نے 1963 میں 50 افسردہ مریضوں کے طبی انٹرویو اور موازنے کے لیے 31 غیر افسردہ نفسیاتی مریضوں کا مطالعہ کیا۔ منفی خود جائزہ، خود الزام اور ادراکی تحریفات سمیت نمونے بیان کیے اور افسردہ احساسات کی ادراکی وضاحت تجویز کی۔ اعداد نے خیالات اور جذبات کے سبب کی سمت ثابت نہیں کی۔ ایلس نے 1950 کی دہائی سے الگ عقلی جذباتی روایت بنائی۔ جدید ادراکی رویہ جاتی علاج مختلف ادراکی اور رویہ جاتی طریقے شامل کرتا ہے۔ تاریخی نظریاتی مقالہ یا سوچ کے نمونوں کا مشاہدہ بذات خود سببی عمل یا طبی علاج کا اثر نہیں ثابت کرتا۔",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "نفسیاتی علاج کے اداروں کی تاریخ – گاؤستاد، ڈیکیمارک اور وندرن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1848: ناروے کا ذہنی بیماری اور خصوصی ہسپتالوں کے قیام کا قانون؛ 1855: گاؤستاد، اس مقصد کے لیے بنایا پہلا نارویجین نفسیاتی ہسپتال؛ 1905: کرسٹیانیا کا بلدیاتی ڈیکیمارک ہسپتال کھلتا ہے؛ 1926: وندرن میں یونیورسٹی نفسیاتی کلینک کھلتا ہے۔ بعد میں علاج، قوانین اور خدمات کی تنظیم بدلتی ہے۔",
+      "idea": "نفسیاتی طب کی تاریخ علاج، عمارتوں، انتظام، مریضوں کے رہنے کے حالات اور فیصلے کے اختیار کی تقسیم بیان کرتی ہے۔ تاریخی ہسپتال اس وقت بنے جب نئے علاجی مقاصد اور عوامی کنٹرول قریبی تعلق رکھتے تھے۔ گاؤستاد، ڈیکیمارک اور وندرن عمارتوں اور اداروں کے کاموں کی تبدیلی دکھاتے ہیں۔ جدید حقوق اور معاشرے پر مبنی خدمات الگ تنظیمی ماڈل ہیں، مگر تمام اداروں، تجربات یا ادوار کو یکساں نہیں ثابت کرتیں۔ یہ ادارہ جاتی اور پیشہ ورانہ تاریخ ہے، شخصیت کا نظریہ نہیں۔",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "حیاتیاتی، نفسیاتی اور سماجی ماڈل",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1977 سے۔",
+      "idea": "اینگل کا حیاتیاتی، نفسیاتی اور سماجی ماڈل طبی نقطۂ نظر ہے جو تینوں طرح کے حالات کو ساتھ دیکھتا ہے۔ یہ سوال اور تجزیہ کا خاکہ ہے، ایک واحد آزمودہ سببی قانون نہیں۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "علاج اور دیکھ بھال – نرسنگ کے تعلق سے مربوط خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1952: پیپلاو Interpersonal Relations in Nursing میں مریض اور نرس کے تعامل کو پیشہ ورانہ مطالعے کا موضوع بناتی ہیں۔ 1977: اینگل Science میں حیاتیاتی، نفسیاتی اور سماجی ماڈل پیش کرتے ہیں۔ 2021: عالمی ادارہ صحت فرد مرکز، حقوق اور معاشرے پر مبنی خدمات بیان کرتا ہے۔ ناروے میں نظرثانی شدہ قومی نگہداشت کے راستے جنوری 2025 سے استعمال میں آئے۔",
+      "idea": "علاج کے عموماً واضح پیشہ ورانہ مقاصد اور طریقے ہوتے ہیں؛ نگہداشت میں احترام، عملی مدد اور تسلسل بھی شامل ہیں۔ پیپلاو نے نرسنگ کے تعلقات دیکھے، مخصوص نفسیاتی علاج کے اثر نہیں۔ اینگل نے طبی سمجھ کو حیاتیاتی، نفسیاتی اور سماجی حالات تک بڑھایا۔ جدید نگہداشت کے راستے پیروی کو واضح ذمہ داری اور خدمات کے درمیان منتقلی سے جوڑتے ہیں، مگر درج شدہ راستہ اکیلا مریض کا تجربہ نہیں دکھاتا۔",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "بحران میں مداخلت – لنڈیمن اور کیپلن سے جدید خدمات تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: لنڈیمن شدید غم کے ردعمل کا طبی مطالعہ؛ 1964: کیپلن Principles of Preventive Psychiatry میں بحران کی مدد کو احتیاطی اور معاشرتی نفسیاتی طب سے جوڑتے ہیں؛ 2007: ہوبفول اور ساتھی بڑے صدماتی واقعات کے بعد مدد کے پانچ اصول جمع کرتے ہیں؛ 2011: عالمی ادارہ صحت کی نفسیاتی ابتدائی امداد کی رہنمائی؛ 2021: فرد مرکز بحرانی خدمات کی الگ رہنمائی۔",
+      "idea": "بحران میں مداخلت ایک واحد علاج یا تشخیص نہیں۔ میدان تاریخی طور پر غم اور ذہنی بوجھ کی وضاحت سے صورت حال کے مطابق منظم مدد اور خدمات کی ذمہ داری تک پہنچا ہے۔ لنڈیمن کے طبی اعداد، کیپلن کے احتیاطی پروگرام اور بعد کی بین الاقوامی رہنمائی الگ ہیں۔ عملی مدد، پیشہ ورانہ خطرے کا جائزہ اور نفسیاتی علاج کے کام مختلف ہیں؛ واقعہ اکیلا فرد کا ردعمل طے نہیں کرتا۔",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "مریض کا کردار اور شرکت – بیمار کے کردار سے مشترکہ فیصلوں تک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1951: پارسنز بیماری اور ڈاکٹر کا کردار سماجی لحاظ سے بیان کرتے ہیں۔ 1997: چارلس، گفنی اور وہیلن طبی ملاقات میں مشترکہ فیصلہ سازی کے تقاضے جانچتے ہیں۔ 1999: مختلف فیصلوں کے لیے ماڈل کی ترقی۔ 2021: عالمی ادارہ صحت فرد مرکز حقوق پر مبنی ذہنی صحت کی خدمات کی رہنمائی جاری کرتا ہے۔ ناروے کے مریضوں کے حقوق میں معلومات اور شرکت پر زور ہے۔",
+      "idea": "تاریخی طور پر مریض کو بنیادی طور پر پیشہ ورانہ فیصلے وصول کرنے والا سمجھا جا سکتا تھا۔ بعد کے مشترکہ فیصلہ سازی کے نظریات پوچھتے ہیں کہ علم، انتخاب اور فرد کے اپنے مقاصد کیسے بانٹے جاتے ہیں۔ مریض کا تجربہ خدمات کو سمجھنے کا اہم ذریعہ ہے جبکہ کنٹرول شدہ مؤثریت کی تحقیق دوسرے سوالوں کا جواب دیتی ہے۔ دستخط شدہ منصوبہ لازماً حقیقی شرکت ثابت نہیں کرتا۔",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "علاجی اتحاد – راجرز، بورڈن اور علاجی تعلق",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1957: راجرز علاجی شخصیت کی تبدیلی کی شرائط کا نظریاتی مقالہ؛ 1979: بورڈن مقصد، کام اور تعلق پر عملی اتحاد بیان کرتے ہیں؛ 2018: فلوکیگر اور ساتھی روبرو اور انٹرنیٹ علاج میں اتحاد اور نتائج کے 295 آزاد مطالعات کا مجموعی تجزیہ شائع کرتے ہیں۔ جدید رہنمائی والا آن لائن علاج علاجی رابطے کے عملی ماحول کو وسیع کرتا ہے۔",
+      "idea": "علاجی اتحاد معالج اور مراجع کے تعاون کو بیان کرتا ہے، صرف اچھے تعلق کا احساس نہیں۔ راجرز نے ہمدردانہ فہم، قبولیت اور معالج کی اصلیت پر بحث کی؛ بورڈن نے مقصد، کام اور تعلق پر اتفاق الگ کیا۔ اتحاد کو مراجع، معالج یا مشاہدہ کرنے والا بیان کر سکتا ہے۔ جسمانی جگہ، ڈیجیٹل رابطہ، رازداری اور پیشہ ورانہ کردار ماحول بناتے ہیں لیکن خود تعلق کا محسوس تجربہ نہیں دکھاتے۔",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

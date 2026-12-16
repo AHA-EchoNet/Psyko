@@ -1,0 +1,74 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Uainishaji wa utambuzi wa kitabibu – Kraepelin, DSM na ICD",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kraepelin aliendeleza uainishaji wa magonjwa ya akili katika karne ya 19. DSM ilichapishwa mwaka 1952; WHO iliidhinisha ICD-11 mwaka 2019 na kuchapisha mahitaji ya utambuzi wa kitabibu mwaka 2024.",
+        "idea": "Mwongozo wa utambuzi huwapa wataalamu waliohitimu lugha ya pamoja ya kuelezea hali na dalili. Makundi na mahitaji yamebadilika kutokana na utafiti na mpangilio wa huduma za afya.",
+        "method": "Wanahistoria huchunguza matoleo mbalimbali ya miongozo na jinsi makundi yanavyofafanuliwa. Watafiti hutofautisha makubaliano kati ya watathmini na uhalali wa makundi yenyewe.",
+        "limit": "Mwongozo wa utambuzi hautoi maelezo ya mwisho kuhusu biolojia ya mtu. Dodoso fupi, picha au uchunguzi mmoja hauwezi kuthibitisha utambuzi wa kitabibu.",
+        "featured_reference_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103"
+        ]
+      }
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Uchanganuzi wa kisaikolojia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1895 Breuer na Freud walichapisha Studies on Hysteria. Karibu mwaka 1900 Freud aliendeleza uchanganuzi wa kisaikolojia kama mkabala wake wa nadharia na tiba.",
+        "idea": "Mkabala huu ulitokana na juhudi za kuelewa dalili kupitia masimulizi na uzoefu wa wagonjwa pamoja na dhana kuhusu migogoro isiyo katika ufahamu. Umeathiri sana historia ya saikolojia, ingawa maelezo mengi ya Freud yanabishaniwa.",
+        "method": "Freud na Breuer walitegemea mazungumzo ya kitabibu, visa vya watu binafsi na tafsiri. Tiba za kisaikolojia za kisaikodinamiki zilizofuata huchunguzwa kwa mbinu nyingine, ikiwemo tafiti za tiba. Nadharia za kihistoria na athari za tiba za kisasa lazima zitathminiwe tofauti.",
+        "limit": "Visa vya watu binafsi vinaweza kutoa ufahamu, lakini haviwezi peke yake kuthibitisha sababu za jumla za matatizo ya kisaikolojia. Utafiti wa tiba za kisasa za kisaikodinamiki hauthibitishi moja kwa moja nadharia za Freud kuhusu ndoto, ujinsia au michakato isiyo katika ufahamu.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/76454571/",
+          "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+        ]
+      }
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Mkabala wa kitabia na kujifunza kupitia matokeo",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "John B. Watson aliwasilisha mpango wake wa mkabala wa kitabia mwaka 1913. B. F. Skinner aliendeleza kujifunza kupitia matokeo kwa majaribio ya kitabia ya kimfumo na kuchapisha Science and Human Behavior mwaka 1953.",
+        "idea": "Mkabala wa kitabia huchunguza uhusiano kati ya hali, matendo na matokeo. Kwa Skinner, uimarishaji unaweza kuongeza uwezekano wa tendo; uimarishaji hasi si adhabu.",
+        "method": "Watafiti hubadilisha masharti ya kujifunza katika mazingira yanayodhibitiwa, huhesabu matendo yanayoonekana na kuchunguza ikiwa athari zinajirudia. Matokeo nje ya maabara lazima yapimwe tofauti.",
+        "limit": "Majaribio ya kujifunza hayaelezi peke yake uzoefu wa mtu binafsi, hali za kibayolojia au mazingira ya kijamii. Mabadiliko ya tabia katika mazingira moja hayawezi kujumlishwa kwa kila mtu.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Ufahamu – kutoka kwa James hadi nafasi ya kazi ya kimataifa ya akili",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "William James alielezea mtiririko wa uzoefu mwaka 1890. Bernard Baars alitoa modeli ya nafasi ya kazi ya akili mwaka 1988; takribani kati ya 2001 na 2011 Dehaene na wenzake walichunguza jinsi taarifa inavyofikika katika ufahamu.",
+        "idea": "Ubongo unaweza kuchakata taarifa bila sisi kuweza kuieleza. Nadharia ya nafasi ya kazi ya akili kwa ujumla hujaribu kueleza ni lini taarifa inapatikana kwa shughuli nyingi na kwa maelezo ya kiufahamu.",
+        "method": "Katika majaribio ya vichocheo vifupi sana au vilivyofichwa, watafiti hulinganisha kile ambacho washiriki wanasema waliona na miitikio yao pamoja na shughuli za ubongo. Tofauti hutumika kupima dhana maalumu.",
+        "limit": "Tunachoweza kueleza si lazima kiwe kila tunachopitia. Hakuna kipimo kimoja cha ubongo au nadharia moja inayotoa leo maelezo kamili ya ufahamu yanayokubaliwa na wote.",
+        "featured_reference_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
+    }
+  ]
+}

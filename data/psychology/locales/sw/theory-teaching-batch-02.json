@@ -1,0 +1,204 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Saikolojia ya utambuzi",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kuanzia miaka ya 1950, michakato ya kiakili ilipata tena nafasi kuu katika saikolojia ya majaribio. Kitabu Cognitive Psychology cha Ulric Neisser cha mwaka 1967 kilisaidia kuunganisha mkabala huu wa utafiti.",
+        "idea": "Saikolojia ya utambuzi huchunguza utambuzi wa hisi, kumbukumbu, lugha na utatuzi wa matatizo. Uwakilishi wa kiakili na uchakataji wa taarifa ni modeli za maelezo, si vitu vinavyoonekana moja kwa moja.",
+        "method": "Watafiti hulinganisha muda wa kuitikia, kazi za kumbukumbu na vipimo vya umakini na modeli mahususi za uchakataji wa taarifa. Modeli tofauti zinaweza kueleza data zilezile.",
+        "limit": "Matokeo ya kazi moja hayathibitishi kwamba modeli moja ndiyo maelezo pekee yanayowezekana ya kufikiri. Upeo wa matokeo unapaswa kuchunguzwa katika hali na sampuli nyingine.",
+        "featured_reference_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Saikolojia ya kibinadamu",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Abraham Maslow alichapisha nadharia yake ya motisha mwaka 1943. Carl Rogers aliendeleza tiba inayomweka mtu katikati na mwaka 1957 akapendekeza masharti sita ya uhusiano yanayoweza kusaidia mabadiliko ya kitiba.",
+        "idea": "Mkabala wa kibinadamu huchunguza uzoefu wa mtu binafsi, maana binafsi, motisha na mahusiano. Nadharia ya mahitaji ya Maslow na mkabala wa tiba wa Rogers ni michango inayohusiana lakini tofauti.",
+        "method": "Uchambuzi wa dhana na tafiti za kimaelezo huunganishwa na utafiti wa motisha na mahusiano ya kitiba. Masharti ya Rogers yanapaswa kutofautishwa na tafiti za baadaye kuhusu matokeo ya tiba.",
+        "limit": "Mpangilio wa mahitaji haujathibitishwa kuwa mfuatano wa jumla unaowahusu watu wote. Wala haijathibitishwa kwamba masharti sita ya Rogers yanatosha katika kila mchakato wa tiba. Ukuaji binafsi na maana ya maisha vinahitaji kufafanuliwa kabla ya kupimwa.",
+        "featured_reference_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346",
+          "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+        ]
+      }
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modeli ya vipengele vitano vya utu (Big Five)",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Katika utafiti wa sifa za haiba wa karne ya ishirini, Goldberg, Costa na McCrae walitengeneza maelezo ya kitakwimu kuhusu haiba. McCrae na John walitoa muhtasari wa modeli ya vipengele vitano mwaka 1992.",
+        "idea": "Modeli hii inaeleza vipimo vitano vya sifa za utu vinavyotofautiana kwa kiwango. Haiwagawa watu katika aina tano zisizobadilika, wala alama moja haitabiri kila tendo la mtu.",
+        "method": "Watafiti hutumia uchanganuzi wa vipengele kuchunguza mifumo ya majibu ya dodoso na maelezo ya haiba. Huchunguza uthabiti wa vipimo, watu wanaotoa taarifa, lugha na iwapo matokeo yanajirudia katika sampuli tofauti.",
+        "limit": "Modeli ya kitakwimu ya sifa si utambuzi wa kitabibu wala maelezo kamili ya sababu. Modeli ya HEXACO inaonyesha pia kwamba migawanyo mingine ya vipimo vya haiba inaweza kuwa muhimu kisayansi.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Upimaji wa kisaikolojia – kutoka kupima akili hadi uhalali wa dhana",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Spearman alichunguza uhusiano kati ya matokeo ya kazi mbalimbali mwaka 1904. Cronbach aliendeleza mbinu za upimaji mwaka 1951 na, pamoja na Meehl, akaeleza mwaka 1955 jinsi uhalali wa kipimo unavyopaswa kuthibitishwa kwa ushahidi.",
+        "idea": "Jaribio linaweza kutoa majibu thabiti bila kupima kile linachodai kupima. Upimaji wa kisaikolojia huchunguza jinsi alama zinavyokokotolewa na matumizi yanayoweza kuhalalishwa.",
+        "method": "Watafiti huchunguza jinsi matokeo ya kazi yanavyobadilika pamoja, uthabiti kati ya vipengee vya kipimo na uhusiano na vipimo vingine. Pia huchunguza iwapo kipimo kinafanya kazi kwa haki katika makundi tofauti.",
+        "limit": "Uthabiti mkubwa wa ndani wa kipimo si sawa na uhalali mzuri. Alama moja ya kipimo haithibitishi mtu ni nani wala utambuzi wake wa kitabibu.",
+        "featured_reference_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Udhibiti wa hisia – modeli ya mchakato ya Gross",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1998, James Gross alichunguza kutathmini upya hali na kukandamiza uonyeshaji wa hisia katika jaribio la maabara. Alieleza modeli ya mchakato wa udhibiti wa hisia ambayo tafiti za baadaye ziliendeleza.",
+        "idea": "Tunaweza kuathiri hisia kabla hazijakua kikamilifu na baada ya kujitokeza. Kubadili tafsiri ya hali ni tofauti na kujaribu kuficha hisia zetu.",
+        "method": "Katika jaribio moja, watu 120 walitazama kipande cha filamu kisichopendeza. Mtafiti alilinganisha hisia walizoripoti, namna walivyoonyesha hisia na miitikio ya mwili chini ya maelekezo tofauti.",
+        "limit": "Majaribio kuhusu hisia ya kuchukizwa na vipande vya filamu hayaonyeshi mkakati unaofaa kwa kila hali ya maisha. Uso unaoonekana mtulivu haumaanishi lazima kwamba hisia zimekwisha.",
+        "featured_reference_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+        ]
+      }
+    },
+    {
+      "id": "heuristikker",
+      "title": "Njia za mkato za kufikiri na upendeleo wa kiutambuzi",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Tversky na Kahneman walieleza kanuni rahisi za kufanya maamuzi mwaka 1974 na athari za namna taarifa zinavyowasilishwa mwaka 1981. Gigerenzer na Gaissmaier walitoa muhtasari wa mkabala mbadala kuhusu kanuni rahisi zinazolingana na mazingira mwaka 2011.",
+        "idea": "Njia za mkato hurahisisha tathmini na maamuzi. Baadhi ya shughuli huonyesha upendeleo wa kimfumo; katika mazingira mengine kanuni rahisi inaweza kuleta maamuzi mazuri.",
+        "method": "Majaribio hubadilisha mambo kama thamani ya kuanzia inayoweza kuathiri makadirio na namna chaguo linavyowasilishwa. Majibu hulinganishwa na modeli mahususi ya namna uamuzi unavyopaswa kufanywa. Kazi na mazingira ya uamuzi huathiri matokeo.",
+        "limit": "Upendeleo unaoonekana katika kundi wakati wa jaribio haumaanishi kwamba kila mtu anafikiri bila mantiki. Kanuni rahisi zinapaswa kutathminiwa kwa kuzingatia mahitaji ya kazi na taarifa zinazopatikana.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Kumbukumbu tendaji – Baddeley na Hitch",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1974, Baddeley na Hitch walionyesha jinsi uhifadhi wa muda mfupi na uchakataji hai wa taarifa unavyoweza kuchunguzwa kwa kutumia kazi zinazofanywa kwa wakati mmoja. Modeli ilipanuliwa mwaka 2000.",
+        "idea": "Kumbukumbu tendaji hutusaidia kuhifadhi taarifa wakati tunazitumia. Kuelewa sentensi huku tukikumbuka nambari kunaweza kuhitaji vipengele tofauti vya uwezo huu.",
+        "method": "Watafiti walilinganisha utendaji katika kazi za kufikiri kimantiki na lugha, wakati washiriki walifanya au hawakufanya kazi ya ziada ya kumbukumbu. Athari tofauti zilitoa msingi wa modeli yenye kazi kadhaa.",
+        "limit": "Vipengele vya modeli vinaeleza mifumo ya utendaji; si sehemu halisi zilizotenganishwa ndani ya ubongo. Kipimo kimoja hakiwezi kueleza kwa uhakika uwezo wote wa mtu.",
+        "featured_reference_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+        ]
+      }
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Utambuzi wa hisi – Gibson, matarajio na uchakataji wa kitabiri",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Helmholtz alijadili jinsi taarifa za hisi zinavyofasiriwa katika karne ya kumi na tisa. Gibson aliendeleza mkabala wa kiikolojia unaojulikana kupitia kitabu chake cha 1979. Tafiti za karibuni zaidi huchunguza jinsi matarajio yanavyoweza kuathiri uchakataji wa taarifa za hisi.",
+        "idea": "Jinsi tunavyotambua ulimwengu hutegemea taarifa za hisi na mazingira yanayotuzunguka. Watafiti hawakubaliani kuhusu kiwango ambacho utambuzi huu unahitaji mahitimisho na utabiri wa ndani.",
+        "method": "Majaribio hubadilisha matarajio, muktadha na vichocheo vya kuona. Watafiti wanahitaji kuchunguza iwapo matokeo yanaunga mkono hasa modeli za utabiri au yanaweza kuelezwa kwa njia nyingine.",
+        "limit": "Athari za matarajio hazithibitishi nadharia moja inayounganisha michakato yote ya utambuzi wa kihisi. Udanganyifu mmoja wa kuona pia hautoi hitimisho la uhakika kuhusu jinsi mtu anavyoelewa uhalisia kwa jumla.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Saikolojia ya kila siku – Heider, njia za mkato na mazoea",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1958, Heider alichunguza jinsi tunavyoeleza matendo ya wengine. Kuanzia mwaka 1974, Tversky na Kahneman walichunguza kanuni za haraka za kufanya maamuzi; tafiti za baadaye zimechunguza maamuzi yanayolingana na mazingira na mazoea.",
+        "idea": "Tunaunda maelezo ya haraka kuhusu matendo ya wengine. Wakati mwingine tunapuuza mazingira ya tendo au kutumia kanuni ya uamuzi isiyofaa kwa shughuli hiyo.",
+        "method": "Watafiti hubadilisha taarifa kuhusu hali, kazi za kufanya maamuzi na ishara thabiti za mazingira. Data zinapaswa kuwezesha kutofautisha dhana zinazopimwa na maelezo mbadala.",
+        "limit": "Tendo moja halifichui nia zilizofichika wala haiba ya mtu. Kufikiri haraka kunaweza kuleta matokeo mazuri, na mazoea huathiriwa na mazingira ambamo yanajifunzwa na kurudiwa.",
+        "featured_reference_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/"
+        ]
+      }
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Msongo na tathmini ya kiutambuzi",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Richard Lazarus na Susan Folkman waliendeleza uelewa wa msongo wa mawazo kama mwingiliano kati ya mtu na mazingira, hasa kuanzia miaka ya 1960 hadi 1980. Mwaka 1986, Folkman, Lazarus na wenzao walichunguza tathmini ya hali na mikakati ya kukabiliana nayo.",
+        "idea": "Msongo unaeleweka kama mwingiliano kati ya mahitaji ya hali, jinsi yanavyotathminiwa na rasilimali za kukabiliana nayo. Hii haimaanishi kwamba matatizo yapo katika mawazo pekee.",
+        "method": "Shajara, mahojiano na dodoso hurekodi tathmini za hali, mikakati ya kukabiliana na changamoto na matokeo katika hali mahususi. Uhusiano unaoonekana katika data hauonyeshi moja kwa moja sababu na athari.",
+        "limit": "Modeli hii haichukui nafasi ya utafiti wa michakato ya mwili inayohusiana na msongo wala uchambuzi wa hali za nje. Haitumiki kupima nguvu ya mtu au kumlaumu kwa matatizo ya muda mrefu.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      }
+    },
+    {
+      "id": "tilknytning",
+      "title": "Nadharia ya uhusiano wa kushikamana",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1958, John Bowlby aliwasilisha nadharia ya uhusiano wa kiambatano katika ukuaji. Katika miaka ya 1960 na 1970, Mary Ainsworth aliendeleza mbinu za uchunguzi, ikiwemo jaribio linaloitwa Strange Situation.",
+        "idea": "Watoto hutafuta usalama kutoka kwa walezi na kutumia mahusiano ya karibu kama msingi wa kuchunguza mazingira yao. Nadharia hii inahusu mwingiliano katika mahusiano maalumu, si aina ya utu isiyobadilika wala sharti la mzazi mmoja wa kibayolojia.",
+        "method": "Bowlby aliunganisha uchunguzi wa kitabibu na uchunguzi wa tabia za viumbe. Ainsworth alichunguza watoto nyumbani na katika hali sanifu za kutengana na kukutana tena na mlezi. Tafiti za baadaye huchunguza jinsi mifumo ya kiambatano inavyoweza kubadilika wakati wa ukuaji.",
+        "limit": "Strange Situation ni mbinu ya utafiti, si utambuzi wa kitabibu wala tathmini kamili ya mtoto na familia. Tafiti za mwanzo zilikuwa na sampuli chache; matokeo yanapaswa kufasiriwa kwa kuzingatia umri, utamaduni, hali na uzoefu wa baadaye.",
+        "featured_reference_urls": [
+          "https://wellcomecollection.org/works/ebjjsja2",
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/32772822/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Kujifunza kijamii na imani katika uwezo binafsi",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Bandura, Ross na Ross walichunguza jinsi watoto wanavyoiga tabia za watu wazima mwaka 1961. Mwaka 1977, Bandura alichapisha nadharia tofauti kuhusu imani ya mtu katika uwezo wake wa kutekeleza kazi.",
+        "idea": "Tunaweza kujifunza kwa kuwaangalia wengine bila sisi wenyewe kupata tuzo kwanza. Imani katika uwezo binafsi inahusu matarajio ya kutekeleza shughuli maalumu, si sifa ya jumla ya utu.",
+        "method": "Majaribio ya kujifunza kwa kuangalia wengine yalichunguza uigaji chini ya hali mahususi za maabara. Imani katika uwezo wa kutekeleza kazi inahitaji vipimo tofauti vinavyohusiana na kazi yenyewe; nadharia hizi hazitegemei jaribio moja.",
+        "limit": "Watoto hawaigi moja kwa moja kila tabia wanayoiona. Matokeo yanapaswa kupimwa katika mazingira mengine, na imani ya mtu katika uwezo wake inaweza kubadilika kulingana na kazi na uzoefu.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      }
+    }
+  ]
+}

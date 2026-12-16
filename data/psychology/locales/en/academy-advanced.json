@@ -1,0 +1,626 @@
+{
+  "locale": "en",
+  "editorial_state": "draft_not_independently_reviewed",
+  "advanced_studies": [
+    {
+      "id": "measurement",
+      "title": "When a measurement creates a distinction",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "metode",
+        "fordypning_klassifikasjon",
+        "fordypning_trekk"
+      ],
+      "scenario": "A fictional school tests a questionnaire intended to identify needs for academic support. Results are stable, but scores vary with the language of reading. Two assessors agree on who meets a specific criterion.",
+      "tasks": [
+        {
+          "prompt": "What distinguishes reliability, validity and inter-rater agreement in this example?",
+          "criterion": "A strong analysis explains that stability and agreement are different forms of consistency, while validity of interpretation requires separate evidence.",
+          "options": [
+            "Stability and inter-rater agreement concern consistency; validity concerns how well the interpretation is supported.",
+            "Stability over time establishes validity; inter-rater agreement establishes generalizability.",
+            "Inter-rater agreement establishes validity, while stability concerns only average scores."
+          ],
+          "correct": 0,
+          "feedback": "A strong analysis explains that stability and agreement are different forms of consistency, while validity of interpretation requires separate evidence.",
+          "choice_prompt": "What distinguishes reliability, validity and inter-rater agreement in this example?"
+        },
+        {
+          "prompt": "How could an alternative measure investigate whether language demands affect the result?",
+          "criterion": "Describe a comparison with equivalent academic demands and different language demands; assess whether the measures capture the same construct and whether groups are comparable.",
+          "options": [
+            "Compare two tasks that differ in both language and academic difficulty.",
+            "Compare equivalent academic tasks with different language demands and investigate whether they measure the same construct.",
+            "Repeat the same questionnaire with the same language demands several times."
+          ],
+          "correct": 1,
+          "feedback": "Describe a comparison with equivalent academic demands and different language demands; assess whether the measures capture the same construct and whether groups are comparable.",
+          "choice_prompt": "How could an alternative measure investigate whether language demands affect the result?"
+        },
+        {
+          "prompt": "Which inferences should the school avoid?",
+          "criterion": "Limit conclusions to measurement properties, not students' human worth, diagnoses or general abilities.",
+          "options": [
+            "Use stability to draw conclusions about students' general abilities.",
+            "Use inter-rater agreement as a basis for individual diagnostic classification.",
+            "Limit the result to measurement properties and the need for further investigation."
+          ],
+          "correct": 2,
+          "feedback": "Limit conclusions to measurement properties, not students' human worth, diagnoses or general abilities.",
+          "choice_prompt": "Which inferences should the school avoid?"
+        }
+      ],
+      "model": "Two stable measurements can reproduce the same systematic bias. Inter-rater agreement can also be high when a criterion is applied consistently, even if that criterion has limited validity. An experiment using alternative, linguistically comparable tasks and relevant external measures can illuminate whether the score is suitable for its purpose. None of these findings alone justifies individual classification."
+    },
+    {
+      "id": "mind_models",
+      "title": "One observation, several theories",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_psykoanalyse",
+        "fordypning_atferd",
+        "fordypning_kognisjon",
+        "fordypning_humanisme",
+        "fordypning_bevissthet",
+        "fordypning_emosjoner"
+      ],
+      "scenario": "In a constructed learning environment, a participant continues choosing the same task after the reward disappears. The participant reports that the task feels meaningful, and a new task produces a different response pattern.",
+      "tasks": [
+        {
+          "prompt": "Formulate two alternative explanations with clear theoretical foundations.",
+          "criterion": "Distinguish functional consequences, expectations and subjective meaning; avoid treating a historical interpretation as a documented motive.",
+          "options": [
+            "Both explanations must assume that the reward still exists.",
+            "One explanation can emphasize learned consequences and expectations, another perceived meaning.",
+            "The participant's report of meaning alone establishes which learning mechanism is operating."
+          ],
+          "correct": 1,
+          "feedback": "Distinguish functional consequences, expectations and subjective meaning; avoid treating a historical interpretation as a documented motive.",
+          "choice_prompt": "Which pair of explanations has clear theoretical foundations?"
+        },
+        {
+          "prompt": "What kind of observation could weaken each hypothesis?",
+          "criterion": "Specify different predictions under changed consequences, changed task conditions or systematic investigation of the participant's experience.",
+          "options": [
+            "Record more choices in the unchanged situation without distinguishing the hypotheses' predictions.",
+            "Use only the report of meaning to reject all consequence-based explanations.",
+            "Investigate whether choices change when consequences or task conditions change, and investigate perceived meaning separately."
+          ],
+          "correct": 2,
+          "feedback": "Specify different predictions under changed consequences, changed task conditions or systematic investigation of the participant's experience.",
+          "choice_prompt": "What kind of observation could weaken each hypothesis?"
+        },
+        {
+          "prompt": "Why are reporting and observable action insufficient to settle every question about consciousness?",
+          "criterion": "Distinguish reporting, information processing and subjective experience; show what the measures cannot settle.",
+          "options": [
+            "Reports and actions provide different indicators but do not alone settle their relationship to subjective experience.",
+            "An accurate verbal report is sufficient to measure all conscious information processing.",
+            "Observable action alone automatically distinguishes conscious from unconscious processes."
+          ],
+          "correct": 0,
+          "feedback": "Distinguish reporting, information processing and subjective experience; show what the measures cannot settle.",
+          "choice_prompt": "Why are reporting and observable action insufficient to settle every question about consciousness?"
+        }
+      ],
+      "model": "Behavior analysis can examine past and present consequence conditions, while cognitive models can examine expectations and task demands. Humanistic concepts can generate questions about perceived meaning. These explanations are not necessarily mutually exclusive. A report of meaning does not establish every mechanism, and the absence of a new reward does not prove that previous learning is irrelevant."
+    },
+    {
+      "id": "decision_lab",
+      "title": "Expectation, attention and decision-making",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "kognisjon",
+        "fordypning_arbeidsminne",
+        "fordypning_persepsjon"
+      ],
+      "scenario": "A fictional experimental group interprets ambiguous images and estimates a quantity after receiving a random number. Some participants must simultaneously keep a sequence of numbers in memory.",
+      "tasks": [
+        {
+          "prompt": "How can contextual cues, numerical anchors and concurrent memory demands be distinguished?",
+          "criterion": "Propose independent variation of conditions and comparable stimuli.",
+          "options": [
+            "Change all three conditions simultaneously and compare the total score.",
+            "Keep context and anchor linked and vary only the memory demand.",
+            "Vary contextual cues, anchors and memory demands independently with comparable stimuli."
+          ],
+          "correct": 2,
+          "feedback": "Propose independent variation of conditions and comparable stimuli.",
+          "choice_prompt": "How can contextual cues, numerical anchors and concurrent memory demands be distinguished?"
+        },
+        {
+          "prompt": "Which measures are needed to capture trade-offs between tasks?",
+          "criterion": "Measure accuracy and time in both tasks; do not interpret unchanged primary-task performance as absence of cost.",
+          "options": [
+            "Measure accuracy and time in both the primary task and memory task.",
+            "Measure only primary-task accuracy because it is the study's primary outcome.",
+            "Measure only how quickly participants respond to the memory task."
+          ],
+          "correct": 0,
+          "feedback": "Measure accuracy and time in both tasks; do not interpret unchanged primary-task performance as absence of cost.",
+          "choice_prompt": "Which measures are needed to capture trade-offs between tasks?"
+        },
+        {
+          "prompt": "What would a difference between conditions not prove?",
+          "criterion": "A good answer limits the result to the experiment and avoids declaring a single mental mechanism or general irrationality proven.",
+          "options": [
+            "The difference shows that one common mechanism explains all three conditions.",
+            "The difference may show an effect in the experiment, but cannot alone prove a particular mechanism or general irrationality.",
+            "The difference establishes that participants are generally irrational outside the experiment."
+          ],
+          "correct": 1,
+          "feedback": "A good answer limits the result to the experiment and avoids declaring a single mental mechanism or general irrationality proven.",
+          "choice_prompt": "What would a difference between conditions not prove?"
+        }
+      ],
+      "model": "A factorial design can vary context, anchors and memory load separately. Both image descriptions and quantity estimates should be recorded alongside memory-task performance. Possible interactions can be investigated, but must not automatically be attributed to one theory of perception or one working-memory limitation."
+    },
+    {
+      "id": "daily_explanations",
+      "title": "Everyday explanations and strain",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_attribusjon",
+        "fordypning_stress",
+        "fordypning_emosjoner"
+      ],
+      "scenario": "Two fictional work teams face the same deadline. Only one receives information about extra resources. Afterwards, observers describe the delay differently, while participants report both different emotions and different opportunities for action.",
+      "tasks": [
+        {
+          "prompt": "Distinguish the observer's attribution from the participants' stress appraisal.",
+          "criterion": "One concerns the attributed cause of behavior; the other concerns what is at stake and which resources are perceived as available.",
+          "options": [
+            "Attribution concerns attributed causes; stress appraisal concerns what is at stake and perceived resources.",
+            "Attribution and stress appraisal are two names for the same assessment of a deadline.",
+            "Attribution concerns only actual resources, while stress appraisal concerns the observer's person-based explanation."
+          ],
+          "correct": 0,
+          "feedback": "One concerns the attributed cause of behavior; the other concerns what is at stake and which resources are perceived as available.",
+          "choice_prompt": "What distinguishes the observer's attribution from the participants' stress appraisal?"
+        },
+        {
+          "prompt": "How can emotional expression and experience be investigated without equating them?",
+          "criterion": "Record participants' reports and observable expressions separately; consider the situation and any regulation instructions.",
+          "options": [
+            "Use observable expression as a direct measure of participants' emotions.",
+            "Record self-reports and observable expressions separately and consider the situation.",
+            "Replace observations with self-reports because expressions cannot provide relevant information."
+          ],
+          "correct": 1,
+          "feedback": "Record participants' reports and observable expressions separately; consider the situation and any regulation instructions.",
+          "choice_prompt": "How can emotional expression and experience be investigated without equating them?"
+        },
+        {
+          "prompt": "How can you avoid treating organizational demands as individual failings?",
+          "criterion": "Document actual demands and resources and limit inferences about personal motives.",
+          "options": [
+            "Compare delays alone and use the difference as a measure of effort.",
+            "Use observers' personal judgments instead of information about working conditions.",
+            "Document demands and resources before evaluating explanations concerning individuals."
+          ],
+          "correct": 2,
+          "feedback": "Document actual demands and resources and limit inferences about personal motives.",
+          "choice_prompt": "How can you avoid treating organizational demands as individual failings?"
+        }
+      ],
+      "model": "Information about extra resources may change appraisal of the situation. The observer's explanation of the delay, however, is not necessarily the actual cause. Self-reported emotion, expression and working conditions must be treated as distinct data sources. Simultaneous changes may suggest hypotheses about interactions but cannot establish a single cause."
+    },
+    {
+      "id": "learning_design",
+      "title": "A teaching experiment with three outcomes",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "laring",
+        "fordypning_sosial_laring",
+        "fordypning_motivasjon"
+      ],
+      "scenario": "A fictional course combines demonstration, freedom of choice and retrieval practice. Participants perform well afterwards, but it is unclear which part of the program contributed.",
+      "tasks": [
+        {
+          "prompt": "How can the three teaching elements be investigated separately?",
+          "criterion": "Vary the elements systematically with comparable material, time and baseline performance; consider feasibility.",
+          "options": [
+            "Compare the whole course package with no teaching and attribute the effect to demonstration.",
+            "Vary the three elements systematically with comparable time, material and baseline performance.",
+            "Let participants choose different course packages without investigating differences in baseline performance."
+          ],
+          "correct": 1,
+          "feedback": "Vary the elements systematically with comparable material, time and baseline performance; consider feasibility.",
+          "choice_prompt": "How can the three teaching elements be investigated separately?"
+        },
+        {
+          "prompt": "Which measures distinguish skill, lasting learning and motivation?",
+          "criterion": "Record independent performance, delayed retrieval and justified measures of motivation separately.",
+          "options": [
+            "Use immediate performance as a common measure of lasting learning and motivation.",
+            "Use participants' satisfaction as the sole measure of skill and learning.",
+            "Measure independent performance, delayed retrieval and motivation separately."
+          ],
+          "correct": 2,
+          "feedback": "Record independent performance, delayed retrieval and justified measures of motivation separately.",
+          "choice_prompt": "Which measures distinguish skill, lasting learning and motivation?"
+        },
+        {
+          "prompt": "How should good performance with continued low self-efficacy be interpreted?",
+          "criterion": "Distinguish expectations of mastering a specific task from actual performance; do not use the result as a general judgment of the person.",
+          "options": [
+            "Good performance and low expectations of mastery can coexist; assess them separately.",
+            "Good performance shows that self-efficacy is actually high.",
+            "Low self-efficacy invalidates the observed performance."
+          ],
+          "correct": 0,
+          "feedback": "Distinguish expectations of mastering a specific task from actual performance; do not use the result as a general judgment of the person.",
+          "choice_prompt": "How should good performance with continued low self-efficacy be interpreted?"
+        }
+      ],
+      "model": "Demonstration may influence acquisition of a procedure, retrieval can be investigated through later retention, and freedom of choice may influence perceived ownership. A good overall result does not show which component was decisive. Combining controlled comparisons with separate outcomes makes explanations more testable."
+    },
+    {
+      "id": "development_paths",
+      "title": "Relationships and identity over time",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_tilknytning",
+        "fordypning_identitet",
+        "fordypning_sosial_laring",
+        "fordypning_grupper"
+      ],
+      "scenario": "A fictional longitudinal study follows young participants' descriptions of relationships, group belonging and educational choices. Some change their choices after joining new communities.",
+      "tasks": [
+        {
+          "prompt": "How should relational observations and identity processes be delimited?",
+          "criterion": "Describe the relationships, life domains and time points the data concern, without fixed labels for individuals.",
+          "options": [
+            "Use early relationship descriptions to assign fixed identity types to participants.",
+            "Combine all life domains into one stable identity score without distinguishing time points.",
+            "Limit observations to specific relationships, life domains and time points."
+          ],
+          "correct": 2,
+          "feedback": "Describe the relationships, life domains and time points the data concern, without fixed labels for individuals.",
+          "choice_prompt": "How should relational observations and identity processes be delimited?"
+        },
+        {
+          "prompt": "How can group identification and observational learning be distinguished from personal commitment?",
+          "criterion": "Use separate measures of identification, observed learning and exploration or commitment.",
+          "options": [
+            "Measure identification, observed learning and exploration or commitment separately.",
+            "Use group membership as a direct measure of personal commitment.",
+            "Use educational choice as a common measure of identification and observational learning."
+          ],
+          "correct": 0,
+          "feedback": "Use separate measures of identification, observed learning and exploration or commitment.",
+          "choice_prompt": "How can group identification and observational learning be distinguished from personal commitment?"
+        },
+        {
+          "prompt": "What might attrition and changing life circumstances mean for the result?",
+          "criterion": "Consider representativeness, alternative explanations and temporal sequence; no single association provides an individual prognosis.",
+          "options": [
+            "Use only those who complete the study and assume attrition is random.",
+            "Investigate who drops out, changed circumstances and temporal sequence before drawing conclusions.",
+            "Interpret every changed educational choice as a direct consequence of group membership."
+          ],
+          "correct": 1,
+          "feedback": "Consider representativeness, alternative explanations and temporal sequence; no single association provides an individual prognosis.",
+          "choice_prompt": "What might attrition and changing life circumstances mean for the result?"
+        }
+      ],
+      "model": "A change in group membership can coincide with new models to learn from and exploration of educational choices. This does not make the concepts identical. A longitudinal design must keep the measures separate, investigate who drops out and consider whether other life changes explain the patterns."
+    },
+    {
+      "id": "group_dynamics",
+      "title": "When majority influence and identity interact",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "sosial",
+        "fordypning_grupper",
+        "fordypning_trekk"
+      ],
+      "scenario": "In a fictional experiment, some participants respond publicly and others privately. The majority is described as either their own group or another group.",
+      "tasks": [
+        {
+          "prompt": "Formulate hypotheses that distinguish majority pressure from group membership.",
+          "criterion": "Specify separate predictions and a possible interaction between response condition and identification.",
+          "options": [
+            "Predict separate effects of publicity and group membership, as well as possible interaction.",
+            "Use only public responses from the participant's own group and attribute the result to majority pressure.",
+            "Combine publicity and group membership into one variable without separate predictions."
+          ],
+          "correct": 0,
+          "feedback": "Specify separate predictions and a possible interaction between response condition and identification.",
+          "choice_prompt": "Which hypotheses distinguish majority pressure from group membership?"
+        },
+        {
+          "prompt": "How can individual traits be included without becoming an all-purpose explanation?",
+          "criterion": "Use a relevant measurement instrument and analyze traits as a separate variable; do not infer personality from one response.",
+          "options": [
+            "Infer a stable personality trait from one dissenting response.",
+            "Use a relevant trait measure and analyze it as a separate variable.",
+            "Replace response condition and group identification with one general personality score."
+          ],
+          "correct": 1,
+          "feedback": "Use a relevant measurement instrument and analyze traits as a separate variable; do not infer personality from one response.",
+          "choice_prompt": "How can individual traits be included without becoming an all-purpose explanation?"
+        },
+        {
+          "prompt": "How can you investigate whether participants actually identified with the group?",
+          "criterion": "Describe a separate measure of perceived belonging and assess whether the manipulation worked as intended.",
+          "options": [
+            "Assume everyone identifies with the group to which they were assigned.",
+            "Use agreement with the majority as the sole measure of identification.",
+            "Measure perceived belonging separately and check whether the group condition worked."
+          ],
+          "correct": 2,
+          "feedback": "Describe a separate measure of perceived belonging and assess whether the manipulation worked as intended.",
+          "choice_prompt": "How can you investigate whether participants actually identified with the group?"
+        }
+      ],
+      "model": "A controlled design can vary response publicity and group identity independently. A difference may support a situational effect, but group identification and private beliefs must be investigated before attributing the result to particular mechanisms. Trait data can supplement, not replace, analysis of the situation."
+    },
+    {
+      "id": "access_belonging",
+      "title": "Belonging, stigma and actual access",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_ensomhet",
+        "fordypning_stigma",
+        "fordypning_grupper",
+        "fordypning_medvirkning"
+      ],
+      "scenario": "A fictional organization opens a community program, but one group faces an additional registration barrier. Among those who participate, some still report little closeness.",
+      "tasks": [
+        {
+          "prompt": "How can networks, subjective loneliness and access to the program be distinguished?",
+          "criterion": "Define separate indicators for contact, experience and institutional access.",
+          "options": [
+            "Use the number of contacts as a direct measure of both loneliness and access.",
+            "Measure contact, subjective experience and actual institutional access as distinct conditions.",
+            "Count registered members and assume this also describes those denied access."
+          ],
+          "correct": 1,
+          "feedback": "Define separate indicators for contact, experience and institutional access.",
+          "choice_prompt": "How can networks, subjective loneliness and access to the program be distinguished?"
+        },
+        {
+          "prompt": "How could a study investigate structural barriers?",
+          "criterion": "Compare rules and recorded decisions with experiences; consider alternative explanations and who is not recorded.",
+          "options": [
+            "Investigate only satisfaction among registered members.",
+            "Compare membership counts without examining registration rules.",
+            "Compare rules, decisions and experiences, including those of people who are not registered."
+          ],
+          "correct": 2,
+          "feedback": "Compare rules and recorded decisions with experiences; consider alternative explanations and who is not recorded.",
+          "choice_prompt": "How could a study investigate structural barriers?"
+        },
+        {
+          "prompt": "What role can participation in decisions play in the evaluation?",
+          "criterion": "Include affected people's experiences and influence on decisions; do not assume participation is the same as influence.",
+          "options": [
+            "Include affected people's experiences and assess their actual influence on decisions.",
+            "Count meeting attendees and use that as a sufficient measure of influence.",
+            "Let organizational leadership alone determine how users' experiences should be understood."
+          ],
+          "correct": 0,
+          "feedback": "Include affected people's experiences and influence on decisions; do not assume participation is the same as influence.",
+          "choice_prompt": "What role can participation in decisions play in the evaluation?"
+        }
+      ],
+      "model": "A program may increase contact without everyone experiencing closeness. A rule can also affect who gains access, even without negative statements. Researchers should investigate the registration barrier and participants' experiences separately, recognizing that those denied access may be absent from the data."
+    },
+    {
+      "id": "recovery_study",
+      "title": "Adaptation after a fictional natural hazard event",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "krise",
+        "fordypning_sorg",
+        "fordypning_kollektiv_krise",
+        "fordypning_krisetrygghet"
+      ],
+      "scenario": "A fictional community is followed after a flood. Public services reopen, but residents describe different losses, different support and different changes in everyday life.",
+      "tasks": [
+        {
+          "prompt": "Define relevant outcomes at individual, group and service levels.",
+          "criterion": "Choose separate indicators for adaptation, access, safety and service status; specify time periods.",
+          "options": [
+            "Use reopened services as the sole indicator of individual adaptation.",
+            "Use average individual strain as a direct measure of service continuity.",
+            "Use separate time-bounded indicators for adaptation, access, safety and service status."
+          ],
+          "correct": 2,
+          "feedback": "Choose separate indicators for adaptation, access, safety and service status; specify time periods.",
+          "choice_prompt": "Which way of defining outcomes distinguishes individual, group and service levels?"
+        },
+        {
+          "prompt": "How can the grief perspective contribute without imposing a fixed trajectory?",
+          "criterion": "Discuss alternation between loss and practical restoration, and distinguish this from broader adaptation measures.",
+          "options": [
+            "Investigate alternation between loss and restoration without expecting a particular sequence.",
+            "Assess all residents according to the same fixed grief stages.",
+            "Use fewer practical problems as sufficient evidence that grief has ended."
+          ],
+          "correct": 0,
+          "feedback": "Discuss alternation between loss and practical restoration, and distinguish this from broader adaptation measures.",
+          "choice_prompt": "How can the grief perspective contribute without imposing a fixed trajectory?"
+        },
+        {
+          "prompt": "How should selection and attrition be assessed?",
+          "criterion": "Describe who is not reached, whether this may be related to adversity and how uncertainty is reported.",
+          "options": [
+            "Assume nonrespondents have the same experiences as respondents.",
+            "Identify who the study does not reach, possible associations with adversity, and report uncertainty.",
+            "Use only complete responses and omit information about attrition."
+          ],
+          "correct": 1,
+          "feedback": "Describe who is not reached, whether this may be related to adversity and how uncertainty is reported.",
+          "choice_prompt": "How should selection and attrition be assessed?"
+        }
+      ],
+      "model": "Reopened services are an organizational outcome. Individual experiences must be investigated on their own terms, and adaptation in one life domain does not rule out difficulties in another. The dual process model can illuminate different orientations following loss without requiring the same response pattern. Attrition must be investigated before findings are generalized."
+    },
+    {
+      "id": "safety_evidence",
+      "title": "Safety and documentation",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_tvangskontroll",
+        "fordypning_krisetrygghet",
+        "fordypning_stress"
+      ],
+      "scenario": "A fictional service evaluation records lower self-reported stress after practical support, but has incomplete information about actual safety and continued access to assistance.",
+      "tasks": [
+        {
+          "prompt": "Which levels of evidence must be kept distinct?",
+          "criterion": "Distinguish perceived strain, documented actions, actual safety and access to services; do not use reactions as evidence of responsibility.",
+          "options": [
+            "Distinguish perceived strain, documented actions, actual safety and access to services.",
+            "Use reduced stress as direct evidence of actual safety.",
+            "Use emotional responses to establish responsibility for documented and undocumented events."
+          ],
+          "correct": 0,
+          "feedback": "Distinguish perceived strain, documented actions, actual safety and access to services; do not use reactions as evidence of responsibility.",
+          "choice_prompt": "Which levels of evidence must be kept distinct?"
+        },
+        {
+          "prompt": "How can the evaluation identify gaps in follow-up?",
+          "criterion": "Describe safe, ethically appropriate ways to assess accessibility and continuity without requiring personal disclosures.",
+          "options": [
+            "Require every participant to describe private events as a condition of evaluating the service.",
+            "Assess accessibility and continuity safely without requiring personal disclosures.",
+            "Use only the stress measure and assume it shows how accessible follow-up is."
+          ],
+          "correct": 1,
+          "feedback": "Describe safe, ethically appropriate ways to assess accessibility and continuity without requiring personal disclosures.",
+          "choice_prompt": "How can the evaluation identify gaps in follow-up?"
+        },
+        {
+          "prompt": "Which conclusion is academically and ethically defensible?",
+          "criterion": "Report the change in stress and gaps in knowledge; avoid clinical or legal decisions based on teaching material.",
+          "options": [
+            "Conclude that practical support has protected every participant from further risk.",
+            "Use changed stress levels to decide clinical or legal questions.",
+            "Report reduced self-reported stress alongside missing information about safety and access."
+          ],
+          "correct": 2,
+          "feedback": "Report the change in stress and gaps in knowledge; avoid clinical or legal decisions based on teaching material.",
+          "choice_prompt": "Which conclusion is academically and ethically defensible?"
+        }
+      ],
+      "model": "Lower reported stress is a limited finding. It does not document that harmful actions have ceased or actual safety has been achieved. The evaluation requires separate measures of access and follow-up, and must not shift responsibility onto the affected person's reactions. Fictional data cannot serve as an individual safety assessment."
+    },
+    {
+      "id": "therapy_evidence",
+      "title": "Treatment effectiveness, relationships and explanations",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "helse",
+        "fordypning_kognitiv_terapi",
+        "fordypning_allianse",
+        "fordypning_psykoanalyse"
+      ],
+      "scenario": "A fictional treatment study compares two methods. Both groups improve, while reported collaboration quality and thought content change during treatment. The groups have different attrition patterns.",
+      "tasks": [
+        {
+          "prompt": "Distinguish treatment outcomes from claims about mechanisms.",
+          "criterion": "Define which outcomes the study investigates and which separate hypotheses are needed about processes.",
+          "options": [
+            "Assume changed thought content alone explains all improvement.",
+            "Define improvement as an outcome and investigate possible change processes using separate hypotheses.",
+            "Use improvement in both groups as proof of an identical mechanism of action."
+          ],
+          "correct": 1,
+          "feedback": "Define which outcomes the study investigates and which separate hypotheses are needed about processes.",
+          "choice_prompt": "How are treatment outcomes distinguished from claims about mechanisms?"
+        },
+        {
+          "prompt": "How can the possible role of the alliance be investigated?",
+          "criterion": "Measure goals, tasks and relationships repeatedly; consider whether early improvement may influence later alliance ratings.",
+          "options": [
+            "Measure alliance only after treatment and interpret association as causation.",
+            "Use final improvement scores as a direct measure of alliance quality.",
+            "Measure goals, tasks and relationships repeatedly, and consider whether early improvement influences the alliance."
+          ],
+          "correct": 2,
+          "feedback": "Measure goals, tasks and relationships repeatedly; consider whether early improvement may influence later alliance ratings.",
+          "choice_prompt": "How can the possible role of the alliance be investigated?"
+        },
+        {
+          "prompt": "How do attrition and comparison conditions affect interpretation?",
+          "criterion": "Investigate who is missing from the data, baseline conditions and design; avoid declaring equal effects without an appropriate comparison.",
+          "options": [
+            "Investigate attrition, baseline conditions and design before comparing effects.",
+            "Declare the methods equally effective because both groups improve.",
+            "Disregard different attrition when the mean among completers is equal."
+          ],
+          "correct": 0,
+          "feedback": "Investigate who is missing from the data, baseline conditions and design; avoid declaring equal effects without an appropriate comparison.",
+          "choice_prompt": "How do attrition and comparison conditions affect interpretation?"
+        }
+      ],
+      "model": "Improvement in both groups does not automatically show that the methods are equally effective or that they work through the same mechanism. Changes in collaboration or thought content can be investigated as possible processes, but temporal sequence and alternative explanations must be considered. Biopsychosocial questions can broaden the analysis without replacing a precise research design."
+    },
+    {
+      "id": "services_history",
+      "title": "From institutional ideals to experienced assistance",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "module_ids": [
+        "fordypning_institusjoner",
+        "fordypning_omsorg",
+        "fordypning_medvirkning",
+        "fordypning_kriseintervensjon"
+      ],
+      "scenario": "A fictional archive contains older floor plans and regulations, newer service plans and anonymized fictional accounts of transitions between services.",
+      "tasks": [
+        {
+          "prompt": "How can historical sources be distinguished from modern evaluation?",
+          "criterion": "Date the sources and assess their purposes; distinguish planned organization, normative recommendations and observed outcomes.",
+          "options": [
+            "Use older regulations as direct evidence of how modern services work.",
+            "Treat historical plans and newer experiences as the same type of effectiveness measure.",
+            "Date the sources and distinguish planned organization, normative requirements and observed outcomes."
+          ],
+          "correct": 2,
+          "feedback": "Date the sources and assess their purposes; distinguish planned organization, normative recommendations and observed outcomes.",
+          "choice_prompt": "How can historical sources be distinguished from modern evaluation?"
+        },
+        {
+          "prompt": "What data are necessary to investigate continuity and participation in decisions?",
+          "criterion": "Investigate actual transitions, clarification of responsibilities, understandable information and experienced influence separately.",
+          "options": [
+            "Investigate actual transitions, clarification of responsibilities, understandable information and experienced influence separately.",
+            "Use the number of formal service plans as a measure of the quality of every transition.",
+            "Use information about the service as a sufficient measure of participation in decisions."
+          ],
+          "correct": 0,
+          "feedback": "Investigate actual transitions, clarification of responsibilities, understandable information and experienced influence separately.",
+          "choice_prompt": "What data are necessary to investigate continuity and participation in decisions?"
+        },
+        {
+          "prompt": "What should an academic synthesis avoid?",
+          "criterion": "Avoid generalizing one account to all institutions or using formal plans as proof of quality and effectiveness.",
+          "options": [
+            "Use one detailed account to describe all institutions.",
+            "Avoid generalizing individual accounts or treating formal plans as documented quality.",
+            "Use the existence of a formal plan as sufficient evidence of the desired effect."
+          ],
+          "correct": 1,
+          "feedback": "Avoid generalizing one account to all institutions or using formal plans as proof of quality and effectiveness.",
+          "choice_prompt": "What should an academic synthesis avoid?"
+        }
+      ],
+      "model": "Historical sources can document organizational ideals but cannot alone document experienced care. Modern guidelines may describe recommended practice, while service data and user perspectives can illuminate what actually happened. A good synthesis shows how different sources contribute different knowledge and where documentation remains insufficient."
+    }
+  ]
+}

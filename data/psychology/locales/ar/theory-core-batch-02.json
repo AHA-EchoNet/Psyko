@@ -1,0 +1,338 @@
+{
+  "locale": "ar",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": "title_and_teaching_idea_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "علم النفس المعرفي",
+      "idea": "يدرس علم النفس المعرفي الإدراك والذاكرة واللغة وحل المشكلات. والتمثيلات الذهنية ومعالجة المعلومات نماذج تفسيرية وليست أشياء يمكن رؤيتها مباشرة.",
+      "featured_reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "علم النفس الإنساني",
+      "idea": "يدرس التقليد الإنساني الخبرة الذاتية والمعنى الشخصي والدافعية والعلاقات. ونظرية ماسلو للحاجات ونهج روجرز العلاجي إسهامان مترابطان لكنهما مختلفان.",
+      "featured_reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "نموذج العوامل الخمسة الكبرى",
+      "idea": "يصف النموذج خمسة أبعاد متصلة لسمات الشخصية. ولا يقسم الناس إلى خمسة أنماط ثابتة، ولا تتنبأ درجة واحدة بجميع تصرفات الشخص.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "القياس النفسي – من قياس الذكاء إلى صدق البناء",
+      "idea": "قد ينتج الاختبار إجابات مستقرة دون أن يقيس ما يدعي قياسه. ويدرس القياس النفسي كيفية حساب الدرجات والأغراض التي يمكن استخدامها فيها بصورة مبررة.",
+      "featured_reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظيم الانفعالات – نموذج غروس العملي",
+      "idea": "يمكننا التأثير في الانفعالات قبل اكتمال نشوئها وبعد ظهورها. وإعادة تفسير الموقف تختلف عن محاولة إخفاء ما نشعر به.",
+      "featured_reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "القواعد الاستدلالية والتحيزات المعرفية",
+      "idea": "تبسط القواعد الاستدلالية الأحكام والاختيارات. وتكشف بعض المهام تحيزات منهجية، بينما قد تؤدي قاعدة بسيطة في بيئات أخرى إلى قرارات جيدة.",
+      "featured_reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "الذاكرة العاملة – بادلي وهيتش",
+      "idea": "تساعدنا الذاكرة العاملة على الاحتفاظ بالمعلومات أثناء استخدامها. وقد يتطلب فهم جملة مع تذكر أرقام استخدام مكونات مختلفة من هذه القدرة.",
+      "featured_reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "الإدراك الحسي – غيبسون والتوقعات والمعالجة التنبؤية",
+      "idea": "يعتمد إدراكنا للعالم على المعلومات الحسية والسياق المحيط. ويختلف الباحثون حول مقدار ما يتطلبه ذلك من استنتاجات وتنبؤات داخلية.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "علم النفس اليومي – هايدر والقواعد الاستدلالية والعادات",
+      "idea": "نضع بسرعة تفسيرات لأفعال الآخرين. وقد نغفل أحياناً الظروف المحيطة بالفعل أو نستخدم قاعدة قرار لا تناسب المهمة.",
+      "featured_reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "الضغط النفسي والتقييم المعرفي",
+      "idea": "يُفهم الضغط النفسي بوصفه تفاعلاً بين متطلبات الموقف وتقييمها والموارد المتاحة للتكيف معها. ولا يعني ذلك أن الصعوبات موجودة في الأفكار فقط.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظرية التعلق",
+      "idea": "يبحث الأطفال عن الأمان لدى مقدمي الرعاية ويستخدمون العلاقات الوثيقة أساساً لاستكشاف محيطهم. ويتعلق التعلق بالتفاعل في علاقات محددة، وليس بنمط شخصية ثابت أو باشتراط وجود والد بيولوجي بعينه.",
+      "featured_reference_urls": [
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "التعلم الاجتماعي والكفاءة الذاتية",
+      "idea": "يمكننا التعلم بملاحظة الآخرين دون تلقي مكافأة بأنفسنا أولاً. وتتعلق الكفاءة الذاتية بتوقع القدرة على إنجاز مهمة محددة، لا بسمة عامة للشخصية.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظرية التحديد الذاتي",
+      "idea": "تشمل الدافعية قوة الرغبة وأسبابها. فقد يعمل الطالب من أجل مكافأة أو خوفاً من عقوبة أو بدافع الاهتمام أو لأنه يرى التعلم مهماً. وقد تختلف درجة الاستقلالية في الدافعية الخارجية.",
+      "featured_reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "الذاكرة والاسترجاع والممارسة المتباعدة",
+      "idea": "قد تجعل إعادة القراءة المادة مألوفة، لكن التعلم المستديم يجب تقييمه لاحقاً. واسترجاع المعرفة دون النظر إلى الإجابة وتوزيع الممارسة زمنياً قد يقويان الذاكرة في كثير من مواقف التعلم.",
+      "featured_reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "تطور الهوية – إريكسون ومارسيا",
+      "idea": "تشمل الهوية استكشاف الإمكانات واختيار الالتزامات والتفكير في أثر العلاقات والتجارب على تلك الاختيارات.",
+      "featured_reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظرية الهوية الاجتماعية",
+      "idea": "قد يؤثر التصنيف الاجتماعي والتماهي مع الجماعة في تقييم الفرد لجماعته والجماعات الأخرى. وقد يظهر أثر التصنيف حتى دون منافسة طويلة الأمد.",
+      "featured_reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "المسايرة والتأثير الاجتماعي",
+      "idea": "تعني المسايرة تأثر إجابات الفرد أو اختياراته بالآخرين في الجماعة. وتختلف درجة التأثير باختلاف الموقف والمعايير وتصميم المهمة.",
+      "featured_reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "الوحدة والانتماء – فايس وباوميستر وليري",
+      "idea": "تتعلق الوحدة بالشعور بعدم كفاية الروابط الاجتماعية. ولا تعني بالضرورة الانفراد أو قلة الأصدقاء.",
+      "featured_reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "الوصمة – غوفمان ولينك وفيلان",
+      "idea": "تتجاوز الوصمة الكلمات الجارحة والتحيزات الشخصية. وقد تؤثر في فرص الناس ومدى تصديقهم والعوائق المؤسسية التي يواجهونها.",
+      "featured_reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "الأزمات الجماعية – من ليندمان إلى أبحاث 22 يوليو",
+      "idea": "قد يؤثر حدث واحد في أشخاص كثيرين، لكنهم يمرون به ويتعاملون معه بطرق مختلفة. وتدرس أبحاث الأزمات ردود الفعل الفردية والروابط الاجتماعية والخدمات.",
+      "featured_reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "المرونة النفسية وعوامل الحماية",
+      "idea": "تصف المرونة كيفية التكيف أو التعافي بعد صعوبات كبيرة. ويتطور التكيف من خلال تفاعل الموارد الشخصية والعلاقات المستقرة والظروف المحيطة، وليس سمة ثابتة لا تتغير.",
+      "featured_reference_urls": [
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "الأمان بعد الأزمات – هوبفول والإسعافات الأولية النفسية",
+      "idea": "يشمل الأمان الحماية الجسدية والمعلومات المفهومة والمساعدة الموثوقة. والشعور بالأمان والحماية الفعلية من الخطر ليسا دائماً الشيء نفسه.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "العنف والشدائد – السيطرة القسرية والتعرض المستمر",
+      "idea": "قد يتضمن العنف تهديدات متكررة وعزلاً وتقييداً للاستقلالية، وليس مجرد حادثة جسدية واحدة. وقد تستمر الشدائد بعد الانفصال الرسمي.",
+      "featured_reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "الحزن على الفقد – من نماذج المراحل إلى نموذج العملية المزدوجة",
+      "idea": "بعد الفقد قد يشتاق الإنسان إلى المتوفى وفي الوقت نفسه يحاول تدبير حياته اليومية. ويصف النموذج انتقال الانتباه بين ذكريات الفقد والروتين الجديد.",
+      "featured_reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "العلاج المعرفي والعلاج المعرفي السلوكي",
+      "idea": "يدرس العلاج المعرفي تفاعل التفسيرات والأفكار والانفعالات والأفعال. ويتعلم الشخص أثناء العلاج استكشاف أنماط التفكير غير المفيدة وتجربة طرق أخرى لفهم المواقف والتعامل معها.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "التاريخ المؤسسي للطب النفسي – غاوستاد وديكيمارك وفيندرن",
+      "idea": "يتجاوز تاريخ المستشفيات تاريخ العلاج. فقد أثرت العمارة والقوانين وحياة المرضى والمهنيون والتنظيم في من حصل على المساعدة وكيفية تقديمها.",
+      "featured_reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "النموذج البيولوجي النفسي الاجتماعي",
+      "idea": "يدعو نموذج إنغل الباحثين والمهنيين إلى دراسة العوامل البيولوجية والنفسية والاجتماعية معاً. ويطرح أسئلة للبحث بدلاً من تحديد توزيع الأسباب مسبقاً.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "العلاج والرعاية – من علاقات التمريض إلى الخدمات المنسقة",
+      "idea": "يتعلق العلاج بالتدخلات المهنية، بينما تشمل الرعاية أيضاً الدعم العملي والكرامة والاستمرارية. وهما مترابطان لكنهما غير متطابقين.",
+      "featured_reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "التدخل في الأزمات – من ليندمان وكابلان إلى الخدمات الحديثة",
+      "idea": "تشمل المساعدة في الأزمات الدعم العملي والتقييم المهني والمتابعة. ولا توجد طريقة واحدة تصف جميع الأزمات.",
+      "featured_reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "دور المريض والمشاركة – من دور المريض التقليدي إلى اتخاذ القرار المشترك",
+      "idea": "المريض صاحب حقوق ومصدر للمعرفة بشأن مسار رعايته. وتعني المشاركة أكثر من مجرد تلقي المعلومات.",
+      "featured_reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "التحالف العلاجي – روجرز وبوردين والعلاقة العلاجية",
+      "idea": "يتعلق التحالف العلاجي بالتعاون حول الأهداف والمهام وبالرابطة بين المستفيد والمعالج.",
+      "featured_reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+      ]
+    }
+  ]
+}

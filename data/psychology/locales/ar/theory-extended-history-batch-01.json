@@ -1,0 +1,567 @@
+{
+  "locale": "ar",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "التصنيف التشخيصي – كريبلين وDSM وICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1899: يطور كتاب إميل كريبلين تصنيفاً نفسياً يركز أكثر على مسار المرض. 1948: تتولى منظمة الصحة العالمية مراجعات ICD. 1952: صدور DSM الأمريكي الأول. 1980: يتجه DSM-III إلى معايير تشخيصية صريحة. 2019: اعتماد ICD-11؛ 2022: دخوله حيز التنفيذ الدولي؛ 2024: نشر منظمة الصحة العالمية للأوصاف السريرية والمتطلبات التشخيصية (CDDR).",
+      "idea": "درس كريبلين مسار الأمراض وتجمعات الأعراض، بينما وحد DSM وICD لاحقاً المصطلحات والمعايير السريرية. يتيح التصنيف مقارنة الأبحاث والعلاج والإحصاءات دون افتراض وجود حدود بيولوجية واضحة لكل فئة. وتوضح التغيرات بين DSM-I لعام 1952 والدليل السريري لـICD-11 لعام 2024 التاريخ المهني والمؤسسي للتشخيص أيضاً.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "التحليل النفسي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1895: نشر بروير وفرويد Studien über Hysterie (دراسات في الهستيريا)؛ 1896: استخدام فرويد مصطلح التحليل النفسي؛ 1899/1900: Die Traumdeutung (تفسير الأحلام).",
+      "idea": "نشأ التحليل النفسي تقليداً سريرياً وتأويلياً في سياق تاريخي محدد. حلل بروير وفرويد حالات، ثم ربط فرويد الأحلام والأعراض بالصراعات اللاواعية. يجب اختبار هذه التفسيرات للآليات بمعزل عن أدلة فعالية العلاجات الدينامية النفسية المعاصرة.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "السلوكية والتعلم الإجرائي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "منذ 1913، ولا سيما بين ثلاثينيات وستينيات القرن العشرين.",
+      "idea": "جعلت السلوكية المنهجية لدى واتسون السلوك الملحوظ موضوعاً للبحث العلمي. وطور سكينر التحليل الإجرائي الذي تساهم فيه النتائج وشروط التعزيز في تحديد تكرار الأفعال. والتعزيز السلبي ليس عقاباً.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "الوعي – من جيمس إلى مساحة العمل العالمية",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1890: ينشر ويليام جيمس The Principles of Psychology ويصف الوعي بأنه تيار من الخبرات. 1988: يطور برنارد بارس نظرية مساحة العمل العالمية كنموذج معرفي لإتاحة المعلومات. 2001 و2011: يدرس باحثون منهم ديهان وشانجو كيف تصبح كمية محدودة من المعلومات متاحة للوعي وقابلة للإبلاغ.",
+      "idea": "يشمل الوعي الخبرة الذاتية وإمكان الإبلاغ عن المعلومات واستخدامها في مهام مختلفة. وصف جيمس استمرارية الخبرة الذاتية، واقترح بارس أن المعلومات تصبح متاحة لعمليات متخصصة متعددة عند دخولها نظاماً وظيفياً مشتركاً. وتدرس النسخة العصبية ارتباط هذه الإتاحة بالنشاط الدماغي بعيد المدى. ولا يفسر نموذج الإتاحة الواعية بالضرورة سبب وجود طابع ذاتي للخبرة.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "علم النفس المعرفي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً منذ خمسينيات وستينيات القرن العشرين.",
+      "idea": "يدرس الإدراك الحسي والذاكرة واللغة وحل المشكلات من حيث معالجة المعلومات والتمثيلات العقلية.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "علم النفس الإنساني",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً منذ خمسينيات القرن العشرين.",
+      "idea": "يركز منظور روجرز المتمركز حول الشخص على الخبرة الذاتية والتعاطف والعلاقة العلاجية، بينما تركز نظرية ماسلو للدافعية على الحاجات وإمكانات النمو. وهما إسهامان مترابطان لكنهما متميزان.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "نموذج العوامل الخمسة الكبرى",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "تطور عبر أبحاث سمات الشخصية خلال القرن العشرين.",
+      "idea": "يصف نموذج العوامل الخمسة الشخصية عبر خمسة أبعاد متصلة: الانبساط والمقبولية ويقظة الضمير والعصابية (عدم الاستقرار الانفعالي) والانفتاح على الخبرة. وهي أبعاد إحصائية لا خمسة أنواع ثابتة من البشر.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "القياس النفسي – من قياس الذكاء إلى صدق البناء",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1904: يحلل سبيرمان العلاقات بين أداء المهام ويطرح عاملاً عاماً. 1951: ينشر كرونباخ معامل ألفا المتعلق بالبنية الداخلية للاختبار. 1955: يطور كرونباخ وميهل صدق البناء. وتجمع معايير Standards for Educational and Psychological Testing لعام 2014 متطلبات التفسير والإنصاف والاستخدام.",
+      "idea": "يدرس القياس النفسي ارتباط الخصائص غير الملحوظة مباشرة بالإجابات عن المهام أو الاستبيانات. بين سبيرمان إمكان دراسة التغاير إحصائياً، لكن العامل نموذج لأنماط البيانات وليس تمثيلاً مباشراً لقيمة الشخص أو مجمل ذكائه. يتعلق الثبات باتساق القياس، بينما يتطلب الصدق حجة وأدلة لتفسير معين للدرجة واستخدامها. وربط كرونباخ وميهل هذه الحجة بالنظرية وشبكة العلاقات المتوقعة.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظيم الانفعالات – نموذج غروس العملي",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1998: ينشر غروس مقارنة تجريبية لإعادة التقييم المعرفي وكبت التعبير، ومراجعة تعرض نموذجاً لعملية تنظيم الانفعال؛ 2002: تطوير النموذج بدراسة النتائج المعرفية والاجتماعية.",
+      "idea": "يشمل تنظيم الانفعالات محاولات التأثير في الانفعالات التي تنشأ وتوقيت نشوئها وكيفية اختبارها والتعبير عنها. يميز نموذج غروس اختيار الموقف أو تعديله وتوجيه الانتباه وتغيير التفسير وتنظيم الاستجابة بعد تنشيط الانفعال. وإعادة التقييم المعرفي وكبت التعبير استراتيجيتان مختلفتا النتائج. يصف النموذج عمليات محتملة ولا يفرض التحكم في كل انفعال.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "القواعد الاستدلالية والتحيزات المعرفية",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "منذ سبعينيات القرن العشرين.",
+      "idea": "أوضح تفيرسكي وكانيمان كيف يمكن لقواعد التوافر والتمثيل والارتساء أن تنتج تحيزات منهجية في أحكام مهام محددة. وتبحث برامج أخرى عن الظروف التي تكون فيها القواعد الاستدلالية البسيطة دقيقة وتكيفية.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "الذاكرة العاملة – بادلي وهيتش",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1974: يقدم بادلي وهيتش الذاكرة العاملة نظاماً للتخزين المؤقت ومعالجة المعلومات في الاستدلال والمهام اللغوية. 2000: يقترح بادلي المخزن العرضي (episodic buffer). 2012: يراجع النموذج متعدد المكونات والتفسيرات البديلة.",
+      "idea": "تشير الذاكرة العاملة إلى العمليات التي تبقي كمية محدودة من المعلومات متاحة أثناء حل مهمة. ميز بادلي وهيتش وظيفة للتحكم وأنظمة فرعية للمعلومات اللفظية والبصرية المكانية. تطور النموذج بديلاً عن فكرة مخزن قصير الأمد واحد وسلبي. واقترح المخزن العرضي لاحقاً لتفسير الدمج المؤقت للمعلومات من مصادر متعددة.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "الإدراك الحسي – غيبسون والتوقعات والمعالجة التنبؤية",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "ستينيات القرن التاسع عشر: يطور هلمهولتز أفكار الاستدلال اللاواعي في الإدراك. 1979: ينشر جيمس ج. غيبسون The Ecological Approach to Visual Perception مؤكداً المعلومات المتاحة في البيئة والإدراك المباشر. منذ العقد الأول من القرن الحادي والعشرين: تصبح المعالجة التنبؤية عائلة مهمة من النماذج. 2020: يراجع والش وزملاؤه الدراسات الفيزيولوجية العصبية المؤيدة والمخالفة.",
+      "idea": "تسجل الحواس الإشارات، لكن الإدراك يعتمد أيضاً على العلاقة بين هذه الإشارات والخبرة السابقة والفعل والبيئة. أكد هلمهولتز التفسير في ظروف عدم اليقين، ورأى غيبسون أن بنية البيئة توفر معلومات مباشرة للفعل دون أن تتطلب كل خبرة إعادة بناء داخلية. وتقترح النماذج التنبؤية أن الدماغ يقارن التوقعات بالمعلومات الواردة ويحدث نماذجه عند الاختلاف. تتنافس هذه الأطر جزئياً، وليست المعالجة التنبؤية قانوناً واحداً مثبتاً.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "علم النفس اليومي – هايدر والقواعد الاستدلالية والعادات",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: ينشر فريتز هايدر The Psychology of Interpersonal Relations ويحلل التفسيرات السببية اليومية. 1974: ينشر تفيرسكي وكانيمان Judgment under Uncertainty. منذ تسعينيات القرن العشرين: يطور غيغرينتسر وآخرون بحث العقلانية البيئية للقواعد الاستدلالية. وتدرس أبحاث أحدث العادات بوصفها استجابات متكررة لإشارات سياقية ثابتة.",
+      "idea": "يدرس علم النفس اليومي كيف يفسر الناس أفعال الآخرين تلقائياً ويطورون عاداتهم. أوضح هايدر أننا نبحث عن أسباب في الشخص والموقف، لكن الإسناد قد يكون خاطئاً. وبين تفيرسكي وكانيمان أن الاختصارات الذهنية قد تؤدي إلى تحيزات في مهام معينة، وأكدت أبحاث لاحقة أن القواعد البسيطة قد تكون فعالة إذا ناسبت البيئة. ولا تعادل العادات الاختيارات المتعمدة؛ فقد تستدعي إشارات الموقف أفعالاً متعلمة.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "الضغط النفسي والتقييم المعرفي",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً بين ستينيات وثمانينيات القرن العشرين.",
+      "idea": "في النموذج التفاعلي للازاروس وفولكمان، يرتبط الضغط والمواجهة بتقييم ما هو على المحك (التقييم الأولي)، وتقييم إمكانات التصرف المدركة (التقييم الثانوي)، والمطالب الفعلية للموقف.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظرية التعلق",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: يصوغ بولبي نظرية تعلق الطفل؛ ستينيات القرن العشرين: دراسات أينسورث الميدانية؛ يوليو 1969: يصف أينسورث وبيل وستايتون الفئات A/B/C وثماني فئات فرعية في مخطوطة مستقلة محفوظة في ERIC، نقحت لاحقاً لتصبح فصلاً عام 1971؛ 1970: ينشر أينسورث وبيل تحليلات سلوكية في Child Development؛ 1978/1979: نشر Patterns of Attachment لأينسورث وبليهار ووترز وول (Erlbaum؛ تختلف الفهارس بين 1978 و1979)؛ 2015: طبعة Classic Edition جديدة بملاحق منشورة للإجراءات والترميز وترقيم جديد للصفحات. وفي 2002 ينشر إيفريت ووترز، المشارك في تأليف كتاب 1978، دليلاً مهنياً مستقلاً للترميز يتضمن مقتطفات أصلية وتعليقات لاحقة ومصفوفة تشابه مستقلة؛ وليس وثيقة NAPS 00762 لعام 1970.",
+      "idea": "وصف بولبي (1958) التعلق بأنه تفاعل بين سلوك الطفل الباحث عن القرب واستجابة مقدم الرعاية. وأوضح أن كلمة الأم في نصه تعني من يؤدي الرعاية فعلياً، وليس الأم البيولوجية بالضرورة. واقترح خمسة مكونات: المص والتشبث والاتباع والبكاء والابتسام، بوصفها فرضية نظرية. ودرست أينسورث لاحقاً الاستكشاف والانفصال واللقاء من خلال الملاحظة، لا باعتبارها أنواعاً ثابتة للأطفال. وفي المقال الأصلي (بولبي، 1958، ص. 370) قدم مصطلح أحادية التعلق (monotropy) وصفاً لتركز استجابات التعلق حول مقدم رعاية معين، وأوضح أن الكلمة لا تفسر بذاتها سبب هذا النمط. ولا تعني أن التعلق لا يكون إلا بالأم البيولوجية.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "التعلم الاجتماعي والكفاءة الذاتية",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "منذ ستينيات القرن العشرين.",
+      "idea": "يصف التعلم بالملاحظة لدى باندورا أثر النماذج في التعلم دون تلقي الملاحظ تعزيزاً مسبقاً. وتشير الكفاءة الذاتية إلى توقعات الشخص بشأن قدرته على أداء أفعال محددة.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظرية التحديد الذاتي",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "من تجارب ديسي للدافعية عام 1971، مروراً بالتطورات النظرية في الثمانينيات، إلى المراجعات الشاملة لديسي ورايان عام 2000.",
+      "idea": "تميز النظرية اهتمام الشخص بالنشاط لذاته عن الأسباب الخارجية لممارسته. وقد تكون الدافعية الخارجية خاضعة للضبط أو مستدمجة داخلياً ومحددة ذاتياً. وتعد الاستقلالية والكفاءة والانتماء الاجتماعي حاجات نفسية أساسية في النظرية.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "الذاكرة والاسترجاع والممارسة المتباعدة",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "من دراسات هيرمان إبنغهاوس التجريبية للذاكرة عام 1885 إلى الأبحاث المنهجية للاسترجاع والممارسة المتباعدة في العقد الأول من القرن الحادي والعشرين.",
+      "idea": "تشمل الذاكرة ترميز المعلومات والاحتفاظ بها واسترجاعها. أثبت إبنغهاوس إمكان دراسة الذاكرة تجريبياً؛ وتشير أبحاث أحدث إلى أن الاسترجاع النشط وتوزيع التدريب عبر الزمن قد يعززان الاحتفاظ اللاحق. ولا يعادل الإحساس بألفة المحتوى خلال إعادة القراءة تعلماً دائماً.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "تطور الهوية – إريكسون ومارسيا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1966: ينشر مارسيا دراسة لحالات الهوية تستند إلى المقابلات. 1968: ينشر إريكسون Identity: Youth and Crisis جامعاً أعمال الهوية والنمو النفسي الاجتماعي. ومنذ العقد الأول من القرن الحادي والعشرين تقدم الدراسات الطولية صورة أكثر تفصيلاً للثبات والاستكشاف والتغير.",
+      "idea": "جعل إريكسون الهوية مسألة محورية في النمو النفسي الاجتماعي ووصف التوتر بين الهوية والتباس الأدوار في المراهقة. وحاول مارسيا دراسة المفهوم تجريبياً عبر الاستكشاف والالتزام في مجالات التعليم والمهنة والرؤية للعالم. تصف حالات الهوية الأربع أنماطاً ضمن تعريف إجرائي محدد، لا فئات دائمة للأشخاص. وتدرس الأبحاث اللاحقة الهوية عملية تتشكل بالعلاقات وأحداث الحياة.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظرية الهوية الاجتماعية",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "منذ سبعينيات القرن العشرين.",
+      "idea": "تدرس نظرية الهوية الاجتماعية كيف يؤثر التصنيف والتماهي الاجتماعيان في الأحكام عن الجماعة الداخلية والخارجية. وتبين أبحاث الجماعات الدنيا أن التصنيف قد يؤدي دوراً حتى في غياب خصومة سابقة.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "المسايرة والتأثير الاجتماعي",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خصوصاً منذ خمسينيات القرن العشرين.",
+      "idea": "يمكن لمعايير الجماعة والضغط الاجتماعي المدرك التأثير في الإجابات والقرارات حتى عندما تبدو المهمة بسيطة.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "الوحدة والانتماء – فايس وباوميستر وليري",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1973: ينشر روبرت فايس Loneliness: The Experience of Emotional and Social Isolation. 1995: ينشر باوميستر وليري مراجعة نظرية وتجريبية واسعة للحاجة إلى الانتماء. وفي عشرينيات القرن الحادي والعشرين تواصل منظمة الصحة العالمية أعمال الترابط الاجتماعي والوحدة والعزلة بوصفها قضايا للصحة العامة.",
+      "idea": "ميز فايس الوحدة الانفعالية المرتبطة بغياب العلاقات الوثيقة عن الوحدة الاجتماعية المرتبطة بضعف الاندماج. وفي 1995 جمع باوميستر وليري بحوثاً تدعم وجود دافع إنساني واسع الانتشار لإقامة علاقات إيجابية دائمة. وتميز منظمة الصحة العالمية الوحدة الذاتية عن العزلة الاجتماعية القابلة للوصف عبر الروابط الفعلية. لذا قد تتزامن كثرة الاتصالات مع الوحدة، ولا يعني قضاء الوقت منفرداً باختيار الشخص أنه يشعر بالوحدة.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "الوصمة – غوفمان ولينك وفيلان",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1963: ينشر غوفمان Stigma: Notes on the Management of Spoiled Identity؛ 2001: يصوغ لينك وفيلان نموذجاً يربط التصنيف النعتي والقوالب النمطية والفصل وفقدان المكانة والتمييز بالقوة.",
+      "idea": "درس غوفمان كيفية إدارة الأشخاص لهويات منتقصة اجتماعياً في تفاعلهم مع الآخرين. ووسع لينك وفيلان التحليل: تنشأ الوصمة عندما تعمل التسميات والقوالب النمطية والفصل وفقدان المكانة والتمييز معاً في ظروف تفاوت القوة. لذلك ينبغي التمييز بين الوصمة العامة واستدماجها ذاتياً والترتيبات المؤسسية التي تقصي الناس.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "الأزمات الجماعية – من ليندمان إلى أبحاث 22 يوليو",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: ينشر إريش ليندمان دراسة سريرية رصدية للحزن الحاد، ضمن التاريخ المبكر لأبحاث الكوارث والأزمات. 2007: يجمع هوبفول وفريق دولي مبادئ الدعم النفسي الاجتماعي بعد الكوارث والعنف واسع النطاق. 22 يوليو 2011: هجمات إرهابية في أوسلو وأوتويا. وتدرس موجات المقابلات اللاحقة لدى NKVTS تغير الاستجابات والدعم واحتياجات الخدمات عبر الزمن.",
+      "idea": "الأزمة الجماعية حدث تاريخي مشترك، لا استجابة نفسية واحدة لدى الجميع. قد تؤثر الكوارث في الأمان الجسدي والأسر والعمل والثقة الاجتماعية والخدمات في الوقت نفسه. تنتمي أبحاث ليندمان الأولى إلى تقليد رصدي سريري محدود، ثم صاغ هوبفول وزملاؤه مبادئ عامة للدعم النفسي الاجتماعي. وتوضح دراسات NKVTS المتكررة بعد 22 يوليو ضرورة التمييز تحليلياً بين التعرض والدعم الاجتماعي واحتياجات المساعدة والذكريات والتغير عبر الزمن. ويوثق مركز الذاكرة التاريخ ولا يدرس صحة زواره.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "المرونة النفسية وعوامل الحماية",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1955: إنشاء مجموعة مواليد كاواي المؤلفة من 698 طفلاً؛ 1968: ينشر فيرنر وبيرمان وزملاؤهما متابعة مستقلة في سن العاشرة لـ866 طفلاً تشمل مواليد 1955 وعينة منفصلة من 1956؛ 1982: نشر Vulnerable, but Invincible لفيرنر وسميث (الطفولة والمراهقة)؛ 1989: إعادة طبع الكتاب ونشر فيرنر مقالاً مستقلاً عن المتابعة حتى سن 32؛ 1992: نشر Overcoming the Odds، وهو كتاب مستقل عن متابعة البالغين؛ 1993: تلخص فيرنر المسارات وتحليلات مرحلة البلوغ؛ 2001: تنشر ماستن Ordinary Magic.",
+      "idea": "تشير المرونة النفسية إلى عمليات التكيف في مواجهة شدائد كبيرة، وتدرس عبر المسارات النمائية وتفاعل الموارد والعلاقات والمجتمع. ساهمت دراسات كاواي لفيرنر وسميث في تقليد البحث الطولي. وصفت فيرنر (1993) تغير النتائج النمائية عبر مراحل الحياة، بينما أكدت ماستن لاحقاً النظم النمائية الوقائية العادية بدلاً من سمة فطرية ثابتة. ويجب فهم المرونة بالنسبة إلى خطر محدد وفترة زمنية ومعايير للتكيف.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "الأمان بعد الأزمات – هوبفول والإسعافات الأولية النفسية",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: ينشر هوبفول وفريق خبراء دولي خمسة مبادئ للدعم المبكر والمتوسط الأمد بعد الكوارث. 2011: تنشر منظمة الصحة العالمية وشركاؤها Psychological First Aid: Guide for Field Workers. وبعد 22 يوليو 2011 تدرس الأبحاث النرويجية أيضاً الدعم الاستباقي والوصول إلى الخدمات والاحتياجات غير الملباة.",
+      "idea": "يشمل الأمان شروطاً قابلة للقياس: الحماية الفعلية من الخطر والأمان المدرك والمعلومات المتاحة والمساعدة في الحاجات الأساسية وموثوقية الخدمات. ناقش هوبفول وزملاؤه خمسة مبادئ: الأمان والتهدئة والكفاءة الفردية والجماعية والترابط الاجتماعي والأمل. والإسعافات الأولية النفسية دعم إنساني وعملي يشمل الاستماع دون ضغط وتحديد الاحتياجات والإحالة إلى المساعدة المناسبة. وهي ليست علاجاً نفسياً محدداً ولا تضمن الأمان أو التعافي السريع.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "العنف والشدائد – السيطرة القسرية والتعرض المستمر",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: ينشر إيفان ستارك Coercive Control منظماً منظوراً يركز على أنماط العزل والتهديد وتقييد حرية التصرف والسيطرة في العلاقات الحميمة. وتدرس أبحاث نرويجية أحدث لدى NKVTS استمرار العنف بعد الانفصال واستمرار الشدائد ومخاوف الأمان حتى بعد انتهاء العلاقة رسمياً.",
+      "idea": "لا يفهم عبء العنف فقط باعتباره مجموعة وقائع جسدية منفصلة. يوضح مفهوم السيطرة القسرية لدى ستارك أنماط التهديد والعزل والسيطرة على الموارد وتقييد حرية التصرف عبر الزمن. وتميز أبحاث العنف المستمر بين الانفصال الرسمي والتوقف الفعلي للأفعال المؤذية أو المسيطرة. وتختلف الآثار النفسية باختلاف التعرض والدعم المتاح والأمان المادي. ويضع التحليل المسؤولية على الأفعال ومرتكبها لا على ردود فعل المتضرر.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "الحزن على الفقد – من نماذج المراحل إلى نموذج العملية المزدوجة",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1969: تنشر كوبلر روس On Death and Dying استناداً إلى مقابلات مع مرضى يحتضرون؛ 1999: ينشر شتروبه وشوت نموذج العملية المزدوجة للتكيف مع الفقد؛ 2010: يناقشان الأدلة التجريبية اللاحقة والحاجة إلى اختبارات إضافية.",
+      "idea": "الحزن على الفقد ليس مساراً إلزامياً عبر مراحل ثابتة. وصفت كوبلر روس ردوداً محتملة أساساً من مقابلات عن الموت والخسارة الكبيرة؛ ويصبح التصور الشائع للمراحل الخمس مضللاً عندما يعامل كجدول زمني للجميع. ويصف نموذج العملية المزدوجة تناوب الناس المحتمل بين أنشطة موجهة إلى الفقد، كالاشتياق والتذكر، ومهام موجهة إلى إعادة بناء الحياة، كإقامة عادات وأدوار جديدة.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "العلاج المعرفي والعلاج المعرفي السلوكي",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "خمسينيات القرن العشرين: نهج إليس العقلاني الانفعالي؛ 1963: يكتب بيك عن التشوهات المعرفية في الاكتئاب؛ 1977: ينشر راش وبيك وكوفاتش وهولون مقارنة مبكرة مضبوطة للعلاج N = 41 (19 علاجاً معرفياً، 22 إيميبرامين)؛ 1979: Cognitive Therapy of Depression؛ يناير 1981: متابعة عام واحد لكوفاتش وزملائه بعد 12 أسبوعاً من علاج الاكتئاب؛ سبتمبر 1981: تحليل لوحي متقاطع التأخر لراش وزملائه لترتيب التغيرات المعرفية والانفعالية والجسدية في أسابيع العلاج 1–4؛ يوليو 1982: مقارنة مستقلة لراش وبيك وكوفاتش وفايسنبورغر وهولون لليأس ومفهوم الذات خلال نحو 11 أسبوعاً، N = 35؛ 2023: تحليل تلوي واسع للعلاج المعرفي السلوكي.",
+      "idea": "درس بيك عام 1963 مقابلات سريرية مع 50 مريضاً بالاكتئاب و31 مريضاً نفسياً غير مكتئب للمقارنة. وصف التقييم السلبي للذات ولوم النفس والتشوهات المعرفية ضمن أنماط أخرى، واقترح تفسيراً معرفياً للمشاعر الاكتئابية. لم تحدد البيانات اتجاه السببية بين الأفكار والمشاعر. وطور إليس مدرسة عقلانية انفعالية مستقلة منذ الخمسينيات. ويشمل العلاج المعرفي السلوكي المعاصر تدخلات معرفية وسلوكية متنوعة. ولا يثبت مقال نظري تاريخي أو ملاحظة أنماط التفكير وحدهما آلية سببية أو أثراً علاجياً سريرياً.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "التاريخ المؤسسي للطب النفسي – غاوستاد وديكيمارك وفيندرن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1848: تسن النرويج قانوناً للأمراض النفسية ينظم إنشاء المستشفيات المتخصصة. 1855: افتتاح غاوستاد أول مستشفى نفسي نرويجي بني لهذا الغرض. 1905: افتتاح ديكيمارك مستشفى بلدياً لكريستيانيا. 1926: افتتاح العيادة النفسية الجامعية في فيندرن. وتتغير لاحقاً العلاجات والأطر القانونية وتنظيم خدمات الدعم.",
+      "idea": "يصف تاريخ الطب النفسي العلاج الطبي والمباني والإدارة وظروف عيش المرضى وتوزيع سلطة القرار. تطورت المستشفيات التاريخية في فترة ارتبطت فيها المثل العلاجية الجديدة بالضبط العام ارتباطاً وثيقاً. وتوضح غاوستاد وديكيمارك وفيندرن تغير العمارة ووظائف المؤسسات. وتمثل الخدمات المجتمعية المعاصرة القائمة على الحقوق نموذجاً تنظيمياً مختلفاً دون افتراض تماثل جميع المؤسسات أو تجارب المرضى أو العصور. هذه البطاقة تاريخ مؤسسي ومهني لا نظرية نفسية للشخصية.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "النموذج البيولوجي النفسي الاجتماعي",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "منذ 1977.",
+      "idea": "نموذج إنجل البيولوجي النفسي الاجتماعي منظور طبي تكاملي ينظر إلى الظروف البيولوجية والنفسية والاجتماعية معاً. وهو إطار لصياغة الأسئلة وإجراء التحليلات لا قانون سببي واحد مختبر.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "العلاج والرعاية – من علاقات التمريض إلى الخدمات المنسقة",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1952: تنشر هيلديغارد بيبلاو Interpersonal Relations in Nursing وتجعل التفاعل بين المريض والممرض موضوعاً مهنياً. 1977: يعرض جورج إنجل النموذج البيولوجي النفسي الاجتماعي في Science. 2021: تصف منظمة الصحة العالمية خدمات الصحة النفسية المتمركزة حول الشخص والقائمة على الحقوق والمجتمع. وفي النرويج بدأ استخدام مسارات الرعاية الوطنية المعدلة في يناير 2025.",
+      "idea": "للعلاج عادة أهداف وطرائق مهنية واضحة، بينما تشمل الرعاية أيضاً الاحترام والمساعدة العملية والاستمرارية. ركزت بيبلاو على العلاقات التمريضية لا آثار علاج نفسي بعينه. وسعى إنجل إلى توسيع الفهم الطبي ليشمل الظروف البيولوجية والنفسية والاجتماعية. وتربط المسارات المعاصرة المتابعة بتحديد المسؤولية والانتقال بين الخدمات. لكن توثيق المسار جيداً لا يكشف وحده تجربة الرعاية.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "التدخل في الأزمات – من ليندمان وكابلان إلى الخدمات الحديثة",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: يصف ليندمان استجابات الحزن الحاد في دراسة سريرية. 1964: ينشر جيرالد كابلان Principles of Preventive Psychiatry ويضع دعم الأزمات في سياق الطب النفسي الوقائي والمجتمعي. 2007: يلخص هوبفول وزملاؤه خمسة مبادئ للدعم بعد أحداث صدمية واسعة النطاق. 2011: تنشر منظمة الصحة العالمية دليل الإسعافات الأولية النفسية. 2021: تنشر دليلاً مستقلاً لخدمات الأزمات المتمركزة حول الشخص.",
+      "idea": "التدخل في الأزمات ليس علاجاً واحداً ولا تشخيصاً. انتقل المجال تاريخياً من وصف الحزن والضيق النفسي إلى المساعدة المنظمة الملائمة للموقف وتوزيع المسؤوليات بين الخدمات. وينبغي التمييز بين بيانات ليندمان السريرية وبرنامج كابلان الوقائي والإرشادات الدولية اللاحقة. للمساعدة العملية والتقييم المهني للمخاطر والعلاج النفسي وظائف مختلفة؛ ولا يحدد الحدث وحده استجابة الفرد.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "دور المريض والمشاركة – من دور المريض التقليدي إلى اتخاذ القرار المشترك",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1951: يصف تالكوت بارسونز المرض ودور الطبيب اجتماعياً. 1997: يحلل تشارلز وغافني وويلان شروط اتخاذ القرار المشترك في اللقاء الطبي. 1999: يطورون النموذج لمواقف مختلفة. 2021: تنشر منظمة الصحة العالمية إرشادات لخدمات الصحة النفسية المتمركزة حول الشخص والقائمة على الحقوق. وتؤكد حقوق المرضى في النرويج المعلومات والمشاركة.",
+      "idea": "أمكن تاريخياً وصف المرضى أساساً بأنهم متلقو الأحكام المهنية. وتسأل النظريات اللاحقة لاتخاذ القرار المشترك عن كيفية تبادل المعرفة والخيارات وأهداف الشخص. وتجربة المريض مصدر مهم لفهم كيفية معايشة الخدمات، بينما تجيب أبحاث الفعالية المضبوطة عن أسئلة أخرى. ولا تثبت الخطة الموقعة بالضرورة حصول مشاركة حقيقية.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "التحالف العلاجي – روجرز وبوردين والعلاقة العلاجية",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1957: ينشر كارل روجرز مقالاً نظرياً عن شروط تغير الشخصية العلاجي. 1979: يصف إدوارد بوردين تحالف العمل من حيث الأهداف والمهام والرابطة. 2018: ينشر فلوكيغر وزملاؤه تحليلاً تلوياً لـ295 دراسة مستقلة للتحالف والنتائج في العلاج المباشر وعبر الإنترنت. ويوسع العلاج المعاصر الموجه عبر الإنترنت الإطار العملي للتواصل العلاجي.",
+      "idea": "يصف التحالف العلاجي التعاون بين المعالج والعميل، وليس مجرد شعور بالتوافق. ناقش روجرز التعاطف والتقبل والأصالة لدى المعالج، وميز بوردين الاتفاق على الأهداف والمهام والرابطة. ويمكن وصف التحالف من العميل أو المعالج أو الملاحظ. ويشكل المكان المادي والتواصل الرقمي والخصوصية والأدوار المهنية الإطار، لكنها لا تكشف وحدها كيفية معايشة العلاقة.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}
