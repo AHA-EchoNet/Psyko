@@ -5747,6 +5747,589 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_bevissthet",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "globalt_arbeidsrom_bevissthet",
+      "title": "Ufahamu na nafasi ya kazi ya kimataifa ya akili",
+      "goal": "Kutofautisha uchakataji wa taarifa, utoaji wa taarifa kuhusu uzoefu wa ufahamu na maelezo ya kinadharia.",
+      "case": "Katika jaribio la kubuniwa, alama zinaonyeshwa kwa muda mfupi huku zikifunikwa na vichocheo vingine vya kuona. Watafiti wanalinganisha hisia zinazoripotiwa, utendaji katika kazi na shughuli za ubongo.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Muundo wa nafasi ya kazi ya kimataifa unajaribu kueleza nini?",
+          "options": [
+            "Ni wakati gani taarifa zinapatikana kwa matumizi katika kazi mbalimbali na kwa ajili ya kuziripoti.",
+            "Kwamba shughuli zote za ubongo zinatambuliwa kwa ufahamu.",
+            "Kwamba kipimo kimoja cha ubongo kinaeleza uzoefu wote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Upatikanaji wa taarifa katika kazi mbalimbali ni jambo kuu katika muundo huu.",
+            "Uchakataji unaweza kutokea bila mtu kuripoti uzoefu wa ufahamu.",
+            "Kipimo kimoja hakitoi nadharia kamili ya ufahamu."
+          ]
+        },
+        {
+          "prompt": "Kwa nini kulinganisha aina kadhaa za vipimo?",
+          "options": [
+            "Ili kubadilisha taarifa za washiriki kwa dhana zisizothibitishwa.",
+            "Ili kupima nadharia tete mahususi kuhusu uhusiano kati ya uchakataji na utoaji wa taarifa.",
+            "Ili kuthibitisha kwamba vipimo vyote ni sawa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Taarifa za washiriki zenyewe ni sehemu ya data za utafiti.",
+            "Vipimo tofauti vinaweza kufafanua sehemu mbalimbali za nadharia tete.",
+            "Vipimo vinaweza kutofautiana na vinapaswa kufasiriwa kando."
+          ]
+        },
+        {
+          "prompt": "Ni hitimisho gani lisilofuata kutokana na kutoripotiwa kwa alama?",
+          "options": [
+            "Kwamba utoaji wa taarifa unaweza kuchunguzwa.",
+            "Kwamba jaribio lina kazi yenye mipaka maalumu.",
+            "Kwamba kwa hakika hakukuwa na uzoefu wala uchakataji wowote."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Utoaji wa taarifa ni kigezo kinachofaa kupimwa.",
+            "Utaratibu wa jaribio una upeo wenye mipaka.",
+            "Kutokuwepo kwa taarifa si ushahidi wa hakika kwamba uzoefu wote haukuwepo."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Uzoefu na upatikanaji wa taarifa",
+            "paragraphs": [
+              "William James alieleza uzoefu wa ufahamu kama mkondo badala ya mkusanyiko wa nyakati zilizotenganishwa. Utafiti wa baadaye umetofautisha, miongoni mwa mambo mengine, uzoefu binafsi na upatikanaji wa taarifa kwa ajili ya kuziripoti, kuzikumbuka na kuzitumia katika matendo. Masuala haya yanaingiliana, lakini si lazima yawe sawa.",
+              "Nafasi ya kazi ya kimataifa ya Baars (global workspace) ni muundo ambao taarifa zinaweza kupatikana kwa michakato kadhaa maalumu. Toleo lake linalohusu neuroni huchunguza jinsi upatikanaji huo unavyoweza kuhusiana na shughuli katika sehemu mbalimbali za ubongo."
+            ]
+          },
+          {
+            "title": "Kutoka nadharia hadi jaribio",
+            "paragraphs": [
+              "Katika jaribio la kufunika kichocheo, kichocheo cha kuona cha muda mfupi kinaweza kuonyeshwa pamoja na vichocheo vingine vinavyofanya iwe vigumu zaidi kukitambua. Watafiti hulinganisha, miongoni mwa mambo mengine, taarifa za washiriki, utendaji katika kazi na ishara za neva chini ya hali mbalimbali.",
+              "Ili kufasiri tofauti hizo, ni lazima kutenganisha ishara zinazohusiana na uzoefu wenyewe na zile zinazohusiana na umakini, uamuzi na utoaji wa taarifa. Hitaji hili la kutofautisha michakato ndilo linalofanya ulinganisho wa miundo ya ufahamu kuwa mgumu."
+            ]
+          },
+          {
+            "title": "Mambo ambayo muundo hauwezi kuamua",
+            "paragraphs": [
+              "Nafasi ya kazi ya kimataifa inaeleza utaratibu unaowezekana wa upatikanaji wa taarifa kwa ufahamu. Hata kama muundo unaeleza kwa nini taarifa zinaweza kutumiwa katika kazi kadhaa, bado kuna swali la jinsi uzoefu binafsi unavyopaswa kueleweka na jinsi miundo pinzani inavyoweza kutofautishwa kwa ushahidi wa utafiti.",
+              "Pendekeza maelezo mawili tofauti kuhusu kutokuwepo kwa taarifa katika jaribio la kubuniwa. Kutokuwepo kwa mwitikio pekee hakutoi msingi wa kuamua kama mtu halisi ana uzoefu wa ufahamu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "kognitiv_psykologi",
+        "shared": "Mitazamo yote miwili huchunguza uchakataji wa taarifa kupitia kazi zilizopangwa kwa utaratibu na miundo inayopaswa kutathminiwa kwa kulinganisha na matokeo yanayoonekana.",
+        "difference": "Saikolojia ya utambuzi huchunguza michakato mbalimbali, ikiwemo ile ambayo hairipotiwi kwa ufahamu. Nafasi ya kazi ya kimataifa inalenga hasa jinsi taarifa zinavyopatikana kwa upana kwa ajili ya matumizi yaliyoratibiwa.",
+        "synthesis": "Muundo wa mchakato wa utambuzi unaweza kutoa nadharia tete kuhusu utendaji bila taarifa ya wazi kutoka kwa mshiriki. Nadharia ya ufahamu inaweza pia kuchunguza wakati taarifa zinapopatikana kwa matumizi katika kazi kadhaa; uhusiano huo unahitaji kupimwa kwa ushahidi wa utafiti.",
+        "question": "Mshiriki anaonyesha tofauti ndogo ya utendaji kati ya vichocheo viwili bila kuripoti kwamba aliviona. Ni tofauti gani muhimu kati ya mitazamo hiyo?",
+        "model_answer": "Utendaji unaweza kutoa taarifa kuhusu uchakataji, ilhali kutokuwepo kwa taarifa kutoka kwa mshiriki pekee hakuthibitishi kutokuwepo kwa uzoefu binafsi. Chunguza mahitaji ya kutoa taarifa, umakini na miundo mbadala."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Alama ambayo haikuripotiwa",
+        "stages": [
+          {
+            "evidence": "Katika jaribio la kubuniwa, alama zinaonyeshwa kwa muda mfupi; washiriki wanapaswa kuchagua jibu na kuripoti walichokiona.",
+            "prompt": "Ni muundo gani wa utafiti unaotoa taarifa zinazofaa zaidi?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Rekodi shughuli za ubongo pekee.",
+                "feedback": "Ishara za neva zinapaswa kufasiriwa kwa kuzingatia kazi na hali za utoaji wa taarifa."
+              },
+              {
+                "label": "Uliza tu kama washiriki walikuwa makini.",
+                "feedback": "Hisia ya kuwa makini si kipimo kamili cha uchakataji wa taarifa."
+              },
+              {
+                "label": "Linganisha utendaji, utoaji wa taarifa na ishara chini ya hali mbalimbali.",
+                "feedback": "Hili linatoa vipimo kadhaa vya kiempiria vinavyoweza kufafanua miundo pinzani."
+              }
+            ]
+          },
+          {
+            "evidence": "Baadhi ya washiriki huchagua jibu sahihi mara nyingi zaidi kuliko inavyotarajiwa kwa nasibu, lakini hawaripoti kwamba waliona alama hiyo.",
+            "prompt": "Ni hitimisho gani lenye msingi mzuri zaidi?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Uchakataji na utoaji wa taarifa vinaweza kutofautiana; tathmini vipimo na maelezo mbadala.",
+                "feedback": "Matokeo yanaweza kutoa taarifa muhimu bila kuamua masuala yote ya uzoefu binafsi."
+              },
+              {
+                "label": "Hivyo, nadharia ya nafasi ya kazi ya kimataifa imekanushwa kabisa.",
+                "feedback": "Kazi moja haiwezi kuamua uhalali wa nadharia nzima."
+              },
+              {
+                "label": "Washiriki hawana uzoefu wowote wa ufahamu.",
+                "feedback": "Kutokuripoti alama moja si msingi wa hitimisho hilo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Kuna tofauti gani kati ya kupitia uzoefu, kuuripoti na kutenda kwa kutumia taarifa?",
+          "Ni michakato ipi kati ya hii ambayo nina taarifa kuihusu kwa kweli?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_bevissthet_transfer_01",
+          "prompt": "Mshiriki anaitikia kichocheo bila kuweza kukiripoti baadaye. Mtafiti anaweza kuhitimisha nini?",
+          "options": [
+            "Kutokuwepo kwa taarifa kunathibitisha kutokuwepo kabisa kwa uchakataji.",
+            "Mwitikio unathibitisha aina ya uzoefu aliokuwa nao mshiriki.",
+            "Uchakataji na utoaji wa taarifa vinapaswa kutofautishwa; matokeo pekee hayaamui uzoefu binafsi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Uchakataji na utoaji wa taarifa vinapaswa kutofautishwa; matokeo pekee hayaamui uzoefu binafsi.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Uchakataji na utoaji wa taarifa vinapaswa kutofautishwa; matokeo pekee hayaamui uzoefu binafsi.",
+            "Sahihi. Uchakataji na utoaji wa taarifa vinapaswa kutofautishwa; matokeo pekee hayaamui uzoefu binafsi. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_transfer_02",
+          "prompt": "Jaribio linaonyesha kwamba kichocheo cha muda mfupi kinaathiri kazi moja rahisi. Watafiti wanataka kuchunguza upatikanaji mpana wa taarifa. Ni uchunguzi gani wa ziada unaofaa zaidi?",
+          "options": [
+            "Kuchunguza kama taarifa zinaweza pia kutumiwa kwa unyumbufu katika kazi nyingine na kuripotiwa.",
+            "Kuongeza idadi ya majaribio yanayofanana na kudhani kwamba upatikanaji mpana umethibitishwa.",
+            "Kufasiri kila mwitikio wa haraka kama maelezo kamili ya uzoefu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Nafasi ya kazi ya kimataifa inahusishwa na upatikanaji mpana wa taarifa kwa matumizi, si mwitikio mmoja pekee.",
+            "Majaribio zaidi yanayofanana hayabadilishi nadharia tete inayopimwa na kazi hiyo.",
+            "Mwitikio wa haraka si sawa na uzoefu binafsi."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_bevissthet_critical_01",
+          "prompt": "Muundo unatabiri kwamba usambazaji mpana wa taarifa unahusiana na uwezo wa kuziripoti. Jaribio linapima taarifa za mdomo pekee. Ni kikwazo gani kilichopo?",
+          "options": [
+            "Kipimo cha utoaji wa taarifa pekee hakiwezi kutofautisha uchakataji wa taarifa, uzoefu na uwezekano wa kuripoti.",
+            "Taarifa za mdomo zinatosha kuamua masuala yote kuhusu ufahamu.",
+            "Kutokuwepo kwa taarifa kunafanya utabiri mwingine wa muundo usiwe na umuhimu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Aina kadhaa za vipimo zinahitajika kupima nadharia tete mahususi kuhusu uchakataji na utoaji wa taarifa.",
+            "Fikiria tena mipaka ya utafiti. Aina kadhaa za vipimo zinahitajika kupima nadharia tete mahususi kuhusu uchakataji na utoaji wa taarifa.",
+            "Fikiria tena mipaka ya utafiti. Aina kadhaa za vipimo zinahitajika kupima nadharia tete mahususi kuhusu uchakataji na utoaji wa taarifa."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_02",
+          "prompt": "Katika jaribio la kufunika kichocheo, ishara ya neva hutokea pamoja na taarifa ya mdomo. Ni maelezo gani mbadala yanayowezekana?",
+          "options": [
+            "Ishara hiyo inathibitisha kwamba uzoefu binafsi ni sawa na usemi.",
+            "Ishara hiyo lazima isiwe na umuhimu kwa sababu hutokea wakati mmoja na utoaji wa taarifa.",
+            "Ishara hiyo inaweza kuhusiana na uamuzi au utoaji wa taarifa wenyewe badala ya uzoefu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kutokea kwa pamoja hakuthibitishi kwamba michakato hiyo ni sawa.",
+            "Kutokea kwa wakati mmoja kunaweza kutoa taarifa muhimu, lakini hakuelezi utaratibu kwa njia isiyo na utata.",
+            "Jaribio linapaswa kutofautisha michakato inayohusiana na uzoefu na ile inayohusiana na mahitaji ya kutoa taarifa."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_critical_03",
+          "prompt": "Jaribio linaonyesha kwamba taarifa zinaweza kutumiwa kwa unyumbufu katika kazi kadhaa. Ni swali gani bado halijajibiwa ikiwa muundo unaeleza upatikanaji huo pekee?",
+          "options": [
+            "Jinsi muundo unavyohusiana na uzoefu binafsi, na kama miundo mbadala inaeleza matokeo hayo.",
+            "Kama matumizi ya taarifa kwa unyumbufu yaliwahi kuonekana.",
+            "Kama uzoefu wote binafsi umeelezwa kikamilifu kwa sababu hiyo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Upatikanaji wa taarifa kwa ufahamu na uzoefu wa jinsi jambo linavyohisiwa (phenomenal experience) ni masuala ya kinadharia yanayohusiana lakini tofauti.",
+            "Kazi tayari inaeleza kwamba matumizi kwa unyumbufu yalionekana.",
+            "Maelezo kuhusu upatikanaji wa taarifa hayaamui moja kwa moja masuala yote ya uzoefu."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_bevissthet_comparison_01",
+          "prompt": "Kazi inaonyesha kwamba taarifa zinaathiri mwitikio rahisi bila ushahidi wa hakika wa kuziripoti. Ulinganisho wa saikolojia ya utambuzi na nafasi ya kazi ya kimataifa ungechunguza nini zaidi hasa?",
+          "options": [
+            "Kudhani kwamba kila uchakataji wa taarifa unahusisha upatikanaji mpana wa taarifa kwa ufahamu.",
+            "Kudhani kwamba kutokuwepo kwa taarifa kutoka kwa mshiriki kunaondoa uwezekano wa uchakataji wote wa kiutambuzi.",
+            "Kutofautisha uchakataji wa taarifa wenye upeo mdogo na upatikanaji mpana wa taarifa kwa matumizi yenye unyumbufu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mwitikio mmoja rahisi hauthibitishi upatikanaji mpana.",
+            "Uchakataji unaweza kuchunguzwa hata bila ushahidi wa hakika wa taarifa iliyo wazi kutoka kwa mshiriki.",
+            "Miundo hiyo ina maswali ya kufafanua yanayoingiliana kwa sehemu lakini yanayotofautiana."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_02",
+          "prompt": "Kichocheo kilichofunikwa kinaathiri mwitikio rahisi, lakini watafiti hawapati ushahidi wa kuhamishwa kwa taarifa hizo hadi kazi mbili mpya. Ni ufasiri gani wenye msingi mzuri?",
+          "options": [
+            "Kuna ushahidi wa uchakataji wenye upeo mdogo, lakini upatikanaji mpana na wenye unyumbufu haujathibitishwa katika kazi zilizochunguzwa.",
+            "Kila athari kwa mwitikio inathibitisha upatikanaji kamili wa taarifa kwa upana.",
+            "Kutokuwepo kwa uhamishaji kunathibitisha kwamba hakukuwa na uchakataji wowote wa taarifa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Athari za kiutambuzi na upatikanaji mpana wa taarifa zinaweza kuhitaji viashiria tofauti vya kiempiria.",
+            "Athari katika kazi moja si ushahidi wa kutosha wa upatikanaji mpana.",
+            "Kazi ya kwanza tayari inaonyesha athari ya uchakataji inayoweza kupimwa."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_bevissthet_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza ni lini athari yenye upeo mdogo katika utambuzi kupitia hisi inabadilika kuwa matumizi yenye unyumbufu ya taarifa katika kazi kadhaa. Miundo ya utambuzi na nafasi ya kazi ya kimataifa vinawezaje kuunganishwa?",
+          "options": [
+            "Kutumia taarifa moja ya mdomo kama kipimo kamili cha michakato yote ya utambuzi.",
+            "Kubadilisha hali za vichocheo, kupima athari mahususi za utendaji na kuchunguza uhamishaji kati ya kazi, huku mahitaji ya umakini na utoaji wa taarifa yakidhibitiwa.",
+            "Kudhani kwamba mwitikio wowote wa neva unatosha kutofautisha nadharia zote za ufahamu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utoaji wa taarifa na uchakataji si vipimo vinavyofanana.",
+            "Muundo huu wa utafiti unahusisha uchakataji wenye upeo mdogo na nadharia tete kuhusu upatikanaji mpana bila kuuchukulia kuwa sawa.",
+            "Ishara moja inaweza kuendana na miundo kadhaa ya kinadharia."
+          ],
+          "source_module_id": "fordypning_bevissthet",
+          "target_theory": "kognitiv_psykologi",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognisjon",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "kognitiv_psykologi",
+      "title": "Michakato na miundo ya utambuzi",
+      "goal": "Kutathmini jinsi kazi zinavyoweza kutofautisha miundo pinzani ya michakato ya utambuzi.",
+      "case": "Miundo miwili ya kubuniwa ya utambuzi wa maneno inatabiri muda sawa wa mwitikio katika kazi rahisi. Watafiti wanapanga kazi mpya.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Uwakilishi wa kiakili ni nini katika maudhui haya ya moduli?",
+          "options": [
+            "Kitu halisi kinachoonekana moja kwa moja katika jaribio.",
+            "Dhana ya kinadharia inayotumiwa kueleza michakato ya kiakili.",
+            "Kundi la utambuzi wa kitabibu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uwakilishi hauonekani moja kwa moja kama kitu cha aina hiyo.",
+            "Miundo inahusisha michakato ya kiakili na matokeo yanayoweza kuonekana.",
+            "Miundo ya utambuzi si makundi ya utambuzi wa kitabibu."
+          ]
+        },
+        {
+          "prompt": "Kulingana kwa kiwango sawa cha ubora na data zilezile kunaweza kumaanisha nini?",
+          "options": [
+            "Kwamba miundo yote miwili imethibitishwa kuwa halali kila mahali.",
+            "Kwamba data hazina thamani yoyote.",
+            "Kwamba kazi hiyo bado haitofautishi miundo hiyo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kulingana na data pekee hakuthibitishi uhalali wa jumla.",
+            "Data zinaweza kuunga mkono au kuweka mipaka ya nadharia tete hata kama miundo kadhaa inalingana nazo.",
+            "Kazi mpya yenye utabiri tofauti inaweza kutoa taarifa muhimu."
+          ]
+        },
+        {
+          "prompt": "Upeo wa muundo unaweza kuchunguzwaje?",
+          "options": [
+            "Kupima utabiri mahususi katika kazi na sampuli nyingine.",
+            "Kudhani kwamba jaribio moja linajumuisha michakato yote ya kufikiri.",
+            "Kuchagua muundo wenye jina linaloshawishi zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kazi mpya zinaweza kuonyesha ni lini maelezo yanafaa.",
+            "Tokeo moja lina upeo wenye mipaka.",
+            "Jina na mvuto havichukui nafasi ya tathmini inayotegemea ushahidi wa utafiti."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Michakato ya kiakili kama maswali ya utafiti",
+            "paragraphs": [
+              "Saikolojia ya utambuzi huchunguza jinsi binadamu wanavyotambua taarifa kupitia hisi, kukumbuka, kuelewa lugha na kutatua matatizo. Uchakataji wa taarifa ni mfumo wa kuunda nadharia tete kuhusu michakato kati ya hali fulani na mwitikio unaoonekana, si dai kwamba binadamu hufanya kazi sawasawa na kompyuta.",
+              "Uwakilishi wa kiakili ni dhana za kinadharia. Mtafiti anaweza kuuchunguza kwa njia isiyo ya moja kwa moja kwa kupata utabiri kuhusu majibu, makosa au muda wa mwitikio ambao muundo ungetoa chini ya hali tofauti za kazi."
+            ]
+          },
+          {
+            "title": "Jinsi ya kulinganisha miundo ya michakato",
+            "paragraphs": [
+              "Katika jaribio lililobuniwa, makundi mawili yanapaswa kutafuta herufi moja miongoni mwa alama nyingine. Kazi inaweza kubadilishwa kwa kubadilisha idadi ya alama au kiwango cha kufanana kati yake. Tofauti za muda wa mwitikio na usahihi zinaweza kutoa taarifa kuhusu michakato inayohitajika katika kazi hiyo.",
+              "Muundo unapaswa kueleza vipengele kadhaa vya matokeo, si wastani mmoja pekee. Ikiwa miundo miwili inatabiri tokeo lilelile, ni lazima kubuni kazi nyingine ambayo miundo hiyo inatoa utabiri tofauti."
+            ]
+          },
+          {
+            "title": "Kutoka maabara hadi maisha ya kila siku",
+            "paragraphs": [
+              "Kitabu cha Neisser, Cognitive Psychology cha mwaka 1967, ni mchango muhimu wa kihistoria katika taaluma hii. Tangu wakati huo, nadharia za utambuzi zimeendelea kupitia programu mbalimbali za utafiti; hakuna muundo mmoja unaojumuisha kufikiri, uzoefu na mwingiliano wote.",
+              "Eleza jinsi jaribio la kumbukumbu la kubuniwa linavyoweza kuathiriwa na lugha, maarifa ya awali na maelekezo ya kazi. Tofautisha tokeo la kazi hiyo na madai mapana zaidi kuhusu uwezo wa jumla wa utambuzi wa mtu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Mapokeo yote mawili ya kitaaluma yanatafuta uhusiano wa kimfumo kati ya hali za kazi na matendo yanayoonekana. Yanaweza kutumia majaribio yaliyodhibitiwa kama mbinu.",
+        "difference": "Nadharia ya tabia inayojifunzwa kupitia matokeo ya matendo (operant behaviorism) inaeleza, miongoni mwa mambo mengine, mabadiliko ya matendo chini ya hali tofauti za matokeo yake. Saikolojia ya utambuzi pia huunda nadharia tete kuhusu michakato ya kiakili iliyo kati ya hali na mwitikio, kama matarajio, umakini na uwakilishi.",
+        "synthesis": "Jaribio la ujifunzaji linaweza kurekodi ni mara ngapi tendo linarudiwa, huku mtafiti akipima muundo wa matarajio ambayo mshiriki ameyajenga. Matarajio yanapaswa kupimwa au kuchunguzwa kwa njia huru.",
+        "question": "Miundo miwili ya ujifunzaji inatabiri idadi sawa ya majibu sahihi. Mtafiti anawezaje kuitofautisha?",
+        "model_answer": "Pata utabiri tofauti kwa hali mpya, kwa mfano wakati uhusiano uliojifunzwa hapo awali unabadilishwa. Linganisha mwitikio, muda wa mwitikio na mifumo ya makosa katika hali ambazo miundo hiyo inatoa utabiri tofauti."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Miundo miwili pinzani",
+        "stages": [
+          {
+            "evidence": "Miundo miwili ya kubuniwa ya utambuzi wa maneno inatabiri wastani sawa wa muda wa mwitikio.",
+            "prompt": "Watafiti wanawezaje kuitofautisha?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Rudia ulinganisho uleule bila kubadilisha chochote.",
+                "feedback": "Kurudia utafiti kunaweza kuimarisha tokeo, lakini si lazima kutofautishe miundo hiyo."
+              },
+              {
+                "label": "Pata utabiri tofauti kwa kazi mpya na mifumo ya makosa.",
+                "feedback": "Hili linawezesha kulinganisha miundo katika hali ambazo inatabiri matokeo tofauti."
+              },
+              {
+                "label": "Chagua muundo wenye dhana nyingi zaidi.",
+                "feedback": "Utata wa muundo wenyewe si ushahidi wa uwezo wake wa kueleza matokeo."
+              }
+            ]
+          },
+          {
+            "evidence": "Katika kazi mpya, muundo A unalingana na data vizuri zaidi, lakini miundo yote miwili inalingana na data za kazi ya kwanza.",
+            "prompt": "Ungeripotije matokeo haya?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Muundo B hauwezi kutumiwa kamwe.",
+                "feedback": "Matokeo yanaweka mipaka ya uwezo wake wa kueleza matokeo chini ya hali mpya."
+              },
+              {
+                "label": "Muundo A unaeleza moja kwa moja kila jambo linalotokea katika ubongo.",
+                "feedback": "Muundo wa mchakato ni maelezo ya kinadharia, si uangalizi wa moja kwa moja wa taratibu zote."
+              },
+              {
+                "label": "Muundo A unaungwa mkono zaidi kwa kulinganisha katika kazi mpya; majaribio zaidi yanahitajika.",
+                "feedback": "Hili linaeleza ushahidi wa kulinganisha bila kutia chumvi upeo wake."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni michakato gani tofauti ya kiakili inayoweza kuwa muhimu katika kazi fulani?",
+          "Ni jambo gani linaloonekana ambalo lingeweza kutofautisha maelezo mawili pinzani?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognisjon_transfer_01",
+          "prompt": "Miundo miwili ya michakato inaeleza data zilezile za muda wa mwitikio kwa ubora sawa. Jaribio gani linalofuata lingetoa taarifa muhimu?",
+          "options": [
+            "Kazi ambayo miundo hiyo inatoa utabiri tofauti unaoweza kupimwa.",
+            "Kurudia tu kazi ambayo miundo hiyo inatoa utabiri unaofanana.",
+            "Kuchagua muundo wenye jina linalojulikana zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Kazi ambayo miundo hiyo inatoa utabiri tofauti unaoweza kupimwa. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Inahitajika kazi ambayo miundo hiyo inatoa utabiri tofauti unaoweza kupimwa.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Inahitajika kazi ambayo miundo hiyo inatoa utabiri tofauti unaoweza kupimwa."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_transfer_02",
+          "prompt": "Katika kazi ya kutafuta alama kwa kutumia macho, muda wa mwitikio huongezeka wakati alama zinafanana. Mtafiti anapaswa kurekodi nini zaidi ili kutathmini mfumo wa utendaji?",
+          "options": [
+            "Mwitikio wa haraka zaidi pekee katika jaribio zima.",
+            "Usahihi chini ya hali zilezile, ili kuchunguza uhusiano kati ya kasi na makosa.",
+            "Maoni ya washiriki kuhusu ni muundo gani ambao lazima uwe sahihi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mwitikio mmoja wa haraka hauelezi mgawanyo wa matokeo ya utendaji.",
+            "Muda wa mwitikio na usahihi vinaweza kwa pamoja kufafanua mahitaji ya kazi.",
+            "Mapendeleo ya washiriki kuhusu miundo hayachukui nafasi ya data za kazi."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognisjon_critical_01",
+          "prompt": "Muundo wa mchakato unarekebishwa ili ulingane na data kwa kutumia vigezo vingi vinavyoweza kubadilishwa na unalingana vizuri zaidi kuliko muundo rahisi. Ni ulinganisho gani ungekuwa na ushahidi wenye nguvu zaidi?",
+          "options": [
+            "Kuchagua muundo wenye unyumbufu zaidi kutokana na ulinganifu wake na seti ileile ya data.",
+            "Kupima utabiri kwa kutumia data mpya ambazo hazikutumiwa kurekebisha muundo, huku ukizingatia utata wa miundo hiyo.",
+            "Kulinganisha idadi ya dhana zinazotumiwa na miundo hiyo pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Kulingana vizuri na data pekee hakuonyeshi kwamba muundo unatoa utabiri mpya ulio bora zaidi.",
+            "Kulingana vizuri na data pekee hakuonyeshi kwamba muundo unatoa utabiri mpya ulio bora zaidi.",
+            "Fikiria tena mipaka ya utafiti. Kulingana vizuri na data pekee hakuonyeshi kwamba muundo unatoa utabiri mpya ulio bora zaidi."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_02",
+          "prompt": "Muundo unatabiri kwa usahihi wastani wa muda wa mwitikio, lakini unatabiri mfumo wa makosa tofauti na ule unaoonekana katika jaribio. Mtafiti anapaswa kufanya nini?",
+          "options": [
+            "Kuacha makosa kwa sababu wastani wa muda wa mwitikio unalingana.",
+            "Kutathmini tofauti katika mfumo wa makosa kama changamoto kwa muundo na kuchunguza maelezo yanayowezekana.",
+            "Kuhitimisha kwamba muundo umethibitishwa kwa aina zote za kazi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utoaji wa taarifa kwa kuchagua baadhi ya matokeo unaweza kuficha tofauti muhimu kati ya muundo na data.",
+            "Muundo wa mchakato unapaswa kutathminiwa kwa kulinganishwa na matokeo kadhaa yanayohusika na yaliyoonekana.",
+            "Kiashiria kimoja kinacholingana na utabiri hakithibitishi uhalali wa jumla."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_critical_03",
+          "prompt": "Makundi mawili yanapata alama tofauti katika kipimo cha kumbukumbu, lakini pia yalipewa maelekezo yaliyoandikwa kwa namna tofauti. Ni hitimisho gani lenye msingi mzuri zaidi?",
+          "options": [
+            "Tofauti hiyo lazima itokane na tofauti ya kudumu katika uwezo wa jumla wa kumbukumbu.",
+            "Maelekezo hayana umuhimu ikiwa kipimo kina jina lilelile.",
+            "Tofauti hiyo inaweza kutokana na michakato kadhaa inayohusiana na kazi; uelewa wa maelekezo unapaswa kuchunguzwa kabla ya kutoa madai kuhusu uwezo wa jumla."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kazi moja haitoi msingi wa hitimisho pana hivyo kuhusu uwezo.",
+            "Jina sawa la kipimo halihakikishi hali zinazofanana.",
+            "Maelekezo ya kazi na uelewa wake vinaweza kuathiri alama zinazoonekana."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognisjon_comparison_01",
+          "prompt": "Tendo linarudiwa mara nyingi zaidi baada ya matokeo yake kubadilishwa. Mtafiti pia anataka kuchunguza matarajio ambayo mshiriki ameyajenga. Nadharia hizi zinakamilishanaje?",
+          "options": [
+            "Uchanganuzi wa tabia inayojifunzwa kupitia matokeo ya matendo unaweza kuchunguza hali za matokeo na marudio ya matendo, ilhali saikolojia ya utambuzi inaweza kupima nadharia tete kuhusu matarajio.",
+            "Mabadiliko ya marudio ya tendo yanathibitisha bila utata uwakilishi wa kiakili ambao mshiriki anao.",
+            "Muundo wa utambuzi unaondoa umuhimu wa kurekodi tabia inayoonekana."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tendo linaloonekana na michakato ya kati ya kiakili inayodhaniwa vinahitaji viashiria vinavyofaa.",
+            "Mfumo uleule wa matendo unaweza kuendana na miundo kadhaa ya matarajio.",
+            "Miundo ya utambuzi pia inapaswa kutathminiwa kwa kulinganishwa na matokeo yanayoonekana."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_02",
+          "prompt": "Miundo miwili ya ujifunzaji inalingana na marudio yaleyale ya matendo. Hata hivyo, ni muundo mmoja mahususi wa utambuzi pekee unaotabiri mfumo maalumu wa makosa wakati hali za kazi zinabadilishwa, na mfumo huo unaonekana. Ni nini kinachoungwa mkono?",
+          "options": [
+            "Hivyo nadharia zote za utambuzi zimethibitishwa kuwa sahihi.",
+            "Kila uchanganuzi wa tabia inayojifunzwa kupitia matokeo ya matendo umekanushwa kwa sababu muundo mmoja mahususi haukutabiri mfumo huo.",
+            "Utabiri mahususi wa muundo wa utambuzi kwa kulinganisha na muundo mbadala uliochunguzwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Ushahidi unahusu muundo na kazi mahususi.",
+            "Tokeo moja linaweza kutoa changamoto kwa muundo mmoja bila kukataa mapokeo yote ya kitaaluma.",
+            "Utabiri unaoweza kutofautisha miundo unaimarisha muundo wenye upeo maalumu kwa kulinganisha na mbadala mahususi."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognisjon_comparison_03",
+          "prompt": "Jaribio la ujifunzaji linachunguza kama hali za matokeo ya matendo hubadilisha matarajio, na kama matarajio yanachangia maamuzi katika hali mpya. Ni nini kinapaswa kurekodiwa?",
+          "options": [
+            "Hali za matokeo ya matendo, marudio ya matendo, viashiria huru vya matarajio na utendaji katika kazi mpya, huku maelezo mbadala yakidhibitiwa.",
+            "Idadi ya majibu sahihi pekee, kisha kuyatumia kama kipimo cha moja kwa moja cha matarajio.",
+            "Maelezo ya washiriki kuhusu matarajio pekee bila kurekodi matendo yao."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muunganiko huu unahusisha hali za matokeo ya matendo na nadharia tete inayoweza kupimwa kuhusu mchakato wa utambuzi.",
+            "Marudio ya tabia yanaweza kuendana na miundo tofauti ya matarajio.",
+            "Bila data za tabia, uhusiano na matendo unakuwa mgumu kupimwa."
+          ],
+          "source_module_id": "fordypning_kognisjon",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
