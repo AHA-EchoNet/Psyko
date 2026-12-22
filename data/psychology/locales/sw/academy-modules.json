@@ -8076,6 +8076,591 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_stigma",
+      "chapter": "sosialpsykologi-normalitet-og-stigma",
+      "theory": "stigma_sosial_merking",
+      "title": "Unyanyapaa, uwekaji wa lebo za kijamii na taasisi",
+      "goal": "Kutofautisha uwekaji wa lebo, mwingiliano wa kijamii na vikwazo vya kitaasisi vilivyothibitishwa.",
+      "case": "Utafiti uliobuniwa unalinganisha uzoefu wa waombaji wa huduma, kanuni zilizoandikwa na maamuzi yaliyorekodiwa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Unyanyapaa unaweza kujumuisha nini zaidi ya chuki na dhana potofu za watu binafsi?",
+          "options": [
+            "Mtazamo wa mtu mwenyewe pekee.",
+            "Utambuzi wa kitabibu.",
+            "Vikwazo vya kushiriki na kupata fursa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Unyanyapaa pia unahusu mwingiliano wa kijamii na taasisi.",
+            "Uwekaji wa lebo za kijamii si sawa na utambuzi wa kitabibu.",
+            "Mamlaka na mgawanyo wa fursa vinaweza kuwa muhimu."
+          ]
+        },
+        {
+          "prompt": "Kwa nini kulinganisha vyanzo kadhaa vya data?",
+          "options": [
+            "Ili kuchunguza tofauti kati ya kanuni, mwingiliano na utendaji halisi.",
+            "Ili kudhani kwamba uzoefu wote unafanana.",
+            "Ili kutumia lebo badala ya ushahidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vyanzo hivyo vinafafanua taratibu na ngazi tofauti.",
+            "Watu wanaweza kukutana na vikwazo na kuvipitia kwa namna tofauti.",
+            "Madai yanapaswa kuhusishwa na ushahidi unaofaa."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachohitajika kuunga mkono dai la ubaguzi katika utafiti huo?",
+          "options": [
+            "Nadharia kuhusu unyanyapaa pekee.",
+            "Matukio au mifumo iliyothibitishwa na inayohusiana na dai hilo.",
+            "Dhana kuhusu nia za wafanyakazi wote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Nadharia inatoa dhana, lakini si ushahidi wa tukio mahususi.",
+            "Ushahidi unapaswa kuendana na swali mahususi.",
+            "Nia haiwezi kubainishwa kwa dhana pekee."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka uwekaji wa lebo za kijamii hadi mamlaka",
+            "paragraphs": [
+              "Goffman alichunguza jinsi utambulisho unaodharauliwa kijamii unavyoathiri mwingiliano na jinsi watu wanavyokabiliana na matarajio ya wengine. Baadaye Link na Phelan walihusisha unyanyapaa na mchanganyiko wa uwekaji wa lebo, dhana potofu kuhusu makundi, utenganishaji wa kijamii, kupoteza hadhi na ubaguzi katika miktadha yenye tofauti za mamlaka.",
+              "Kwa hiyo kauli moja hasi si lazima itoshe kuthibitisha mchakato huu wote. Mtafiti anapaswa kuchunguza makundi yanayotumiwa, matokeo yanayotokana nayo na wahusika wenye uwezo wa kuathiri matokeo hayo."
+            ]
+          },
+          {
+            "title": "Ngazi za mtu binafsi, jamii na miundo ya taasisi",
+            "paragraphs": [
+              "Unyanyapaa wa umma unahusu, miongoni mwa mambo mengine, dhana hasi na miitikio katika jamii inayomzunguka mtu. Unyanyapaa unaoingizwa katika mtazamo wa nafsi unamaanisha kwamba mtu anaweza kuzifanya dhana hizo kuwa sehemu ya jinsi anavyojielewa. Unyanyapaa wa kimuundo unaelekeza umakini kwenye kanuni na mipangilio ya kitaasisi inayoweza kupunguza fursa.",
+              "Uchunguzi wa mitazamo hauonyeshi kwa lazima kinachotokea katika ajira au upatikanaji wa huduma. Ili kuchunguza ngazi tofauti, watafiti wanaweza kuunganisha mahojiano, uchanganuzi wa kanuni na data kuhusu maamuzi halisi."
+            ]
+          },
+          {
+            "title": "Kundi la uainishaji linaweza kuwa na matokeo tofauti",
+            "paragraphs": [
+              "Katika mfano uliobuniwa, kundi la kitaaluma la uainishaji linatoa fursa ya kupata huduma iliyorekebishwa kulingana na mahitaji, lakini wakati huohuo linaweza kutumiwa na wengine kupunguza matarajio yao kwa mshiriki. Mfano unaonyesha kwa nini kundi la uainishaji na matokeo yake ya kijamii si jambo lilelile.",
+              "Eleza jinsi tunavyoweza kuchunguza kama hatua iliyobuniwa inabadilisha upatikanaji halisi wa huduma. Tofautisha mabadiliko ya mitazamo, mabadiliko ya utendaji na uzoefu wa washiriki wenyewe; hakuna kimoja kinachoweza kuchukua nafasi ya kingine moja kwa moja."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mitazamo yote miwili inachunguza uainishaji wa kijamii na jinsi mitazamo kuhusu makundi inavyoweza kuathiri matendo na mahusiano ya kijamii.",
+        "difference": "Nadharia ya utambulisho wa kijamii inafafanua kujitambulisha na makundi pamoja na tathmini zake. Nadharia ya unyanyapaa pia inachunguza udhalilishaji, tofauti za hadhi, ubaguzi na mamlaka ya kubadilisha uainishaji kuwa vikwazo halisi.",
+        "synthesis": "Utafiti unaweza kuchunguza jinsi kuwa sehemu ya kikundi kunavyohusiana na mitazamo, huku pia ukichunguza kama maamuzi ya taasisi yanasababisha tofauti za fursa. Mitazamo na ubaguzi uliothibitishwa ni vipimo tofauti.",
+        "question": "Makundi mawili yanaonyesha mapendeleo tofauti katika dodoso. Je, hilo linatosha kuthibitisha unyanyapaa wa kimuundo?",
+        "model_answer": "Hapana. Chunguza kanuni, maamuzi na mahusiano ya mamlaka ambayo kwa kweli yanapunguza fursa, na tathmini maelezo mbadala. Mapendeleo ya makundi pekee hayathibitishi ubaguzi wa kitaasisi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kanuni na fursa",
+        "stages": [
+          {
+            "evidence": "Huduma iliyobuniwa inatumia makundi katika kushughulikia maombi; baadhi ya makundi hupata huduma mara chache zaidi.",
+            "prompt": "Ni nini kinachopaswa kuchunguzwa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Kanuni, maamuzi, uainishaji na uzoefu wa waombaji.",
+                "feedback": "Hili linaweza kufafanua jinsi mitazamo na taratibu za kitaasisi zinavyoathiriana."
+              },
+              {
+                "label": "Jinsi wafanyakazi wanavyoonekana kuwa wenye urafiki pekee.",
+                "feedback": "Mwingiliano mzuri hauondoi uwezekano wa vikwazo vya kitaasisi."
+              },
+              {
+                "label": "Dhani kwamba tofauti zote zinaonyesha nia ileile.",
+                "feedback": "Michakato tofauti ya maamuzi inaweza kuwa chanzo cha tofauti zinazoonekana."
+              }
+            ]
+          },
+          {
+            "evidence": "Uchunguzi unaonyesha kwamba kanuni moja inaweka kikwazo cha ziada kwa kundi moja.",
+            "prompt": "Mtafiti anapaswa kufuatiliaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Toa hitimisho kuhusu mitazamo binafsi ya wafanyakazi wote.",
+                "feedback": "Kanuni moja haithibitishi nia ya kila mfanyakazi."
+              },
+              {
+                "label": "Chunguza athari ya kanuni na mahusiano ya mamlaka, na tathmini njia mbadala.",
+                "feedback": "Hili linafafanua ukosefu wa usawa wa kimuundo bila kuuchanganya na mitazamo binafsi."
+              },
+              {
+                "label": "Puuza kanuni hiyo ikiwa hakuna anayetumia maneno hasi.",
+                "feedback": "Vikwazo vya kitaasisi vinaweza kuwepo bila matumizi ya wazi ya lugha hasi."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni maneno, kanuni au maamuzi gani yanayoweza kuelezwa bila kukisia nia za wengine?",
+          "Kuna tofauti gani kati ya mtazamo na kizuizi halisi cha fursa?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stigma_transfer_01",
+          "prompt": "Huduma ina kanuni rasmi zinazofanana kwa wote, lakini rekodi zinaonyesha tofauti za kimfumo katika upatikanaji halisi. Ni nini kinachopaswa kuchunguzwa?",
+          "options": [
+            "Ikiwa kanuni zimeandikwa kwa namna inayofanana pekee.",
+            "Uhusiano kati ya kanuni, mwingiliano na utendaji uliothibitishwa.",
+            "Ikiwa kila ukosefu wa usawa unatokana na nia ya mtu mmoja mahususi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza uhusiano kati ya kanuni, mwingiliano na utendaji uliothibitishwa.",
+            "Sahihi. Uhusiano kati ya kanuni, mwingiliano na utendaji uliothibitishwa. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza uhusiano kati ya kanuni, mwingiliano na utendaji uliothibitishwa."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_transfer_02",
+          "prompt": "Katika mradi uliobuniwa, mitazamo hasi ya wafanyakazi na kanuni inayopunguza fursa za baadhi ya washiriki kwa utaratibu vinachunguzwa. Matokeo yanapaswa kupangwaje?",
+          "options": [
+            "Unganisha matokeo yote kama vipimo vya unyanyapaa ambao washiriki wameuingiza katika mtazamo wao wa nafsi.",
+            "Chukulia kanuni ya upatikanaji kama kipimo cha haiba ya washiriki.",
+            "Changanua mitazamo na vikwazo vya kitaasisi vya upatikanaji kando, kisha chunguza uhusiano wake."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Unyanyapaa unaoingizwa katika mtazamo wa nafsi unahusu jinsi mtu anavyojielewa, si viashiria hivi moja kwa moja.",
+            "Kanuni za upatikanaji zinaeleza hali za kitaasisi, si haiba.",
+            "Unyanyapaa wa umma na wa kimuundo unahusu ngazi tofauti zinazoweza kuhusiana."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stigma_critical_01",
+          "prompt": "Mahojiano yanaeleza kikwazo kinachowezekana cha upatikanaji. Ni hatua gani inayofuata inayoweza kuimarisha dai la kuwepo kwa mfumo wa kitaasisi unaojirudia?",
+          "options": [
+            "Tumia mahojiano hayo moja kukadiria ukubwa wa tatizo katika taasisi nzima.",
+            "Chunguza kanuni rasmi pekee na upuuze uzoefu wa watu.",
+            "Linganisha mahojiano, data zinazohusika za upatikanaji na utendaji uliothibitishwa katika visa kadhaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Dai kuhusu mfumo unaojirudia linahitaji mifumo inayohusika katika data, si chanzo kimoja pekee.",
+            "Fikiria tena mipaka ya utafiti. Dai kuhusu mfumo unaojirudia linahitaji mifumo inayohusika katika data, si chanzo kimoja pekee.",
+            "Dai kuhusu mfumo unaojirudia linahitaji mifumo inayohusika katika data, si chanzo kimoja pekee."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_02",
+          "prompt": "Kampeni ya kubadili mitazamo inaleta majibu chanya zaidi katika dodoso, lakini watafiti hawajachunguza maamuzi ya kuajiri. Ni hitimisho gani lenye msingi bora?",
+          "options": [
+            "Vikwazo vya kitaasisi vya upatikanaji vimeondolewa kwa sababu hiyo.",
+            "Jinsi washiriki wanavyojielewa lazima iwe imeimarika.",
+            "Mitazamo iliyopimwa imebadilika; mabadiliko yoyote katika utendaji wa kibaguzi yanapaswa kuchunguzwa kando."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mitazamo chanya pekee haithibitishi mabadiliko ya maamuzi.",
+            "Uelewa wa nafsi unahitaji vipimo vyake vinavyofaa.",
+            "Vipimo vya mitazamo, utendaji wa taasisi na unyanyapaa unaoingizwa katika mtazamo wa nafsi ni viashiria tofauti."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_critical_03",
+          "prompt": "Kundi la uainishaji la kiutawala linatoa fursa ya kupata msaada, lakini pia linatumika katika maamuzi yanayoweza kupunguza fursa. Hali hii inachanganuliwaje kwa usahihi zaidi?",
+          "options": [
+            "Chunguza matokeo tofauti ya uainishaji huo, utendaji wa kufanya maamuzi na mahusiano ya mamlaka bila kudhani kwamba athari zote zinafanana.",
+            "Chukulia kila matumizi ya uainishaji huo kama ushahidi wa madhara yaleyale.",
+            "Tumia kuwepo kwa mpango wa msaada kama ushahidi kwamba athari hasi haziwezi kutokea."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uwekaji wa lebo na matokeo yake ya kijamii yanapaswa kuchunguzwa katika miktadha mahususi ya kitaasisi.",
+            "Makundi ya uainishaji yanaweza kuwa na kazi na matokeo tofauti.",
+            "Msaada na vikwazo vinaweza kuwepo kwa wakati mmoja."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stigma_comparison_01",
+          "prompt": "Katika jaribio, washiriki wanapendelea kundi lao wenyewe. Uchunguzi tofauti unaonyesha kwamba kanuni ya upatikanaji inapunguza fursa za watu wa kundi fulani. Ni nini kinachotofautisha mitazamo hii?",
+          "options": [
+            "Upendeleo kwa kundi la mtu mwenyewe unathibitisha peke yake mchakato mzima wa unyanyapaa wa kimuundo.",
+            "Nadharia ya utambulisho wa kijamii inaweza kufafanua upendeleo kwa kundi, ilhali nadharia ya unyanyapaa pia inachunguza hadhi, mamlaka na matokeo ya kitaasisi ya uainishaji.",
+            "Kanuni za kitaasisi za upatikanaji hazina umuhimu kwa nadharia ya unyanyapaa ikiwa mitazamo haijapimwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Upendeleo unaoonekana maabarani pekee hauthibitishi utendaji wa kibaguzi wa taasisi.",
+            "Tathmini za makundi na vikwazo vya kimuundo vinapaswa kuchunguzwa kando.",
+            "Kanuni na mahusiano ya mamlaka yanaweza kuwa sehemu kuu ya unyanyapaa wa kimuundo."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_02",
+          "prompt": "Hatua moja inapunguza mitazamo hasi kuhusu makundi iliyopimwa miongoni mwa wafanyakazi, lakini data kuhusu upatikanaji wa huduma hazionyeshi mabadiliko. Ni ufasiri gani sahihi kitaaluma?",
+          "options": [
+            "Kupungua kwa mitazamo hasi kunathibitisha kwamba unyanyapaa wa kimuundo umeondolewa.",
+            "Kipengele cha mitazamo kilichopimwa kimebadilika, ilhali hakuna mabadiliko yaliyothibitishwa katika utendaji wa kitaasisi wa upatikanaji uliochunguzwa.",
+            "Kutobadilika kwa utendaji wa upatikanaji kunathibitisha kwamba mitazamo haikubadilika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Vikwazo vya kimuundo vinapaswa kuchunguzwa kupitia kanuni zinazohusika na data za maamuzi.",
+            "Tathmini za makundi na matokeo ya kitaasisi vinaweza kubadilika kwa namna tofauti.",
+            "Viashiria tofauti si lazima vionyeshe mifumo sawa ya mabadiliko."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stigma_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama uainishaji wa kijamii unaathiri upatikanaji wa huduma ya umma kupitia mitazamo na kanuni za maamuzi ya taasisi. Ni data gani zinapaswa kuunganishwa?",
+          "options": [
+            "Dodoso kuhusu hisia za kupendelea makundi pekee, kama kipimo cha moja kwa moja cha maamuzi yote ya upatikanaji.",
+            "Kanuni rasmi za huduma pekee, kama ushahidi wa mitazamo ya kila mfanyakazi.",
+            "Vipimo vya uainishaji wa makundi na mitazamo, uchanganuzi wa kanuni za upatikanaji, maamuzi halisi na maelezo mbadala yanayohusika."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vipimo vya mitazamo pekee havithibitishi utendaji wa kitaasisi.",
+            "Kanuni hazibainishi mitazamo ya watu binafsi.",
+            "Muunganiko huu unahusisha michakato ya makundi na matokeo yanayowezekana ya kitaasisi bila kuyachukulia kuwa sawa."
+          ],
+          "source_module_id": "fordypning_stigma",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kollektiv_krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "kollektiv_krise_flerniva",
+      "title": "Majanga yanayoathiri jamii kwa pamoja na utafiti wa ngazi mbalimbali",
+      "goal": "Kutofautisha tukio la pamoja na uzoefu wa watu binafsi, na kutathmini tafiti za muda mrefu.",
+      "case": "Katika mradi wa utafiti uliobuniwa baada ya tukio la asili, makundi mbalimbali yanafuatiliwa kwa muda. Watafiti wanarekodi msaada, huduma na uzoefu unaoripotiwa na watu wenyewe.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ina maana gani kwamba watu wengi wamepitia tukio lilelile?",
+          "options": [
+            "Kwamba kuathiriwa na tukio moja kunaweza kuchunguzwa, lakini uzoefu unaweza kutofautiana.",
+            "Kwamba wote watapata utambuzi uleule wa kitabibu.",
+            "Kwamba wote watakuwa na mahitaji yaleyale katika siku zijazo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tukio la pamoja halimaanishi uzoefu unaofanana.",
+            "Kuathiriwa na tukio pekee hakuamui utambuzi wa kitabibu.",
+            "Mahitaji na ukuaji vinaweza kutofautiana kati ya watu."
+          ]
+        },
+        {
+          "prompt": "Ni changamoto gani muhimu ya kimetodolojia katika awamu kadhaa za mahojiano?",
+          "options": [
+            "Kwamba watafiti wote lazima wapate majibu yaleyale.",
+            "Kujiondoa kwa washiriki na tofauti za watu wanaojibu.",
+            "Kwamba miitikio yote lazima ipimwe kwa kigezo kimoja."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kupata majibu yanayofanana katika kila jambo si lengo.",
+            "Kujiondoa kwa washiriki kunaweza kuathiri ufasiri wa mabadiliko kwa muda.",
+            "Vipimo kadhaa vinaweza kufafanua vipengele tofauti vya uzoefu."
+          ]
+        },
+        {
+          "prompt": "Utafiti wa majanga unaweza kuchunguza ngazi zipi?",
+          "options": [
+            "Hisia za mtu binafsi pekee.",
+            "Idadi ya huduma pekee.",
+            "Miitikio ya watu binafsi, mahusiano ya kijamii na huduma."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Miitikio ya mtu binafsi ni ngazi moja kati ya kadhaa.",
+            "Takwimu za huduma pekee hazijumuishi uzoefu au msaada.",
+            "Mtazamo wa ngazi mbalimbali unachunguza masuala haya kwa pamoja."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tukio moja la pamoja, uzoefu tofauti",
+            "paragraphs": [
+              "Majanga yanayoathiri jamii kwa pamoja yanaweza kuathiri ngazi kadhaa za jamii kwa wakati mmoja: maisha ya kila siku, mahusiano, taasisi na upatikanaji wa huduma muhimu. Hata hivyo, tukio moja la kihistoria halimaanishi kwamba wote walioathiriwa wana uzoefu au mchakato sawa wa mabadiliko.",
+              "Uangalizi wa awali wa kitabibu wa Lindemann na mifumo ya baadaye ya utafiti wa kisaikolojia na kijamii vinaonyesha njia tofauti za kuchunguza majanga. Uangalizi wa kihistoria unaweza kutoa maswali ya utafiti, lakini haupaswi kutumiwa kama ratiba ya jumla ya miitikio ya watu."
+            ]
+          },
+          {
+            "title": "Muundo wa utafiti wa ngazi mbalimbali",
+            "paragraphs": [
+              "Tafiti za muda mrefu zinawezesha kuchunguza mabadiliko katika nyakati kadhaa. Wastani wa kipimo kimoja unaeleza michakato ya mtu binafsi kwa kiwango kidogo kuliko uangalizi unaorudiwa, lakini hata tafiti hizo zinapaswa kuzingatia kujiondoa kwa washiriki na muundo wa sampuli.",
+              "Watafiti wanaweza kuchunguza msaada wa kijamii, upatikanaji wa huduma na uzoefu unaoripotiwa na watu wenyewe kama vigezo tofauti. Mahusiano kati yake si ushahidi wa moja kwa moja wa mwelekeo maalumu wa sababu au kwamba hatua fulani ya msaada imefanikiwa."
+            ]
+          },
+          {
+            "title": "Kumbukumbu za kihistoria na tathmini ya huduma",
+            "paragraphs": [
+              "Hifadhi ya kihistoria au kituo cha kumbukumbu kinaweza kuweka rekodi za matukio na jinsi yalivyoeleweka kwa muda. Hilo ni jukumu tofauti la uzalishaji wa maarifa na kuchunguza kama huduma imeyafikia makundi fulani au jinsi makundi hayo yanavyoupokea msaada.",
+              "Tengeneza mpango rahisi wa tathmini kwa jamii ya eneo iliyobuniwa baada ya tukio la asili. Tofautisha nyaraka za kihistoria, uzoefu wa watu binafsi na hali za kitaasisi, na eleza aina ya data zinazokosekana. Zoezi hili halipaswi kutumiwa kutabiri afya ya watu halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Mitazamo yote miwili inachunguza tofauti za uzoefu, msaada na kujirekebisha baada ya mizigo, na inasisitiza umuhimu wa kufuatilia mabadiliko kwa muda.",
+        "difference": "Utafiti wa majanga ya pamoja unajumuisha jamii, taasisi na makundi mbalimbali baada ya tukio moja la pamoja. Utafiti wa ustahimilivu (resilience) unachunguza kujirekebisha chini ya hatari iliyofafanuliwa na hali zinazohusika za ulinzi.",
+        "synthesis": "Utafiti unaweza kuchunguza kama huduma zinarejeshwa katika nyakati tofauti katika maeneo tofauti na jinsi hali hii inavyobadilika pamoja na michakato ya kujirekebisha ya watu binafsi. Data za jamii na za watu binafsi zinapaswa kutenganishwa katika uchanganuzi.",
+        "question": "Jamii ya eneo imerejesha huduma za umma baada ya tukio la asili. Je, hii inaonyesha kwamba wakazi wote wamejirekebisha vizuri?",
+        "model_answer": "Hapana. Kurejeshwa kwa huduma ni tokeo la kitaasisi. Uzoefu wa mtu binafsi, rasilimali na vipimo vya kujirekebisha vinapaswa kuchunguzwa kando, na makundi ambayo hayafikiwi na ukusanyaji wa data yanapaswa kuzingatiwa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Jamii baada ya mafuriko",
+        "stages": [
+          {
+            "evidence": "Utafiti wa muda mrefu uliobuniwa unarekodi kufunguliwa tena kwa huduma na uzoefu wa wakazi baada ya mafuriko.",
+            "prompt": "Ni ngazi zipi za uchanganuzi zinazopaswa kutofautishwa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Wastani wa uzoefu katika manispaa pekee.",
+                "feedback": "Wastani unaweza kuficha tofauti kati ya makundi na maeneo."
+              },
+              {
+                "label": "Wakati ambapo huduma zilifunguliwa pekee.",
+                "feedback": "Hali ya huduma haielezi moja kwa moja uzoefu wa wakazi."
+              },
+              {
+                "label": "Hali za kitaasisi, tofauti za makundi na michakato ya watu binafsi.",
+                "feedback": "Hili linatoa uchanganuzi wa ngazi mbalimbali usiochukulia matokeo ya jamii na ya watu binafsi kuwa sawa."
+              }
+            ]
+          },
+          {
+            "evidence": "Baada ya miaka miwili, majibu ya watu kadhaa wenye hali isiyo thabiti ya makazi hayapatikani.",
+            "prompt": "Ni uamuzi gani mzuri wa utafiti?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Chunguza kujiondoa kwa washiriki na jinsi kunavyoweza kuathiri hitimisho.",
+                "feedback": "Kujiondoa kwa utaratibu wa baadhi ya washiriki kunaweza kufanya matokeo yasiwakilishe kundi lengwa vizuri."
+              },
+              {
+                "label": "Dhani kwamba kutokuwepo kwa majibu kunamaanisha kujirekebisha vizuri.",
+                "feedback": "Kutokuwepo kwa data hakuthibitishi kutokuwepo kwa mzigo."
+              },
+              {
+                "label": "Futa data zote kutoka kipimo cha kwanza.",
+                "feedback": "Vipimo vya awali vinaweza bado kuwa muhimu katika kutathmini mchakato na kujiondoa kwa washiriki."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni hali gani zinazohusu mtu binafsi, jumuiya au huduma?",
+          "Ni nini kinachofichika ikiwa uzoefu tofauti unaunganishwa kuwa maelezo moja?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_transfer_01",
+          "prompt": "Baada ya tukio la asili lililobuniwa, washiriki kadhaa wanaacha kujibu uchunguzi wa ufuatiliaji. Watafiti wanapaswa kutathmini nini?",
+          "options": [
+            "Kwamba wote wasiojibu wana uzoefu sawa na wale wanaojibu.",
+            "Kwamba tukio la pamoja linafanya muundo wa sampuli usiwe muhimu.",
+            "Ikiwa kujiondoa kwa washiriki kunaathiri uwakilishi wa sampuli na ufasiri wa mabadiliko."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza ikiwa kujiondoa kwa washiriki kunaathiri uwakilishi wa sampuli na ufasiri wa mabadiliko.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza ikiwa kujiondoa kwa washiriki kunaathiri uwakilishi wa sampuli na ufasiri wa mabadiliko.",
+            "Sahihi. Ikiwa kujiondoa kwa washiriki kunaathiri uwakilishi wa sampuli na ufasiri wa mabadiliko. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_transfer_02",
+          "prompt": "Wastani wa alama za mzigo katika jamii ya eneo unafanana katika nyakati mbili za upimaji. Ni uchanganuzi gani unaoweza kufichua michakato tofauti ya watu binafsi?",
+          "options": [
+            "Linganisha mabadiliko kwa washiriki wale wale na uchunguze kujiondoa kwa washiriki.",
+            "Tumia wastani unaofanana kama ushahidi kwamba hakuna mtu aliyebadilika.",
+            "Badilisha data za ufuatiliaji kwa maelezo ya jumla ya tukio."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Michakato ya mtu binafsi inaweza kutofautiana hata wakati wastani unabaki thabiti.",
+            "Mabadiliko yanayoelekea pande tofauti yanaweza kufutana katika wastani.",
+            "Maelezo ya kihistoria hayachukui nafasi ya vipimo vya watu binafsi."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_critical_01",
+          "prompt": "Utafiti wa muda mrefu unaripoti kuimarika kwa hali, lakini watu waliopitia mizigo mikubwa zaidi mwanzoni wanashiriki mara chache zaidi katika ufuatiliaji. Watafiti wanapaswa kufanya nini?",
+          "options": [
+            "Changanua ni nani aliyejiondoa na uchunguze jinsi hitimisho linavyoweza kubadilika kutokana na data zinazokosekana.",
+            "Kokotoa maboresho miongoni mwa waliojibu pekee na ujumlishe matokeo bila tahadhari.",
+            "Ondoa vipimo vya awali vya mzigo kwa sababu havipatikani kwa wote katika vipimo vya baadaye."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kujiondoa kwa kuchagua kwa baadhi ya washiriki kunaweza kuathiri makadirio ya mabadiliko na kunapaswa kutathminiwa.",
+            "Fikiria tena mipaka ya utafiti. Kujiondoa kwa kuchagua kwa baadhi ya washiriki kunaweza kuathiri makadirio ya mabadiliko na kunapaswa kutathminiwa.",
+            "Fikiria tena mipaka ya utafiti. Kujiondoa kwa kuchagua kwa baadhi ya washiriki kunaweza kuathiri makadirio ya mabadiliko na kunapaswa kutathminiwa."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_02",
+          "prompt": "Jamii ya eneo imefungua tena huduma zote za umma baada ya tukio la asili. Je, hili pekee linaweza kuthibitisha kwamba mzigo kwa watu binafsi umepungua?",
+          "options": [
+            "Ndiyo, ikiwa huduma zina saa za ufunguzi sawa na awali.",
+            "Hapana, urejeshaji wa kitaasisi na uzoefu wa watu binafsi vinahitaji viashiria tofauti.",
+            "Ndiyo, ikiwa wakazi walipitia tukio lilelile la kihistoria."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Saa za ufunguzi zinapima upatikanaji wa huduma, si mzigo wa mtu binafsi.",
+            "Mabadiliko katika ngazi ya jamii pekee hayatoi taarifa kuhusu michakato ya mabadiliko ya mtu binafsi.",
+            "Tukio la pamoja halimaanishi uzoefu unaofanana."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_critical_03",
+          "prompt": "Mkusanyiko wa kumbukumbu za kihistoria unaweka rekodi za janga na simulizi za baadhi ya washiriki. Timu inataka kutathmini athari ya hatua ya msaada. Ni nyongeza gani inayofaa hasa?",
+          "options": [
+            "Picha zaidi za kihistoria kama kipimo pekee cha athari.",
+            "Kuhesabu simulizi bila taarifa kuhusu waliopokea msaada.",
+            "Data kuhusu kundi linalolengwa na huduma, matumizi halisi na matokeo yanayohusika, pamoja na ulinganisho wenye msingi unaofaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Picha zinaweza kuweka rekodi za matukio, lakini pekee haziwezi kuonyesha matokeo ya hatua ya msaada.",
+            "Simulizi zinaweza kufafanua uzoefu bila kuthibitisha athari ya hatua ya msaada.",
+            "Nyaraka za kihistoria na tathmini ya athari za huduma ni majukumu tofauti ya uzalishaji wa maarifa."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kollektiv_krise_comparison_01",
+          "prompt": "Jamii ya eneo inarejesha usafiri na shule, lakini michakato ya mabadiliko ya wakazi bado inatofautiana. Mitazamo hiyo miwili ya utafiti inawezaje kuunganishwa?",
+          "options": [
+            "Urejeshaji wa jamii ni kipimo cha kutosha cha kujirekebisha kwa wakazi wote.",
+            "Michakato ya kujirekebisha kwa watu binafsi inafanya huduma za jamii zisiwe na umuhimu.",
+            "Utafiti wa majanga ya pamoja unaweza kuchunguza urejeshaji katika ngazi mbalimbali za jamii, ilhali utafiti wa ustahimilivu unaweza kuchunguza michakato mahususi ya kujirekebisha chini ya mzigo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tokeo la kitaasisi pekee halielezi hali ya kila mtu.",
+            "Huduma zinazopatikana zinaweza kuwa sehemu ya hali zinazohusika za ulinzi.",
+            "Data za jamii na za watu binafsi zinaweza kuhusishwa bila kuzichukulia kama tokeo lilelile."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_02",
+          "prompt": "Baada ya tukio la asili, huduma zinafunguliwa tena mapema zaidi katika eneo moja kuliko jingine. Hata hivyo, wastani wa utendaji wa watu binafsi wakati wa ufuatiliaji unafanana katika maeneo hayo. Mtafiti anaweza kusema nini?",
+          "options": [
+            "Tofauti katika urejeshaji wa kitaasisi zimeonekana bila tofauti inayolingana kuthibitishwa katika wastani wa tokeo la watu binafsi lililochaguliwa.",
+            "Utendaji wa watu binafsi unaonyesha kwamba lazima huduma zilifunguliwa tena kwa wakati mmoja.",
+            "Wastani unaofanana wa utendaji unaonyesha kwamba watu wote wamepitia mchakato uleule wa kujirekebisha."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Matokeo ya jamii na ya watu binafsi yanapaswa kutenganishwa katika uchanganuzi.",
+            "Data za watu binafsi haziwezi kuchukua nafasi ya nyakati za ufunguzi zilizorekodiwa.",
+            "Wastani unaweza kuficha tofauti kubwa kati ya watu binafsi."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kollektiv_krise_comparison_03",
+          "prompt": "Utafiti wa ngazi mbalimbali unawezaje kuchunguza kama kurejeshwa kwa shule na usafiri kunachangia kujirekebisha kwa watoto baada ya tukio la asili?",
+          "options": [
+            "Tumia idadi ya shule zilizofunguliwa tena kama kipimo cha moja kwa moja cha utendaji wa watoto wote.",
+            "Husisha data za maeneo zenye nyakati za urejeshaji wa huduma na vipimo mahususi vinavyorudiwa vya utendaji wa mtu binafsi na msaada, huku ukitathmini tofauti nyingine kati ya maeneo.",
+            "Pima utendaji wa watu binafsi pekee bila taarifa kuhusu upatikanaji wa huduma au mizigo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kipimo cha jamii hakiwezi kuchukua nafasi ya kipimo cha matokeo ya mtu binafsi.",
+            "Muunganiko huu unaweza kuchunguza mahusiano kati ya hali za kitaasisi na michakato ya kujirekebisha kwa watu binafsi.",
+            "Bila data za muktadha, utaratibu uliopendekezwa wa athari za huduma ni mgumu kuchunguza."
+          ],
+          "source_module_id": "fordypning_kollektiv_krise",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
