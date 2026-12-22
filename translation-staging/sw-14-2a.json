@@ -1,0 +1,591 @@
+{
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "locale": "sw",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "fordypning_atferd",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "behaviorisme",
+      "title": "Tabia, ujifunzaji na matokeo ya vitendo",
+      "goal": "Kutofautisha uimarishaji wa tabia na adhabu, na kutathmini mipaka ya jaribio la ujifunzaji.",
+      "case": "Katika jaribio la kujifunza lililobuniwa, kitendo kinaongezeka kwa sababu kinamaliza sauti isiyopendeza. Watafiti wanarekodi mara ambazo kitendo hicho hutokea.",
+      "phenomenon": "unngaelsesforsterkning",
+      "questions": [
+        {
+          "prompt": "Ni dhana gani inayoeleza kuongezeka kwa kitendo wakati sauti inapoondolewa?",
+          "options": [
+            "Uimarishaji hasi.",
+            "Adhabu, kwa sababu sauti haipendezi.",
+            "Ufifishaji wa tabia, kwa sababu ujifunzaji wote unakoma."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kuondoa kichocheo kisichopendeza baada ya kitendo, wakati kitendo hicho kinapoongezeka, ni uimarishaji hasi.",
+            "Adhabu inaeleza tokeo linalopunguza kitendo. Hapa kitendo kinaongezeka.",
+            "Kitendo kinaongezeka; jaribio halionyeshi ufifishaji wa tabia."
+          ]
+        },
+        {
+          "prompt": "Jaribio hili pekee haliwezi kueleza nini?",
+          "options": [
+            "Kama kitendo kilirekodiwa.",
+            "Uzoefu wote wa ndani wa mshiriki na hali yake ya kijamii.",
+            "Kama kitendo kinatokea mara nyingi zaidi katika jaribio."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kurekodi ni sehemu ya mpangilio wa jaribio.",
+            "Kurekodi tabia pekee hakujumuishi viwango vingine vyote vya maelezo.",
+            "Mabadiliko ya marudio yanaweza kupimwa moja kwa moja katika mpangilio huo."
+          ]
+        },
+        {
+          "prompt": "Ni hitimisho gani la kitaaluma lenye tahadhari?",
+          "options": [
+            "Tokeo lilelile daima linafanya kazi kwa namna sawa kwa kila mtu.",
+            "Motisha yote ya binadamu imeelezwa.",
+            "Tabia ilibadilika chini ya masharti yaliyochunguzwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Uhamishaji wa matokeo kwa hali mpya unahitaji kuchunguzwa.",
+            "Jaribio linachunguza uhusiano wenye mipaka.",
+            "Hitimisho linaishia kwenye kile ambacho jaribio lilichunguza kwa kweli."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Tabia kama kitu cha utafiti",
+            "paragraphs": [
+              "Mtazamo wa kitabia ulielekeza umakini kwenye vitendo vinavyoweza kuonekana na kupimwa kwa utaratibu. Mpango wa kimetodolojia wa Watson na uchambuzi wa ujifunzaji kwa matokeo wa Skinner vina uhusiano, lakini si sawa. Ujifunzaji kwa matokeo ya vitendo huchunguza hasa jinsi matokeo yanavyohusiana na mabadiliko ya uwezekano wa kitendo kutokea.",
+              "Tokeo hupewa jina kulingana na kazi yake katika hali maalumu. Kwa hiyo, si nia ya mtafiti bali mabadiliko ya kitendo yanayoonekana ndiyo yanayoamua kama tokeo linaimarisha tabia au linafanya kazi kama adhabu."
+            ]
+          },
+          {
+            "title": "Uimarishaji si sawa na zawadi",
+            "paragraphs": [
+              "Uimarishaji chanya unamaanisha kuwa kitu kinaongezwa baada ya kitendo na kitendo kinatokea mara nyingi zaidi. Katika uimarishaji hasi, kitu kinaondolewa au kinakoma na kitendo kinaongezeka. Adhabu, kwa upande mwingine, inaeleza matokeo yanayopunguza kutokea kwa kitendo.",
+              "Katika jaribio lililobuniwa la moduli, sauti inakoma baada ya kitendo fulani. Kitendo hicho kikitokea mara nyingi zaidi chini ya masharti hayo, uimarishaji hasi ni maelezo yanayofaa. Sauti kutopendeza hakufanyi tokeo hilo kuwa adhabu."
+            ]
+          },
+          {
+            "title": "Kutoka kurekodi hadi kueleza",
+            "paragraphs": [
+              "Utafiti unaweza kurekodi marudio ya tabia kabla na baada ya kubadilishwa kwa masharti. Inafaa kuweka mambo mengine bila kubadilika kadiri iwezekanavyo na kuchunguza kama badiliko linajirudia sharti la tokeo linapobadilishwa.",
+              "Badiliko la tabia lililopimwa si lazima lieleze jinsi mtu anavyohisi hali hiyo. Tofautisha kile jaribio linachunguza na maswali kuhusu uzoefu, matarajio, hali za mwili na muktadha wa kijamii yanayohitaji data nyingine."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_laring",
+        "shared": "Mitazamo yote miwili huchunguza jinsi vitendo vinavyoweza kubadilika kupitia ujifunzaji na hali za mazingira.",
+        "difference": "Ujifunzaji kwa matokeo ya vitendo huchunguza jinsi matokeo ya kitendo cha mtu mwenyewe yanavyoathiri marudio ya baadaye. Ujifunzaji wa kijamii pia huchunguza jinsi kuwatazama wengine kunavyoweza kuathiri kile mtu anachojifunza au kufanya.",
+        "synthesis": "Mwanafunzi wa kubuniwa anaweza kwanza kutazama suluhisho kisha kulirudia kwa sababu linafanya kazi. Kutazama na matokeo ya vitendo vinaweza kuchangia katika hatua tofauti bila kulazimika kuondoa mojawapo ya maelezo hayo.",
+        "question": "Tunawezaje kutenganisha ujifunzaji kwa kutazama na athari ya matokeo ya vitendo vya mtu mwenyewe katika jaribio la ufundishaji?",
+        "model_answer": "Wape baadhi ya washiriki mfano wa kutazama na wengine wasiuone, kisha badilisha kwa kujitegemea matokeo ya vitendo vyao wenyewe. Rekodi utekelezaji wa kwanza na mabadiliko ya baadaye kando."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Jaribio la ujifunzaji",
+        "stages": [
+          {
+            "evidence": "Katika uigaji, usumbufu wa kuona unatoweka baada ya kubonyeza kitufe; mibonyo inaongezeka.",
+            "prompt": "Ni dhana gani inayolingana na muundo huo?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Adhabu.",
+                "feedback": "Adhabu inamaanisha kuwa kutokea kwa kitendo kunapungua."
+              },
+              {
+                "label": "Uimarishaji hasi.",
+                "feedback": "Kichocheo kinaondolewa baada ya kitendo na kitendo kinatokea mara nyingi zaidi."
+              },
+              {
+                "label": "Uimarishaji chanya.",
+                "feedback": "Hapa kichocheo kinaondolewa badala ya kuongezwa."
+              }
+            ]
+          },
+          {
+            "evidence": "Kundi jipya linabonyeza mara chache zaidi chini ya sharti lilelile la tokeo.",
+            "prompt": "Mtafiti anapaswa kuchunguza nini?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Kataa kanuni zote za ujifunzaji.",
+                "feedback": "Kazi ya tokeo inaweza kutofautiana kulingana na masharti."
+              },
+              {
+                "label": "Wape washiriki lebo ya haiba.",
+                "feedback": "Marudio ya kitendo pekee hayaelezi haiba."
+              },
+              {
+                "label": "Chunguza marudio ya awali, uelewa wa kazi na kazi ya tokeo.",
+                "feedback": "Hii inafanya maelezo mbadala yawe mahsusi na yaweze kuchunguzwa."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni matukio gani yanayoonekana yaliyotokea kabla na baada ya kitendo?",
+          "Je, marudio ya kitendo yamebadilika kweli, au ninadhani tu hivyo?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_atferd_transfer_01",
+          "prompt": "Mashine inatoa sauti isiyopendeza inayokoma kitufe kinapobonyezwa. Kubonyeza kitufe kunatokea mara nyingi zaidi. Ni dhana gani inayofaa?",
+          "options": [
+            "Uimarishaji hasi.",
+            "Adhabu chanya.",
+            "Ufifishaji wa tabia ya kubonyeza kitufe."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Uimarishaji hasi. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili lina hitimisho lisilo na msingi wa kutosha katika mfano. Uimarishaji hasi ndio dhana inayofaa.",
+            "Chaguo hili lina hitimisho lisilo na msingi wa kutosha katika mfano. Uimarishaji hasi ndio dhana inayofaa."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_transfer_02",
+          "prompt": "Katika jaribio la kubuniwa, alama zinaongezwa baada ya kitendo na kitendo kinatokea mara chache zaidi. Tokeo linaelezwaje katika uchambuzi wa ujifunzaji kwa matokeo?",
+          "options": [
+            "Kama tokeo linaloweza kufanya kazi kama adhabu; kazi yake inategemea upungufu ulioonekana.",
+            "Kama uimarishaji chanya kwa sababu alama zinaongezwa.",
+            "Kama uimarishaji hasi kwa sababu kitendo kinatokea mara chache zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uimarishaji huongeza kutokea kwa kitendo, huku adhabu ikipunguza. Kuongeza kichocheo pekee hakutoshi kukiita uimarishaji.",
+            "Pitia tena tofauti hiyo. Uimarishaji huongeza kutokea kwa kitendo, huku adhabu ikipunguza. Kuongeza kichocheo pekee hakutoshi kukiita uimarishaji.",
+            "Pitia tena tofauti hiyo. Uimarishaji huongeza kutokea kwa kitendo, huku adhabu ikipunguza. Kuongeza kichocheo pekee hakutoshi kukiita uimarishaji."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_atferd_critical_01",
+          "prompt": "Kitendo kinaongezeka baada ya sauti isiyopendeza kukoma, lakini mtafiti pia alianzisha zawadi ya alama wakati huohuo. Ni nini kinachopaswa kuchunguzwa?",
+          "options": [
+            "Tambua badiliko kama uimarishaji hasi bila kutenganisha masharti.",
+            "Badilisha kukoma kwa sauti na utoaji wa alama kando ili kutenganisha athari zao zinazowezekana za uimarishaji.",
+            "Tambua ongezeko kama adhabu kwa sababu sauti haikupendeza."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Kubadili matokeo mawili wakati mmoja hufanya iwe vigumu kutambua ni lipi lililoathiri kitendo.",
+            "Kubadili matokeo mawili wakati mmoja hufanya iwe vigumu kutambua ni lipi lililoathiri kitendo.",
+            "Pitia tena kikwazo cha utafiti. Kubadili matokeo mawili wakati mmoja hufanya iwe vigumu kutambua ni lipi lililoathiri kitendo."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_02",
+          "prompt": "Kiongozi wa jaribio anaita zawadi ya alama uimarishaji, lakini kitendo husika kinatokea mara chache zaidi. Ni tathmini gani iliyo sahihi zaidi?",
+          "options": [
+            "Chunguza kama utoaji wa alama ulichangia kweli upungufu huo; kazi ya tokeo huamuliwa na mabadiliko ya kitendo.",
+            "Dumisha jina la uimarishaji kwa sababu nia ilikuwa kutoa zawadi.",
+            "Tambua matokeo yote yanayoongezwa kama uimarishaji chanya."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kazi ya tokeo lazima itathminiwe kwa kuzingatia badiliko la tabia lililoonekana na masharti.",
+            "Nia ya kiongozi wa jaribio haiamui kazi ya tokeo.",
+            "Kuongeza kunaeleza umbo la tokeo; mwelekeo wa badiliko la tabia lazima pia uchunguzwe."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_critical_03",
+          "prompt": "Kitendo kinaongezeka baada ya kuanzishwa kwa tokeo fulani. Wakati huohuo maagizo yalifanywa kuwa wazi zaidi. Udhibiti gani ungeimarisha uchambuzi wa kazi ya tokeo?",
+          "options": [
+            "Pima tu jinsi kiongozi wa jaribio anavyoridhika na matokeo.",
+            "Weka maagizo bila kubadilika na uchunguze kama badiliko la tabia linajirudia sharti la tokeo linapobadilishwa.",
+            "Husisha ongezeko lote na tokeo kwa sababu lilirekodiwa mwisho."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kuridhika hakuonyeshi ni sharti gani lililoathiri tabia.",
+            "Ubadilishaji wenye udhibiti unaweza kusaidia kutenganisha tokeo na athari ya maagizo.",
+            "Ukaribu wa matukio kwa muda pekee si ushahidi wa kutosha wa usababishaji."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_atferd_comparison_01",
+          "prompt": "Mwanafunzi anajifunza suluhisho kwa kumtazama mwingine, kisha analirudia wakati majaribio yake mwenyewe yanapotoa tokeo fulani. Uchambuzi wa ujifunzaji kwa matokeo na ujifunzaji wa kijamii vinatofautianaje?",
+          "options": [
+            "Ujifunzaji wa kijamii unaweza kufafanua kutazama mfano, huku uchambuzi wa ujifunzaji kwa matokeo ukifafanua athari ya matokeo ya vitendo vya mtu mwenyewe kwa vitendo vya baadaye.",
+            "Mitazamo yote miwili inahitaji mwanafunzi apate kwanza tokeo linaloimarisha tabia.",
+            "Uchambuzi wa ujifunzaji kwa matokeo na ujifunzaji wa kijamii haviwezi kufafanua mfululizo uleule wa vitendo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kutazama na matokeo ya vitendo vya mtu mwenyewe vinaweza kuchangia katika hatua tofauti.",
+            "Ujifunzaji kwa kutazama hauhitaji kila mara matokeo ya awali ya vitendo vya mtu mwenyewe.",
+            "Michakato kadhaa inaweza kuwa sehemu ya mkondo mmoja."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_02",
+          "prompt": "Katika jaribio, kutazama onyesho kunaongeza idadi ya vitendo sahihi vya kwanza. Baadaye, kurudia kitendo kunaongezeka tu kwa wale wanaopata tokeo fulani. Muundo huo unaunga mkono nini?",
+          "options": [
+            "Matokeo ya baadaye pekee yanaweza kueleza tofauti katika vitendo vya kwanza vilivyotokea kabla ya matokeo hayo kutolewa.",
+            "Kutazama kunaweza kuwa kulichangia utekelezaji wa kwanza, huku matokeo ya vitendo vya mtu mwenyewe yakiweza kuathiri marudio ya baadaye.",
+            "Kwamba ujifunzaji wa kwanza lazima utokane na mchakato uleule unaosababisha marudio yote ya baadaye."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tokeo la baadaye halielezi moja kwa moja tofauti ya awali kati ya makundi.",
+            "Mpangilio wa matukio kwa muda na masharti tofauti hufafanua michakato tofauti ya ujifunzaji.",
+            "Matokeo hayo mawili hayatoi msingi wa kuchukulia taratibu hizo kuwa sawa."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_atferd_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama kutazama mfano kunawawezesha washiriki kujifunza haraka zaidi ni vitendo gani vina matokeo fulani. Uhusiano huo unapimwaje?",
+          "options": [
+            "Lipe kundi linalotazama mfano pekee nafasi ya kupata sharti la tokeo.",
+            "Rekodi kitendo cha mwisho pekee baada ya kipindi kirefu.",
+            "Badilisha onyesho na masharti ya matokeo kwa kujitegemea, na fuatilia utekelezaji wa kwanza pamoja na mkondo wa ujifunzaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Masharti yaliyochanganywa yanafanya michango hiyo miwili iwe vigumu kutenganishwa.",
+            "Uchunguzi wa mwisho hauonyeshi jinsi vitendo vilivyoendelea.",
+            "Ubadilishaji huru na vipimo vinavyorudiwa vinaweza kufafanua mwingiliano kati ya kutazama na ujifunzaji kwa matokeo ya vitendo."
+          ],
+          "source_module_id": "fordypning_atferd",
+          "target_theory": "sosial_laring",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_arbeidsminne",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "arbeidsminne_flerkomponent",
+      "title": "Kumbukumbu tendaji na kazi zinazofanywa kwa wakati mmoja",
+      "goal": "Kuelewa muundo wa kumbukumbu tendaji na tofauti kati ya muundo wa utendaji na maelezo ya kisababishi.",
+      "case": "Makundi mawili ya kubuniwa yanafanya kazi ileile ya lugha. Kundi moja lazima pia likumbuke mfululizo wa namba wakati huohuo. Watafiti wanalinganisha utendaji.",
+      "phenomenon": "arbeidsminne",
+      "questions": [
+        {
+          "prompt": "Mpangilio huu unaweza kuchunguza dhana tete gani?",
+          "options": [
+            "Kama washiriki wana haiba moja maalumu.",
+            "Kama kazi za wakati mmoja zinashindania rasilimali za kumbukumbu tendaji.",
+            "Kama wanafunzi wote wana uwezo sawa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kazi hii haipimi haiba.",
+            "Mpangilio kama huu unaweza kuchunguza jinsi mahitaji ya wakati mmoja yanavyoathiri utendaji.",
+            "Uwezo sawa hauwezi kudhaniwa kutokana na ulinganisho wa makundi."
+          ]
+        },
+        {
+          "prompt": "Sehemu za muundo wa kumbukumbu tendaji zinawakilisha nini?",
+          "options": [
+            "Masanduku ya kimwili yanayoweza kuonekana moja kwa moja.",
+            "Makundi ya utambuzi wa kitabibu.",
+            "Miundo ya kinadharia inayojaribu kueleza mifumo ya utendaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sehemu hizo ni maelezo ya kinadharia, si masanduku ya kianatomia.",
+            "Muundo huo si mwongozo wa utambuzi wa kitabibu.",
+            "Muundo hutathminiwa, miongoni mwa mambo mengine, kwa kulinganishwa na mifumo katika data za majaribio."
+          ]
+        },
+        {
+          "prompt": "Utendaji dhaifu katika kazi hii unapaswa kufasiriwaje?",
+          "options": [
+            "Kama matokeo yenye mipaka katika kazi hii.",
+            "Kama ushahidi wa akili ya jumla iliyo chini.",
+            "Kama utambuzi wa kitabibu wa uhakika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Masharti ya kazi na maelezo mbadala lazima yazingatiwe.",
+            "Utendaji katika kazi moja hauamui uwezo wa jumla wa kiakili.",
+            "Mfano wa ufundishaji kama huu hautoi msingi wa utambuzi wa kitabibu."
+          ]
+        }
+      ],
+      "level": "advanced",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kuweka taarifa zipatikane tunapofanya kazi",
+            "paragraphs": [
+              "Kumbukumbu tendaji inahusu taarifa zinazopatikana kwa muda tunapoelewa, kufikiri kwa mantiki au kutatua kazi. Sentensi inaposomwa, huenda maneno ya awali yakahitaji kubaki akilini huku maana ya sehemu iliyobaki ikijengwa.",
+              "Baddeley na Hitch walipendekeza kazi kadhaa zinazoshirikiana badala ya ghala moja lisilo tendaji. Muundo huo unaeleza, miongoni mwa mambo mengine, uchakataji wa maneno na wa taarifa za kuona na nafasi, pamoja na kazi ya udhibiti. Baadaye, hifadhi ya muda ya matukio ilipendekezwa kueleza jinsi taarifa zinavyounganishwa."
+            ]
+          },
+          {
+            "title": "Kwa nini kutumia kazi za wakati mmoja?",
+            "paragraphs": [
+              "Ikiwa kazi mbili zinahitaji michakato inayofanana, utekelezaji wa kazi moja unaweza kuathiriwa kazi zote mbili zinapofanywa kwa wakati mmoja. Kwa kubadilisha aina na mzigo wa kazi ya pili, mtafiti anaweza kuchunguza mifumo ambayo muundo unapaswa kueleza.",
+              "Katika jaribio la kubuniwa, makundi yote mawili yanafanya kazi ya lugha, lakini kundi moja pia linapaswa kukumbuka namba. Ni muhimu kuchunguza utendaji wa lugha na kazi ya namba. Vinginevyo, utendaji wa lugha unaoonekana kutobadilika unaweza kuficha kwamba washiriki wanapa kazi ya namba kipaumbele kidogo."
+            ]
+          },
+          {
+            "title": "Muundo, upimaji na maelezo mbadala",
+            "paragraphs": [
+              "Vipengele vya kumbukumbu tendaji ni maelezo ya kinadharia ya kazi zake. Si masanduku yanayoweza kuonekana moja kwa moja katika ubongo. Miundo inayoshindana inaweza kueleza baadhi ya matokeo yaleyale kwa njia tofauti.",
+              "Matokeo dhaifu katika kazi moja yanaweza kuathiriwa na lugha, uelewa wa kazi, maarifa ya awali au hali husika. Pendekeza sharti la ziada la ulinganisho linaloweza kufanya maelezo mawili tofauti yaweze kupimwa vizuri zaidi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "hukommelse_gjenhenting",
+        "shared": "Mitazamo yote miwili huchunguza jinsi taarifa zinavyohifadhiwa zikiwa zinapatikana na jinsi zinavyotumiwa. Utendaji katika kazi unaweza kuathiriwa na michakato kadhaa ya kumbukumbu wakati mmoja.",
+        "difference": "Miundo ya kumbukumbu tendaji huchunguza uchakataji hai wakati wa kazi inayoendelea. Utafiti wa urejeshaji wa kumbukumbu huchunguza, miongoni mwa mambo mengine, jinsi mazoezi yanavyoathiri kile kinachoweza kukumbukwa baadaye.",
+        "synthesis": "Jaribio linaweza kubadilisha mzigo wa kumbukumbu wa wakati mmoja wakati wa kujifunza na urejeshaji wa baadaye. Hivyo mtafiti anaweza kuchunguza kama masharti ya uchakataji yanahusiana na uhifadhi wa baadaye, bila kuchukulia vipimo hivyo kuwa sawa.",
+        "question": "Mwanafunzi anatatua kazi chache za lugha anapotakiwa pia kukumbuka namba wakati huohuo. Je, hilo linaonyesha kuwa atakumbuka kidogo zaidi wiki ijayo?",
+        "model_answer": "Si lazima. Jaribio linapima utendaji chini ya mahitaji ya wakati mmoja. Mtihani tofauti wa baadaye wa maudhui yaliyojifunzwa unahitajika ili kuchunguza uhifadhi wa baadaye."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kazi mbili kwa wakati mmoja",
+        "stages": [
+          {
+            "evidence": "Washiriki wanasoma sentensi na kukumbuka namba kwa wakati mmoja, kwa kasi wanayochagua wenyewe.",
+            "prompt": "Mtafiti anahitaji data gani?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Pima usahihi na kasi katika kazi zote mbili.",
+                "feedback": "Utendaji mzuri wa kusoma unaweza kuficha kuwa kazi ya namba inapewa kipaumbele kidogo."
+              },
+              {
+                "label": "Rekodi idadi ya maneno yaliyosomwa pekee.",
+                "feedback": "Hii inapuuza ubora na matokeo ya kazi ya pili."
+              },
+              {
+                "label": "Pima tu mzigo unaotambuliwa na washiriki.",
+                "feedback": "Mzigo unaohisiwa hauchukui nafasi ya vipimo vya utendaji."
+              }
+            ]
+          },
+          {
+            "evidence": "Usomaji una usahihi uleule, lakini namba chache zaidi zinakumbukwa kazi zinapofanywa kwa wakati mmoja.",
+            "prompt": "Tafsiri bora ni ipi?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Kumbukumbu tendaji haina kikomo.",
+                "feedback": "Utendaji katika kazi ya namba unaonyesha gharama inayowezekana ya mahitaji ya wakati mmoja."
+              },
+              {
+                "label": "Matokeo yanaweza kuonyesha kubadilishana kipaumbele kati ya kazi hizo.",
+                "feedback": "Linganisha na kazi zinazofanywa moja moja kabla ya kuamua utaratibu unaohusika."
+              },
+              {
+                "label": "Washiriki wana kumbukumbu dhaifu ya muda mrefu.",
+                "feedback": "Jaribio linahusu uchakataji hai, si uhifadhi wa jumla wa muda mrefu."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni kazi gani za wakati mmoja zilizohitaji umakini?",
+          "Ninawezaje kutofautisha ugumu wa wakati huo na kumbukumbu ya baadaye?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_arbeidsminne_transfer_01",
+          "prompt": "Mshiriki anakumbuka maneno machache zaidi anapofanya kazi nyingine ya kumbukumbu wakati huohuo. Mtafiti anaweza kuchunguza nini?",
+          "options": [
+            "Kama mshiriki ana uwezo mdogo wa jumla wa kiakili.",
+            "Kama kazi zinashindania rasilimali zenye ukomo za kumbukumbu tendaji.",
+            "Kama muundo ulioonekana pekee unathibitisha muundo mmoja maalumu wa kinadharia."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili lina hitimisho lisilo na msingi wa kutosha. Chunguza kama kazi zinashindania rasilimali zenye ukomo za kumbukumbu tendaji.",
+            "Sahihi. Chunguza kama kazi zinashindania rasilimali zenye ukomo za kumbukumbu tendaji. Hii inatumia kanuni ya lengo la moduli.",
+            "Chaguo hili lina hitimisho lisilo na msingi wa kutosha. Chunguza kama kazi zinashindania rasilimali zenye ukomo za kumbukumbu tendaji."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_transfer_02",
+          "prompt": "Mshiriki anadumisha utendaji wa lugha katika kazi mbili za wakati mmoja, lakini anakumbuka namba chache zaidi. Mtafiti anapaswa kujumuisha nini katika uchambuzi?",
+          "options": [
+            "Kazi ya lugha pekee, kwa sababu haijabadilika.",
+            "Kazi zote mbili, kwa sababu washiriki huenda wameipa lugha kipaumbele kwa gharama ya kazi ya namba.",
+            "Alama ya jumla pekee, kwa sababu mgawanyo kati ya kazi hauna umuhimu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Utendaji katika kazi zote mbili ni muhimu kutathmini mgawanyo wa rasilimali na maelezo mbadala.",
+            "Utendaji katika kazi zote mbili ni muhimu kutathmini mgawanyo wa rasilimali na maelezo mbadala.",
+            "Pitia tena tofauti hiyo. Utendaji katika kazi zote mbili ni muhimu kutathmini mgawanyo wa rasilimali na maelezo mbadala."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_arbeidsminne_critical_01",
+          "prompt": "Kazi mbili za wakati mmoja zinasababisha utendaji duni kuliko kazi moja. Mtafiti anawezaje kutofautisha ushindani wa rasilimali za kumbukumbu tendaji na tofauti za mzigo wa jumla wa kazi?",
+          "options": [
+            "Rudia kazi zilezile mbili za wakati mmoja mara kadhaa bila masharti ya kazi moja.",
+            "Tumia alama ya jumla ya kazi mbili kama kipimo cha moja kwa moja cha kila kipengele cha kumbukumbu tendaji.",
+            "Linganisha michanganyiko kadhaa ya kazi zenye ugumu unaodhibitiwa na mahitaji tofauti ya kumbukumbu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Kudhibiti maelezo mbadala na kulinganisha aina tofauti za kazi kunaimarisha upimaji wa muundo.",
+            "Pitia tena kikwazo cha utafiti. Kudhibiti maelezo mbadala na kulinganisha aina tofauti za kazi kunaimarisha upimaji wa muundo.",
+            "Kudhibiti maelezo mbadala na kulinganisha aina tofauti za kazi kunaimarisha upimaji wa muundo."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_02",
+          "prompt": "Muundo wa kumbukumbu tendaji na muundo wa jumla wa umakini vinaeleza matokeo yaleyale katika kazi mbili za wakati mmoja. Ni hatua gani inayofuata inayotoa taarifa zaidi?",
+          "options": [
+            "Rudia tu kazi ambayo miundo yote miwili tayari inaieleza.",
+            "Chagua muundo wenye vipengele vingi zaidi vilivyopewa majina.",
+            "Toa utabiri tofauti kutoka katika miundo hiyo na uupime kwa kazi zinazobadilisha mahitaji ya kumbukumbu na umakini."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kurudia utafiti kunaweza kuimarisha matokeo bila kutofautisha miundo.",
+            "Idadi ya vipengele haiamui uwezo wa maelezo kuthibitishwa na data.",
+            "Upimaji wa muundo unatoa taarifa zaidi nadharia zinapotabiri mifumo tofauti."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_critical_03",
+          "prompt": "Mshiriki anafanya vibaya katika kazi ya kumbukumbu ya maneno katika lugha asiyoifahamu sana. Mtafiti anapaswa kufanya nini kabla ya kufasiri alama kama tatizo la kumbukumbu?",
+          "options": [
+            "Chunguza uelewa wa lugha na linganisha na kazi mbadala zinazofaa.",
+            "Fasiri alama moja kama kipimo cha moja kwa moja cha kipengele cha kumbukumbu kilichodhoofika.",
+            "Ondoa kigezo cha lugha katika uchambuzi kwa sababu mtihani unaitwa kazi ya kumbukumbu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Utendaji katika kazi unaathiriwa na michakato zaidi ya kipengele cha kinadharia.",
+            "Alama moja haitoi maelezo ya kisababishi yasiyo na utata.",
+            "Jina la mtihani haliondoi mahitaji ya lugha yasiyokusudiwa."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_arbeidsminne_comparison_01",
+          "prompt": "Mwanafunzi anafanya vibaya zaidi anapohifadhi namba wakati huohuo, lakini anakumbuka maudhui vizuri wiki moja baadaye. Ni tofauti gani kati ya nadharia inayofaa?",
+          "options": [
+            "Muundo wa kumbukumbu tendaji lazima utabiri matokeo yanayofanana katika mitihani yote ya baadaye.",
+            "Muundo wa kumbukumbu tendaji unafafanua mahitaji ya uchakataji wa wakati mmoja, huku utafiti wa urejeshaji ukifafanua upatikanaji wa maarifa baadaye.",
+            "Utafiti wa urejeshaji unahusu tu kuweka namba zipatikane akilini wakati huo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kazi ya wakati mmoja pekee haiamui uhifadhi wa muda mrefu.",
+            "Utendaji chini ya mzigo na uhifadhi wa baadaye ni matokeo tofauti.",
+            "Utafiti wa urejeshaji pia huchunguza ujifunzaji katika vipindi mbalimbali vya muda."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_02",
+          "prompt": "Katika jaribio, kazi ya namba ya wakati mmoja inapunguza utendaji wakati wa kujifunza. Hata hivyo, mtihani wa kumbukumbu wa baadaye hauonyeshi tofauti iliyothibitishwa kati ya makundi. Ni hitimisho gani linaloweza kutetewa zaidi?",
+          "options": [
+            "Matokeo yanaunga mkono tofauti ya utendaji chini ya mahitaji ya wakati mmoja, lakini hayaonyeshi tofauti inayolingana katika urejeshaji wa baadaye.",
+            "Muundo wa kumbukumbu tendaji umebatilishwa kwa sababu alama za baadaye hazitofautiani.",
+            "Utafiti wa urejeshaji unathibitisha kuwa kazi ya namba haikuathiri mchakato wowote."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vipimo vinachunguza michakato na nyakati tofauti.",
+            "Dhana tete kuhusu kumbukumbu tendaji inaweza kufaa hata wakati uhifadhi wa baadaye hautofautiani.",
+            "Tofauti tayari imeonekana wakati wa kujifunza."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_arbeidsminne_comparison_03",
+          "prompt": "Mradi unauliza kama mzigo mkubwa wa kumbukumbu wakati wa kujifunza unabadilisha manufaa ya mazoezi ya urejeshaji wa baadaye. Ni muundo gani wa utafiti unaochunguza mwingiliano huo?",
+          "options": [
+            "Wafanye wote wenye mzigo mkubwa wasome tena tu na wote wenye mzigo mdogo wafanye mazoezi ya urejeshaji.",
+            "Badilisha mzigo wa kumbukumbu wakati wa kujifunza na aina ya mazoezi ya baadaye kwa kujitegemea, na pima utendaji katika kazi pamoja na kumbukumbu ya baadaye.",
+            "Pima tu idadi ya namba zilizokumbukwa wakati wa kujifunza."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Masharti yanapofuatana kila wakati, athari zake haziwezi kutenganishwa.",
+            "Muundo wa jaribio wenye vipengele vingi hutenganisha michango ya uchakataji unaoendelea na aina ya mazoezi ya baadaye.",
+            "Kazi ya namba pekee haipimi uhifadhi wa baadaye wa maudhui yaliyojifunzwa."
+          ],
+          "source_module_id": "fordypning_arbeidsminne",
+          "target_theory": "hukommelse_gjenhenting",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}

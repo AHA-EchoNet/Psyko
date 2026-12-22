@@ -1,0 +1,567 @@
+{
+  "locale": "ru",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Диагностическая классификация – Крепелин, DSM и МКБ",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1899: учебник Эмиля Крепелина развивает психиатрическую классификацию с акцентом на течение болезни. 1948: ВОЗ принимает ответственность за пересмотр МКБ. 1952: выходит первое американское DSM. 1980: DSM-III вводит явные диагностические критерии. 2019: принятие МКБ-11; 2022: вступление в силу на международном уровне; 2024: публикация клинических описаний и диагностических требований (CDDR).",
+      "idea": "Крепелин изучал течение заболеваний и сочетания симптомов; DSM и МКБ позднее стандартизировали клинические термины и критерии. Классификация позволяет сопоставлять исследования, лечение и статистику, не предполагая чёткой биологической границы каждой категории. Изменения между DSM-I 1952 года и клиническим руководством МКБ-11 2024 года отражают также профессиональную и институциональную историю диагностики.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Психоанализ",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1895: Брейер и Фрейд публикуют Studien über Hysterie («Исследования истерии»); 1896: Фрейд употребляет термин «психоанализ»; 1899/1900: Die Traumdeutung («Толкование сновидений»).",
+      "idea": "Психоанализ возник как клиническая и интерпретативная традиция в определённом историческом контексте. Брейер и Фрейд анализировали клинические случаи; позднее Фрейд связывал сновидения и симптомы с бессознательными конфликтами. Эти объяснения механизмов необходимо проверять отдельно от доказательств эффективности современной психодинамической терапии.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Бихевиоризм и оперантное научение",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "С 1913 года, особенно с 1930-х по 1960-е годы.",
+      "idea": "Методологический бихевиоризм Уотсона сделал наблюдаемое поведение предметом научного исследования. Скиннер развил оперантный анализ, в котором последствия действий и условия подкрепления влияют на вероятность их повторения. Отрицательное подкрепление не равнозначно наказанию.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Сознание – от Джеймса к глобальному рабочему пространству",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1890: Уильям Джеймс публикует The Principles of Psychology и описывает сознание как поток опыта. 1988: Бернард Баарс развивает теорию глобального рабочего пространства как когнитивную модель доступности информации. 2001 и 2011: исследователи, включая Деана и Шанжё, изучают доступность ограниченной информации для сознания и отчёта.",
+      "idea": "Сознание включает субъективный опыт и возможность сообщать об информации и использовать её в разных задачах. Джеймс описывал непрерывность субъективного опыта. Баарс предположил, что информация становится доступна множеству специализированных процессов при поступлении в общую функциональную систему. Нейронная версия изучает связь доступности с дальними взаимодействиями в мозге. Модель сознательного доступа не обязательно объясняет, почему опыт имеет субъективное качество.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Когнитивная психология",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Особенно с 1950–1960-х годов.",
+      "idea": "Восприятие, память, язык и решение задач исследуются с точки зрения обработки информации и психических репрезентаций.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Гуманистическая психология",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Особенно с 1950-х годов.",
+      "idea": "Личностно-центрированный подход Роджерса подчёркивает субъективный опыт, эмпатию и терапевтические отношения; теория мотивации Маслоу — потребности и возможности развития. Это связанные, но различные вклады.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Пятифакторная модель (Большая пятёрка)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Развивалась в течение XX века в исследованиях личностных черт.",
+      "idea": "Пятифакторная модель описывает личность по пяти непрерывным измерениям: экстраверсия, доброжелательность, добросовестность, нейротизм (эмоциональная неустойчивость) и открытость опыту. Это статистические измерения, а не пять неизменных типов людей.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Психометрия – от измерения интеллекта до конструктной валидности",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1904: Спирмен анализирует связи показателей выполнения заданий и предлагает общий фактор. 1951: Кронбах публикует коэффициент альфа, связанный с внутренней структурой теста. 1955: Кронбах и Мил развивают понятие конструктной валидности. Standards for Educational and Psychological Testing 2014 года объединяют требования к интерпретации, справедливости и применению.",
+      "idea": "Психометрия изучает связь непосредственно ненаблюдаемых характеристик с ответами на задания и опросники. Спирмен показал, что ковариацию можно изучать статистически, но фактор — модель структуры данных, а не прямое выражение ценности человека или всего его интеллекта. Надёжность касается устойчивости измерения, а валидность требует аргументов и доказательств для конкретной интерпретации и использования баллов. Кронбах и Мил связали эти аргументы с теорией и сетью ожидаемых отношений.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Регуляция эмоций – процессуальная модель Гросса",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1998: Гросс публикует экспериментальное сравнение когнитивной переоценки и подавления экспрессии, а также обзор с процессуальной моделью регуляции эмоций; 2002: дальнейшее развитие с изучением когнитивных и социальных последствий.",
+      "idea": "Регуляция эмоций включает попытки влиять на то, какие эмоции возникают, когда и как они переживаются и выражаются. Модель Гросса различает выбор и изменение ситуации, направление внимания, изменение интерпретации и регуляцию реакции после активации эмоции. Когнитивная переоценка и подавление экспрессии — стратегии с различными последствиями. Модель описывает возможные процессы, а не требует контролировать каждую эмоцию.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Эвристики и когнитивные искажения",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "С 1970-х годов.",
+      "idea": "Тверски и Канеман показали, как эвристики доступности, репрезентативности и якоря могут создавать систематические искажения суждений в конкретных задачах. Другие программы исследуют условия, при которых простые эвристики точны и адаптивны.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Рабочая память – Бэддели и Хитч",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1974: Бэддели и Хитч представляют рабочую память как систему временного удержания и обработки информации в рассуждении и языковых задачах. 2000: Бэддели предлагает эпизодический буфер. 2012: обзор многокомпонентной модели и альтернатив.",
+      "idea": "Рабочая память — процессы, удерживающие ограниченный объём информации доступным при решении задачи. Бэддели и Хитч различили управляющую функцию и подсистемы вербального и зрительно-пространственного материала. Модель стала альтернативой единому пассивному кратковременному хранилищу. Эпизодический буфер позднее предложен для объяснения временной интеграции информации из разных источников.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Восприятие – Гибсон, ожидания и предиктивная обработка",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1860-е: Гельмгольц развивает идею бессознательного вывода при восприятии. 1979: Гибсон публикует The Ecological Approach to Visual Perception, подчёркивая информацию в среде и прямое восприятие. С 2000-х годов предиктивная обработка становится важным семейством моделей. 2020: Уолш и коллеги рассматривают подтверждающие и противоречащие нейрофизиологические данные.",
+      "idea": "Органы чувств регистрируют сигналы, но восприятие зависит также от связи сигналов с прошлым опытом, действиями и средой. Гельмгольц подчёркивал интерпретацию в условиях неопределённости; Гибсон считал, что структура среды даёт непосредственно доступную информацию для действия без обязательной внутренней реконструкции каждого опыта. Предиктивные модели предполагают сравнение ожиданий с входящей информацией и обновление модели при расхождении. Эти рамки частично конкурируют; предиктивная обработка не является единым доказанным законом.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Психология повседневности – Хайдер, эвристики и привычки",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: Хайдер публикует The Psychology of Interpersonal Relations с анализом повседневных причинных объяснений. 1974: Тверски и Канеман публикуют Judgment under Uncertainty. С 1990-х годов Гигеренцер и другие развивают исследования экологической рациональности эвристик. Более поздние работы изучают привычки как повторяющиеся реакции на стабильные контекстные сигналы.",
+      "idea": "Психология повседневности изучает спонтанную интерпретацию чужих действий и формирование собственных привычек. Хайдер показал, что причины ищут и в человеке, и в ситуации, но атрибуция может ошибаться. Тверски и Канеман показали, что быстрые эвристики могут приводить к искажениям в отдельных задачах; поздние исследования подчёркивают эффективность простых правил при соответствии среде. Привычки не равны обдуманному выбору: контекстные сигналы могут запускать усвоенное действие.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Стресс и когнитивная оценка",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Особенно 1960–1980-е годы.",
+      "idea": "В транзакционной модели Лазаруса и Фолкман стресс и совладание связаны с оценкой значимости происходящего (первичная оценка), воспринимаемых возможностей действия (вторичная оценка) и реальных требований ситуации.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Теория привязанности",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1958: Боулби формулирует теорию детской привязанности; 1960-е: полевые исследования Эйнсворт; июль 1969: Эйнсворт, Белл и Стейтон описывают категории A/B/C и восемь подгрупп в отдельной рукописи ERIC, позднее переработанной в главу 1971 года; 1970: Эйнсворт и Белл публикуют анализ поведения в Child Development; 1978/1979: Patterns of Attachment Эйнсворт, Блехар, Уотерса и Уолл (Erlbaum; даты каталогов различаются); 2015: Classic Edition с приложениями о процедуре и кодировании и новой пагинацией. В 2002 году Эверетт Уотерс, соавтор книги 1978 года, публикует отдельное руководство с оригинальными выдержками, поздними комментариями и матрицей сходства; это не NAPS 00762 1970 года.",
+      "idea": "Боулби (1958) описывал привязанность как взаимодействие поведения ребёнка, направленного на близость, и ответов ухаживающего взрослого. Под матерью он понимал фактического опекуна, не обязательно биологическую мать. Сосание, цепляние, следование, плач и улыбку он предложил как пять гипотетических компонентов поведения. Эйнсворт позднее исследовала наблюдаемое исследовательское поведение, разлуку и воссоединение, а не неизменные типы детей. В оригинальной статье Боулби (1958, с. 370) монотропия описывала концентрацию реакций привязанности на определённом опекуне; сам термин не объясняет причины этого паттерна и не подразумевает исключительной привязанности к биологической матери.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Социальное научение и самоэффективность",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "С 1960-х годов.",
+      "idea": "Научение через наблюдение у Бандуры описывает влияние моделей на научение без предварительного подкрепления самого наблюдателя. Самоэффективность относится к ожиданиям человека относительно способности выполнять конкретные действия.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Теория самодетерминации",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "От экспериментов Деси 1971 года по мотивации через теоретические разработки 1980-х до обобщающих обзоров Деси и Райана 2000 года.",
+      "idea": "Теория самодетерминации отличает внутренний интерес к деятельности от внешних причин её выполнения. Внешняя мотивация может быть контролируемой или интернализованной и автономной. Автономия, компетентность и связанность с другими — основные психологические потребности в этой теории.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Память, извлечение знаний и распределённая практика",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "От экспериментальных исследований памяти Эббингауза 1885 года до систематических исследований извлечения и распределённой практики в 2000-х.",
+      "idea": "Память включает кодирование, сохранение и извлечение информации. Эббингауз показал возможность экспериментального изучения памяти; более поздние исследования указывают, что активное извлечение и распределение практики во времени могут улучшать последующее сохранение. Ощущение знакомости при перечитывании не тождественно устойчивому научению.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Развитие идентичности – Эриксон и Марсиа",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1966: Марсиа публикует исследование статусов идентичности на основе интервью. 1968: Эриксон публикует Identity: Youth and Crisis о психосоциальном развитии. С 2000-х лонгитюдные исследования уточняют устойчивость, поиск и изменение.",
+      "idea": "Эриксон считал идентичность важнейшей проблемой психосоциального развития и описывал напряжение между идентичностью и смешением ролей в подростковом возрасте. Марсиа пытался исследовать её эмпирически через поиск и обязательства в образовании, профессии и мировоззрении. Четыре статуса описывают паттерны в рамках операционального определения, а не постоянные категории людей. Позднейшие исследования рассматривают идентичность как процесс, формируемый отношениями и жизненными событиями.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Теория социальной идентичности",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "С 1970-х годов.",
+      "idea": "Теория социальной идентичности изучает влияние категоризации и социальной идентификации на суждения о своей и чужой группе. Исследования минимальных групп показывают, что категоризация может играть роль даже без предшествующей враждебности.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Конформность и социальное влияние",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "Особенно с 1950-х годов.",
+      "idea": "Групповые нормы и воспринимаемое социальное давление могут влиять на ответы и решения, даже если задача кажется простой.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Одиночество и принадлежность – Вайс, Баумайстер и Лири",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1973: Вайс публикует Loneliness: The Experience of Emotional and Social Isolation. 1995: Баумайстер и Лири публикуют широкий теоретический и эмпирический обзор потребности в принадлежности. В 2020-х ВОЗ продолжает работу по социальным связям, одиночеству и изоляции как проблемам общественного здоровья.",
+      "idea": "Вайс различал эмоциональное одиночество при отсутствии близких отношений и социальное одиночество при слабой интеграции. Баумайстер и Лири (1995) обобщили исследования широкой человеческой мотивации создавать устойчивые позитивные отношения. ВОЗ различает субъективное одиночество и социальную изоляцию, описываемую объективными связями. Множество контактов может сочетаться с одиночеством; добровольное уединение не обязательно означает одиночество.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Стигма – Гофман, Линк и Фелан",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1963: Гофман публикует Stigma: Notes on the Management of Spoiled Identity; 2001: Линк и Фелан формулируют модель, связывающую навешивание ярлыков, стереотипы, разделение, утрату статуса и дискриминацию с властью.",
+      "idea": "Гофман изучал, как люди справляются с социально дискредитированной идентичностью во взаимодействии. Линк и Фелан расширили анализ: стигма возникает при совместном действии ярлыков, стереотипов, разделения, утраты статуса и дискриминации в условиях неравной власти. Следует различать общественную стигму, интернализованную стигму и институциональные механизмы исключения.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Коллективные кризисы – от Линдеманна до исследований 22 июля",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: Линдеманн публикует клиническое наблюдательное исследование острого горя, относящееся к ранней истории исследований кризисов. 2007: Хобфолл и международная группа обобщают принципы психосоциальной поддержки после катастроф и массового насилия. 22 июля 2011: террористические нападения в Осло и на Утёйе. Последующие волны интервью NKVTS изучают изменения реакций, поддержки и потребностей в услугах.",
+      "idea": "Коллективный кризис — общее историческое событие, а не единая психологическая реакция. Катастрофа может одновременно затрагивать физическую безопасность, семьи, занятость, общественное доверие и службы. Ранние исследования Линдеманна принадлежали ограниченной традиции клинических наблюдений; Хобфолл и коллеги позднее сформулировали общие принципы поддержки. Повторные исследования NKVTS после 22 июля показывают необходимость различать воздействие, поддержку, потребности, воспоминания и изменения во времени. Мемориальный центр документирует историю, а не оценивает здоровье посетителей.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Резильентность и защитные факторы",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1955: формирование когорты 698 детей, родившихся на Кауаи; 1968: Вернер, Бирман и коллеги публикуют отдельное исследование 866 десятилетних детей, включая родившихся в 1955 году и отдельную выборку 1956 года; 1982: Vulnerable, but Invincible Вернер и Смит о детстве и юности; 1989: переиздание и отдельная статья Вернер о наблюдении до 32 лет; 1992: Overcoming the Odds, отдельная книга о взрослом возрасте; 1993: Вернер обобщает траектории и анализы взрослого возраста; 2001: Мастен публикует Ordinary Magic.",
+      "idea": "Резильентность обозначает процессы адаптации при значительных неблагоприятных обстоятельствах, изучаемые через траектории развития и взаимодействие ресурсов, отношений и общества. Исследования Кауаи Вернер и Смит внесли вклад в лонгитюдную традицию. Вернер (1993) описывала изменения результатов развития на разных этапах жизни; Мастен позднее подчёркивала обычные защитные системы развития, а не врождённую неизменную черту. Резильентность необходимо понимать относительно определённого риска, периода и критериев адаптации.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Безопасность после кризиса – Хобфолл и первая психологическая помощь",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: Хобфолл и международная группа экспертов публикуют пять принципов ранней и среднесрочной поддержки после катастроф. 2011: ВОЗ и партнёры публикуют Psychological First Aid: Guide for Field Workers. После 22 июля 2011 года норвежские исследования изучают инициативную помощь, доступ к услугам и неудовлетворённые потребности.",
+      "idea": "Безопасность включает измеримые условия фактической защиты от опасности, воспринимаемой безопасности, доступной информации, помощи с основными потребностями и надёжности служб. Хобфолл и коллеги обсуждали пять принципов: безопасность, успокоение, индивидуальная и коллективная эффективность, социальные связи и надежда. Первая психологическая помощь — гуманная практическая поддержка: выслушивание без давления, уточнение нужд и связь с подходящей помощью. Это не специфическая психотерапия и не гарантия безопасности или быстрого восстановления.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Насилие и неблагоприятные обстоятельства – принудительный контроль и длительное воздействие",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "2007: Старк публикует Coercive Control, систематизируя подход к паттернам изоляции, угроз, ограничения свободы действий и контроля в близких отношениях. Более поздние норвежские исследования NKVTS изучают продолжающееся после расставания насилие, трудности и опасения за безопасность после формального окончания отношений.",
+      "idea": "Насилие нельзя понимать только как совокупность отдельных физических инцидентов. Концепция принудительного контроля Старка описывает паттерны угроз, изоляции, контроля ресурсов и ограничения свободы действий во времени. Исследования продолжающегося насилия отличают формальное расставание от фактического прекращения вредных и контролирующих действий. Психологические последствия различаются в зависимости от воздействия, доступной поддержки и материальной безопасности. Ответственность относится к действиям и совершившему их лицу, а не к реакциям пострадавшего.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Горе – от стадийных моделей к модели двойного процесса",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1969: Кюблер-Росс публикует On Death and Dying на основе бесед с умирающими пациентами; 1999: Струбе и Схют публикуют модель двойного процесса совладания с утратой; 2010: обсуждают последующие данные и необходимость дополнительных проверок.",
+      "idea": "Горе не является обязательным прохождением фиксированных стадий. Кюблер-Росс описывала возможные реакции преимущественно по беседам о смерти и значительной утрате. Популярное представление о пяти стадиях вводит в заблуждение, если его понимать как универсальный график. Модель двойного процесса описывает возможное чередование ориентированных на утрату занятий, таких как тоска и воспоминания, и ориентированных на восстановление задач, таких как новые роли и привычки.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Когнитивная терапия и когнитивно-поведенческая терапия",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1950-е: рационально-эмотивный подход Эллиса; 1963: Бек пишет о когнитивных искажениях при депрессии; 1977: Раш, Бек, Ковач и Холлон публикуют раннее контролируемое сравнение лечения N = 41 (19 когнитивная терапия, 22 имипрамин); 1979: Cognitive Therapy of Depression; январь 1981: годовое наблюдение Ковач и коллег после 12 недель лечения; сентябрь 1981: перекрёстно-лаговый панельный анализ Раша и коллег последовательности когнитивных, эмоциональных и соматических изменений на неделях 1–4; июль 1982: отдельное сравнение безнадёжности и Я-концепции Рашем, Беком, Ковач, Вайзенбургером и Холлоном за примерно 11 недель, N = 35; 2023: обширный метаанализ КПТ.",
+      "idea": "В 1963 году Бек изучал клинические интервью 50 пациентов с депрессией и 31 психиатрического пациента без депрессии для сравнения. Он описал негативную самооценку, самообвинение и когнитивные искажения среди других паттернов и предложил когнитивное объяснение депрессивного аффекта. Данные не устанавливали направление причинности между мыслями и чувствами. Эллис с 1950-х развивал отдельную рационально-эмотивную традицию. Современная КПТ включает различные когнитивные и поведенческие вмешательства. Историческая теоретическая статья или наблюдение паттернов мышления сами по себе не доказывают причинного механизма или клинического эффекта.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Институциональная история психиатрии – Гаустад, Дикемарк и Виндерен",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1848: в Норвегии принимается закон о психических заболеваниях и создании специализированных больниц. 1855: открытие Гаустада, первой специально построенной психиатрической больницы страны. 1905: открытие муниципальной больницы Дикемарк в Кристиании. 1926: открытие университетской психиатрической клиники Виндерен. В дальнейшем меняются методы лечения, правовые рамки и организация помощи.",
+      "idea": "История психиатрии описывает медицинское лечение, здания, управление, условия жизни пациентов и распределение полномочий. Исторические больницы развивались в период тесной связи новых лечебных идеалов и общественного контроля. Гаустад, Дикемарк и Виндерен иллюстрируют изменение архитектуры и функций учреждений. Современные ориентированные на права и местное сообщество услуги представляют другую модель, не предполагающую одинаковости всех учреждений, эпох и опыта пациентов. Это институциональная и профессиональная история, а не теория личности.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Биопсихосоциальная модель",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "С 1977 года.",
+      "idea": "Биопсихосоциальная модель Энгеля — интегративный медицинский подход, рассматривающий биологические, психологические и социальные условия вместе. Это рамка постановки вопросов и анализа, а не единый проверенный причинный закон.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Лечение и забота – от сестринских отношений к координированным службам",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1952: Пеплау публикует Interpersonal Relations in Nursing, делая отношения медсестры и пациента предметом профессионального исследования. 1977: Энгель представляет биопсихосоциальную модель в Science. 2021: ВОЗ описывает личностно-центрированные, основанные на правах и местном сообществе услуги. Пересмотренные национальные маршруты помощи в Норвегии применяются с января 2025 года.",
+      "idea": "Лечение обычно имеет явные профессиональные цели и методы; забота включает также уважение, практическую помощь и непрерывность. Пеплау подчёркивала сестринские отношения, а не эффект конкретной психотерапии. Энгель расширил медицинское понимание до биологических, психологических и социальных условий. Современные маршруты связывают сопровождение с ясной ответственностью и переходами между службами. Хорошая документация сама по себе не показывает переживаемого качества заботы.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Кризисное вмешательство – от Линдеманна и Каплана к современным службам",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1944: Линдеманн описывает реакции острого горя в клиническом исследовании. 1964: Каплан публикует Principles of Preventive Psychiatry, помещая кризисную помощь в контекст профилактической и общественной психиатрии. 2007: Хобфолл и коллеги обобщают пять принципов поддержки после массовых травматических событий. 2011: руководство ВОЗ по первой психологической помощи. 2021: отдельное руководство по личностно-центрированным кризисным службам.",
+      "idea": "Кризисное вмешательство — не единое лечение или диагноз. Исторически область перешла от описания горя и дистресса к организованной ситуационной помощи и распределению ответственности между службами. Клинические данные Линдеманна, профилактическую программу Каплана и последующие международные рекомендации нужно различать. Практическая помощь, профессиональная оценка риска и психотерапия имеют разные функции; событие само по себе не определяет индивидуальную реакцию.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Роль пациента и участие – от роли больного к совместным решениям",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1951: Парсонс социологически описывает болезнь и роль врача. 1997: Чарльз, Гафни и Уилан анализируют условия совместного принятия медицинских решений. 1999: развитие модели для разных ситуаций. 2021: ВОЗ публикует рекомендации по личностно-центрированным услугам психического здоровья на основе прав. В Норвегии права пациентов подчёркивают информирование и участие.",
+      "idea": "Исторически пациента могли описывать преимущественно как получателя профессиональных решений. Позднейшие теории совместного принятия решений спрашивают, как обмениваются знаниями, вариантами и личными целями. Опыт пациента — важный источник понимания восприятия услуг, тогда как контролируемые исследования эффективности отвечают на другие вопросы. Подписанный план не обязательно подтверждает реальное участие.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Терапевтический альянс – Роджерс, Бордин и терапевтические отношения",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "1957: Роджерс публикует теоретическую статью об условиях терапевтического изменения личности. 1979: Бордин описывает рабочий альянс через цели, задачи и связь. 2018: Флюкигер и коллеги публикуют метаанализ 295 независимых исследований альянса и результатов очной и интернет-терапии. Современная сопровождаемая онлайн-терапия расширяет практические условия терапевтического контакта.",
+      "idea": "Терапевтический альянс описывает сотрудничество терапевта и клиента, а не просто ощущение хорошего взаимопонимания. Роджерс обсуждал эмпатию, принятие и подлинность терапевта; Бордин различал согласие по целям, задачам и связь. Альянс может описывать клиент, терапевт или наблюдатель. Физическое пространство, цифровой контакт, конфиденциальность и профессиональные роли формируют рамки, но сами по себе не показывают переживаемое качество отношений.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

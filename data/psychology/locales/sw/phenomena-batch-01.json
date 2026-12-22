@@ -1,0 +1,508 @@
+{
+  "locale": "sw",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 15,
+    "total": 26
+  },
+  "description": "Matukio ya kisaikolojia, mifumo ya kufikiri na dhana za kujisaidia katika Psyko.",
+  "safety_note": "Maudhui haya yamekusudiwa kwa kujisaidia, elimu ya kisaikolojia na kujitafakari. Hayachukui nafasi ya huduma za afya.",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "Kufikiria matokeo mabaya zaidi",
+      "category": "kognitivt_monster",
+      "short": "Akili inaporukia moja kwa moja matokeo mabaya kabisa yanayowezekana.",
+      "description": "Kufikiria hivyo kunaweza kufanana na kengele ya akili, ambapo tatizo linalowezekana hutafsiriwa haraka kuwa mgogoro unaokaribia. Kutokuwa na uhakika kunaweza kuonekana kama hatari hata wakati matokeo hayajulikani.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "tankelesing",
+      "title": "Kudhani mawazo ya wengine",
+      "category": "kognitivt_monster",
+      "short": "Kudhani unajua wengine wanafikiria nini bila ushahidi wa wazi.",
+      "description": "Mfumo huu unaweza kuhusiana na kutokuwa na uhakika katika mahusiano ya kijamii, unapojaza mapengo kuhusu mawazo ya wengine kwa dhana zako. Inaweza kusaidia kutofautisha yaliyosemwa kweli na tafsiri yako.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "Kufikiri kwa mtazamo wa yote au hakuna",
+      "category": "kognitivt_monster",
+      "short": "Kutafsiri jambo kuwa mafanikio kamili au kushindwa kabisa.",
+      "description": "Mfumo huu unaweza kufanana na hukumu zenye pande mbili pekee zinazopuuza tofauti ndogo. Makosa madogo yanaweza kuonekana kuwa ushahidi kwamba kila kitu kimeshindwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "Kujumlisha kupita kiasi",
+      "category": "kognitivt_monster",
+      "short": "Kutumia tukio moja kama kanuni ya kila wakati au kutotokea kamwe.",
+      "description": "Hali hii inaweza kuashiria kwamba uzoefu mmoja unapewa uzito mkubwa mno wa kueleza matukio mengine. Inaweza kusaidia kutafuta mifano isiyolingana na kanuni hiyo.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "negativt_filter",
+      "title": "Kuchuja taarifa kwa upande hasi",
+      "category": "kognitivt_monster",
+      "short": "Kuelekeza umakini wote kwa ishara hasi na kupuuza vipengele vingine.",
+      "description": "Mfumo huu unaweza kufanana na umakini wa kuchagua ambao unapunguza umuhimu wa mambo yanayokwenda vizuri. Unaweza kuhusiana na msongo, kujikosoa au kuwa macho kwa muda mrefu.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "Mawazo ya lazima na napaswa",
+      "category": "kognitivt_monster",
+      "short": "Kanuni za ndani zinapogeuka kuwa masharti makali yasiyozingatia hali halisi.",
+      "description": "Mfumo huu unaweza kuonyesha viwango visivyobadilika. Inaweza kusaidia kuchunguza kama masharti hayo yanakusaidia kusonga mbele au yanakufanya ukwame.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "Kutumia hisia kama ushahidi",
+      "category": "kognitivt_monster",
+      "short": "Kutafsiri hisia kuwa uthibitisho wa ukweli.",
+      "description": "Hisia ni ishara, si majibu ya mwisho. Mfumo huu unaweza kuchanganya msisimko wa mwili na tathmini ya hali halisi.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "personalisering",
+      "title": "Kujihusisha kupita kiasi",
+      "category": "kognitivt_monster",
+      "short": "Kubeba wajibu mkubwa mno kwa miitikio ya wengine.",
+      "description": "Mfumo huu unaweza kukufanya ufasiri matukio yasiyoegemea upande wowote kana kwamba yamesababishwa na wewe. Unaweza kuhusiana na hisia nzito za kuwajibika.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "Utabiri hasi",
+      "category": "kognitivt_monster",
+      "short": "Kudhani matokeo mabaya ya baadaye kana kwamba yamekwishaamuliwa.",
+      "description": "Mfumo huu unaweza kufanana na kutoa hukumu mapema: unajiandaa kushindwa kabla hali yenyewe haijajaribiwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "Upendeleo wa kuthibitisha imani",
+      "category": "bias",
+      "short": "Kutafuta ishara zinazounga mkono unachoamini tayari.",
+      "description": "Upendeleo huu unaweza kusababisha ushahidi unaopingana na imani zako kupuuzwa. Inaweza kusaidia kuchunguza ushahidi unaounga mkono na unaopinga tafsiri yako.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "Upendeleo kwa mambo hasi",
+      "category": "bias",
+      "short": "Kuyapa matukio hasi uzito mkubwa kuliko matukio chanya.",
+      "description": "Upendeleo huu unaweza kuonyesha kuwa tathmini ya vitisho inapewa kipaumbele kuliko kujifunza. Unaweza kuhusiana na hali ya msisimko wa muda mrefu.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "Njia ya mkato ya kiakili ya upatikanaji wa kumbukumbu",
+      "category": "bias",
+      "short": "Kudhani jambo linalokumbukwa kwa urahisi lina uwezekano mkubwa zaidi.",
+      "description": "Kumbukumbu zenye nguvu zinaweza kutawala maamuzi. Inaweza kusaidia kuchunguza kiwango halisi cha matukio: jambo hili hutokea mara ngapi kwa kweli?",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "Mgongano wa kiakili",
+      "category": "mestring",
+      "short": "Mawazo, maamuzi na maadili yasipolingana.",
+      "description": "Mgongano huu unaweza kuhisiwa kama mvutano wa ndani. Kujitafakari kunaweza kusaidia kupitia upya matendo au tafsiri zako kwa uaminifu zaidi.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "ruminasjon",
+      "title": "Kuwaza jambo lilelile mara kwa mara",
+      "category": "kognitivt_monster",
+      "short": "Mawazo yanayozunguka bila kutatua tatizo.",
+      "description": "Mfumo huu unaweza kufanana na kurudia mada ileile akilini bila kufikia hatua ya kutenda. Shajara ya mawazo hayo inaweza kusaidia kufuatilia mfumo huu kadiri muda unavyopita.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "Kuimarishwa kwa tabia ya kuepuka",
+      "category": "mestring",
+      "short": "Kuepuka jambo kunapoleta nafuu ya muda mfupi lakini kunasababisha vikwazo vya muda mrefu.",
+      "description": "Mfumo huu unaweza kuhusisha uimarishaji hasi: usumbufu unapungua sasa, lakini hofu inaweza kuendelea au kuongezeka baadaye. Inaweza kufaa kuchunguza hatua ndogo, salama na zinazofaa kuelekea hali inayohofiwa.",
+      "appears_when": [
+        "kutokuwa na uhakika",
+        "shinikizo kubwa la kiakili",
+        "kutokuwa na picha kamili ya hali"
+      ],
+      "common_signs": [
+        "Mfumo huu hujitokeza wenyewe katika maisha ya kila siku.",
+        "Inaweza kuwa vigumu kutofautisha ishara na tafsiri yake."
+      ],
+      "helpful_questions": [
+        "Ni nini kilichoonekana, na ni nini tafsiri yangu?",
+        "Ni jambo gani linaweza kufaa kuchunguzwa kwa kiwango kidogo wiki hii?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Uangalie mfumo huu kama taarifa unayoweza kujifunza kutokana nayo. Mazoezi madogo yanaweza kubadili uzoefu wako kadiri muda unavyopita."
+    }
+  ]
+}

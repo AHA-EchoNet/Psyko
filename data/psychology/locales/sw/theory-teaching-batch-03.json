@@ -1,0 +1,326 @@
+{
+  "locale": "sw",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Nadharia ya kujitawala",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kuanzia majaribio ya Deci kuhusu zawadi mwaka 1971 hadi nadharia ya Deci na Ryan kuhusu uhuru wa kuchagua, umahiri na mahusiano, mkabala huu uliendelezwa kupitia tafiti za elimu za miaka ya 2000.",
+        "idea": "Motisha inahusu si nguvu ya hamu pekee, bali pia sababu yake. Mwanafunzi anaweza kufanya kazi kwa ajili ya tuzo, kwa hofu ya adhabu, kwa hamu binafsi au kwa sababu anaona kujifunza ni muhimu. Motisha ya nje inaweza kuwa na viwango tofauti vya kujitawala.",
+        "method": "Watafiti hulinganisha hali mahususi za ufundishaji, sababu za wanafunzi kuwa na motisha na uhusiano kati ya motisha, kujifunza, ustawi na kuendelea kujitahidi. Majaribio na uchanganuzi wa pamoja wa tafiti hujibu maswali tofauti.",
+        "limit": "Uhuru wa kuchagua haumaanishi kutokuwa na kanuni. Athari za zawadi hutegemea jinsi zinavyotumiwa; tafiti hazithibitishi kwamba mwanafunzi fulani ataitikia kila mara kwa njia moja. Motisha huzingatiwa pamoja na mazingira ya kujifunza na kazi.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0030644",
+          "https://doi.org/10.1207/S15327965PLI1104_01",
+          "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "https://pubmed.ncbi.nlm.nih.gov/33593153/"
+        ]
+      }
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Kumbukumbu, kukumbuka bila msaada na mazoezi yenye nafasi",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1885 Hermann Ebbinghaus alichunguza kumbukumbu kwa majaribio. Kuanzia miaka ya 2000 Roediger, Karpicke, Cepeda na wengine walichunguza athari za kukumbuka bila kuangalia majibu na kusambaza mazoezi kwa vipindi.",
+        "idea": "Kusoma tena kunaweza kufanya taarifa ionekane ya kawaida, lakini kujifunza kwa kudumu kunapaswa kupimwa baadaye. Kukumbuka maarifa bila kuangalia jibu na kugawanya mazoezi katika vipindi kunaweza kuimarisha kumbukumbu katika hali nyingi za kujifunza.",
+        "method": "Watafiti hulinganisha mbinu za mazoezi na kupima uwezo wa kukumbuka mara moja na baada ya muda. Hubadilisha idadi ya marudio ya kusoma, kujikumbusha na mgawanyo wa vipindi vya mazoezi.",
+        "limit": "Hakuna mbinu iliyo bora kwa kila kazi. Muda wa kipimo cha baadaye, ugumu wa kazi, mrejesho na maarifa ya awali huathiri matokeo. Utendaji mzuri wakati wa mazoezi hauhakikishi kumbukumbu ya muda mrefu.",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/e11000616/",
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+        ]
+      }
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Ukuaji wa utambulisho – Erikson na Marcia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Erikson alieleza ukuaji wa utambulisho mwaka 1968. Mwaka 1966 Marcia alikuwa amechunguza namna ya kutathmini uchunguzi wa chaguo na kujitolea kwa maamuzi kupitia mahojiano na vijana watu wazima.",
+        "idea": "Utambulisho unahusisha kuchunguza uwezekano, kuchagua mambo ya kujitolea kwayo na kutafakari jinsi mahusiano na uzoefu vinavyoathiri uchaguzi huo.",
+        "method": "Marcia aliwahoji wanafunzi 86 wa kiume kuhusu kazi na mitazamo ya ulimwengu. Tafiti za baadaye zimewafuatilia vijana kwa muda ili kuchunguza mabadiliko na uthabiti.",
+        "limit": "Hali za utambulisho ni dhana za utafiti, si lebo za kumpa mtu baada ya mazungumzo mafupi. Ukuaji haufuati ratiba moja ya umri.",
+        "featured_reference_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      }
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Nadharia ya utambulisho wa kijamii",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Tajfel na wenzake walichapisha majaribio ya makundi yaliyoundwa kwa vigezo vidogo mwaka 1971. Tajfel na Turner waliendeleza nadharia ya utambulisho wa kijamii katika miaka ya 1970 sambamba na mikabala mingine ya utafiti wa migogoro.",
+        "idea": "Kugawa watu katika makundi na kujitambulisha na makundi kunaweza kuathiri jinsi watu wanavyotathmini kundi lao na makundi mengine. Kugawa watu katika makundi kunaweza kuwa na athari hata bila ushindani wa muda mrefu.",
+        "method": "Majaribio huchunguza ugawaji wa rasilimali kati ya makundi yaliyoundwa kwa nasibu. Tafiti katika mazingira halisi zinahitaji kupima iwapo mifumo hiyo inajitokeza katika hali nyingine za kijamii.",
+        "limit": "Uanachama wa kundi hauamui jinsi mtu fulani atakavyotenda. Matokeo ya majaribio yenye makundi yaliyoundwa kwa makusudi hayawezi kuhamishwa moja kwa moja hadi migogoro halisi.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1002/ejsp.2420010202",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+        ]
+      }
+    },
+    {
+      "id": "konformitet",
+      "title": "Kufuata kundi na ushawishi wa kijamii",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Solomon Asch alichunguza shinikizo la kundi katika majaribio yaliyoelezwa katika chapisho muhimu la 1956. Mwaka 1996 Bond na Smith walichanganua pamoja seti 133 za kazi za aina ya Asch kutoka nchi 17.",
+        "idea": "Kufuata kundi kunamaanisha kwamba majibu au uchaguzi wa mtu huathiriwa na wengine katika kundi. Kiwango cha ushawishi hutofautiana kulingana na hali, kanuni za kijamii na muundo wa shughuli.",
+        "method": "Majaribio ya awali hulinganisha majibu chini ya shinikizo la kundi na majibu bila shinikizo hilo. Uchanganuzi wa pamoja huchunguza tofauti kati ya miaka, nchi na miundo ya utafiti.",
+        "limit": "Hakuna asilimia moja ya kufuata kundi inayomhusu kila mtu katika kila hali. Majaribio ya Asch kuhusu shinikizo la kutoa majibu yasichanganywe na kila aina ya utii au kulazimishwa.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0093718",
+          "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "https://doi.org/10.1037/0033-2909.119.1.111"
+        ]
+      }
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Upweke na hisia ya kuwa sehemu ya jamii – Weiss, Baumeister na Leary",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1973 Robert Weiss alitofautisha aina za kutengwa kijamii na kihisia. Mwaka 1995 Baumeister na Leary walipitia tafiti kuhusu hitaji la binadamu la kuwa sehemu ya jamii. WHO iliendeleza mtazamo huu katika afya ya umma.",
+        "idea": "Upweke unahusu hisia ya kuwa na uhusiano wa kijamii usiotosha. Si lazima uwe sawa na kuwa peke yako au kuwa na marafiki wachache.",
+        "method": "Watafiti hulinganisha upweke unaoripotiwa na watu wenyewe na ukubwa wa mitandao yao ya kijamii, msaada na ubora wa mahusiano. Hivi ni vipimo tofauti.",
+        "limit": "Umati, marafiki wengi au muda ambao mtu anaonekana kuwa peke yake hauonyeshi kwa uhakika hisia zake. Uhusiano kati ya mahusiano na afya hauthibitishi kwamba hatua fulani itasaidia kila mtu.",
+        "featured_reference_urls": [
+          "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "https://www.who.int/publications/b/79027"
+        ]
+      }
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Unyanyapaa – Goffman, Link na Phelan",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1963 Erving Goffman alieleza unyanyapaa katika mwingiliano wa kijamii. Mwaka 2001 Link na Phelan walionyesha jinsi uwekaji wa lebo, dhana potofu kuhusu makundi, kupoteza hadhi, ubaguzi na mamlaka vinavyoweza kuingiliana.",
+        "idea": "Unyanyapaa unahusisha zaidi ya maneno ya kuumiza au chuki binafsi. Unaweza kuathiri nani anayepata fursa, anayeaminiwa au anayekumbana na vikwazo katika taasisi.",
+        "method": "Goffman alichunguza mwingiliano na utambulisho wa kijamii. Tafiti za baadaye zilichanganua kando unyanyapaa wa umma, unyanyapaa unaoelekezwa kwa nafsi na kanuni za jamii.",
+        "limit": "Lebo si utambuzi wa kitabibu, na watu wanaokabiliwa na ubaguzi hawajibu wote kwa njia moja. Madai ya ubaguzi yanahitaji kuhusishwa na matukio au mifumo yenye ushahidi.",
+        "featured_reference_urls": [
+          "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+        ]
+      }
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Migogoro ya pamoja – kutoka kwa Lindemann hadi utafiti wa 22 Julai",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Erich Lindemann alieleza huzuni kali baada ya kufiwa mwaka 1944. Hobfoll na wenzake walitoa muhtasari wa kanuni za msaada baada ya majanga mwaka 2007. Baada ya tarehe 22 Julai 2011, NKVTS iliwafuatilia manusura kupitia awamu kadhaa za mahojiano.",
+        "idea": "Tukio linaweza kuathiri watu wengi, lakini kila mtu anaweza kulipitia na kukabiliana nalo kwa njia tofauti. Utafiti wa migogoro huchunguza miitikio ya watu binafsi, mahusiano ya kijamii na huduma.",
+        "method": "Watafiti huchunguza vyanzo kuhusu tukio lenyewe na kufuatilia makundi tofauti kwa muda. Viwango vya ushiriki, kujiondoa katika utafiti, muktadha wa kijamii na mbinu za kupima miitikio huathiri matokeo.",
+        "limit": "Kupitia tukio moja hakumaanishi kuwa na utambuzi mmoja wa kitabibu au mustakabali sawa. Kituo cha kumbukumbu huwasilisha historia, si hali ya afya ya akili ya wageni wake.",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "https://www.22julisenteret.no/no/om-senteret/mandat"
+        ]
+      }
+    },
+    {
+      "id": "resiliens",
+      "title": "Ustahimilivu na mambo yanayolinda",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Kuanzia mwaka 1955 utafiti wa Kauai uliwafuatilia watoto hadi utu uzima. Emmy Werner na Ruth Smith walichapisha kazi muhimu kuanzia miaka ya 1980; Ann Masten aliendeleza mtazamo huo.",
+        "idea": "Ustahimilivu unaeleza jinsi watu wanavyoweza kukabiliana na matatizo makubwa au kupona baada yake. Kujirekebisha hukua kutokana na mwingiliano wa rasilimali binafsi, mahusiano thabiti na mazingira; si sifa isiyobadilika.",
+        "method": "Watafiti wa Kauai waliwafuatilia watoto kwa miaka mingi, wakilinganisha uzoefu, msaada na hali za maisha za baadaye. Tafiti nyingine huchunguza mambo ya ulinzi yanayohusishwa na njia nzuri za ukuaji katika makundi tofauti.",
+        "limit": "Uchunguzi wa muda mrefu huonyesha uhusiano lakini hauwezi kuthibitisha kikamilifu sababu ya matokeo ya mtu mmoja. Mambo ya ulinzi hufanya kazi tofauti katika mazingira tofauti; ustahimilivu si kipimo cha kuwapanga watu kwa madaraja au kutabiri mustakabali wao.",
+        "featured_reference_urls": [
+          "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/"
+        ]
+      }
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Usalama baada ya mgogoro – Hobfoll na huduma ya kwanza ya kisaikolojia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Hobfoll na wenzake walieleza kanuni tano za msaada baada ya majanga mwaka 2007. WHO ilichapisha mwongozo wa huduma ya kwanza ya kisaikolojia mwaka 2011.",
+        "idea": "Usalama unahusisha ulinzi wa mwili, taarifa zinazoeleweka na msaada unaotegemeka. Kujisikia salama na kulindwa dhidi ya hatari kwa kweli si jambo lilelile kila wakati.",
+        "method": "Watafiti hulinganisha hisia za usalama, huduma zinazopatikana na uwezo halisi wa kupata msaada. Mwongozo wa utendaji mzuri unatofautishwa na tafiti za ufanisi.",
+        "limit": "Huduma ya kwanza ya kisaikolojia si tiba ya kisaikolojia. Simu au taarifa kwamba msaada umetolewa haithibitishi kwamba mtu alipata msaada aliohitaji.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789241548205",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+        ]
+      }
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Vurugu na matatizo – udhibiti wa kulazimisha na kukabiliwa kwa muda mrefu",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Evan Stark alieleza udhibiti wa kulazimisha kama mfumo wa matendo katika kitabu chake cha 2007. Baadaye NKVTS ilichunguza athari za kiafya za vurugu zinazoendelea baada ya kutengana.",
+        "idea": "Vurugu zinaweza kujumuisha vitisho vinavyorudiwa, kutengwa na kuzuiwa kujitawala, si tukio moja la kimwili pekee. Matatizo yanaweza kuendelea baada ya kutengana rasmi.",
+        "method": "Watafiti huchunguza matukio yenye ushahidi na mabadiliko kwa muda, pamoja na usalama, hali za maisha na upatikanaji wa msaada. Vyanzo hutofautishwa na dhana kuhusu nia au afya ya watu.",
+        "limit": "Miitikio ya kisaikolojia haithibitishi kwamba tendo fulani la unyanyasaji lilitokea. Dhana hizi hazichukui nafasi ya tathmini ya kisheria ya ushahidi, utambuzi wa kitabibu wa mtu binafsi wala hatua za ulinzi.",
+        "featured_reference_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      }
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Huzuni ya kufiwa – kutoka modeli za hatua hadi modeli ya michakato miwili",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Mwaka 1969 Elisabeth Kübler-Ross alichapisha On Death and Dying. Mwaka 1999 Margaret Stroebe na Henk Schut waliwasilisha modeli ya michakato miwili inayofafanua utofauti na kubadilika kati ya namna za kukabiliana na kufiwa.",
+        "idea": "Baada ya kufiwa, mtu anaweza kumkosa aliyefariki na wakati huohuo kujaribu kuendeleza maisha ya kila siku. Modeli inaeleza jinsi umakini unavyoweza kuhama kati ya kumbukumbu za hasara na taratibu mpya.",
+        "method": "Kübler-Ross alitegemea mazungumzo na wagonjwa waliokuwa wakikaribia mwisho wa maisha. Stroebe na Schut walipitia tafiti kuhusu kufiwa na kupendekeza modeli inayohitaji kupimwa dhidi ya tafiti za watu tofauti kwa muda.",
+        "limit": "Hakuna hatua tano za lazima wala ratiba thabiti ya kufiwa. Kufanya kazi, kufurahi au kutolia pekee hakuonyeshi hali ya mtu.",
+        "featured_reference_urls": [
+          "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "https://pubmed.ncbi.nlm.nih.gov/37854407/"
+        ]
+      }
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Tiba ya kiutambuzi na tiba ya kiutambuzi-tabia",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Aaron Beck alichapisha tafiti kuhusu mifumo ya kufikiri katika unyogovu mwaka 1963. Rush, Beck na wenzao walilinganisha tiba ya kiutambuzi na dawa mwaka 1977. Kitabu Cognitive Therapy of Depression kilieleza mbinu hiyo mwaka 1979; uchanganuzi wa pamoja wa tafiti za baadaye ulichunguza ufanisi wake.",
+        "idea": "Tiba ya kiutambuzi huchunguza jinsi tafsiri, mawazo, hisia na matendo vinavyoathiriana. Katika tiba, mtu hujifunza kuchunguza mifumo ya mawazo isiyosaidia na kujaribu njia nyingine za kuelewa na kukabiliana na hali.",
+        "method": "Kwa kawaida tiba inahusisha ushirikiano kuhusu matatizo mahususi, kutafakari, mazoezi na majaribio kati ya vikao. Ufanisi huchunguzwa kwa tafiti za kitabibu na mapitio ya utafiti, ikiwemo tafiti za unyogovu.",
+        "limit": "Tiba ya kiutambuzi-tabia ina ushahidi wa utafiti kwa matatizo kadhaa, lakini athari hutegemea tatizo, mbinu na kundi la kulinganisha. Matokeo mazuri hayathibitishi kwamba kubadili mawazo pekee kulisababisha nafuu. Tafiti za mwanzo zilikuwa na mipaka ya kimetodolojia.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Historia ya taasisi za tiba ya magonjwa ya akili – Gaustad, Dikemark na Vinderen",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Hospitali ya Gaustad ilifunguliwa mwaka 1855, Dikemark mwaka 1905 na kliniki ya chuo kikuu ya magonjwa ya akili huko Vinderen mwaka 1926. Majengo yanaakisi vipindi tofauti vya historia ya tiba ya magonjwa ya akili nchini Norwe.",
+        "idea": "Historia ya hospitali inahusu zaidi ya matibabu. Majengo, sheria, maisha ya wagonjwa, wataalamu na mpangilio wa huduma viliathiri nani alipata msaada na jinsi ulivyotolewa.",
+        "method": "Wanahistoria huchunguza sheria, michoro ya majengo, nyaraka za hospitali na vifaa vya makumbusho. Vyanzo hivi hulinganishwa na nyaraka za wagonjwa na mbinu za matibabu katika vipindi husika.",
+        "limit": "Jengo pekee halionyeshi jinsi watu walivyoishi. Mbinu za zamani zisichukuliwe kuwa viwango vya sasa vya huduma, na sheria pekee haithibitishi jinsi ilivyotekelezwa.",
+        "featured_reference_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modeli ya kibayolojia, kisaikolojia na kijamii",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "George L. Engel aliwasilisha modeli ya kibayolojia, kisaikolojia na kijamii katika jarida Science mwaka 1977. Mwaka 2021 WHO ilitoa mwongozo wa huduma za afya ya akili zinazomweka mtu katikati na kuzingatia haki.",
+        "idea": "Modeli ya Engel inawaomba watafiti na wahudumu wa afya kuzingatia mambo ya kibayolojia, kisaikolojia na kijamii kwa pamoja. Inatambua maswali ya kuchunguzwa, si mgawanyo wa sababu uliowekwa mapema.",
+        "method": "Utafiti mahususi unahitaji kupima vigeu vilivyofafanuliwa katika viwango kadhaa na kupima maelezo mahususi. Mtazamo mpana wa modeli si jaribio lenye kundi la kulinganisha la kupima ufanisi.",
+        "limit": "Modeli haisemi kila jambo linachangia kwa kiasi gani katika hali fulani. Mwongozo wa WHO kuhusu huduma pia si ushahidi wa moja kwa moja wa uthibitisho wa kimajaribio wa modeli ya Engel.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      }
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Matibabu na utunzaji – kutoka mahusiano ya uuguzi hadi huduma zilizoratibiwa",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Peplau alieleza mahusiano katika uuguzi mwaka 1952; Engel aliunda modeli pana ya kitabibu mwaka 1977. WHO ilipendekeza huduma zinazozingatia haki mwaka 2021. Mipango ya njia za huduma nchini Norwe ilirekebishwa mwaka 2024 na kuanza kutumika Januari 2025.",
+        "idea": "Matibabu yanahusu hatua za kitaalamu, huku utunzaji ukijumuisha pia msaada wa vitendo, utu na mwendelezo wa huduma. Yanahusiana lakini si kitu kimoja.",
+        "method": "Historia ya taasisi na utafiti hulinganishwa na tafiti kuhusu njia za huduma, matatizo ya uratibu, uzoefu na matokeo. Miongozo inaonyesha malengo, si lazima utendaji halisi.",
+        "limit": "Nadharia za kihistoria hazithibitishi kwamba mgonjwa fulani alipata huduma nzuri. Matokeo ya tiba, haki na uzoefu wa wagonjwa huhitaji vyanzo tofauti.",
+        "featured_reference_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      }
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Uingiliaji kati wakati wa mgogoro – kutoka Lindemann na Caplan hadi huduma za kisasa",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Lindemann alichapisha kuhusu huzuni kali ya kufiwa mwaka 1944. Caplan alieleza kinga katika tiba ya magonjwa ya akili mwaka 1964. Hobfoll alitoa muhtasari wa kanuni za msaada wakati wa migogoro mwaka 2007, na WHO ilitoa mwongozo wa huduma za migogoro mwaka 2021.",
+        "idea": "Msaada wakati wa mgogoro unajumuisha msaada wa vitendo, tathmini ya kitaalamu na ufuatiliaji. Hakuna mbinu moja inayoeleza migogoro yote.",
+        "method": "Historia ya taaluma hii huchunguzwa kupitia uchunguzi wa kitabibu, modeli za kinadharia, muhtasari wa tafiti na miongozo. Ufanisi wa huduma unahitaji tafiti tofauti.",
+        "limit": "Mgogoro si utambuzi wa kitabibu. Mwongozo hauchukui nafasi ya huduma za afya, na kumbukumbu ya mawasiliano haithibitishi kwamba mahitaji yalitimiziwa.",
+        "featured_reference_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721"
+        ]
+      }
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Wajibu na ushiriki wa mgonjwa – kutoka nafasi ya mgonjwa hadi maamuzi ya pamoja",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Parsons alieleza nafasi ya kijamii ya mgonjwa mwaka 1951. Charles, Gafni na Whelan waliendeleza modeli za kufanya maamuzi kwa pamoja mwaka 1997 na 1999. WHO ilisisitiza huduma zinazozingatia haki mwaka 2021.",
+        "idea": "Mgonjwa ana haki na pia ni chanzo cha maarifa kuhusu mchakato wake wa matibabu. Kushiriki ni zaidi ya kupokea taarifa.",
+        "method": "Watafiti hulinganisha mazungumzo, mipango ya matibabu na mahojiano ya wagonjwa. Maamuzi yaliyoandikwa na jinsi wagonjwa walivyohisi kushirikishwa yanaweza kutoa majibu tofauti.",
+        "limit": "Simulizi ya mgonjwa mmoja haiwakilishi wote. Mpango rasmi hauthibitishi ushiriki wa kweli, na modeli ya dhana haithibitishi ufanisi wa matibabu.",
+        "featured_reference_urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/"
+        ]
+      }
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Muungano wa kitiba – Rogers, Bordin na uhusiano katika tiba",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Rogers alipendekeza masharti ya uhusiano mwaka 1957. Bordin alieleza malengo, kazi na uhusiano wa kuaminiana mwaka 1979. Flückiger na wenzake walichanganua pamoja tafiti za muungano wa kitiba mwaka 2018.",
+        "idea": "Muungano wa kitiba unahusu ushirikiano kuhusu malengo na shughuli pamoja na uhusiano kati ya mteja na mtaalamu wa tiba.",
+        "method": "Watafiti hupima muungano wa kitiba kwa mitazamo ya mgonjwa, mtaalamu wa tiba na waangalizi. Uchanganuzi wa pamoja wa Flückiger na wenzake wa 2018 ulipata uhusiano chanya na matokeo ya tiba ya ana kwa ana (r = 0.278).",
+        "limit": "Uhusiano wa kitakwimu hauthibitishi sababu na athari. Vyumba, mifumo ya kidijitali na uchunguzi wa nje pekee havitoshi kubaini jinsi mtu anavyopitia uhusiano fulani.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "https://doi.org/10.1037/h0085885",
+          "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/"
+        ]
+      }
+    }
+  ]
+}

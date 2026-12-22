@@ -1,0 +1,568 @@
+{
+  "locale": "fa",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_method_and_limit",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "طبقه‌بندی تشخیصی – کرپلین، DSM و ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مورخان رشته، نسخه‌های طبقه‌بندی، تعریف‌های تاریخ‌دار، زمینه پرونده‌های بالینی و توجیه‌های منتشرشده بازنگری‌ها را تحلیل می‌کنند. پژوهش بالینی توافق ارزیابان را جدا از اعتبار موضوع ارزیابی بررسی می‌کند. الزامات بالینی ICD-11 سازمان جهانی بهداشت برای ارزیابی متخصصان واجد صلاحیت است، نه نتیجه‌گیری شتاب‌زده درباره افراد در برنامه یا موقعیت آموزشی.",
+      "limit": "کد تشخیصی علت زیستی معین یا مرز طبیعی میان افراد را ثابت نمی‌کند. توافق زیاد ارزیابان معادل اعتبار نیست. عکس، رخداد منفرد یا تمرین کوتاه آموزشی اطلاعات لازم برای تشخیص بالینی را ندارد. تغییرات تاریخی دسته‌ها باید پیش از مقایسه تاریخ‌گذاری شوند.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "روان‌کاوی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تحلیل اولیه برویر و فروید بر موارد بالینی گزینش‌شده و تفسیر، بدون تخصیص تصادفی یا گروه کنترل مستقل، استوار بود. آنان در مقدمه اصلی توضیح دادند که خطر شناخته شدن بیماران بر انتخاب موارد قابل انتشار اثر داشت. درمان‌های روان‌پویشی معاصر در مقابل با کارآزمایی بالینی و مرور نظام‌مند بررسی می‌شوند؛ نتیجه درمان آزمون مستقیم فرضیه تاریخی فروید درباره سازوکار نیست.",
+      "limit": "برویر و فروید در مقدمه Studien über Hysterie (۱۸۹۵) توضیح دادند که موارد از کار خصوصی آنان می‌آمدند و ملاحظات اخلاقی درباره شناسایی بیماران مانع انتشار همه مشاهدات مهم می‌شد. این امر گزینش و بررسی مستقل را محدود می‌کند. Leichsenring و همکاران (۲۰۲۳) شواهدی در حمایت از روان‌درمانی روان‌پویشی معاصر برای برخی اختلالات بزرگسالان یافتند، اما به کارآزمایی‌های قدیمی یا ضعیف و ناهمگونی گروه‌های تشخیصی اشاره کردند. اثربخشی درمان تفسیرهای اولیه فروید از رؤیا و تعارض را ثابت نمی‌کند.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رفتارگرایی و یادگیری کنشگر",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش‌های کنترل‌شده یادگیری، مشاهده نظام‌مند و سنجش فراوانی رفتار.",
+      "limit": "اصول آزمایشی یادگیری رفتار را در شرایط خاص توضیح می‌دهند، اما به‌تنهایی همه تجربه ذهنی، آمادگی زیستی یا زمینه اجتماعی را نشان نمی‌دهند؛ تعمیم به پژوهش نیاز دارد.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "آگاهی – از جیمز تا فضای کاری جهانی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "در آزمایش‌های پوشانش و نمایش کوتاه محرک، پژوهشگران کوشش‌هایی را مقایسه می‌کنند که در آنها اطلاعات یکسان قابل گزارش یا تشخیص‌نداده باقی می‌ماند. پاسخ، دقت، زمان واکنش و سیگنال عصبی برای آزمون فرضیه دسترسی آگاهانه ثبت می‌شوند. کتاب بارز در ۱۹۸۸ نظریه‌ای صورت‌بندی کرد و دُهان و شانژو بعدها یافته‌های آزمایشی و عصب‌فیزیولوژیک را ترکیب کردند. خودگزارشی یا تصویر فعالیت مغز معادل توضیح کامل تجربه ذهنی نیست.",
+      "limit": "گزارش به توجه، زبان یا عمل نیاز دارد و خودبه‌خود با تمام تجربه آگاهانه برابر نیست. نظریه فضای کاری جهانی با نظریه‌های دیگر آگاهی رقابت دارد؛ تکالیف آزمایشگاهی مشخص تعیین نمی‌کنند کدام نظریه همه حالت‌های آگاهی را توضیح می‌دهد. نبود پاسخ یا یک سنجه برای ادعای نبود تجربه ذهنی فرد کافی نیست.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "روان‌شناسی شناختی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش زمان واکنش، تکالیف حافظه و توجه و تطبیق مدل‌های صریح فرایند با داده‌ها؛ بازنمایی‌های ذهنی سازه‌های نظری‌اند که غیرمستقیم بررسی می‌شوند.",
+      "limit": "برازش مدل با تکلیف آزمایشی اثبات نمی‌کند تنها سازوکار ممکن است یا همه افکار فرد را توصیف می‌کند. تکالیف متفاوت و مدل‌های رقیب باید آزموده شوند.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "روان‌شناسی انسان‌گرا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تحلیل مفهومی و تاریخ اندیشه، توصیف کیفی و پژوهش رابطه و انگیزش. شرایط تغییر درمانی پیشنهادی راجرز فرضیه‌هایی هستند که باید از پژوهش تجربی بعدی پیامد جدا شوند.",
+      "limit": "شش شرط راجرز در ۱۹۵۷ فرضیه نظری تغییر درمانی‌اند، نه اثبات کفایت همیشگی. سلسله‌مراتب نیازهای مزلو در ۱۹۴۳ نیز توالی جهانی اثبات‌شده تجربی نیست. مفاهیمی مانند رشد باید عملیاتی شوند.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "مدل پنج عاملی شخصیت (پنج عامل بزرگ)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تحلیل عاملی توصیف شخصیت و داده پرسش‌نامه، با بررسی پایایی، اعتبار سازه، تفاوت گزارش‌دهندگان و تکرار ساختار صفات در نمونه‌های مختلف.",
+      "limit": "صفات توصیف‌های آماری‌اند. نمره نه تشخیص است و نه به‌تنهایی رفتار در موقعیتی خاص را توضیح می‌دهد.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "روان‌سنجی – از سنجش هوش تا اعتبار سازه",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "اسپیرمن سنجه‌های عملکرد مختلف را مقایسه و همبستگی آنها را تحلیل کرد. کرونباخ (۱۹۵۱) روابط گویه‌ها و ارتباط آلفا با ساختار درونی را نشان داد؛ مقاله روش آماری توسعه می‌دهد، نه اعتبار تجربی همه پرسش‌نامه‌ها را. کرونباخ و میل (۱۹۵۵) شواهد لازم برای ادعای سنجش سازه نظری را بررسی کردند. استانداردهای جدید توجه به هدف، نمونه، خطا، انصاف و پیامدهای احتمالی را می‌طلبند.",
+      "limit": "آلفا ممکن است حتی وقتی مقیاس موضوع ادعایی را نمی‌سنجد بالا باشد؛ آلفا به‌تنهایی تک‌بعدی بودن را ثابت نمی‌کند. عامل عمومی اسپیرمن هم‌تغییری را مدل می‌کند و بحث‌های یادگیری، فرهنگ، وراثت یا سنجش توانایی را حل نمی‌کند. پاسخ تمرین کوتاه در برنامه برای تشخیص بالینی، آموزشی یا رتبه‌بندی افراد کافی نیست.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظیم هیجان – مدل فرایندی گروس",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "گروس (۱۹۹۸) به ۱۲۰ شرکت‌کننده قطعات فیلم برانگیزاننده انزجار نشان داد. آنان دستور گرفتند موقعیت را بازتفسیر کنند، بیان هیجان را پنهان کنند یا بدون دستور ویژه تماشا کنند. تجربه گزارش‌شده، بیان مشاهده‌پذیر و پاسخ فیزیولوژیک ثبت شد. مدل فرایندی همان سال ترکیب نظری چند مسیر پژوهشی بود. تکلیف کوتاه آزمایشگاه و مقاله مروری انواع متفاوت شواهد هستند.",
+      "limit": "ارزیابی مجدد انزجار گزارش‌شده را کم کرد؛ سرکوب بیان آشکار را کاهش داد اما فعالیت دستگاه عصبی سمپاتیک را افزود. نتایج مختص شرایط آزمایش‌اند و به معنی زیان همیشگی پنهان‌سازی یا برتری ارزیابی مجدد در همه هیجان‌ها، سنین و فرهنگ‌ها نیستند. سنجش عصبی عاطفه امکان تشخیص فرد یا خواندن مستقیم هیجانی خاص از یک ناحیه مغز را نمی‌دهد.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "میانبرهای ذهنی و سوگیری‌های شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش کنترل‌شده قضاوت و تصمیم با مدل هنجاری تعریف‌شده، عدد لنگر یا توصیف جایگزین؛ نتایج همراه با پایایی سنجش و محیط واقعی تصمیم بررسی می‌شوند.",
+      "limit": "اثر لنگر و چارچوب‌بندی به تکلیف، نمونه و زمینه تصمیم وابسته است. سوگیری نظام‌مند گروهی مجوز غیرعقلانی خواندن نظر فرد یا فرض خطای همیشگی میانبرهای ساده نیست.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "حافظه کاری – بدلی و هیچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بدلی و هیچ (۱۹۷۴) از آزمایش تکالیف هم‌زمان برای بررسی اثر افزایش بار حافظه بر استدلال، فهم زبان و یادگیری استفاده کردند. مقایسه عملکرد زیر بارهای متفاوت شاهد غیرمستقیم فرایندهای فرعی است، نه مشاهده بخش‌های جداگانه مغز. میانگیر پیشنهادی ۲۰۰۰ توسعه نظری برای پدیده‌های ناکافی توضیح‌داده‌شده بود. مرورهای جدید مدل‌های رقیب و نتایج تکالیف مختلف را ارزیابی می‌کنند.",
+      "limit": "مدل چندمؤلفه‌ای نقشه کالبدشناختی نواحی ثابت و جداگانه مغز نیست. ضعف در تکلیف دوگانه ممکن است ناشی از دستور، دانش قبلی، بینایی، زبان یا بار باشد و ظرفیت پایین کلی حافظه را ثابت نمی‌کند. زیرنظام‌ها و کنترل مرکزی سازه‌های نظری با توضیحات رقیب‌اند؛ هم‌تغییری یک آزمایش همه جزئیات مدل را حل نمی‌کند.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گیبسون، انتظارها و پردازش پیش‌بینانه",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "پژوهش ادراک از ابهام تصویری، محرک دیداری کنترل‌شده، دستکاری توجه، سنجه پاسخ و ثبت عصب‌فیزیولوژیک استفاده می‌کند. رویکرد بوم‌شناختی اطلاعات تعامل واقعی با محیط را بررسی می‌کند. مدل‌های پیش‌بینانه با دستکاری انتظارها و ثبت سیگنال‌های احتمالی خطا و پیش‌بینی آزموده می‌شوند. والش و همکاران (۲۰۲۰) بررسی کردند آیا داده عصبی واقعاً مدل‌ها را از پردازش پایین‌به‌بالا و سازگاری متمایز می‌کند.",
+      "limit": "تأثیر انتظار بر ادراک ثابت نمی‌کند تمام ادراک تابع یک سازوکار پیش‌بینانه است. پاسخ به محرک غیرمنتظره ممکن است علل دیگری جز خطای پیش‌بینی داشته باشد. تصاویر مبهم و تکالیف آزمایشگاهی به‌تنهایی درک درست واقعیت فرد مشخص را تعیین نمی‌کنند. دیدگاه‌های گیبسون و هلمهولتز سازوکارهای متفاوت پیش‌بینی می‌کنند و باید با داده خاص تکلیف و محیط ارزیابی شوند.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روان‌شناسی روزمره – هایدر، میانبرهای ذهنی و عادت",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مطالعات اسناد اطلاعات ارائه‌شده به ناظران درباره موقعیت شخص را تغییر داده و توضیح آنها از عمل را می‌سنجند. پژوهش تصمیم پیش از ارزیابی سودمندی یا خطاپذیری میانبر، محرک‌ها، گزینه‌ها و معیار را تعریف می‌کند. پژوهش عادت تمرین مکرر و زمینه تسهیل عمل را بررسی می‌کند. یک آزمون کوتاه علت رفتار یا صفت شخصیتی فرد را تعیین نمی‌کند.",
+      "limit": "توضیح محتمل رفتار الزاماً فرضیه علّی آزموده‌شده نیست. میانبر همیشه سوگیری و عادت صفت تغییرناپذیر نیست. دیرکرد یا انتخاب منفرد مجوز تنبل، دستکاری‌گر یا تکانشی نامیدن فرد نیست. حافظه، زمینه، گزینه‌ها و اعمال مشاهده‌شده باید از فرض انگیزه جدا شوند.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "استرس و ارزیابی شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مطالعات روزنگار و پرسش‌نامه و تحلیل درون‌فردی روابط ارزیابی موقعیت، مقابله و پیامد؛ همبستگی‌ها خودبه‌خود اثر علّی را ثابت نمی‌کنند.",
+      "limit": "مدل ارزیابی جای پژوهش فیزیولوژیک استرس را نمی‌گیرد و به معنی «فقط فکر بودن» دشواری نیست.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظریه دلبستگی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مقاله بالبی در ۱۹۵۸ نظریه را بر استدلال‌های بالینی، کردارشناختی و مشاهده‌ای بنا می‌کند، نه کارآزمایی کنترل‌شده پیامد. دست‌نوشته اصلی اینسورث، بل و استیتون در ژوئیه ۱۹۶۹ (ERIC ED056742، به‌ویژه صفحات چاپی ۴–۸ و ۲۶–۲۷) گروه‌های اصلی A/B/C و هشت زیرگروه را توصیف می‌کند که عمدتاً با رفتار دیدار دوباره کدگذاری شده‌اند. تنها ۲۳ نفر از ۵۶ کودک مشاهده بلندمدت خانگی قابل مقایسه با دسته‌بندی آزمایشگاهی داشتند؛ ۳۳ نفر دیگر در آزمایشگاه تحلیل شدند. این نه مطالعه ۵۶ کودک دیگر و نه راهنمای جداگانه بایگانی‌شده NAPS 00762 است. اینسورث و بل (۱۹۷۰) ۵۶ کودک سفیدپوست طبقه متوسط با سن ۴۹–۵۱ هفته را مطالعه کردند؛ ۲۳ نفر از مطالعه طولی قبلی و ۳۳ نفر از پروژه مستقل بودند. هشت بخش استاندارد حضور، جدایی و دیدار دوباره اجرا شد. سنجه‌های رفتاری گوناگون کدگذاری شدند؛ محاسبه پایایی بر زیرنمونه‌های چهار، هشت و چهارده مورد استوار بود. مقاله اصلی (۱۹۷۰، ص. ۵۴–۵۶) چهار مورد را برای بازبینی مشترک مشاهده‌گران، هشت مورد انتخاب تصادفی را برای کدگذاری فراوانی و چهارده مورد را برای مقیاس تعامل اجتماعی به کار برد. همان مقاله پنج مقیاس هفت‌درجه‌ای رفتار را گزارش و برای دستور کامل روش و کدگذاری به NAPS 00762 ارجاع می‌دهد. کتاب بعدی Patterns of Attachment پیوست‌های شناسایی‌شده دارد (نسخه ۲۰۱۵: I ص. ۳۱۶ دستور به مادر؛ II ص. ۳۱۹ کدگذاری فراوانی؛ III ص. ۳۳۶ نمره تعامل اجتماعی). مقدمه‌های ۱۹۷۸ و ۲۰۱۵ در گزیده ۱۴۸ صفحه‌ای Classic Edition بررسی شده‌اند، اما متن کامل پیوست‌ها و مطابقت احتمالی آنها با NAPS 00762 هنوز تأیید نشده است. مقدمه اصلی (۱۹۷۸، ص. xli و xliv) توضیح می‌دهد موقعیت ناآشنا آزمایش تصادفی نیست: همه کودکان بخش‌ها را به ترتیبی یکسان تجربه کردند. فصل روش کتاب ۱۰۶ نوزاد از چند زیرنمونه را توصیف می‌کند، نه فقط ۵۶ نفر مقاله ۱۹۷۰؛ کدگذاری فراوانی رفتار، نمره تعامل و طبقه‌بندی دلبستگی را جدا می‌کند. راهنمای ۱۸ صفحه‌ای واترز با ارجاع به Waters (2002) در دانشگاه استونی بروک، مواد اصلی و تجربه بعدی را بازنشر می‌کند. چهار مقیاس هفت‌درجه‌ای محوری در دیدارهای دوباره بخش ۵ و ۸ را شرح می‌دهد: نزدیکی‌جویی، حفظ تماس، اجتناب و مقاومت؛ بااین‌حال هر هشت بخش باید در نظر گرفته شوند. راهنما ویدئوی قابل بازبینی توالی مهم رفتار، آموزش تخصصی و توافق مستند با کدگذاران باتجربه را لازم می‌داند. این چهار مقیاس معادل همه پنج سنجه رفتار اجتماعی مقاله ۱۹۷۰ نیستند. بررسی مستقیم نسخه ۲۴ صفحه‌ای چاپ اصلی بالبی (۱۹۵۸، ص. ۳۵۰–۳۷۳) نشان می‌دهد که چهار مدل تبیینی موجود را پیش از پیشنهاد مؤلفه‌های رفتاری ذاتی و متعامل مقایسه کرد. مقاله ترکیب استدلالی نظری گزارش بالینی، کردارشناسی و مشاهده نوزادان است، بدون نمونه تصادفی مستقل، جدول سنجش جدید یا تحلیل اثر.",
+      "limit": "موقعیت ناآشنا روش پژوهش است، نه تشخیص یا ارزیابی جامع مراقبت. نویسندگان در مقدمه ۱۹۷۸ (ص. xli) آن را مشاهده استاندارد می‌دانند، نه آزمایش با مداخله تصادفی یا کنترل اثر ترتیب. صفحات xliii–xliv هشدار می‌دهند ممکن است برای کودکان فرهنگ‌ها یا خانواده‌های دیگر مناسب نباشد و والدین نگران یا بی‌میل نباید تحت فشار قرار گیرند. نمونه کلی ۱۰۶ نوزاد کتاب نباید با N=56 مقاله ۱۹۷۰ یا N=23 مقایسه خانگی اشتباه شود. در صفحات چاپی ۲۶–۲۷ دست‌نوشته ۱۹۶۹، رتبه‌بندی A/B/C بر مقیاس واحد دلبستگی قوی‌تر یا ضعیف‌تر رد می‌شود و تکرار مستقل، تعریف عملیاتی سازگار و آزمون سنین و فرهنگ‌های دیگر مورد تأکید است. پیوست‌های I–III از نظر کتاب‌شناسی شناسایی شده‌اند ولی محتوای آنها بررسی و با NAPS 00762 مقایسه نشده است. ماده کدگذاری اصلی NAPS 00762 همچنان خوانده نشده؛ مقاله یا دست‌نوشته بایگانی‌شده همان دستورها نیست. نمونه ۱۹۷۰ محدود به ۵۶ کودک سفیدپوست طبقه متوسط بود و برخی برآوردهای پایایی مشاهده‌گر یا نمره تنها بر ۴، ۸ یا ۱۴ مورد استوار بود؛ همبستگی بالای پایایی اعتبار میان خانواده‌ها و فرهنگ‌ها را خودبه‌خود ثابت نمی‌کند. نویسندگان در ص. ۶۴–۶۵ هشدار دادند مشاهده کوتاه ممکن است گمراه‌کننده باشد و سنجش زودرس «قدرت» دلبستگی نامناسب است. راهنمای هم‌زمان مستقل NAPS 00762 شناسایی اما بازیابی نشده؛ بنابراین مقاله نمره تشخیصی جهانی یا طبقه‌بندی استاندارد قابل کاربرد برای همه کودکان را اثبات نمی‌کند. Opie و همکاران (۲۰۲۱) ثبات گروهی محدود یافتند: ایمن/ناایمن r = 0.28 (فاصله اطمینان ۹۵٪: 0.21–0.35)، چهار دسته κ = 0.23 (فاصله اطمینان ۹۵٪: 0.17–0.29)، همراه نشانه‌های سوگیری انتشار. این پیش‌آگهی مطمئن فردی نیست. راهنمای واترز ۲۰۰۲ (ص. ۱ و ۱۱) اجازه می‌دهد مشاهده با ثبت یا روش مختل یا ناکافی بدون طبقه‌بندی بماند؛ تصمیم نباید بر یک پاسخ تکیه کند. دسته D (دلبستگی آشفته) صریحاً افزوده بعدی است، نه بخشی از نظام اصلی A/B/C. این توضیح روش‌شناختی بعدی و گزیده هم‌نویسنده است، نه بازسازی NAPS 00762 یا دلیل تشخیص فردی. بالبی (۱۹۵۸، ص. ۳۶۵–۳۶۶) تأکید داشت مدل کردارشناختی پیشنهاد نیازمند آزمون است. تک‌محوری توصیفی بود، نه توضیح علّی (ص. ۳۷۰). فرضیه‌های تاریخی درباره مراقب ترجیحی ثابت نمی‌کنند کودک تنها به مادر زیستی دلبسته می‌شود یا محل زندگی و تماس را می‌توان با یک آزمون تعیین کرد.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "یادگیری اجتماعی و خودکارآمدی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش‌های الگوبرداری بندورا در ۱۹۶۱ تقلید کودکان از الگوهای بزرگسال مشخص را در شرایط محدود بررسی کردند. خودکارآمدی بعداً سازه نظری مستقلی (۱۹۷۷) شد که به سنجش خاص تکلیف نیاز دارد؛ این دو مشارکت یک آزمایش نیستند.",
+      "limit": "یافته آزمایشگاه درباره تقلید نشان نمی‌دهد کودکان در همه زمینه‌ها خودکار رفتار مشاهده‌شده را تکرار می‌کنند. خودکارآمدی به تکلیف، تجربه و زمینه وابسته است، نه صفت کلی شخصیت.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظریه خودتعیین‌گری",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش‌های دسی در ۱۹۷۱ شرایط پاداش تکالیف خاص را مقایسه کردند. توسعه نظری، پرسش‌نامه و فراتحلیل‌های بعدی انواع انگیزش، حمایت ادراک‌شده نیازهای روانی و پیامدهای آموزشی را بررسی می‌کنند. هم‌تغییری در فراتحلیل خودبه‌خود اثر علّی در کلاس خاص را ثابت نمی‌کند.",
+      "limit": "خودمختاری احساس مالکیت اعمال است، نه نبود هدایت معلم یا قواعد. نظریه نمی‌گوید همه پاداش‌ها زیان‌آور یا همه دانش‌آموزان یکسان‌اند. پیش از انتقال نتایج باید سنجش انگیزش، محیط یادگیری، رشد، زمینه و تبیین رقیب را در نظر گرفت.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "حافظه، بازیابی و تمرین فاصله‌دار",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ابینگهاوس آزمایش نظام‌مند حافظه را توسعه داد. رودیگر و کارپیک (۲۰۰۶) بازخوانی را با آزمون بازیابی پیش از ارزیابی در زمان‌های متفاوت مقایسه کردند. سپدا و همکاران (۲۰۰۶) تمرین فاصله‌دار را در ترکیب کمی بررسی کردند. آزمایش، ترکیب پژوهش و انتقال به کلاس الزامات شواهد متفاوت دارند.",
+      "limit": "عملکرد خوب بلافاصله پس از تمرین به معنی نگهداری بلندمدت نیست. اثر بازیابی با تکلیف، دانش قبلی، بازخورد و زمان ارزیابی بعدی تغییر می‌کند. فاصله بهینه جهانی برای تمرین وجود ندارد. آزمایش متن یا واژه خودبه‌خود به تمام مهارت‌ها یا توانایی دانش‌آموزان تعمیم نمی‌یابد.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "رشد هویت – اریکسون و مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مارسیا (۱۹۶۶) با ۸۶ دانشجوی مرد جداگانه مصاحبه و پاسخ‌ها را با معیار بحران/کاوش و تعهد دسته‌بندی کرد. رابطه با تکالیف، اهداف و نگرش‌ها را بررسی کرد؛ نمونه قانون کلی جنسیت، فرهنگ یا زندگی را پشتیبانی نمی‌کند. اثر اریکسون ترکیب نظری و تاریخی است، نه آزمایش طولی. مرورهای جدید مطالعات پیگیری و فرایندهای پایدار و متغیر هویت را ترکیب می‌کنند.",
+      "limit": "وضعیت هویت تشخیص، تیپ شخصیت یا برچسب مادام‌العمر نیست. نمونه مارسیا محدود و سنجه‌های اولیه شامل حرفه و ایدئولوژی بود، نه همه هویت. فرهنگ، نقش، روابط و رویدادهای زندگی مسیر را تغییر می‌دهند؛ مراحل اریکسون نباید جدول زمانی ثابت برای همه تلقی شود.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظریه هویت اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش گروه حداقلی بررسی می‌کند دسته‌بندی دلخواه چگونه توزیع پاداش درون‌گروه و برون‌گروه را تغییر می‌دهد. مطالعه میدانی و پرسش‌نامه همانندسازی و هنجار در موقعیت‌های دیگر را می‌آزمایند؛ تعمیم نیازمند بررسی تجربی مستقل است.",
+      "limit": "اثر گروه به زمینه وابسته است و نظریه فرایند گروهی کلیشه درباره فرد را توجیه نمی‌کند.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "همنوایی و نفوذ اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "آزمایش‌های نوع اش پاسخ در برابر اکثریت هم‌نظر را می‌سنجند. باند و اسمیت (۱۹۹۶) ۱۳۳ مجموعه تکلیف قابل مقایسه از ۱۷ کشور را ترکیب و تفاوت زمانی و فرهنگی را بررسی کردند؛ اینها همه انواع اطاعت یا نفوذ اجتماعی نیستند.",
+      "limit": "نتایج کلاسیک اش نرخ جهانی ثابت همنوایی نیست. فراتحلیل تکالیف اش تفاوت کشورها و دوره‌ها را نشان می‌دهد؛ یافته گروهی فرد را توصیف نمی‌کند.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنهایی و تعلق – وایس، بامیستر و لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "وایس تحلیل رابطه‌ای و جامعه‌شناختی را برای توصیف انواع انزوا ترکیب کرد. بامیستر و لیری نتایج حوزه‌های متعدد را در مرور نظری، نه یک آزمایش جهانی، ارزیابی کردند. پژوهش جدید تنهایی ذهنی، اندازه شبکه، حمایت و کیفیت رابطه را جدا می‌سنجد. پژوهش مداخله باید تغییر تجربه را فراتر از مشارکت صرف بررسی کند.",
+      "limit": "تعداد دوست به‌تنهایی تجربه تعلق را نشان نمی‌دهد. فرهنگ، انتظار، صورت‌بندی پرسش و زمان بر سنجه اجتماعی اثر دارند. رابطه تنهایی و سلامت خودکار به علت واحد نسبت داده نمی‌شود و سود مکان ملاقات برای همه بدون ارزیابی مفروض نیست. خلوت، حالت چهره یا عکس تنهایی را ثابت نمی‌کند.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "انگ اجتماعی – گافمن، لینک و فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "کتاب گافمن (۱۹۶۳) تحلیل جامعه‌شناختی و تفسیری تعامل و دسته‌بندی بود، نه آزمایش کنترل‌شده. لینک و فیلن (۲۰۰۱) پژوهش‌ها را مرور و مدل مفهومی را دقیق کردند. پژوهش بعدی انگ ساختاری نگرش، تبعیض و قواعد را جدا تحلیل می‌کند. این داده‌ها نباید مخلوط شوند و مدل با سنجه و زمینه مشخص آزموده می‌شود.",
+      "limit": "چارچوب نظری اثبات نمی‌کند هر کلیشه به تبعیض واقعی می‌انجامد یا شخص انگ را درونی کرده است. تشخیص ممکن است دسترسی به کمک و هم‌زمان باور منفی ایجاد کند؛ زمینه تعیین‌کننده است. انگ معادل تشخیص، انحراف اجتماعی یا هر اختلاف نظر نیست و الگوی گروهی خودکار به فرد منتقل نمی‌شود.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "بحران‌های جمعی – از لیندمان تا پژوهش‌های ۲۲ ژوئیه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تحلیل سند تاریخی رویداد ثبت‌شده، ارزیابی معاصر و خاطره بعدی را جدا می‌کند. مطالعه طولی مصاحبه و سنجه در زمان‌های مختلف را مقایسه می‌کند؛ نمونه باید بر اساس نرخ پاسخ، ریزش، مقیاس و افراد واقعی توصیف شود. هابفول و همکاران (۲۰۰۷) پنج اصل را بر ترکیب پژوهش و اجماع بین‌المللی متخصصان، نه یک آزمایش تصادفی اثبات‌کننده همه مداخله‌ها، بنا کردند. پژوهش NKVTS درباره اوتویا الگوهای گروهی، نه تشخیص فردی را بررسی می‌کند.",
+      "limit": "مشاهدات ۱۹۴۴ لیندمان مدل جهانی همه مسیرهای آسیب نیست. افراد متأثر از یک رویداد ممکن است تجربه بسیار متفاوتی داشته باشند؛ میانگین یا درصد پیش‌آگهی فرد نیست. یادمان، آرشیو خبر و روایت اسناد تاریخی‌اند، نه سنجه بالینی. دسترسی به خدمات معادل رفع نیاز و نبود کمک دلیل نبود رنج نیست.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "تاب‌آوری و عوامل محافظتی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "همگروه طولی کائوآی ورنر و اسمیت با ۶۹۸ کودک متولد ۱۹۵۵ آغاز شد. مطالعه پیشین ورنر، بیرمن و همکاران (۱۹۶۸) ۸۶۶ کودک ده‌ساله را تحلیل کرد؛ طبق خلاصه ناشر شامل متولدین ۱۹۵۵ و نمونه مستقل ۱۹۵۶ بود. بنابراین نمونه تحلیلی متفاوت از همگروه اصلی ۶۹۸ نفری است. ورنر در گزارش معاصر ۱۹۸۹ (Scientific American، ص. ۱۰۶) ۲٬۲۰۳ بارداری ثبت‌شده ۱۹۵۴–۱۹۵۶، ۲۴۰ مرگ جنین و ۱٬۹۶۳ تولد زنده سه سال را جدا می‌کند؛ ۶۹۸ فقط متولدین ۱۹۵۵ است. در ص. ۱۱۰ گزارش می‌کند جست‌وجوی آغازشده در ۱۹۸۵ به یافتن ۵۴۵ عضو از جمله ۶۲ نفر از ۷۲ کودک پرخطر قبلاً تاب‌آور انجامید. ورنر (۱۹۹۳، ص. ۵۰۴–۵۰۷) ۲۰۱ کودک گروه پرخطر تعریف‌شده را توصیف می‌کند که ۷۲ نفر مسیر مطلوب رشد داشتند. پیگیری از تولد تا سنین ۱، ۲، ۱۰، ۱۸ و ۳۲ با مصاحبه نیمه‌ساختاریافته بزرگسالان و سوابق عمومی انجام شد. ورنر (۱۹۹۳، ص. ۵۰۵–۵۰۶) سازگاری بزرگسالی را با ارزیابی شرکت‌کنندگان از کار، روابط و بهزیستی و سوابق جامعه عملیاتی کرد. این سنجه مرکب تاریخی است، نه مقیاس جهانی تاب‌آوری. ورنر (۱۹۹۳، ص. ۵۰۸–۵۱۰) تحلیل مسیر متغیر نهفته روابط شرایط اولیه، حمایت و سازگاری را شرح می‌دهد. به Lohmöller (1984) از سنت PLS مدل‌سازی متغیر نهفته ارجاع می‌دهد؛ خانواده روش مشخص است، نه برآوردگر، سنجه‌های کنترل یا پارامترهای واقعی مدل کائوآی. کتاب ۱۹۸۲ نتایج ۳۲ سالگی را پوشش نمی‌دهد؛ نمودارهای تفصیلی به ورنر و اسمیت (۱۹۹۲) ارجاع دارند. Cornell University Press تعداد ۵۰۵ نفر را در بررسی بزرگسالی کتاب ۱۹۹۲ توصیف می‌کند؛ این الزاماً شمار بازماندگان یا مصاحبه‌شدگان هر ارزیابی نیست. مطالعه مشاهده‌ای است، نه کارآزمایی مداخله تصادفی. در مقابل Zalta و همکاران (۲۰۲۱) رابطه حمایت و اختلال استرس پس از سانحه در بزرگسالان مواجه با آسیب را بررسی می‌کنند.",
+      "limit": "در کائوآی ۶۹۸ همگروه تولد ۱۹۵۵ است (تحلیل ده‌سالگی ۱۹۶۸ شامل ۸۶۶ کودک از ۱۹۵۵ و نمونه ۱۹۵۶)، ۲۰۱ گروه پرخطر تعریف‌شده و ۷۲ کودک تاب‌آور در همان گروه‌اند؛ ۷۲/۶۹۸ نسبت کودکان تاب‌آور مطالعه نیست. ورنر (۱۹۹۳) داده پیگیری بزرگسالی را برای ۸۸٪ گروه پرخطر تاب‌آور، ۹۰٪ مادران نوجوان و ۸۰٪ جوانان پرخطر با مشکلات جدی پیشین گزارش کرد؛ درصدهای زیرگروه‌اند نه پیگیری کامل همگروه. تحلیل مسیر مشاهده‌ای است و اثر علّی حمایت، خلق‌وخو یا مدرسه را جدا نمی‌کند. بدون متن کامل پیوست I ورنر و اسمیت (۱۹۹۲)، اجرای PLS، برازش و انتخاب مدل، مدیریت داده مفقود یا ضرایب مسیر تأیید نمی‌شود. ورنر (۱۹۹۳، ص. ۵۱۳–۵۱۴) تأکید داشت مسیرها پیامد مداخلات ارزیابی‌شده نیستند و شرایط فرهنگی کودکی تعمیم را محدود می‌کنند. ریزش، معیار خطر و پیامد و مخدوش‌کننده‌ها باید بررسی شوند. معیارهای سازگاری موفق بزرگسالی، تخلفات ثبت‌شده، عدم انجام تعهد حمایت مالی، مشکلات مصرف مواد و اختلال روانی را نیز پیامد منفی محسوب می‌کردند (ورنر ۱۹۹۳، ص. ۵۰۶). اعتبار این شاخص‌ها متفاوت و متأثر از نهاد و ارزش تاریخی است و برای تشخیص، رتبه‌بندی یا پیش‌بینی تاب‌آوری فرد مناسب نیستند. توصیف ناشر ۱۹۹۲ تعداد ۵۰۵ بزرگسال را می‌دهد؛ فهرست National Library of Medicine عدد ۶۱۴ را تولد می‌نامد، در حالی که مقاله اصلی ۱۹۹۳ از ۶۹۸ تولد خبر می‌دهد. پایان‌نامه‌های ثانویه ۶۱۴ بازمانده و ۵۰۵ پیگیری‌شده را توصیف کرده‌اند، اما فصل روش اصلی تأیید نکرده است. از اعداد نرخ کلی نگهداری یا شمار مرگ قابل تعیین نیست. گزارش خود ورنر (۱۹۸۹، ص. ۱۱۰) ۵۴۵ فرد یافت‌شده در پیگیری پیشین بزرگسالی را ذکر می‌کند؛ الزاماً همان ۵۰۵ تحلیل ۱۹۹۲ نیست و حساب کامل ریزش نمی‌دهد. Zalta و همکاران (۲۰۲۱): حمایت/PTSD در بزرگسالان r = −0.27 مقطعی و −0.25 طولی، با ناهمگونی بالا؛ نه شاهد علّی تاب‌آوری کودکان.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "ایمنی پس از بحران – هابفول و کمک‌های اولیه روان‌شناختی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "پژوهش خدمات می‌تواند خطر جسمی واقعی، ایمنی خودگزارش‌شده، پیش‌بینی‌پذیری اطلاعات و کمک دریافت‌شده را جدا کند. سنجه‌ها مستقل بررسی می‌شوند. چارچوب هابفول ۲۰۰۷ بر مرور و اجماع اصول عمومی، نه آزمایش تصادفی هر اصل، استوار است. راهنمای سازمان جهانی بهداشت ۲۰۱۱ توصیه عملی هنجاری است؛ پژوهش NKVTS پس از ۲۲ ژوئیه تماس پیش‌دستانه و نیاز برآورده‌نشده را گزارش می‌کند.",
+      "limit": "ارتباط محترمانه جای ایمنی واقعی و خدمات در دسترس را نمی‌گیرد. ممکن است خطر مشاهده‌شده کم شود ولی فرد ناامن بماند یا برعکس. کمک اولیه روان‌شناختی با مواجهه‌درمانی آسیب، بازگویی اجباری حادثه یا تشخیص فردی یکی نیست. راهنما اثربخشی مداخله مشخص برای همه را ثابت نمی‌کند.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "خشونت و دشواری – کنترل اجباری و مواجهه مستمر",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "پژوهشگر رویداد تاریخ‌دار، الگوهای تکرارشونده احتمالی، شرایط امنیت و خدمات را جداگانه مستند می‌کند. کتاب ۲۰۰۷ استارک اثر نظری و تجربی تحلیل مورد و نهاد است؛ چارچوب آن قاعده اثبات خودکار فردی نیست. NKVTS خشونت مستمر را با مطالعات سلامت و کیفیت زندگی می‌کاود و منابع سازمان جهانی بهداشت دشواری را در زمینه گسترده امنیت و خدمات قرار می‌دهند. تحلیل الگو نیازمند منبع مستند و توجه به تبیین جایگزین است.",
+      "limit": "کنترل اجباری مجوز اعلام فرد مشخص به‌عنوان مرتکب نیست و نبود یک نوع جراحت نبود دیگر آسیب‌ها را ثابت نمی‌کند. سکوت، گوش‌به‌زنگی و خشم رفتارهای غیراختصاصی‌اند و مواجهه، تشخیص یا مسئولیت را اثبات نمی‌کنند. تحلیل سلامت روان جای حفاظت فوری، تحقیق یا ارزیابی حقوقی شواهد را نمی‌گیرد. واکنش یا پیش‌آگهی همه آسیب‌دیدگان یکسان نیست.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "سوگ – از مدل‌های مرحله‌ای تا مدل فرایند دوگانه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "کتاب کوبلر راس ۱۹۶۹ حاصل گفت‌وگوی کیفی و مهم تاریخی است، نه اثبات زمان‌بندی همگانی سوگ. استروبه و شوت (۱۹۹۹) مدل نظری را با مرور پژوهش فقدان و سازگاری پیشنهاد کردند؛ آثار بعدی یافته‌های موافق و مخالف را بررسی کردند. پیگیری زمانی، پژوهش فرهنگی و تمایز سوگ فقدان از واکنش آسیب برای آزمون مدل لازم است.",
+      "limit": "مدل دوگانه ثابت نمی‌کند همه باید به شیوه مشخصی نوسان کنند. واکنش با رابطه، فرهنگ و شرایط فقدان متفاوت است. سوگ عادی خودبه‌خود اختلال روانی نیست؛ دشواری شدید پایدار نیاز به ارزیابی بالینی مستقل دارد. سناریوی آموزشی برای قضاوت یا دسته‌بندی سوگوار واقعی نیست.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "درمان شناختی و درمان شناختی‌رفتاری",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "بک (۱۹۶۳) ۵۰ بیمار افسرده (۱۶ مرد و ۳۴ زن، ۱۸–۴۸ سال) را با ۳۱ بیمار روان‌پزشکی غیرافسرده مقایسه کرد. اطلاعات عمدتاً از یادداشت دست‌نویس خودش هنگام روان‌درمانی و روان‌کاوی، شامل گزارش گذشته‌نگر بیماران، بود. این مطالعه مشاهده‌ای بالینی بود نه کارآزمایی درمان تصادفی. کواچ و همکاران (۱۹۸۱) ۴۴ بزرگسال افسرده دریافت‌کننده درمان شناختی یا ایمی‌پرامین طی ۱۲ هفته را بررسی کردند؛ ۳۵ تکمیل‌کننده پروتکل در پیگیری طبیعی یک‌ساله شرکت کردند. Cuijpers و همکاران (۲۰۲۳) ۴۰۹ کارآزمایی تصادفی افسردگی را تحلیل کردند. مطالعه اصلی مستقل راش، کواچ، بک، وایسنبورگر و هولون (۱۹۸۱، Journal of Affective Disorders 3:221–229) ۳۵ بیمار درمان شناختی یا ایمی‌پرامین را بررسی کرد. تحلیل پانل با تأخیر متقاطع ترتیب زمانی تغییر خودپنداره، ناامیدی، خلق، انگیزش و نشانه‌های جسمانی طی هفته‌های درمان ۱–۴ را سنجید. این تحلیل سازوکار احتمالی حین درمان است، نه طرح پیگیری طبیعی یک‌ساله کواچ و همکاران. مقاله اصلی ۱۹۷۷ راش، بک، کواچ و هولون در Cognitive Therapy and Research 1(1):17–37 تعداد ۴۱ نفر با تخصیص ۱۹/۲۲ را گزارش کرد. در پذیرش ۱۱۰ متقاضی به‌طور کامل ارزیابی و ۴۱ وارد شدند (ص. ۲۲–۲۳). تخصیص تصادفی توصیف شده اما با دسترسی درمانگر محدود و پیش از ارزیابی کامل بالینی انجام شد (ص. ۲۳). ارزیابان از نوع درمان آگاه بودند؛ شدت تماس متفاوت بود (حداکثر ۲۰ جلسه شناختی ۵۰ دقیقه‌ای در مقابل حداکثر ۱۲ مشاوره دارویی حدود ۲۰ دقیقه، ص. ۲۴). مقاله اصلی (۱۹۷۷، ص. ۲۵) نشان می‌دهد ۱۸ از ۱۹ شناختی و ۱۴ از ۲۲ ایمی‌پرامین درمان را تکمیل کردند؛ مجموع ۳۲. خلاصه ناشر کواچ (۱۹۸۱) ۴۴ آغازکننده و ۳۵ تکمیل‌کننده را در پیگیری یک‌ساله ذکر می‌کند. نمونه‌های ۴۱/۳۲ و ۴۴/۳۵ بدون پیوند مستند استخدام و حذف دقیقاً یکسان تلقی نمی‌شوند. راش، بک، کواچ، وایسنبورگر و هولون (۱۹۸۲، American Journal of Psychiatry 139:862–866) در خلاصه اصلی مقایسه درمان شناختی و ایمی‌پرامین برای ۳۵ بیمار افسردگی تک‌قطبی بدون روان‌پریشی طی حدود ۱۱ هفته با پیامدهای اصلی ناامیدی و خودپنداره را گزارش کردند. این سومین انتشار تحلیلی همان گروه پژوهشی است، متمایز از مطالعات ۱۹۸۱ درباره پیگیری و ترتیب نشانه‌ها. در اصل ۱۹۷۷ تکمیل‌کنندگان شناختی به‌طور متوسط ۱۵٫۳ جلسه طی ۱۰٫۹۰ هفته و تکمیل‌کنندگان دارویی ۱۰٫۸۶ هفته با مشاوره کوتاه‌تر هفتگی داشتند. پروتکل تاریخی ایمی‌پرامین افزایش و سپس کاهش تدریجی دوز در دو هفته پایانی را تعیین کرده بود (ص. ۲۴)؛ برنامه دوز است نه دوز مشاهده‌شده فردی یا توصیه تجویز. جلسات شناختی ثبت، درمانگران هفتگی نظارت و نمونه ضبط‌ها مستقل برای پایبندی به راهنما بررسی شدند (ص. ۲۵)؛ اینها جای ارزیابی پیامد با کورسازی را نمی‌گیرند.",
+      "limit": "نمونه بالینی بک (۱۹۶۳) از نظر اجتماعی محدود، عمدتاً بیماران روان‌درمانی طبقات متوسط و بالا بود. نویسنده خطر سوگیری و تأثیر در یادداشت‌های دست‌نویس را پذیرفت؛ تفاوت محتوای فکر اثبات نکرد فکر علت افسردگی است. Cuijpers و همکاران (۲۰۲۳) اثر درمان شناختی‌رفتاری در افسردگی نسبت به کنترل g = 0.79، ناهمگونی بالا I² = 85%، اثر کمتر در مطالعات کم‌خطر سوگیری g = 0.60 و پس از اصلاح سوگیری انتشار g = 0.47 یافتند. تفاوت با دیگر روان‌درمانی‌ها بسیار کوچک g = 0.06، در تحلیل اصلی معنادار ولی در بیشتر تحلیل‌های حساسیت نامقاوم بود. در کارآزمایی کوچک کواچ (۱۹۸۱) تنها ۳۵ از ۴۴ وارد پیگیری یک‌ساله شدند؛ یک تفاوت خودگزارشی معنادار بود، سایر تفاوت‌های بین‌گروهی نبودند. هیچ‌کدام اثربخشی جهانی یا درمان ارائه‌شده در History Go را اثبات نمی‌کند. راش و همکاران (۱۹۸۱) گزارش کردند تغییر ناامیدی، خودپنداره و خلق معمولاً پیش از تغییر انگیزش و نشانه‌های جسمانی در درمان شناختی رخ می‌دهد. آن را سازگار با فرضیه سازوکار شناختی نه اثبات آن دانستند و کنترل دارونما یا فهرست انتظار خواستند. مطالعه راش و پیگیری یک‌ساله کواچ هر دو ۳۵ نفر ذکر می‌کنند؛ بدون متن کامل و جدول جریان جذب نمی‌توان یکسان بودن زیرنمونه را تعیین کرد. در ۱۹۷۷ یک نفر از ۱۹ شناختی و هشت نفر از ۲۲ دارویی انصراف دادند؛ تفاوت نمره افسردگی باید با ریزش متفاوت، ارزیابی غیرکور و تماس نابرابر تفسیر شود. نویسندگان در ص. ۳۲–۳۵ این سوگیری‌ها را بررسی کردند. مقاله N=41 و کواچ (۱۹۸۱) N=44 در آغاز گروه بعدی را گزارش می‌کنند؛ یکسان بودن نمونه کامل جذب مستند نیست و اختلاف خودکار سه بیمار جدید یا ریزش مشخص نیست. هر دو گزارش اختلاف نه نفر بین شروع و تکمیل دارند، اما علت انصراف یا هویت یکسان را ثابت نمی‌کند. در ۱۹۷۷ تکمیل‌کنندگان گروه‌ها ۱۸ و ۱۴ بودند؛ تعداد گروهی شروع و تکمیل ۱۹۸۱ از خلاصه ناشر قابل تأیید نیست. خلاصه اصلی ۱۹۸۲ بهبود بیشتر ناامیدی و گسترده‌تر خودپنداره با درمان شناختی را گزارش می‌کند. با وجود N=35 مشترک دو مقاله ۱۹۸۱، همپوشانی بیماران نامعلوم است. تعداد گروهی، گزینش، پراکندگی پیامد، مدیریت ریزش و مدل سنجش در متن کامل بررسی نشده‌اند؛ تفاوت آماری ثابت نمی‌کند تغییر فکر سازوکار علّی منفرد بوده است. راش و همکاران (۱۹۷۷) آخرین نمره افسردگی ثبت‌شده را برای انصراف زودهنگام در تحلیل نهایی به کار بردند، در حالی که تعداد سنجش معتبر بین مقیاس‌ها متفاوت بود. ۳۸ فرد در پیگیری حدود سه و شش ماه گزارش شدند؛ متمایز از ۳۲ تکمیل‌کننده و نمونه‌های بعدی ۳۵ نفره. در اصل ۱۹۷۷ قطع ایمی‌پرامین با بخش آخر ارزیابی ۱۲ هفته‌ای هم‌زمان شد. در ص. ۲۷ پژوهشگران افزایش میانگین BDI گروه دارویی به میزان ۲٫۴۳ بین هفته ۱۰ و ۱۲، عمدتاً به‌دلیل یک مورد وخامت، را ذکر کردند و درباره اثر کاهش دوز پرسیدند. این عدم قطعیت مشخص مقایسه است نه شاهد علت بودن کاهش دوز. نظارت و ثبت مبتنی بر راهنما تا حدی یکپارچگی درمان را پشتیبانی می‌کند اما نابرابری تماس، نبود کورسازی و ریزش متفاوت را حذف نمی‌کند.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ],
+      "translation_note": "شرح برنامه تاریخی دوز به‌صورت خلاصه و نه دستور تجویز ارائه شده است؛ برای جزئیات به منبع اصلی مراجعه شود."
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "تاریخ نهادی روان‌پزشکی – گاوستاد، دیکمارک و ویندرِن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تاریخ معماری، متون حقوقی، آرشیو، اشیای موزه و منابع تاریخ‌دار نهاد را در بستر خود بررسی می‌کنند. Oslo byleksikon افتتاح گاوستاد در ۱۸۵۵، موزه دیکمارک فعالیت از ۱۹۰۵ و تاریخ ویندرن آموزش دانشگاهی از ۱۹۲۶ را مستند می‌کنند. راهنمای سازمان جهانی بهداشت توصیه هنجاری سازمان‌دهی است، نه شاهد تجربی اثر همه اصلاحات. آرشیو نهاد باید با دید بیمار و پژوهش مستقل تکمیل شود.",
+      "limit": "ساختمان یا قانون طرح و مقررات را نشان می‌دهد، نه لزوماً رفتار با هر بیمار یا تجربه او. درمان تاریخی معیار امروز نیست. حقوق قانونی را می‌توان آموزش داد بدون قضاوت قانونی درباره اقدام اجباری خاص. مدل تاریخی نهادی تشخیص یا نسبت دادن تجربه مشخص بدون سند را مجاز نمی‌کند.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "مدل زیستی‌روانی‌اجتماعی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "ارزیابی میان‌رشته‌ای و مطالعات متغیرهای مشخص زیستی، روانی و اجتماعی؛ چارچوب باید پیش از بررسی تجربی به فرضیه آزمون‌پذیر تبدیل شود.",
+      "limit": "مقاله اصلی انگل در ۱۹۷۷ چارچوب پژوهش و بالینی یکپارچه پیشنهاد می‌کند، نه توزیع علّی اثبات‌شده عوامل زیستی، روانی و اجتماعی. هر ادعای درمانی یا علّی مشخص به داده و آزمون تعریف‌شده نیاز دارد.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "درمان و مراقبت – از روابط پرستاری تا خدمات هماهنگ",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تاریخ رشته نظریه پپلاو ۱۹۵۲، مقاله برنامه‌ای انگل ۱۹۷۷ و سازمان خدمات بعدی را مقایسه می‌کند. مطالعات عمل واقعی باید ارائه‌دهنده و نوع کمک، تداوم، اختلال همکاری، تجربه بیمار و پیامد قابل سنجش را تعیین کنند. راهنما و مسیر ملی چارچوب توصیه‌شده‌اند، نه مطالعات تصادفی پیامد همه مراقبت‌ها.",
+      "limit": "نظریه پرستاری علت اثبات‌شده بهبود همه بیماران نیست. درمان و مراقبت همپوشان ولی متفاوت‌اند و نیت خوب کیفیت را ثابت نمی‌کند. وظیفه قانونی، عمل حرفه‌ای و کرامت تجربه‌شده جداگانه ارزیابی می‌شوند. کارت توصیه درمانی فردی یا حکم قانونی اجبار نیست.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "مداخله در بحران – از لیندمان و کاپلان تا خدمات نوین بحران",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تاریخ انتشار اصلی و نوع دانش مقایسه می‌شوند: مشاهده بالینی لیندمان، برنامه حرفه‌ای کاپلان، ترکیب و اجماع متخصصان هابفول و راهنمای هنجاری سازمان جهانی بهداشت. ارزیابی خدمات به داده مستقل درباره ایمنی، دسترسی، رضایت، کمک واقعی، ارجاع، ریزش و مسیر زمانی نیاز دارد. توصیف تماس، تریاژ فردی نیست.",
+      "limit": "مفهوم بحران یا اصل منتشرشده تشخیص فردی یا قاعده نیاز همه نیست. پردازش هیجانی استاندارد اجباری معادل کمک اولیه روان‌شناختی نیست. شاخص تماس کوتاه‌مدت اثر بلندمدت را ثابت نمی‌کند. راهنما هنجاری است و جای مهارت بالینی، خدمات محلی یا مطالعه اثربخشی قابل بررسی را نمی‌گیرد.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "نقش بیمار و مشارکت – از نقش بیمار تا تصمیم‌گیری مشترک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "تحلیل نقش پارسونز و آثار مفهومی چارلز و همکاران به‌عنوان مدل تاریخی، هنجاری و جامعه‌شناختی بررسی می‌شوند. مصاحبه کیفی تجربه بیمار را روشن، مطالعه پرونده مراحل تصمیم را ثبت و پرسش‌نامه الگوها را بررسی می‌کند. ادعای اثر مشارکت بر پیامد درمان نیازمند طرح مستقل با توجه به گزینش و تبیین‌های جایگزین است.",
+      "limit": "نقش بیمار پارسونز آرمان اجتماعی و حرفه‌ای خاصی بود، نه همه بیماران و فرهنگ‌ها. مدل ۱۹۹۷ در زمینه تصمیم پزشکی توسعه یافت و خودکار مطالعه پیامد سلامت روان نیست. مشارکت ادراک‌شده، قدرت واقعی تصمیم و حق رسمی سه موضوع متفاوت‌اند. کارت توان رضایت یا نیاز فردی را تعیین نمی‌کند.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "اتحاد درمانی – راجرز، بوردین و رابطه درمانی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "مقاله راجرز ۱۹۵۷ صورت‌بندی نظری است نه آزمون تصادفی شش شرط. بوردین (۱۹۷۹) چارچوب مفهومی می‌دهد. فلوکیگر و همکاران (۲۰۱۸) ۲۹۵ مطالعه مستقل با بیش از ۳۰٬۰۰۰ بیمار را ترکیب و همبستگی مثبت اتحاد و پیامد یافتند. ارزیابی طولی و کنترل بهبود اولیه برای بررسی توالی زمانی لازم است. اطلاعات نروژ درباره درمان اینترنتی هدایت‌شده نوع خدمت را توصیف می‌کند، نه کیفیت رابطه تجربه‌شده فرد.",
+      "limit": "رابطه اتحاد و پیامد عمدتاً همبستگی است و علت بودن اتحاد به‌تنهایی را ثابت نمی‌کند. بهبود اولیه ممکن است نمره اتحاد را تغییر دهد. تنوع سنجه و قالب درمان ناهمگونی می‌آورد. چیدمان، تماس تصویری یا مشاهده بدون دیدگاه طرفین کیفیت رابطه خاص را تعیین نمی‌کند. کارت درمانگر یا بیمار مشخص را ارزیابی نمی‌کند.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

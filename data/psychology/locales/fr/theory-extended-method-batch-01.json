@@ -1,0 +1,568 @@
+{
+  "locale": "fr",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_method_and_limit",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "Classification diagnostique – Kraepelin, DSM et CIM",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les historiens de la discipline analysent les éditions des classifications, les définitions datées, le contexte des dossiers cliniques et les justifications publiées des révisions. La recherche clinique étudie l’accord entre évaluateurs indépendamment de la validité de ce qui est évalué. Les exigences cliniques de la CIM-11 de l’OMS concernent l’évaluation par des professionnels qualifiés, et non un outil permettant de tirer rapidement des conclusions sur des personnes dans une application ou une situation pédagogique.",
+      "limit": "Un code diagnostique ne démontre ni une cause biologique particulière ni une frontière naturelle entre les personnes. Un accord élevé entre évaluateurs n’équivaut pas à la validité. Une photographie, un événement isolé ou un bref exercice pédagogique ne contiennent pas les informations nécessaires au diagnostic clinique. Les modifications historiques des catégories doivent être datées avant toute comparaison.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "Psychanalyse",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Breuer et Freud fondaient leurs premières analyses sur une sélection de cas cliniques et leur interprétation, sans randomisation ni groupes témoins indépendants. Dans la préface de leur ouvrage original, ils expliquaient que les risques d’identification des patients influaient sur le choix des cas publiables. Les traitements psychodynamiques contemporains sont en revanche étudiés au moyen d’essais cliniques et de revues systématiques ; leurs résultats ne constituent pas un test direct des hypothèses historiques de Freud sur les mécanismes.",
+      "limit": "Dans la préface de Studien über Hysterie (1895), Breuer et Freud expliquaient que les cas provenaient de leur pratique privée et que des considérations éthiques liées à la reconnaissance des patients empêchaient de publier toutes les observations jugées importantes. Cela limite la représentativité de la sélection et la vérification indépendante. Leichsenring et ses collègues (2023) ont trouvé des données favorables à la psychothérapie psychodynamique contemporaine pour certains troubles chez l’adulte, tout en signalant des essais anciens ou fragiles et des groupes diagnostiques hétérogènes. L’efficacité thérapeutique ne confirme pas les interprétations freudiennes originales des rêves et des conflits.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "Béhaviorisme et apprentissage opérant",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Expériences contrôlées sur l’apprentissage, observation systématique et mesure de la fréquence des comportements.",
+      "limit": "Les principes expérimentaux de l’apprentissage peuvent décrire le comportement dans certaines conditions, mais ne renseignent pas à eux seuls sur l’ensemble de l’expérience subjective, des prédispositions biologiques ou du contexte social ; leur généralisation exige des recherches.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "Conscience – de James à l’espace de travail global",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Dans les expériences utilisant le masquage et des stimuli présentés brièvement, les chercheurs comparent les essais où une même information peut être rapportée et ceux où elle reste non détectée. Ils enregistrent les réponses, leur exactitude, les temps de réaction et les signaux neuronaux pour tester les hypothèses sur l’accès conscient. L’ouvrage de Baars de 1988 formule une théorie, tandis que Dehaene et Changeux synthétisent ensuite des résultats expérimentaux et neurophysiologiques. Ni les déclarations des participants ni les images de l’activité cérébrale ne doivent être confondues avec une explication complète de l’expérience subjective.",
+      "limit": "Le rapport d’une information nécessite de l’attention, du langage ou une action et ne peut être assimilé automatiquement à toute expérience consciente. La théorie de l’espace de travail global est en concurrence avec d’autres théories de la conscience ; des résultats obtenus dans certaines tâches de laboratoire ne déterminent pas quelle théorie explique tous les états de conscience. L’absence de réponse ou une mesure isolée ne suffit pas pour affirmer qu’une personne est dépourvue d’expérience subjective.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psychologie cognitive",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Expériences sur les temps de réaction, tâches de mémoire et d’attention, et confrontation de modèles explicites des processus aux données ; les représentations mentales sont des entités théoriques étudiées indirectement.",
+      "limit": "L’adéquation d’un modèle à une tâche expérimentale ne prouve pas qu’il soit le seul mécanisme possible ni qu’il décrive l’ensemble de la pensée d’une personne. Il faut tester des tâches différentes et des modèles concurrents.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psychologie humaniste",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Analyse conceptuelle et histoire des idées, descriptions qualitatives et recherches sur les relations et la motivation. Les conditions du changement thérapeutique proposées par Rogers sont des hypothèses à distinguer des études empiriques ultérieures sur les résultats.",
+      "limit": "Les six conditions de Rogers de 1957 constituent une proposition théorique sur le changement thérapeutique, non une preuve qu’elles sont toujours suffisantes. La hiérarchie des besoins de Maslow de 1943 n’établit pas non plus une succession universelle démontrée empiriquement. Des concepts comme le développement personnel doivent être opérationnalisés.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modèle des cinq facteurs (Big Five)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Analyse factorielle des descriptions de personnalité et des données de questionnaires, avec vérification de la fidélité, de la validité de construit, des différences entre informateurs et de la reproductibilité de la structure des traits dans différents échantillons.",
+      "limit": "Les traits sont des descriptions statistiques. Un score n’est pas un diagnostic et n’explique pas à lui seul le comportement dans une situation particulière.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psychométrie – de la mesure de l’intelligence à la validité de construit",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Spearman a comparé des mesures de différentes performances et étudié leurs corrélations. Cronbach (1951) a analysé les relations entre les items d’un test et montré le rapport entre l’alpha et sa structure interne ; son article développe une méthode statistique et ne valide pas expérimentalement tous les questionnaires. Cronbach et Meehl (1955) ont examiné les données empiriques nécessaires pour affirmer qu’un test mesure un construit théorique. Les normes modernes imposent de considérer l’objectif, l’échantillon, les erreurs, l’équité et les conséquences possibles.",
+      "limit": "Un alpha élevé peut être obtenu même si une échelle ne mesure pas ce qu’elle prétend mesurer ; l’alpha ne prouve pas à lui seul l’unidimensionnalité. Le facteur général de Spearman modélise les covariations et ne tranche pas les débats sur l’apprentissage, la culture, l’hérédité ou l’évaluation des aptitudes. Les réponses à un bref exercice dans une application ne permettent ni diagnostic clinique ou scolaire ni classement individuel.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Régulation émotionnelle – modèle processuel de Gross",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Gross (1998) a présenté à 120 participants des extraits de films susceptibles de susciter le dégoût. Ils devaient réévaluer la situation, dissimuler leur expression émotionnelle ou regarder sans consigne particulière. Les chercheurs ont enregistré l’expérience déclarée, les expressions observables et les réactions physiologiques. Le modèle processuel publié la même année constitue une intégration théorique de plusieurs lignes de recherche. Une brève tâche de laboratoire et un article de synthèse fournissent donc des preuves de nature différente.",
+      "limit": "La réévaluation a réduit le dégoût déclaré dans l’expérience de laboratoire ; la suppression expressive a diminué les expressions visibles, mais augmenté l’activation sympathique. Ces résultats concernent des conditions expérimentales précises et ne signifient pas que la dissimulation soit toujours nocive ni que la réévaluation soit préférable pour toutes les émotions, tous les âges et toutes les cultures. Les mesures neuronales de l’affect ne permettent pas non plus de diagnostiquer un individu ou de lire directement une émotion déterminée dans une région cérébrale.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heuristiques et biais cognitifs",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Expériences contrôlées de jugement et de décision avec des modèles normatifs définis, des valeurs d’ancrage ou des formulations alternatives ; les résultats doivent être examinés avec la fidélité des mesures et les environnements réels de décision.",
+      "limit": "Les effets d’ancrage et de cadrage dépendent de la tâche, de l’échantillon et du contexte décisionnel. Un biais systématique observé dans un groupe ne justifie ni de qualifier les opinions d’un individu d’irrationnelles ni de supposer que les heuristiques simples sont toujours erronées.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Mémoire de travail – Baddeley et Hitch",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Baddeley et Hitch (1974) ont utilisé des expériences de double tâche pour déterminer si l’augmentation de la charge mnésique affectait de la même manière le raisonnement, la compréhension du langage et l’apprentissage. Comparer les performances sous différentes charges apporte des indices indirects sur les sous-processus, et non une observation directe de compartiments cérébraux distincts. Le buffer proposé en 2000 était une extension théorique visant à expliquer des phénomènes mal pris en compte par le modèle antérieur. Les synthèses plus récentes évaluent des modèles concurrents et les résultats de différents types de tâches.",
+      "limit": "Le modèle multicomposant n’est pas une carte anatomique de régions cérébrales fixes et distinctes. Une faible performance dans une double tâche peut résulter des consignes, des connaissances préalables, de la vision, de la langue ou de la charge, et ne révèle pas à elle seule une faible mémoire générale. Les sous-systèmes et le contrôle central sont des construits théoriques pour lesquels existent des explications concurrentes ; une covariation expérimentale ne résout pas tous les détails du modèle.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Perception – Gibson, attentes et traitement prédictif",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "La recherche sur la perception utilise notamment des ambiguïtés optiques, des stimuli visuels contrôlés, des manipulations de l’attention, des mesures de réponse et des enregistrements neurophysiologiques. L’approche écologique étudie l’information dans l’interaction réelle avec l’environnement. Les modèles prédictifs sont testés plus précisément en manipulant les attentes et en enregistrant d’éventuels signaux d’erreur et de prédiction. Walsh et ses collègues (2020) ont examiné si les données neurophysiologiques distinguaient réellement ces modèles des explications par propagation ascendante et adaptation.",
+      "limit": "L’influence des attentes sur la perception ne démontre pas que toute perception repose sur un même mécanisme prédictif. Une réponse à un stimulus inattendu peut avoir d’autres causes qu’une erreur de prédiction. Les figures ambiguës et les tâches de laboratoire ne permettent pas à elles seules de déterminer si une personne identifiée apprécie correctement la réalité. Les approches de Gibson et de Helmholtz prédisent des mécanismes différents ; toutes deux doivent être évaluées à partir de données propres aux tâches et aux environnements.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "Psychologie du quotidien – Heider, heuristiques et habitudes",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les études d’attribution font varier les informations fournies aux observateurs sur la situation d’une personne et mesurent leurs explications de ses actions. Les recherches décisionnelles précisent les stimuli, les options et les normes pertinentes avant d’évaluer l’utilité ou la faillibilité d’une heuristique. La recherche sur les habitudes étudie la pratique répétée et le contexte qui rend les actions facilement disponibles. Aucun test bref isolé n’établit les causes du comportement ou les traits de personnalité d’un individu particulier.",
+      "limit": "Une explication plausible du comportement n’est pas nécessairement une hypothèse causale vérifiée. Une heuristique n’est pas toujours un biais, et une habitude n’est pas une caractéristique immuable. Un retard ou un choix isolé ne justifie pas de qualifier quelqu’un de paresseux, de manipulateur ou d’impulsif. La mémoire, le contexte, les options alternatives et les actions observées doivent être distingués des suppositions sur les motivations.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "Stress et évaluation cognitive",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Études par journaux de bord et questionnaires, et analyses intra-individuelles des associations entre évaluation de la situation, stratégies d’adaptation et résultats ; les associations ne prouvent pas automatiquement des effets causaux.",
+      "limit": "Le modèle de l’évaluation ne remplace pas les recherches physiologiques sur le stress et ne signifie pas que l’adversité serait « seulement une pensée ».",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "Théorie de l’attachement",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’article de Bowlby de 1958 élabore une théorie à partir d’arguments cliniques, éthologiques et observationnels, et non d’un essai contrôlé sur les résultats. Le manuscrit original d’Ainsworth, Bell et Stayton de juillet 1969 (ERIC ED056742, notamment pp. imprimées 4–8 et 26–27) décrit déjà les groupes principaux A/B/C et huit sous-groupes, codés surtout à partir des comportements de retrouvailles. Il montre explicitement que seuls 23 des 56 enfants disposaient d’observations prolongées à domicile permettant une comparaison avec les catégories de laboratoire ; les 33 autres ont été analysés en laboratoire. Il ne s’agit ni d’une nouvelle étude sur 56 autres enfants ni du manuel distinct déposé sous la référence NAPS 00762. Ainsworth et Bell (1970) ont étudié 56 enfants blancs de classe moyenne âgés de 49 à 51 semaines, dont 23 provenaient d’une étude longitudinale antérieure et 33 d’un projet distinct. Ils ont utilisé huit épisodes standardisés de présence, de séparation et de retrouvailles. Plusieurs mesures comportementales ont été codées à partir des observations ; les calculs de fidélité reposaient sur des sous-échantillons de quatre, huit et quatorze cas. Dans l’article original (Ainsworth et Bell, 1970, pp. 54–56), quatre cas servaient à une révision commune entre observateurs, huit cas choisis aléatoirement à la cotation des fréquences et quatorze à la cotation des échelles de comportement socio-interactif. L’étude indique cinq échelles comportementales à sept points et renvoie explicitement au document déposé NAPS 00762 pour les instructions complètes de procédure et de codage. L’ouvrage ultérieur Patterns of Attachment comporte des annexes identifiables (édition 2015, annexe I p. 316 : consignes à la mère ; II p. 319 : codage des fréquences ; III p. 336 : cotation de l’interaction sociale). Les préfaces de 1978 et de 2015 ont été examinées dans un extrait de 148 pages de la Classic Edition, mais le texte intégral des annexes pertinentes et leur éventuelle correspondance avec NAPS 00762 n’ont pas encore été vérifiés. Dans la préface originale (1978, pp. xli et xliv), les auteurs précisent que la Situation étrange n’est pas une expérience randomisée : tous les enfants ont vécu les épisodes dans le même ordre. Le chapitre méthodologique du livre décrit 106 nourrissons issus de plusieurs sous-échantillons, et non seulement les 56 de l’article de 1970 ; le codage distingue les fréquences comportementales, les scores d’interaction et la classification de l’attachement. Le guide de codage de Waters, de 18 pages, daté par référence à Waters (2002) et publié sur le site de l’université de Stony Brook, reproduit des matériaux originaux et des expériences ultérieures. Il décrit quatre échelles centrales d’interaction à sept points pendant les retrouvailles des épisodes 5 et 8 : recherche de proximité, maintien du contact, évitement et résistance ; les huit épisodes doivent néanmoins être pris en compte. Le guide exige des vidéos permettant de revoir les séquences comportementales déterminantes, une formation spécialisée et un accord documenté avec des codeurs expérimentés. Les quatre échelles de cette synthèse ne sont pas identiques à l’ensemble des cinq mesures du comportement social examinées en 1970. L’examen direct de la reproduction de 24 pages de l’article original imprimé de Bowlby (1958, pp. 350–373) montre qu’il comparait quatre modèles explicatifs existants avant de proposer des composantes comportementales innées en interaction. L’article est une synthèse théorique argumentée de rapports cliniques, d’éthologie et d’observations de nourrissons, sans échantillon randomisé distinct de nourrissons, nouveaux tableaux de mesures ou analyse d’effet.",
+      "limit": "La Situation étrange est une procédure de recherche, non un diagnostic ou une évaluation complète des soins apportés à l’enfant. Dans la préface de 1978 (p. xli), les auteurs précisent qu’il s’agit d’une observation standardisée, non d’une expérience avec traitement réparti aléatoirement ou effets d’ordre contrôlés. Les pp. xliii–xliv soulignent aussi que la procédure peut ne pas convenir aux enfants d’autres cultures ou familles, et que les parents inquiets ou réticents ne doivent pas être contraints de participer. L’échantillon global de 106 nourrissons du livre ne doit pas être confondu avec N = 56 dans l’article de 1970 ni avec N = 23 pour la comparaison aux observations à domicile. Aux pp. imprimées 26–27 du manuscrit de 1969, les auteurs rejettent le classement des enfants A/B/C sur une seule échelle d’attachement « plus fort » ou « plus faible » et soulignent la nécessité de réplications indépendantes, de définitions opérationnelles cohérentes et d’études dans d’autres groupes d’âge et cultures. Les annexes I–III du livre ultérieur ont été identifiées bibliographiquement, mais leur contenu n’a pas été vérifié ni comparé avec NAPS 00762. Le matériel de codage original NAPS 00762 n’a toujours pas été lu ; un article ou manuscrit archivé ne constitue pas ce jeu d’instructions. L’échantillon d’Ainsworth et Bell (1970) se limitait à 56 enfants blancs de classe moyenne, et certaines estimations de fidélité interobservateurs ou des scores ne reposaient que sur 4, 8 ou 14 cas ; des corrélations élevées de fidélité n’établissent pas automatiquement la validité dans d’autres familles et cultures. Les auteurs écrivaient eux-mêmes aux pp. 64–65 que les observations brèves pouvaient induire en erreur et mettaient en garde contre une quantification prématurée de la « force » de l’attachement. Le manuel distinct de codage de l’époque (NAPS 00762) a été identifié, mais non obtenu ; l’article ne démontre donc ni un score diagnostique universel ni une classification standardisée valable pour tous les enfants. Opie et ses collègues (2021) ont trouvé une stabilité limitée au niveau du groupe : sécurisé/non sécurisé r = 0,28 (IC à 95 % : 0,21–0,35) et classification à quatre catégories κ = 0,23 (IC à 95 % : 0,17–0,29), avec des indices de biais de publication. Ce n’est pas un pronostic individuel fiable. Le guide de Waters de 2002 (pp. 1 et 11) permet de laisser une observation non classée si l’enregistrement ou la procédure est perturbé ou insuffisant ; les décisions ne doivent pas reposer sur une seule réaction. Le groupe D (attachement désorganisé) y est explicitement présenté comme un ajout ultérieur, non comme une composante du système A/B/C original. Il s’agit de commentaires méthodologiques ultérieurs et d’extraits fournis par un coauteur, non d’une reconstruction du manuel NAPS 00762 ou d’une preuve de diagnostic individuel. Bowlby lui-même (1958, pp. 365–366) soulignait que le modèle éthologique restait une proposition de recherche à éprouver. La monotropie était explicitement descriptive, sans prétention à une explication causale (p. 370). Les hypothèses historiques sur une figure de soins privilégiée ne prouvent ni que l’enfant ne puisse s’attacher qu’à sa mère biologique ni qu’un seul test permette de décider des modalités de résidence ou de contact.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "Apprentissage social et sentiment d’efficacité personnelle",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les expériences de modelage de Bandura de 1961 étudiaient l’imitation par les enfants de modèles adultes particuliers dans des conditions définies. Le sentiment d’efficacité personnelle a ensuite été formulé comme un concept théorique distinct (1977), qui exige des mesures propres à la tâche ; ces deux contributions ne doivent pas être assimilées à une même expérience.",
+      "limit": "Un résultat de laboratoire sur l’imitation ne montre pas que les enfants reproduisent automatiquement les comportements observés dans d’autres contextes. Le sentiment d’efficacité personnelle dépend de la tâche, de l’expérience et du contexte ; ce n’est pas un trait général de personnalité.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "Théorie de l’autodétermination",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les expériences de Deci de 1971 comparaient des conditions de récompense dans des tâches circonscrites. Les développements théoriques, les études par questionnaires et les méta-analyses ultérieures examinent les formes de motivation, le soutien perçu aux besoins psychologiques et les résultats scolaires. Une covariation dans une méta-analyse ne démontre pas automatiquement un effet causal dans une classe particulière.",
+      "limit": "L’autonomie désigne le sentiment d’être à l’origine de ses actions, non l’absence de direction pédagogique ou de règles. La théorie n’implique pas que toutes les récompenses soient nocives ni que tous les élèves réagissent pareillement. Les mesures de motivation, l’environnement d’apprentissage, le développement, le contexte et les explications alternatives doivent être examinés avant de transposer les résultats.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "Mémoire, récupération et pratique espacée",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Ebbinghaus a développé des expériences systématiques sur la mémoire. Roediger et Karpicke (2006) ont comparé la relecture à des tests de récupération avant des évaluations à différents moments. Cepeda et ses collègues (2006) ont étudié la pratique espacée dans une synthèse quantitative. Expériences, synthèses et transfert en classe répondent à des exigences probatoires différentes.",
+      "limit": "Une bonne performance immédiatement après l’entraînement ne signifie pas que les connaissances soient conservées à long terme. Les effets de la pratique de récupération varient selon la tâche, les connaissances préalables, le retour d’information et le moment de l’évaluation ultérieure. La pratique espacée n’a pas non plus d’intervalle optimal universel. Les expériences sur des textes ou des mots ne peuvent être généralisées automatiquement à toutes les compétences ou aux aptitudes des élèves.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "Développement de l’identité – Erikson et Marcia",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Marcia (1966) a mené des entretiens individuels avec 86 étudiants de sexe masculin et regroupé les réponses selon des critères liés à la crise ou exploration et à l’engagement. Il a étudié les liens avec des tâches, des objectifs et des attitudes ; cet échantillon ne permet pas d’établir des lois générales sur le genre, la culture ou le parcours de vie. L’œuvre d’Erikson est une synthèse théorique et historique, non une expérience longitudinale. Des synthèses récentes réunissent des études de suivi et examinent les processus identitaires stables et changeants.",
+      "limit": "Un statut identitaire n’est ni un diagnostic, ni un type de personnalité, ni une étiquette à vie. L’échantillon initial de Marcia était restreint, et les mesures portaient notamment sur la profession et l’idéologie, plutôt que sur l’ensemble de l’identité. La culture, les rôles sociaux, les relations et les événements de vie peuvent modifier les trajectoires ; les stades d’Erikson ne doivent pas être interprétés comme un calendrier fixe imposé à tous.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "Théorie de l’identité sociale",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les expériences de groupes minimaux étudient comment une catégorisation arbitraire peut influer sur la répartition des récompenses entre endogroupe et exogroupe. Des études de terrain et des enquêtes testent l’identification au groupe et les normes dans d’autres situations ; cette généralisation doit être vérifiée empiriquement à part.",
+      "limit": "Les effets de groupe dépendent du contexte ; une théorie des processus collectifs ne légitime pas les stéréotypes sur les individus.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "Conformisme et influence sociale",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les expériences de laboratoire de type Asch mesurent les réponses face à une majorité unanime. Bond et Smith (1996) ont synthétisé 133 ensembles de tâches comparables provenant de 17 pays et analysé les variations temporelles et culturelles ; ces travaux ne couvrent pas toutes les formes d’obéissance ou d’influence sociale.",
+      "limit": "Les résultats classiques d’Asch ne peuvent servir de taux fixe et universel de conformisme. Les méta-analyses des tâches de type Asch constatent des variations entre pays et périodes ; les résultats de groupe ne décrivent pas les individus.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "Solitude et appartenance – Weiss, Baumeister et Leary",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Weiss a combiné analyses relationnelles et sociologiques pour décrire différentes formes d’isolement. Baumeister et Leary ont évalué les résultats de plusieurs domaines de recherche dans une synthèse théorique, non dans une expérience unique établissant une loi universelle. Les recherches plus récentes mesurent séparément la solitude subjective, la taille du réseau, le soutien social et la qualité des relations. Les études d’intervention doivent examiner les changements de l’expérience vécue en plus de la seule participation.",
+      "limit": "Le nombre d’amis ne révèle pas à lui seul la manière dont une personne vit son appartenance. Les mesures sociales sont influencées par la culture, les attentes, la formulation des questions et le temps. Les liens entre solitude et santé ne peuvent être automatiquement attribués à une seule cause, et un lieu de rencontre ne peut être supposé bénéfique à tous sans évaluation. Le temps passé seul, une expression faciale ou une photographie ne permettent pas d’établir la solitude d’une personne.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "Stigmatisation – Goffman, Link et Phelan",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Le livre de Goffman de 1963 constitue une analyse sociologique et interprétative de l’interaction et de la catégorisation, non une expérience contrôlée. Link et Phelan (2001) ont examiné la recherche et précisé un modèle conceptuel. Des synthèses et études ultérieures sur la stigmatisation structurelle analysent séparément les attitudes, la discrimination et les règles. Ces types de données ne doivent pas être confondus, et le modèle doit être mis à l’épreuve par des mesures et dans des contextes sociaux précis.",
+      "limit": "Un cadre théorique ne démontre ni que toute affirmation stéréotypée entraîne une discrimination effective ni qu’une personne particulière a intériorisé un stigmate. Un diagnostic peut ouvrir l’accès à une aide tout en suscitant des croyances négatives ; le contexte est déterminant. La stigmatisation ne doit pas être assimilée au diagnostic, à la déviance sociale ou à tout désaccord, et les tendances collectives ne s’appliquent pas automatiquement aux individus.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "Crises collectives – de Lindemann aux recherches sur le 22 juillet",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’analyse historique des documents distingue l’événement enregistré des appréciations contemporaines et des souvenirs ultérieurs. Les études longitudinales comparent entretiens et mesures effectués à différents moments ; leurs échantillons doivent être décrits par les taux de réponse, l’attrition, les échelles et les participants effectifs. Hobfoll et ses collègues (2007) fondent leurs cinq principes sur une synthèse de recherches et un consensus international d’experts, non sur un essai randomisé prouvant l’efficacité de toutes les interventions. Les recherches du NKVTS sur Utøya étudient les tendances collectives, non les diagnostics individuels.",
+      "limit": "Les observations de Lindemann de 1944 ne constituent pas un modèle universel de toutes les trajectoires traumatiques. Les personnes touchées par un même événement peuvent vivre des expériences très différentes ; une moyenne ou un pourcentage ne constitue pas un pronostic individuel. Les lieux de mémoire, archives de presse et récits documentent l’histoire, et non des mesures cliniques. L’accès aux services ne signifie pas que les besoins ont été satisfaits, et l’absence d’aide ne prouve pas l’absence de souffrance.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "Résilience et facteurs de protection",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "La cohorte longitudinale de Kauai étudiée par Werner et Smith comptait initialement 698 enfants nés en 1955. Une étude antérieure de Werner, Bierman et leurs collègues (1968) analysait 866 enfants âgés de dix ans ; selon le résumé de l’éditeur original, elle incluait des enfants nés en 1955 et un échantillon distinct de 1956. Il s’agit donc d’un échantillon analytique différent de la cohorte initiale de 698. Dans son compte rendu contemporain de 1989 (Scientific American, p. 106), Werner distingue 2 203 grossesses enregistrées en 1954–1956, 240 décès fœtaux et 1 963 naissances vivantes pendant ces trois années ; 698 désigne spécifiquement les enfants nés en 1955. À la p. 110, elle indique qu’une recherche de participants commencée en 1985 a permis de retrouver 545 membres de la cohorte, dont 62 des 72 enfants à haut risque précédemment classés comme résilients. Werner (1993, pp. 504–507) décrit un groupe défini de 201 enfants à haut risque, dont 72 avaient des trajectoires développementales favorables. Les chercheurs ont assuré un suivi de la naissance aux âges de 1, 2, 10, 18 et 32 ans, avec des entretiens semi-directifs à l’âge adulte et des registres publics. Werner (1993, pp. 505–506) a opérationnalisé l’adaptation adulte à partir des appréciations des participants concernant le travail, les relations et le bien-être, ainsi que de registres administratifs. Il s’agit d’un indicateur historique composite, non d’une échelle universelle de résilience. Werner (1993, pp. 508–510) décrit aussi des analyses de pistes causales à variables latentes concernant les liens entre conditions précoces, soutien et adaptation. Elle cite Lohmöller (1984), dont les travaux méthodologiques relèvent de la tradition PLS des modèles à variables latentes. Cette référence identifie la famille de méthodes, sans établir l’estimateur, les critères de contrôle ni les valeurs des paramètres effectivement utilisés à Kauai. L’ouvrage original de 1982 ne couvre pas les résultats à 32 ans ; les diagrammes détaillés renvoient à Werner et Smith (1992). Cornell University Press décrit 505 personnes dans l’étude adulte de l’ouvrage de 1992, mais ce nombre ne correspond pas automatiquement aux personnes survivantes ou interrogées à chaque mesure. L’étude était observationnelle, non un essai randomisé d’intervention. Zalta et ses collègues (2021) étudient en revanche les associations entre soutien et symptômes de TSPT chez les adultes exposés à des traumatismes.",
+      "limit": "Dans l’étude de Kauai, 698 désigne la cohorte de naissance de 1955 (l’analyse à dix ans de 1968 incluait 866 enfants nés en 1955 et certains en 1956), 201 un groupe défini à haut risque et 72 les enfants résilients de ce groupe ; 72/698 ne représente pas la « proportion d’enfants résilients » de l’étude. Werner (1993) rapporte des données de suivi à l’âge adulte pour 88 % du groupe résilient à haut risque, 90 % des mères adolescentes et 80 % des jeunes à haut risque ayant connu des difficultés graves ; ce sont des taux propres aux sous-groupes, non un suivi exhaustif de la cohorte. Les analyses de pistes sont observationnelles et n’isolent pas les effets causaux du soutien, du tempérament ou de l’école. Sans le texte intégral de l’annexe I de Werner et Smith (1992), ni la mise en œuvre PLS, ni l’ajustement ou la sélection du modèle, ni la gestion des données manquantes, ni les coefficients de pistes ne peuvent être vérifiés. Werner soulignait en 1993 (pp. 513–514) que ces trajectoires n’étaient pas les résultats d’interventions évaluées et que les conditions éducatives liées à la culture limitaient la généralisation. L’attrition, les critères de risque et de résultat et les facteurs de confusion possibles doivent être pris en compte. Les critères de « bonne adaptation à l’âge adulte » incluaient aussi comme résultats défavorables les infractions enregistrées, le défaut d’entretien des personnes à charge, les problèmes de consommation de substances et les troubles mentaux (Werner, 1993, p. 506). Ces indicateurs ont des validités différentes, sont façonnés par les institutions et valeurs historiques et ne permettent ni de diagnostiquer, ni de classer, ni de prédire la résilience individuelle. La présentation de l’éditeur du livre de 1992 indique 505 adultes ; le catalogue de la National Library of Medicine qualifie 614 de « naissances », alors que l’article original de Werner de 1993 en indique 698. Des travaux secondaires décrivent 614 survivants et 505 participants suivis, mais le chapitre méthodologique du livre original ne l’a pas confirmé. Un taux global de rétention ou un nombre de décès ne peut donc être établi à partir de ces chiffres. L’article contemporain de Werner (1989, p. 110) indique 545 personnes retrouvées lors d’un suivi adulte antérieur ; ce n’est pas nécessairement le même ensemble que les 505 adultes analysés en 1992 et cela ne fournit pas un bilan complet de l’attrition. Zalta et ses collègues (2021) : association soutien/TSPT r = −0,27 en transversal et −0,25 en longitudinal chez l’adulte, avec une forte hétérogénéité ; ce n’est pas une preuve de résilience causale chez l’enfant.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "Sécurité après une crise – Hobfoll et premiers secours psychologiques",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Une étude de services peut distinguer les risques physiques réels, le sentiment de sécurité déclaré, la prévisibilité ressentie des informations et l’aide effectivement reçue. Ces mesures doivent être étudiées séparément. Le cadre de Hobfoll de 2007 repose sur une synthèse et un consensus portant sur des principes généraux, non sur un test randomisé de chacun. Le guide de l’OMS de 2011 donne des recommandations pratiques normatives, tandis que l’étude du NKVTS après le 22 juillet rapporte les contacts proactifs et les besoins non satisfaits.",
+      "limit": "Une communication courtoise ne remplace ni la sécurité réelle ni des services accessibles. Une personne peut se sentir en insécurité même si le risque observé diminue, ou inversement. Les premiers secours psychologiques ne doivent pas être confondus avec une thérapie d’exposition au traumatisme, un débriefing imposé ou un diagnostic individuel. Les recommandations ne prouvent pas qu’une intervention particulière ait fonctionné pour toutes les personnes touchées.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "Violence et adversité – contrôle coercitif et exposition prolongée",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Les chercheurs doivent documenter séparément les événements datés, les éventuelles conduites répétées, les conditions de sécurité et les services accessibles. Le livre de Stark de 2007 est un travail empirique et théorique d’analyse de cas et d’institutions ; son cadre ne constitue pas une règle de preuve automatique dans les cas individuels. Le NKVTS étudie les violences persistantes à travers la santé et la qualité de vie, tandis que les sources de l’OMS situent l’adversité dans un contexte plus large de sécurité et de services. L’analyse des conduites possibles exige des sources documentées et l’examen d’explications alternatives.",
+      "limit": "Le contrôle coercitif ne permet pas de déclarer qu’une personne nommément désignée est un auteur de violences, et l’absence d’un type de blessure ne prouve pas l’absence d’autres préjudices. Des comportements tels que le silence, la vigilance ou la colère sont non spécifiques et ne peuvent établir ni exposition, ni diagnostic, ni responsabilité. L’analyse de santé mentale ne remplace pas la protection urgente, l’enquête ou l’appréciation juridique des preuves. Rien ne permet d’affirmer que toutes les personnes touchées ont les mêmes réactions ou le même pronostic.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "Deuil – des modèles par étapes au modèle du double processus",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Le livre de Kübler-Ross de 1969 est issu d’entretiens qualitatifs et présente un intérêt historique, mais ne démontre pas un calendrier général du deuil. Stroebe et Schut (1999) ont proposé un modèle théorique à partir d’une revue des travaux sur le deuil et l’adaptation ; leurs recherches ultérieures discutent les résultats empiriques favorables et contradictoires. Un suivi dans le temps, des études culturellement situées et la distinction entre deuil lié à la perte et réactions traumatiques sont nécessaires à l’étude du modèle.",
+      "limit": "Le modèle du double processus est un cadre qui ne prouve pas que chacun doive alterner d’une manière déterminée. Les réactions peuvent varier fortement selon la relation, la culture et les circonstances de la perte. Le deuil ordinaire n’est pas automatiquement un trouble mental ; des difficultés graves et persistantes exigent une évaluation clinique indépendante. Les scénarios pédagogiques ne doivent pas servir à juger ou classer de véritables personnes endeuillées.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "Thérapie cognitive et thérapie cognitivo-comportementale",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Beck (1963) a étudié 50 patients dépressifs (16 hommes et 34 femmes, âgés de 18 à 48 ans) et 31 patients psychiatriques non dépressifs servant de comparaison. Les données provenaient surtout de ses propres notes manuscrites prises en psychothérapie et en psychanalyse, y compris les récits rétrospectifs des patients. C’était une étude clinique observationnelle, non un essai thérapeutique randomisé. Kovacs et ses collègues (1981) ont étudié 44 adultes dépressifs recevant une thérapie cognitive ou de l’imipramine durant douze semaines ; 35 personnes ayant terminé le protocole ont participé à un suivi naturaliste à un an. Cuijpers et ses collègues (2023) ont analysé 409 essais randomisés sur la dépression. Une étude originale distincte de Rush, Kovacs, Beck, Weissenburger et Hollon (1981, Journal of Affective Disorders 3:221–229) étudiait 35 patients traités par thérapie cognitive ou imipramine. Des analyses de panel à décalages croisés examinaient l’ordre temporel des changements de perception de soi, de désespoir, d’humeur, de motivation et de symptômes végétatifs pendant les semaines 1 à 4 du traitement. Il s’agit d’une analyse des mécanismes possibles pendant le traitement, et non du même dispositif que le suivi naturaliste à un an de Kovacs et ses collègues (1981). L’article original de Rush, Beck, Kovacs et Hollon de 1977, dans Cognitive Therapy and Research 1(1):17–37, rapporte 41 personnes réparties en 19/22. À l’admission, 110 candidats ont été évalués de manière approfondie et 41 inclus (pp. 22–23). La répartition est décrite comme aléatoire, mais limitée par la disponibilité des thérapeutes et effectuée avant l’évaluation clinique complète (p. 23). Les cliniciens évaluateurs n’étaient pas en aveugle (p. 23) ; les traitements différaient par l’intensité du contact (jusqu’à 20 séances de thérapie cognitive de 50 minutes, contre jusqu’à 12 consultations médicamenteuses d’environ 20 minutes, p. 24). L’article original (Rush et al., 1977, p. 25) indique que 18 des 19 patients en thérapie cognitive et 14 des 22 patients sous imipramine ont terminé le traitement, soit 32. Kovacs et ses collègues (1981, résumé original de l’éditeur) rapportent cependant 44 personnes ayant commencé le traitement et 35 ayant terminé le protocole dans le suivi à un an. Les échantillons rapportés de 41/32 et 44/35 ne peuvent donc être décrits comme exactement les mêmes groupes de participants initiaux et de personnes ayant terminé, sans lien documenté entre recrutements et exclusions. Rush, Beck, Kovacs, Weissenburger et Hollon (1982, American Journal of Psychiatry 139:862–866) rapportent dans le résumé original de l’éditeur une comparaison de la thérapie cognitive et de l’imipramine chez 35 patients non psychotiques présentant une dépression unipolaire sur environ onze semaines, avec le désespoir et la perception de soi comme principaux résultats. Il s’agit d’une troisième publication analytique du même groupe de recherche, distincte des études de 1981 sur le suivi à un an et l’ordre des symptômes. Dans l’original de 1977, les patients ayant terminé la thérapie cognitive avaient reçu en moyenne 15,3 séances en 10,90 semaines, tandis que ceux ayant terminé le traitement médicamenteux avaient suivi 10,86 semaines de traitement avec des consultations hebdomadaires plus courtes. Le protocole historique d’imipramine prévoyait une augmentation de dose puis une diminution progressive pendant les deux dernières semaines (p. 24) ; il s’agit de doses planifiées et non de doses individuelles observées, et ce n’est pas une recommandation de prescription. Les séances de thérapie cognitive étaient enregistrées, les thérapeutes supervisés chaque semaine et certains enregistrements vérifiés indépendamment quant au respect du manuel thérapeutique (p. 25) ; ces procédures ne remplacent pas l’évaluation des résultats en aveugle.",
+      "limit": "L’échantillon clinique de Beck (1963) était socialement restreint et comprenait surtout des patients des classes moyennes et supérieures suivant une psychothérapie. L’auteur signalait lui-même les risques de biais et d’influence liés aux notes manuscrites ; les différences de contenu des pensées ne démontraient pas que celles-ci causaient la dépression. Cuijpers et ses collègues (2023) ont trouvé un effet des TCC pour la dépression par rapport aux conditions témoins (g = 0,79), mais une forte hétérogénéité (I² = 85 %), des effets moindres dans les études à faible risque de biais (g = 0,60) et après correction du biais de publication (g = 0,47). La différence avec les autres psychothérapies était très faible (g = 0,06), statistiquement significative dans l’analyse principale mais non robuste dans la plupart des analyses de sensibilité. Dans le petit essai de Kovacs et al. (1981), seuls 35 des 44 patients ont participé au suivi à un an ; une différence autoévaluée était significative, mais les autres différences intergroupes ne l’étaient pas. Aucun résultat ne démontre une efficacité universelle ni un traitement dispensé par History Go. Rush et ses collègues (1981) rapportent que les changements de désespoir, de perception de soi et d’humeur précédaient généralement ceux de motivation et de symptômes corporels chez les patients en thérapie cognitive. Ils considéraient ce résultat comme compatible avec l’hypothèse du mécanisme cognitif, sans en constituer une preuve, et demandaient explicitement des contrôles supplémentaires par placebo ou liste d’attente. L’étude de Rush et le suivi à un an de Kovacs mentionnent tous deux 35 personnes ; sans textes intégraux examinés et tableaux des flux de recrutement, il est impossible d’établir qu’ils analysaient exactement le même sous-échantillon. Dans l’article de 1977, 1 patient sur 19 en thérapie cognitive et 8 sur 22 sous imipramine ont abandonné ; la différence de score de dépression doit être interprétée au regard de cette attrition différentielle, de l’absence d’évaluation en aveugle et du contact thérapeutique inégal. Les auteurs ont eux-mêmes discuté ces biais possibles aux pp. 32–35. L’article indique N = 41, tandis que Kovacs et al. (1981) indiquent N = 44 au début d’un groupe d’essai et de suivi rapporté ultérieurement ; rien ne démontre qu’il s’agisse du même échantillon complet de recrutement et la différence ne peut être automatiquement qualifiée de trois nouveaux patients ou d’une attrition déterminée. Les deux rapports présentent un écart de neuf personnes entre les nombres initiaux et finaux, mais cet écart identique ne prouve ni une cause d’abandon identique ni l’identité des participants. En 1977, les nombres de participants ayant terminé par groupe étaient 18 et 14, tandis que les effectifs initiaux et finaux de chaque groupe de l’article de 1981 ne peuvent être vérifiés à partir du résumé de l’éditeur. Le résumé original de 1982 rapporte une amélioration plus importante du désespoir et des améliorations plus générales de la perception de soi dans la thérapie cognitive que sous imipramine. Même avec le même N = 35 que deux articles de 1981, le recoupement des patients n’est pas confirmé. Les effectifs par groupe, la sélection, la variation des résultats, la gestion de l’attrition et les modèles de mesure n’ont pas été vérifiés en texte intégral ; des différences statistiques de résultats ne prouvent pas que la modification des pensées soit le mécanisme causal isolé. Rush et al. (1977) ont reporté le dernier score de dépression enregistré dans les analyses finales en cas d’abandon précoce, tandis que les nombres de mesures valides différaient entre échelles. L’étude rapporte 38 personnes suivies à environ trois et six mois, à distinguer des 32 ayant terminé le traitement et des échantillons ultérieurs de 35. Dans l’article original de 1977, l’arrêt de l’imipramine coïncidait avec la dernière partie de l’évaluation sur douze semaines. À la p. 27, les chercheurs notent que le BDI moyen du groupe médicamenteux augmentait de 2,43 entre les semaines 10 et 12, principalement en raison d’un cas d’aggravation, et se demandent si la réduction de dose avait pu influer sur l’évolution. Il s’agit d’une incertitude précise de la comparaison médicamenteuse, non d’une preuve que la diminution de dose a causé la différence. La supervision fondée sur un manuel et les enregistrements apportent certains éléments en faveur de l’intégrité du traitement, mais ne suppriment ni l’intensité de contact inégale, ni l’absence d’aveugle des évaluateurs, ni l’attrition différentielle.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ],
+      "translation_note": "Le schéma posologique historique est résumé plutôt que reproduit ; consulter la source originale pour les détails du protocole d’archive."
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "Histoire institutionnelle de la psychiatrie – Gaustad, Dikemark et Vinderen",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’histoire architecturale, les textes juridiques, les archives, les objets de musée et les sources datées permettent d’étudier les institutions dans leur contexte historique. Oslo byleksikon documente l’ouverture de Gaustad en 1855, le musée de Dikemark présente le fonctionnement de l’établissement depuis 1905, et l’histoire de Vinderen est liée à l’enseignement universitaire depuis 1926. Les recommandations de l’OMS sont analysées comme des orientations normatives pour l’organisation des services, non comme preuves empiriques des effets de toute réforme. Les archives institutionnelles doivent être complétées par les points de vue des patients et des études indépendantes.",
+      "limit": "Un bâtiment ou un texte de loi montre ce qui a été prévu ou réglementé, pas nécessairement la manière dont chaque patient a été traité ou a vécu les soins. Les traitements historiques ne doivent pas être présentés comme des normes actuelles. Les droits légaux peuvent être décrits à des fins pédagogiques sans trancher la légalité d’une mesure de contrainte particulière. Un modèle d’histoire institutionnelle ne permet ni de diagnostiquer des personnes ni d’attribuer des expériences précises aux patients sans documentation.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "Modèle biopsychosocial",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Évaluation interdisciplinaire et études mesurant des variables biologiques, psychologiques et sociales précises ; le cadre doit être traduit en hypothèses vérifiables avant d’être testé empiriquement.",
+      "limit": "L’article original d’Engel de 1977 propose un cadre de recherche et de clinique intégratif, et non une répartition démontrée de l’influence causale entre facteurs biologiques, psychologiques et sociaux. Chaque affirmation causale ou thérapeutique précise exige des données propres et un test délimité du modèle.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "Traitement et soins – de la relation infirmière aux services coordonnés",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’histoire de la discipline compare la théorie de Peplau de 1952, l’article programmatique d’Engel de 1977 et l’organisation ultérieure des services. Les études de la pratique réelle doivent identifier qui a apporté quelle aide, la continuité, les ruptures de coopération, l’expérience des patients et les résultats mesurables. Les orientations de l’OMS et les parcours de soins norvégiens décrivent des cadres recommandés ; ce ne sont pas des études randomisées des résultats de toutes les formes de soins.",
+      "limit": "Une théorie des soins infirmiers ne peut être considérée comme une cause prouvée d’amélioration chez tous les patients. Traitement et soins se recoupent sans être interchangeables, et les bonnes intentions n’établissent pas la qualité. Les obligations légales, la pratique professionnelle et la dignité vécue doivent être évaluées séparément. Cette fiche ne fournit ni recommandation thérapeutique individuelle ni appréciation de la légalité d’une contrainte.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "Intervention de crise – de Lindemann et Caplan aux services modernes",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "Comparer les dates de publication originales et la nature des connaissances fournies : observation clinique (Lindemann), programme professionnel (Caplan), synthèse de recherches et consensus d’experts (Hobfoll), orientations normatives (OMS). L’évaluation des services requiert des données distinctes sur la sécurité, l’accès, le consentement, l’aide effective, l’orientation vers d’autres services, l’attrition et les parcours dans le temps. La description des circuits de contact n’est pas un triage individuel.",
+      "limit": "Ni la notion de crise ni un principe publié ne constituent un diagnostic individuel ou une règle sur les besoins de chacun. Un traitement émotionnel standardisé imposé ne peut être assimilé aux premiers secours psychologiques. Les indicateurs de contact à court terme ne démontrent pas les effets à long terme. Les guides de l’OMS sont normatifs et ne remplacent ni les compétences cliniques, ni les services locaux, ni les études vérifiables d’efficacité.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "Rôle du patient et participation – du rôle de malade à la décision partagée",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’analyse des rôles de Parsons et les travaux conceptuels de Charles et de ses collègues sont examinés comme des modèles historiques, normatifs et sociologiques. Les entretiens qualitatifs éclairent l’expérience des patients ; les études des dossiers et des plans de soins documentent les étapes décisionnelles ; les questionnaires étudient les tendances. Pour affirmer que la participation influe sur les résultats thérapeutiques, il faut des dispositifs distincts tenant compte de la sélection et des explications alternatives.",
+      "limit": "Le rôle de malade de Parsons décrivait un idéal social et professionnel particulier, non tous les patients ou toutes les cultures. Le modèle de 1997 a été développé dans un contexte de décision médicale et ne peut être assimilé automatiquement à une étude des résultats cliniques en santé mentale. La participation ressentie, le pouvoir décisionnel effectif et les droits formels sont trois aspects distincts. Cette fiche ne détermine ni la capacité individuelle à consentir ni les besoins des personnes.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "Alliance thérapeutique – Rogers, Bordin et la relation thérapeutique",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "method": "L’article de Rogers de 1957 est une formulation théorique, non un test randomisé de six conditions. Bordin (1979) fournit un cadre conceptuel. Flückiger et ses collègues (2018) ont synthétisé 295 études indépendantes comprenant plus de 30 000 patients et constaté une association positive entre alliance et résultats. Des évaluations longitudinales et un contrôle de l’amélioration précoce sont nécessaires pour examiner la succession temporelle. Les descriptions norvégiennes des traitements en ligne accompagnés par un professionnel présentent un format de service, non la qualité relationnelle vécue individuellement.",
+      "limit": "La relation entre alliance et résultats est principalement corrélationnelle et ne démontre pas que l’alliance seule cause l’amélioration. L’amélioration précoce peut aussi influencer le score d’alliance. Les différences de mesures et de modalités thérapeutiques produisent de l’hétérogénéité. Ni le mobilier, ni les appels vidéo, ni les observations sans le point de vue des participants ne permettent d’établir la qualité d’une relation thérapeutique particulière. Cette fiche n’évalue aucun thérapeute ou patient nommé.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "locale": "es",
+  "source_blob": "ad94e6e33e50af8fd8172c65393773097866719e",
+  "editorial_state": "draft_not_independently_reviewed",
+  "coverage": {
+    "translated": 15,
+    "total": 26
+  },
+  "description": "Fenómenos psicológicos, patrones cognitivos y conceptos de autoayuda para Psyko.",
+  "safety_note": "Este contenido está destinado a la autoayuda, la psicoeducación y la reflexión. No sustituye la atención sanitaria.",
+  "phenomena": [
+    {
+      "id": "katastrofetanke",
+      "title": "Catastrofización",
+      "category": "kognitivt_monster",
+      "short": "Cuando la mente salta directamente al peor desenlace posible.",
+      "description": "La catastrofización puede parecer una alarma mental en la que un posible problema se interpreta rápidamente como una crisis inminente. La incertidumbre puede interpretarse como peligro aunque el desenlace sea desconocido.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "tankelesing",
+      "title": "Lectura de pensamiento",
+      "category": "kognitivt_monster",
+      "short": "Suponer lo que piensan los demás sin pruebas claras.",
+      "description": "Este patrón puede estar relacionado con la inseguridad social, cuando completas las ideas de otras personas con tus propias suposiciones. Puede ser útil distinguir lo que realmente se dijo de tu interpretación.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "alt_eller_ingenting_tenkning",
+      "title": "Pensamiento de todo o nada",
+      "category": "kognitivt_monster",
+      "short": "Interpretar algo como un éxito absoluto o un fracaso total.",
+      "description": "Este patrón puede parecerse a juicios en blanco y negro, sin matices. Los pequeños errores pueden parecer pruebas de que todo ha fracasado.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "overgeneralisering",
+      "title": "Sobregeneralización",
+      "category": "kognitivt_monster",
+      "short": "Convertir un acontecimiento en una regla de «siempre» o «nunca».",
+      "description": "La sobregeneralización puede reflejar un peso explicativo excesivo otorgado a experiencias aisladas. Puede ser útil buscar excepciones.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "negativt_filter",
+      "title": "Filtro negativo",
+      "category": "kognitivt_monster",
+      "short": "Prestar toda la atención a las señales negativas y descartar los matices.",
+      "description": "El filtro negativo puede parecerse a una atención selectiva que resta importancia a lo que funciona. Puede estar relacionado con el estrés, la autocrítica o la vigilancia prolongada.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "burde_maa_tenkning",
+      "title": "Pensamientos de obligación",
+      "category": "kognitivt_monster",
+      "short": "Cuando las reglas internas se convierten en exigencias rígidas sin atender al contexto.",
+      "description": "Este patrón puede reflejar criterios inflexibles. Puede ser útil examinar si esas exigencias te ayudan a avanzar o te mantienen estancado.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "uro_kart_v1",
+        "oppgavestart_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "folelsesbevis",
+      "title": "Razonamiento emocional",
+      "category": "kognitivt_monster",
+      "short": "Interpretar una emoción como prueba de un hecho.",
+      "description": "Las emociones son señales, no respuestas definitivas. El razonamiento emocional puede confundir la activación corporal con la evaluación de la realidad.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "oppmerksomhetsvansker_kort_v1",
+        "stressprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "sovnlogg_kort_v1",
+        "folelsesnavn_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "personalisering",
+      "title": "Personalización",
+      "category": "kognitivt_monster",
+      "short": "Asumir demasiada responsabilidad por las reacciones ajenas.",
+      "description": "La personalización puede llevarte a interpretar acontecimientos neutros como si fueran causados por ti. Puede estar relacionada con un sentimiento excesivo de responsabilidad.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "affektregulering_kort_v1",
+        "grublingsprofil_kort_v1"
+      ],
+      "related_exercises": [
+        "oppgavestart_v1",
+        "grense_setning_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "spadomstenkning",
+      "title": "Predicción negativa",
+      "category": "kognitivt_monster",
+      "short": "Dar por hecho un futuro negativo como si ya estuviera decidido.",
+      "description": "Este patrón puede parecer un juicio anticipado: te preparas para fracasar antes de haber comprobado la situación.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "relasjonsmonster_kort_v1",
+        "sosial_energi_kort_v1"
+      ],
+      "related_exercises": [
+        "folelsesnavn_v1",
+        "tre_minutters_pust_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "bekreftelsesbias",
+      "title": "Sesgo de confirmación",
+      "category": "bias",
+      "short": "Buscar indicios que respaldan lo que ya crees.",
+      "description": "El sesgo de confirmación puede llevar a pasar por alto pruebas en contra. Puede ser útil examinar tanto la evidencia a favor como la evidencia en contra de tu interpretación.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "stressprofil_kort_v1",
+        "angstpreg_kort_v1"
+      ],
+      "related_exercises": [
+        "grense_setning_v1",
+        "skill_tanke_fra_fakta_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "negativitetsbias",
+      "title": "Sesgo de negatividad",
+      "category": "bias",
+      "short": "Dar más peso a los acontecimientos negativos que a los positivos.",
+      "description": "Este sesgo puede reflejar una prioridad de la evaluación de amenazas sobre el aprendizaje. Puede estar asociado a una activación prolongada.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "grublingsprofil_kort_v1",
+        "depressivt_preg_kort_v1"
+      ],
+      "related_exercises": [
+        "tre_minutters_pust_v1",
+        "ansvarskart_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "tilgjengelighetsheuristikk",
+      "title": "Heurística de disponibilidad",
+      "category": "bias",
+      "short": "Considerar más probable aquello que se recuerda fácilmente.",
+      "description": "Los recuerdos intensos pueden dominar los juicios. Puede ser útil examinar la frecuencia de base: ¿con qué frecuencia ocurre esto realmente?",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "sosial_energi_kort_v1",
+        "sovnrytme_kort_v1"
+      ],
+      "related_exercises": [
+        "skill_tanke_fra_fakta_v1",
+        "venneblikk_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "kognitiv_dissonans",
+      "title": "Disonancia cognitiva",
+      "category": "mestring",
+      "short": "Cuando los pensamientos, las elecciones y los valores no encajan.",
+      "description": "La disonancia puede sentirse como una tensión interna. La reflexión personal puede ayudar a reconsiderar las acciones o interpretaciones con mayor honestidad.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "angstpreg_kort_v1",
+        "oppmerksomhetsvansker_kort_v1"
+      ],
+      "related_exercises": [
+        "ansvarskart_v1",
+        "dagens_behov_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "ruminasjon",
+      "title": "Rumiación",
+      "category": "kognitivt_monster",
+      "short": "Pensamientos repetitivos que dan vueltas sin resolver el problema.",
+      "description": "La rumiación puede parecer una repetición mental del mismo tema sin conducir a la acción. Un diario de rumiación puede ayudar a observar el patrón a lo largo del tiempo.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "alternativ_tanke_v1",
+        "sannsynlighetsskala_v1"
+      ],
+      "related_tests": [
+        "depressivt_preg_kort_v1",
+        "affektregulering_kort_v1"
+      ],
+      "related_exercises": [
+        "venneblikk_v1",
+        "uro_kart_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    },
+    {
+      "id": "unngaelsesforsterkning",
+      "title": "Refuerzo de la evitación",
+      "category": "mestring",
+      "short": "Cuando evitar algo produce alivio inmediato, pero genera limitaciones a largo plazo.",
+      "description": "Este patrón puede implicar refuerzo negativo: el malestar disminuye ahora, pero el miedo puede persistir o crecer. Puede ser útil explorar pequeños pasos seguros y adecuados hacia la situación temida.",
+      "appears_when": [
+        "incertidumbre",
+        "presión mental elevada",
+        "falta de perspectiva general"
+      ],
+      "common_signs": [
+        "El patrón aparece automáticamente en la vida cotidiana.",
+        "Puede resultar difícil distinguir una señal de su interpretación."
+      ],
+      "helpful_questions": [
+        "¿Qué es una observación y qué es una interpretación?",
+        "¿Qué podría ser útil explorar a pequeña escala esta semana?"
+      ],
+      "related_tools": [
+        "tanke_fakta_v1",
+        "bevis_for_mot_v1"
+      ],
+      "related_tests": [
+        "sovnrytme_kort_v1",
+        "relasjonsmonster_kort_v1"
+      ],
+      "related_exercises": [
+        "dagens_behov_v1",
+        "sovnlogg_kort_v1"
+      ],
+      "history_go_angle": "Considera el patrón como información de la que puedes aprender. Los pequeños ejercicios pueden cambiar tu experiencia con el tiempo."
+    }
+  ]
+}

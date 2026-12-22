@@ -1,0 +1,558 @@
+{
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "locale": "sw",
+  "editorial_state": "draft_not_independently_reviewed",
+  "modules": [
+    {
+      "id": "krise",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "resiliens",
+      "title": "Misukosuko, msaada na ustahimilivu",
+      "goal": "Kuelewa jinsi mtu anavyojirekebisha kulingana na mahusiano na mazingira yake.",
+      "case": "Watu wawili wa kubuniwa wanakabiliwa na misukosuko inayofanana, lakini wana mitandao tofauti sana ya msaada na rasilimali za vitendo.",
+      "questions": [
+        {
+          "prompt": "Ni mtazamo gani unaofaa zaidi?",
+          "options": [
+            "Ustahimilivu ni sifa isiyobadilika.",
+            "Urekebishaji unaweza kutegemea rasilimali, mahusiano na mazingira.",
+            "Watu hao wawili lazima waitikie kwa namna ileile."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ustahimilivu si kipimo kisichobadilika cha kuwapanga watu kwa daraja.",
+            "Ustahimilivu unaeleweka kwa kuzingatia mwingiliano na hali zinazomzunguka mtu.",
+            "Misukosuko inayofanana haimaanishi urekebishaji unaofanana."
+          ]
+        },
+        {
+          "prompt": "Utafiti wa uchunguzi pekee hauwezi kuamua nini kwa uhakika?",
+          "options": [
+            "Kama watafiti wamerekodi msaada.",
+            "Kama washiriki wana uzoefu tofauti.",
+            "Kama sababu moja maalumu ilisababisha matokeo ya mtu binafsi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Msaada unaweza kurekodiwa.",
+            "Uzoefu tofauti unaweza kuchunguzwa.",
+            "Uhusiano pekee hauthibitishi usababishaji."
+          ]
+        }
+      ],
+      "phenomenon": "stressrespons",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Urekebishaji katika muktadha maalumu",
+            "paragraphs": [
+              "Ustahimilivu unahusu michakato ya kujirekebisha wakati wa misukosuko mikubwa. Dhana hii inahitaji kufafanua msukosuko unaochunguzwa, kipindi husika na kile kinachohesabiwa kuwa urekebishaji.",
+              "Mtoto anaweza kufanya vizuri katika eneo moja na kukabili matatizo katika jingine. Rasilimali za familia, shule na jamii ya karibu ni sehemu ya hali za ukuaji. Kwa hiyo dhana hii haipaswi kutumiwa kutoa hukumu ya kimaadili kuhusu nguvu za mtu."
+            ]
+          },
+          {
+            "title": "Kwa nini kufuatilia ukuaji kwa muda?",
+            "paragraphs": [
+              "Tafiti za muda mrefu, kama utafiti wa Kauai, zinaweza kuchunguza jinsi mikondo ya ukuaji inavyobadilika. Pia zinaweza kuonyesha mifumo ya uhusiano kati ya hali za makuzi, msaada na matokeo ya baadaye. Mtafiti anapaswa kuweka wazi vigezo vya hatari na matokeo.",
+              "Msaada na matokeo fulani kutokea pamoja hakumaanishi pekee kwamba msaada ulisababisha matokeo hayo. Mambo mengine yanaweza kuathiri yote mawili, na kujiondoa kwa washiriki kunaweza kubadilisha picha ya watu wanaowakilishwa."
+            ]
+          },
+          {
+            "title": "Kutoka utafiti hadi tathmini ya kitaaluma",
+            "paragraphs": [
+              "Katika hali ya kubuniwa ya moduli, watu wawili wanakabiliwa na misukosuko inayofanana lakini wana mitandao na rasilimali tofauti za vitendo. Uchambuzi wa kitaaluma unaweza kuchunguza tofauti za hali hizo bila kuwapanga watu kwa daraja.",
+              "Uliza ni taarifa gani zinazokosekana ili kuelewa ukuaji kwa muda. Usitumie maelezo mafupi ya hali kutabiri mkondo wa maisha ya mtu binafsi au kuamua msaada anaohitaji."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Mitazamo yote miwili huchunguza misukosuko kwa kuzingatia rasilimali, mahusiano na mazingira. Hakuna unaopaswa kueleweka kama njia ya kuwapanga watu kwa misingi ya kimaadili.",
+        "difference": "Tathmini ya msongo inahusu jinsi mahitaji na uwezekano wa kuchukua hatua vinavyotathminiwa katika hali fulani. Utafiti wa ustahimilivu huchunguza mikondo ya kujirekebisha chini ya misukosuko mikubwa, mara nyingi kwa muda mrefu zaidi.",
+        "synthesis": "Tathmini zinazorudiwa za mahitaji na rasilimali zinaweza kuwa maelezo mojawapo yanayowezekana ya tofauti katika mikondo ya ukuaji. Mtafiti lazima pia achunguze hali halisi na aepuke kumtwisha mtu binafsi wajibu wa msukosuko anaokabili.",
+        "question": "Mtu anaripoti kuongezeka kwa uwezekano wa kukabiliana na hali baada ya wiki moja. Je, hilo linatosha kutoa hitimisho kuhusu ustahimilivu?",
+        "model_answer": "Hapana. Linaweza kufafanua tathmini ya sasa ya msongo, lakini ustahimilivu unahitaji vigezo vilivyofafanuliwa vya msukosuko na urekebishaji, pamoja na taarifa kuhusu mkondo wake katika kipindi husika."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Urekebishaji katika vitongoji viwili",
+        "stages": [
+          {
+            "evidence": "Mradi wa kubuniwa unafuatilia familia baada ya mafuriko; upatikanaji wa usafiri na shule unatofautiana.",
+            "prompt": "Utachunguzaje ustahimilivu?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Fafanua msukosuko, rasilimali na matokeo katika nyakati kadhaa.",
+                "feedback": "Hivyo mikondo ya kujirekebisha inachunguzwa katika muktadha wake."
+              },
+              {
+                "label": "Tumia alama moja ya nguvu za mtu binafsi.",
+                "feedback": "Kipimo hicho kinaweza kupuuza rasilimali na aina mbalimbali za urekebishaji."
+              },
+              {
+                "label": "Rekodi kurejea kazini pekee.",
+                "feedback": "Kazi ni tokeo mojawapo linalowezekana, si picha kamili."
+              }
+            ]
+          },
+          {
+            "evidence": "Familia zinazopata msaada zinafanya vizuri zaidi, lakini pia zilikuwa na rasilimali nyingi zaidi za kifedha kabla ya mafuriko.",
+            "prompt": "Ni hitimisho gani linaloweza kutetewa?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Msaada unaeleza tofauti yote.",
+                "feedback": "Rasilimali za awali zinaweza kuathiri msaada na utendaji."
+              },
+              {
+                "label": "Ripoti uhusiano huo na uchunguze tofauti za awali pamoja na kujiondoa kwa washiriki.",
+                "feedback": "Hii inaonyesha wazi maelezo mbadala katika data za uchunguzi."
+              },
+              {
+                "label": "Kwa hiyo msaada hauna umuhimu.",
+                "feedback": "Mchanganyiko wa sababu unazuia tafsiri ya kisababishi, si umuhimu wa uhusiano huo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni rasilimali na hali gani halisi zilizobadilika?",
+          "Ni vipengele gani tofauti vya maisha ya kila siku ninavyotaka kutenganisha ninapoeleza mabadiliko?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "krise_transfer_01",
+          "prompt": "Vitongoji viwili vinakabiliwa na mafuriko yaleyale lakini vina upatikanaji tofauti wa usafiri na msaada. Ni dhana tete gani inayoweza kutetewa?",
+          "options": [
+            "Tukio lilelile lazima litoe mkondo uleule.",
+            "Rasilimali na mahusiano yanaweza kuchangia mikondo tofauti ya kujirekebisha.",
+            "Urekebishaji tofauti pekee unaonyesha tofauti za nguvu za mtu binafsi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hitimisho la chaguo hili halina msingi wa kutosha katika mfano. Rasilimali na mahusiano yanaweza kuchangia mikondo tofauti ya kujirekebisha.",
+            "Sahihi. Rasilimali na mahusiano yanaweza kuchangia mikondo tofauti ya kujirekebisha. Hii inatumia kanuni ya lengo la moduli.",
+            "Hitimisho la chaguo hili halina msingi wa kutosha katika mfano. Rasilimali na mahusiano yanaweza kuchangia mikondo tofauti ya kujirekebisha."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_transfer_02",
+          "prompt": "Kijana anafanya vizuri shuleni baada ya msukosuko mkubwa, lakini ana matatizo ya usingizi. Hali hii inaelezwaje kwa mtazamo wa ustahimilivu?",
+          "options": [
+            "Utendaji mzuri shuleni unaonyesha urekebishaji mzuri katika maeneo yote.",
+            "Urekebishaji unaweza kutofautiana kati ya maeneo na lazima uchunguzwe kwa muda.",
+            "Matatizo ya usingizi yanaondoa uwezekano wa urekebishaji katika maeneo mengine."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Ustahimilivu si daraja la jumla la mtu; msukosuko, matokeo na kipindi vinahitaji kufafanuliwa.",
+            "Ustahimilivu si daraja la jumla la mtu; msukosuko, matokeo na kipindi vinahitaji kufafanuliwa.",
+            "Pitia tena tofauti hiyo. Ustahimilivu si daraja la jumla la mtu; msukosuko, matokeo na kipindi vinahitaji kufafanuliwa."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "krise_critical_01",
+          "prompt": "Baada ya tukio la asili, watu wenye msaada mzuri wa kijamii wana matokeo bora kwa wastani. Ni nini kitakachoimarisha uchunguzi wa umuhimu wa msaada?",
+          "options": [
+            "Linganisha matokeo kwa wakati mmoja na uhusishe tofauti yote na msaada.",
+            "Tumia idadi ya watu wanaofahamiana kama kipimo pekee cha msaada na urekebishaji.",
+            "Chunguza msaada na matokeo kwa muda, pamoja na rasilimali na misukosuko ya awali, na tathmini maelezo mbadala."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena kikwazo cha utafiti. Uhusiano unaweza kutokana na mambo mbalimbali; mpangilio wa matukio kwa muda na hali muhimu za awali ni muhimu.",
+            "Pitia tena kikwazo cha utafiti. Uhusiano unaweza kutokana na mambo mbalimbali; mpangilio wa matukio kwa muda na hali muhimu za awali ni muhimu.",
+            "Uhusiano unaweza kutokana na mambo mbalimbali; mpangilio wa matukio kwa muda na hali muhimu za awali ni muhimu."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_02",
+          "prompt": "Utafiti unafafanua urekebishaji mzuri kwa kutumia matokeo ya shule pekee, lakini pia una data kuhusu usingizi na mahusiano. Ni uboreshaji gani unaofaa zaidi?",
+          "options": [
+            "Unganisha matokeo yote bila kufafanua uzito wa kila tokeo.",
+            "Tumia alama nzuri za shule kama ushahidi kwamba msukosuko umekwisha.",
+            "Eleza urekebishaji katika maeneo kadhaa yaliyofafanuliwa na uchunguze kama mikondo yake inatofautiana."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Alama ya jumla isiyo na msingi inaweza kuficha mifumo tofauti ya ukuaji.",
+            "Utendaji shuleni hauondoi matatizo katika maeneo mengine.",
+            "Ustahimilivu unaweza kutofautiana kati ya maeneo ya maisha na lazima ufafanuliwe wazi."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_critical_03",
+          "prompt": "Washiriki waliokabili misukosuko mikubwa zaidi mwanzoni wanajiondoa mara nyingi zaidi katika utafiti wa muda mrefu. Hili linaleta hatari gani?",
+          "options": [
+            "Mikondo iliyoonekana inaweza kukadiria urekebishaji mzuri kupita kiasi iwapo kujiondoa kwa washiriki kunatokea kwa namna ya kuchagua.",
+            "Kujiondoa kunaathiri ukubwa wa sampuli pekee, kamwe si muundo wa matokeo.",
+            "Washiriki waliobaki wanaweza kuwakilisha watu wote walioathirika bila uchunguzi zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kujiondoa kwa washiriki kwa namna ya kuchagua kunaweza kubadilisha muundo wa sampuli kwa muda.",
+            "Kujiondoa kunaweza kusababisha upendeleo wa kimfumo, si kupungua kwa usahihi pekee.",
+            "Uwakilishi wa sampuli lazima uchunguzwe makundi fulani yanapojiondoa."
+          ],
+          "source_module_id": "krise",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "krise_comparison_01",
+          "prompt": "Utafiti unaona mabadiliko katika tathmini za uwezekano wa kukabiliana na hali baada ya msukosuko. Muundo wa tathmini ya msongo unatofautianaje na utafiti wa ustahimilivu?",
+          "options": [
+            "Mitazamo yote miwili inaweza kupimwa kikamilifu kwa tathmini moja ya hali ya hisia.",
+            "Tathmini ya msongo huchunguza, miongoni mwa mambo mengine, mahitaji na rasilimali za hali; ustahimilivu unahitaji vipimo vilivyofafanuliwa vya urekebishaji chini ya msukosuko kwa muda.",
+            "Ustahimilivu unahusu sifa za kuzaliwa pekee, huku msongo daima ukisababishwa na mawazo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kipimo cha hali ya hisia hakitoshi kufafanua dhana hizi.",
+            "Mitazamo hiyo inatilia mkazo vipengele tofauti vya muda na uchambuzi.",
+            "Mitazamo yote miwili pia huzingatia mazingira na rasilimali."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_02",
+          "prompt": "Mradi wa ufuatiliaji wa kubuniwa unaonyesha kuongezeka kwa rasilimali zinazotambuliwa za kukabiliana na hali baada ya mwezi mmoja, lakini washiriki kadhaa bado wana matatizo katika maeneo mengine ya maisha. Data zinaunga mkono tofauti gani ya kinadharia?",
+          "options": [
+            "Tathmini ya msongo inaweza kuwa imebadilika bila matokeo yote yaliyofafanuliwa ya urekebishaji kuboreka.",
+            "Tathmini bora ya uwezo wa kukabiliana na hali inathibitisha ustahimilivu kamili wa kila mtu.",
+            "Matatizo yanayoendelea katika eneo moja yanabatilisha mabadiliko yoyote katika tathmini ya msongo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Rasilimali zinazotambuliwa na urekebishaji katika maeneo tofauti vinaweza kubadilika kwa namna tofauti.",
+            "Ustahimilivu lazima utathminiwe kwa kuzingatia hali na matokeo kadhaa yaliyofafanuliwa wazi.",
+            "Vipimo hivyo viwili si lazima vibadilike sambamba."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "krise_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama msaada wa vitendo unachangia utendaji wa baadaye shuleni baada ya msukosuko mkubwa, miongoni mwa njia zake ikiwa mabadiliko katika uwezekano unaotambuliwa wa kuchukua hatua. Ni mpango gani unaofaa?",
+          "options": [
+            "Pima utendaji shuleni mara moja na uutumie kama kipimo cha msaada wote.",
+            "Fuatilia rasilimali halisi za msaada, tathmini za uwezekano wa kuchukua hatua na utendaji shuleni kwa muda, huku ukizingatia maelezo mengine yanayowezekana.",
+            "Rekodi tu uwezo wa kukabiliana na hali unaoripotiwa na washiriki na udhani unachukua nafasi ya data kuhusu msukosuko na urekebishaji."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tokeo moja halipimi utaratibu uliopendekezwa wala rasilimali halisi.",
+            "Tathmini ya msongo inaweza kutoa dhana tete kuhusu utaratibu unaohusika katika mkondo mpana zaidi wa ustahimilivu.",
+            "Uwezo unaotambuliwa wa kukabiliana na hali hauwezi kuchukua nafasi ya vipimo vilivyofafanuliwa vya msukosuko na utendaji."
+          ],
+          "source_module_id": "krise",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "helse",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "biopsykososial_modell",
+      "title": "Afya ya akili na miundo ya kitaaluma",
+      "goal": "Kuelewa viwango kadhaa vya maelezo bila kufanya tathmini ya kitabibu ya mtu binafsi.",
+      "case": "Mtu wa kubuniwa analala vibaya katika kipindi cha kazi nyingi, ratiba zisizo thabiti na msaada mdogo wa kijamii.",
+      "questions": [
+        {
+          "prompt": "Ni swali gani linalofaa muundo wa kibayolojia, kisaikolojia na kijamii?",
+          "options": [
+            "Ni mambo gani ya kibayolojia, kisaikolojia na kijamii yanaweza kuchunguzwa?",
+            "Ni sababu gani moja ambayo lazima iwe chanzo?",
+            "Ni utambuzi gani wa kitabibu unaotokana moja kwa moja na hali hiyo?"
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo huo unafungua nafasi ya kuchunguza viwango kadhaa.",
+            "Muundo huo hautoi sababu moja iliyokwisha kuamuliwa.",
+            "Maelezo mafupi kama haya hayawezi kutoa utambuzi wa kitabibu."
+          ]
+        },
+        {
+          "prompt": "Kikwazo cha muundo huo ni kipi?",
+          "options": [
+            "Hauwezi kutumiwa kuuliza maswali ya utafiti.",
+            "Hauelezi kiasi ambacho kila jambo linachangia katika hali fulani.",
+            "Unaondoa mambo ya kijamii."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Muundo huo unaweza kusaidia kuunda maswali.",
+            "Maelezo mahsusi yanahitaji uchunguzi wake wenyewe.",
+            "Mambo ya kijamii ni sehemu ya muundo huo."
+          ]
+        }
+      ],
+      "phenomenon": "affektregulering",
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Viwango vitatu katika swali moja",
+            "paragraphs": [
+              "Muundo wa Engel wa kibayolojia, kisaikolojia na kijamii unahimiza kuchunguza mambo ya kibayolojia, kisaikolojia na kijamii kwa pamoja. Michakato ya mwili, uzoefu na matarajio, mahusiano na hali za kimaisha zinaweza kutoa njia tofauti za kuchunguza jambo.",
+              "Muundo huo ni mfumo wa kuunda maswali. Hautoi moja kwa moja maelezo ya kisababishi, wala hausemi kuwa kila kiwango kinachangia kwa kiasi sawa katika hali zote."
+            ]
+          },
+          {
+            "title": "Kutoka mtazamo mpana hadi dhana tete inayoweza kupimwa",
+            "paragraphs": [
+              "Ili kuchunguza swali maalumu, mtafiti lazima afafanue kile kitakachochunguzwa. Katika mfano wa kubuniwa kuhusu usingizi, hicho kinaweza kuwa mpangilio wa usingizi, wasiwasi unaoripotiwa na saa za kazi. Vigezo hivyo vinapaswa kupimwa kwa njia inayofaa swali.",
+              "Utafiti unaweza kuchunguza mahusiano kati ya mambo haya. Kutathmini mwelekeo wa usababishaji kunahitaji msingi wa ziada na muundo unaofaa wa utafiti. Umuhimu wa viwango kadhaa haumaanishi kwamba vyote vimethibitishwa kuwa sababu."
+            ]
+          },
+          {
+            "title": "Kutenganisha uchambuzi na tathmini ya kitabibu ya mtu",
+            "paragraphs": [
+              "Mtu wa kubuniwa katika moduli analala vibaya katika kipindi chenye hali ngumu za kazi. Tunaweza kuunda maswali katika viwango kadhaa, lakini taarifa hizo hazitoi msingi wa utambuzi wa kitabibu.",
+              "Pendekeza dhana tete ya utafiti iliyofafanuliwa na eleza nini kingehitaji kupimwa ili kuichunguza. Hili ni zoezi la kutumia muundo wa kinadharia, si tathmini ya afya au mahitaji ya matibabu ya mtu halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/847460/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "humanistisk_psykologi",
+        "shared": "Mitazamo yote miwili inaruhusu uchunguzi wa binadamu unaozidi maelezo finyu ya dalili. Uzoefu na mahusiano yanaweza kuwa muhimu kwa uelewa.",
+        "difference": "Muundo wa kibayolojia, kisaikolojia na kijamii hupanga maswali katika viwango vya kibayolojia, kisaikolojia na kijamii. Saikolojia ya kibinadamu huelekeza umakini hasa kwa uzoefu wa mtu binafsi, maana na uwezekano wa kukua.",
+        "synthesis": "Mradi unaweza kuchunguza mpangilio wa usingizi, hali za kazi na maana inayotambuliwa katika hali ileile. Dhana za saikolojia ya kibinadamu zinaweza kuchangia maswali sahihi kuhusu uzoefu, huku mfumo wa kibayolojia, kisaikolojia na kijamii ukipanga viwango kadhaa vya maelezo.",
+        "question": "Huduma ya kubuniwa inarekodi usingizi bora na kuongezeka kwa hisia ya kuheshimiwa baada ya mabadiliko. Je, hilo linathibitisha sababu moja ya pamoja?",
+        "model_answer": "Hapana. Vipimo hivyo viwili vinaeleza matokeo tofauti. Chunguza mpangilio wa matukio kwa muda, mabadiliko mengine na masharti ya ulinganisho kabla ya kutoa hitimisho kuhusu sababu."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mkutano wa utafiti wa taaluma mbalimbali",
+        "stages": [
+          {
+            "evidence": "Kundi la kubuniwa linachunguza usingizi katika sehemu ya kazi yenye zamu tofauti.",
+            "prompt": "Ni mpango gani unaofaa zaidi muundo huo?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Pima saa za kazi pekee.",
+                "feedback": "Hilo linafafanua jambo moja, lakini si viwango kadhaa vya maelezo."
+              },
+              {
+                "label": "Dhani kuwa wasiwasi ndio sababu yote.",
+                "feedback": "Muundo huo hautoi maelezo ya kisababishi yaliyokwisha kuamuliwa."
+              },
+              {
+                "label": "Rekodi mpangilio wa usingizi, wasiwasi na hali za kazi kando.",
+                "feedback": "Hii inabadilisha viwango kadhaa kuwa vigezo mahsusi vya utafiti."
+              }
+            ]
+          },
+          {
+            "evidence": "Saa za kazi na wasiwasi vina uhusiano na usingizi; vipimo vyote vilichukuliwa wakati mmoja.",
+            "prompt": "Mtafiti anapaswa kuendeleaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Chunguza mipangilio mbadala ya matukio kwa kutumia vipimo vinavyorudiwa.",
+                "feedback": "Hii inatoa msingi bora wa kuchunguza mwingiliano na mwelekeo wake."
+              },
+              {
+                "label": "Gawa sababu kwa usawa kati ya viwango vitatu.",
+                "feedback": "Mfumo huo hautoi mgawanyo wa asilimia uliowekwa mapema."
+              },
+              {
+                "label": "Toa utambuzi wa kitabibu kwa kundi.",
+                "feedback": "Vipimo vya kundi havitoi msingi wa utambuzi wa mtu binafsi."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni mambo gani ya kimwili, kisaikolojia na kijamii yanayofaa kutenganishwa?",
+          "Ni nini nisichokijua kuhusu mwingiliano wa mambo hayo?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "helse_transfer_01",
+          "prompt": "Mradi wa utafiti kuhusu matatizo ya usingizi unaona mahitaji ya kazi na tofauti za kifiziolojia. Muundo wa kibayolojia, kisaikolojia na kijamii unatumiwaje?",
+          "options": [
+            "Vipe viwango vyote uzito sawa kabisa wa kisababishi.",
+            "Chagua kiwango kimoja na upuuze vingine.",
+            "Chunguza viwango kadhaa vya maelezo bila kuamua sababu za mtu binafsi mapema."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Hitimisho la chaguo hili halina msingi wa kutosha katika mfano. Chunguza viwango kadhaa vya maelezo bila kuamua sababu za mtu binafsi mapema.",
+            "Hitimisho la chaguo hili halina msingi wa kutosha katika mfano. Chunguza viwango kadhaa vya maelezo bila kuamua sababu za mtu binafsi mapema.",
+            "Sahihi. Chunguza viwango kadhaa vya maelezo bila kuamua sababu za mtu binafsi mapema. Hii inatumia kanuni ya lengo la moduli."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_transfer_02",
+          "prompt": "Utafiti wa usingizi unarekodi saa za kazi, wasiwasi na michakato ya mwili. Ni matumizi gani ya muundo huo yanayoweza kutetewa kabla ya uchambuzi?",
+          "options": [
+            "Dhani kuwa kila kiwango kinaeleza theluthi moja kamili ya tofauti.",
+            "Fasiri kurekodi mambo hayo pekee kama ushahidi wa sababu tatu tofauti.",
+            "Unda dhana tete zilizofafanuliwa kuhusu mahusiano hayo bila kuyapa uzito maalumu wa kisababishi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Pitia tena tofauti hiyo. Muundo hupanga maswali katika viwango kadhaa, lakini hauamui mapema uzito wa sababu.",
+            "Pitia tena tofauti hiyo. Muundo hupanga maswali katika viwango kadhaa, lakini hauamui mapema uzito wa sababu.",
+            "Muundo hupanga maswali katika viwango kadhaa, lakini hauamui mapema uzito wa sababu."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "helse_critical_01",
+          "prompt": "Utafiti unaona uhusiano kati ya mazingira ya kazi, usingizi na dalili. Maelezo ya kibayolojia, kisaikolojia na kijamii yanachunguzwaje kwa usahihi zaidi?",
+          "options": [
+            "Unda dhana tete zinazoweza kupimwa kuhusu mwingiliano na utenganishe uhusiano na uamuzi wa sababu za mtu binafsi.",
+            "Vipe vigezo vya kibayolojia na kijamii uzito sawa bila kujali matokeo.",
+            "Chagua jambo lenye uhusiano mkubwa zaidi peke yake kama maelezo kamili."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Viwango kadhaa vya maelezo vinahitaji dhana tete mahsusi, si uzito uliowekwa mapema wala maelezo moja ya jumla.",
+            "Pitia tena kikwazo cha utafiti. Viwango kadhaa vya maelezo vinahitaji dhana tete mahsusi, si uzito uliowekwa mapema wala maelezo moja ya jumla.",
+            "Pitia tena kikwazo cha utafiti. Viwango kadhaa vya maelezo vinahitaji dhana tete mahsusi, si uzito uliowekwa mapema wala maelezo moja ya jumla."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_02",
+          "prompt": "Utafiti unaona uhusiano mkubwa kati ya saa za kazi na usingizi, lakini unapima vigezo vyote viwili wakati mmoja. Ni kauli gani inayoweza kutetewa?",
+          "options": [
+            "Saa za kazi zimethibitishwa kuwa sababu ya matatizo ya usingizi ya kila mshiriki.",
+            "Uhusiano huo unaweza kuwa msingi wa dhana tete kuhusu mwelekeo wa usababishaji zinazohitaji uchunguzi zaidi.",
+            "Usingizi unaweza kuondolewa kama jambo linaloweza kuathiri saa za kazi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uhusiano katika kundi hauamui sababu za mtu binafsi.",
+            "Data za wakati mmoja pekee haziamui mpangilio wa matukio wala kuondoa sababu mbadala.",
+            "Kipimo hakionyeshi ni kigezo kipi kilitangulia."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_critical_03",
+          "prompt": "Miundo miwili inaeleza mpangilio uleule wa usingizi. Mmoja unasisitiza kazi ya zamu, mwingine mwingiliano kati ya kazi ya zamu na wasiwasi. Ni nini kinachoweza kutofautisha miundo hiyo?",
+          "options": [
+            "Chagua muundo wenye viwango vingi zaidi vya maelezo bila kujali data.",
+            "Pima usingizi pekee tena bila taarifa kuhusu saa za kazi au wasiwasi.",
+            "Chunguza kama uhusiano kati ya kazi ya zamu na usingizi unatofautiana kulingana na kiwango cha wasiwasi chini ya masharti yanayolingana."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Viwango zaidi havifanyi muundo kuwa sahihi zaidi moja kwa moja.",
+            "Tokeo pekee halitofautishi maelezo yaliyopendekezwa.",
+            "Dhana tete kuhusu mwingiliano inaweza kupimwa kwa kuchunguza mahusiano yanayotegemea hali fulani."
+          ],
+          "source_module_id": "helse",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "helse_comparison_01",
+          "prompt": "Mradi unachunguza hali za kazi, usingizi na maana inayotambuliwa. Saikolojia ya kibinadamu inaweza kuwa na nafasi gani pamoja na muundo wa kibayolojia, kisaikolojia na kijamii?",
+          "options": [
+            "Badilisha data zote za kibayolojia na kijamii kwa tathmini moja ya jumla ya maana.",
+            "Amua kuwa mahusiano yote yaliyoonekana yana sababu moja inayotokana na mtazamo wa kibinadamu.",
+            "Toa maswali sahihi zaidi kuhusu uzoefu na maana ndani ya mradi unaochunguza pia mambo ya kibayolojia na kijamii."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Data za uzoefu hazifanyi viwango vingine vya maelezo kuwa visivyo vya lazima.",
+            "Mtazamo mmoja pekee si ushahidi wa sababu ya pamoja.",
+            "Mitazamo hiyo inaweza kukamilishana bila kiwango kimoja cha maelezo kuchukua nafasi ya vingine vyote."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_02",
+          "prompt": "Utafiti wa huduma unaona usingizi bora baada ya kubadilishwa kwa saa za kazi, huku maana inayotambuliwa na hisia ya kuheshimiwa vikibaki vilevile. Mitazamo hiyo miwili inaweza kuchangia nini katika tafsiri?",
+          "options": [
+            "Usingizi bora unathibitisha kwamba maana inayotambuliwa imeongezeka ingawa kipimo hakionyeshi hivyo.",
+            "Hisia ya kuheshimiwa kutobadilika kunaonyesha kuwa mabadiliko ya saa za kazi hayangeweza kuwa na umuhimu.",
+            "Dhana tete ya kibayolojia, kisaikolojia na kijamii kuhusu hali za kazi na usingizi inaweza kuchunguzwa, huku data zikionyesha kutokuwepo kwa mabadiliko katika vipengele vilivyopimwa vya uzoefu wa kibinadamu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Usingizi na maana inayotambuliwa si viashiria vinavyoweza kubadilishwa kimoja kwa kingine.",
+            "Kutokuwepo kwa mabadiliko katika eneo moja hakuondoi mabadiliko katika jingine.",
+            "Viwango na vipengele tofauti vya uzoefu vinaweza kutoa matokeo tofauti."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "helse_comparison_03",
+          "prompt": "Mradi wa utafiti kuhusu mpangilio mpya wa kazi unawezaje kutumia saikolojia ya kibinadamu na muundo wa kibayolojia, kisaikolojia na kijamii bila kuvichanganya?",
+          "options": [
+            "Chunguza hali za kimwili na kijamii pamoja na uchunguzi wa utaratibu wa uzoefu wa washiriki, maana na hisia ya kuheshimiwa.",
+            "Tumia mahojiano kuhusu maana kama kipimo cha moja kwa moja cha michakato yote ya kibayolojia.",
+            "Vipe viwango vyote uzito sawa wa kisababishi kabla ya kukusanya data."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Dhana za saikolojia ya kibinadamu zinaweza kutoa maswali sahihi kuhusu uzoefu ndani ya mradi mpana wa viwango mbalimbali.",
+            "Mahojiano hayatoi vipimo vya moja kwa moja vya michakato ya mwili.",
+            "Mfumo huo hauhitaji uzito sawa wa sababu uliowekwa mapema."
+          ],
+          "source_module_id": "helse",
+          "target_theory": "humanistisk_psykologi",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  ]
+}

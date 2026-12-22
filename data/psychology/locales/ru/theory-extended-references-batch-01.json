@@ -1,0 +1,1669 @@
+{
+  "locale": "ru",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_reference_supports",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "reference_links": [
+        {
+          "title": "History of nosology and the rise of DSM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "supports": "Исторический обзор Крепелина и развития психиатрической классификации; не доказательство валидности всех исторических диагностических границ.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "American Psychiatric Association – DSM History",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "supports": "Первичный институциональный источник о DSM-I 1952 года и последующих пересмотрах; история с позиции издателя.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – ICD History",
+          "url": "https://www.who.int/standards/classifications/classification-of-diseases",
+          "supports": "Документирует международную историю, включая принятие МКБ-11 в 2019 году и вступление в силу в 2022 году; не устанавливает статус внедрения в каждой стране.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2024) – Clinical Descriptions and Diagnostic Requirements for ICD-11",
+          "url": "https://www.who.int/publications/b/68103",
+          "supports": "Авторитетное клиническое руководство по профессиональной диагностике и требованиям оценки, а не основание для диагностики в приложении.",
+          "canonical_claim_ids": [
+            "fti-06",
+            "fti-07"
+          ],
+          "canonical_source_ids": [
+            "src-who-icd11-cddr"
+          ]
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "Справочный источник по валидности измерений, справедливости и ответственной интерпретации тестов, а не диагностическое руководство.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "reference_links": [
+        {
+          "title": "Freud Museum – historisk grunnlegger og museumsarkiv",
+          "url": "https://www.freud.org.uk/about-us/",
+          "supports": "Историческая идентификация и наследие дисциплины; не клиническая эффективность.",
+          "canonical_claim_ids": [
+            "fti-08"
+          ],
+          "canonical_source_ids": [
+            "src-freud-museum-about"
+          ]
+        },
+        {
+          "title": "Library of Congress – Die Traumdeutung (1900-utgave)",
+          "url": "https://www.loc.gov/item/77450592/",
+          "supports": "Библиография и история публикации оригинальной работы; не подтверждает валидность модели.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Freud Museum – fagkritisk undervisningsopplegg",
+          "url": "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+          "supports": "Объясняет необходимость раздельной оценки исторической значимости, состояния исследований и ограничений.",
+          "canonical_claim_ids": [
+            "fti-09"
+          ],
+          "canonical_source_ids": [
+            "src-freud-legacy"
+          ]
+        },
+        {
+          "title": "Library of Congress – Freuds forsknings- og publikasjonskronologi",
+          "url": "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "supports": "Хронология первичного архива документирует Брейера и Фрейда в 1895 году, употребление термина в 1896 году и Die Traumdeutung в 1899–1900 годах; не доказательство эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Library of Congress – Breuer og Freud, Studien über Hysterie (1895)",
+          "url": "https://www.loc.gov/item/76454571/",
+          "supports": "Оцифрованное первое издание с клиническими случаями; библиографическое и историческое свидетельство, не контролируемое испытание.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Leichsenring mfl. (2023) – psykodynamisk psykoterapi, umbrella review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "supports": "Leichsenring и коллеги (2023), открытый полный текст: обзор обзоров с оценками GRADE психодинамической терапии взрослых с определёнными психическими расстройствами. Включает старые или слабые испытания и неоднородные диагностические группы; не подтверждает исторические механизмы Фрейда.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Breuer og Freud (1895) – Studien über Hysterie, originalt forord (transkripsjon)",
+          "url": "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+          "supports": "Оригинальное предисловие описывает предшествующую работу 1893 года, случаи частной практики, опасения раскрытия личности пациентов и последствия для отбора; показывает ограничения отбора, а не причинную валидность теории.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Sigmund Freud Edition – Breuer og Freud (1895), originalutgavens forord",
+          "url": "https://www.freudedition.net/werke/vorwort/druckschrift-24",
+          "supports": "Научное издание на основе оригинальной печати 1895 года, предисловие с. III–IV: документирует происхождение случаев из частной практики, отбор для защиты личности пациентов и признание ограниченности доказательств. Не доказывает причинность или эффективность.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "reference_links": [
+        {
+          "title": "Watson (1913) – Psychology as the Behaviorist Views It",
+          "url": "https://doi.org/10.1037/h0074428",
+          "supports": "Первичный текст об объективном исследовании наблюдаемого поведения; дата публикации и ранний бихевиоризм.",
+          "canonical_claim_ids": [
+            "fti-10"
+          ],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Harvard – B. F. Skinners operante forskning",
+          "url": "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "supports": "Экспериментальные условия научения, подкрепление, регистрация поведения и исторический контекст.",
+          "canonical_claim_ids": [
+            "fti-11",
+            "fti-12"
+          ],
+          "canonical_source_ids": [
+            "src-harvard-skinner"
+          ]
+        },
+        {
+          "title": "B. F. Skinner Foundation – Science and Human Behavior (1953)",
+          "url": "https://www.bfskinner.org/publications/books/",
+          "supports": "Библиографическое подтверждение основной работы исследователя, не независимое доказательство эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "reference_links": [
+        {
+          "title": "William James (1890) – The Principles of Psychology, historisk originaltekst",
+          "url": "https://psychclassics.yorku.ca/James/Principles/",
+          "supports": "Историческая основа описания Джеймсом субъективного опыта и потока сознания. Не современный нейрофизиологический эксперимент.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baars (2005) – Global Workspace Theory of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "supports": "Баарс описывает развитие теории от книги 1988 года и предсказания сознательного доступа. Теоретический обзор сам по себе не подтверждает универсальную валидность.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Naccache (2001) – Towards a Cognitive Neuroscience of Consciousness",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+          "supports": "Теоретический и эмпирический обзор глобального нейронного рабочего пространства и сознательного доступа с возможностью отчёта; не окончательный вывод обо всех видах опыта.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Dehaene og Changeux (2011) – Experimental and Theoretical Approaches to Conscious Processing",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "supports": "Обзор методов маскировки, нейрофизиологических коррелятов и конкурирующих интерпретаций сознательного доступа.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stanford Encyclopedia – Consciousness, canonical fagverksanker",
+          "url": "https://plato.stanford.edu/entries/consciousness/",
+          "supports": "Справочный источник для различения подходов и распознавания конкурирующих концептуальных рамок; не подтверждает одну теорию.",
+          "canonical_claim_ids": [
+            "fti-04",
+            "fti-24"
+          ],
+          "canonical_source_ids": [
+            "src-sep-consciousness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "reference_links": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy – Cognitive Science",
+          "url": "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "supports": "Исторический когнитивный поворот, психические репрезентации, эксперименты и проверка моделей.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Salk Library – Neisser, Cognitive Psychology (1967)",
+          "url": "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239",
+          "supports": "Библиографическое свидетельство основной работы Найссера; не доказательство эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "reference_links": [
+        {
+          "title": "APA Dictionary – humanistisk perspektiv (Maslow og Rogers)",
+          "url": "https://dictionary.apa.org/humanistic-perspective",
+          "supports": "Описывает гуманистические предпосылки опыта, выбора и роста, связывая Маслоу и Роджерса с традицией. Определение дисциплины, не доказательство клинической эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Carl Rogers (1957) – The Necessary and Sufficient Conditions of Therapeutic Personality Change",
+          "url": "https://doi.org/10.1037/h0045357",
+          "supports": "Оригинальная статья о гипотезе Роджерса относительно эмпатии, безусловного позитивного принятия и терапевтических отношений; историческое теоретическое утверждение, не окончательное доказательство эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Abraham Maslow (1943) – A Theory of Human Motivation",
+          "url": "https://doi.org/10.1037/h0054346",
+          "supports": "Первичная публикация теории мотивации Маслоу. Год и работа проверяемы; универсальная иерархия потребностей или клиническая эффективность из библиографии не следуют.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "APA Handbook of Humanistic and Existential Psychology (2026)",
+          "url": "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology",
+          "supports": "Документирует активную область исследований с историческими, теоретическими, качественными и прикладными подходами; факт публикации не подтверждает все гуманистические гипотезы.",
+          "canonical_claim_ids": [
+            "fti-16"
+          ],
+          "canonical_source_ids": [
+            "src-apa-humanistic-handbook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "reference_links": [
+        {
+          "title": "McCrae og John (1992) – An Introduction to the Five-Factor Model and Its Applications",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "supports": "Рецензируемая статья о пяти широких измерениях, структуре черт, факторном анализе и теоретическом охвате; описывает измерения, а не пять типов личности.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pubmed-ffm"
+          ]
+        },
+        {
+          "title": "Widiger og Crego (2019) – The Five Factor Model of Personality Structure: An Update",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "supports": "Рецензируемое обновление пяти областей черт и их граней. Поддерживает размерную модель, а не диагностику или навешивание ярлыков.",
+          "canonical_claim_ids": [
+            "fti-21",
+            "fti-22"
+          ],
+          "canonical_source_ids": [
+            "src-pmc-ffm"
+          ]
+        },
+        {
+          "title": "Ashton og Lee (2007) – HEXACO som alternativ til femfaktormodellen",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18453460/",
+          "supports": "Рецензируемое обсуждение структуры шестифакторной модели и предполагаемых объяснительных преимуществ; показывает существенную альтернативу, а не безусловное превосходство HEXACO.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "reference_links": [
+        {
+          "title": "Spearman (1904) – General Intelligence, Objectively Determined and Measured",
+          "url": "https://www.jstor.org/stable/1412107",
+          "supports": "Оригинальное исследование ковариации и интерпретации общего фактора. Коррелирующие результаты не устанавливают единого полного объяснения человеческих способностей.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach (1951) – Coefficient Alpha and the Internal Structure of Tests",
+          "url": "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "supports": "Запись оригинальной публикации коэффициента альфа и внутренней структуры теста. Коэффициент сам по себе не доказывает конструктной валидности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Cronbach og Meehl (1955) – Construct Validity in Psychological Tests",
+          "url": "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "supports": "Исторический первичный текст о конструктной валидности как аргументации на основе нескольких видов доказательств, а не одного критерия принятия.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Standards for Educational and Psychological Testing (2014) – kanonisk kilde",
+          "url": "https://www.testingstandards.net/about.html",
+          "supports": "Авторитетные образовательные стандарты валидности, справедливости, доступности и ответственной интерпретации тестов.",
+          "canonical_claim_ids": [
+            "fti-03"
+          ],
+          "canonical_source_ids": [
+            "src-testing-standards"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "reference_links": [
+        {
+          "title": "Gross (1998) – The Emerging Field of Emotion Regulation",
+          "url": "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "supports": "Исторический обзор, вводящий пять точек регуляции процессуальной модели. Теоретический синтез не является универсальной проверкой модели.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (1998) – Antecedent- and Response-Focused Emotion Regulation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "supports": "Оригинальный лабораторный эксперимент со 120 участниками, вызванным фильмом отвращением и самоотчётными, наблюдательными и физиологическими показателями. Нельзя автоматически переносить на все эмоции.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gross (2002) – Emotion Regulation: Affective, Cognitive, and Social Consequences",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "supports": "Обзор переоценки и подавления экспрессии и возможных последствий для опыта, поведения и социального функционирования; не клиническая эффективность лечения.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Neuroscience – Emotions and the Brain (NCBI Bookshelf)",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10917/",
+          "supports": "Образовательный справочный источник об эмоциях как взаимодействии нескольких нейронных систем, субъективного опыта и телесных реакций; не специфическое подтверждение модели Гросса.",
+          "canonical_claim_ids": [
+            "fti-19"
+          ],
+          "canonical_source_ids": [
+            "src-ncbi-emotions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "reference_links": [
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty: Heuristics and Biases",
+          "url": "https://doi.org/10.1126/science.185.4157.1124",
+          "supports": "Первичная статья о доступности, репрезентативности и якорях в суждениях при неопределённости; результаты относятся к определённым экспериментальным задачам.",
+          "canonical_claim_ids": [
+            "kfa-13"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Berthet (2021) – The Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "Обзор и эмпирические исследования проблем надёжности и контекста индивидуальных измерений искажений; обосновывают осторожность при выводе о человеке из одного задания.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        },
+        {
+          "title": "Tversky og Kahneman (1981) – The Framing of Decisions and the Psychology of Choice",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "supports": "Первичная статья о фрейминге и изменениях предпочтений при разном представлении решений; устанавливает теоретическую связь гипотетического примера.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gigerenzer og Gaissmaier (2011) – Heuristic Decision Making",
+          "url": "https://doi.org/10.1146/annurev-psych-120709-145346",
+          "supports": "Рецензируемый обзор адаптивных эвристик и экологической рациональности как альтернативной исследовательской программы; не доказывает общего превосходства.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "reference_links": [
+        {
+          "title": "Baddeley og Hitch (1974) – Working Memory",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "supports": "Оригинальная глава с экспериментами одновременной нагрузки на память, рассуждения и понимания языка; доступно резюме, полный текст повторно не изучен.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2000) – The Episodic Buffer: A New Component of Working Memory?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "supports": "Историческое предложение четвёртого компонента и интеграции информации в рабочей памяти; расширение модели, не окончательная проверка.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baddeley (2012) – Working Memory: Theories, Models, and Controversies",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "supports": "Обзор многокомпонентного подхода и альтернативных моделей, включая ограничения переноса лабораторных задач в повседневную жизнь.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Attention System of the Human Brain: 20 Years After – kanonisk fagverk",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/",
+          "supports": "Справочный источник о взаимодействии внимания, управления и рабочей памяти, не специфическая валидация модели Бэддели и Хитча.",
+          "canonical_claim_ids": [
+            "kfa-07"
+          ],
+          "canonical_source_ids": [
+            "src-attention-system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "reference_links": [
+        {
+          "title": "Gibson (1979) – The Ecological Approach to Visual Perception, historisk bibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "supports": "Рецензируемый исторический обзор экологической теории Гибсона и книги 1979 года, включая критику репрезентационных моделей. Не полный текст оригинальной книги.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Walsh mfl. (2020) – Evaluating the Neurophysiological Evidence for Predictive Processing",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "supports": "Рецензируемый методологический обзор Гельмгольца, нейронных предсказаний и альтернативных моделей.",
+          "canonical_claim_ids": [
+            "kfa-02"
+          ],
+          "canonical_source_ids": [
+            "src-predictive-perception"
+          ]
+        },
+        {
+          "title": "How Visual Spatial Attention Alters Perception – kanonisk review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "supports": "Документирует возможное влияние внимания на зрительное восприятие в конкретной задаче без проверки универсального механизма вывода.",
+          "canonical_claim_ids": [
+            "kfa-01",
+            "kfa-05"
+          ],
+          "canonical_source_ids": [
+            "src-attention-perception"
+          ]
+        },
+        {
+          "title": "Stanford Encyclopedia – Perception and mental representations",
+          "url": "https://plato.stanford.edu/entries/perception-problem/",
+          "supports": "Философский и концептуальный контекст восприятия и психической репрезентации, не экспериментальное доказательство.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "reference_links": [
+        {
+          "title": "Heider (1958) – The Psychology of Interpersonal Relations",
+          "url": "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "supports": "Оригинальная работа с историческими главами о причинах, действиях, намерениях и ситуациях; каталог документирует книгу, а не позднейшие эмпирические эффекты.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Tversky og Kahneman (1974) – Judgment under Uncertainty",
+          "url": "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "supports": "Первичная статья о суждении при неопределённости; относится к эвристическим объяснениям, а не всей повседневной жизни.",
+          "canonical_claim_ids": [
+            "kfa-17"
+          ],
+          "canonical_source_ids": [
+            "src-judgment-uncertainty"
+          ]
+        },
+        {
+          "title": "Heuristic Decision Making in Medicine",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+          "supports": "Справочный обзор эвристик и экологической рациональности, показывающий, что упрощение не обязательно означает ошибку.",
+          "canonical_claim_ids": [
+            "kfa-10"
+          ],
+          "canonical_source_ids": [
+            "src-heuristics"
+          ]
+        },
+        {
+          "title": "A Review and Analysis of Habit in Understanding Behaviour",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "supports": "Справочное исследование повторения, контекста и связей стимула и реакции; поддерживает анализ поведения без классификации людей.",
+          "canonical_claim_ids": [
+            "kfa-17",
+            "kfa-18"
+          ],
+          "canonical_source_ids": [
+            "src-habit-review"
+          ]
+        },
+        {
+          "title": "Measurement of Individual Differences in Cognitive Biases",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "supports": "Методологическая критика надёжности измерений и чрезмерного обобщения отдельного тестового результата до устойчивых индивидуальных различий.",
+          "canonical_claim_ids": [
+            "kfa-14"
+          ],
+          "canonical_source_ids": [
+            "src-bias-measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "reference_links": [
+        {
+          "title": "Folkman, Lazarus mfl. (1986) – Dynamics of a Stressful Encounter",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "supports": "Первичное исследование отношений между первичной оценкой, воспринимаемыми возможностями совладания, стратегиями и результатами. Поддерживает транзакционную оценку стресса в пределах дизайна.",
+          "canonical_claim_ids": [
+            "kfa-26"
+          ],
+          "canonical_source_ids": [
+            "src-stress-appraisal"
+          ]
+        },
+        {
+          "title": "WHO – Stress (helseinformasjon)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/stress",
+          "supports": "Профессиональное введение в физические и психологические реакции на стресс и индивидуальную вариативность. Страница ВОЗ не доказывает конкретного теоретического механизма.",
+          "canonical_claim_ids": [
+            "kfa-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-stress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "reference_links": [
+        {
+          "title": "Early Childhood Attachment Stability and Change – metaanalyse (2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+          "supports": "Opie и коллеги: онлайн-публикация 2020 года, журнальный том 2021 года. Метаанализ измерений «Незнакомой ситуации» в раннем детстве (устойчивость надёжной/ненадёжной привязанности r = 0.28; каппа четырёх категорий = 0.23), признаки публикационного смещения. Не позволяет классифицировать человека по одному событию.",
+          "canonical_claim_ids": [
+            "uol-04",
+            "uol-05",
+            "uol-06"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-early-meta"
+          ]
+        },
+        {
+          "title": "Pinquart, Feussner og Ahnert (2013) – Meta-analytic Evidence for Stability in Attachments",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+          "supports": "Метаанализ от детства до раннего взрослого возраста (около 21 000 измерений привязанности), показывающий умеренную устойчивость и значительные временные и контекстные различия; не индивидуальный жизненный прогноз.",
+          "canonical_claim_ids": [
+            "uol-05",
+            "uol-26"
+          ],
+          "canonical_source_ids": [
+            "src-attachment-lifespan-meta"
+          ]
+        },
+        {
+          "title": "Rosmalen mfl. (2015) – opprinnelsen til Ainsworths Strange Situation",
+          "url": "https://doi.org/10.1002/jhbs.21729",
+          "supports": "Историческая статья о развитии инструмента, предшественниках и исследовательском контексте; дополняет метаанализы устойчивости, но не является индивидуальной диагностикой.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome – Bowlby, The Nature of the Child's Tie to his Mother (1958)",
+          "url": "https://wellcomecollection.org/works/ebjjsja2",
+          "supports": "Историческая архивная запись оригинальной статьи Боулби; библиография, а не лонгитюдное доказательство эффекта.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – Attachment, exploration and separation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "supports": "Оригинальная публикация наблюдательного исследования «Незнакомой ситуации» (Child Development 41:49–67); запись подтверждает методическую традицию, не диагностическое применение.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Blehar, Waters og Wall – Patterns of Attachment",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+          "supports": "Издатель описывает наблюдения, методы и анализ балтиморского исследования. Современный издатель указывает 1979 год, другие библиографии — 1978; различие дат, а не два самостоятельных исходных исследования.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958), The Nature of the Child's Tie to His Mother – PubMed originalbibliografi",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+          "supports": "Оригинальная публикация 1958 года, Int J Psychoanal 39(5):350–373; в PubMed нет резюме. Текст содержит понятие опекуна и пять гипотетических поведенческих компонентов, не индивидуальную диагностику или рандомизированное испытание.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970), Child Development originalutgave hos JSTOR",
+          "url": "https://www.jstor.org/stable/1127388",
+          "supports": "Оригинальная библиография JSTOR и копия статьи: N = 56, подвыборки 23 + 33, восемь эпизодов; надёжность исследовалась в подвыборках 4/8/14. Исторические данные ограничены белыми детьми среднего класса.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth og Bell (1970) – full originalartikkel s. 49–67, lesbar reproduksjon",
+          "url": "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+          "supports": "20-страничная сторонняя копия оригинальной печати JSTOR, Child Development 41:49–67; пагинация, таблица 1 и рисунки сопоставлены с PubMed/JSTOR. С. 53: 56 детей/23 + 33; с. 54: совместное наблюдение 4 и кодирование частоты 8; с. 56: социальные оценки 14 и депонированное руководство NAPS 00762; с. 64–65: осторожность при интерпретации кратких наблюдений и измерении силы привязанности. Копия не размещена издателем, руководство NAPS не прочитано.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ainsworth, Bell og Stayton (1969) – ERIC ED056742, opprinnelig forskningsmanuskript",
+          "url": "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+          "supports": "38-страничная исследовательская рукопись июля 1969 года, 39-страничный PDF-скан ERIC с отдельной обложкой. Метод и критерии классификации (печатные с. 4–8) описывают A/B/C, восемь подгрупп и домашние наблюдения только 23 из 56 детей; обсуждение (с. 26–27) отвергает ранжирование по силе привязанности. Это не NAPS 00762 и не обязательно идентичная переработанной главе 1971 года версия.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Wellcome Collection – Bowlbys arkivkopi av Ainsworth, Bell og Staytons manuskript, ca. 1969",
+          "url": "https://wellcomecollection.org/works/r7t3nned",
+          "supports": "Независимый архивный каталог черновиков в фонде Боулби PP/BOW/J.1/13 около 1969 года. Экземпляр Wellcome не проверен постранично; каталог отдельно подтверждает лишь существование черновиков.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Routledge – Patterns of Attachment, 2015 Classic Edition med appendiks I–III",
+          "url": "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+          "supports": "Описание издателя документирует приложения об инструкциях матери, кодировании частоты и оценках социального поведения. Оглавление 2015 года помещает их на печатных с. 316, 319 и 336. Полная книга не изучена, соответствие NAPS 00762 не проверено.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment, 2015 – kontrollert bokutdrag og innholdsfortegnelse",
+          "url": "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "148-страничный PDF на стороннем сайте Mindsplain содержит описание новых приложений в предисловии 2015 года, оглавление и сведения о том, что приложения I–III касаются процедуры и кодирования. Печатные страницы приложений 316–355 отсутствуют; конкретные правила кодирования не подтверждаются.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Patterns of Attachment (2015 Classic Edition) – originalforord fra 1978 og nytt forord, faktisk lest",
+          "url": "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+          "supports": "148-страничная сторонняя выдержка с полным предисловием 1978 года (с. xxxvii–xlvi) и предисловием 2015 года. Непосредственная проверка с. xli (нет рандомизированного эксперимента или контроля порядка), xliii–xliv (межкультурная осторожность, 106 участников и три типа анализа/кодирования), с. x предисловия 2015 года (переиздание шкал домашних наблюдений). Главы 2/3 и приложения I–III не прочитаны; NAPS 00762 не сопоставлен.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Everett Waters (2002) – The Ainsworth Strange Situation, kodingsveiledning og klassifikasjon",
+          "url": "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+          "supports": "18-страничный PDF на исследовательском сайте Университета Стоуни-Брук. С. 1 приписывает описания кодирования Эйнсворт и коллегам (1978), отличая их от комментариев и матрицы сходства Уотерса (2002). С. 1: четыре семибалльные шкалы воссоединения, видео, экспертное согласие и адаптация к дистрессу ребёнка; с. 11: сходящиеся поведенческие доказательства и возможность отсутствия классификации; с. 14: D явно вне исходной системы. Это не NAPS 00762.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bowlby (1958) – full 24-siders originaltrykk-reproduksjon, International Journal of Psycho-Analysis",
+          "url": "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf",
+          "supports": "Копия оригинальной печати The Nature of the Child's Tie to His Mother, 39:350–373, библиографически сверенная с PubMed и Wellcome. С. 350, прим. 2: мать как фактический опекун; с. 350–351: четыре конкурирующие теории и пять гипотетических компонентов; с. 365–366: этологическая гипотеза ещё не проверена; с. 370: монотропия описательна, не причинна. Полный документ доступен, ключевые страницы визуально проверены; нет отдельного количественного исследования или полной независимой методологической валидации.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "reference_links": [
+        {
+          "title": "Bandura, Ross og Ross (1961) – Transmission of Aggression Through Imitation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "supports": "Первичное исследование наблюдения и подражания детей в ограниченном эксперименте. Документирует историю моделирования, не автоматические эффекты во всех школьных и семейных средах.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Bandura (1977) – Self-efficacy: Toward a Unifying Theory of Behavioral Change",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+          "supports": "Оригинальная статья о самоэффективности как теоретическом механизме. Публикация сама по себе не подтверждает предсказание или причинность каждого индивидуального действия.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "reference_links": [
+        {
+          "title": "Deci (1971) – Effects of Externally Mediated Rewards on Intrinsic Motivation",
+          "url": "https://doi.org/10.1037/h0030644",
+          "supports": "Оригинальное исследование с двумя лабораторными и одним полевым экспериментом о наградах и интересе к задаче. Результаты относятся к конкретным условиям и не доказывают, что все награды снижают мотивацию.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Deci og Ryan (2000) – The 'What' and 'Why' of Goal Pursuits",
+          "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+          "supports": "Ключевой исторический текст об автономии, компетентности и связанности с другими и различиях форм внешней регуляции. Предпосылки модели сами по себе не дают причинных доказательств для каждой учебной ситуации.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Ryan og Deci (2020) – Intrinsic and Extrinsic Motivation",
+          "url": "https://doi.org/10.1016/j.cedpsych.2020.101860",
+          "supports": "Обзор объясняет различную степень самодетерминации внешней мотивации и действие поддержки автономии в образовании. Теоретическое обобщение, не отдельное испытание результатов.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Student Motivation and Associated Outcomes – metaanalyse",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+          "supports": "Метаанализ видов мотивации учащихся и их связи с достижениями, настойчивостью и благополучием. Наблюдательные ассоциации нельзя читать как универсальные индивидуальные причинные объяснения.",
+          "canonical_claim_ids": [
+            "uol-13"
+          ],
+          "canonical_source_ids": [
+            "src-student-motivation"
+          ]
+        },
+        {
+          "title": "Pathways to Student Motivation – forskningsoversikt",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35330866/",
+          "supports": "Источник связей между поддержкой автономии, компетентностью, принадлежностью и школьной мотивацией. Аргумент относится к образовательным контекстам, не к универсальной мере ценности или потенциала учащихся.",
+          "canonical_claim_ids": [
+            "uol-14"
+          ],
+          "canonical_source_ids": [
+            "src-motivation-pathways"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "reference_links": [
+        {
+          "title": "Ebbinghaus (1885) – Über das Gedächtnis",
+          "url": "https://www.loc.gov/item/e11000616/",
+          "supports": "Оригинальное издание подтверждает экспериментальное изучение памяти Эббингаузом. Исторические методы не проверяют непосредственно современное обучение в классе.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Roediger og Karpicke (2006) – Test-Enhanced Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "supports": "Первичное исследование, сопоставляющее тесты извлечения и перечитывание при разных интервалах сохранения. Эффект ограничен материалами и определёнными условиями тестирования.",
+          "canonical_claim_ids": [
+            "uol-10"
+          ],
+          "canonical_source_ids": [
+            "src-retrieval-practice"
+          ]
+        },
+        {
+          "title": "Cepeda mfl. (2006) – Distributed Practice in Verbal Recall Tasks",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "supports": "Количественный синтез распределённой практики в задачах вербальной памяти, включая значение интервала между занятиями и целевой длительности сохранения. Не предписывает единого оптимального интервала для всех знаний.",
+          "canonical_claim_ids": [
+            "uol-11"
+          ],
+          "canonical_source_ids": [
+            "src-spacing"
+          ]
+        },
+        {
+          "title": "Karpicke og Roediger (2008) – The Critical Importance of Retrieval for Learning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+          "supports": "Эксперимент извлечения иностранных слов и отсроченного сохранения. Показывает конкретный результат научения, а не пользу каждого теста в любых условиях.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "reference_links": [
+        {
+          "title": "Erikson (1968) – Identity: Youth and Crisis",
+          "url": "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "supports": "Библиографическое свидетельство оригинальной работы об идентичности и психосоциальном развитии; запись не доказывает универсальной эмпирической применимости.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Development and Validation of Ego-Identity Status",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "supports": "Оригинальное исследование 1966 года, вводящее модель статусов идентичности. При обобщении учитываются состав выборки и метод интервью.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Marcia (1966) – Abstract og designinformasjon hos APA",
+          "url": "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "supports": "Зарегистрированное резюме оригинальной публикации описывает 86 студентов-мужчин, интервью и исследованные показатели. Не основание для индивидуальной диагностики.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Branje mfl. (2021) – Dynamics of Identity Development in Adolescence",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34820948/",
+          "supports": "Справочный образовательный синтез созревания, устойчивости, изменения, отношений и жизненных переходов с ограничениями индивидуального прогноза.",
+          "canonical_claim_ids": [
+            "uol-22",
+            "uol-23",
+            "uol-25"
+          ],
+          "canonical_source_ids": [
+            "src-identity-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "reference_links": [
+        {
+          "title": "Tajfel, Billig, Bundy og Flament (1971) – Social Categorization and Intergroup Behaviour",
+          "url": "https://doi.org/10.1002/ejsp.2420010202",
+          "supports": "Оригинальные исследования категоризации и предпочтения своей группы в задачах распределения в минимальных группах. Исторический предшественник, не доказательство всех последующих теоретических утверждений.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "Рецензируемый обзор норм, групповой идентификации и социального влияния, включая контекстные модераторы. Не оправдывает индивидуальных стереотипов.",
+          "canonical_claim_ids": [
+            "sns-01"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Sherif mfl. (1954/1961) – Intergroup Conflict and Cooperation, forskningsdesign",
+          "url": "https://www.yorku.ca/pclassic/Sherif/chap2.htm",
+          "supports": "Оцифрованная первичная работа о межгрупповом конфликте, сотрудничестве и конкурирующих целях; документирует отдельную аналитическую программу, не результат каждой группы.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "konformitet",
+      "reference_links": [
+        {
+          "title": "Solomon Asch (1956) – Studies of Independence and Conformity",
+          "url": "https://doi.org/10.1037/h0093718",
+          "supports": "Оригинальные эксперименты группового давления и ответов в конкретных лабораторных условиях. Репликация, культурный перенос и современные цифровые контексты требуют отдельных источников.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Spears (2021) – Social Influence and Group Identity",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+          "supports": "Обзор сопоставляет социальную идентичность с нормативным и информационным влиянием, обсуждает анонимность и контекст. Поддерживает групповую идентификацию как модератор, а не универсальное подчинение.",
+          "canonical_claim_ids": [
+            "sns-06"
+          ],
+          "canonical_source_ids": [
+            "src-social-identity-influence"
+          ]
+        },
+        {
+          "title": "Bond og Smith (1996) – Culture and Conformity, metaanalyse",
+          "url": "https://doi.org/10.1037/0033-2909.119.1.111",
+          "supports": "Метаанализ 133 исследований типа Аша из 17 стран о временной и культурной вариативности; конкретные задания, не универсальные индивидуальные показатели.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "reference_links": [
+        {
+          "title": "Weiss (1973) – Loneliness, NLM Catalog",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+          "supports": "Библиографическое свидетельство оригинальной работы об эмоциональной и социальной изоляции; каталог не является новым причинным исследованием.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Baumeister og Leary (1995) – The Need to Belong",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+          "supports": "Оригинальный обзор исследований устойчивых позитивных отношений как человеческой мотивации; синтез с теоретическими ограничениями.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Social Connection",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+          "supports": "Справочный источник определений субъективного одиночества, объективной социальной изоляции и качества социальных связей.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26"
+          ],
+          "canonical_source_ids": [
+            "src-who-social-connection"
+          ]
+        },
+        {
+          "title": "WHO – Commission on Social Connection",
+          "url": "https://www.who.int/publications/b/79027",
+          "supports": "Авторитетный доклад о социальных связях в общественном здравоохранении; оценка вмешательств не является индивидуальной диагностикой.",
+          "canonical_claim_ids": [
+            "sns-25",
+            "sns-26",
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-who-commission"
+          ]
+        },
+        {
+          "title": "Loneliness Interventions – Systematic Review",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/",
+          "supports": "Обзор вмешательств и измерений с вариативностью эффектов и методов; автоматически не подтверждает эффективность каждого места встреч.",
+          "canonical_claim_ids": [
+            "sns-27"
+          ],
+          "canonical_source_ids": [
+            "src-loneliness-interventions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "reference_links": [
+        {
+          "title": "Goffman (1963) – Stigma: Notes on the Management of Spoiled Identity",
+          "url": "https://books.google.com/books?id=cfBGAAAAMAAJ",
+          "supports": "Библиографическое свидетельство оригинальной книги 1963 года о социальной идентичности и обращении с дискредитацией; каталог сам по себе не устанавливает современную распространённость.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Link og Phelan (2001) – Conceptualizing Stigma",
+          "url": "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+          "supports": "Рецензируемый теоретический обзор компонентов стигмы и значения социальной власти; синтез, а не один контролируемый эксперимент.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Mental Illness Stigma: Concepts, Consequences and Initiatives – World Psychiatry",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+          "supports": "Образовательный источник о стигме, дискриминации и уровнях анализа; определяет область теории, а не свойства конкретных людей.",
+          "canonical_claim_ids": [
+            "sns-19"
+          ],
+          "canonical_source_ids": [
+            "src-stigma-framework"
+          ]
+        },
+        {
+          "title": "Structural Stigma and Health Inequalities – Social Science & Medicine",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27977256/",
+          "supports": "Обзор вклада законов, норм и организации учреждений в структурную стигму. Структурная связь не доказывает индивидуального намерения.",
+          "canonical_claim_ids": [
+            "sns-22"
+          ],
+          "canonical_source_ids": [
+            "src-structural-stigma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "Оригинальная публикация сентября 1944 года о реакциях острого горя, библиографически проверенная; историческое клиническое наблюдение, не современное репрезентативное когортное исследование.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements of Immediate and Mid-Term Mass Trauma Intervention",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Историческое обобщение пяти принципов психосоциального сопровождения после массовой травмы; экспертный консенсус, не гарантия универсальной эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Справочный источник об одновременном воздействии кризисов на общество, условия жизни, психическое здоровье и службы.",
+          "canonical_claim_ids": [
+            "tkr-13"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Utøya 22. juli, tredje intervjurunde",
+          "url": "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+          "supports": "Авторитетное норвежское лонгитюдное исследование различий реакций, поддержки и услуг без диагностики названных людей.",
+          "canonical_claim_ids": [
+            "tkr-14"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-utoya3"
+          ]
+        },
+        {
+          "title": "22. juli-senteret – mandat",
+          "url": "https://www.22julisenteret.no/no/om-senteret/mandat",
+          "supports": "Справочный источник о документировании, памяти и образовании, явно отличаемых от психологической оценки.",
+          "canonical_claim_ids": [
+            "tkr-15"
+          ],
+          "canonical_source_ids": [
+            "src-22july-mandate"
+          ]
+        },
+        {
+          "title": "Kollektiv traumeforskning – flernivå meta-syntese",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41255188/",
+          "supports": "Современный справочный обзор реляционных, индивидуальных и социокультурных подходов, не мера индивидуального риска.",
+          "canonical_claim_ids": [
+            "tkr-23"
+          ],
+          "canonical_source_ids": [
+            "src-collective-resilience-meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resiliens",
+      "reference_links": [
+        {
+          "title": "Ann S. Masten (2001) – Ordinary Magic: Resilience Processes in Development",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+          "supports": "Историческая статья о защитных системах развития и резильентности как обычных процессах адаптации, а не моральной силе или неуязвимости.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Zalta mfl. (2021) – Social Support and Self-Reported PTSD Symptoms: Meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+          "supports": "Метаанализ связей социальной поддержки и самоотчётных симптомов ПТСР у взрослых, переживших травму; неоднородность и дизайны ограничивают причинные и индивидуальные выводы.",
+          "canonical_claim_ids": [
+            "tkr-20",
+            "tkr-24"
+          ],
+          "canonical_source_ids": [
+            "src-social-support-meta"
+          ]
+        },
+        {
+          "title": "Werner og Smith (1982) – Vulnerable, but Invincible",
+          "url": "https://wellcomecollection.org/works/wxaez2sy",
+          "supports": "Библиографическая запись книги Вернер и Смит 1982 года (McGraw-Hill) о детях и подростках Кауаи. Не следует ссылаться на неё для наблюдения в 32 года. Полные методы и результаты ещё не изучены.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1989) – dokumentert opptrykk av 1982-boken",
+          "url": "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+          "supports": "Университетский каталог CiNii определяет Adams, Bannister, Cox (1989), ISBN 0937431036, как переиздание McGraw-Hill 1982 года. Вернер сама приводит оба года в статье Acta Paediatrica 1997 года. Это не новое исследование в 32 года; полные методы и результаты переиздания не проверены.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Masten (2018) – Resilience Theory and Research on Children and Families",
+          "url": "https://doi.org/10.1111/jftr.12255",
+          "supports": "Исторический рецензируемый синтез резильентности как адаптации в системах, а не единой индивидуальной черты.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Australian Institute of Family Studies – Kauai Longitudinal Study",
+          "url": "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+          "supports": "Австралийское публичное описание исследований идентифицирует Kauai Longitudinal Study 1955 года, когорту 698 и лонгитюдный дизайн; документирует историю, не причинные эффекты защиты.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – High-Risk Children in Young Adulthood, oppfølging til 32 år",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+          "supports": "Оригинальная статья American Journal of Orthopsychiatry, 59:72–81, январь 1989 года; резюме издателя о когорте 1955 года и изменяющихся с возрастом и полом связях риска и защиты. Причинное вмешательство не документировано.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – Risk, resilience, and recovery – Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+          "supports": "Вернер (1993), Development and Psychopathology 5:503–515 (метаданные издателя и читаемая копия оригинала): когорта 698, высокий риск 201, резильентные траектории 72, наблюдение взрослых подгрупп 88/90/80%. С. 508–510 описывают анализ латентных путей; с. 513–514 ограничивают выводы о неоценённых вмешательствах и культурной переносимости. Наблюдение взрослых и рисунки отсылают к Вернер и Смит (1992), не книге 1982 года; нет доказательства рандомизированного эффекта.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1982) – originalutgaven hos Google Books",
+          "url": "https://books.google.com/books?id=1YqZAAAAIAAJ",
+          "supports": "Независимая библиографическая проверка полного названия, обоих авторов, McGraw-Hill 1982, 229 страниц и ограниченного предварительного просмотра. Не обеспечивает доступа к полному методу или исходным таблицам.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1993) – lesbar reproduksjon av originaltrykket",
+          "url": "https://www.scribd.com/document/799482252/Werner-1993",
+          "supports": "Сторонняя копия печатных с. 503–515, сверенная с библиографией Cambridge. С. 508–510 описывают анализ латентных путей; с. 513–514 содержат оговорки автора об эффектах вмешательств и культурном переносе. Копия не аутентифицирована издателем.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner og Smith (1992) – Overcoming the Odds, Cornell University Press",
+          "url": "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+          "supports": "Оригинальная запись издателя отдельной книги Вернер и Смит 1992 года, описывающая 505 участников взрослого обследования. Издатель указывает открытое издание, но полные методические приложения и рисунки не изучены; N = 505 не следует автоматически считать общим числом сохранившихся участников.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "US National Library of Medicine – katalogomtale av Overcoming the Odds (1992)",
+          "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+          "supports": "Каталог NLM описывает 505 взрослых и называет 614 числом родившихся, в отличие от 698 в статье Вернер 1993 года. Расхождение методологически не объяснено. Каталог не является независимой реконструкцией выбывания.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Lohmöller (1989) – Latent Variable Path Modeling with Partial Least Squares",
+          "url": "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+          "supports": "Описание Springer семейства методов PLS Ломёллера. Вернер (1993, с. 508) ссылается на Lohmöller (1984) для анализа путей с латентными переменными; позднейшая методическая книга задаёт исторический контекст PLS, а не фактический алгоритм оценивания или коэффициенты Кауаи.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner (1989) – Children of the Garden Island, Scientific American",
+          "url": "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+          "supports": "Современный исследованию отчёт Эмми Вернер в Scientific American 260(4), с. 106–111. Прямая визуальная проверка шестистраничной копии UNC Wilmington: с. 106 различает 2 203 беременности и 1 963 рождения 1954–1956 годов и когорту 698 1955 года; с. 110 сообщает о найденных 545 участниках и 62 из 72 резильентных детей высокого риска. Не проверенный расчёт выбывания и не приложение 1992 года.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Werner, Bierman mfl. (1968) – tiårsoppfølging i Pediatrics",
+          "url": "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT",
+          "supports": "Оригинальное резюме AAP, Pediatrics 42(1):112–127, описывает 866 детей в анализе, объединяющем родившихся в 1955 году и отдельную выборку 1956 года. Использовались записи, оценки учителей, тесты, психологические обследования и оценки среды. Полная статья не проверена; 866 не является размером когорты 1955 года (698).",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "reference_links": [
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Оригинальный рецензируемый синтез принципов безопасности, успокоения, эффективности, социальных связей и надежды; консенсус и обобщение, не одно рандомизированное испытание.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO mfl. (2011) – Psychological First Aid: Guide for Field Workers",
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "supports": "Авторитетное практическое руководство по выслушиванию без давления, конкретным потребностям, социальной и практической поддержке. Не психотерапия.",
+          "canonical_claim_ids": [
+            "tkr-08"
+          ],
+          "canonical_source_ids": [
+            "src-who-pfa"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Справочный кризисный контекст физической защиты, практической помощи и многоуровневой поддержки, не индивидуальной оценки.",
+          "canonical_claim_ids": [
+            "tkr-07",
+            "tkr-16"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Early Outreach to Survivors of 22 July 2011",
+          "url": "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/",
+          "supports": "Авторитетное норвежское исследование фактической инициативной помощи и неудовлетворённых потребностей после кризиса; не гарантия эффективности для всех.",
+          "canonical_claim_ids": [
+            "tkr-09"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-outreach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "reference_links": [
+        {
+          "title": "Evan Stark (2007) – Coercive Control",
+          "url": "https://academic.oup.com/book/54159",
+          "supports": "Оригинальная книга Oxford University Press о принудительном контроле как паттерне ограничения свободы действий, изоляции и угроз. Не правило доказательства или индивидуальный диагноз.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "NKVTS – Fortsettelsesvold etter samlivsbrudd",
+          "url": "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "supports": "Современное авторитетное норвежское исследование трудностей и качества жизни после формального расставания без обобщения на все случаи.",
+          "canonical_claim_ids": [
+            "tkr-05"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-continuing-violence"
+          ]
+        },
+        {
+          "title": "WHO – Mental Health in Emergencies",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "supports": "Справочный источник о том, как угрозы, социальные условия и ограниченные услуги могут усиливать трудности и снижать безопасность.",
+          "canonical_claim_ids": [
+            "tkr-04",
+            "tkr-21"
+          ],
+          "canonical_source_ids": [
+            "src-who-emergencies"
+          ]
+        },
+        {
+          "title": "NKVTS – Traumer og posttraumatisk stresslidelse",
+          "url": "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/",
+          "supports": "Справочный источник, поясняющий, что неспецифические реакции сами по себе не доказывают воздействия или клинического диагноза.",
+          "canonical_claim_ids": [
+            "tkr-06"
+          ],
+          "canonical_source_ids": [
+            "src-nkvts-trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "reference_links": [
+        {
+          "title": "Kübler-Ross (1969) – On Death and Dying, historisk bakgrunn",
+          "url": "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+          "supports": "Историческое описание оригинальной работы и интервью с умирающими пациентами; интервью не доказывают универсальной стадийной нормы.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (1999) – Dual Process Model of Coping with Bereavement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+          "supports": "Оригинальная публикация модели двойного процесса: чередование ориентации на утрату и восстановление. Теоретическое предложение, не универсальный протокол лечения.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Stroebe og Schut (2010) – Dual Process Model: A Decade On",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+          "supports": "Научное обновление теории, эмпирических сложностей и необходимости более точных проверок.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Grief and Bereavement: A Global Perspective",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+          "supports": "Образовательный справочный источник о культурной вариативности, горе и продолжительном горе. Поддерживает ограничения обобщения и различение обычного горя и клинических состояний.",
+          "canonical_claim_ids": [
+            "tkr-10"
+          ],
+          "canonical_source_ids": [
+            "src-grief-global-review"
+          ]
+        },
+        {
+          "title": "Stroebe mfl. – Cautioning Health-Care Professionals on Stages of Grief",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/",
+          "supports": "Историческая и методологическая критика популярного линейного представления о стадиях горя; не доказательство единой альтернативной последовательности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "reference_links": [
+        {
+          "title": "Beck, Rush, Shaw og Emery (1979) – Cognitive Therapy of Depression",
+          "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "supports": "Библиографическое свидетельство издателя об оригинальном издании 1979 года и традиции когнитивной терапии; каталог сам по себе не устанавливает величины эффектов лечения.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – veiledet eBehandling basert på kognitiv atferdsterapi",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "Авторитетное описание фактической норвежской программы лечения с направлением и сопровождением терапевта. Не подтверждает, что инструмент самопомощи History Go является лечением.",
+          "canonical_claim_ids": [
+            "phi-07"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Cuijpers mfl. (2023) – CBT for depresjon, metaanalyse av 409 studier",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "supports": "Cuijpers и коллеги (2023), полный текст World Psychiatry: 409 рандомизированных испытаний, 518 сравнений, 52 702 участника. КПТ против контроля g = 0.79 (I² = 85%), подгруппа низкого риска смещения g = 0.60, после поправки на публикационное смещение g = 0.47; против других психотерапий g = 0.06, без устойчивого различия в большинстве анализов чувствительности. Нет утверждения универсальной эффективности при других диагнозах или для History Go.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – Thinking and Depression I: Idiosyncratic Content and Cognitive Distortions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "supports": "Оригинальная статья документирует развитие теории и публикацию 1963 года; библиография сама по себе не является рандомизированным испытанием или доказательством эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Kovacs, Rush, Beck og Hollon (1981) – kontrollert oppfølging",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+          "supports": "Ковач и коллеги (1981): 12-недельное контролируемое сравнение когнитивной терапии и имипрамина у 44 взрослых амбулаторных пациентов с депрессией; естественное годовое наблюдение 35 завершивших протокол. Самооценённые симптомы депрессии были значимо ниже в когнитивной группе, остальные межгрупповые различия не были значимы. Обобщение ограничено.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Albert Ellis (1958) – Rational Psychotherapy",
+          "url": "https://doi.org/10.1080/00221309.1958.9710170",
+          "supports": "Оригинальная статья Journal of General Psychology, 59:35–49, документирует самостоятельную традицию рациональной терапии Эллиса; историческое существование не доказывает эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963), Thinking and Depression I – JAMA Psychiatry originalpublikasjon",
+          "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+          "supports": "Оригинальная журнальная публикация и DOI Бека (1963). Страница издателя сама по себе не даёт полного метода; оригинальная печать также изучена по идентифицированной сторонней копии.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Beck (1963) – originaltrykk, lesbar tredjepartsreproduksjon",
+          "url": "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+          "supports": "Копия оригинала Archives of General Psychiatry 9:324–333; с. 325 о 50 пациентах с депрессией и 31 для сравнения, с. 332–333 о признанных автором методологических ограничениях, выводе и причинной гипотезе. Сторонняя копия, библиография сверена с JAMA.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Kovacs, Beck, Weissenburger og Hollon (1981) – Differential effects of cognitive therapy and pharmacotherapy on depressive symptoms",
+          "url": "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+          "supports": "Оригинальное резюме Elsevier, Journal of Affective Disorders 3(3):221–229, DOI 10.1016/0165-0327(81)90024-0. 35 амбулаторных пациентов с депрессией; перекрёстно-лаговый панельный анализ изменений симптомов на неделях 1–4; изменения безнадёжности/Я-концепции/настроения обычно предшествовали соматическим и мотивационным изменениям при когнитивной терапии. Авторы требуют контроля плацебо или списка ожидания для установления специфичности. Полный текст, матрицы модели и пересечение участников не проверены.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs og Hollon (1977) – full originalartikkel om CBT versus imipramin",
+          "url": "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+          "supports": "21-страничный скан оригинала Cognitive Therapy and Research 1(1):17–37, DOI 10.1007/BF01173502; ключевые страницы визуально проверены: с. 17 (N = 41; 19/22), с. 22–25 (110 обследованных, распределение ограничено доступностью терапевтов, неослеплённые оценщики, неравный контакт), с. 25–27 (выбывание 1 против 8 и анализы), с. 32–35 (самокритика авторов и возможное смешение с эффектом контакта). Не установлено совпадение N=41 с N=44 Ковач 1981 года. Нет причинного доказательства специфического когнитивного механизма. Дополнительная проверка с. 24–27: план дозирования имипрамина и снижение в последние две недели, среднее 15.3 сессии когнитивных завершивших, руководство/супервизия/записи и опасения авторов о снижении дозы на с. 27. Не доказательство фактического причинного эффекта дозы.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Rush, Beck, Kovacs, Weissenburger og Hollon (1982) – håpløshet og selvoppfatning",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7091401/",
+          "supports": "Оригинальное резюме American Journal of Psychiatry 139(7):862–866, DOI 10.1176/ajp.139.7.862, PMID 7091401. N = 35 пациентов с непсихотической униполярной депрессией за примерно 11 недель: когнитивная терапия против имипрамина; большее улучшение безнадёжности и более широкое улучшение Я-концепции в когнитивной группе. Доступ к полному тексту ограничен. N=35 нельзя отождествлять с двумя выборками 1981 года или 32 завершившими 1977 года без полной связи участников.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        }
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "reference_links": [
+        {
+          "title": "Gaustad sykehus – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "supports": "Датированная институциональная история планирования, Хермана Веделя Майора, Генриха Эрнста Ширмера и открытия в 1855 году.",
+          "canonical_claim_ids": [
+            "phi-19"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-gaustad"
+          ]
+        },
+        {
+          "title": "Dikemark psykiatriske sykehusmuseum – Oslo universitetssykehus",
+          "url": "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "supports": "Собственная музейная документация учреждения о больничной жизни с 1905 года, труде, изоляционных помещениях и истории лечения.",
+          "canonical_claim_ids": [
+            "phi-20"
+          ],
+          "canonical_source_ids": [
+            "src-ous-dikemark"
+          ]
+        },
+        {
+          "title": "Psykiatrisk avdeling, Vinderen – Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "supports": "Исторический обзор клиники, открытой в 1926 году, и переноса университетского преподавания из Гаустада.",
+          "canonical_claim_ids": [
+            "phi-21"
+          ],
+          "canonical_source_ids": [
+            "src-oslobyleksikon-vinderen"
+          ]
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Нормативное руководство по личностно-центрированной, основанной на правах и местном сообществе организации. Не доказывает причинный эффект конкретной норвежской реформы.",
+          "canonical_claim_ids": [
+            "phi-25"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        },
+        {
+          "title": "Psykisk helsevernloven – kanonisk rettskilde",
+          "url": "https://lovdata.no/dokument/NL/lov/1999-07-02-62",
+          "supports": "Законодательство, отличающее современные правовые гарантии и регулирование принуждения от исторической практики. Не индивидуальная правовая оценка.",
+          "canonical_claim_ids": [
+            "phi-16"
+          ],
+          "canonical_source_ids": [
+            "src-phvl-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "reference_links": [
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "Оригинальная статья Science о необходимости включения биологических, психологических и социальных измерений в медицинское объяснение. Теоретическая рамка, не универсально проверенная причинная модель.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Нормативное руководство по личностно-центрированным и основанным на правах услугам психического здоровья. Поддерживает контекст услуг и общества, не эмпирическую валидацию самой модели Энгеля.",
+          "canonical_claim_ids": [
+            "phi-03"
+          ],
+          "canonical_source_ids": [
+            "src-who-guidance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "reference_links": [
+        {
+          "title": "Peplau (1952) – Interpersonal Relations in Nursing",
+          "url": "https://archive.org/details/interpersonalrel00pepl",
+          "supports": "Библиографическая запись оригинального издания 1952 года; теория сестринских отношений, не доказательство универсальной клинической эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "George L. Engel (1977) – The Need for a New Medical Model",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "supports": "Оригинальная статья в поддержку биопсихосоциального понимания; теоретическая рамка, не универсально валидированный лечебный протокол.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Нормативное руководство по правам и услугам, не исследование эффективности каждого местного вмешательства.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "Справочное описание оценки, лечения и координации в национальном маршруте помощи; назначение и процесс, не гарантированные результаты.",
+          "canonical_claim_ids": [
+            "phi-06"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "reference_links": [
+        {
+          "title": "Erich Lindemann (1944) – Symptomatology and Management of Acute Grief",
+          "url": "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "supports": "Оригинальная историческая наблюдательная работа об остром горе; не репрезентативная основа всех кризисных траекторий.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Gerald Caplan (1964) – Principles of Preventive Psychiatry",
+          "url": "https://wellcomecollection.org/works/mzxhk64x",
+          "supports": "Библиотечная запись издания 1964 года и традиции профилактической психиатрии Каплана; полная аргументация книги подробно не проверена.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Hobfoll mfl. (2007) – Five Essential Elements",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "supports": "Синтез и экспертный консенсус о поддержке при массовых трудностях; не рандомизированное доказательство каждой программы.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Mental Health Crisis Services",
+          "url": "https://www.who.int/publications/i/item/9789240025721",
+          "supports": "Авторитетное нормативное описание личностно-центрированных кризисных служб на основе прав; не индивидуальная сортировка.",
+          "canonical_claim_ids": [
+            "phi-23"
+          ],
+          "canonical_source_ids": [
+            "src-who-crisis"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Psykiske lidelser, voksne",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne",
+          "supports": "Авторитетный национальный маршрут помощи с координацией и последующим сопровождением; нормативная системная основа.",
+          "canonical_claim_ids": [
+            "phi-24"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-forlop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "reference_links": [
+        {
+          "title": "Talcott Parsons (1951) – Illness and the Role of the Physician",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+          "supports": "Историческая публикация социологического анализа ролей, не модель всех фактических переживаний пациентов.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Charles, Gafni og Whelan (1997) – Shared Decision-Making",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+          "supports": "Оригинальная концептуальная работа о совместном принятии решений в общем медицинском контексте, не испытание результатов психотерапии.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "WHO (2021) – Guidance on Community Mental Health Services",
+          "url": "https://www.who.int/publications/i/item/9789240025707",
+          "supports": "Нормативная рамка личностно-центрированных услуг на основе прав; не доказательство фактического участия.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – Hjelp og behandling ved psykiske problemer",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+          "supports": "Авторитетная норвежская информация для пациентов о сведениях, выборе и участии; не утверждение достигнутой эффективности лечения.",
+          "canonical_claim_ids": [
+            "phi-10"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-hjelp"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – Medvirkning i behandlingsplan",
+          "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne",
+          "supports": "Справочный показатель документированного сотрудничества в лечебных планах; не непосредственная мера воспринимаемого пациентом влияния на решения.",
+          "canonical_claim_ids": [
+            "phi-12"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-medvirkning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "reference_links": [
+        {
+          "title": "Carl Rogers (1957) – Necessary and Sufficient Conditions",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+          "supports": "Оригинальная публикация формулировки Роджерсом условий отношений; теоретическая гипотеза, не универсальная гарантия клинической эффективности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Edward Bordin (1979) – Working Alliance",
+          "url": "https://doi.org/10.1037/h0085885",
+          "supports": "Оригинальная статья с целями, задачами и связью как компонентами модели; сама по себе не экспериментальное причинное доказательство.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Flückiger mfl. (2018) – The Alliance in Adult Psychotherapy",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+          "supports": "Метаанализ 295 независимых исследований и более 30 000 пациентов; положительная ассоциация и вопросы о направлении причинности.",
+          "canonical_claim_ids": [],
+          "canonical_source_ids": []
+        },
+        {
+          "title": "Helsenorge – eBehandling",
+          "url": "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+          "supports": "Авторитетная информация о сопровождаемой интернет-терапии и профессиональном наблюдении; описывает формат услуги, не специфический эффект альянса.",
+          "canonical_claim_ids": [
+            "phi-15"
+          ],
+          "canonical_source_ids": [
+            "src-helsenorge-ebehandling"
+          ]
+        },
+        {
+          "title": "Helsedirektoratet – første samtale i nasjonalt pasientforløp",
+          "url": "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten",
+          "supports": "Национальные справочные рекомендации об ожиданиях коммуникации и сотрудничества; не прямой показатель альянса.",
+          "canonical_claim_ids": [
+            "phi-14"
+          ],
+          "canonical_source_ids": [
+            "src-helsedir-utredning"
+          ]
+        }
+      ]
+    }
+  ]
+}

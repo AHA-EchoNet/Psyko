@@ -1,0 +1,135 @@
+{
+  "source": "data/psychology/psykoakademiet.json",
+  "source_blob": "8dcbf101b67181bfa9c5172768c716afd957a7af",
+  "target": "data/psychology/locales/pt/academy-modules.json",
+  "locale": "pt",
+  "module_id": "metode",
+  "editorial_state": "draft_not_independently_reviewed",
+  "entries": [
+    {
+      "key": "transfer_questions",
+      "question": {
+        "id": "metode_transfer_02",
+        "prompt": "Um questionário de motivação será usado em dois grupos de estudantes com diferentes níveis de domínio da língua de ensino. O que deve ser investigado antes de comparar os escores?",
+        "options": [
+          "Se as exigências linguísticas afetam os escores de maneiras não relacionadas à motivação.",
+          "Se os grupos têm o mesmo número de estudantes, como única verificação da validade.",
+          "Se os escores médios são iguais, como prova suficiente de equidade da mensuração."
+        ],
+        "correct": 0,
+        "feedback": [
+          "A língua e o formato das tarefas podem influenciar os indicadores. A comparação precisa de evidências que sustentem a interpretação em questão.",
+          "Reveja a distinção apresentada no módulo. A língua e o formato das tarefas podem influenciar os indicadores. A comparação precisa de evidências que sustentem a interpretação em questão.",
+          "Reveja a distinção apresentada no módulo. A língua e o formato das tarefas podem influenciar os indicadores. A comparação precisa de evidências que sustentem a interpretação em questão."
+        ],
+        "source_module_id": "metode",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "key": "critical_questions",
+      "question": {
+        "id": "metode_critical_02",
+        "prompt": "Um pesquisador valida um teste de concentração comparando-o com uma nova versão do mesmo teste. Que procedimento adicional forneceria evidências mais independentes?",
+        "options": [
+          "Compará-lo com outras medidas pertinentes e investigar de quais construtos o teste deve se distinguir.",
+          "Repetir a comparação com várias cópias do mesmo teste.",
+          "Usar a alta consistência interna como única medida de validade."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Indicadores independentes e diferenças esperadas podem fortalecer a validade de construto.",
+          "Instrumentos quase idênticos podem compartilhar as mesmas fontes de erro.",
+          "A consistência interna, por si só, não determina a validade da interpretação."
+        ],
+        "source_module_id": "metode",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "key": "critical_questions",
+      "question": {
+        "id": "metode_critical_03",
+        "prompt": "Um teste foi validado para identificar necessidades de aprendizagem no ensino. Um empregador pretende utilizá-lo na contratação. Qual é a objeção mais importante?",
+        "options": [
+          "As evidências anteriores podem ser transferidas se a redação do teste for mantida.",
+          "O novo uso e a nova população-alvo exigem evidências próprias de validade.",
+          "Basta ajustar o ponto de corte do escore."
+        ],
+        "correct": 1,
+        "feedback": [
+          "A mesma redação não garante validade para uma nova finalidade.",
+          "A validade diz respeito à interpretação e ao uso específicos do escore.",
+          "Alterar o ponto de corte não resolve a questão do que o teste mede."
+        ],
+        "source_module_id": "metode",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "key": "comparison_questions",
+      "question": {
+        "id": "metode_comparison_01",
+        "prompt": "Um questionário apresenta cinco fatores claros e escores estáveis. Como a psicometria e o modelo dos cinco grandes fatores se complementam na avaliação?",
+        "options": [
+          "O modelo de traços oferece uma hipótese sobre as dimensões, enquanto a psicometria investiga as evidências para a mensuração e seu uso.",
+          "O modelo de traços demonstra automaticamente a validade de todos os questionários com cinco fatores.",
+          "A psicometria só pode investigar se as pessoas têm traços estáveis, e não as propriedades das medidas."
+        ],
+        "correct": 0,
+        "feedback": [
+          "O modelo e a investigação da medida respondem a perguntas diferentes e complementares.",
+          "O número de fatores, isoladamente, não constitui evidência suficiente de validade.",
+          "A psicometria investiga, entre outras propriedades, a fidedignidade e a validade."
+        ],
+        "source_module_id": "metode",
+        "target_theory": "femfaktormodellen",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "key": "comparison_questions",
+      "question": {
+        "id": "metode_comparison_02",
+        "prompt": "Dois questionários de personalidade apresentam cinco fatores, mas as dimensões correspondentes se correlacionam fracamente. Que próximo passo pode distinguir uma estrutura comum de traços de padrões dependentes do instrumento?",
+        "options": [
+          "Comparar apenas o número de fatores e considerar a semelhança suficiente.",
+          "Investigar a validade convergente e discriminante com indicadores independentes e novas amostras.",
+          "Escolher o questionário com maior consistência interna como referência definitiva para a estrutura de traços."
+        ],
+        "correct": 1,
+        "feedback": [
+          "O mesmo número de fatores não significa que representem os mesmos construtos.",
+          "Indicadores independentes permitem testar se os questionários sustentam a mesma interpretação teórica.",
+          "A consistência interna não determina qual construto é medido."
+        ],
+        "source_module_id": "metode",
+        "target_theory": "femfaktormodellen",
+        "comparison_type": "empirical",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    },
+    {
+      "key": "comparison_questions",
+      "question": {
+        "id": "metode_comparison_03",
+        "prompt": "Um pesquisador pretende desenvolver uma nova medida de conscienciosidade. Como a teoria dos traços e a psicometria devem integrar o mesmo processo de trabalho?",
+        "options": [
+          "Definir as dimensões dos traços exclusivamente a partir dos primeiros resultados e depois evitar novos testes da teoria.",
+          "Tratar a teoria como resposta definitiva e considerar resultados divergentes erros de mensuração sem investigá-los.",
+          "Deduzir relações esperadas da teoria dos traços, desenvolver indicadores e revisar a medida quando as evidências de validade contrariarem as expectativas."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Uma análise inicial dos dados não basta para um teste independente do modelo.",
+          "As divergências podem decorrer tanto da medida quanto da teoria e precisam ser investigadas.",
+          "A teoria gera expectativas testáveis; a investigação da medida permite questioná-las."
+        ],
+        "source_module_id": "metode",
+        "target_theory": "femfaktormodellen",
+        "comparison_type": "synthesis",
+        "editorial_state": "draft_not_independently_reviewed"
+      }
+    }
+  ]
+}

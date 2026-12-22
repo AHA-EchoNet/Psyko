@@ -1,0 +1,74 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "诊断分类——克雷佩林、DSM 与 ICD",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "克雷佩林在19世纪发展了精神病学分类。DSM 于1952年问世；世界卫生组织于2019年通过 ICD-11，并于2024年发布临床诊断要求。",
+        "idea": "诊断手册为合格专业人员提供描述疾病状态和症状的共同语言。随着研究和医疗服务组织的发展，分类和要求也发生了变化。",
+        "method": "历史学者研究不同版本的诊断手册及其分类定义。研究人员区分评估者之间的一致性与分类本身的效度。",
+        "limit": "诊断手册并不是对个体生物学特征的最终解释。简短测验、图片或观察不能作为临床诊断的充分依据。",
+        "featured_reference_urls": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+          "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+          "https://www.who.int/standards/classifications/classification-of-diseases",
+          "https://www.who.int/publications/b/68103"
+        ]
+      }
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "精神分析",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "1895年，布洛伊尔和弗洛伊德出版《癔症研究》。约1900年，弗洛伊德将精神分析发展为一种独立的理论与治疗传统。",
+        "idea": "精神分析起源于通过患者的叙述、经历及有关无意识冲突的假设来理解症状的尝试。它对心理学史影响深远，但弗洛伊德许多具体解释仍有争议。",
+        "method": "弗洛伊德和布洛伊尔主要依靠临床谈话、个案和解释。后来的心理动力学疗法则采用其他研究方法，包括治疗研究。历史理论与现代治疗效果必须分别评估。",
+        "limit": "个案叙述可以提供启发，但不能单独证明心理困难的普遍原因。现代心理动力学治疗研究并不会自动证实弗洛伊德关于梦、性或无意识的理论。",
+        "featured_reference_urls": [
+          "https://www.loc.gov/item/76454571/",
+          "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+          "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+        ]
+      }
+    },
+    {
+      "id": "behaviorisme",
+      "title": "行为主义与操作性学习",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "约翰·B·华生于1913年提出行为主义研究纲领。B·F·斯金纳通过系统的行为实验发展操作性学习，并于1953年出版《科学与人类行为》。",
+        "idea": "行为主义研究情境、行为和后果之间的关系。在斯金纳的理论中，强化可以增加行为发生的概率；负强化并不等于惩罚。",
+        "method": "研究人员在受控环境中改变学习条件，统计可观察的行为，并检验效果是否重复出现。实验室之外的结果需要另行检验。",
+        "limit": "学习实验本身不足以解释主观体验、生物学条件或社会背景。一个实验情境中的行为变化不能推广到所有人。",
+        "featured_reference_urls": [
+          "https://doi.org/10.1037/h0074428",
+          "https://psychology.fas.harvard.edu/people/b-f-skinner",
+          "https://www.bfskinner.org/publications/books/"
+        ]
+      }
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "意识——从詹姆斯到全局工作空间",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "威廉·詹姆斯于1890年描述了体验的连续流。伯纳德·巴尔斯于1988年提出全局工作空间模型；约2001至2011年间，德阿纳及其同事研究信息如何进入有意识的处理。",
+        "idea": "大脑可以处理我们无法报告的信息。全局工作空间理论试图解释信息何时可以被多种任务利用，并能够被有意识地报告。",
+        "method": "在使用极短暂或被掩蔽刺激的实验中，研究人员将参与者报告看到的内容与其反应及脑活动进行比较，以检验特定假设。",
+        "limit": "能够报告的内容不一定涵盖全部体验。目前没有单一的脑部测量指标或理论能为意识提供完整且得到普遍认可的解释。",
+        "featured_reference_urls": [
+          "https://psychclassics.yorku.ca/James/Principles/",
+          "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+          "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "locale": "zh-Hans",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_examples_and_comparisons_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "诊断分类——克雷佩林、DSM 与 ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃米尔·克雷佩林；美国精神医学学会；世界卫生组织",
+      "example": "教学情境：课堂比较不同时期两本虚构诊断手册的目录。学生考察名称和要求如何变化，但不对示例中的任何人作出诊断。",
+      "example_secondary": "教学情境：一个虚构案例描述了若干症状，却缺少持续时间、严重程度和日常功能的信息。学生找出缺失资料，并解释为何即使某一类别看似合理，也不能据此确立诊断。",
+      "contrast": "心理测量学研究测量是否有效以及能否得到公平解释。临床分类则是由类别和决策要求构成的体系。因此，测验分数和诊断类别不能视为同一科学对象。",
+      "compare_with": "psykometri_validitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "精神分析",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "约瑟夫·布洛伊尔与西格蒙德·弗洛伊德；后续精神分析及心理动力学传统",
+      "example": "教学情境：一名学生在口试前感到紧张。心理动力学视角探讨这种情境唤起什么，以及哪些人际关系预期被激活。",
+      "example_secondary": "教学情境：研究者阅读早期精神分析的一份匿名历史病例，将患者自己的陈述与分析者后来的解释区分开。小组讨论哪些主张可以独立检验。",
+      "contrast": "精神分析通过临床谈话和解释研究无意识冲突等问题；认知心理学在可测量任务中检验范围较明确的记忆和注意模型。病例解释与实验预测提供不同类型的证据，任何一种都不能单独确立普遍解释。",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "行为主义与操作性学习",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "约翰·B. 华生与B. F. 斯金纳",
+      "example": "教学情境：手机通知打断阅读。行为分析考察打开手机前后紧接着发生的事情。",
+      "example_secondary": "教学情境：在受控学习任务中，参与者执行某个动作后，令人不快的声音停止。学生分析动作频率增加是否意味着负强化，以及它为什么不是惩罚。",
+      "contrast": "操作性行为主义研究行为后果如何改变行为再次发生的概率。社会学习理论还研究在亲自体验后果之前通过观察他人而学习。强化实验与模仿实验检验不同但可能相容的机制。",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "unngaelsesforsterkning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "意识——从詹姆斯到全局工作空间",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "威廉·詹姆斯；伯纳德·J. 巴尔斯；斯坦尼斯拉斯·德阿纳与让-皮埃尔·尚热",
+      "example": "教学情境：研究者极短暂地呈现一个词，有些参与者能读出，有些不能。学生区分刺激、测得的表现、参与者自述和关于信息可及性的合理推论。",
+      "example_secondary": "教学情境：两个虚构实验室在同一任务中分别记录按键和脑电图。课堂考察每种指标能揭示什么、可能的误差来源，以及为何任何一个指标都不能单独解决主观体验问题。",
+      "contrast": "认知心理学研究表征、记忆和信息加工，即使这些过程未被有意识地报告。全局工作空间理论提出较窄的问题：信息在何种条件下可以被协调使用并有意识地报告？竞争性的意识理论可能对同一神经发现作出不同解释。",
+      "compare_with": "kognitiv_psykologi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "认知心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "乌尔里克·奈瑟及参与认知转向的研究者",
+      "example": "教学情境：两个人记住了同一讲座的不同细节。在受控任务中改变注意要求和回忆条件。",
+      "example_secondary": "教学情境：两个实验组回忆同一词表，但只有一组在学习与测试之间完成干扰任务。学生区分观察结果与竞争性的记忆理论。",
+      "contrast": "行为主义研究可观察条件与行动之间的关系。认知心理学还通过反应时间、记忆错误等指标检验心理加工模型。间接指标中的某种模式可能符合多个模型，并不意味着可以直接读取思想。",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "arbeidsminne",
+        "oppmerksomhetsbias"
+      ],
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "人本主义心理学",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "卡尔·罗杰斯与亚伯拉罕·马斯洛",
+      "example": "教学情境：一名学生在稳妥的学习方向与自己十分投入的学科之间选择。问题在于他如何体验并说明这一选择。",
+      "example_secondary": "教学情境：两名学生比较罗杰斯提出的治疗改变的六个条件与马斯洛的需要理论，推导可检验的假设，并指出历史原文不能证明什么。",
+      "contrast": "行为主义研究学习条件与后果如何改变行为。人本主义模型还研究主观意义、感知到的选择自由和关系。罗杰斯的治疗条件与斯金纳的学习原理回答不同问题，需要相应的实证检验。",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "五因素人格模型（大五人格）",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "刘易斯·戈德堡、保罗·科斯塔与罗伯特·麦克雷",
+      "example": "教学情境：研究者比较不同时点的自我报告，控制测量误差，而不是把人划分为固定类型。",
+      "example_secondary": "教学情境：同一学生的尽责性自评与教师评定得分不同。课堂讨论测量误差、情境差异，以及为什么特质剖面不是诊断。",
+      "contrast": "五因素模型描述特质维度上相对稳定的差异。社会认同理论研究即使个人特质相似，群体成员身份和分类也如何影响判断。HEXACO是另一种特质结构，并非社会认同理论的变体。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "心理测量学——从智力测量到构念效度",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "查尔斯·斯皮尔曼；李·J. 克龙巴赫；保罗·E. 米尔",
+      "example": "教学情境：一所学校想使用新的专注力问卷进行招生。学生先检查得分是否稳定，再检查其与相关任务是否真正有关，最后考察语言和便利措施是否会影响使用的公平性。",
+      "example_secondary": "教学情境：两份假设的问卷内部一致性同样高，但只有一份与拟测量的构念存在有文献支持的关系。课堂解释为什么得分信度与测验效度须分别评估。",
+      "contrast": "五因素模型描述人格维度的结构；心理测量效度研究探讨具体工具是否支持特质模型所预设的解释。个体差异的统计模型不等于经过验证的测验。",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "情绪调节——格罗斯的过程模型",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "詹姆斯·J. 格罗斯；包括奥利弗·P. 约翰在内的后续研究者",
+      "example": "教学情境：两名学生收到难以接受的反馈。一人试图隐藏表情，另一人考虑能否把批评理解为具体建议。课堂区分可见行为、体验到的情绪和可能的解释变化。",
+      "example_secondary": "教学情境：研究者希望比较观看意外影片片段后的两种策略。学生设计简单的假设实验，使用不同指令、匿名自我报告和表情观察，并解释单一指标为何不能揭示整个情绪过程。",
+      "contrast": "拉扎勒斯的评价理论研究压力下如何理解要求与应对可能性。格罗斯的过程模型关注在情绪反应发展过程中何时使用调节策略。评价与调节可能相互作用，但不是相同的理论概念。",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering",
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "启发法与认知偏差",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "阿莫斯·特沃斯基与丹尼尔·卡尼曼",
+      "example": "教学情境：随机分配的两组收到同一决策的不同表述：一组强调可能收益，另一组强调损失。研究者比较回答分布，不对个人判断能力作诊断。",
+      "example_secondary": "教学情境：另一实验在参与者估计未知数量前改变随机数值。研究者将锚定效应与框架效应分开研究，并将任务与适应性启发法理论比较。",
+      "contrast": "启发法研究探讨简化个人判断的规则；生态理性研究这些规则在哪些环境中表现良好。社会认同理论研究群体身份和规范如何影响同样的判断。锚定效应本身不能证明群体认同。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "bekreftelsesbias",
+        "katastrofetanke"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "工作记忆——巴德利与希奇",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "艾伦·巴德利与格雷厄姆·希奇；后续艾伦·巴德利",
+      "example": "教学情境：一名学生听口头讲解，同时记住一串数字。课堂将此与听讲时画简单地图比较，讨论不同信息要求如何竞争资源。",
+      "example_secondary": "教学情境：在假设实验中，学生分别在有无并行记忆任务的情况下解决推理题。解释完成时间和错误之前，他们明确指令、任务顺序、练习效应及数据所支持的结论。",
+      "contrast": "记忆与提取研究探讨知识如何保存并在之后的测试中提取。工作记忆模型研究当前主动加工的有限容量。分散注意时表现不佳，并不自动构成关于长时记忆的发现。",
+      "compare_with": "hukommelse_gjenhenting",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "知觉——吉布森、预期与预测加工",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "赫尔曼·冯·亥姆霍兹；詹姆斯·J. 吉布森；包括安迪·克拉克在内的现代预测加工研究者",
+      "example": "教学情境：一张照片展示异常光照下的物体。学生比较背景、既往经验和光照对所报告形状的可能影响，将任务表现与关于个人特征的假设区分开。",
+      "example_secondary": "教学情境：学生设计包含预期与非预期声音或光线模式的实验，预先说明预测模型的预言、更简单的适应模型可以解释什么，以及哪些指标能够区分假设。",
+      "contrast": "工作记忆模型研究思考时可以保持和操作什么信息。知觉理论研究如何利用感觉信息形成或获得对周围环境的理解，这种印象不一定需要有意识地存放在工作记忆中。",
+      "compare_with": "arbeidsminne_flerkomponent",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "日常心理学——海德、启发法与习惯",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "弗里茨·海德；阿莫斯·特沃斯基与丹尼尔·卡尼曼；格尔德·吉格伦泽；习惯与情境研究者",
+      "example": "教学情境：某人在虚构活动中迟到。学生比较其不在意活动的说法与交通、工作时间变化和收到的信息等假设，并提出能够区分解释的观察方法。",
+      "example_secondary": "教学情境：两个学校小组采用不同的垃圾分类流程。课堂考察容器是否易于使用、重复练习或选项信息何者更能解释行为，而不是给小组赋予稳定人格特征。",
+      "contrast": "启发法研究关注判断和决策中的简化规则。海德的归因传统研究人们如何解释行动的原因；习惯研究则关注稳定情境线索下的重复行为。关于动机和自动化习惯的推论需要不同证据与实验设计。",
+      "compare_with": "heuristikker",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "压力与认知评价",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "理查德·拉扎勒斯与苏珊·福尔克曼",
+      "example": "教学情境：两名参与者接受同样困难的任务，却得到不同的可用支持信息。",
+      "example_secondary": "教学情境：日记研究追踪同一人在不同学习情境中如何评价要求、支持和行动机会。解释评价与自述压力的联系时，不自动推断因果关系。",
+      "contrast": "拉扎勒斯与福尔克曼的评价模型研究具体情境中如何理解要求与应对可能性。心理韧性研究追踪整个生命历程中支持和适应的变化。两种视角都要考虑真实困境；评价不是归责或衡量个人力量的指标。",
+      "compare_with": "resiliens",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "依恋理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "约翰·鲍尔比（依恋发展理论）与玛丽·安斯沃思（实地观察与陌生情境）",
+      "example": "教学情境：研究者分析标准化短暂分离与重聚的观察资料，但不从一次观察推断某个儿童的照护经历。",
+      "example_secondary": "教学情境：研究方法课将标准化陌生情境分类与儿童期稍后的独立追踪指标比较。学生讨论群体层面的稳定性、发表偏倚，以及为什么仅凭这些数据不能预测个别儿童的未来。",
+      "contrast": "依恋理论研究儿童在痛苦时如何寻求亲近和安全，并形成关系预期。社会学习理论还研究儿童如何观察成人而学习。分离反应与观察到的模仿是不同资料，均不能单独提供诊断。",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [
+        "trygghetssokende_atferd"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "社会学习与自我效能感",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "阿尔伯特·班杜拉",
+      "example": "教学情境：一名新学生先观察同学解决难题，再尝试独立完成。",
+      "example_secondary": "教学情境：两个学习小组中的同伴演示相同解法，但参与者是否亲自完成任务有所不同。课堂区分观察学习与自述的自我效能感。",
+      "contrast": "操作性行为主义研究自身行动后果引起的变化。班杜拉的社会学习理论还研究直接强化之前的榜样学习；自我效能感是对完成特定任务能力的预期。模仿实验、强化实验和自我效能测量回答不同问题。",
+      "compare_with": "behaviorisme",
+      "related_phenomena": [
+        "laert_hjelpeloshet"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "自我决定理论",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "爱德华·L. 德西与理查德·M. 瑞安",
+      "example": "教学情境：两名学生解同一道数学题。一人为避免训斥，另一人认为学科对自己选择的目标很重要。课堂讨论为何两者都可能具有外在动机，但自我决定程度不同。",
+      "example_secondary": "教学情境：教师给两个班布置同样有挑战性的任务。一个班得到任务意义的解释、选择机会和具体能力支持；另一个班只得到分数和错误惩罚。学生讨论理论预测的过程及检验所需的观察。",
+      "contrast": "班杜拉的自我效能理论强调完成特定行为的能力预期，并与观察学习相关。自我决定理论还研究动机质量以及自主性和关系联结的体验。概念有所重叠，但不相同。",
+      "compare_with": "sosial_laring",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "记忆、提取练习与间隔练习",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "赫尔曼·艾宾浩斯；亨利·L. 罗迪格三世与杰弗里·D. 卡皮克；尼古拉斯·J. 塞佩达及同事",
+      "example": "教学情境：两组学习相同历史材料。一组阅读三遍，另一组读一遍后不看原文尝试提取要点。课堂比较即时与延迟回忆。",
+      "example_secondary": "教学情境：学生学习一小组外语词汇。一组一天完成全部练习，另一组把等量练习分散到数天。延迟测试前两组报告信心。设计将实际保持与掌握感和即时表现区分开。",
+      "contrast": "自我决定理论研究学生为何投入学习及体验到学习的自主性。提取和间隔练习研究探讨练习后如何记住信息。动机与记忆相互影响，但属于不同解释层次。",
+      "compare_with": "selvbestemmelsesteori",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "身份认同发展——埃里克森与马西亚",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃里克·H. 埃里克森；詹姆斯·E. 马西亚；后续身份认同纵向研究",
+      "example": "教学情境：虚构青少年接触不同学习群体后改变学业方向。学生区分探索可能性与对选择的承诺，不将其划为成熟或不成熟。",
+      "example_secondary": "教学情境：两次假设访谈显示相同职业选择，却有不同理由。学生检查实际了解了哪些探索与承诺信息，并说明一次谈话为何不能确定持久的认同状态。",
+      "contrast": "社会认同理论研究群体成员身份和群际过程如何影响自我理解。埃里克森与马西亚更关注个人探索、承诺和随时间发展的过程。两者可在不同层次理解同一个人，却不相同。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "社会认同理论",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "亨利·泰费尔与约翰·特纳",
+      "example": "教学情境：两个随机分配的学生小组在不同群体标签下评价相同提案。",
+      "example_secondary": "教学情境：课堂获得两个随机群体标签，并向匿名接收者分配积分。学生考察分配是否支持最小群体效应，但不据此认为所有现实群体冲突都具有相同原因。",
+      "contrast": "谢里夫的现实冲突理论研究竞争和共同目标如何影响群体；社会认同理论还研究没有资源冲突时的分类。五因素模型关注个体特质，不能单独预测群体分配后的判断变化。",
+      "compare_with": "femfaktormodellen",
+      "related_phenomena": [
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "从众与社会影响",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "所罗门·阿希及后续社会心理学家",
+      "example": "教学情境：参与者在轮到自己回答前，听见几个人给出同一个明显错误的答案。",
+      "example_secondary": "教学情境：重复实验练习比较简单线段任务中多数人公开或匿名回答时的结果。学生研究群体构成和测量设计，而不是计算普遍的服从比例。",
+      "contrast": "阿希式从众实验检验具体回答在群体压力下是否改变，例如意见一致的多数人答错时。社会认同理论研究群体认同如何使群体规范具有意义。跟随多数并不自动证明强烈群体认同。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "孤独感与归属感——魏斯、鲍迈斯特和利里",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "罗伯特·S. 魏斯；罗伊·F. 鲍迈斯特；马克·R. 利里；世界卫生组织社会联结委员会",
+      "example": "教学情境：两个虚构学生认识的人数相同，却报告截然不同的支持水平。课堂区分联系数量、关系亲密程度和个人愿望，考虑描述孤独前需要询问什么。",
+      "example_secondary": "教学情境：虚构市政当局开设聚会场所，因访客众多就认为成功。学生提出随时间分别测量实际参与、自愿参与、孤独感与归属感的方法，不混淆这些指标。",
+      "contrast": "社会认同理论研究群体成员身份和社会比较如何影响自我知觉及群际关系。孤独理论更直接研究联结质量、亲密程度及社会接触与主观体验的差异。属于一个群体并不自动意味着没有孤独感。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "污名——戈夫曼、林克与费兰",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "欧文·戈夫曼；布鲁斯·G. 林克与乔·C. 费兰",
+      "example": "教学情境：两篇新闻用不同语言描述同一支持计划。学生考察其中的类别、假设和权力关系，不对文中人物的健康作结论。",
+      "example_secondary": "教学情境：公共建筑使用部分访客无法访问的电子申请表。小组区分可能的结构性排斥、员工态度和个体体验，并询问支持每项主张所需的证据。",
+      "contrast": "社会认同理论研究群体身份与群际比较如何影响判断。污名理论还分析社会贬损、地位差异、歧视和制度性权力。群体区分并不自动构成污名化。",
+      "compare_with": "sosial_identitet",
+      "related_phenomena": [
+        "fundamental_attribusjonsfeil",
+        "sosial_sammenligning"
+      ],
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "集体危机——从林德曼到7月22日相关研究",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃里希·林德曼；斯蒂文·E. 霍布福尔及同事；追踪于特岛幸存者的NKVTS研究者",
+      "example": "教学情境：课堂考察7月22日中心如何传播有记录的事件，以及NKVTS如何研究不同的后续反应。学生制作事件与研究的独立时间线，不推断特定幸存者的健康状况。",
+      "example_secondary": "教学情境：虚构市政当局在灾害后失去学校、公共交通和医疗服务的使用条件。学生区分物质、社会和个体层面的原因，讨论为何不能仅以参与人数评价支持计划。",
+      "contrast": "心理韧性研究探讨如何随时间研究保护因素和适应。集体危机研究还考察事件对公共服务、公共生活及不同人群的破坏。心理韧性不是衡量受困境影响者道德价值的标准。",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "心理韧性与保护性因素",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃米·E. 沃纳与露丝·S. 史密斯（考艾岛纵向研究）；安·S. 马斯滕（发展系统）",
+      "example": "教学情境：研究追踪不利事件之后学校环境、成人支持与发展的共同变化。",
+      "example_secondary": "教学情境：假设的学校纵向研究同时追踪困境和获得成人支持的情况。学生区分发展结果与成人自述的创伤后应激障碍症状，并讨论潜在混杂因素。",
+      "contrast": "压力评价模型考察具体情境中的要求和行动机会。心理韧性研究追踪多年间的变化和保护因素。即使纵向关联也不能自动确立某个人发展的原因或提供个体预后。",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [
+        "affektregulering"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "危机后的安全——霍布福尔与心理急救",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "斯蒂文·E. 霍布福尔、帕特里夏·沃森及同事；世界卫生组织、War Trauma Foundation与World Vision International",
+      "example": "教学情境：虚构疏散中心有保安和上锁的门，但家庭被送往何处的信息不清晰。学生区分物理保护、实际信息流和感知到的信任，并考虑所需数据。",
+      "example_secondary": "教学情境：市政当局记录虚构应急计划中几乎每个人都接到了电话。课堂分别提出联系、实际帮助、转介和未满足需要的问题，不把高联系率当成有效随访的证明。",
+      "contrast": "集体危机研究解释事件在不同时点如何影响不同层次。安全视角更具体地考察哪些保护和支持条件使情境可应对，以及服务是否被体验为可预期。",
+      "compare_with": "kollektiv_krise_flerniva",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "暴力与困境——强制控制与持续暴露",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃文·斯塔克；挪威暴力与创伤应激研究中心（NKVTS）",
+      "example": "教学情境：两份关于虚构案例的研究摘要分别提到一次身体事件和随时间出现的若干被指称的控制行为。学生区分来源实际记录了什么、哪些仍有争议，以及医疗和法律系统需要研究的不同问题。",
+      "example_secondary": "教学情境：虚构支持服务记录某人已经搬离，便假定困境已经结束。课堂探讨为何还应考察实际获得信息、保护、住房和后续帮助的机会，而不作诊断。",
+      "contrast": "压力评价模型分析如何理解和应对困境。暴力的模式视角还考察具体行为、责任、威胁、资源控制和使危险持续的条件。任何应对评价都不能取代对实际事件的记录。",
+      "compare_with": "stressvurdering",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "哀伤——从阶段模型到双过程模型",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "伊丽莎白·库布勒-罗斯；玛格丽特·斯特罗贝与亨克·舒特",
+      "example": "教学情境：亲人去世后，某人想翻看照片，却也需要处理账单并建立新日常习惯。学生用模型描述两类任务，以及注意力为何通常会在两者之间转换。",
+      "example_secondary": "教学情境：教师发现一张海报声称每位丧亲者都必须按固定顺序经历五个阶段。学生将主张与1969年的历史著作及变异性研究比较，再提出更准确的教学文字。",
+      "contrast": "心理韧性研究考察困境后适应与保护条件随时间的差异。双过程模型描述丧亲后日常要求与失落反应如何交替。日常功能良好并不能证明没有哀伤。",
+      "compare_with": "resiliens",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "认知治疗与认知行为治疗",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "亚伦·T. 贝克（抑郁的认知研究）与阿尔伯特·埃利斯（独立的理性情绪传统）；贝克、拉什、肖与埃默里（1979）",
+      "example": "教学情境：学生检验某个学习情境的替代解释，不作诊断结论。",
+      "example_secondary": "教学情境：研究方法练习比较两项采用不同对照组的已发表抑郁随机试验。学生探讨偏倚风险及比较治疗如何影响荟萃分析效应估计，而不提供治疗建议。",
+      "contrast": "心理动力学治疗研究关系模式和情绪加工等问题；认知行为治疗通常采用结构化认知和行为方法。两者都有临床结局研究，但治疗效应既不能证明所有精神分析解释，也不能证明贝克完整的认知因果模型。",
+      "compare_with": "psykoanalyse",
+      "related_phenomena": [
+        "alt_eller_ingenting_tenkning",
+        "ruminasjon"
+      ],
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "精神病学机构史——高斯塔德、迪克马克和温德伦",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "赫尔曼·韦德尔·马约尔；海因里希·恩斯特·席尔默；维克托·诺尔丹；后续精神科医生、患者和卫生机构",
+      "example": "教学情境：课堂比较历史精神病院的平面图与虚构市政服务。学生研究地点、可及性、责任和患者参与的不同功能，区分法律理想与有记录的实践。",
+      "example_secondary": "教学情境：两份虚构博物馆说明将历史医院分别描述为纯粹治疗或纯粹控制场所。学生利用日期、平面图、劳动和治疗资料以及可能的患者叙述，形成更准确细致的说明。",
+      "contrast": "生物—心理—社会模型是解释三类条件相互作用的框架。机构史则询问不同时期有哪些管理机构、专业、建筑和法律组织治疗。一个框架不能自动证明另一个。",
+      "compare_with": "biopsykososial_modell",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "生物—心理—社会模型",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "乔治·L. 恩格尔",
+      "example": "教学情境：研究者考察睡眠模式、工作条件和社会支持可能如何影响同一自述问题。",
+      "example_secondary": "教学情境：比较针对同一睡眠问题的两种研究设计：一种只记录生理指标，另一种也测量工作时间和社会压力。课堂讨论哪些变量可以检验，以及框架为何不能单独确立因果关系。",
+      "contrast": "人本主义心理学强调主观体验、自主性和意义。恩格尔的模型要求研究者结合彼此关系测量具体生物、心理和社会条件。两者都拓宽对疾病的狭窄理解，但没有专门研究，广泛框架本身不能证明因果效应。",
+      "compare_with": "humanistisk_psykologi",
+      "related_phenomena": [
+        "stressrespons"
+      ],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "治疗与照护——从护理关系到协调服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "希尔德加德·E. 佩普劳；乔治·L. 恩格尔；世界卫生组织与挪威卫生机构",
+      "example": "教学情境：在虚构门诊照护路径中，已完成的咨询被记录下来，但出院后没有市政随访。课堂借助假设资料区分治疗方法、照护、责任分配和实际连续性。",
+      "example_secondary": "教学情境：两份不同时期的虚构医院记录用不同的权威与合作语言描述同一护理任务。学生区分历史职业理想与患者接触体验的资料。",
+      "contrast": "机构史分析精神卫生服务中的建筑、规则、专业和权力。治疗与照护研究还考察实际提供的帮助、连续性和患者体验。历史法规与组织计划不能证明照护路径有效。",
+      "compare_with": "psykiatri_institusjonshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "危机干预——从林德曼和卡普兰到现代危机服务",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "埃里希·林德曼；杰拉尔德·卡普兰；斯蒂文·E. 霍布福尔及同事；世界卫生组织",
+      "example": "教学情境：虚构市政当局报告事件后完成了90%的主动联系。学生在评价服务前找出实际帮助、后续随访和未满足需要所需的独立数据。",
+      "example_secondary": "教学情境：两个虚构危机档案分别保留事件与支持服务的时间线。学生比较两者，说明仅有事件的历史记录为何不能描述个体反应。",
+      "contrast": "安全视角研究危机后的物理安全、感知安全、信息与实际支持。危机干预史还询问谁负责以及初次联系后服务如何持续跟进。单一安全原则既非临床方案，也非服务有效性的证据。",
+      "compare_with": "trygghet_tillit_krisehjelp",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "患者角色与参与——从病人角色到共同决策",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "塔尔科特·帕森斯；凯茜·查尔斯、阿米拉姆·加夫尼与蒂姆·惠兰；患者及服务使用者运动",
+      "example": "教学情境：虚构临床记录称患者已获告知，却没有记录替代方案或个人目标。学生提出区分告知与共同决策的问题，而不替患者选择治疗。",
+      "example_secondary": "教学情境：课堂获得同一类服务中两份虚构患者访谈，他们对自己是否被倾听的体验不同。学生在判断能否概括前讨论抽样、语言和情境。",
+      "contrast": "照护研究考察服务行为、组织和连续性。患者角色研究询问谁获得可理解的信息及真正的决策影响力，并包括患者视角的测量。记录治疗计划不足以证明真正参与。",
+      "compare_with": "behandling_omsorg_relationshistorie",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "治疗联盟——罗杰斯、博尔丁与治疗关系",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "founders": "卡尔·R. 罗杰斯；爱德华·S. 博尔丁；克里斯托夫·弗吕基格及同事",
+      "example": "教学情境：虚构对话中，来访者与治疗师同意目标，却不同意实现目标的方法。学生使用博尔丁的三个组成部分描述差异，不推断治疗结局。",
+      "example_secondary": "教学情境：两个虚构数字治疗路径的会谈时长相同，但私密空间和会谈之间的随访条件不同。课堂为假设研究提出隐私、可及性、联盟及有效性的独立指标。",
+      "contrast": "认知治疗描述具体治疗方法，并在结局研究中检验效果。治疗联盟涉及不同治疗取向中围绕目标、任务和关系的合作。联盟与结局的关联不能证明关系导致改善；影响也可能反向发生。",
+      "compare_with": "kognitiv_terapi",
+      "related_phenomena": [],
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

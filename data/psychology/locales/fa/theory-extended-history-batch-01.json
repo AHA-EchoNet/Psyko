@@ -1,0 +1,567 @@
+{
+  "locale": "fa",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "extended_period_and_idea_only",
+  "editorial_state": "draft_not_independently_reviewed",
+  "theories": [
+    {
+      "id": "diagnostisk_klassifikasjon_historie",
+      "title": "طبقه‌بندی تشخیصی – کرپلین، DSM و ICD",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_diagnose_klassifikasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۸۹۹: کتاب امیل کرپلین طبقه‌بندی روان‌پزشکی مبتنی بر سیر بیماری را توسعه می‌دهد. ۱۹۴۸: سازمان جهانی بهداشت مسئول بازنگری ICD می‌شود. ۱۹۵۲: انتشار نخستین DSM آمریکا. ۱۹۸۰: حرکت DSM-III به سمت معیارهای تشخیصی صریح. ۲۰۱۹: تصویب ICD-11؛ ۲۰۲۲: آغاز اجرای بین‌المللی؛ ۲۰۲۴: انتشار توصیف‌های بالینی و الزامات تشخیصی (CDDR).",
+      "idea": "کرپلین سیر بیماری‌ها و خوشه‌های نشانه را بررسی می‌کرد؛ DSM و ICD بعداً اصطلاحات و معیارهای بالینی را استاندارد کردند. طبقه‌بندی امکان مقایسه پژوهش، درمان و آمار را فراهم می‌کند، بدون اینکه مرز زیستی روشنی برای همه دسته‌ها مفروض باشد. تغییرات میان DSM-I سال ۱۹۵۲ و راهنمای بالینی ICD-11 سال ۲۰۲۴ تاریخ حرفه‌ای و نهادی تشخیص را نیز نشان می‌دهد.",
+      "reference_urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4421901/",
+        "https://www.psychiatry.org/psychiatrists/practice/dsm/about-dsm/history-of-the-dsm",
+        "https://www.who.int/standards/classifications/classification-of-diseases",
+        "https://www.who.int/publications/b/68103",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "psykoanalyse",
+      "title": "روان‌کاوی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykoanalyse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۸۹۵: برویر و فروید کتاب Studien über Hysterie (مطالعاتی درباره هیستری) را منتشر می‌کنند؛ ۱۸۹۶: کاربرد اصطلاح روان‌کاوی توسط فروید؛ ۱۸۹۹/۱۹۰۰: Die Traumdeutung (تعبیر خواب).",
+      "idea": "روان‌کاوی در بستر تاریخی خاصی به‌عنوان سنت بالینی و تفسیری شکل گرفت. برویر و فروید موارد بالینی را تحلیل کردند و فروید بعدها رؤیاها و نشانه‌ها را به تعارض‌های ناهشیار پیوند داد. این تبیین‌های سازوکار باید مستقل از شواهد اثربخشی درمان‌های روان‌پویشی معاصر آزموده شوند.",
+      "reference_urls": [
+        "https://www.freud.org.uk/about-us/",
+        "https://www.loc.gov/item/77450592/",
+        "https://www.freud.org.uk/education/higher-education/freud-and-his-legacy-therapy-psychology-neuroscience/",
+        "https://www.loc.gov/collections/sigmund-freud-papers/articles-and-essays/timeline/",
+        "https://www.loc.gov/item/76454571/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10168167/",
+        "https://de.wikisource.org/wiki/Studien_%C3%BCber_Hysterie",
+        "https://www.freudedition.net/werke/vorwort/druckschrift-24"
+      ]
+    },
+    {
+      "id": "behaviorisme",
+      "title": "رفتارگرایی و یادگیری کنشگر",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_betinging_vaner",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از ۱۹۱۳، به‌ویژه از دهه ۱۹۳۰ تا دهه ۱۹۶۰.",
+      "idea": "رفتارگرایی روش‌شناختی واتسون رفتار مشاهده‌پذیر را موضوع پژوهش علمی قرار داد. اسکینر تحلیل کنشگر را توسعه داد که در آن پیامدها و شرایط تقویت بر تکرار اعمال اثر می‌گذارند. تقویت منفی با تنبیه یکسان نیست.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0074428",
+        "https://psychology.fas.harvard.edu/people/b-f-skinner",
+        "https://www.bfskinner.org/publications/books/"
+      ]
+    },
+    {
+      "id": "globalt_arbeidsrom_bevissthet",
+      "title": "آگاهی – از جیمز تا فضای کاری جهانی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_bevissthet_opplevelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۸۹۰: ویلیام جیمز The Principles of Psychology را منتشر و آگاهی را جریانی از تجربه توصیف می‌کند. ۱۹۸۸: برنارد بارز نظریه فضای کاری جهانی را به‌عنوان مدل شناختی دسترسی اطلاعات توسعه می‌دهد. ۲۰۰۱ و ۲۰۱۱: پژوهشگرانی مانند دُهان و شانژو بررسی می‌کنند چگونه مقدار محدودی اطلاعات در دسترس آگاهی و گزارش قرار می‌گیرد.",
+      "idea": "آگاهی هم تجربه ذهنی و هم امکان گزارش و استفاده از اطلاعات در تکالیف متفاوت را دربرمی‌گیرد. جیمز پیوستگی تجربه ذهنی را شرح داد. بارز پیشنهاد کرد اطلاعات با ورود به نظام کارکردی مشترک در دسترس چندین فرایند تخصصی قرار می‌گیرد. نسخه عصبی ارتباط این دسترسی با فعالیت دوربرد مغز را بررسی می‌کند. مدل دسترسی آگاهانه لزوماً توضیح نمی‌دهد چرا تجربه کیفیت ذهنی دارد.",
+      "reference_urls": [
+        "https://psychclassics.yorku.ca/James/Principles/",
+        "https://pubmed.ncbi.nlm.nih.gov/16186014/",
+        "https://pubmed.ncbi.nlm.nih.gov/11164022/",
+        "https://pubmed.ncbi.nlm.nih.gov/21521609/",
+        "https://plato.stanford.edu/entries/consciousness/"
+      ]
+    },
+    {
+      "id": "kognitiv_psykologi",
+      "title": "روان‌شناسی شناختی",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_hjerne_kognisjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "به‌ویژه از دهه‌های ۱۹۵۰ و ۱۹۶۰.",
+      "idea": "ادراک، حافظه، زبان و حل مسئله بر حسب پردازش اطلاعات و بازنمایی‌های ذهنی بررسی می‌شوند.",
+      "reference_urls": [
+        "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+        "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+      ]
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "روان‌شناسی انسان‌گرا",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_selv_utvikling_mening",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "به‌ویژه از دهه ۱۹۵۰.",
+      "idea": "دیدگاه شخص‌محور راجرز بر تجربه ذهنی، همدلی و رابطه درمانی تأکید دارد؛ نظریه انگیزش مزلو بر نیازها و امکان رشد تمرکز می‌کند. این دو مشارکت مرتبط اما متمایزند.",
+      "reference_urls": [
+        "https://dictionary.apa.org/humanistic-perspective",
+        "https://doi.org/10.1037/h0045357",
+        "https://doi.org/10.1037/h0054346",
+        "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+      ]
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "مدل پنج عاملی شخصیت (پنج عامل بزرگ)",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_personlighet_individ",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "در طول قرن بیستم با پژوهش صفات شخصیت توسعه یافت.",
+      "idea": "مدل پنج عاملی شخصیت را بر پنج بعد پیوسته توصیف می‌کند: برون‌گرایی، توافق‌پذیری، وظیفه‌شناسی، روان‌رنجوری (بی‌ثباتی هیجانی) و گشودگی به تجربه. اینها ابعاد آماری‌اند، نه پنج نوع ثابت انسان.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+        "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+      ]
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "روان‌سنجی – از سنجش هوش تا اعتبار سازه",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_psykometri_maling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۰۴: اسپیرمن روابط عملکرد در تکالیف و عامل عمومی را تحلیل می‌کند. ۱۹۵۱: کرونباخ ضریب آلفا درباره ساختار درونی آزمون را منتشر می‌کند. ۱۹۵۵: کرونباخ و میل اعتبار سازه را توسعه می‌دهند. استانداردهای Standards for Educational and Psychological Testing سال ۲۰۱۴ الزامات تفسیر، انصاف و کاربرد را گرد می‌آورند.",
+      "idea": "روان‌سنجی رابطه ویژگی‌های غیرقابل مشاهده مستقیم را با پاسخ تکالیف یا پرسش‌نامه بررسی می‌کند. اسپیرمن نشان داد هم‌تغییری را می‌توان آماری بررسی کرد، اما عامل مدل الگوهای داده است، نه بازنمایی مستقیم ارزش شخص یا تمامی هوش او. پایایی به ثبات اندازه‌گیری مربوط است و اعتبار به استدلال و شواهدی برای تفسیر و کاربرد مشخص نمره نیاز دارد. کرونباخ و میل این استدلال را به نظریه و شبکه روابط مورد انتظار پیوند دادند.",
+      "reference_urls": [
+        "https://www.jstor.org/stable/1412107",
+        "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+        "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+        "https://www.testingstandards.net/about.html"
+      ]
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "تنظیم هیجان – مدل فرایندی گروس",
+      "chapter_id": "fagtradisjoner-teori-og-sinnet",
+      "emne_id": "em_psy_folelser_affekt",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۹۸: گروس هم مقایسه آزمایشی ارزیابی مجدد شناختی و سرکوب بیان و هم مرور ارائه‌کننده مدل فرایندی تنظیم هیجان را منتشر می‌کند؛ ۲۰۰۲: مدل با توجه به پیامدهای شناختی و اجتماعی توسعه می‌یابد.",
+      "idea": "تنظیم هیجان شامل تلاش برای اثرگذاری بر نوع هیجان، زمان بروز و شیوه تجربه و بیان آن است. مدل گروس انتخاب یا تغییر موقعیت، هدایت توجه، تغییر تفسیر و تنظیم پاسخ پس از فعال شدن هیجان را جدا می‌کند. ارزیابی مجدد شناختی و سرکوب بیان راهبردهایی با پیامدهای متفاوت‌اند. مدل فرایندهای ممکن را توصیف می‌کند، نه وظیفه کنترل همه هیجان‌ها.",
+      "reference_urls": [
+        "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+        "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+        "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+      ]
+    },
+    {
+      "id": "heuristikker",
+      "title": "میانبرهای ذهنی و سوگیری‌های شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognitive_bias",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از دهه ۱۹۷۰.",
+      "idea": "تورسکی و کانمن نشان دادند دسترس‌پذیری، بازنمایندگی و لنگراندازی چگونه در تکالیف خاص سوگیری منظم قضاوت ایجاد می‌کنند. برنامه‌های دیگر بررسی می‌کنند چه زمانی میانبرهای ساده دقیق و سازگارانه‌اند.",
+      "reference_urls": [
+        "https://doi.org/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+        "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+        "https://doi.org/10.1146/annurev-psych-120709-145346"
+      ]
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "حافظه کاری – بدلی و هیچ",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_kognisjon_tenkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۷۴: بدلی و هیچ حافظه کاری را نظام نگهداری موقت و پردازش در فعالیت‌هایی مانند استدلال و تکالیف زبانی معرفی می‌کنند. ۲۰۰۰: بدلی میانگیر رویدادی (episodic buffer) را پیشنهاد می‌کند. ۲۰۱۲: مرور مدل چندمؤلفه‌ای و تبیین‌های جایگزین.",
+      "idea": "حافظه کاری فرایندهایی است که مقدار محدودی اطلاعات را هنگام حل تکلیف در دسترس نگه می‌دارند. بدلی و هیچ کارکرد کنترل و زیرنظام‌های مواد کلامی و دیداری‌فضایی را متمایز کردند. مدل جایگزین تصور مخزن کوتاه‌مدت منفعل واحد شد. میانگیر رویدادی بعدها برای توضیح ادغام موقت اطلاعات از منابع متعدد پیشنهاد شد.",
+      "reference_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+        "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+        "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+      ]
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "ادراک – گیبسون، انتظارها و پردازش پیش‌بینانه",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_persepsjon_sansing",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "دهه ۱۸۶۰: هلمهولتز استنباط ناهشیار در ادراک را توسعه می‌دهد. ۱۹۷۹: گیبسون The Ecological Approach to Visual Perception را منتشر و بر اطلاعات محیط و ادراک مستقیم تأکید می‌کند. از دهه ۲۰۰۰: پردازش پیش‌بینانه خانواده مهمی از مدل‌ها می‌شود. ۲۰۲۰: والش و همکاران پژوهش‌های عصب‌فیزیولوژیک موافق و مخالف را مرور می‌کنند.",
+      "idea": "حواس سیگنال‌ها را ثبت می‌کنند، اما ادراک به روابط سیگنال‌ها، تجربه پیشین، عمل و محیط نیز وابسته است. هلمهولتز بر تفسیر در عدم قطعیت تأکید داشت؛ گیبسون معتقد بود ساختار محیط می‌تواند مستقیماً اطلاعات لازم برای عمل را فراهم کند، بدون بازسازی درونی همه تجربه. مدل‌های پیش‌بینانه پیشنهاد می‌کنند مغز انتظارها را با ورودی مقایسه و هنگام اختلاف مدل‌ها را به‌روز می‌کند. این چارچوب‌ها تا حدی رقیب‌اند و پردازش پیش‌بینانه قانون واحد اثبات‌شده نیست.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+        "https://plato.stanford.edu/entries/perception-problem/"
+      ]
+    },
+    {
+      "id": "hverdagsattribusjon_og_vaner",
+      "title": "روان‌شناسی روزمره – هایدر، میانبرهای ذهنی و عادت",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_hverdagspsykologi",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۸: هایدر The Psychology of Interpersonal Relations را منتشر و تبیین‌های علّی روزمره را تحلیل می‌کند. ۱۹۷۴: تورسکی و کانمن Judgment under Uncertainty را منتشر می‌کنند. از دهه ۱۹۹۰: گیگرنزر و دیگران پژوهش عقلانیت بوم‌شناختی را توسعه می‌دهند. پژوهش جدیدتر عادت را پاسخ تکرارشونده به نشانه‌های ثابت موقعیت می‌داند.",
+      "idea": "روان‌شناسی روزمره بررسی می‌کند مردم چگونه خودانگیخته اعمال دیگران را تفسیر و روال‌های خود را توسعه می‌دهند. هایدر نشان داد علت را در شخص و موقعیت می‌جوییم، اما اسناد ممکن است غلط باشد. تورسکی و کانمن نشان دادند میانبرهای سریع می‌توانند در تکالیف خاص سوگیری ایجاد کنند؛ پژوهش بعدی تأکید می‌کند قواعد ساده متناسب با محیط ممکن است کارآمد باشند. عادت معادل انتخاب سنجیده نیست؛ نشانه‌های موقعیت می‌توانند عمل آموخته‌شده را فعال کنند.",
+      "reference_urls": [
+        "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+        "https://www.science.org/doi/10.1126/science.185.4157.1124",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341653/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+      ]
+    },
+    {
+      "id": "stressvurdering",
+      "title": "استرس و ارزیابی شناختی",
+      "chapter_id": "kognisjon-folelser-og-atferd",
+      "emne_id": "em_psy_stress_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "به‌ویژه دهه‌های ۱۹۶۰ تا ۱۹۸۰.",
+      "idea": "در مدل تبادلی لازاروس و فولکمن، استرس و مقابله با ارزیابی آنچه در معرض خطر یا مهم است (ارزیابی اولیه)، ارزیابی امکانات ادراک‌شده اقدام (ارزیابی ثانویه) و مطالبات واقعی موقعیت مرتبط‌اند.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+        "https://www.who.int/news-room/questions-and-answers/item/stress"
+      ]
+    },
+    {
+      "id": "tilknytning",
+      "title": "نظریه دلبستگی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_tilknytning_relasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۸: بالبی نظریه دلبستگی کودک را صورت‌بندی می‌کند؛ دهه ۱۹۶۰: پژوهش میدانی اینسورث؛ ژوئیه ۱۹۶۹: اینسورث، بل و استیتون دسته‌های A/B/C و هشت زیرگروه را در دست‌نوشته مستقل بایگانی ERIC شرح می‌دهند که بعداً فصل کتاب ۱۹۷۱ شد؛ ۱۹۷۰: اینسورث و بل تحلیل رفتاری را در Child Development منتشر می‌کنند؛ ۱۹۷۸/۱۹۷۹: انتشار Patterns of Attachment اثر اینسورث، بلهار، واترز و وال (Erlbaum؛ تفاوت تاریخ فهرست‌ها)؛ ۲۰۱۵: Classic Edition با پیوست‌های روش و کدگذاری و شماره‌گذاری تازه. در ۲۰۰۲ اورت واترز، هم‌نویسنده کتاب ۱۹۷۸، راهنمای مستقل کدگذاری با گزیده اصلی، توضیحات بعدی و ماتریس شباهت منتشر می‌کند؛ این سند NAPS 00762 سال ۱۹۷۰ نیست.",
+      "idea": "بالبی (۱۹۵۸) دلبستگی را تعامل رفتار نزدیکی‌جوی کودک و پاسخ مراقب دانست. توضیح داد «مادر» در متن او مراقب واقعی است، نه الزاماً مادر زیستی. پنج مؤلفه مکیدن، چسبیدن، دنبال کردن، گریه و لبخند را به‌صورت فرضیه پیشنهاد کرد. اینسورث کاوش، جدایی و دیدار دوباره را با مشاهده بررسی کرد، نه به‌عنوان انواع تغییرناپذیر کودکان. بالبی در مقاله اصلی (۱۹۵۸، ص. ۳۷۰) تک‌محوری دلبستگی (monotropy) را اصطلاحی توصیفی برای تمرکز پاسخ‌ها بر مراقب خاص معرفی کرد و گفت خود واژه علت الگو را توضیح نمی‌دهد. این ادعای انحصار دلبستگی به مادر زیستی نیست.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32772822/",
+        "https://pubmed.ncbi.nlm.nih.gov/23210665/",
+        "https://doi.org/10.1002/jhbs.21729",
+        "https://wellcomecollection.org/works/ebjjsja2",
+        "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780898594614",
+        "https://pubmed.ncbi.nlm.nih.gov/13610508/",
+        "https://www.jstor.org/stable/1127388",
+        "https://www.fre.uy/a/e68bbdc6/Ainsworth.Attachmentexplorationandseparation.pdf",
+        "https://files.eric.ed.gov/fulltext/ED056742.pdf",
+        "https://wellcomecollection.org/works/r7t3nned",
+        "https://www.routledge.com/Patterns-of-Attachment-A-Psychological-Study-of-the-Strange-Situation/Ainsworth-Blehar-Waters-Wall/p/book/9780203758045",
+        "https://mindsplain.com/wp-content/uploads/2021/01/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://tilknytning.nu/wp-content/uploads/2023/04/Ainsworth-Patterns-of-Attachment.pdf",
+        "https://psychology.psy.sunysb.edu/attachment/measures/content/ss_scoring.pdf",
+        "https://scispace.com/pdf/the-nature-of-the-child-s-tie-to-his-mother-1y4tsohzwc.pdf"
+      ]
+    },
+    {
+      "id": "sosial_laring",
+      "title": "یادگیری اجتماعی و خودکارآمدی",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_sosial_utvikling",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از دهه ۱۹۶۰.",
+      "idea": "یادگیری مشاهده‌ای بندورا توضیح می‌دهد چگونه الگوها بدون دریافت قبلی تقویت توسط مشاهده‌گر بر یادگیری اثر می‌گذارند. خودکارآمدی به انتظار توانایی انجام اعمال مشخص مربوط است.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+        "https://pubmed.ncbi.nlm.nih.gov/847061/"
+      ]
+    },
+    {
+      "id": "selvbestemmelsesteori",
+      "title": "نظریه خودتعیین‌گری",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_skole_motivasjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از آزمایش‌های دسی درباره انگیزش در ۱۹۷۱، از طریق توسعه نظری دهه ۱۹۸۰، تا مرورهای جامع دسی و رایان در ۲۰۰۰.",
+      "idea": "نظریه خودتعیین‌گری علاقه ذاتی به فعالیت را از دلایل بیرونی انجام آن جدا می‌کند. انگیزش بیرونی ممکن است کنترل‌شده یا درونی‌شده و خودتعیین‌شده باشد. خودمختاری، شایستگی و تعلق اجتماعی نیازهای روان‌شناختی محوری نظریه‌اند.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0030644",
+        "https://doi.org/10.1207/S15327965PLI1104_01",
+        "https://doi.org/10.1016/j.cedpsych.2020.101860",
+        "https://pubmed.ncbi.nlm.nih.gov/33593153/",
+        "https://pubmed.ncbi.nlm.nih.gov/35330866/"
+      ]
+    },
+    {
+      "id": "hukommelse_gjenhenting",
+      "title": "حافظه، بازیابی و تمرین فاصله‌دار",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_laring_hukommelse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از پژوهش‌های آزمایشی ابینگهاوس در ۱۸۸۵ تا پژوهش نظام‌مند بازیابی و تمرین فاصله‌دار در دهه ۲۰۰۰.",
+      "idea": "حافظه شامل رمزگذاری، نگهداری و بازیابی اطلاعات است. ابینگهاوس نشان داد حافظه آزمون‌پذیر تجربی است؛ مطالعات تازه‌تر نشان می‌دهند بازیابی فعال و توزیع تمرین در زمان ممکن است نگهداری بعدی را بهبود دهد. احساس آشنایی هنگام بازخوانی معادل یادگیری پایدار نیست.",
+      "reference_urls": [
+        "https://www.loc.gov/item/e11000616/",
+        "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+        "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+        "https://pubmed.ncbi.nlm.nih.gov/18276894/"
+      ]
+    },
+    {
+      "id": "identitetsutvikling_erikson_marcia",
+      "title": "رشد هویت – اریکسون و مارسیا",
+      "chapter_id": "utvikling-oppvekst-og-laring",
+      "emne_id": "em_psy_identitet_selv",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۶۶: مارسیا مطالعه وضعیت‌های هویت مبتنی بر مصاحبه را منتشر می‌کند. ۱۹۶۸: اریکسون Identity: Youth and Crisis را درباره هویت و رشد روانی‌اجتماعی منتشر می‌کند. از دهه ۲۰۰۰: مطالعات طولی تصویر دقیق‌تری از ثبات، کاوش و تغییر ارائه می‌دهند.",
+      "idea": "اریکسون هویت را مسئله محوری رشد روانی‌اجتماعی دانست و تنش هویت و سردرگمی نقش در نوجوانی را شرح داد. مارسیا با کاوش و تعهد در آموزش، حرفه و جهان‌بینی مفهوم را تجربی بررسی کرد. چهار وضعیت هویت او الگوهایی در تعریف عملیاتی مشخص‌اند، نه دسته‌های دائمی افراد. پژوهش بعدی هویت را فرایندی شکل‌گرفته از روابط و رخدادهای زندگی بررسی می‌کند.",
+      "reference_urls": [
+        "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+        "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+        "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+        "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+      ]
+    },
+    {
+      "id": "sosial_identitet",
+      "title": "نظریه هویت اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_grupper_roller",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از دهه ۱۹۷۰.",
+      "idea": "نظریه هویت اجتماعی اثر دسته‌بندی و همانندسازی اجتماعی بر قضاوت درباره درون‌گروه و برون‌گروه را بررسی می‌کند. مطالعات گروه حداقلی نشان می‌دهند دسته‌بندی حتی بدون خصومت قبلی ممکن است نقش داشته باشد.",
+      "reference_urls": [
+        "https://doi.org/10.1002/ejsp.2420010202",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://www.yorku.ca/pclassic/Sherif/chap2.htm"
+      ]
+    },
+    {
+      "id": "konformitet",
+      "title": "همنوایی و نفوذ اجتماعی",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_sosial_pavirkning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "به‌ویژه از دهه ۱۹۵۰.",
+      "idea": "هنجارهای گروهی و فشار اجتماعی ادراک‌شده ممکن است بر پاسخ‌ها و تصمیم‌ها اثر بگذارند، حتی وقتی تکلیف ساده به نظر می‌رسد.",
+      "reference_urls": [
+        "https://doi.org/10.1037/h0093718",
+        "https://pubmed.ncbi.nlm.nih.gov/32931718/",
+        "https://doi.org/10.1037/0033-2909.119.1.111"
+      ]
+    },
+    {
+      "id": "ensomhet_sosial_tilhorighet",
+      "title": "تنهایی و تعلق – وایس، بامیستر و لیری",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_ensomhet_tilhorighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۷۳: وایس Loneliness: The Experience of Emotional and Social Isolation را منتشر می‌کند. ۱۹۹۵: بامیستر و لیری مرور گسترده نظری و تجربی نیاز به تعلق را منتشر می‌کنند. در دهه ۲۰۲۰ سازمان جهانی بهداشت پیوند اجتماعی، تنهایی و انزوای اجتماعی را به‌عنوان مسائل سلامت عمومی دنبال می‌کند.",
+      "idea": "وایس تنهایی هیجانی مرتبط با نبود روابط نزدیک را از تنهایی اجتماعی مرتبط با ادغام اجتماعی ضعیف جدا کرد. بامیستر و لیری در ۱۹۹۵ شواهد انگیزه فراگیر انسانی برای روابط مثبت و پایدار را گرد آوردند. سازمان جهانی بهداشت تنهایی ذهنی را از انزوای اجتماعی قابل توصیف با پیوندهای واقعی جدا می‌کند. بنابراین تماس فراوان ممکن است با تنهایی همراه باشد و خلوت انتخابی الزاماً تنهایی نیست.",
+      "reference_urls": [
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/416375",
+        "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+        "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+        "https://www.who.int/publications/b/79027",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857015/"
+      ]
+    },
+    {
+      "id": "stigma_sosial_merking",
+      "title": "انگ اجتماعی – گافمن، لینک و فیلن",
+      "chapter_id": "sosialpsykologi-normalitet-og-stigma",
+      "emne_id": "em_psy_stigma_offentlighet",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۶۳: گافمن Stigma: Notes on the Management of Spoiled Identity را منتشر می‌کند؛ ۲۰۰۱: لینک و فیلن مدلی ارائه می‌دهند که برچسب‌زنی، کلیشه، جداسازی، افت منزلت و تبعیض را به قدرت پیوند می‌دهد.",
+      "idea": "گافمن بررسی کرد افراد چگونه هویت‌های کم‌ارزش‌شده اجتماعی را در تعامل مدیریت می‌کنند. لینک و فیلن تحلیل را گسترش دادند: انگ زمانی پدید می‌آید که برچسب‌زنی، کلیشه، جداسازی، افت منزلت و تبعیض در شرایط قدرت نابرابر با هم عمل کنند. باید انگ عمومی، درونی‌سازی انگ و سازوکارهای نهادی طرد را متمایز کرد.",
+      "reference_urls": [
+        "https://books.google.com/books?id=cfBGAAAAMAAJ",
+        "https://www.annualreviews.org/content/journals/10.1146/annurev.soc.27.1.363",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6261312/",
+        "https://pubmed.ncbi.nlm.nih.gov/27977256/"
+      ]
+    },
+    {
+      "id": "kollektiv_krise_flerniva",
+      "title": "بحران‌های جمعی – از لیندمان تا پژوهش‌های ۲۲ ژوئیه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_kollektiv_krise",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۴۴: لیندمان مطالعه مشاهده‌ای بالینی سوگ حاد را منتشر می‌کند، بخشی از تاریخ اولیه پژوهش بحران و فاجعه. ۲۰۰۷: هابفول و گروه بین‌المللی اصول حمایت روانی‌اجتماعی پس از فاجعه و خشونت گسترده را ترکیب می‌کنند. ۲۲ ژوئیه ۲۰۱۱: حملات تروریستی در اسلو و اوتویا. موج‌های بعدی مصاحبه NKVTS تغییر واکنش‌ها، حمایت و نیاز خدمات را دنبال می‌کنند.",
+      "idea": "بحران جمعی رویداد تاریخی مشترک است، نه واکنش روان‌شناختی واحد. فاجعه می‌تواند هم‌زمان امنیت جسمی، خانواده، اشتغال، اعتماد اجتماعی و خدمات را تحت تأثیر قرار دهد. پژوهش نخستین لیندمان سنت مشاهده بالینی محدودی بود؛ هابفول و همکاران بعداً اصول عمومی حمایت را صورت‌بندی کردند. مطالعات تکرارشونده NKVTS پس از ۲۲ ژوئیه ضرورت تمایز تحلیلی مواجهه، حمایت اجتماعی، نیاز کمک، خاطرات و تغییر در زمان را نشان می‌دهند. مرکز یادبود تاریخ را مستند می‌کند، نه سلامت بازدیدکنندگان را.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/rapport/opplevelser-og-reaksjoner-hos-de-som-var-pa-utoya-22-juli-2011-en-oppsummering-av-tredje-intervjurunde/",
+        "https://www.22julisenteret.no/no/om-senteret/mandat",
+        "https://pubmed.ncbi.nlm.nih.gov/41255188/"
+      ]
+    },
+    {
+      "id": "resiliens",
+      "title": "تاب‌آوری و عوامل محافظتی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_resiliens_mestring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۵: تشکیل همگروه ۶۹۸ کودک متولد کائوآی؛ ۱۹۶۸: انتشار پیگیری مستقل ۸۶۶ کودک ده‌ساله توسط ورنر، بیرمن و همکاران شامل متولدین ۱۹۵۵ و نمونه جداگانه ۱۹۵۶؛ ۱۹۸۲: Vulnerable, but Invincible اثر ورنر و اسمیت (کودکی و نوجوانی)؛ ۱۹۸۹: تجدید چاپ کتاب و مقاله جداگانه ورنر درباره پیگیری تا ۳۲ سالگی؛ ۱۹۹۲: Overcoming the Odds کتاب مستقل پیگیری بزرگسالی؛ ۱۹۹۳: خلاصه مسیرها و تحلیل‌های بزرگسالی ورنر؛ ۲۰۰۱: Ordinary Magic اثر مستن.",
+      "idea": "تاب‌آوری به فرایندهای سازگاری در مواجهه با دشواری چشمگیر اشاره دارد که با مسیرهای رشد و تعامل منابع، روابط و جامعه بررسی می‌شوند. مطالعات کائوآی ورنر و اسمیت به سنت پژوهش طولی کمک کردند. ورنر (۱۹۹۳) تغییر پیامدهای رشد در مراحل زندگی را شرح داد؛ مستن بعدها به‌جای صفت ذاتی ثابت بر نظام‌های محافظتی معمول رشد تأکید کرد. تاب‌آوری باید نسبت به خطر تعریف‌شده، دوره زمانی و معیارهای سازگاری فهمیده شود.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/11315249/",
+        "https://pubmed.ncbi.nlm.nih.gov/33271023/",
+        "https://wellcomecollection.org/works/wxaez2sy",
+        "https://ci.nii.ac.jp/ncid/BA13269997?l=en",
+        "https://doi.org/10.1111/jftr.12255",
+        "https://aifs.gov.au/all-research/research-reports/childrens-health-and-development",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1939-0025.1989.tb01636.x",
+        "https://www.cambridge.org/core/journals/development-and-psychopathology/article/abs/risk-resilience-and-recovery-perspectives-from-the-kauai-longitudinal-study/DC3C3F10587A1A7D04C0310270717B3E",
+        "https://books.google.com/books?id=1YqZAAAAIAAJ",
+        "https://www.scribd.com/document/799482252/Werner-1993",
+        "https://cornellpress.cornell.edu/book/9780801480188/overcoming-the-odds/",
+        "https://www.ncbi.nlm.nih.gov/nlmcatalog/101063381",
+        "https://link.springer.com/book/10.1007/978-3-642-52512-4",
+        "https://people.uncw.edu/hungerforda/Infancy/PDF/gardenisland.pdf",
+        "https://publications.aap.org/pediatrics/article/42/1/112/44332/REPRODUCTIVE-AND-ENVIRONMENTAL-CASUALTIES-A-REPORT"
+      ]
+    },
+    {
+      "id": "trygghet_tillit_krisehjelp",
+      "title": "ایمنی پس از بحران – هابفول و کمک‌های اولیه روان‌شناختی",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_trygghet_tillit",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۲۰۰۷: هابفول و هیئت بین‌المللی متخصصان پنج اصل حمایت اولیه و میان‌مدت پس از فاجعه را منتشر می‌کنند. ۲۰۱۱: سازمان جهانی بهداشت و شرکا Psychological First Aid: Guide for Field Workers را منتشر می‌کنند. پس از ۲۲ ژوئیه ۲۰۱۱ پژوهش نروژ حمایت پیش‌دستانه، دسترسی و نیازهای برآورده‌نشده را نیز بررسی می‌کند.",
+      "idea": "ایمنی شامل شرایط قابل سنجش حفاظت واقعی از خطر، امنیت ادراک‌شده، اطلاعات در دسترس، کمک نیازهای اساسی و اعتمادپذیری خدمات است. هابفول و همکاران پنج اصل امنیت، آرام‌سازی، کارآمدی فردی و جمعی، پیوند اجتماعی و امید را بررسی کردند. کمک‌های اولیه روان‌شناختی حمایت انسانی و عملی است: گوش دادن بدون فشار، روشن کردن نیازها و اتصال به کمک مناسب. این درمان روان‌شناختی خاص یا تضمین امنیت و بهبود سریع نیست.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789241548205",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/english/academic-article/early-outreach-to-survivors-of-the-shootings-in-norway-on-the-22nd-of-july-2011/"
+      ]
+    },
+    {
+      "id": "vold_belastning_tvangskontroll",
+      "title": "خشونت و دشواری – کنترل اجباری و مواجهه مستمر",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_vold_belastning",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۲۰۰۷: استارک Coercive Control را منتشر و دیدگاه الگومحور انزوا، تهدید، محدودیت آزادی عمل و کنترل در روابط نزدیک را نظام‌مند می‌کند. پژوهش‌های جدیدتر NKVTS در نروژ ادامه خشونت بعد از جدایی و تداوم دشواری و نگرانی ایمنی پس از پایان رسمی رابطه را بررسی می‌کنند.",
+      "idea": "بار خشونت تنها مجموعه‌ای از حوادث جسمی جداگانه نیست. مفهوم کنترل اجباری استارک الگوهای تهدید، انزوا، کنترل منابع و از دست رفتن آزادی عمل را در زمان روشن می‌کند. پژوهش خشونت مستمر جدایی رسمی را از توقف واقعی رفتار زیان‌آور یا کنترلی متمایز می‌کند. پیامدهای روانی با مواجهه، حمایت در دسترس و امنیت مادی متفاوت‌اند. مسئولیت متوجه اعمال و مرتکب خشونت است، نه واکنش فرد آسیب‌دیده.",
+      "reference_urls": [
+        "https://academic.oup.com/book/54159",
+        "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+        "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+      ]
+    },
+    {
+      "id": "sorg_dobbelprosessmodell",
+      "title": "سوگ – از مدل‌های مرحله‌ای تا مدل فرایند دوگانه",
+      "chapter_id": "traume-krise-resiliens-og-omsorg",
+      "emne_id": "em_psy_sorg_tap",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۶۹: کوبلر راس On Death and Dying را بر پایه گفت‌وگو با بیماران در پایان زندگی منتشر می‌کند؛ ۱۹۹۹: استروبه و شوت مدل فرایند دوگانه مقابله با سوگ را منتشر می‌کنند؛ ۲۰۱۰: بحث شواهد تجربی بعدی و نیاز به آزمون بیشتر.",
+      "idea": "سوگ پیشروی اجباری در مراحل ثابت نیست. کوبلر راس واکنش‌های ممکن را عمدتاً بر پایه گفت‌وگو درباره مرگ و فقدان بزرگ شرح داد. روایت رایج پنج مرحله هنگامی گمراه‌کننده است که زمان‌بندی جهانی تلقی شود. مدل دوگانه نوسان میان فعالیت‌های معطوف به فقدان مانند دلتنگی و یادآوری و وظایف معطوف به بازسازی زندگی مانند روال‌ها و نقش‌های جدید را توصیف می‌کند.",
+      "reference_urls": [
+        "https://www.ekrfoundation.org/5-stages-of-grief/on-death-and-dying/",
+        "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+        "https://pubmed.ncbi.nlm.nih.gov/21058610/",
+        "https://pubmed.ncbi.nlm.nih.gov/37854407/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5375020/"
+      ]
+    },
+    {
+      "id": "kognitiv_terapi",
+      "title": "درمان شناختی و درمان شناختی‌رفتاری",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandlingsformer",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "دهه ۱۹۵۰: رویکرد عقلانی هیجانی الیس؛ ۱۹۶۳: بک درباره تحریف‌های شناختی افسردگی می‌نویسد؛ ۱۹۷۷: راش، بک، کواچ و هولون مقایسه کنترل‌شده اولیه درمان N = 41 (۱۹ شناختی، ۲۲ ایمی‌پرامین) را منتشر می‌کنند؛ ۱۹۷۹: Cognitive Therapy of Depression؛ ژانویه ۱۹۸۱: پیگیری یک‌ساله کواچ و همکاران پس از ۱۲ هفته درمان؛ سپتامبر ۱۹۸۱: تحلیل پانل با تأخیر متقاطع راش و همکاران درباره ترتیب تغییرات شناختی، عاطفی و جسمی در هفته‌های ۱–۴؛ ژوئیه ۱۹۸۲: مقایسه مستقل ناامیدی و خودپنداره در حدود ۱۱ هفته توسط راش، بک، کواچ، وایسنبورگر و هولون، N = 35؛ ۲۰۲۳: فراتحلیل گسترده درمان شناختی‌رفتاری.",
+      "idea": "بک در ۱۹۶۳ مصاحبه‌های بالینی ۵۰ بیمار افسرده و ۳۱ بیمار روان‌پزشکی غیرافسرده را برای مقایسه بررسی کرد. خودارزیابی منفی، سرزنش خود و تحریف شناختی را در کنار الگوهای دیگر توصیف و تبیین شناختی احساس افسردگی را پیشنهاد کرد. داده جهت علیت فکر و احساس را ثابت نکرد. الیس از دهه ۱۹۵۰ سنت عقلانی هیجانی مستقلی توسعه داد. درمان شناختی‌رفتاری امروزی مداخلات شناختی و رفتاری متنوعی دارد. مقاله نظری تاریخی یا مشاهده الگوهای فکر به‌تنهایی سازوکار علّی یا اثر درمان بالینی را اثبات نمی‌کند.",
+      "reference_urls": [
+        "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+        "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+        "https://pubmed.ncbi.nlm.nih.gov/7006557/",
+        "https://doi.org/10.1080/00221309.1958.9710170",
+        "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/488402",
+        "https://essex-behavioural-therapy.co.uk/documents/client/Aaron%20T.%20Beck%20Article%2C%201963.pdf",
+        "https://www.sciencedirect.com/science/article/pii/0165032781900240",
+        "https://dradamvolungis.com/wp-content/uploads/2012/01/efficacy-of-cognitive-therapy-treatment-for-depression-rush-et-al-1977.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/7091401/"
+      ]
+    },
+    {
+      "id": "psykiatri_institusjonshistorie",
+      "title": "تاریخ نهادی روان‌پزشکی – گاوستاد، دیکمارک و ویندرِن",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_institusjoner_psykiatri",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۸۴۸: نروژ قانون بیماری روانی و ایجاد بیمارستان‌های تخصصی را تصویب می‌کند. ۱۸۵۵: افتتاح گاوستاد نخستین بیمارستان روان‌پزشکی نروژ که برای این منظور ساخته شد. ۱۹۰۵: دیکمارک بیمارستان شهرداری کریستیانیا می‌شود. ۱۹۲۶: افتتاح کلینیک روان‌پزشکی دانشگاهی در ویندرن. درمان‌ها، چارچوب قانونی و سازمان خدمات بعداً تغییر می‌کنند.",
+      "idea": "تاریخ روان‌پزشکی درمان پزشکی، ساختمان‌ها، اداره، شرایط زندگی بیماران و توزیع اختیار تصمیم را شرح می‌دهد. بیمارستان‌های تاریخی در دوره پیوند نزدیک آرمان‌های درمانی تازه و کنترل عمومی توسعه یافتند. گاوستاد، دیکمارک و ویندرن تغییر معماری و کارکرد نهاد را نشان می‌دهند. خدمات معاصر جامعه‌محور و مبتنی بر حقوق مدل دیگری‌اند، اما یکسان بودن همه نهادها، تجربه‌ها یا دوره‌ها را ثابت نمی‌کنند. این کارت تاریخ نهادی و حرفه‌ای است، نه نظریه شخصیت.",
+      "reference_urls": [
+        "https://oslobyleksikon.no/side/Gaustad_sykehus",
+        "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+        "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://lovdata.no/dokument/NL/lov/1999-07-02-62"
+      ]
+    },
+    {
+      "id": "biopsykososial_modell",
+      "title": "مدل زیستی‌روانی‌اجتماعی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_psykisk_helse",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "از ۱۹۷۷.",
+      "idea": "مدل زیستی‌روانی‌اجتماعی انگل دیدگاه پزشکی یکپارچه‌ای است که شرایط زیستی، روانی و اجتماعی را در کنار هم می‌بیند. چارچوب پرسش و تحلیل است، نه قانون علّی واحد آزموده‌شده.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707"
+      ]
+    },
+    {
+      "id": "behandling_omsorg_relationshistorie",
+      "title": "درمان و مراقبت – از روابط پرستاری تا خدمات هماهنگ",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_behandling_omsorg",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۲: پپلاو Interpersonal Relations in Nursing را منتشر و تعامل بیمار و پرستار را موضوع پژوهش حرفه‌ای قرار می‌دهد. ۱۹۷۷: انگل مدل زیستی‌روانی‌اجتماعی را در Science معرفی می‌کند. ۲۰۲۱: سازمان جهانی بهداشت خدمات شخص‌محور، مبتنی بر حقوق و جامعه‌محور را توصیف می‌کند. مسیرهای ملی اصلاح‌شده مراقبت در نروژ از ژانویه ۲۰۲۵ به کار رفتند.",
+      "idea": "درمان معمولاً اهداف و روش‌های حرفه‌ای صریح دارد؛ مراقبت احترام، کمک عملی و تداوم را نیز شامل می‌شود. پپلاو بر رابطه پرستاری تمرکز داشت، نه اثر روان‌درمانی مشخص. انگل فهم پزشکی را به شرایط زیستی، روانی و اجتماعی گسترش داد. مسیرهای مراقبت کنونی پیگیری را با مسئولیت روشن و انتقال بین خدمات پیوند می‌دهند، ولی ثبت خوب مسیر به‌تنهایی تجربه مراقبت را نشان نمی‌دهد.",
+      "reference_urls": [
+        "https://archive.org/details/interpersonalrel00pepl",
+        "https://pubmed.ncbi.nlm.nih.gov/847460/",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "kriseintervensjon_historie",
+      "title": "مداخله در بحران – از لیندمان و کاپلان تا خدمات نوین بحران",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_krise_intervensjon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۴۴: لیندمان واکنش سوگ حاد را در مطالعه بالینی توصیف می‌کند. ۱۹۶۴: کاپلان Principles of Preventive Psychiatry را منتشر و حمایت بحران را در روان‌پزشکی پیشگیرانه و جامعه‌محور قرار می‌دهد. ۲۰۰۷: هابفول و همکاران پنج اصل حمایت پس از آسیب گسترده را ترکیب می‌کنند. ۲۰۱۱: راهنمای کمک اولیه روان‌شناختی سازمان جهانی بهداشت؛ ۲۰۲۱: راهنمای مستقل خدمات بحران شخص‌محور.",
+      "idea": "مداخله در بحران درمان واحد یا تشخیص نیست. این حوزه از توصیف سوگ و فشار روانی به کمک سازمان‌یافته متناسب با موقعیت و توزیع مسئولیت بین خدمات تحول یافته است. داده بالینی لیندمان، برنامه پیشگیرانه کاپلان و دستورالعمل‌های بین‌المللی بعدی باید جدا شوند. کمک عملی، ارزیابی حرفه‌ای خطر و روان‌درمانی اهداف متفاوت دارند؛ رویداد به‌تنهایی واکنش فرد را تعیین نمی‌کند.",
+      "reference_urls": [
+        "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+        "https://wellcomecollection.org/works/mzxhk64x",
+        "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+        "https://www.who.int/publications/i/item/9789240025721",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+      ]
+    },
+    {
+      "id": "pasientrolle_medvirkning_historie",
+      "title": "نقش بیمار و مشارکت – از نقش بیمار تا تصمیم‌گیری مشترک",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_pasientrolle_erfaring",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۱: پارسونز بیماری و نقش پزشک را جامعه‌شناختی توصیف می‌کند. ۱۹۹۷: چارلز، گفنی و ویلن الزامات تصمیم‌گیری مشترک در ملاقات پزشکی را تحلیل می‌کنند. ۱۹۹۹: توسعه مدل برای موقعیت‌های تصمیم متفاوت. ۲۰۲۱: راهنمای خدمات شخص‌محور و مبتنی بر حقوق سازمان جهانی بهداشت. حقوق بیماران در نروژ بر اطلاعات و مشارکت تأکید دارد.",
+      "idea": "در گذشته بیمار ممکن بود عمدتاً دریافت‌کننده ارزیابی حرفه‌ای توصیف شود. نظریه‌های بعدی تصمیم مشترک می‌پرسند دانش، گزینه‌ها و اهداف خود فرد چگونه به اشتراک گذاشته می‌شوند. تجربه بیمار منبع مهم فهم تجربه خدمات است، در حالی که پژوهش کنترل‌شده اثربخشی به پرسش دیگری پاسخ می‌دهد. برنامه امضاشده لزوماً مشارکت واقعی را ثابت نمی‌کند.",
+      "reference_urls": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/j.1939-0025.1951.tb00003.x",
+        "https://www.sciencedirect.com/science/article/pii/S0277953696002213",
+        "https://www.who.int/publications/i/item/9789240025707",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/",
+        "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/psykisk-helse-for-voksne/medvirkning-i-egen-behandling-involvering-i-behandlingsplan-psykisk-helsevern-voksne"
+      ]
+    },
+    {
+      "id": "terapeutisk_allianse_og_terapirom",
+      "title": "اتحاد درمانی – راجرز، بوردین و رابطه درمانی",
+      "chapter_id": "psykisk-helse-institusjoner-og-behandling",
+      "emne_id": "em_psy_terapirom_relasyon",
+      "editorial_state": "draft_not_independently_reviewed",
+      "period": "۱۹۵۷: راجرز مقاله نظری شرایط تغییر شخصیت درمانی را منتشر می‌کند. ۱۹۷۹: بوردین اتحاد کاری را بر حسب هدف، تکلیف و پیوند توصیف می‌کند. ۲۰۱۸: فلوکیگر و همکاران فراتحلیل ۲۹۵ مطالعه مستقل اتحاد و پیامد در درمان حضوری و اینترنتی را منتشر می‌کنند. درمان هدایت‌شده آنلاین چارچوب عملی تماس درمانی را گسترش می‌دهد.",
+      "idea": "اتحاد درمانی همکاری متخصص و مراجع است، نه صرفاً احساس تفاهم خوب. راجرز همدلی، پذیرش و اصالت درمانگر را بررسی کرد؛ بوردین توافق بر اهداف، تکالیف و پیوند را متمایز کرد. اتحاد را مراجع، درمانگر یا مشاهده‌گر می‌تواند توصیف کند. فضای فیزیکی، تماس دیجیتال، حریم خصوصی و نقش حرفه‌ای زمینه را شکل می‌دهند، اما خودشان تجربه رابطه را نشان نمی‌دهند.",
+      "reference_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/13416422/",
+        "https://doi.org/10.1037/h0085885",
+        "https://pubmed.ncbi.nlm.nih.gov/29792475/",
+        "https://www.helsenorge.no/psykisk-helse/hjelp-og-behandling/ebehandling/",
+        "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne/utredning-i-spesialisthelsetjenesten"
+      ]
+    }
+  ]
+}

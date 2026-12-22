@@ -1,0 +1,140 @@
+{
+  "locale": "pt",
+  "source_blob": "b7594ae9d2389c1f2b4e17c9576f9a5ef1d334b9",
+  "coverage": "teaching_view_only",
+  "theories": [
+    {
+      "id": "kognitiv_psykologi",
+      "title": "Psicologia cognitiva",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "A partir da década de 1950, os processos mentais voltaram a ocupar um lugar central na psicologia experimental. O livro Cognitive Psychology, de Ulric Neisser (1967), contribuiu para reunir esta tradição de investigação.",
+        "idea": "A psicologia cognitiva estuda a perceção, a memória, a linguagem e a resolução de problemas. As representações mentais e o processamento da informação são modelos, não objetos diretamente visíveis.",
+        "method": "Os investigadores comparam tempos de reação, tarefas de memória e testes de atenção com modelos específicos de processamento. Modelos distintos podem ajustar-se aos mesmos dados.",
+        "limit": "Os resultados de uma tarefa específica não demonstram que um modelo seja a única explicação possível do pensamento. É necessário verificar o alcance dos resultados noutras situações e amostras.",
+        "featured_reference_urls": [
+          "https://plato.stanford.edu/archives/spr2026/entries/cognitive-science/",
+          "https://jonas.salk.edu/cgi-bin/koha/opac-detail.pl?biblionumber=4239"
+        ]
+      }
+    },
+    {
+      "id": "humanistisk_psykologi",
+      "title": "Psicologia humanista",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Abraham Maslow publicou a sua teoria da motivação em 1943. Carl Rogers desenvolveu a terapia centrada na pessoa e, em 1957, propôs seis condições relacionais para a mudança terapêutica.",
+        "idea": "A tradição humanista estuda a experiência subjetiva, o sentido pessoal, a motivação e as relações. A teoria das necessidades de Maslow e a abordagem terapêutica de Rogers são contributos relacionados, mas distintos.",
+        "method": "A análise conceptual e os estudos qualitativos são combinados com investigações sobre a motivação e as relações terapêuticas. As condições de Rogers devem ser distinguidas dos estudos posteriores sobre os resultados terapêuticos.",
+        "limit": "A hierarquia das necessidades não constitui uma sequência universal comprovada empiricamente, nem foi demonstrado que as seis condições de Rogers sejam suficientes em todos os processos terapêuticos. O crescimento pessoal e o sentido devem ser definidos antes de serem medidos.",
+        "featured_reference_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346",
+          "https://www.apa.org/pubs/books/apa-handbook-humanistic-existential-psychology"
+        ]
+      }
+    },
+    {
+      "id": "femfaktormodellen",
+      "title": "Modelo dos cinco fatores (Big Five)",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Ao longo da investigação sobre os traços de personalidade no século XX, Goldberg, Costa e McCrae desenvolveram descrições estatísticas da personalidade. McCrae e John sintetizaram o modelo dos cinco fatores em 1992.",
+        "idea": "O modelo descreve cinco dimensões contínuas de traços. Não divide as pessoas em cinco tipos fixos e uma pontuação não prevê todas as ações de uma pessoa.",
+        "method": "Os investigadores analisam padrões de respostas a questionários e descrições da personalidade através da análise fatorial. Examinam a fiabilidade, os informantes, a língua e a replicação em diferentes amostras.",
+        "limit": "Um modelo estatístico de traços não é um diagnóstico clínico nem uma explicação causal completa. O modelo HEXACO mostra que outras divisões em dimensões também podem ser cientificamente relevantes.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/1635039/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732674/",
+          "https://pubmed.ncbi.nlm.nih.gov/18453460/"
+        ]
+      }
+    },
+    {
+      "id": "psykometri_validitet",
+      "title": "Psicometria – da medição da inteligência à validade de construto",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Spearman estudou as relações entre desempenhos em 1904. Cronbach desenvolveu métodos de medição em 1951 e, juntamente com Meehl, explicou em 1955 como fundamentar a validade.",
+        "idea": "Um teste pode produzir respostas estáveis sem medir aquilo que afirma medir. A psicometria estuda tanto o cálculo das pontuações como os usos que podem ser justificados.",
+        "method": "Os investigadores examinam a covariação entre tarefas, a consistência entre itens dos testes e as relações com outras medidas. Verificam também se um teste funciona de forma equitativa em diferentes grupos.",
+        "limit": "Uma elevada consistência interna não equivale a uma boa validade. Um único resultado num teste não determina quem é uma pessoa nem que diagnóstico tem.",
+        "featured_reference_urls": [
+          "https://www.jstor.org/stable/1412107",
+          "https://www.ets.org/research/policy_research_reports/publications/article/1951/dblr.html",
+          "https://psychclassics.yorku.ca/Cronbach/construct.htm",
+          "https://www.testingstandards.net/about.html"
+        ]
+      }
+    },
+    {
+      "id": "emosjonsregulering",
+      "title": "Regulação emocional – modelo processual de Gross",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Em 1998, James Gross investigou a reavaliação cognitiva e a supressão expressiva numa experiência laboratorial e descreveu um modelo processual da regulação emocional. A investigação posterior desenvolveu este modelo.",
+        "idea": "Podemos influenciar as emoções antes de se desenvolverem plenamente e depois de surgirem. Reinterpretar uma situação é diferente de tentar esconder o que sentimos.",
+        "method": "Numa experiência, 120 pessoas viram um excerto de filme desagradável. Compararam-se as suas experiências subjetivas, expressões exteriores e reações fisiológicas sob diferentes instruções.",
+        "limit": "As experiências sobre repulsa provocada por filmes não estabelecem a estratégia adequada para todas as situações da vida. Uma expressão facial aparentemente calma não significa necessariamente que a emoção tenha desaparecido.",
+        "featured_reference_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/",
+          "https://www.ncbi.nlm.nih.gov/books/NBK10917/"
+        ]
+      }
+    },
+    {
+      "id": "heuristikker",
+      "title": "Heurísticas e vieses cognitivos",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Tversky e Kahneman descreveram heurísticas de julgamento em 1974 e efeitos de enquadramento em 1981. Gigerenzer e Gaissmaier sintetizaram em 2011 um programa alternativo de investigação sobre heurísticas adaptativas.",
+        "idea": "As heurísticas simplificam os juízos e as escolhas. Algumas tarefas revelam vieses sistemáticos; noutros ambientes, uma regra simples pode conduzir a boas decisões.",
+        "method": "As experiências variam fatores como as âncoras e o enquadramento, comparando as respostas com um modelo normativo explícito. A tarefa e o ambiente de decisão influenciam os resultados.",
+        "limit": "Um enviesamento observado num grupo não implica que um indivíduo pense irracionalmente. As heurísticas devem ser avaliadas em função das exigências específicas e da informação disponível.",
+        "featured_reference_urls": [
+          "https://doi.org/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/",
+          "https://pubmed.ncbi.nlm.nih.gov/7455683/",
+          "https://doi.org/10.1146/annurev-psych-120709-145346"
+        ]
+      }
+    },
+    {
+      "id": "arbeidsminne_flerkomponent",
+      "title": "Memória de trabalho – Baddeley e Hitch",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Em 1974, Baddeley e Hitch demonstraram como estudar o armazenamento temporário e o processamento ativo através de tarefas simultâneas. O modelo foi alargado em 2000.",
+        "idea": "A memória de trabalho permite manter informação enquanto a utilizamos. Compreender uma frase enquanto recordamos números pode exigir diferentes componentes desta capacidade.",
+        "method": "Os investigadores compararam o desempenho em tarefas de raciocínio e linguagem com e sem uma tarefa adicional de memória. Os diferentes efeitos fundamentaram um modelo com múltiplas funções.",
+        "limit": "As componentes explicam padrões de desempenho; não são compartimentos físicos no cérebro. Um único teste não descreve de forma fiável as capacidades gerais de uma pessoa.",
+        "featured_reference_urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0079742108604521",
+          "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+          "https://pubmed.ncbi.nlm.nih.gov/21961947/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413263/"
+        ]
+      }
+    },
+    {
+      "id": "persepsjon_prediktiv_prosessering",
+      "title": "Perceção – Gibson, expectativas e processamento preditivo",
+      "teaching_view": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "period": "Helmholtz discutiu a interpretação percetiva no século XIX. Gibson desenvolveu uma abordagem ecológica, conhecida pelo seu livro de 1979. Investigações mais recentes examinam como as expectativas podem influenciar o processamento sensorial.",
+        "idea": "A perceção do mundo depende da informação sensorial e do contexto. Os investigadores discordam sobre até que ponto exige inferências e previsões internas.",
+        "method": "As experiências variam as expectativas, o contexto e os estímulos visuais. É necessário investigar se os resultados são específicos dos modelos preditivos ou se admitem outras explicações.",
+        "limit": "A influência das expectativas não prova uma teoria unificada da perceção. Uma ilusão ótica também não permite concluir nada de definitivo sobre a compreensão geral da realidade por uma pessoa.",
+        "featured_reference_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/6699538/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187369/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC6170011/",
+          "https://plato.stanford.edu/entries/perception-problem/"
+        ]
+      }
+    }
+  ]
+}
