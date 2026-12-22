@@ -6912,6 +6912,588 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_attribusjon",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "hverdagsattribusjon_og_vaner",
+      "title": "Maelezo ya kila siku, maamuzi na mazoea",
+      "goal": "Kutofautisha tendo linaloonekana na nia inayodhaniwa, na kuchunguza muktadha.",
+      "case": "Katika jaribio lililobuniwa, wasomaji wanapewa maelezo yaleyale kuhusu kuchelewa, lakini taarifa tofauti kuhusu matatizo ya usafiri.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Taarifa zinazotofautiana zinaweza kufafanua nini?",
+          "options": [
+            "Ikiwa matukio yote ya kuchelewa yana sababu ileile.",
+            "Jinsi taarifa kuhusu hali zinavyoathiri maelezo ya tendo.",
+            "Ikiwa mtu ana nia iliyofichika isiyobadilika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Sababu zinaweza kutofautiana kati ya matukio.",
+            "Maelezo ya sababu zinazodhaniwa yanaweza kuchunguzwa kwa kubadilisha muktadha.",
+            "Kazi hii haitoi maarifa ya uhakika kuhusu nia ya mtu."
+          ]
+        },
+        {
+          "prompt": "Nadharia tete nzuri inapaswa kuwezesha nini?",
+          "options": [
+            "Kueleza matokeo yote baada ya tukio bila kutofautisha matokeo hayo.",
+            "Kukataa data ambazo haziendani nayo.",
+            "Kuitofautisha na maelezo mbadala kwa kutumia data."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Nadharia tete inahitaji matarajio mahususi yanayoweza kupimwa.",
+            "Matokeo yanayotofautiana na utabiri yana umuhimu.",
+            "Utabiri tofauti unaweza kumsaidia mtafiti kutofautisha nadharia tete."
+          ]
+        },
+        {
+          "prompt": "Zoea linalorudiwa linapaswa kuelewekaje?",
+          "options": [
+            "Kwa kuzingatia hali na ishara za mazingira ambamo tendo linarudiwa.",
+            "Kama ushahidi wa uhakika wa tabia ya mtu.",
+            "Kama ushahidi kwamba kufikiri kwa haraka daima ni kosa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mazingira yanaweza kuchangia jinsi zoea linavyojifunzwa na kudumishwa.",
+            "Tendo pekee haliamui tabia ya mtu.",
+            "Kanuni za kufanya maamuzi haraka zinaweza pia kufaa katika muktadha fulani."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Matendo yanapopewa maelezo",
+            "paragraphs": [
+              "Uhusishaji wa sababu (attribution) unaeleza jinsi watu wanavyohusisha matukio na matendo na sababu zinazowezekana. Heider alichunguza jinsi maelezo ya kila siku yanavyoweza kulenga sifa za mtu au hali za mazingira. Aina hizo mbili za maelezo zinaweza pia kuwa muhimu kwa wakati mmoja.",
+              "Fikiria mwanafunzi anayefika darasani akiwa amechelewa. Kuchelewa ni jambo lililoonekana, ilhali madai kuhusu kukosa hamu au matatizo ya usafiri ni nadharia tete. Kutenganisha ngazi hizi ni muhimu ili maelezo hayo yaweze kuchunguzwa."
+            ]
+          },
+          {
+            "title": "Maamuzi na mazoea",
+            "paragraphs": [
+              "Kanuni rahisi za kufanya tathmini (heuristics) zinaweza kuwa na manufaa au kupotosha kutegemea kazi husika. Mazoea yanahusu jinsi matendo yanayorudiwa yanavyohusishwa na ishara za mazingira. Kwa hiyo, chaguo la kawaida si lazima litokane na tathmini mpya na ya kina kila wakati.",
+              "Katika jaribio lililobuniwa, mtafiti anaweza kubadilisha mahali pa kitu kinachotumiwa mara kwa mara na kuchunguza kama utaratibu wa kawaida unabadilika. Jaribio linafafanua umuhimu wa ishara za mazingira, lakini haliamui peke yake matakwa ya washiriki au sifa za haiba zao."
+            ]
+          },
+          {
+            "title": "Kutoka maelezo yanayowezekana hadi kuyapima",
+            "paragraphs": [
+              "Maelezo yanapaswa kutathminiwa kwa kuzingatia mambo yanayosaidia kueleweka na aina ya uangalizi ambao ungeweza kuyapa changamoto. Taarifa kuhusu hali tofauti, matendo yanayorudiwa na maelezo ya mtu mwenyewe zinaweza kumsaidia mtafiti kutofautisha nadharia tete mbadala.",
+              "Taja sababu mbili zinazowezekana za tendo lilelile lililobuniwa na pendekeza jinsi kila moja inavyoweza kuchunguzwa. Usitumie tukio moja kumweleza mtu halisi kuwa asiye na mantiki, mvivu au mwenye tabia ya kuwadhibiti wengine kwa hila."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://books.google.com/books/about/The_Psychology_of_Interpersonal_Relation.html?id=A23uUgziTKAC",
+          "https://www.science.org/doi/10.1126/science.185.4157.1124",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566897/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC7930832/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "heuristikker",
+        "shared": "Mitazamo yote miwili inachunguza jinsi watu wanavyofanya tathmini wakati taarifa ni chache, na jinsi hali inavyoweza kuathiri ufasiri wa matukio.",
+        "difference": "Nadharia ya uhusishaji wa sababu inachunguza sababu ambazo watu wanahusisha na matendo. Utafiti wa kanuni rahisi za kufanya tathmini unachunguza kanuni hizo. Utafiti wa mazoea pia unahusu kurudia matendo mbele ya ishara zinazofahamika za mazingira.",
+        "synthesis": "Mtazamaji anaweza kutumia maelezo yanayopatikana kwa urahisi mwenzake anapochelewa. Mtafiti anaweza kuchunguza taarifa zinazopatikana na sababu ambazo mtazamaji anahusisha na tukio hilo bila kudhani kwamba maelezo yake ni sahihi.",
+        "question": "Msomaji anadhani kwamba mfanyakazi mwenzake aliyechelewa hana motisha. Tunawezaje kuchunguza kama taarifa kuhusu muktadha zinabadilisha uhusishaji huo wa sababu?",
+        "model_answer": "Gawa washiriki katika makundi kwa nasibu na uwape taarifa tofauti lakini zilizodhibitiwa kuhusu hali hiyo. Pima maelezo ya sababu kando na tathmini ya mfanyakazi. Hili linaonyesha mambo yanayoweza kuathiri uhusishaji wa sababu, si nia halisi ya mfanyakazi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kuchelewa",
+        "stages": [
+          {
+            "evidence": "Makundi mawili yanasoma maelezo yaleyale ya tukio la kubuniwa la kuchelewa, lakini ni kundi moja tu linalopewa taarifa kuhusu kukatizwa kwa huduma ya usafiri.",
+            "prompt": "Uhusishaji wa sababu unachunguzwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Yaombe makundi yaamue sababu halisi.",
+                "feedback": "Hayana taarifa za kutosha kubaini kilichotokea kwa kweli."
+              },
+              {
+                "label": "Pima sababu ambazo wasomaji wanahusisha na tukio chini ya kila hali.",
+                "feedback": "Hili linachunguza jinsi taarifa kuhusu hali zinavyoweza kuathiri ufasiri."
+              },
+              {
+                "label": "Yape makundi wahusika wakuu na matukio tofauti.",
+                "feedback": "Tofauti hizo zinafanya iwe vigumu kutenganisha athari za taarifa zinazotolewa."
+              }
+            ]
+          },
+          {
+            "evidence": "Kundi lenye taarifa za usafiri linatoa maelezo yanayotegemea sifa za mtu mara chache zaidi.",
+            "prompt": "Ni hitimisho gani sahihi zaidi?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Kundi limethibitisha kwamba kukatizwa kwa usafiri kulikuwa sababu ya kuchelewa.",
+                "feedback": "Tathmini za wasomaji hazithibitishi sababu halisi."
+              },
+              {
+                "label": "Watu wote wasio na taarifa wana ubaguzi wa kimawazo.",
+                "feedback": "Mfumo unaoonekana katika kundi hautoi msingi wa kumweleza mtu binafsi kwa namna hiyo."
+              },
+              {
+                "label": "Taarifa kuhusu hali zinaweza kuathiri uhusishaji wa sababu katika kazi hii.",
+                "feedback": "Hili linaweka mipaka ya matokeo kulingana na kilichochunguzwa kwa kweli."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Nilihusisha tukio hilo na maelezo gani, na nilikuwa na taarifa gani?",
+          "Ni maelezo gani kuhusu hali ninayoweza kuchunguza kabla ya kuhitimisha kuhusu nia?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_attribusjon_transfer_01",
+          "prompt": "Mtazamaji anapata taarifa kwamba mfanyakazi mwenzake aliyechelewa hakuwa na usafiri. Mabadiliko katika tathmini ya mtazamaji yanaweza kufafanua nini?",
+          "options": [
+            "Jinsi taarifa kuhusu hali zinavyoathiri maelezo ya sababu.",
+            "Nia halisi ya mfanyakazi mwenzake kwa uhakika.",
+            "Ikiwa mtazamaji ana mtindo mmoja usiobadilika wa kutoa maelezo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Jinsi taarifa kuhusu hali zinavyoathiri maelezo ya sababu. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia jinsi taarifa kuhusu hali zinavyoathiri maelezo ya sababu.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia jinsi taarifa kuhusu hali zinavyoathiri maelezo ya sababu."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_transfer_02",
+          "prompt": "Mfanyakazi anatumia njia ileile kwenda kazini kila asubuhi, hata wakati kuna njia ya haraka zaidi. Ni uchunguzi gani unaoweza kufafanua kama ishara zinazohusishwa na mazoea zina mchango?",
+          "options": [
+            "Kuwauliza wafanyakazi wenzake kama mtu huyo hana unyumbufu na kuishia hapo.",
+            "Kuchunguza kama uchaguzi wa njia unabadilika wakati ishara za kawaida za mazingira zinabadilika.",
+            "Kudhani kwamba kila asubuhi mfanyakazi anafanya uchanganuzi kamili wa gharama."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Maelezo ya sifa za mtu si jaribio la utaratibu wa mazoea.",
+            "Mabadiliko ya ishara za mazingira yanaweza kufafanua kama tendo linahusishwa na utaratibu wa kawaida.",
+            "Tendo linalorudiwa linaweza kuwa zoea bila tathmini mpya na ya kina."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_attribusjon_critical_01",
+          "prompt": "Watazamaji wanahusisha kuchelewa na uvivu wakati hawana taarifa kuhusu hali. Mfumo huu wa kutoa maelezo unachunguzwaje?",
+          "options": [
+            "Kufasiri maelezo ya watazamaji kama taarifa za uhakika kuhusu nia ya mtu aliyechelewa.",
+            "Kubadilisha taarifa kuhusu hali kwa utaratibu na kulinganisha maelezo yaliyotolewa.",
+            "Kuondoa maelezo yote mbadala kwenye dodoso kabla ya uchunguzi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Utaratibu unaodhibiti taarifa unaweza kufafanua jinsi ufasiri unavyobadilika.",
+            "Utaratibu unaodhibiti taarifa unaweza kufafanua jinsi ufasiri unavyobadilika.",
+            "Fikiria tena mipaka ya utafiti. Utaratibu unaodhibiti taarifa unaweza kufafanua jinsi ufasiri unavyobadilika."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_02",
+          "prompt": "Mtazamaji anaeleza tukio moja la kutohudhuria kwa kuhusisha na sifa thabiti ya mtu. Ni data gani zinazoweza kutoa changamoto kwa hitimisho hili hasa?",
+          "options": [
+            "Taarifa kuhusu matendo ya mtu yuleyule katika hali nyingine na kuhusu hali zilizohusiana na kutohudhuria kwake.",
+            "Maelezo zaidi kuhusu hisia za awali za mtazamaji.",
+            "Orodha ya jumla ya sifa za haiba bila uangalizi mpya."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tofauti katika hali mbalimbali zinaweza kutofautisha maelezo yanayotegemea sifa za mtu na yale yanayotegemea muktadha.",
+            "Kurudia hisia ya awali hakutoi taarifa huru kuhusu tendo.",
+            "Orodha ya sifa haipimi nadharia tete mahususi kuhusu sababu."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_critical_03",
+          "prompt": "Jaribio linabadilisha mahali pa kitu na utaratibu wa kila siku unabadilika. Matokeo hayo hayawezi kuamua nini peke yake?",
+          "options": [
+            "Ikiwa watafiti walirekodi kwamba utaratibu ulibadilika.",
+            "Ikiwa mabadiliko yanatokana na nia mpya ya makusudi au mabadiliko ya ishara za mazingira.",
+            "Ikiwa kitu kilihamishwa katika jaribio."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mabadiliko ni jambo lililoelezwa kuwa limeonekana, si utaratibu ambao bado haujafahamika.",
+            "Mabadiliko ya tabia yanaendana na michakato kadhaa; nia inahitaji data zake.",
+            "Kuhamisha kitu ni hali iliyowekwa katika jaribio, si maelezo yasiyojulikana."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_attribusjon_comparison_01",
+          "prompt": "Habari iliyochapishwa inafanya maelezo fulani ya kuchelewa yakumbukwe kwa urahisi. Baadaye wasomaji wanahusisha matukio zaidi ya kuchelewa na sababu ileile. Ni ulinganisho gani sahihi zaidi?",
+          "options": [
+            "Kanuni ya kutathmini kwa kutumia taarifa zinazokumbukwa kwa urahisi (availability heuristic) inaweza kufafanua jinsi maelezo yanavyopatikana akilini, ilhali nadharia ya uhusishaji wa sababu inachunguza sababu ambayo wasomaji wanahusisha na tukio.",
+            "Nadharia ya uhusishaji wa sababu inathibitisha kwamba maelezo yanayopatikana kwa urahisi zaidi ni sahihi.",
+            "Utafiti wa kanuni rahisi za kufanya tathmini unachunguza mazoea pekee, si tathmini wakati taarifa ni chache."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mitazamo hiyo miwili inaweza kueleza mchakato wa tathmini na maudhui ya maelezo ya sababu, kwa mtiririko huo.",
+            "Uhusishaji wa sababu ni sababu inayodhaniwa, si lazima iwe sababu iliyothibitishwa.",
+            "Kanuni rahisi za kufanya tathmini zinahusu, miongoni mwa mambo mengine, njia zilizorahisishwa za kufanya tathmini."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_02",
+          "prompt": "Washiriki wanasoma maelezo yanayofanana ya tukio la kuchelewa. Kabla ya kusoma, kundi moja lililochaguliwa kwa nasibu linaonyeshwa mifano kadhaa ya hitilafu za kiufundi. Kundi hilo linahusisha kuchelewa na hali za kiufundi mara nyingi zaidi. Matokeo yanaunga mkono nini moja kwa moja zaidi?",
+          "options": [
+            "Hitilafu za kiufundi zimethibitishwa kuwa sababu halisi ya tukio la kuchelewa lililoelezwa.",
+            "Tofauti hiyo inathibitisha kwamba washiriki wana sifa tofauti za haiba za kudumu.",
+            "Kufanya maelezo fulani yapatikane kwa urahisi kunaweza kuathiri uhusishaji wa sababu wa baadaye, bila jaribio kuamua sababu halisi ya kuchelewa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Sababu inayodhaniwa inapaswa kutofautishwa na sababu halisi.",
+            "Kubadilisha taarifa kwa nasibu hakutoi msingi wa kufasiri matokeo kwa kutumia sifa za haiba kwa namna hiyo.",
+            "Matokeo yanafafanua jinsi taarifa zinazopatikana zinavyoweza kuathiri ufasiri wa sababu."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_attribusjon_comparison_03",
+          "prompt": "Utafiti unawezaje kuchunguza kama maelezo yanayotegemea sifa za mtu na yanayopatikana kwa urahisi yanapoteza ushawishi mtazamaji anapopewa taarifa sahihi kuhusu hali?",
+          "options": [
+            "Badilisha kwa kujitegemea maelezo yanayofanywa yapatikane kwa urahisi na kiasi cha taarifa muhimu kuhusu hali, kisha rekodi sababu zinazohusishwa na tukio.",
+            "Lipe taarifa za kina kuhusu hali kundi linalopewa maelezo yanayotegemea sifa za mtu pekee.",
+            "Pima kasi ya washiriki ya kusoma maandishi na uitumie kama kipimo cha ufasiri wa sababu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo huo unaweza kupima mwingiliano kati ya upatikanaji wa maelezo na ushahidi kuhusu hali.",
+            "Kuchanganya hali hizo kunafanya iwe vigumu kutofautisha michango yake.",
+            "Kasi ya kusoma haitambui sababu ambayo mshiriki anahusisha na tendo."
+          ],
+          "source_module_id": "fordypning_attribusjon",
+          "target_theory": "heuristikker",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_stress",
+      "chapter": "kognisjon-folelser-og-atferd",
+      "theory": "stressvurdering",
+      "title": "Msongo, mahitaji ya hali na rasilimali za kukabiliana nayo",
+      "goal": "Kuelewa muundo wa tathmini ya msongo bila kuufanya mzigo kuwa suala la mawazo au lawama pekee.",
+      "case": "Utafiti wa shajara uliobuniwa unarekodi mahitaji ya kazi, msaada unaopatikana, tathmini na mzigo unaohisiwa kwa wiki kadhaa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Muundo wa tathmini unaeleza nini?",
+          "options": [
+            "Kwamba mzigo unatokana na mawazo pekee.",
+            "Kwamba mahitaji yaleyale daima husababisha mwitikio uleule.",
+            "Mwingiliano kati ya mahitaji, tathmini na fursa za kukabiliana na hali."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Hali za nje na rasilimali pia zina umuhimu.",
+            "Muktadha na rasilimali zinazopatikana zinaweza kutofautiana.",
+            "Muundo huo unachunguza vipengele kadhaa vya hali."
+          ]
+        },
+        {
+          "prompt": "Data za shajara zinaweza kuchangia nini?",
+          "options": [
+            "Mifumo ya uhusiano kati ya hali, tathmini na matokeo yanayoripotiwa.",
+            "Ugawaji wa uhakika wa sababu kwa washiriki wote.",
+            "Mpangilio wa watu kulingana na nguvu zao binafsi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kupitia rekodi zinazorudiwa, mahusiano yanaweza kuelezwa.",
+            "Data za uangalizi pekee hazithibitishi sababu.",
+            "Muundo huu si kipimo cha thamani au nguvu ya mtu."
+          ]
+        },
+        {
+          "prompt": "Ni mambo gani ambayo hayapaswi kuachwa katika maelezo?",
+          "options": [
+            "Mambo yote yaliyo nje ya mawazo.",
+            "Hali za kifiziolojia na mizigo halisi inayotoka nje.",
+            "Kila kitu isipokuwa ingizo la kwanza la shajara."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mizigo halisi haiwezi kuelezwa kwa tathmini pekee.",
+            "Muundo wa tathmini hauchukui nafasi ya utafiti wa kifiziolojia au wa kijamii.",
+            "Uangalizi zaidi na maelezo yanayohusika yanahitajika."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Mahitaji, tathmini na rasilimali",
+            "paragraphs": [
+              "Muundo wa kimwingiliano wa Lazarus na Folkman unachunguza msongo katika mwingiliano kati ya mtu na mazingira yake. Tathmini ya msingi inahusu kile ambacho mtu anaona kiko hatarini, ilhali tathmini ya pili inahusu fursa za kuchukua hatua na rasilimali zinazopatikana au ambazo mtu anaona zinapatikana.",
+              "Maana ya hali inaweza kubadilika wakati taarifa mpya zinapopatikana au rasilimali halisi zinapobadilika. Muundo huo haumaanishi kwamba mizigo ya nje si halisi au kwamba inaweza kuondolewa kwa kubadilisha mawazo pekee."
+            ]
+          },
+          {
+            "title": "Kukabiliana na hali inayobadilika",
+            "paragraphs": [
+              "Katika mfano wa kufundishia uliobuniwa, wanafunzi wawili wanapewa kazi ileile, lakini mmoja amepata mafunzo yanayohusika na mwingine hana vifaa vinavyohitajika. Mahitaji halisi ya hali na tathmini za wanafunzi zinaweza kuwa muhimu katika kueleza jinsi wanavyokabiliana na kazi.",
+              "Mtafiti anaweza kuchunguza mikakati tofauti ya kukabiliana na hali kwa kuzingatia mambo ambayo mtu anaweza kuyaathiri kwa kweli. Mkakati unapaswa kutathminiwa kulingana na hali, badala ya kuwekwa moja kwa moja katika kundi la mikakati iliyo bora au mibaya daima."
+            ]
+          },
+          {
+            "title": "Chunguza mabadiliko kadiri muda unavyopita",
+            "paragraphs": [
+              "Tafiti za shajara zinaweza kurekodi hali, tathmini na matokeo mara kwa mara kwa mshiriki yuleyule. Hii inawezesha kuchunguza tofauti ndani ya mtu mmoja, lakini hata mahusiano yanayojirudia si lazima yaamue ni kigezo gani kinachosababisha mabadiliko.",
+              "Pendekeza jinsi uchunguzi unavyoweza kutofautisha mahitaji halisi ya kazi na rasilimali ambazo mtu anaona anazo. Tathmini ya msongo na miitikio ya kifiziolojia ya msongo vinaweza kuchunguzwa pamoja, lakini mkabala mmoja hauchukui nafasi ya mwingine."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/3712234/",
+          "https://www.who.int/news-room/questions-and-answers/item/stress"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "resiliens",
+        "shared": "Mitazamo yote miwili inachunguza mwingiliano wa mtu na mizigo pamoja na rasilimali zinazopatikana, na inahitaji kuzingatia kwa uzito hali halisi za mazingira.",
+        "difference": "Muundo wa tathmini ya msongo unaeleza, miongoni mwa mambo mengine, tathmini ya mahitaji na fursa katika hali mahususi. Utafiti wa uwezo wa kukabiliana na misukosuko (resilience) unachunguza jinsi kujirekebisha kunavyotofautiana kadiri muda unavyopita chini ya mzigo mkubwa.",
+        "synthesis": "Vipimo vinavyorudiwa vya mahitaji, fursa za kuchukua hatua na msaada vinaweza kufafanua michakato inayowezekana katika kipindi kirefu cha kujirekebisha. Haviwezi kuchukua nafasi ya vipimo vya rasilimali halisi na matokeo.",
+        "question": "Mahali pa kazi panaongeza idadi ya wafanyakazi ili kuboresha hali ya kazi. Mitazamo yote miwili inaweza kutumiwaje kuchunguza matokeo kwa muda?",
+        "model_answer": "Pima mahitaji ya kazi, rasilimali ambazo wafanyakazi wanaona wanazo na mzigo kabla na baada ya mabadiliko, na fuatilia matokeo yanayohusika ya kujirekebisha kwa muda mrefu zaidi. Chunguza hali za kulinganisha kabla ya kuhusisha athari na mabadiliko ya idadi ya wafanyakazi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mahitaji ya kazi yanayobadilika",
+        "stages": [
+          {
+            "evidence": "Shirika lililobuniwa linarekodi kila wiki mahitaji ya kazi, msaada unaopatikana na mzigo unaohisiwa.",
+            "prompt": "Muundo wa tathmini ya msongo unatumiwaje?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Tofautisha mahitaji halisi, mambo yaliyo hatarini na rasilimali ambazo mtu anaona anazo.",
+                "feedback": "Hili linafanya hali pamoja na tathmini ya msingi na ya pili kuwa maswali tofauti ya utafiti."
+              },
+              {
+                "label": "Pima tu kiwango ambacho wafanyakazi wanafikiri kwa mtazamo chanya.",
+                "feedback": "Hilo linaweza kupuuza hali halisi za kazi na msaada unaopatikana."
+              },
+              {
+                "label": "Tumia alama moja ya uthabiti wa mtu binafsi.",
+                "feedback": "Alama hiyo haijumuishi michakato inayotegemea hali."
+              }
+            ]
+          },
+          {
+            "evidence": "Baada ya kuboresha idadi ya wafanyakazi, mzigo mdogo unaripotiwa, lakini majukumu ya kazi pia yamebadilika.",
+            "prompt": "Ni nini kinachopaswa kuchunguzwa?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Husisha mabadiliko yote na mawazo ya wafanyakazi.",
+                "feedback": "Hili linapuuza mabadiliko ya hali za kazi."
+              },
+              {
+                "label": "Rekodi mabadiliko yote mawili ya shirika na tathmini mpangilio wake kwa muda pamoja na maelezo mbadala.",
+                "feedback": "Hili linatoa msingi unaoweza kuchunguzwa vizuri zaidi wa kutathmini maelezo yanayowezekana."
+              },
+              {
+                "label": "Idadi ya wafanyakazi haina umuhimu kwa sababu mambo kadhaa yalibadilika.",
+                "feedback": "Kuchanganyika kwa hali kunazuia ufasiri wa sababu, lakini hakuthibitishi kutokuwepo kwa athari."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Mahitaji halisi yalikuwa yapi, na ni rasilimali gani zilizopatikana?",
+          "Ninawezaje kutofautisha mabadiliko ya hali na mabadiliko ya tathmini yake?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_stress_transfer_01",
+          "prompt": "Wafanyakazi wawili wa kubuniwa wanakabiliwa na muda uleule wa mwisho wa kazi, lakini wana rasilimali tofauti. Muundo wa tathmini unafafanua nini?",
+          "options": [
+            "Kwamba mahitaji yaliyo nje ya mtu hayana umuhimu.",
+            "Mwingiliano kati ya mahitaji, tathmini ya hali na fursa za kukabiliana nayo.",
+            "Kwamba msongo unaoripotiwa pekee unaamua nani anayewajibika kwa mzigo huo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia mwingiliano kati ya mahitaji, tathmini ya hali na fursa za kukabiliana nayo.",
+            "Sahihi. Mwingiliano kati ya mahitaji, tathmini ya hali na fursa za kukabiliana nayo. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Zingatia mwingiliano kati ya mahitaji, tathmini ya hali na fursa za kukabiliana nayo."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_transfer_02",
+          "prompt": "Kikundi cha wanafunzi kinapata vifaa vinavyohitajika katikati ya mradi. Watafiti wanarekodi mzigo mdogo unaohisiwa baada ya hapo. Wanapaswa kuchunguza nini zaidi?",
+          "options": [
+            "Kufasiri mabadiliko kama ushahidi kwamba mzigo wote ni mfumo wa mawazo.",
+            "Kupima mahitaji ya mradi pekee na kupuuza mabadiliko ya rasilimali.",
+            "Jinsi upatikanaji wa rasilimali na tathmini ya fursa za kuchukua hatua zinavyobadilika pamoja, na maelezo mbadala."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mzigo unaweza pia kuhusishwa na vikwazo halisi.",
+            "Rasilimali ni sehemu ya tathmini ya fursa za kuchukua hatua.",
+            "Muundo huo unachunguza mwingiliano kati ya mahitaji, tathmini na rasilimali; kubadilika pamoja pekee hakuamui sababu."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_stress_critical_01",
+          "prompt": "Shajara zinaonyesha kwamba mahitaji yanayohisiwa na msongo unaoripotiwa vinaongezeka kwa wakati mmoja. Ni data gani zinazoweza kufafanua uhusiano huo vizuri zaidi?",
+          "options": [
+            "Taarifa zaidi za watu wenyewe kwa wakati mmoja bila kurekodi mahitaji au rasilimali.",
+            "Alama ya mwisho pekee inayotumiwa kueleza mchakato mzima.",
+            "Vipimo vya muda mrefu vya mahitaji halisi, tathmini, rasilimali na hali za kifiziolojia zinazohusika."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Ngazi kadhaa za maelezo na mpangilio wa matukio kwa muda vina umuhimu katika kufasiri uhusiano.",
+            "Fikiria tena mipaka ya utafiti. Ngazi kadhaa za maelezo na mpangilio wa matukio kwa muda vina umuhimu katika kufasiri uhusiano.",
+            "Ngazi kadhaa za maelezo na mpangilio wa matukio kwa muda vina umuhimu katika kufasiri uhusiano."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_02",
+          "prompt": "Kazi ina muda uleule wa mwisho kwa wote, lakini baadhi hawana vifaa vinavyohitajika. Uchunguzi unapima tu hisia ya uwezo wa kukabiliana na kazi. Ni upungufu gani muhimu zaidi?",
+          "options": [
+            "Hauhusishi dhana kwamba wote wanahisi muda wa mwisho kwa namna ileile.",
+            "Unapaswa kubadilisha vipimo vyote vya uzoefu binafsi kwa vipimo vya kifiziolojia.",
+            "Hauchunguzi rasilimali halisi na vikwazo vinavyoweza kuathiri tathmini na mzigo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Muda sawa wa mwisho haumaanishi mahitaji au uzoefu unaofanana.",
+            "Vipimo vya kifiziolojia na vya uzoefu binafsi vinafafanua vipengele tofauti vya msongo.",
+            "Muundo wa kimwingiliano unajumuisha hali za mazingira na tathmini za mtu."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_critical_03",
+          "prompt": "Mikakati miwili ya kukabiliana na hali inalinganishwa katika mazingira yenye viwango tofauti vya uwezekano wa kuyaathiri. Mtafiti anapaswa kuchunguza nini kabla ya kutaja mkakati bora?",
+          "options": [
+            "Ikiwa uhusiano wa mikakati na matokeo unatofautiana kulingana na mambo ambayo washiriki wanaweza kuyaathiri kwa kweli.",
+            "Mkakati unaopendelewa na washiriki wengi zaidi pekee.",
+            "Wastani wa hali zote pekee, bila kuchunguza tofauti."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ufaafu wa mikakati unaweza kutegemea fursa za kuchukua hatua katika hali husika.",
+            "Upendeleo pekee si ushahidi wa athari.",
+            "Wastani wa pamoja unaweza kuficha tofauti zinazotegemea muktadha."
+          ],
+          "source_module_id": "fordypning_stress",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_stress_comparison_01",
+          "prompt": "Uchunguzi unarekodi jinsi wafanyakazi wanavyotathmini mahitaji ya kazi kila siku na jinsi utendaji wao unavyobadilika katika kipindi kirefu cha mabadiliko ya shirika. Mitazamo hiyo inakamilishanaje?",
+          "options": [
+            "Uwezo wa kukabiliana na misukosuko unaweza kuthibitishwa kutokana na msongo unaohisiwa kwa siku moja.",
+            "Muundo wa tathmini ya msongo unafafanua mahitaji na rasilimali zinazotathminiwa, ilhali utafiti wa uwezo wa kukabiliana na misukosuko unaweza kuchunguza kujirekebisha chini ya mzigo uliofafanuliwa kwa muda.",
+            "Muundo wa tathmini ya msongo unafanya hali halisi za kazi zisiwe na umuhimu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uwezo wa kukabiliana na misukosuko unahitaji kufafanua mzigo, kujirekebisha na kipindi cha muda.",
+            "Vipimo na mitazamo tofauti ya muda vinawezesha kuchunguza mahusiano bila kuzifanya dhana hizo kuwa kitu kimoja.",
+            "Mahitaji na rasilimali halisi pia ni sehemu ya uelewa wa msongo."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_02",
+          "prompt": "Mradi unabaini kwamba wafanyakazi wanaripoti fursa zaidi za kuchukua hatua muda mfupi baada ya kuongezwa kwa idadi ya wafanyakazi, ilhali kutohudhuria kazini kwa sababu ya ugonjwa na utendaji wa kazi bado havijabadilika. Ni hitimisho gani lenye msingi mzuri zaidi?",
+          "options": [
+            "Wafanyakazi wamethibitisha mchakato wa kudumu wa kujirekebisha kwa ustahimilivu.",
+            "Tathmini ya msongo iliyopimwa huenda imebadilika, lakini matokeo yaliyochaguliwa ya kujirekebisha bado hayaonyeshi mabadiliko yanayolingana.",
+            "Kutobadilika kwa kutohudhuria kazini kunaonyesha kwamba fursa zinazohisiwa za kuchukua hatua hazingeweza kuongezeka."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uwezo wa kukabiliana na misukosuko hauwezi kuthibitishwa kutokana na mabadiliko moja ya mapema.",
+            "Tathmini ya muda mfupi na mchakato mrefu wa kujirekebisha vinahitaji vipimo na mitazamo tofauti ya muda.",
+            "Viashiria hivyo viwili vinaweza kubadilika kwa namna tofauti."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_stress_comparison_03",
+          "prompt": "Mahali pa kazi panataka kuchunguza kama upatikanaji thabiti wa msaada kutoka kwa wafanyakazi wenza unachangia utendaji wa muda mrefu kupitia mabadiliko ya tathmini za msongo. Ni muundo gani wa utafiti unaofafanua nadharia tete vizuri zaidi?",
+          "options": [
+            "Kupima msaada kutoka kwa wafanyakazi wenza mara moja na kutumia jibu kama kipimo cha moja kwa moja cha uwezo wa baadaye wa kukabiliana na misukosuko.",
+            "Kurekodi kutohudhuria kazini pekee na kudhani kwamba tofauti zote zinatokana na hisia ya uwezo wa kukabiliana na hali.",
+            "Kufuatilia rasilimali halisi za msaada, tathmini za mahitaji na fursa za kuchukua hatua, na vipimo mahususi vya utendaji kwa muda, kwa kutumia ulinganisho unaofaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Msaada unaopatikana si sawa na kujirekebisha baadaye.",
+            "Kutohudhuria kazini kunaweza kuathiriwa na mambo mengi na hakutambui utaratibu unaohusika.",
+            "Muunganiko huu unatofautisha rasilimali, tathmini zinazoweza kuwa hatua za kati, na matokeo ya kujirekebisha."
+          ],
+          "source_module_id": "fordypning_stress",
+          "target_theory": "resiliens",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
