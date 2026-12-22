@@ -6330,6 +6330,588 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_humanisme",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "humanistisk_psykologi",
+      "title": "Saikolojia ya kibinadamu na maana",
+      "goal": "Kutofautisha uzoefu binafsi, miundo ya kinadharia ya mahitaji na ushahidi wa kiempiria.",
+      "case": "Kikundi cha wataalamu kilichobuniwa kinalinganisha maelezo kuhusu maana katika maisha ya masomo na nadharia ya mahitaji ya Maslow pamoja na mtazamo wa Rogers kuhusu mahusiano.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ni mada gani kuu katika saikolojia ya kibinadamu?",
+          "options": [
+            "Muda wa mwitikio unaoweza kuonekana pekee.",
+            "Mgawanyo usiobadilika wa watu wote katika makundi.",
+            "Uzoefu binafsi, maana na mahusiano."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Muda wa mwitikio pekee haujumuishi maswali ya mkabala huu.",
+            "Mkabala huu hauwezi kufupishwa kuwa mgawanyo wa aina hiyo.",
+            "Uzoefu, motisha na mahusiano ni mada kuu."
+          ]
+        },
+        {
+          "prompt": "Mpangilio wa mahitaji wa Maslow unapaswa kuwasilishwaje?",
+          "options": [
+            "Kama nadharia yenye ushawishi, si ngazi iliyothibitishwa kuwa ya lazima kwa wote.",
+            "Kama mpango wa lazima wa ukuaji.",
+            "Kama fomu ya utambuzi wa kitabibu."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Umuhimu wa kihistoria na ushahidi wa kiempiria vinapaswa kutofautishwa.",
+            "Haijathibitishwa kwamba mahitaji hufuata mpangilio uleule kwa kila mtu.",
+            "Nadharia ya mahitaji si mwongozo wa utambuzi wa kitabibu."
+          ]
+        },
+        {
+          "prompt": "Ni mambo gani yanayopaswa kutofautishwa wakati wa kutathmini mchango wa Rogers?",
+          "options": [
+            "Nadharia zote na utafiti wote.",
+            "Masharti ya kimahusiano yaliyopendekezwa na tafiti za athari halisi za matibabu.",
+            "Uzoefu binafsi na kila aina ya uchunguzi wa kitaaluma."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Nadharia na utafiti vinaweza kulinganishwa, si kutenganishwa kabisa.",
+            "Sharti la kinadharia halithibitishi kwamba linatosha katika kila mchakato wa matibabu.",
+            "Uzoefu binafsi unaweza kuchunguzwa kwa utaratibu."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Uzoefu binafsi kama msingi wa uchunguzi",
+            "paragraphs": [
+              "Saikolojia ya kibinadamu inasisitiza uzoefu wa mtu, maana na fursa za ukuaji. Mtazamo wa Rogers unaomweka mtu katikati unachunguza jinsi uelewa wa hisia za mwingine, kukubalika na uhalisi vinavyoweza kuchangia uhusiano wa kutoa msaada. Nadharia ya motisha ya Maslow inazingatia zaidi mahitaji ya binadamu.",
+              "Michango hiyo miwili inashiriki maslahi katika uzoefu wa binadamu, lakini si nadharia moja. Ulinganisho wa kitaaluma unapaswa kuchunguza matukio ambayo kila mtazamo unajaribu kueleza na dhana zinazotumiwa."
+            ]
+          },
+          {
+            "title": "Kutoka kwa hali inayotamaniwa hadi dai linaloweza kupimwa",
+            "paragraphs": [
+              "Mwaka 1957 Rogers alieleza masharti ya kinadharia ya mabadiliko ya kimatibabu. Hata hivyo, maelezo ya mwingiliano unaotamaniwa si ushahidi wenyewe kwamba masharti hayo daima ni ya lazima au yanatosha kufikia matokeo fulani.",
+              "Mpangilio wa mahitaji wa Maslow unaweza kutumiwa kujadili motisha, lakini haupaswi kueleweka kama ngazi isiyobadilika ambayo kila mtu lazima aifuate. Mahitaji, maana na ukuaji binafsi vinapaswa kufafanuliwa na kuwekewa viashiria vinavyoweza kupimwa ili vichunguzwe kiempiria."
+            ]
+          },
+          {
+            "title": "Aina tofauti za maarifa",
+            "paragraphs": [
+              "Mahojiano ya kiubora yanaweza kufafanua jinsi watu wanavyoeleza maana na mahusiano. Uangalizi wa kimfumo na tafiti za athari zinaweza kuchunguza maswali mengine kuhusu mwingiliano na mabadiliko. Mbinu hizi zinakamilishana maswali ya utafiti yanapotenganishwa kwa uwazi.",
+              "Katika kisa cha kufundishia kilichobuniwa, mwanafunzi anaweza kupendekeza jinsi hisia ya kuheshimiwa na ushiriki halisi vinavyoweza kuchunguzwa kando. Zoezi hili halipaswi kutumiwa kutathmini kiwango cha ukuaji wa mtu halisi au kuchagua matibabu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://dictionary.apa.org/humanistic-perspective",
+          "https://doi.org/10.1037/h0045357",
+          "https://doi.org/10.1037/h0054346"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Mikabala yote miwili inaweza kuchunguza hali muhimu kwa ukuaji na mabadiliko ya binadamu, lakini inatumia dhana na maswali tofauti ya ufafanuzi.",
+        "difference": "Mkabala wa kitabia (behaviorism) unachunguza matendo yanayoonekana na hali za ujifunzaji. Saikolojia ya kibinadamu inasisitiza, miongoni mwa mambo mengine, uzoefu binafsi, maana na ubora wa mahusiano.",
+        "synthesis": "Hali ya kufundishia inaweza kuchunguzwa kwa kurekodi mabadiliko ya ushiriki na kwa kuuliza jinsi mwanafunzi anavyohisi heshima na maana. Aina moja ya data haiwezi kuchukua nafasi ya nyingine moja kwa moja.",
+        "question": "Mwanafunzi anashiriki mara nyingi zaidi baada ya mabadiliko katika ufundishaji. Je, hii inatosha kuhitimisha kwamba anahisi maana zaidi?",
+        "model_answer": "Hapana. Ushiriki uliorekodiwa unaonyesha mabadiliko ya tabia. Uzoefu wa mwanafunzi unahitaji kuchunguzwa kando, na madai kuhusu sababu za mabadiliko yanahitaji hali zinazoweza kulinganishwa."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Maana na ushiriki",
+        "stages": [
+          {
+            "evidence": "Mwalimu wa kubuniwa anabadilisha namna ya mazungumzo ili kuwapa wanafunzi nafasi zaidi ya kueleza malengo yao wenyewe.",
+            "prompt": "Ni nini kinachopaswa kuchunguzwa katika tathmini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Hisia ya kuheshimiwa, maana na ushiriki halisi kama vipimo tofauti.",
+                "feedback": "Hili linahusisha uzoefu binafsi na mambo yanayoonekana bila kuyachanganya."
+              },
+              {
+                "label": "Idadi ya mahudhurio pekee.",
+                "feedback": "Mahudhurio pekee hayaelezi jinsi mwanafunzi anavyoupitia uhusiano."
+              },
+              {
+                "label": "Ikiwa wanafunzi wote wanafaa katika ngazi moja ya mahitaji.",
+                "feedback": "Nadharia haithibitishi mpangilio mmoja usiobadilika unaotumika kwa wote."
+              }
+            ]
+          },
+          {
+            "evidence": "Ushiriki unaongezeka, lakini uzoefu unatofautiana sana.",
+            "prompt": "Kikundi cha wataalamu kinapaswa kuhitimisha nini?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Njia mpya ina athari sawa kwa wote.",
+                "feedback": "Wastani unaficha tofauti katika jinsi watu wanavyoyapitia mabadiliko."
+              },
+              {
+                "label": "Chunguza tofauti hizo na utenganishe uzoefu na athari zilizothibitishwa.",
+                "feedback": "Hili linawezesha kutathmini vipengele kadhaa vya mazingira ya ujifunzaji."
+              },
+              {
+                "label": "Kwa hiyo nadharia za Maslow na Rogers zinafanana kabisa.",
+                "feedback": "Zinalenga maswali tofauti kuhusu motisha na mahusiano."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Maana na hisia ya kuheshimiwa zinawezaje kuelezwa kwa maneno yako mwenyewe?",
+          "Kuna tofauti gani kati ya maana inayoripotiwa na ushiriki unaoonekana?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_humanisme_transfer_01",
+          "prompt": "Kozi inaeleza muundo wa mahitaji wa Maslow kama nadharia yenye ushawishi wa kihistoria. Ni ufafanuzi gani muhimu?",
+          "options": [
+            "Watu wote lazima watimize kila hatua kwa mpangilio uleule hasa.",
+            "Muundo huu si mpangilio usiobadilika uliothibitishwa kuwa wa lazima kwa watu wote.",
+            "Ushawishi wa kihistoria wa nadharia unathibitisha kwamba inatumika kwa wote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Muundo huu si mpangilio usiobadilika uliothibitishwa kwa watu wote.",
+            "Sahihi. Muundo huu si mpangilio usiobadilika uliothibitishwa kwa watu wote. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Muundo huu si mpangilio usiobadilika uliothibitishwa kwa watu wote."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_transfer_02",
+          "prompt": "Katika mahojiano washiriki kadhaa wanaeleza uhusiano wa kutoa msaada kuwa wenye maana. Timu inataka kuchunguza kama sharti fulani la kimahusiano linaathiri matokeo. Ni nini kinachohitajika?",
+          "options": [
+            "Kuandika upya nadharia ileile bila uangalizi mpya.",
+            "Kuhesabu nukuu chanya za mahojiano na kudhani kuwa idadi hiyo pekee inathibitisha uhusiano wa kisababishi.",
+            "Muundo maalumu wa utafiti unaochunguza sharti la kimahusiano na matokeo yanayohusika."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Nadharia pekee haithibitishi athari za sharti hilo.",
+            "Kauli chanya zinaweza kuwa na thamani bila kuamua uhusiano wa kisababishi.",
+            "Mahojiano yanaweza kufafanua maana; uchunguzi tofauti unahitajika kuthibitisha dai kuhusu athari."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_humanisme_critical_01",
+          "prompt": "Mahojiano yanaonyesha kwamba washiriki wanathamini maana na kutambuliwa katika mazungumzo ya msaada. Data hizo zinaweza kuunga mkono nini?",
+          "options": [
+            "Kwamba mazungumzo hayo yana athari zilizothibitishwa kwa matokeo yote ya afya yanayohusika.",
+            "Kwamba mpangilio mmoja wa mahitaji unaotumika kwa wote umethibitishwa kiempiria.",
+            "Maarifa kuhusu uzoefu wa washiriki; madai kuhusu athari za matibabu yanahitaji msingi mwingine wa uchunguzi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Maelezo ya uzoefu na tafiti za athari hujibu maswali tofauti.",
+            "Fikiria tena mipaka ya utafiti. Maelezo ya uzoefu na tafiti za athari hujibu maswali tofauti.",
+            "Maelezo ya uzoefu na tafiti za athari hujibu maswali tofauti."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_02",
+          "prompt": "Mradi wa utafiti unatumia ushiriki katika shughuli kama kipimo pekee cha maana binafsi. Ni kikwazo gani kikuu cha upimaji?",
+          "options": [
+            "Ushiriki unaweza kuwa na sababu kadhaa; maana inayohisiwa inahitaji viashiria vyake vinavyofaa.",
+            "Ushiriki lazima uthibitishe kwamba shughuli hiyo ina maana kwa mtu.",
+            "Maana binafsi haiwezi kuchunguzwa kwa njia yoyote ya kiempiria."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mtazamo wa kibinadamu unasisitiza uzoefu ambao hauwezi kubainishwa kwa uhakika kutokana na tendo.",
+            "Watu wanaweza kushiriki kwa sababu tofauti.",
+            "Mahojiano na mbinu nyingine zenye msingi unaofaa zinaweza kufafanua maana."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_critical_03",
+          "prompt": "Utafiti unabaini kwamba watu kadhaa wanatafuta jumuiya wakati mahitaji yao ya kimwili bado hayajatimizwa vya kutosha. Matokeo hayo yanatathminiwaje kwa kuzingatia mpangilio mkali wa mahitaji?",
+          "options": [
+            "Kama ushahidi kwamba watu hawana mahitaji ya kimwili.",
+            "Kama changamoto kwa dhana kwamba mahitaji lazima yatimizwe kila wakati kwa mpangilio usiobadilika.",
+            "Kama ushahidi kwamba Rogers na Maslow waliunda nadharia zinazofanana kabisa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kutafuta jumuiya hakuondoi mahitaji ya kimwili.",
+            "Mahitaji yanaweza kuwepo kwa wakati mmoja; mpangilio mkali unaotumika kwa wote unahitaji ushahidi maalumu.",
+            "Mitazamo hiyo miwili inachunguza matukio tofauti."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_humanisme_comparison_01",
+          "prompt": "Hatua ya ufundishaji inaongeza marudio ya ushiriki. Wakati huohuo wanafunzi wanaeleza uzoefu tofauti wa maana. Ni ulinganisho gani unaofaa kitaaluma?",
+          "options": [
+            "Ushiriki ulioongezeka ni kipimo kamili cha maana inayohisiwa.",
+            "Uchanganuzi wa kitabia unaweza kuchunguza mabadiliko ya hali za matendo, ilhali saikolojia ya kibinadamu inaweza kufafanua uzoefu na maana kwa wanafunzi.",
+            "Uzoefu binafsi unaondoa umuhimu wa ushiriki unaoonekana katika utafiti."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ushiriki unaweza kuwa na sababu kadhaa.",
+            "Matendo na uzoefu binafsi ni aina tofauti za data zinazoweza kukamilishana.",
+            "Aina zote mbili za data zinaweza kufafanua vipengele tofauti vya ufundishaji."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_02",
+          "prompt": "Jaribio la ufundishaji linaongeza ushiriki baada ya kubadilisha matokeo yanayofuata matendo. Mahojiano hayaonyeshi mabadiliko dhahiri katika maana inayohisiwa. Ni hitimisho gani bora?",
+          "options": [
+            "Ushiriki ulioongezeka lazima umaanishe maana kubwa zaidi inayohisiwa.",
+            "Mabadiliko ya tabia yameonekana, lakini hakuna mabadiliko yanayolingana katika uzoefu binafsi uliochunguzwa.",
+            "Kutokuwepo kwa mabadiliko ya maana kunakanusha mabadiliko ya tabia yaliyorekodiwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ushiriki unaweza kuwa na sababu kadhaa.",
+            "Mitazamo hiyo miwili inaweza kufafanua matokeo tofauti katika hali ileile.",
+            "Data za mahojiano na za tabia si lazima zionyeshe mfumo uleule."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_humanisme_comparison_03",
+          "prompt": "Shule inataka kuchunguza kama mawasiliano yenye heshima na mrejesho kuhusu utatuzi wa kazi vinachangia kwa pamoja ushiriki wa dhati wa wanafunzi. Mitazamo hii inawezaje kuunganishwa?",
+          "options": [
+            "Kufasiri kila ongezeko la ushiriki kama ushahidi wa ukuaji binafsi.",
+            "Kupima hisia ya kuheshimiwa pekee na kudhani kwamba marudio ya matendo yanajulikana.",
+            "Kuchunguza hali halisi za ujifunzaji na mifumo ya matendo pamoja na maelezo ya wanafunzi kuhusu maana, heshima na mahusiano."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mabadiliko ya tabia si kipimo kamili cha ukuaji au maana.",
+            "Hisia ya kuheshimiwa pekee haitoi data kuhusu ushiriki halisi.",
+            "Dhana za uzoefu katika saikolojia ya kibinadamu na viashiria vya tabia vinaweza kutoa taarifa zinazokamilishana."
+          ],
+          "source_module_id": "fordypning_humanisme",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_emosjoner",
+      "chapter": "fagtradisjoner-teori-og-sinnet",
+      "theory": "emosjonsregulering",
+      "title": "Udhibiti wa hisia na uonyeshaji wake",
+      "goal": "Kutofautisha mabadiliko ya ufasiri, uzuiaji wa uonyeshaji wa hisia na vipimo tofauti vya hisia.",
+      "case": "Katika jaribio la filamu lililobuniwa, kikundi kimoja kinaelekezwa kutathmini tukio kwa namna tofauti na kingine kutoonyesha hisia zake.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Maelekezo hayo yanatofautianaje?",
+          "options": [
+            "Ya kwanza yanalenga ufasiri, ya pili yanalenga uonyeshaji wa hisia.",
+            "Yote mawili yanahakikisha kuwa hisia zinatoweka.",
+            "Yote mawili yanapima haiba pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kutathmini upya na kuzuia uonyeshaji wa hisia kunalenga michakato tofauti.",
+            "Hakuna maelekezo yanayohakikisha kutokuwepo kwa hisia.",
+            "Jaribio linachunguza mikakati ya udhibiti wa hisia, si aina zisizobadilika za haiba."
+          ]
+        },
+        {
+          "prompt": "Mshiriki anaonekana mtulivu. Mtafiti hapaswi kudhani nini?",
+          "options": [
+            "Kwamba sura ya uso inaweza kuangaliwa.",
+            "Kwamba hisia lazima ziwe zimetoweka.",
+            "Kwamba vipimo vingine vinaweza kuwa muhimu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uonyeshaji wa hisia unaweza kurekodiwa.",
+            "Uonyeshaji unaoonekana na hisia anazopitia mtu ni vipimo tofauti.",
+            "Taarifa za mtu mwenyewe na vipimo vya mwili vinaweza kufafanua vipengele vingine."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachohitajika kutathmini mikakati katika hali nyingine?",
+          "options": [
+            "Filamu iwe ndefu vya kutosha.",
+            "Wote wapate maelekezo yale yale katika hali zote za maisha.",
+            "Tafiti maalumu za muktadha, malengo na matokeo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Urefu pekee hauthibitishi uwezekano wa kutumia matokeo katika hali nyingine.",
+            "Utaratibu mmoja wa jaribio hautoi pendekezo linalofaa kwa wote.",
+            "Upeo wa matokeo na muktadha vinapaswa kuchunguzwa."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Udhibiti wa hisia kama mchakato",
+            "paragraphs": [
+              "Udhibiti wa hisia unahusu michakato inayoweza kuathiri kuibuka kwa hisia, uzoefu wake na uonyeshaji wake. Muundo wa Gross unatofautisha, miongoni mwa mambo mengine, uchaguzi wa hali, kubadili hali, kuelekeza umakini, ufasiri na udhibiti wa mwitikio. Michakato hii inaweza kutokea katika nyakati tofauti.",
+              "Kutathmini upya kiutambuzi kunamaanisha kubadili jinsi hali inavyoeleweka. Uzuiaji wa uonyeshaji wa hisia unalenga uonyeshaji unaoonekana. Kwa hiyo mikakati hiyo miwili si lazima ilenge sehemu ileile ya mchakato wa kihisia."
+            ]
+          },
+          {
+            "title": "Njia tatu tofauti za kupima hisia",
+            "paragraphs": [
+              "Katika utafiti wa maabara wa Gross wa mwaka 1998, washiriki walipewa maelekezo tofauti walipokuwa wakitazama vipande vya filamu. Watafiti walichunguza hisia zilizoripotiwa, uonyeshaji wa hisia na miitikio ya kifiziolojia kama matokeo tofauti. Hii iliwezesha kuona kwamba vipimo hivyo si lazima vibadilike kwa namna ileile.",
+              "Kwa hiyo uso unaoonyesha hisia kidogo hautoi peke yake taarifa kuhusu ukubwa wa hisia anazopitia mtu. Shughuli za kifiziolojia pia zina maelezo kadhaa yanayowezekana na haziwezi kuhusishwa moja kwa moja na hisia moja maalumu."
+            ]
+          },
+          {
+            "title": "Mikakati katika muktadha wake",
+            "paragraphs": [
+              "Mkakati unaweza kuwa na matokeo tofauti kutegemea hali, lengo, utamaduni na kipindi cha muda kinachozingatiwa. Jaribio lenye upeo mdogo la vipande vya filamu halithibitishi kwamba kutathmini upya ni bora daima au kwamba kupunguza uonyeshaji wa hisia daima kuna madhara.",
+              "Unda swali la utafiti la kubuniwa kuhusu tofauti kati ya uonyeshaji wa hisia na uzoefu wake. Eleza data zinazohitajika kuzitofautisha, bila kujaribu kubaini hisia za watu halisi kwa kutazama mwonekano au matendo yao ya pekee."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://journals.sagepub.com/doi/full/10.1037/1089-2680.2.3.271",
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://pubmed.ncbi.nlm.nih.gov/12212647/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Nadharia zote mbili zinachunguza jinsi hali, ufasiri na mwitikio vinavyoweza kuhusiana. Zinatambua kwamba michakato inaweza kubadilika kadiri hali inavyoendelea.",
+        "difference": "Muundo wa tathmini ya msongo unauliza ni mambo gani muhimu yaliyo hatarini na ni rasilimali gani mtu anaona zinapatikana. Muundo wa Gross unachunguza ni katika hatua ipi ya mchakato wa kihisia ambapo mikakati tofauti ya udhibiti inaweza kufanya kazi.",
+        "synthesis": "Taarifa mpya kuhusu hali zinaweza kuathiri tathmini ya mahitaji yake na wakati huohuo kubadili mchakato wa kihisia. Mitazamo yote miwili inaweza kuchunguzwa, lakini mabadiliko ya tathmini si lazima yawe mkakati wa udhibiti unaotumiwa kwa makusudi.",
+        "question": "Mwanafunzi wa kubuniwa anakuwa mtulivu zaidi baada ya kujua kwamba muda wa kuwasilisha kazi unaweza kuongezwa. Ni nini kinachopaswa kuchunguzwa ili kutofautisha maelezo hayo mawili?",
+        "model_answer": "Chunguza jinsi mahitaji halisi, rasilimali za kukabiliana na hali ambazo mwanafunzi anaona anazo, ufasiri na mwitikio wa kihisia vilivyobadilika. Hali yenye mahitaji machache inaweza kueleza mwitikio bila mwanafunzi kudhibiti hisia kwa makusudi."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Hisia na uonyeshaji wake",
+        "stages": [
+          {
+            "evidence": "Makundi mawili yanatazama tukio lilelile la filamu ya kubuniwa; moja linaelekezwa kutathmini upya tukio na jingine kupunguza uonyeshaji wa hisia.",
+            "prompt": "Ni nini kinachopaswa kupimwa?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Sura ya uso pekee.",
+                "feedback": "Uonyeshaji unaoonekana si sawa na hisia anazopitia mtu."
+              },
+              {
+                "label": "Ni kikundi gani kinachofuata maelekezo pekee.",
+                "feedback": "Hilo linachunguza ufuataji wa maelekezo, lakini si matokeo tofauti ya kihisia."
+              },
+              {
+                "label": "Uzoefu wa hisia, uonyeshaji wake na vipimo vya kifiziolojia, kila kimoja kivyake.",
+                "feedback": "Hili linafanya tofauti kati ya mikakati ya udhibiti ziwe na taarifa zaidi."
+              }
+            ]
+          },
+          {
+            "evidence": "Kikundi kilichoelekezwa kupunguza uonyeshaji kinaonyesha miitikio michache inayoonekana, lakini kinaripoti hisia zenye nguvu sawa na awali.",
+            "prompt": "Ni ufasiri gani bora?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Uonyeshaji wa hisia ulibadilika bila mabadiliko yanayolingana kuthibitishwa katika uzoefu wa hisia.",
+                "feedback": "Vipimo tofauti vinaonyesha kwa nini tabia inayoonekana haitoshi."
+              },
+              {
+                "label": "Kikundi hicho hakina hisia.",
+                "feedback": "Kutokuwepo kwa uonyeshaji unaoonekana hakuthibitishi kutokuwepo kwa hisia."
+              },
+              {
+                "label": "Kuzuia uonyeshaji wa hisia daima kuna madhara.",
+                "feedback": "Uangalizi wenye upeo mdogo hauamui athari katika miktadha yote."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Kuna tofauti gani kati ya hisia anazopitia mtu na uonyeshaji wake unaoonekana?",
+          "Ni hali gani zilizobadilika kabla ya hisia au uonyeshaji wake kubadilika, ikiwa mabadiliko hayo yalitokea?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_emosjoner_transfer_01",
+          "prompt": "Katika jaribio, kikundi kimoja kinaelekezwa kufasiri hali kwa namna tofauti, kingine kuficha sura za uso zinazoonyesha hisia. Ni michakato gani inayotofautishwa?",
+          "options": [
+            "Kutokuwepo kwa hisia na kuwepo kwa hisia.",
+            "Vipimo viwili vya uhakika vya uzoefu binafsi unaofanana.",
+            "Mabadiliko ya ufasiri na udhibiti wa uonyeshaji wa hisia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Tofautisha mabadiliko ya ufasiri na udhibiti wa uonyeshaji wa hisia.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Tofautisha mabadiliko ya ufasiri na udhibiti wa uonyeshaji wa hisia.",
+            "Sahihi. Mabadiliko ya ufasiri na udhibiti wa uonyeshaji wa hisia. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_transfer_02",
+          "prompt": "Jaribio linaonyesha kupungua kwa uonyeshaji wa hisia unaoonekana baada ya maelekezo ya udhibiti. Uzoefu unaoripotiwa na washiriki wenyewe haubadiliki. Hili linafasiriwaje?",
+          "options": [
+            "Uonyeshaji na uzoefu ni matokeo tofauti, na matokeo haya yanahusu hali zilizochunguzwa.",
+            "Kupungua kwa uonyeshaji wa hisia kunaonyesha kwamba hisia zimetoweka.",
+            "Kutobadilika kwa taarifa za washiriki wenyewe kunamaanisha kwamba hakuna mchakato wa udhibiti ulioweza kutokea."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Udhibiti wa hisia unaweza kuathiri uonyeshaji na uzoefu kwa namna tofauti.",
+            "Uonyeshaji unaoonekana pekee hauamui uzoefu wa kihisia.",
+            "Mabadiliko ya uonyeshaji yanaweza kutokea bila kubadili taarifa za mtu mwenyewe."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_emosjoner_critical_01",
+          "prompt": "Makundi mawili yanaonyesha sura za uso zenye utulivu sawa baada ya maelekezo tofauti ya udhibiti. Ni kipimo gani kinachoweza kuimarisha ulinganisho?",
+          "options": [
+            "Vipimo tofauti vya uzoefu wa hisia, uonyeshaji wake na, inapofaa, mwitikio wa kifiziolojia.",
+            "Waangalizi zaidi wa sura za uso kama kipimo pekee cha uzoefu.",
+            "Alama moja ya pamoja ambayo tofauti zote kati ya vipimo zinaondolewa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uonyeshaji unaofanana unaweza kuficha uzoefu tofauti; hivyo vipimo vinapaswa kutenganishwa.",
+            "Fikiria tena mipaka ya utafiti. Uonyeshaji unaofanana unaweza kuficha uzoefu tofauti; hivyo vipimo vinapaswa kutenganishwa.",
+            "Fikiria tena mipaka ya utafiti. Uonyeshaji unaofanana unaweza kuficha uzoefu tofauti; hivyo vipimo vinapaswa kutenganishwa."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_02",
+          "prompt": "Mtafiti anafasiri ongezeko la msisimko wa kifiziolojia baada ya maelekezo ya udhibiti kama ushahidi wa hisia moja maalumu. Ni pingamizi gani muhimu zaidi?",
+          "options": [
+            "Vipimo vya kifiziolojia havina matumizi yoyote katika utafiti wa hisia.",
+            "Msisimko huo ni sawa na uonyeshaji wa hisia unaoonekana.",
+            "Msisimko wa kifiziolojia unaweza kuwa na maelezo kadhaa na unapaswa kulinganishwa na vipimo vingine vinavyohusika."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vipimo hivyo vinaweza kuchangia pamoja na data nyingine.",
+            "Fiziolojia na uonyeshaji unaoonekana ni matokeo tofauti.",
+            "Miitikio ya kifiziolojia si viashiria vya uhakika vya uzoefu mmoja maalumu."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_critical_03",
+          "prompt": "Jaribio la vipande vya filamu linaonyesha faida ya kutathmini upya. Kisha mtafiti anapendekeza mkakati huo kuwa bora katika hali zote za kijamii. Ni nini kinachokosekana?",
+          "options": [
+            "Ushahidi kuhusu jinsi mkakati, malengo, muktadha wa kitamaduni na kipindi cha muda vinavyoathiri matokeo katika hali nyingine.",
+            "Sampuli kubwa zaidi inayotazama vipande vilevile hasa vya filamu, kama nyongeza pekee inayohitajika.",
+            "Dhana kwamba kupungua kwa uonyeshaji unaoonekana daima kunamaanisha udhibiti bora."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uwezo wa kujumlisha matokeo unahitaji tathmini ya hali ambamo mkakati unatumiwa.",
+            "Sampuli kubwa zaidi katika kazi ileile si lazima ipime miktadha mingine.",
+            "Uonyeshaji pekee hauamui jinsi mkakati unavyofaa."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_emosjoner_comparison_01",
+          "prompt": "Mfanyakazi wa kubuniwa anapewa muda zaidi wa kazi na anaripoti wasiwasi mdogo bila kutumia mbinu ya udhibiti kwa makusudi. Ni tofauti gani muhimu kati ya miundo hiyo?",
+          "options": [
+            "Kupungua kwa wasiwasi kunathibitisha kwamba mtu ametumia kutathmini upya kiutambuzi kwa makusudi.",
+            "Mabadiliko ya mahitaji ya nje hayana umuhimu kwa nadharia zote mbili.",
+            "Tathmini ya msongo inaweza kufafanua mabadiliko ya mahitaji na rasilimali, ilhali udhibiti wa hisia unachunguza michakato inayoathiri mchakato wa kihisia."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Tokeo moja pekee halithibitishi mchakato maalumu wa udhibiti.",
+            "Mitazamo yote miwili inaweza kuchunguza umuhimu wa hali.",
+            "Mabadiliko ya hisia yanaweza kufuata mabadiliko ya hali bila mkakati maalumu uliotumiwa kwa makusudi kuthibitishwa."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_02",
+          "prompt": "Jaribio linapunguza mahitaji halisi ya kazi kwa kikundi kimoja na kukipa kikundi kingine maelekezo ya kutathmini upya. Vyote vinaripoti wasiwasi mdogo. Ulinganisho unaonyesha nini?",
+          "options": [
+            "Matokeo sawa ya kihisia yanaweza kuendana na michakato tofauti ya hali na udhibiti; taratibu hizo zinahitaji vipimo vyake.",
+            "Makundi yote mawili lazima yawe yametumia mkakati uleule wa udhibiti kwa makusudi.",
+            "Mabadiliko ya mahitaji ya hali hayana umuhimu kwa sababu wasiwasi ulipungua katika makundi yote mawili."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mabadiliko sawa ya uzoefu si lazima yaonyeshe utaratibu uleule.",
+            "Kupungua kwa wasiwasi pekee hakuthibitishi kutathmini upya kwa makusudi.",
+            "Mabadiliko ya mahitaji ni sharti muhimu katika muundo wa tathmini ya msongo."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_emosjoner_comparison_03",
+          "prompt": "Utafiti unawezaje kupima kama maelekezo ya kutathmini upya yanaathiri hisia kwa namna tofauti chini ya mahitaji halisi ya kazi yaliyo makubwa na yaliyo madogo?",
+          "options": [
+            "Kutoa maelekezo ya kutathmini upya kwa kikundi chenye mahitaji madogo pekee.",
+            "Kubadilisha mahitaji na maelekezo kwa kujitegemea na kurekodi mahitaji yanayohisiwa, rasilimali, hisia zinazoripotiwa na vipimo vingine vinavyofaa vya mwitikio.",
+            "Kupima uonyeshaji wa hisia unaoonekana pekee na kuufasiri kama kipimo kamili cha michakato yote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kuchanganya hali hizo kunazuia utenganishaji ulio wazi.",
+            "Muundo huo wa utafiti unaweza kuchunguza mwingiliano kati ya mahitaji ya hali, tathmini na udhibiti.",
+            "Uonyeshaji wa hisia, uzoefu binafsi na mahitaji yanayotathminiwa ni viashiria tofauti."
+          ],
+          "source_module_id": "fordypning_emosjoner",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
