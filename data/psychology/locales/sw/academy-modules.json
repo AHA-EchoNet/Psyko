@@ -7494,6 +7494,588 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_sosial_laring",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "sosial_laring",
+      "title": "Ujifunzaji kwa kutazama na imani katika uwezo wa kutekeleza kazi",
+      "goal": "Kutofautisha kutazama matendo ya wengine na matarajio kuhusu uwezo wa mtu mwenyewe wa kutekeleza kazi.",
+      "case": "Katika warsha ya ujifunzaji iliyobuniwa, wanafunzi wanatazama onyesho la kazi ya ujenzi. Baadaye, matendo yao na kile wanachotarajia kuweza kufanya vinarekodiwa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ujifunzaji kwa kutazama unachunguza nini?",
+          "options": [
+            "Jinsi ujifunzaji unavyoweza kutokea kwa kuwatazama wengine.",
+            "Ikiwa wanafunzi huiga kila kitu wanachokiona moja kwa moja.",
+            "Ikiwa ujifunzaji daima unahitaji mtu kupata tuzo mwenyewe kwanza."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kutazama kunaweza kuchangia ujifunzaji kabla ya mtu kupata tuzo mwenyewe.",
+            "Uigaji hautokei moja kwa moja na unategemea hali.",
+            "Kupata tuzo mwenyewe si lazima katika aina zote za ujifunzaji."
+          ]
+        },
+        {
+          "prompt": "Imani katika uwezo wa kutekeleza kazi inahusu nini?",
+          "options": [
+            "Kipimo cha uhakika cha haiba nzima.",
+            "Matarajio ya kuweza kutekeleza kazi fulani.",
+            "Ushahidi kwamba kazi tayari imemudika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Imani katika uwezo inahusiana na kazi mahususi.",
+            "Matarajio ya kuweza kutekeleza kazi yanaweza kuchunguzwa kando.",
+            "Matarajio na utendaji halisi vinapaswa kutofautishwa."
+          ]
+        },
+        {
+          "prompt": "Jinsi gani tunaweza kutathmini kama matokeo yanatumika katika shule nyingine?",
+          "options": [
+            "Kudhani kuwa tabia zitafanana kabisa.",
+            "Kutumia urefu wa onyesho pekee.",
+            "Kupima nadharia tete katika mazingira mapya ya ujifunzaji."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Matokeo yanategemea, miongoni mwa mambo mengine, kazi na muktadha.",
+            "Urefu pekee hautoi ushahidi wa uhamishaji wa ujifunzaji.",
+            "Mazingira mapya yanahitaji uchunguzi wake."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kujifunza kwa kuwatazama wengine",
+            "paragraphs": [
+              "Utafiti wa Bandura ulitoa changamoto kwa dhana kwamba ujifunzaji daima unahitaji mtu kwanza kupata matokeo fulani kutokana na tendo lake mwenyewe. Kwa kutazama, mtu anaweza kupata taarifa kuhusu jinsi wengine wanavyotekeleza kazi, kisha kujaribu tendo hilo mwenyewe.",
+              "Hata hivyo, kujifunza namna ya kufanya jambo ni tofauti na kulifanya. Mwanafunzi anaweza kuelewa jinsi mwenzake anavyotatua kazi bila kuonyesha njia hiyo katika hali husika."
+            ]
+          },
+          {
+            "title": "Majaribio ya ujifunzaji kwa kuangalia mifano yanaonyesha nini?",
+            "paragraphs": [
+              "Mwaka 1961, Bandura, Ross na Ross walichunguza jinsi watoto walivyoiga matendo ya watu wazima waliokuwa mifano chini ya hali maalumu za majaribio. Ulinganisho wa makundi unaweza kutoa taarifa kuhusu umuhimu wa mfano wakati hali nyingine zinafanana vya kutosha.",
+              "Jaribio hilo halithibitishi kwamba kila tabia inayoonekana inaigwa au kwamba kukutana kwa muda mfupi na mfano kunaamua matendo ya baadaye ya mtoto. Uhamishaji hadi mazingira, kazi na nyakati nyingine unahitaji uchunguzi maalumu."
+            ]
+          },
+          {
+            "title": "Imani katika uwezo kama dhana tofauti",
+            "paragraphs": [
+              "Baadaye Bandura aliendeleza dhana ya imani katika uwezo wa mtu mwenyewe (self-efficacy), yaani matarajio ya kuweza kutekeleza matendo mahususi. Hii si sawa na tathmini ya jumla ya thamani ya mtu mwenyewe au utabiri wa uhakika kwamba tendo litafanikiwa.",
+              "Katika hali ya ujifunzaji iliyobuniwa, mtafiti anaweza kupima matarajio ya kuweza kutekeleza kazi mahususi na utendaji halisi kila kimoja kivyake. Jadili kwa nini uzoefu wa awali, ugumu wa kazi na msaada unaopatikana vinapaswa kuzingatiwa wakati wa kufasiri matokeo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://pubmed.ncbi.nlm.nih.gov/847061/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "behaviorisme",
+        "shared": "Nadharia zote mbili zinachunguza jinsi uzoefu na hali za mazingira zinavyoweza kuathiri ujifunzaji na namna tendo linavyotekelezwa.",
+        "difference": "Ujifunzaji wa kijamii unajumuisha kuwatazama wengine na imani katika uwezo wa kutekeleza kazi mahususi. Ujifunzaji kupitia matokeo ya matendo (operant learning) unachunguza jinsi matokeo yanayofuata tendo la mtu mwenyewe yanavyoathiri marudio yake ya baadaye.",
+        "synthesis": "Mshiriki anaweza kujifunza namna ya kufanya jambo kupitia onyesho, lakini akachagua kulifanya tu hali zinapompa fursa. Ujuzi unaoonekana na marudio ya baadaye ya tendo ni matokeo tofauti.",
+        "question": "Wanafunzi wawili wametazama onyesho lilelile. Mmoja anatekeleza kazi, mwingine hafanyi hivyo. Je, hii inathibitisha kwamba mmoja tu amejifunza?",
+        "model_answer": "Hapana. Ujifunzaji na utekelezaji vinapaswa kuchunguzwa kando, kwa mfano kwa kazi ya baadaye chini ya hali zinazofanana. Pima pia matarajio ya uwezo wa kutekeleza kazi na tathmini athari zinazowezekana za matokeo ya matendo."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Onyesho",
+        "stages": [
+          {
+            "evidence": "Wanafunzi katika warsha ya kubuniwa wanatazama mtu akionyesha jinsi ya kutekeleza kazi ya ujenzi; wengine wanapewa maelekezo pekee.",
+            "prompt": "Mtafiti anapaswa kurekodi nini?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Ikiwa wanafunzi wanampenda mtu anayeonyesha mfano pekee.",
+                "feedback": "Hilo halitoshi kuchunguza ujifunzaji au utekelezaji."
+              },
+              {
+                "label": "Alama za awali za shule pekee.",
+                "feedback": "Zinaweza kuwa data muhimu za usuli, lakini hazipimi ujifunzaji katika kazi hiyo."
+              },
+              {
+                "label": "Utekelezaji wa kwanza bila msaada na imani ya baadaye katika uwezo wa kutekeleza kazi chini ya hali sawa.",
+                "feedback": "Hili linatofautisha ujifunzaji unaoonekana na matarajio ya kuweza kutekeleza kazi."
+              }
+            ]
+          },
+          {
+            "evidence": "Mwanafunzi anatekeleza kazi kwa usahihi baada ya onyesho, lakini bado anatarajia kushindwa wakati ujao.",
+            "prompt": "Hii inamaanisha nini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Ujuzi na imani katika uwezo ni mambo tofauti, ingawa yanaweza kuathiriana.",
+                "feedback": "Hili linaonyesha kwa nini utekelezaji na matarajio yanapaswa kurekodiwa kando."
+              },
+              {
+                "label": "Kwa kweli mwanafunzi hajajifunza chochote.",
+                "feedback": "Utekelezaji uliorekodiwa unatoa ushahidi wa ujuzi chini ya hali husika."
+              },
+              {
+                "label": "Imani katika uwezo ni sifa ya haiba isiyobadilika.",
+                "feedback": "Dhana hii inahusu matarajio ya kuweza kutekeleza matendo mahususi katika muktadha fulani."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Niliona nini kwa wengine, na nilijaribu nini mwenyewe?",
+          "Ninatofautishaje utekelezaji na matarajio ya kuweza kufanya kazi?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_sosial_laring_transfer_01",
+          "prompt": "Mwanafunzi anamtazama mwenzake akionyesha jinsi ya kufanya kazi, lakini ana shaka kuhusu uwezo wake mwenyewe wa kuifanya. Ni tofauti gani muhimu?",
+          "options": [
+            "Kutazama ni sawa na kuwa na uhakika wa uwezo wako mwenyewe.",
+            "Imani ndogo katika uwezo inathibitisha kwamba hakuna chochote kilichojifunzwa.",
+            "Ujifunzaji kwa kutazama na matarajio ya uwezo wako mwenyewe ni mambo tofauti."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Ujifunzaji kwa kutazama na matarajio ya uwezo wako mwenyewe ni mambo tofauti.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Ujifunzaji kwa kutazama na matarajio ya uwezo wako mwenyewe ni mambo tofauti.",
+            "Sahihi. Ujifunzaji kwa kutazama na matarajio ya uwezo wako mwenyewe ni mambo tofauti. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_transfer_02",
+          "prompt": "Mwanafunzi anarudia hatua za kufanya kazi baada ya kutazama onyesho, lakini hana uhakika kama anaweza kuzitekeleza bila msaada. Imani katika uwezo inachunguzwaje kando?",
+          "options": [
+            "Muulize mwanafunzi ana uhakika kiasi gani wa kuweza kutekeleza kazi hii mahususi mwenyewe.",
+            "Tumia kurudia hatua za kazi kama kipimo pekee cha imani katika uwezo.",
+            "Uliza kama mwanafunzi kwa ujumla ni mtu mwenye thamani."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Imani katika uwezo inahusu matarajio ya kuweza kutekeleza tendo fulani.",
+            "Kujua hatua za kufanya kazi si sawa na kutarajia kuweza kuzitekeleza.",
+            "Hisia ya thamani binafsi ni dhana tofauti na imani katika uwezo wa kutekeleza kazi mahususi."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_sosial_laring_critical_01",
+          "prompt": "Wanafunzi wanakuwa na uhakika zaidi wa uwezo wao baada ya kutazama onyesho. Ni nini kinachokosekana ili kutathmini kama wamejifunza pia ujuzi huo?",
+          "options": [
+            "Kazi ya kupima utekelezaji bila msaada, inayoweza kurudiwa baadaye.",
+            "Kipimo kipya cha uhakika wa uwezo wao pekee.",
+            "Tathmini ya jinsi wanafunzi walivyoonekana kushiriki kwa hamasa wakati wa onyesho."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Imani katika uwezo na utekelezaji halisi wa kazi ni matokeo tofauti.",
+            "Fikiria tena mipaka ya utafiti. Imani katika uwezo na utekelezaji halisi wa kazi ni matokeo tofauti.",
+            "Fikiria tena mipaka ya utafiti. Imani katika uwezo na utekelezaji halisi wa kazi ni matokeo tofauti."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_02",
+          "prompt": "Kundi la wanafunzi linaiga onyesho mara tu baada ya kuliona. Jaribio la baadaye lenye kazi iliyobadilishwa linaweza kuchunguza nini hasa?",
+          "options": [
+            "Ikiwa wanafunzi waliona onyesho mara ya kwanza.",
+            "Ikiwa walichojifunza kwa kutazama kinadumu na kinaweza kuhamishwa hadi hali mpya.",
+            "Ikiwa wanafunzi wote wana hisia sawa za jumla kuhusu thamani yao wenyewe."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tayari inajulikana kutokana na muundo wa jaribio kwamba waliliona onyesho.",
+            "Utekelezaji wa baadaye na uhamishaji hutoa viashiria vya ujifunzaji tofauti na uigaji wa mara moja.",
+            "Hisia ya jumla ya thamani binafsi si sawa na ujifunzaji au imani katika uwezo wa kutekeleza kazi mahususi."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_critical_03",
+          "prompt": "Wanafunzi wenye uzoefu mwingi wa awali wana imani kubwa katika uwezo wao na utendaji mzuri. Umuhimu wa imani katika uwezo unaweza kuchunguzwaje vizuri zaidi?",
+          "options": [
+            "Hitimisha kwamba imani katika uwezo pekee ilisababisha tofauti zote za ujuzi.",
+            "Tumia alama ya utendaji kama kipimo pekee cha vigezo vyote viwili.",
+            "Chunguza ujuzi wa awali na fuatilia matarajio na utendaji katika nyakati kadhaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kubadilika kwa pamoja hakuamui mwelekeo wa sababu.",
+            "Imani katika uwezo na utekelezaji halisi ni mambo tofauti katika uchanganuzi.",
+            "Ujuzi wa awali unaweza kuathiri matarajio na utendaji wa baadaye; mpangilio wa matukio kwa muda una umuhimu."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_sosial_laring_comparison_01",
+          "prompt": "Mshiriki anatekeleza kazi mpya kwa usahihi katika jaribio la kwanza baada ya onyesho. Baadaye marudio ya tendo yanabadilika wakati matokeo ya matendo yake yanapotofautiana. Ni tofauti gani inayohusika?",
+          "options": [
+            "Utekelezaji wa kwanza lazima utokane na matokeo ya awali ya tendo lilelile alilofanya mwenyewe.",
+            "Mabadiliko ya marudio ya tendo baada ya kupata matokeo yake yanaondoa uwezekano wa ujifunzaji wa awali kwa kutazama.",
+            "Ujifunzaji kwa kutazama unaweza kufafanua utekelezaji wa kwanza, ilhali uchanganuzi wa operanti unaweza kuchunguza jinsi matokeo ya matendo ya mtu mwenyewe yanavyoathiri marudio ya baadaye."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kutazama kunaweza kuchangia ujifunzaji kabla ya mtu kutekeleza tendo mwenyewe.",
+            "Ujifunzaji wa awali na athari za matokeo ya baadaye vinaweza kuwepo pamoja.",
+            "Michakato hiyo miwili ya ujifunzaji inaweza kuchunguzwa katika hatua tofauti za mfululizo uleule."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_02",
+          "prompt": "Jaribio linaonyesha kwamba watu walioona onyesho wanaweza kurudia tendo jipya katika jaribio la baadaye, hata kama hawakulifanya lilipoonyeshwa mara ya kwanza. Matokeo yanafafanua nini?",
+          "options": [
+            "Kujifunza kwa kutazama kunaweza kutofautishwa na utekelezaji wa mara moja; matokeo ya matendo ya mtu mwenyewe bado yanaweza kuathiri marudio ya baadaye.",
+            "Kutokutekeleza tendo mara moja kunathibitisha kwamba hakuna ujifunzaji uliotokea.",
+            "Kurudia tendo baadaye kunaonyesha kwamba matokeo ya matendo ya mtu mwenyewe hayana athari kamwe."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Matokeo yanaunga mkono tofauti kati ya ujifunzaji na utekelezaji katika ujifunzaji wa kijamii.",
+            "Jaribio la baadaye linatoa ushahidi kwamba tendo linaweza kuwa lilijifunzwa awali.",
+            "Matokeo hayaondoi uwezekano wa michakato ya ujifunzaji kupitia matokeo ya matendo katika hali za baadaye."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_sosial_laring_comparison_03",
+          "prompt": "Utafiti unawezaje kuchunguza kama imani katika uwezo wa kutekeleza kazi mahususi inachangia matumizi halisi ya ujuzi uliojifunzwa kwa kutazama chini ya hali tofauti za matokeo ya matendo?",
+          "options": [
+            "Tumia marudio ya tendo kama kipimo pekee cha imani katika uwezo na ujuzi uliojifunzwa.",
+            "Badilisha onyesho na hali za matokeo ya matendo kwa kujitegemea, pima matarajio ya uwezo na tenganisha jaribio la ujuzi na utekelezaji wa hiari.",
+            "Pima imani katika uwezo baada ya jaribio na udhani kwamba ilisababisha matendo yote ya awali."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Marudio sawa yanaweza kutokana na ujifunzaji, matarajio na hali tofauti.",
+            "Muundo huu unatenganisha ujifunzaji wa ujuzi, matarajio na utekelezaji, na unawezesha kupima mwingiliano wake.",
+            "Kipimo cha mwisho hakithibitishi mpangilio wa matukio kwa muda unaohitajika na nadharia tete ya utaratibu."
+          ],
+          "source_module_id": "fordypning_sosial_laring",
+          "target_theory": "behaviorisme",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_identitet",
+      "chapter": "utvikling-oppvekst-og-laring",
+      "theory": "identitetsutvikling_erikson_marcia",
+      "title": "Utambulisho, uchunguzi wa chaguo na kujitoa kwa uamuzi",
+      "goal": "Kuelewa dhana za utambulisho kama nyenzo za utafiti, si lebo za watu.",
+      "case": "Utafiti wa muda mrefu uliobuniwa unafuatilia maelezo ya vijana wazima kuhusu uchaguzi wa elimu na mitazamo yao kuhusu maisha kupitia mahojiano kadhaa.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Ni maswali gani yanayofaa katika utafiti wa utambulisho?",
+          "options": [
+            "Ni aina gani isiyobadilika ambayo kila mshiriki anaingia.",
+            "Ni fursa zipi zinazochunguzwa na ni misimamo ipi ambayo washiriki wanachagua kuifuata.",
+            "Ni utambuzi gani wa kitabibu unaotokana na chaguo moja."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dhana za utafiti hazipaswi kutumiwa kama lebo zisizobadilika za watu.",
+            "Uchunguzi wa chaguo na kujitoa kwa uamuzi ni dhana muhimu.",
+            "Chaguo za utambulisho si vigezo vya utambuzi wa kitabibu."
+          ]
+        },
+        {
+          "prompt": "Kwa nini kufanya mahojiano katika awamu kadhaa?",
+          "options": [
+            "Ili kuhakikisha kwamba hakuna anayebadilisha maoni.",
+            "Ili kuwalazimisha wote kufuata mpango uleule wa ukuaji.",
+            "Ili kuchunguza mabadiliko na uthabiti kadiri muda unavyopita."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mabadiliko ndiyo mojawapo ya mambo ambayo utafiti unaweza kuchunguza.",
+            "Ukuaji haufuati mpango mmoja usiobadilika.",
+            "Mahojiano yanayorudiwa yanaweza kufafanua mabadiliko na mwendelezo."
+          ]
+        },
+        {
+          "prompt": "Ni ufasiri gani unaofaa wa mahojiano moja?",
+          "options": [
+            "Ufahamu wenye upeo mdogo wa hali iliyoelezwa na mtu.",
+            "Hali ya utambulisho ya kudumu maishani iliyothibitishwa.",
+            "Kanuni inayotumika kwa wote wenye umri sawa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mahojiano yanatoa taarifa zinazohusiana na muktadha.",
+            "Mazungumzo mafupi hayaamui hali ya kudumu.",
+            "Ukuaji na uzoefu vinaweza kutofautiana."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Utambulisho kama suala la ukuaji",
+            "paragraphs": [
+              "Erikson alieleza ukuaji wa utambulisho kama suala la kisaikolojia na kijamii ambapo watu hushughulika na majukumu, maadili na mustakabali unaowezekana. Marcia aliendeleza njia yenye upeo maalumu zaidi ya kuchunguza michakato hiyo kupitia vipengele vya uchunguzi wa chaguo na kujitoa kwa uamuzi.",
+              "Uchunguzi wa chaguo unaeleza jinsi njia mbadala zinavyochunguzwa, ilhali kujitoa kwa uamuzi kunahusu iwapo mtu amechukua msimamo au amewekeza katika chaguo. Dhana hizi zinapaswa kuhusishwa na maeneo mahususi ya maisha badala ya kueleza mtu mzima kwa ujumla."
+            ]
+          },
+          {
+            "title": "Kutoka nadharia hadi viashiria vya utafiti",
+            "paragraphs": [
+              "Utafiti wa Marcia wa mwaka 1966 ulitumia mahojiano na vigezo kueleza mifumo ya uchunguzi wa chaguo na kujitoa kwa uamuzi. Hali nne za utambulisho zinawakilisha michanganyiko tofauti ya vipengele hivi, si aina nne za watu zisizobadilika.",
+              "Sampuli ya awali ilijumuisha wanafunzi wa kiume. Watafiti wanaotaka kutumia muundo huu kwa makundi au hatua nyingine za maisha wanapaswa kuchunguza kama vigezo vinafaa katika miktadha husika ya kitamaduni na kijamii."
+            ]
+          },
+          {
+            "title": "Mwendelezo na fursa mpya",
+            "paragraphs": [
+              "Mtu anaweza kuwa ameamua mwelekeo wake wa elimu, huku akiendelea kuchunguza vipengele vingine vya utambulisho wake. Mahusiano mapya, uzoefu na mabadiliko ya hali za maisha yanaweza kufungua tena maswali ya awali. Utafiti wa hivi karibuni kuhusu utambulisho huchunguza michakato hiyo kadiri muda unavyopita.",
+              "Eleza mifano miwili ya kubuniwa ya michakato ya ukuaji yenye chaguo tofauti katika maeneo mbalimbali ya maisha. Tumia muundo kuchanganua michakato hiyo bila kuweka lebo za kudumu kwa watu halisi au kudhani kwamba wote wanafuata ratiba ileile ya ukuaji."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://search.worldcat.org/title/Identity-%3A-youth-and-crisis/oclc/204288",
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+          "https://www.tandfonline.com/servlet/linkout?type=Scholix&url=https%3A%2F%2Fdx.doi.org%2F10.1037%252Fh0023281",
+          "https://pubmed.ncbi.nlm.nih.gov/34820948/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "sosial_identitet",
+        "shared": "Mikabala yote miwili ya kinadharia inachunguza jinsi uelewa wa mtu kuhusu nafsi yake unavyoendelea katika mahusiano na wengine, na jinsi miktadha ya kijamii inavyoweza kuwa na umuhimu kwa utambulisho.",
+        "difference": "Erikson na Marcia wanachunguza, miongoni mwa mambo mengine, uchunguzi wa chaguo za binafsi na kujitoa kwa maamuzi wakati wa ukuaji. Nadharia ya utambulisho wa kijamii inachunguza jinsi uanachama wa vikundi na uainishaji wa vikundi vinavyounda uelewa wa nafsi na tathmini.",
+        "synthesis": "Kuwa sehemu ya kikundi kipya kunaweza kutoa fursa ya kuchunguza maslahi na maadili, ilhali maamuzi ya awali ambayo mtu amejitoa kuyafuata yanaweza kuathiri jumuiya anazoziona kuwa muhimu. Haya ni mahusiano yanayowezekana ambayo yanaweza kuchunguzwa kwa muda.",
+        "question": "Mwanafunzi anabadilisha mwelekeo wa masomo wakati huohuo anapojiunga na jumuiya mpya. Ni taarifa gani zinazohitajika kutofautisha mitazamo hiyo?",
+        "model_answer": "Chunguza uchunguzi wa chaguo na kujitoa kwa uamuzi kuhusu elimu, na pima kuwa sehemu ya kikundi na kujitambulisha nacho kando. Mabadiliko yanayotokea pamoja hayathibitishi kwamba kikundi kilisababisha uchaguzi wa elimu."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Chaguo katika kipindi cha maisha",
+        "stages": [
+          {
+            "evidence": "Utafiti wa mahojiano uliobuniwa unafuatilia wanafunzi wanaochunguza chaguo mbalimbali za elimu.",
+            "prompt": "Muundo wa Marcia unatumiwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Mpe kila mwanafunzi kundi moja la kudumu la utambulisho.",
+                "feedback": "Muundo unaeleza mifumo katika maeneo mahususi, si mtu kwa ujumla."
+              },
+              {
+                "label": "Chunguza uchunguzi wa chaguo na kujitoa kwa uamuzi katika nyakati kadhaa.",
+                "feedback": "Hili linafanya ukuaji wa utambulisho kuwa mchakato unaoweza kubadilika."
+              },
+              {
+                "label": "Pima umri pekee.",
+                "feedback": "Umri pekee haufafanui uchunguzi wa chaguo wala kujitoa kwa uamuzi."
+              }
+            ]
+          },
+          {
+            "evidence": "Mwanafunzi amefanya uchaguzi wa elimu, lakini bado anachunguza maadili yake ya kisiasa.",
+            "prompt": "Ni hitimisho gani sahihi zaidi kitaaluma?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mtu lazima awe katika hali ileile ya utambulisho katika maeneo yote.",
+                "feedback": "Michakato ya utambulisho inaweza kutofautiana kati ya maeneo ya maisha."
+              },
+              {
+                "label": "Uchaguzi wa elimu unathibitisha kwamba ukuaji umekamilika.",
+                "feedback": "Uzoefu mpya unaweza kubadili maamuzi ya awali ambayo mtu amejitoa kuyafuata."
+              },
+              {
+                "label": "Tenganisha maeneo hayo mawili ya maisha na ufuatilie michakato yake kwa muda.",
+                "feedback": "Hili linaepuka kupunguza ukuaji changamano wa utambulisho kuwa lebo isiyobadilika."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Uchunguzi wa chaguo au uamuzi unahusu eneo gani mahususi la maisha?",
+          "Ni nini ambacho bado kiko wazi bila mimi kulazimika kufafanua utambulisho wangu wote?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_identitet_transfer_01",
+          "prompt": "Utafiti wa muda mrefu unachunguza mabadiliko ya uchaguzi wa elimu na maadili. Kwa nini vipimo katika nyakati kadhaa vina manufaa?",
+          "options": [
+            "Vinaweza kufafanua uchunguzi wa chaguo, kujitoa kwa uamuzi na mabadiliko kwa muda.",
+            "Vinawezesha kumpa kila mshiriki aina moja isiyobadilika ya utambulisho.",
+            "Vinaondoa haja ya maelezo mbadala."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Vinaweza kufafanua uchunguzi wa chaguo, kujitoa kwa uamuzi na mabadiliko kwa muda. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Vipimo vinaweza kufafanua uchunguzi wa chaguo, kujitoa kwa uamuzi na mabadiliko kwa muda.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Vipimo vinaweza kufafanua uchunguzi wa chaguo, kujitoa kwa uamuzi na mabadiliko kwa muda."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_transfer_02",
+          "prompt": "Mshiriki amechagua mwelekeo wa kazi bila kutathmini njia nyingi mbadala. Mhoji anapaswa kuchunguza nini ili kueleza mchakato wa utambulisho?",
+          "options": [
+            "Muda ambao uchaguzi wa kazi umekuwa ukirekodiwa pekee.",
+            "Kiwango cha uchunguzi wa chaguo na kiwango cha kujitoa kwa uamuzi katika eneo husika.",
+            "Kumpa mtu aina ya kudumu ya utambulisho kwa maeneo yote ya maisha."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Muda wa chaguo pekee haufafanui uchunguzi wa njia mbadala.",
+            "Uchunguzi wa chaguo na kujitoa kwa uamuzi ni vipengele tofauti na vinaweza kutofautiana kati ya maeneo.",
+            "Hali za utambulisho si aina zisizobadilika."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_identitet_critical_01",
+          "prompt": "Mahojiano yanaonyesha kujitoa sana kwa uamuzi katika eneo moja la maisha. Mtafiti anawezaje kuchunguza kama hali hii ni thabiti na inahusu maeneo zaidi?",
+          "options": [
+            "Mweke mshiriki katika kundi mara moja na utumie kundi hilo kama sifa isiyobadilika.",
+            "Kupitia mahojiano mapya kwa muda yenye maswali mahususi kuhusu maeneo mbalimbali ya maisha.",
+            "Omba maelezo zaidi katika mahojiano yale yale na udhani kuwa mchakato wa muda umechunguzwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Utambulisho unaweza kutofautiana kati ya maeneo ya maisha na kwa muda; uangalizi mmoja una mipaka.",
+            "Utambulisho unaweza kutofautiana kati ya maeneo ya maisha na kwa muda; uangalizi mmoja una mipaka.",
+            "Fikiria tena mipaka ya utafiti. Utambulisho unaweza kutofautiana kati ya maeneo ya maisha na kwa muda; uangalizi mmoja una mipaka."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_02",
+          "prompt": "Mtafiti anataka kutumia vigezo vya sampuli ya kihistoria ya wanafunzi kulinganisha michakato ya utambulisho kati ya watu wazima katika tamaduni mbalimbali. Ni nini kinachopaswa kuchunguzwa?",
+          "options": [
+            "Ikiwa mahojiano na vigezo vinatambua uchunguzi wa chaguo na kujitoa kwa uamuzi unaohusika katika makundi tofauti.",
+            "Ikiwa washiriki wote wanaweza kuainishwa kwa maneno yale yale bila marekebisho.",
+            "Ikiwa watu wazima wanaweza kuwekwa katika mpangilio uleule wa umri kama wanafunzi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kutumia muundo katika mazingira mapya kunahitaji kutathmini vipimo katika hatua ya maisha na muktadha husika.",
+            "Istilahi zinazofanana hazihakikishi vipimo vinavyoweza kulinganishwa.",
+            "Muundo hauelezi ratiba ya lazima ya ukuaji."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_critical_03",
+          "prompt": "Mshiriki anabadilisha uchaguzi wake wa elimu baada ya uzoefu mpya. Mtafiti anaeleza mabadiliko hayo kama kosa la mahojiano ya kwanza. Ni ufasiri gani mbadala unaopaswa kuzingatiwa?",
+          "options": [
+            "Kwamba maamuzi yote ambayo mtu amejitoa kuyafuata katika utambulisho wake lazima yawe si ya kweli.",
+            "Kwamba uchunguzi wa chaguo na kujitoa kwa uamuzi kwa kweli vimebadilika kama sehemu ya mchakato wa ukuaji.",
+            "Kwamba hali ya utambulisho lazima ibaki vilevile ikiwa kipimo ni halali."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo moja lililobadilika halitoi taarifa za uhakika kuhusu maamuzi mengine yote.",
+            "Michakato ya utambulisho inaweza kubadilika uzoefu na hali za maisha zinapobadilika.",
+            "Kipimo halali cha mchakato hakihitaji mchakato huo uwe thabiti."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_identitet_comparison_01",
+          "prompt": "Mwanafunzi anajitambulisha sana na chama kipya cha wanafunzi, lakini bado hajaamua mwelekeo wa elimu. Hali hii inaelezwaje kwa kutumia Marcia na nadharia ya utambulisho wa kijamii?",
+          "options": [
+            "Kujitambulisha sana na kikundi kunaweza kuwepo pamoja na uchunguzi unaoendelea wa chaguo na maamuzi ambayo bado hayajafanywa katika eneo jingine la maisha.",
+            "Kujitambulisha sana na kikundi kunathibitisha kwamba chaguo zote za utambulisho binafsi zimeamuliwa.",
+            "Kutokuwa na mwelekeo wa elimu ulioamuliwa kunamaanisha kwamba mwanafunzi hawezi kujitambulisha na vikundi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Kuwa sehemu ya kikundi na uchunguzi wa chaguo au kujitoa kwa uamuzi katika maeneo mahususi ya maisha ni vipengele tofauti vya uchanganuzi.",
+            "Uanachama wa kikundi hauamui maamuzi yote ya binafsi.",
+            "Kujitambulisha kijamii hakuhitaji uchaguzi wa elimu uwe umeamuliwa kikamilifu."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_02",
+          "prompt": "Katika utafiti wa muda mrefu, kujitambulisha kwa wanafunzi na jumuiya ya kitaaluma kunaongezeka, huku vipimo vya uchunguzi wa chaguo za elimu vikibadilika kwa kujitegemea. Ni hitimisho gani lenye upeo unaofaa?",
+          "options": [
+            "Kujitambulisha zaidi na kikundi lazima kuthibitishe kwamba uchaguzi wa elimu umeamuliwa kabisa.",
+            "Tofauti katika uchunguzi wa chaguo zinamaanisha kwamba uanachama wa kikundi hauwezi kuwa na umuhimu wa kisaikolojia.",
+            "Kujitambulisha na kikundi na uchunguzi wa utambulisho binafsi vinaonyesha mifumo tofauti ya ukuaji katika sampuli hii."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kujitambulisha na jumuiya si sawa na kujitoa kwa uamuzi kuhusu elimu.",
+            "Mabadiliko ya kipimo kimoja kwa kujitegemea hayakanushi umuhimu wa kikundi kwa ujumla.",
+            "Mikabala hiyo miwili inapima vipengele tofauti vya uelewa wa nafsi."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_identitet_comparison_03",
+          "prompt": "Mtafiti anataka kuchunguza kama ushiriki katika jumuiya mpya unafungua fursa za kuchunguza maadili na kama maamuzi ambayo tayari mtu amejitoa kuyafuata yanaathiri kuwa sehemu ya vikundi. Ni muundo gani wa utafiti unaofaa?",
+          "options": [
+            "Pima kujitambulisha na vikundi, uchunguzi wa maadili na kujitoa kwa uamuzi mara kadhaa, na uchunguze mahusiano yanayowezekana katika pande zote mbili.",
+            "Tumia idadi ya uanachama wa vikundi kama kipimo kamili cha ukuaji wa utambulisho binafsi.",
+            "Amua hali moja ya utambulisho mwanzoni mwa utafiti na uichukulie kama isiyobadilika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vipimo tofauti vinavyorudiwa vinatoa msingi wa kuchunguza mchakato uliopendekezwa wa ukuaji unaoathiriana.",
+            "Uanachama pekee hauelezi jinsi mtu anavyochunguza chaguo au kujitoa kwa uamuzi.",
+            "Hali ya utambulisho katika eneo la maisha inaweza kubadilika kwa muda."
+          ],
+          "source_module_id": "fordypning_identitet",
+          "target_theory": "sosial_identitet",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
