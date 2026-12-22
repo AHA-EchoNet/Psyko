@@ -9246,6 +9246,590 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_institusjoner",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "psykiatri_institusjonshistorie",
+      "title": "Historia ya taasisi za tiba ya magonjwa ya akili nchini Norwe",
+      "goal": "Kulinganisha usanifu wa majengo, sheria, uzoefu wa wagonjwa na utendaji uliowekewa tarehe.",
+      "case": "Kikundi cha makumbusho kilichobuniwa kinalinganisha michoro ya mipangilio ya majengo ya kihistoria, nyaraka za hospitali na simulizi za wagonjwa kutoka vipindi tofauti.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Mchoro wa mpangilio wa jengo wa kihistoria unaweza kuthibitisha nini?",
+          "options": [
+            "Jinsi vyumba vilivyoundwa, lakini si uzoefu wa wagonjwa peke yake.",
+            "Kwamba wagonjwa wote walipata matibabu yaleyale.",
+            "Kwamba utendaji ulilingana na viwango vya leo."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Usanifu wa majengo ni chanzo kimoja cha historia ya taasisi.",
+            "Mchoro wa jengo hauonyeshi michakato yote ya matibabu.",
+            "Usanifu wa kihistoria haubainishi kiwango cha kitaaluma cha leo."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachopaswa kuchunguzwa ili kuelewa jinsi sheria zilivyofanya kazi?",
+          "options": [
+            "Wakati ambao sheria ilipitishwa pekee.",
+            "Jinsi kanuni zilivyofuatwa katika utendaji uliorekodiwa.",
+            "Mwonekano wa nje wa jengo pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tarehe ya kupitishwa kwa sheria ina umuhimu, lakini haijumuishi utendaji.",
+            "Maandishi ya sheria na utekelezaji wake ni masuala tofauti.",
+            "Mwonekano wa nje wa jengo hautoi taarifa za kutosha kuhusu haki."
+          ]
+        },
+        {
+          "prompt": "Maisha ya wagonjwa yanawezaje kufafanuliwa kwa kina zaidi?",
+          "options": [
+            "Badilisha simulizi kwa michoro ya majengo.",
+            "Dhani kwamba chanzo kimoja kinajumuisha vipindi vyote.",
+            "Linganisha vyanzo kadhaa na miktadha yake ya kihistoria."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Aina tofauti za vyanzo zinafafanua vipengele tofauti vya historia.",
+            "Upeo wa vyanzo unapaswa kutathminiwa.",
+            "Uzoefu wa wagonjwa, nyaraka na utendaji uliowekewa tarehe vinaweza kukamilishana."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Taasisi kama muktadha wa kihistoria",
+            "paragraphs": [
+              "Historia ya tiba ya magonjwa ya akili haihusu nadharia za matibabu pekee, bali pia nani anayepata msaada, jinsi huduma zinavyopangwa na jinsi mamlaka ya kufanya maamuzi yanavyogawanywa. Taasisi za makazi ya wagonjwa wa akili na hospitali ziliundwa kwa kuathiriwa na mitazamo ya kitabibu ya wakati huo, utawala wa umma na hali za kijamii.",
+              "Gaustad, Dikemark na Vinderen zinawakilisha sura tofauti za historia ya taasisi nchini Norwe. Majengo, nyaraka na vitu vya kihistoria vinaweza kufafanua jinsi majukumu na mpangilio wa taasisi zilivyobadilika kwa muda."
+            ]
+          },
+          {
+            "title": "Vyanzo vya kihistoria vinatuambia nini?",
+            "paragraphs": [
+              "Mchoro wa jengo unaweza kuonyesha jinsi vyumba na idara zilivyopangwa, ilhali kanuni za taasisi zinaeleza jinsi shughuli zilivyopaswa kupangwa. Hakuna chanzo kati ya hivyo kinachothibitisha peke yake jinsi wagonjwa na wafanyakazi walivyopitia maisha ya kila siku.",
+              "Kwa kulinganisha nyaraka, maelezo ya kihistoria na mitazamo ya wagonjwa iliyorekodiwa, watafiti wanaweza kuchunguza madhumuni yaliyotajwa ya taasisi na utendaji wake. Tarehe za vyanzo zinapaswa kubainishwa, na taarifa zinazokinzana hazipaswi kufichwa."
+            ]
+          },
+          {
+            "title": "Kutoka taasisi hadi huduma endelevu zilizounganishwa",
+            "paragraphs": [
+              "Miundo ya kisasa ya huduma inayolenga jamii za maeneo na inayotegemea haki inawakilisha malengo tofauti ya upangaji. Mwongozo wa WHO unaeleza mifumo inayotamaniwa, lakini hauthibitishi kwamba kila mageuzi yameleta matokeo yaleyale katika mazingira yote.",
+              "Linganisha maelezo mawili ya huduma yaliyobuniwa kwa kuchunguza mwendelezo, mamlaka ya kufanya maamuzi na mitazamo ya wagonjwa. Hali za kihistoria hazipaswi kutathminiwa kwa dhana kwamba taasisi zote zilifanana, wala kuwasilishwa kama kiwango cha matibabu cha leo."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "https://www.oslo-universitetssykehus.no/steder/dikemark/dikemark-psykiatriske-sykehusmuseum/",
+          "https://oslobyleksikon.no/side/Psykiatrisk_avdeling%2C_Vinderen",
+          "https://www.who.int/publications/i/item/9789240025707"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "biopsykososial_modell",
+        "shared": "Mitazamo yote miwili inawezesha kuchunguza afya ya akili kwa kuhusisha hali zilizo nje ya mtu binafsi. Inaweza kutoa maswali tofauti kuhusu miktadha ya kihistoria na kijamii ya huduma za afya.",
+        "difference": "Historia ya taasisi inachunguza jinsi taaluma, majengo, kanuni na mamlaka vinavyopanga msaada. Muundo wa Engel ni mfumo wa kuchanganua hali za kibaolojia, kisaikolojia na kijamii.",
+        "synthesis": "Vyanzo vya kihistoria vinaweza kufafanua jinsi taasisi ilivyowezesha au kuzuia mahusiano ya kijamii. Swali la utafiti wa kibaolojia, kisaikolojia na kijamii linaweza kuchunguza umuhimu wa hali hizo, lakini linahitaji data zake kuhusu matokeo.",
+        "question": "Mchoro wa zamani wa jengo unaonyesha vyumba vikubwa vya matumizi ya pamoja. Tunaweza kutoa hitimisho gani kuhusu afya ya akili ya wagonjwa?",
+        "model_answer": "Mchoro huo unathibitisha mpangilio wa kimwili uliopangwa, si uzoefu au matokeo ya afya. Linganisha matumizi halisi, ushuhuda wa kihistoria na vyanzo vingine vinavyohusika kabla ya kuchunguza mahusiano yanayowezekana."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mchoro wa jengo na maisha ya kila siku",
+        "stages": [
+          {
+            "evidence": "Kikundi cha makumbusho kilichobuniwa kinapata mchoro wa kihistoria wa jengo wenye vyumba vikubwa vya matumizi ya pamoja.",
+            "prompt": "Chanzo hicho kinaweza kutumiwa kufanya nini?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Kubaini kwamba wagonjwa wote walipata utunzaji mzuri.",
+                "feedback": "Mchoro wa jengo hauthibitishi utendaji kama ulivyopitiwa na watu."
+              },
+              {
+                "label": "Kubaini utambuzi wa magonjwa ambao wagonjwa walipewa.",
+                "feedback": "Usanifu wa majengo hauwezi kutoa taarifa hizo za kitabibu."
+              },
+              {
+                "label": "Kuchunguza mpangilio uliopangwa na kuulinganisha na vyanzo vingine.",
+                "feedback": "Hili linachukulia jengo kuwa ushahidi wa kihistoria wenye upeo maalumu."
+              }
+            ]
+          },
+          {
+            "evidence": "Shajara ya wakati huo inaeleza kwamba chumba cha matumizi ya pamoja kilipatikana mara chache.",
+            "prompt": "Kikundi cha makumbusho kinapaswa kufanya nini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Wasilisha tofauti kati ya mpango na utendaji uliorekodiwa, ukieleza mipaka ya vyanzo.",
+                "feedback": "Hili linafanya taarifa za kihistoria zinazokinzana zionekane badala ya kuzificha."
+              },
+              {
+                "label": "Kataa mchoro wa jengo moja kwa moja.",
+                "feedback": "Bado una umuhimu katika kuelewa upangaji na malengo ya wakati huo."
+              },
+              {
+                "label": "Tumia shajara hiyo kutoa hitimisho kuhusu taasisi zote.",
+                "feedback": "Chanzo kimoja kutoka muktadha mmoja hakitoi msingi wa ulinganisho huo."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni taarifa gani zinazoeleza mfumo rasmi, na zipi zinazoeleza utendaji halisi?",
+          "Ni vyanzo gani vingine ambavyo vingehitajika kabla ya kutoa hitimisho la kihistoria au kitaasisi?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_institusjoner_transfer_01",
+          "prompt": "Hifadhi ya nyaraka ina mchoro wa mpangilio wa taasisi ya zamani. Ni matumizi gani ya chanzo yanayofaa?",
+          "options": [
+            "Baini uzoefu binafsi wa wagonjwa moja kwa moja kutokana na mchoro.",
+            "Dhani kwamba taasisi zote zilikuwa na utendaji unaofanana kabisa.",
+            "Linganisha mpangilio wa vyumba na vyanzo vya wakati huo kuhusu utendaji na uzoefu."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Linganisha mpangilio wa vyumba na vyanzo vya wakati huo kuhusu utendaji na uzoefu.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Linganisha mpangilio wa vyumba na vyanzo vya wakati huo kuhusu utendaji na uzoefu.",
+            "Sahihi. Linganisha mpangilio wa vyumba na vyanzo vya wakati huo kuhusu utendaji na uzoefu. Hili linatumia kanuni ya lengo la kujifunza katika moduli."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_transfer_02",
+          "prompt": "Kanuni za kihistoria zinaeleza taratibu za kila siku katika taasisi. Ni mchanganyiko gani wa vyanzo unaofaa zaidi kuchunguza jinsi kanuni zilivyotekelezwa?",
+          "options": [
+            "Linganisha kanuni na rekodi za shughuli za wakati huo na simulizi za wagonjwa au wafanyakazi.",
+            "Tumia kanuni pekee kama ushahidi kamili wa maisha ya kila siku.",
+            "Fasiri malengo ya sasa ya upangaji kama maelezo ya utendaji wa kihistoria."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vyanzo vya utendaji uliopangwa, matukio yaliyorekodiwa na uzoefu vinaweza kufafanua vipengele tofauti.",
+            "Kanuni zinaonyesha kilichoagizwa, si lazima kilichotokea.",
+            "Malengo ya leo hayapaswi kuhamishwa bila uhakiki hadi nyakati za zamani."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_institusjoner_critical_01",
+          "prompt": "Kanuni za taasisi za mwaka fulani zinaeleza utendaji mpya. Tunawezaje kuchunguza kama utendaji huo ulitekelezwa kweli?",
+          "options": [
+            "Linganisha kanuni na rekodi za wagonjwa, ripoti na uzoefu uliowekewa tarehe pale ambapo vyanzo hivyo vinapatikana.",
+            "Chukulia maandishi ya kanuni kuwa ushahidi kamili wa utendaji halisi.",
+            "Tumia kanuni za kipindi kingine kama uthibitisho wa moja kwa moja bila kuzingatia muktadha."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Vyanzo vinavyoweka kanuni vinaeleza kilichopaswa kutokea, si lazima kilichotokea kwa kweli.",
+            "Fikiria tena mipaka ya utafiti. Vyanzo vinavyoweka kanuni vinaeleza kilichopaswa kutokea, si lazima kilichotokea kwa kweli.",
+            "Fikiria tena mipaka ya utafiti. Vyanzo vinavyoweka kanuni vinaeleza kilichopaswa kutokea, si lazima kilichotokea kwa kweli."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_02",
+          "prompt": "Ripoti ya mwaka ya taasisi inaeleza hali nzuri, ilhali simulizi za wagonjwa za wakati huo zinaeleza matatizo. Mwanahistoria anapaswa kushughulikia vyanzo hivyo vipi?",
+          "options": [
+            "Kataa simulizi za wagonjwa kwa sababu ripoti ya mwaka ni rasmi.",
+            "Chunguza madhumuni, mitazamo na kiwango cha uwakilishi wa vyanzo, na hifadhi taarifa zinazokinzana.",
+            "Chagua chanzo chenye matukio ya kusisimua zaidi kuwa kinawakilisha taasisi zote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hadhi rasmi haihakikishi maelezo kamili.",
+            "Uhakiki wa vyanzo unahitaji kutathmini mitazamo tofauti na taarifa zinazokinzana.",
+            "Simulizi moja linaweza kuwa na thamani bila kuwakilisha hali zote."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_critical_03",
+          "prompt": "Taasisi mbili zinalinganishwa kwa kutumia michoro ya majengo kutoka miongo tofauti. Ni kikwazo gani mwanahistoria anapaswa kuzingatia hasa?",
+          "options": [
+            "Idadi ya vyumba ambavyo kila mchoro unaonyesha pekee.",
+            "Dhana kwamba aina zinazofanana za vyumba daima zinamaanisha matibabu yanayofanana kabisa.",
+            "Kipindi cha kihistoria, majukumu ya taasisi na tofauti kati ya matumizi yaliyopangwa na halisi ya vyumba."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Idadi ya vyumba pekee haielezi utendaji wa taasisi.",
+            "Kufanana kwa usanifu hakuthibitishi hali zinazofanana za matibabu.",
+            "Ulinganisho wa kihistoria lazima uzingatie mpangilio wa wakati huo na asili ya vyanzo."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_institusjoner_comparison_01",
+          "prompt": "Hifadhi ya nyaraka za kihistoria inathibitisha mabadiliko katika jinsi taasisi ilivyopanga mawasiliano ya kijamii. Historia ya taasisi na muundo wa kibaolojia, kisaikolojia na kijamii vinawezaje kukamilishana?",
+          "options": [
+            "Kanuni za taasisi zinathibitisha moja kwa moja matokeo yote ya kibaolojia na kisaikolojia.",
+            "Muundo wa kibaolojia, kisaikolojia na kijamii unaweza kuchukua nafasi ya vyanzo vya kihistoria vilivyowekewa tarehe.",
+            "Vyanzo vya kihistoria vinafafanua mpangilio, ilhali nadharia tete za kibaolojia, kisaikolojia na kijamii kuhusu matokeo ya afya zinahitaji data zake zinazofaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Kanuni pekee hazithibitishi utendaji halisi au matokeo ya afya.",
+            "Muundo hauchukui nafasi ya ushahidi wa vyanzo vya kihistoria.",
+            "Mitazamo hiyo miwili inaweza kuunganisha muktadha na maswali ya utafiti bila kutoa hitimisho kuhusu matokeo ya afya kutokana na nyaraka za upangaji pekee."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_02",
+          "prompt": "Rekodi za wagonjwa na kanuni za kihistoria zinathibitisha mabadiliko ya upatikanaji wa mawasiliano ya kijamii baada ya upangaji upya, lakini hifadhi ya nyaraka haina matokeo ya afya yanayoweza kulinganishwa. Ni hitimisho gani lenye msingi?",
+          "options": [
+            "Vyanzo vinafafanua mabadiliko ya hali za upangaji na kijamii, lakini haviamui jinsi afya ya wagonjwa ilivyoathiriwa.",
+            "Muundo wa kibaolojia, kisaikolojia na kijamii unathibitisha kwamba matokeo ya afya lazima yaliimarika.",
+            "Kutokuwepo kwa matokeo ya afya kunafanya taarifa kuhusu mpangilio zisiwe na thamani ya kihistoria."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Ushahidi wa kihistoria unaweza kutoa msingi wa nadharia tete kuhusu hali za kijamii zinazohusiana na afya bila kuthibitisha matokeo.",
+            "Mfumo hauwezi kuchukua nafasi ya data za matokeo zinazokosekana.",
+            "Vyanzo vinaweza kujibu maswali kuhusu historia ya taasisi hata bila matokeo ya afya."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_institusjoner_comparison_03",
+          "prompt": "Mradi wa utafiti unataka kuchunguza jinsi mabadiliko ya kihistoria ya mpangilio wa taasisi yanavyoweza kuwa yaliathiri maisha ya kila siku na afya. Ni mchanganyiko gani wenye msingi bora?",
+          "options": [
+            "Tumia makundi ya kisasa ya kibaolojia, kisaikolojia na kijamii badala ya muktadha wa kihistoria.",
+            "Linganisha kanuni zenye tarehe, utendaji uliorekodiwa na simulizi za wagonjwa pamoja na viashiria vya afya vinavyopatikana, na tathmini mabadiliko mengine ya wakati huo na mipaka ya vyanzo.",
+            "Chagua mchoro mmoja wa jengo na utumie mgawanyo wa vyumba kukokotoa matokeo ya afya ya watu binafsi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mfumo wa kisasa haumuondolei mtafiti wajibu wa kuhakiki vyanzo vya kihistoria.",
+            "Muktadha wa kihistoria na nadharia tete za kibaolojia, kisaikolojia na kijamii vinaweza kuunganishwa ikiwa kila ngazi ya hitimisho ina ushahidi wake.",
+            "Mchoro wa jengo hautoi data za kutosha kuhusu matokeo ya watu binafsi."
+          ],
+          "source_module_id": "fordypning_institusjoner",
+          "target_theory": "biopsykososial_modell",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_omsorg",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "behandling_omsorg_relationshistorie",
+      "title": "Matibabu, utunzaji na huduma endelevu zilizounganishwa",
+      "goal": "Kutofautisha hatua za kitaaluma na msaada wa vitendo, utu na mwendelezo wa huduma.",
+      "case": "Tathmini iliyobuniwa inalinganisha miongozo ya huduma na michakato ya huduma kwa wagonjwa, msaada wanaohisi kupata na kukatika kwa ushirikiano.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Kuna uhusiano gani kati ya matibabu na utunzaji katika maudhui ya moduli?",
+          "options": [
+            "Daima vinafanana kabisa.",
+            "Vinahusiana, lakini vinafafanua vipengele tofauti vya msaada.",
+            "Utunzaji hauna umuhimu kwa mchakato wa huduma kwa wagonjwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dhana hizo zinahusiana, lakini hazifanani kabisa.",
+            "Matibabu yanahusu hatua za kitaaluma; utunzaji pia unajumuisha msaada na mwendelezo.",
+            "Msaada wa vitendo na kuheshimu utu ni vipengele muhimu vya utunzaji."
+          ]
+        },
+        {
+          "prompt": "Mwongozo unaonyesha nini hasa?",
+          "options": [
+            "Kwamba wote wamepata msaada ulioelezwa.",
+            "Kwamba kila hatua ina athari zilizothibitishwa.",
+            "Malengo au mbinu zinazopendekezwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Utendaji halisi unapaswa kuchunguzwa kando.",
+            "Mapendekezo si ushahidi wa moja kwa moja wa athari.",
+            "Miongozo inaeleza malengo na utendaji unaopendekezwa."
+          ]
+        },
+        {
+          "prompt": "Ni vyanzo gani vinavyohitajika kuchunguza huduma?",
+          "options": [
+            "Vyanzo vinavyofafanua matokeo, haki na uzoefu wa wagonjwa.",
+            "Nadharia moja ya kihistoria pekee.",
+            "Idadi ya mazungumzo yaliyorekodiwa pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Maswali tofauti yanahitaji aina tofauti za ushahidi.",
+            "Michango ya kihistoria pekee haionyeshi ubora wa mchakato mahususi wa huduma.",
+            "Idadi ya mawasiliano haielezi kila kitu kuhusu maudhui ya msaada."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Matibabu na utunzaji kama majukumu yanayoingiliana",
+            "paragraphs": [
+              "Matibabu yanaweza kuwa na lengo wazi la kitaaluma na mbinu iliyoelezwa. Utunzaji pia unajumuisha heshima, msaada wa vitendo, usalama na mwendelezo. Nadharia ya uuguzi ya Peplau inasisitiza uhusiano wa kitaaluma, ilhali muundo wa Engel wa kibaolojia, kisaikolojia na kijamii unaelekeza umakini kwenye ngazi kadhaa za maelezo.",
+              "Mitazamo hii inatoa maswali tofauti kuhusu jinsi msaada unavyopangwa na jinsi watu wanavyoupitia. Nadharia kuhusu utunzaji unaotegemea mahusiano si sawa na utafiti wa athari za mbinu mahususi ya tiba ya kisaikolojia."
+            ]
+          },
+          {
+            "title": "Uhamishaji kati ya huduma na wajibu",
+            "paragraphs": [
+              "Mtu anapopata huduma kutoka sehemu kadhaa, ubora wa ushirikiano kati yake unaweza kuathiri kama ufuatiliaji una mwendelezo. Mpango unaweza kueleza wajibu, majukumu yanayotarajiwa na wakati wa mawasiliano, lakini mpango pekee hauonyeshi kwamba uhamishaji ulifanikiwa kwa kweli.",
+              "Katika mchakato wa huduma uliobuniwa, mtafiti anaweza kuchunguza makubaliano yaliyorekodiwa na kilichotokea baada ya uhamishaji. Hili linatoa vipimo tofauti vya upangaji, utekelezaji na uzoefu."
+            ]
+          },
+          {
+            "title": "Tathmini ya ubora wa huduma",
+            "paragraphs": [
+              "Maelezo ya wagonjwa yanaweza kufafanua kuheshimiwa kwa utu, mawasiliano na hisia ya mwendelezo. Data zilizorekodiwa zinaweza kutumiwa kuchunguza muda wa kusubiri au kukatika kwa ufuatiliaji. Ili kutathmini huduma, vipimo vinapaswa kuhusishwa na maswali yaliyo wazi na vyanzo vinavyowezekana vya makosa.",
+              "Fanya uchanganuzi wa mchakato wa huduma uliobuniwa ambamo ufuatiliaji ulipangwa lakini haukutekelezwa kama ilivyotarajiwa. Tofautisha malengo ya kitaaluma, utendaji halisi na utunzaji kama ulivyopitiwa na mtu, bila kutoa tathmini ya kitabibu au kisheria kuhusu mtu binafsi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://archive.org/details/interpersonalrel00pepl",
+          "https://pubmed.ncbi.nlm.nih.gov/847460/",
+          "https://www.who.int/publications/i/item/9789240025707",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykiatri_institusjonshistorie",
+        "shared": "Nyanja zote mbili zinachunguza jinsi huduma za afya ya akili zinavyoundwa na mpangilio, malengo ya kitaaluma, majukumu ya wataalamu na mwingiliano.",
+        "difference": "Historia ya taasisi inachunguza mabadiliko ya kihistoria ya upangaji na mamlaka. Utafiti wa utunzaji na matibabu pia unachunguza jinsi msaada unavyotolewa, kupokewa na kuendelezwa kwa kweli.",
+        "synthesis": "Ulinganisho wa mipango ya kihistoria na michakato ya huduma iliyorekodiwa unaweza kufafanua pengo kati ya malengo ya upangaji na utendaji halisi. Mtazamo wa wagonjwa unaweza kukamilisha nyaraka za taasisi yenyewe.",
+        "question": "Mageuzi yanaanzisha mpango mpya wa ushirikiano kati ya huduma. Ni nini kinachokosekana ili kuonyesha kwamba utunzaji kwa kweli umekuwa wenye mwendelezo zaidi?",
+        "model_answer": "Chunguza utekelezaji halisi, uhamishaji kati ya huduma, kukatika kwa ufuatiliaji na uzoefu wa washiriki, ikiwezekana kabla na baada ya mageuzi. Mpango wa upangaji pekee hauthibitishi ubora wala athari."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Uhamishaji kati ya huduma",
+        "stages": [
+          {
+            "evidence": "Mageuzi yaliyobuniwa yanatoa mipango iliyo wazi zaidi ya uhamishaji kati ya huduma mbili.",
+            "prompt": "Utekelezaji unatathminiwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Hesabu tu mipango iliyoandikwa.",
+                "feedback": "Upangaji si sawa na mwendelezo halisi."
+              },
+              {
+                "label": "Fuatilia uhamishaji halisi, makubaliano, kukatika kwa ufuatiliaji na uzoefu wa watumiaji.",
+                "feedback": "Hili linatoa taarifa kuhusu utendaji wa upangaji na utunzaji kama ulivyopitiwa na watu."
+              },
+              {
+                "label": "Pima tu kuridhika na mwonekano wa nyaraka.",
+                "feedback": "Hili halipimi ubora wa mchakato wa huduma."
+              }
+            ]
+          },
+          {
+            "evidence": "Mipango imekamilika, lakini watu kadhaa wanapitia vipindi virefu vya kukatika kwa ufuatiliaji.",
+            "prompt": "Hitimisho linapaswa kuwa lipi?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Mageuzi yanafanya kazi kikamilifu kwa sababu mipango yote imekamilika.",
+                "feedback": "Upangaji uliorekodiwa si utekelezaji uliothibitishwa."
+              },
+              {
+                "label": "Wafanyakazi wote wana uwezo mdogo wa kutoa utunzaji.",
+                "feedback": "Data hizi haziwezi kuthibitisha sifa hiyo ya kila mtu."
+              },
+              {
+                "label": "Tofautisha uboreshaji wa nyaraka na ukosefu wa mwendelezo, kisha chunguza sababu za kukatika kwa ufuatiliaji.",
+                "feedback": "Hili linaonyesha sehemu ya mchakato ambayo tathmini inahitaji data za ziada."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni msaada gani uliopangwa, na ni upi uliotekelezwa kwa kweli?",
+          "Utunzaji kama ulivyopitiwa na watu na mwendelezo uliorekodiwa vinawezaje kuelezwa kila kimoja kivyake?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_omsorg_transfer_01",
+          "prompt": "Mwongozo mpya unapendekeza ufuatiliaji wenye mwendelezo. Ni nini kinachopaswa kuchunguzwa ili kutathmini kama mwendelezo umeimarika kwa kweli?",
+          "options": [
+            "Utendaji uliorekodiwa, matokeo yanayohusika na uzoefu wa wagonjwa.",
+            "Kuwepo kwa pendekezo katika mwongozo pekee.",
+            "Kuongezeka kwa idadi ya mashauriano yaliyopangwa pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Utendaji uliorekodiwa, matokeo yanayohusika na uzoefu wa wagonjwa. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza utendaji uliorekodiwa, matokeo yanayohusika na uzoefu wa wagonjwa.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza utendaji uliorekodiwa, matokeo yanayohusika na uzoefu wa wagonjwa."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_transfer_02",
+          "prompt": "Huduma inaanzisha mipango iliyoandikwa ya uhamishaji kati ya idara mbili. Ni data gani zinazoweza kufafanua kama wagonjwa wanahisi mwendelezo bora?",
+          "options": [
+            "Idadi ya violezo vya mipango ambavyo usimamizi umetengeneza pekee.",
+            "Rekodi za kukatika kwa ufuatiliaji zikilinganishwa na maelezo ya wagonjwa kuhusu uhamishaji.",
+            "Ikiwa idara hizo mbili zinatumia jina lilelile la mipango pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Kutengeneza mipango pekee hakuthibitishi kwamba ufuatiliaji umetolewa.",
+            "Data za shughuli na uzoefu wa wagonjwa zinafafanua vipengele tofauti vya mwendelezo.",
+            "Istilahi zinazofanana hazielezi sana jinsi uhamishaji unavyofanya kazi."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_omsorg_critical_01",
+          "prompt": "Huduma inaripoti mashauriano mengi zaidi baada ya mageuzi. Ni nini kinachotoa tathmini ya kina zaidi ya utunzaji na mwendelezo?",
+          "options": [
+            "Tumia idadi ya mashauriano kama kipimo cha moja kwa moja cha kuheshimiwa kwa utu na mwendelezo.",
+            "Chunguza ufuatiliaji uliotekelezwa, uhamishaji kati ya huduma, matokeo na uzoefu.",
+            "Linganisha rasilimali zilizopangwa pekee na udhani kwamba utendaji ulifuata mpango."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Shughuli za huduma, ubora, uzoefu na matokeo ni vipimo tofauti.",
+            "Shughuli za huduma, ubora, uzoefu na matokeo ni vipimo tofauti.",
+            "Fikiria tena mipaka ya utafiti. Shughuli za huduma, ubora, uzoefu na matokeo ni vipimo tofauti."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_02",
+          "prompt": "Mageuzi yanapunguza muda wa kusubiri, lakini wagonjwa wanaeleza mwendelezo mdogo wa mahusiano. Mabadiliko ya huduma yanapaswa kutathminiwaje?",
+          "options": [
+            "Ripoti matokeo tofauti kando na uchunguze maamuzi ya upangaji ambayo yanaweza kuboresha upande mmoja kwa gharama ya mwingine.",
+            "Tumia kupungua kwa muda wa kusubiri kama ushahidi kwamba utunzaji wote umeimarika.",
+            "Kataa kipimo cha muda wa kusubiri kwa sababu baadhi ya wagonjwa wanaeleza mwendelezo duni zaidi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Upatikanaji na mwendelezo wa mahusiano vinaweza kubadilika kwa namna tofauti.",
+            "Kuimarika kwa kiashiria kimoja hakuhakikishi kuimarika kwa vipengele vyote.",
+            "Muda wa kusubiri bado una umuhimu kwa vipengele vingine vya ubora wa huduma."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_critical_03",
+          "prompt": "Idara mbili zimekubaliana kuhusu nani atatoa ufuatiliaji wakati wa uhamishaji. Hata hivyo, rekodi za wagonjwa zinaonyesha kutokuwepo kwa mawasiliano baada ya baadhi ya uhamishaji. Tofauti hii inafafanua nini?",
+          "options": [
+            "Kwamba makubaliano yaliyoandikwa hayana manufaa ya vitendo kamwe.",
+            "Kwamba mgawanyo wa wajibu uliorekodiwa na ufuatiliaji uliotekelezwa kwa kweli ni ngazi tofauti za tathmini.",
+            "Kwamba kutokuwepo kwa mawasiliano pekee kunaamua nani anawajibika kisheria."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tofauti hii haifanyi makubaliano yasiwe na manufaa kwa ujumla.",
+            "Mipango inaeleza upangaji; data za utekelezaji zinafafanua jinsi unavyofanya kazi kwa kweli.",
+            "Wajibu wa kisheria hauwezi kuamuliwa kutokana na kiashiria hiki kimoja."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_omsorg_comparison_01",
+          "prompt": "Nyaraka za kihistoria za mageuzi zinaeleza mgawanyo mpya wa wajibu kati ya taasisi. Ni uchanganuzi gani wa ziada unaofaa hasa kutoka katika utafiti wa utunzaji na matibabu?",
+          "options": [
+            "Chunguza kama mabadiliko ya upangaji yaliyorekodiwa yalitoa msaada wenye mwendelezo kwa kweli, kwa kutumia data za utekelezaji na uzoefu wa wagonjwa.",
+            "Tumia malengo yaliyotajwa ya mageuzi kama ushahidi kamili wa utunzaji ulioimarika.",
+            "Badilisha nyaraka zote za kihistoria kwa kipimo kimoja cha kisasa cha kuridhika."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Historia ya taasisi na utafiti wa utunzaji vinafafanua mabadiliko ya upangaji na, miongoni mwa mambo mengine, utendaji halisi na uzoefu, kwa mtiririko huo.",
+            "Mabadiliko yaliyopangwa si sawa na utekelezaji uliothibitishwa.",
+            "Kipimo cha kisasa pekee hakiwezi kueleza mchakato wa kihistoria."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_02",
+          "prompt": "Hifadhi ya nyaraka inaonyesha kwamba mageuzi yalianzisha mipango ya pamoja ya ufuatiliaji. Rekodi za wakati huo zinaonyesha idadi ileile ya kukatika kwa ufuatiliaji kama hapo awali. Ni ufasiri gani sahihi?",
+          "options": [
+            "Mageuzi yanathibitisha utunzaji ulioimarika bila kujali data za utekelezaji.",
+            "Idadi isiyobadilika ya kukatika kwa ufuatiliaji inathibitisha kwamba hakuna mageuzi ya upangaji yaliyotokea.",
+            "Mabadiliko ya upangaji yamethibitishwa, lakini hakuna uboreshaji uliothibitishwa katika kiashiria cha mwendelezo kilichochunguzwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mpango rasmi si ushahidi wa kutosha wa utekelezaji.",
+            "Matokeo yasiyobadilika ya utendaji hayaondoi uwezekano wa mabadiliko ya upangaji rasmi.",
+            "Mabadiliko ya kihistoria ya taasisi na mwendelezo halisi wa huduma ni maswali tofauti ya kiempiria."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_omsorg_comparison_03",
+          "prompt": "Utafiti wa kihistoria wa huduma unawezaje kuchunguza kama mgawanyo mpya wa wajibu kati ya idara ulileta utunzaji wenye mwendelezo zaidi?",
+          "options": [
+            "Unganisha nyaraka za upangaji zenye tarehe na uhamishaji halisi, kukatika kwa ufuatiliaji na uzoefu wa wagonjwa wa wakati huo, na tathmini mabadiliko ya utaratibu wa kurekodi.",
+            "Tumia idadi ya maagizo mapya ya kiutawala kama kipimo cha moja kwa moja cha uzoefu wa wagonjwa.",
+            "Linganisha kuridhika kwa leo na malengo ya kihistoria ya mageuzi bila data za utendaji wa awali."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Muundo wa utafiti unaunganisha mabadiliko ya taasisi na utekelezaji uliorekodiwa pamoja na utunzaji kama ulivyopitiwa na watu.",
+            "Maagizo ya kiutawala pekee hayapimi ubora au hisia ya mwendelezo.",
+            "Vipindi tofauti vya muda vinahitaji vyanzo vinavyohusika na vinavyoweza kulinganishwa."
+          ],
+          "source_module_id": "fordypning_omsorg",
+          "target_theory": "psykiatri_institusjonshistorie",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
