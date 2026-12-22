@@ -8661,6 +8661,591 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_tvangskontroll",
+      "chapter": "traume-krise-resiliens-og-omsorg",
+      "theory": "vold_belastning_tvangskontroll",
+      "title": "Ukatili, uhuru wa kutenda na mzigo unaoendelea",
+      "goal": "Kuelewa umuhimu wa mifumo iliyothibitishwa na kutofautisha utafiti na tathmini ya kitabibu au ya kisheria.",
+      "case": "Kikundi cha wataalamu kilichobuniwa kinachunguza maelezo ya vitisho vinavyojirudia, kutengwa na mabadiliko ya upatikanaji wa msaada kabla na baada ya kuvunjika kwa uhusiano wa wenzi.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Mtazamo unaozingatia mifumo unaweza kufafanua nini?",
+          "options": [
+            "Kwamba mzigo daima hukoma uhusiano unapovunjika.",
+            "Jinsi matendo yanayojirudia yanavyoweza kupunguza uhuru wa kutenda kwa muda.",
+            "Kwamba mwitikio mmoja unathibitisha matukio yote."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mzigo unaweza kuendelea baada ya kuvunjika kwa uhusiano.",
+            "Mifumo na mabadiliko kwa muda ni muhimu katika maudhui ya moduli.",
+            "Miitikio pekee haithibitishi matukio mahususi."
+          ]
+        },
+        {
+          "prompt": "Ni taarifa gani zinazohusika katika utafiti?",
+          "options": [
+            "Dhana kuhusu nia zilizofichika pekee.",
+            "Taswira ya hisia katika wakati mmoja pekee.",
+            "Matukio yaliyothibitishwa, usalama, hali za maisha na upatikanaji wa msaada."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Nia haipaswi kukisiwa kutokana na lebo.",
+            "Uangalizi mmoja haujumuishi mfumo unaoendelea.",
+            "Vyanzo kadhaa vinaweza kufafanua mzigo na ulinzi."
+          ]
+        },
+        {
+          "prompt": "Ni mpaka gani muhimu wa dhana hii ya kufundishia?",
+          "options": [
+            "Haichukui nafasi ya tathmini ya kisheria, uchunguzi wa kitabibu au ulinzi.",
+            "Inatoa hukumu tayari katika kila hali.",
+            "Inaamua utambuzi wa kitabibu moja kwa moja."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Dhana ya kitaaluma, tathmini ya ushahidi na msaada vina kazi tofauti.",
+            "Muundo wa jumla hauamui kisa mahususi.",
+            "Tathmini ya kitabibu inahitaji msingi mwingine."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Mzigo kama mfumo unaoendelea kwa muda",
+            "paragraphs": [
+              "Udhibiti wa kulazimisha (coercive control) ni mtazamo kuhusu matendo ya kudhibiti yanayojirudia na vikwazo vya uhuru wa mtu mwingine wa kutenda. Unaelekeza umakini kwenye uhusiano kati ya matukio, upatikanaji wa rasilimali na uwezekano wa kufanya maamuzi kwa kujitegemea, si majeraha ya pekee yanayoonekana tu.",
+              "Kazi ya Stark ya kuendeleza dhana hii inaunganisha uchanganuzi wa kiempiria na wa kinadharia. Ni muhimu kutenganisha wajibu wa matendo yenye madhara na miitikio ya mtu aliyeathiriwa, ambayo inaweza kutofautiana sana kati ya watu na hali."
+            ]
+          },
+          {
+            "title": "Ushahidi na hali za usalama",
+            "paragraphs": [
+              "Utafiti unaweza kuchunguza matukio yaliyothibitishwa kwa muda, mabadiliko ya usalama wa vitendo na upatikanaji wa msaada kama mambo tofauti. Utafiti wa ukatili unaoendelea baada ya kutengana unachunguza kwa nini kuvunjika rasmi kwa uhusiano wa wenzi hakumaanishi lazima kwamba mzigo umekoma.",
+              "Miitikio ya kisaikolojia pekee haitoi msingi wa kubaini matukio ambayo mtu amepitia. Data za utafiti zinapaswa kutathminiwa kwa kuzingatia ubora wa vyanzo, mpangilio wa matukio kwa muda na maelezo mbadala."
+            ]
+          },
+          {
+            "title": "Kutoka maelezo ya mtu binafsi hadi mtazamo wa huduma",
+            "paragraphs": [
+              "Katika mfano wa huduma uliobuniwa, tunaweza kuchunguza kama huduma za msaada zinapatikana kwa kweli, kama rasilimali zinazohitajika zipo na kama uhuru wa kutenda wa mtu aliyeathiriwa unalindwa. Mawasiliano yaliyorekodiwa na huduma si sawa na usalama uliothibitishwa.",
+              "Eleza taarifa ambazo mtafiti anahitaji ili kutathmini huduma hiyo ya msaada. Mafundisho haya hayapaswi kuchukua nafasi ya tathmini ya usalama, uchunguzi wa matukio au tathmini ya kisheria ya ushahidi katika hali halisi."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://academic.oup.com/book/54159",
+          "https://www.nkvts.no/vitenskapelig-artikkel/fortsettelsesvold-etter-samlivsbrudd-konsekvenser-for-modres-helse-og-livskvalitet/",
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-in-emergencies",
+          "https://www.nkvts.no/tv/traumer-og-posttraumatisk-stresslidelse/"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "stressvurdering",
+        "shared": "Mitazamo yote miwili inaelekeza umakini kwenye mizigo na fursa za kutenda, na inaweza kutumiwa kuchunguza umuhimu wa hali za nje.",
+        "difference": "Tathmini ya msongo inachunguza, miongoni mwa mambo mengine, jinsi mahitaji na rasilimali zinavyotambuliwa. Mtazamo wa udhibiti wa kulazimisha unachanganua mifumo iliyothibitishwa ya matendo yenye madhara, vikwazo na wajibu wa anayeyatenda.",
+        "synthesis": "Utafiti unaweza kuchunguza jinsi mabadiliko ya upatikanaji halisi wa msaada na rasilimali yanavyohusiana na fursa za kutenda ambazo mtu anaona anazo. Mabadiliko ya uzoefu hayawezi kamwe kuchukua nafasi ya tathmini ya usalama halisi au wajibu.",
+        "question": "Tathmini ya huduma iliyobuniwa inaonyesha kwamba mshiriki anaripoti msongo mdogo. Je, huu ni ushahidi kwamba matendo ya kudhibiti yamekoma?",
+        "model_answer": "Hapana. Mzigo unaohisiwa na matendo yaliyothibitishwa yanapaswa kuchunguzwa kando. Usalama halisi na upatikanaji wa msaada ni masuala tofauti; vipimo vya kisaikolojia haviamui wajibu au masuala ya kisheria."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Mzigo na ushahidi",
+        "stages": [
+          {
+            "evidence": "Tathmini ya huduma iliyobuniwa inachunguza matendo ya kudhibiti yaliyoripotiwa na upatikanaji wa msaada kabla na baada ya kuvunjika kwa uhusiano.",
+            "prompt": "Ni mambo gani yanayopaswa kutenganishwa katika uchanganuzi?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Kiwango cha wasiwasi unaoonekana pekee.",
+                "feedback": "Wasiwasi unaoonekana unaweza kuwa na maelezo mengi na hauthibitishi matendo hayo."
+              },
+              {
+                "label": "Matendo yaliyothibitishwa, usalama halisi na mzigo unaohisiwa.",
+                "feedback": "Hili linahifadhi tofauti kati ya hali za nje, uzoefu na wajibu."
+              },
+              {
+                "label": "Ikiwa mtu anaonyesha mwitikio unaofaa.",
+                "feedback": "Hakuna mwitikio wa lazima unaoamua kama mzigo umetokea."
+              }
+            ]
+          },
+          {
+            "evidence": "Baada ya kipindi fulani, msongo mdogo unaripotiwa, lakini taarifa za usalama hazijakamilika.",
+            "prompt": "Ni hitimisho gani linalofaa kitaaluma?",
+            "best": 2,
+            "options": [
+              {
+                "label": "Matendo ya kudhibiti bila shaka yamekoma.",
+                "feedback": "Msongo mdogo hautoi ushahidi wa kutosha wa mabadiliko ya usalama halisi."
+              },
+              {
+                "label": "Kwa hiyo taarifa za awali za mtu huyo hazikuwa sahihi.",
+                "feedback": "Mabadiliko ya mzigo hayakanushi uzoefu au matukio ya awali."
+              },
+              {
+                "label": "Ripoti mabadiliko ya msongo na eleza kwamba usalama halisi bado haujafafanuliwa.",
+                "feedback": "Hili linatofautisha matokeo na ushahidi na kuepuka hitimisho la kitabibu au kisheria."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Ni matendo gani yaliyothibitishwa, na ni maelezo gani yanahusu miitikio?",
+          "Ni taarifa gani kuhusu usalama halisi na uhuru wa kutenda zinazokosekana?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_tvangskontroll_transfer_01",
+          "prompt": "Katika data za utafiti zilizobuniwa kuna vikwazo kadhaa vilivyothibitishwa vya uhuru wa mtu wa kutenda kwa muda. Uchanganuzi wa mifumo unaweza kufafanua nini?",
+          "options": [
+            "Jinsi matendo yanayojirudia na hali zinavyoweza kupunguza uhuru wa kutenda.",
+            "Uamuzi wa kisheria bila tathmini zaidi.",
+            "Utambuzi wa kitabibu unaotegemea orodha ya matukio pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Sahihi. Jinsi matendo yanayojirudia na hali zinavyoweza kupunguza uhuru wa kutenda. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza jinsi matendo yanayojirudia na hali zinavyoweza kupunguza uhuru wa kutenda.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza jinsi matendo yanayojirudia na hali zinavyoweza kupunguza uhuru wa kutenda."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_transfer_02",
+          "prompt": "Data za huduma zilizobuniwa zinarekodi kuvunjika kwa uhusiano wa wenzi, lakini zina taarifa chache kuhusu vikwazo vya baadaye vya kupata rasilimali. Mtafiti anapaswa kuchunguza nini?",
+          "options": [
+            "Kutumia tarehe ya kuvunjika kwa uhusiano kama kipimo cha kutosha kwamba mzigo umekoma.",
+            "Mabadiliko yaliyothibitishwa ya uhuru wa kutenda, upatikanaji wa rasilimali na usalama wa vitendo baada ya kuvunjika kwa uhusiano.",
+            "Kutoa hitimisho la kisheria kuhusu mtu fulani kwa kutegemea tarehe iliyorekodiwa pekee."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Tarehe ya kuvunjika kwa uhusiano haithibitishi hali ya baadaye.",
+            "Kuvunjika rasmi kwa uhusiano na kukoma halisi kwa vikwazo vinapaswa kuchunguzwa kando.",
+            "Rekodi ya utafiti yenye upeo mdogo haitoi yenyewe tathmini ya kisheria."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_tvangskontroll_critical_01",
+          "prompt": "Utafiti una rekodi za matukio ya pekee tu na unataka kuchunguza vikwazo vinavyoendelea vya uhuru wa kutenda. Ni nini hasa kinachokosekana?",
+          "options": [
+            "Idadi kubwa zaidi ya rekodi za matukio ya pekee bila mpangilio wa muda au muktadha.",
+            "Taarifa kuhusu mifumo kwa muda, uhusiano kati ya matukio, matokeo na upatikanaji wa msaada.",
+            "Tathmini ya haiba inayotegemea kundi ambalo matukio yaliwekwa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Uchanganuzi wa mifumo unahitaji ushahidi wa muda na muktadha; hauamui masuala ya kitabibu au kisheria.",
+            "Uchanganuzi wa mifumo unahitaji ushahidi wa muda na muktadha; hauamui masuala ya kitabibu au kisheria.",
+            "Fikiria tena mipaka ya utafiti. Uchanganuzi wa mifumo unahitaji ushahidi wa muda na muktadha; hauamui masuala ya kitabibu au kisheria."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_02",
+          "prompt": "Ripoti ya utafiti inabaini miitikio ya msongo kwa washiriki, lakini haina taarifa kuhusu matukio waliyopitia. Ni nini ambacho ripoti haiwezi kubaini peke yake?",
+          "options": [
+            "Matendo mahususi ya kudhibiti au yenye madhara ambayo kila mtu amepitia.",
+            "Kwamba washiriki waliripoti miitikio katika uchunguzi.",
+            "Kwamba miitikio inaweza kuwa muhimu kama data tofauti za utafiti."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Miitikio si ushahidi wa uhakika wa matukio fulani; taarifa za matukio na ubora wa vyanzo vinapaswa kutathminiwa.",
+            "Miitikio iliyoripotiwa ni mambo yaliyotajwa kuwa yameonekana.",
+            "Miitikio inaweza kuwa muhimu bila kuthibitisha mfululizo wa matukio."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_critical_03",
+          "prompt": "Huduma ya msaada inarekodi ongezeko la mawasiliano na kundi lililoathiriwa. Ni nini kinachopaswa kuchunguzwa ili kutathmini kama huduma inaimarisha uhuru wa kutenda?",
+          "options": [
+            "Idadi ya mawasiliano kama kipimo pekee cha uhuru wa kutenda.",
+            "Upatikanaji halisi wa rasilimali, hisia ya uhuru wa kuchagua na usalama wa vitendo kama matokeo tofauti.",
+            "Ikiwa washiriki wote wana miitikio sawa ya kihisia."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Mawasiliano yanaweza kuongezeka bila vikwazo vya vitendo kukoma.",
+            "Mawasiliano yaliyorekodiwa ni kipimo cha shughuli, si ushahidi wa kutosha wa mabadiliko ya uhuru wa kutenda.",
+            "Miitikio ya watu binafsi inaweza kutofautiana bila kuamua ubora wa hatua ya msaada."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_tvangskontroll_comparison_01",
+          "prompt": "Katika utafiti wa huduma uliobuniwa, upatikanaji wa msaada wa vitendo unaongezeka, na washiriki wanaona kuwa wana fursa zaidi za kutenda. Ni masuala gani yanayopaswa kutenganishwa?",
+          "options": [
+            "Tathmini ya msongo inaweza kufafanua mahitaji na rasilimali zinavyotambuliwa, ilhali mtazamo wa udhibiti wa kulazimisha unachunguza vikwazo vilivyothibitishwa na wajibu wa matendo yenye madhara.",
+            "Uzoefu ulioimarika unathibitisha peke yake kwamba matendo yote ya kudhibiti yamekoma.",
+            "Tathmini ya msongo inaweza kutumiwa kuamua nani anawajibika kwa matendo yenye madhara."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uzoefu, uhuru halisi wa kutenda na matukio yaliyothibitishwa vinahitaji taarifa tofauti.",
+            "Uzoefu ulioimarika pekee si ushahidi wa usalama halisi.",
+            "Muundo wa kisaikolojia hauamui wajibu au masuala ya kisheria."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_02",
+          "prompt": "Katika tathmini ya huduma iliyobuniwa, washiriki wanaripoti msongo mdogo, lakini ushahidi huru hauonyeshi mabadiliko dhahiri katika vikwazo vya uhuru wa kutenda vilivyochunguzwa. Ni hitimisho gani linalofaa?",
+          "options": [
+            "Msongo mdogo unaonyesha kwamba matendo ya kudhibiti yamekoma.",
+            "Kutokuwepo kwa mabadiliko ya vikwazo kunaonyesha kwamba taarifa za mabadiliko ya msongo lazima ziwe si sahihi.",
+            "Uzoefu wa mzigo uliopimwa umebadilika bila mabadiliko yanayolingana kuthibitishwa katika vikwazo vilivyorekodiwa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mabadiliko ya kisaikolojia hayawezi kuchukua nafasi ya tathmini ya matendo halisi au usalama.",
+            "Uzoefu na hali za nje si lazima zibadilike sambamba.",
+            "Tathmini ya msongo na ushahidi wa matendo yenye madhara hufafanua masuala tofauti."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_tvangskontroll_comparison_03",
+          "prompt": "Mtafiti anachunguza huduma ya msaada iliyobuniwa inayolenga kuongeza uhuru halisi wa washiriki wa kutenda. Tathmini ya msongo na mtazamo wa udhibiti wa kulazimisha vinawezaje kuunganishwa bila kuhamisha wajibu?",
+          "options": [
+            "Chunguza kando vikwazo vilivyothibitishwa, upatikanaji halisi wa rasilimali na fursa za kutenda ambazo washiriki wanaona wanazo, kwa mbinu zinazozingatia maadili.",
+            "Tumia hisia za washiriki kuhusu uwezo wao wa kukabiliana na hali kama kipimo cha wajibu wa matendo yenye madhara.",
+            "Fasiri kupungua kwa msongo kama ushahidi wa kutosha wa usalama."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Mitazamo hii inaweza kufafanua uhusiano kati ya hali za nje na uzoefu bila kumfanya aliyeathiriwa kuwajibika kwa matendo ya wengine.",
+            "Wajibu wa matendo yenye madhara hauwezi kuamuliwa kwa tathmini ya aliyeathiriwa kuhusu uwezo wake wa kukabiliana na hali.",
+            "Mzigo unaohisiwa si kipimo kamili cha usalama."
+          ],
+          "source_module_id": "fordypning_tvangskontroll",
+          "target_theory": "stressvurdering",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    },
+    {
+      "id": "fordypning_kognitiv_terapi",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kognitiv_terapi",
+      "title": "Tiba ya utambuzi: muundo, mbinu na athari",
+      "goal": "Kutofautisha miundo ya kiutambuzi ya kueleza matukio, mbinu za kitabibu na ushahidi wa athari.",
+      "case": "Kikundi cha wataalamu kilichobuniwa kinalinganisha maelezo ya tiba ya utambuzi na utafiti wa matibabu pamoja na mapitio ya tafiti.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Muundo wa kiutambuzi unachunguza nini?",
+          "options": [
+            "Fiziolojia pekee bila uhusiano na matendo.",
+            "Aina isiyobadilika ya haiba.",
+            "Uhusiano kati ya ufasiri, mawazo, hisia na matendo."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Muundo huo unalenga michakato kadhaa inayohusiana.",
+            "Si mgawanyo wa watu katika aina.",
+            "Mwingiliano kati ya michakato hii ni jambo kuu."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachopaswa kuzingatiwa katika tathmini ya athari?",
+          "options": [
+            "Swali la utafiti, mbinu na kundi la kulinganisha.",
+            "Jina la matibabu pekee.",
+            "Dhana kwamba wote wana miitikio sawa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Tafiti za athari zinapaswa kufasiriwa kwa kuzingatia muundo wa utafiti na washiriki.",
+            "Jina la mbinu halitoi ukubwa wa athari.",
+            "Matokeo yanaweza kutofautiana kati ya hali na makundi."
+          ]
+        },
+        {
+          "prompt": "Matokeo chanya ya matibabu hayathibitishi nini peke yake?",
+          "options": [
+            "Kwamba matokeo yanaweza kuchunguzwa.",
+            "Kwamba mabadiliko ya mawazo yalikuwa sababu pekee ya mabadiliko hayo.",
+            "Kwamba mbinu ya utafiti ina umuhimu."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Matokeo ndiyo mojawapo ya mambo ambayo utafiti unaweza kurekodi.",
+            "Athari na utaratibu unaozisababisha ni maswali tofauti ya utafiti.",
+            "Mbinu ina umuhimu katika ufasiri."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Kutoka uangalizi wa kitabibu hadi muundo",
+            "paragraphs": [
+              "Utafiti wa awali wa kitabibu wa Beck ulieleza maudhui ya mawazo ya wagonjwa wenye unyogovu na kupendekeza mahusiano kati ya kujitathmini, ufasiri na hisia. Ellis aliendeleza mkabala wake ambao ufasiri na tathmini ya matukio vilikuwa na nafasi kuu.",
+              "Muundo wa kiutambuzi ni njia ya kuunda maelezo ya taratibu zinazowezekana. Hausemi kwamba hisia ngumu daima zinatokana na mawazo yasiyo sahihi, au kwamba hali za kibaolojia na kijamii zinaweza kuachwa katika uchanganuzi wa kitaaluma."
+            ]
+          },
+          {
+            "title": "Tofauti kati ya muundo na mbinu",
+            "paragraphs": [
+              "Tiba ya utambuzi na tabia (CBT) inajumuisha mbinu mbalimbali za matibabu zenye vipengele vya kiutambuzi na kitabia. Mfano wa kufundishia uliobuniwa unaweza kuonyesha jinsi hali inavyoweza kufasiriwa kwa njia mbalimbali, bila mwanafunzi kuamua matibabu ambayo mtu halisi anahitaji.",
+              "Utafiti wa kihistoria wa uangalizi wa maudhui ya mawazo unajibu maswali tofauti na jaribio ambalo washiriki wanagawanywa katika hali mbalimbali za matibabu. Jaribio hilo linaweza kuchunguza tofauti za matokeo, lakini si lazima lieleze utaratibu unaosababisha tofauti yoyote."
+            ]
+          },
+          {
+            "title": "Utafiti wa matibabu unaweza kuonyesha nini?",
+            "paragraphs": [
+              "Mapitio ya kimfumo, kama uchanganuzi wa Cuijpers na wenzake kuhusu CBT kwa unyogovu, yanaunganisha majaribio yaliyofanywa chini ya hali mbalimbali. Ili kuelewa matokeo, ni lazima kutathmini, miongoni mwa mambo mengine, kundi la kulinganisha, tofauti kati ya tafiti na hatari ya upendeleo wa kimfumo.",
+              "Kuimarika baada ya matibabu hakuthibitishi kwenyewe kwamba mabadiliko ya mawazo yalitangulia mabadiliko ya hisia. Unda swali la utafiti kuhusu mpangilio wa mabadiliko hayo kwa muda, na ulitofautishe na swali kuhusu athari ya jumla ya matibabu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery/9781572305823/prior-editions",
+          "https://pubmed.ncbi.nlm.nih.gov/36640411/",
+          "https://pubmed.ncbi.nlm.nih.gov/14045261/",
+          "https://doi.org/10.1080/00221309.1958.9710170",
+          "https://www.sciencedirect.com/science/article/pii/0165032781900240"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "psykoanalyse",
+        "shared": "Mikabala yote miwili imeendeleza miundo ya maelezo na mbinu za matibabu zinazoweza kuchunguzwa kitaaluma. Matibabu ya kisasa ya kiutambuzi na ya kisaikodinamikia yana programu zake za utafiti wa kiempiria.",
+        "difference": "Tiba ya utambuzi inachunguza, miongoni mwa mambo mengine, ufasiri, maudhui ya mawazo na tabia. Mikabala ya kisaikodinamikia inachunguza, miongoni mwa mambo mengine, mifumo ya mahusiano na uchakataji wa hisia. Nadharia za kihistoria za Freud si sawa na matibabu ya kisasa ya kisaikodinamikia.",
+        "synthesis": "Utafiti wa matibabu unaweza kuchunguza matokeo ya mikabala yote miwili, ilhali tafiti za taratibu za athari zinapaswa kupima mabadiliko ya michakato inayopendekezwa na kila muundo. Athari sawa haimaanishi taratibu zinazofanana.",
+        "question": "Makundi mawili ya matibabu yanaonyesha kuimarika kwa kiwango kinacholingana. Je, kwa hiyo mtafiti amethibitisha miundo yote miwili ya kisababishi, ya kiutambuzi na ya uchanganuzi wa kina wa nafsi?",
+        "model_answer": "Hapana. Matokeo yanahusu vipimo vya matokeo chini ya hali za utafiti. Kupima taratibu za athari kunahitaji vipimo maalumu, mpangilio wa matukio kwa muda na tathmini ya maelezo pinzani."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Athari au utaratibu unaoisababisha?",
+        "stages": [
+          {
+            "evidence": "Jaribio lililodhibitiwa na kubuniwa linabaini matokeo bora katika kundi la matibabu ya kiutambuzi kuliko kundi la udhibiti.",
+            "prompt": "Ni swali gani ambalo bado halijajibiwa?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Ikiwa utaratibu wa kiutambuzi uliopendekezwa unaeleza mabadiliko.",
+                "feedback": "Athari katika tokeo moja haithibitishi moja kwa moja utaratibu wa kinadharia."
+              },
+              {
+                "label": "Ikiwa utafiti ulikuwa na kundi la udhibiti.",
+                "feedback": "Hali ya udhibiti tayari imetajwa katika muundo wa utafiti uliobuniwa."
+              },
+              {
+                "label": "Ikiwa matibabu hayo yanafanana kabisa na tiba nyingine zote.",
+                "feedback": "Hilo si swali linalofaa linalotokana na matokeo hayo."
+              }
+            ]
+          },
+          {
+            "evidence": "Maudhui ya mawazo na hali ya hisia vinabadilika karibu wakati mmoja.",
+            "prompt": "Utaratibu unaosababisha mabadiliko unaweza kuchunguzwaje zaidi?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Dhani kwamba mawazo lazima yalibadilika kwanza.",
+                "feedback": "Vipimo vya wakati mmoja havithibitishi mpangilio huo wa muda."
+              },
+              {
+                "label": "Pima michakato yote miwili mara kadhaa na tathmini maelezo mbadala.",
+                "feedback": "Hilo linaweza kufafanua mpangilio wa muda bila kuthibitisha sababu peke yake."
+              },
+              {
+                "label": "Tangaza kwamba utafiti wote wa athari hauna umuhimu.",
+                "feedback": "Utafiti wa taratibu na utafiti wa athari hujibu maswali tofauti yenye umuhimu."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Kuna tofauti gani kati ya hali, ufasiri na mwitikio unaoonekana?",
+          "Ni nini kisichoweza kubainishwa kuhusu sababu au athari ya matibabu kutokana na dondoo hili?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_01",
+          "prompt": "Utafiti unabaini kuimarika baada ya matibabu yenye mwelekeo wa kiutambuzi. Ni nini kinachohitajika kuchunguza kwa nini mabadiliko yalitokea?",
+          "options": [
+            "Dhani kwamba mabadiliko ya mawazo lazima yalikuwa sababu pekee.",
+            "Nadharia tete mahususi kuhusu michakato na data zinazoweza kutofautisha taratibu zinazowezekana.",
+            "Tumia matokeo chanya kama ushahidi wa kila dai la muundo."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Nadharia tete kuhusu michakato na data zinazotofautisha taratibu zinazowezekana zinahitajika.",
+            "Sahihi. Nadharia tete kuhusu michakato na data zinazotofautisha taratibu zinazowezekana zinahitajika. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Nadharia tete kuhusu michakato na data zinazotofautisha taratibu zinazowezekana zinahitajika."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_transfer_02",
+          "prompt": "Tafiti mbili za tiba ya utambuzi na tabia zinalinganisha tiba hiyo na orodha ya wanaosubiri matibabu na matibabu mengine yanayotolewa, kwa mtiririko huo. Ni nini muhimu wakati wa kuunganisha matokeo?",
+          "options": [
+            "Dhani kwamba tafiti zote mbili zinapima tofauti ileile hasa.",
+            "Chagua utafiti wenye kuimarika zaidi na uache mwingine bila sababu.",
+            "Tathmini hali za kulinganisha na hatari ya upendeleo wa kimfumo kabla ya kufasiri athari kwa pamoja."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Orodha ya wanaosubiri na matibabu yanayotolewa hutoa ulinganisho tofauti.",
+            "Kuacha baadhi ya tafiti kwa kuchagua kunaweza kutoa hitimisho lenye upendeleo.",
+            "Athari hutegemea hali za kulinganisha, ambazo zinaweza kutoa maswali tofauti ya utafiti."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_critical_01",
+          "prompt": "Matibabu mawili yanatoa matokeo sawa katika jaribio lililodhibitiwa, lakini nadharia zinaeleza taratibu tofauti za athari. Ni nini kinachopaswa kuchunguzwa zaidi?",
+          "options": [
+            "Chagua utaratibu wa matibabu yaliyoendelezwa kwanza.",
+            "Hitimisha kwamba kwa hiyo nadharia hizo mbili lazima zieleze utaratibu uleule hasa.",
+            "Vipimo vya michakato na utabiri unaoweza kutofautisha taratibu, pamoja na hali zinazofaa za udhibiti."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Matokeo sawa ya matibabu si lazima yatofautishe taratibu pinzani za maelezo.",
+            "Fikiria tena mipaka ya utafiti. Matokeo sawa ya matibabu si lazima yatofautishe taratibu pinzani za maelezo.",
+            "Matokeo sawa ya matibabu si lazima yatofautishe taratibu pinzani za maelezo."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_02",
+          "prompt": "Jaribio linabaini kwamba mabadiliko ya mawazo na hisia yaliyopimwa mwishoni yanabadilika pamoja. Watafiti wanadai kwamba mabadiliko ya mawazo yalitokea kwanza. Ni data gani zinazokosekana?",
+          "options": [
+            "Idadi kubwa zaidi ya maswali mwishoni kama nyongeza pekee.",
+            "Maelezo mapya ya muundo wa kiutambuzi bila vipimo wakati wa mchakato.",
+            "Vipimo vinavyorudiwa vinavyoweza kufafanua mpangilio wa matukio na maelezo mbadala ya mabadiliko."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Vipimo zaidi vya mwisho si lazima vitoe taarifa kuhusu muda.",
+            "Dhana ya kinadharia haiwezi kuchukua nafasi ya uangalizi wa mchakato.",
+            "Vipimo vya mwisho vya wakati mmoja haviamui ni mabadiliko gani yaliyotokea kwanza."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_critical_03",
+          "prompt": "Mapitio ya kimfumo yanabaini faida ya wastani ya matibabu, lakini majaribio yana viwango tofauti vya hatari ya upendeleo wa kimfumo. Ni nini kinachoimarisha ufasiri?",
+          "options": [
+            "Chunguza kama matokeo yanabaki thabiti wakati ubora wa tafiti na hali za kulinganisha zinazingatiwa katika uchanganuzi.",
+            "Peana uzito sawa wa ushahidi kwa tafiti zote bila kujali muundo wake.",
+            "Fasiri wastani kama utabiri wa uhakika wa matokeo ya matibabu kwa mtu binafsi."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Uchanganuzi wa uthabiti unaweza kufafanua jinsi matokeo yanavyotegemea sifa za tafiti.",
+            "Miundo tofauti ya utafiti inaweza kutoa viwango tofauti vya kuaminika kwa makadirio ya athari.",
+            "Athari ya wastani haiamui matokeo ya mtu binafsi."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_01",
+          "prompt": "Matibabu mawili yanatoa matokeo yaliyopimwa yanayoweza kulinganishwa. Moja lina mwelekeo wa kiutambuzi, jingine wa kisaikodinamikia. Ni nini kinachohitajika kulinganisha taratibu zinazowezekana za athari?",
+          "options": [
+            "Chukulia matokeo sawa kama ushahidi kwamba taratibu za kinadharia zinafanana kabisa.",
+            "Chunguza michakato inayopendekezwa na kila muundo kwa vipimo vyake na mpangilio unaofaa wa muda, kando na ulinganisho wa matokeo ya jumla.",
+            "Fasiri matokeo kama uthibitisho wa nadharia tete zote za kihistoria za uchanganuzi wa kina wa nafsi."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Matokeo sawa yanaweza kutokea kupitia michakato tofauti.",
+            "Matokeo ya matibabu na taratibu zake ni maswali tofauti ya kiempiria.",
+            "Matibabu ya kisasa ya kisaikodinamikia si sawa na nadharia tete zote za kihistoria."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_02",
+          "prompt": "Katika jaribio la matibabu la kudhaniwa, makundi yanaonyesha mabadiliko yanayofanana ya dalili, lakini kundi lenye mwelekeo wa kiutambuzi linabadilika zaidi katika kipimo fulani cha mawazo kuliko kundi lenye mwelekeo wa kisaikodinamikia. Mfumo huu unaonyesha nini?",
+          "options": [
+            "Kipimo cha mawazo kinathibitisha kwamba matibabu yenye mwelekeo wa kiutambuzi pekee yanafanya kazi.",
+            "Kuna tofauti katika matokeo yaliyopimwa ya mawazo bila tofauti inayolingana kuthibitishwa katika matokeo ya dalili; taratibu za kisababishi hazijaamuliwa kwa jambo hilo.",
+            "Matokeo sawa ya dalili yanaonyesha kwamba michakato yote iliyopimwa lazima ifanane."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Data za dalili hazitoi msingi wa tofauti hii katika athari ya jumla.",
+            "Vipimo vya michakato na matokeo ya matibabu vinaweza kutofautiana na vinapaswa kuchanganuliwa kando.",
+            "Matokeo sawa yanaweza kuendana na michakato tofauti."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kognitiv_terapi_comparison_03",
+          "prompt": "Utafiti wa taratibu za athari unawezaje kuchunguza kama mabadiliko ya ufasiri na mifumo ya mahusiano yote yanaweza kuchangia kuimarika katika mikabala mbalimbali ya matibabu?",
+          "options": [
+            "Pima matokeo ya mwisho pekee na bainisha utaratibu kulingana na jina la matibabu.",
+            "Dhani mapema kwamba kila mchakato hutokea katika mkabala mmoja tu wa matibabu.",
+            "Pima michakato iliyofafanuliwa kwa uwazi na matokeo mara kadhaa katika makundi yote mawili ya matibabu, kisha pima mpangilio wa muda na taratibu mbadala."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Matokeo ya mwisho pekee hayatambui utaratibu wa athari.",
+            "Mchakato unaweza kutokea katika mikabala mbalimbali ya matibabu.",
+            "Muunganiko huu unawezesha kuchunguza kiempiria michakato inayoweza kufanana au kutofautiana."
+          ],
+          "source_module_id": "fordypning_kognitiv_terapi",
+          "target_theory": "psykoanalyse",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
