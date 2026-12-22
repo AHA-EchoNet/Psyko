@@ -9830,6 +9830,299 @@
           "editorial_state": "draft_not_independently_reviewed"
         }
       ]
+    },
+    {
+      "id": "fordypning_kriseintervensjon",
+      "chapter": "psykisk-helse-institusjoner-og-behandling",
+      "theory": "kriseintervensjon_historie",
+      "title": "Uingiliaji kati wakati wa majanga na uendelezaji wa huduma",
+      "goal": "Kutofautisha miundo ya kihistoria kuhusu majanga, mapendekezo na tafiti za athari za huduma.",
+      "case": "Kikundi cha watafiti kilichobuniwa kinasoma maandishi ya kihistoria kuhusu majanga, mwongozo wa kisasa wa huduma na tathmini za ufuatiliaji.",
+      "level": "advanced",
+      "questions": [
+        {
+          "prompt": "Msaada wakati wa majanga unajumuisha nini kulingana na maudhui ya moduli?",
+          "options": [
+            "Mbinu moja mahususi ya mazungumzo pekee.",
+            "Kurekodi mawasiliano pekee.",
+            "Msaada wa vitendo, tathmini ya kitaaluma na ufuatiliaji wa baadaye."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Msaada wakati wa majanga unaweza kuwa na vipengele kadhaa.",
+            "Kurekodi mawasiliano ni aina moja tu ya taarifa inayowezekana.",
+            "Vipengele hivyo vitatu vinaweza kuwa muhimu na vinapaswa kueleweka katika muktadha wake."
+          ]
+        },
+        {
+          "prompt": "Ni nini kinachopaswa kuchunguzwa ili kueleza athari za huduma?",
+          "options": [
+            "Utendaji unaohusika na matokeo katika tafiti maalumu.",
+            "Umri wa muundo wa kihistoria pekee.",
+            "Ikiwa mwongozo umechapishwa pekee."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Athari za huduma zinahitaji ushahidi unaofaa.",
+            "Asili ya kihistoria haibainishi athari.",
+            "Mwongozo unaeleza mapendekezo, si matokeo yaliyothibitishwa moja kwa moja."
+          ]
+        },
+        {
+          "prompt": "Ni mpaka gani muhimu?",
+          "options": [
+            "Majanga yote hufuata mchakato uleule.",
+            "Janga lenyewe si utambuzi wa kitabibu, na mawasiliano hayathibitishi kwamba mahitaji yametimizwa.",
+            "Ombi la msaada lililorekodiwa linaonyesha kwamba msaada wote umekamilika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hakuna muundo mmoja unaoeleza majanga yote.",
+            "Dhana ya kitaaluma na mawasiliano yaliyorekodiwa vina upeo wenye mipaka.",
+            "Mahitaji ya baadaye na ufuatiliaji halisi vinapaswa kuchunguzwa."
+          ]
+        }
+      ],
+      "lesson": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "sections": [
+          {
+            "title": "Msaada wakati wa majanga kama sehemu ya historia ya taaluma na huduma",
+            "paragraphs": [
+              "Uingiliaji kati wakati wa majanga unamaanisha aina mbalimbali za msaada unaolingana na hali, si utambuzi mmoja maalumu wa kitabibu au aina moja ya matibabu. Uchunguzi wa kitabibu wa Lindemann kuhusu huzuni ya kufiwa na mtazamo wa Caplan kuhusu kinga vilichangia maswali tofauti kuhusu mizigo na mifumo ya msaada inayopatikana.",
+              "Miongozo ya baadaye na usanisi wa tafiti unaelekeza umakini kwenye msaada wa vitendo, usalama na uratibu, miongoni mwa mambo mengine. Ni lazima kutofautisha mikabala ya kihistoria ya kitaaluma na ushahidi wa athari za huduma mahususi za kisasa."
+            ]
+          },
+          {
+            "title": "Misingi tofauti ya maarifa",
+            "paragraphs": [
+              "Uangalizi wa kitabibu unaweza kutoa nadharia tete kuhusu uzoefu na mahitaji, ilhali usanisi wa tafiti unalinganisha matokeo kutoka tafiti kadhaa. Mwongozo wa kitaaluma unaeleza mifumo inayopendekezwa na unaweza kutegemea utafiti na makubaliano ya wataalamu, lakini wenyewe si jaribio lililodhibitiwa la athari.",
+              "Katika jamii ya eneo iliyobuniwa, mtafiti anaweza kuchunguza kama msaada ulipatikana, kama washiriki waliweza kushiriki katika maamuzi na kama ufuatiliaji wa baadaye ulifanyika kweli. Mawasiliano yaliyorekodiwa na athari za kudumu zinapaswa kupimwa kando."
+            ]
+          },
+          {
+            "title": "Kutoka mawasiliano ya muda mfupi hadi msaada wenye mwendelezo",
+            "paragraphs": [
+              "Msaada wakati wa majanga unaweza kujumuisha majukumu ya vitendo, ya kijamii na ya kitaalamu ya afya yenye malengo na mahitaji tofauti ya ujuzi. Huduma iliyowafikia watu wengi kwa muda mfupi haijathibitishwa moja kwa moja kuwa inafaa kwa mahitaji yote au kuwa na athari kwa muda mrefu zaidi.",
+              "Pendekeza mpango wa kutathmini huduma ya majanga iliyobuniwa katika nyakati mbili. Eleza vyanzo vinavyowezekana vya makosa na matokeo yanayohusika. Zoezi hili linahusu utafiti wa huduma na halipaswi kutumiwa kuamua kipaumbele cha matibabu ya mtu binafsi au kupendekeza matibabu."
+            ]
+          }
+        ],
+        "source_urls": [
+          "https://psychiatryonline.org/doi/full/10.1176/ajp.101.2.141",
+          "https://wellcomecollection.org/works/mzxhk64x",
+          "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+          "https://www.who.int/publications/i/item/9789240025721",
+          "https://www.helsedirektoratet.no/nasjonale-forlop/psykiske-lidelser-voksne"
+        ]
+      },
+      "comparison": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "target_theory": "trygghet_tillit_krisehjelp",
+        "shared": "Mitazamo yote miwili inachunguza jinsi msaada baada ya hali yenye mzigo unavyoweza kupangwa kwa kuzingatia usalama, mahitaji ya vitendo, heshima na msaada unaopatikana.",
+        "difference": "Mtazamo wa usalama unatofautisha usalama halisi na hisia ya usalama. Historia ya huduma za uingiliaji kati wakati wa majanga pia inachunguza upangaji, ujuzi wa kitaaluma, ufuatiliaji wa baadaye na mgawanyo wa wajibu.",
+        "synthesis": "Tathmini inaweza kuchunguza kama mawasiliano ya awali yanawezesha kupata msaada unaofaa na kama wajibu na ufuatiliaji vinatimizwa. Usalama wa muda mfupi na mwendelezo wa huduma kwa muda mrefu ni matokeo tofauti.",
+        "question": "Huduma ya msaada wakati wa majanga inaripoti kuwa iliwafikia watu wengi katika wiki ya kwanza. Ni data gani zinazohitajika kutathmini usalama na ufuatiliaji wa baadaye?",
+        "model_answer": "Chunguza upatikanaji halisi, hisia ya usalama, mahitaji yanayohusika, mawasiliano ya baadaye na kutoshiriki tena katika nyakati kadhaa. Idadi ya watu waliofikiwa pekee haithibitishi usalama au athari."
+      },
+      "practice": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "title": "Kutoka mawasiliano hadi ufuatiliaji",
+        "stages": [
+          {
+            "evidence": "Huduma ya majanga iliyobuniwa inaripoti kuwa iliwafikia watu wengi katika wiki ya kwanza.",
+            "prompt": "Tathmini inayofuata inapaswa kuchunguza nini?",
+            "best": 0,
+            "options": [
+              {
+                "label": "Upatikanaji, mahitaji yanayohusika, ufuatiliaji wa baadaye na kutoshiriki tena.",
+                "feedback": "Hili linatofautisha mawasiliano ya muda mfupi na mchakato halisi wa huduma."
+              },
+              {
+                "label": "Ikiwa mawasiliano yote yalikuwa na muda sawa pekee.",
+                "feedback": "Muda wa mazungumzo hauthibitishi kama mahitaji yalitimizwa."
+              },
+              {
+                "label": "Dhani kwamba kufikia watu wengi kunamaanisha athari za kudumu.",
+                "feedback": "Taarifa za mchakato wa muda mfupi si matokeo ya muda mrefu."
+              }
+            ]
+          },
+          {
+            "evidence": "Wakati wa ufuatiliaji inabainika kwamba baadhi ya makundi hayakupata msaada wa baadaye.",
+            "prompt": "Matokeo haya yanatumiwaje?",
+            "best": 1,
+            "options": [
+              {
+                "label": "Kataa rekodi zote za awali za mawasiliano.",
+                "feedback": "Bado zina umuhimu kama data za mchakato."
+              },
+              {
+                "label": "Chunguza vikwazo, mgawanyo wa wajibu na tofauti kati ya makundi.",
+                "feedback": "Hili linaelekeza tathmini kwenye mapungufu mahususi katika upangaji wa huduma."
+              },
+              {
+                "label": "Husisha tofauti hiyo na ukosefu wa ustahimilivu wa mtu binafsi.",
+                "feedback": "Hili linapuuza hali halisi za upatikanaji na linaweka wajibu bila ushahidi."
+              }
+            ]
+          }
+        ]
+      },
+      "reflection_lens": {
+        "editorial_state": "draft_not_independently_reviewed",
+        "questions": [
+          "Kuna tofauti gani kati ya mawasiliano yaliyorekodiwa, upatikanaji na ufuatiliaji wa baadaye?",
+          "Ni matokeo gani yanayokosekana ikiwa tunataka kutathmini kama huduma ilifanya kazi?"
+        ]
+      },
+      "transfer_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_transfer_01",
+          "prompt": "Huduma ya msaada wakati wa majanga inarekodi mawasiliano mengi ya awali. Ni nini kinachopaswa kuchunguzwa kabla ya kutoa hitimisho kuhusu athari?",
+          "options": [
+            "Kwamba idadi ya mawasiliano pekee inaonyesha kwamba mahitaji yote yametimizwa.",
+            "Msaada uliotolewa kwa kweli, ufuatiliaji na matokeo yanayohusika.",
+            "Kwamba kila aliyewasiliana na huduma alipata athari sawa."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza msaada uliotolewa kwa kweli, ufuatiliaji na matokeo yanayohusika.",
+            "Sahihi. Msaada uliotolewa kwa kweli, ufuatiliaji na matokeo yanayohusika. Hili linatumia kanuni ya lengo la kujifunza katika moduli.",
+            "Chaguo hili linatoa hitimisho lisilo na msingi wa kutosha katika mfano huu. Chunguza msaada uliotolewa kwa kweli, ufuatiliaji na matokeo yanayohusika."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_transfer_02",
+          "prompt": "Manispaa inafuata mwongozo wa kitaaluma wakati wa kuanzisha huduma ya majanga. Inataka kujua kama huduma hiyo inaboresha upatikanaji wa msaada. Ni taarifa gani yenye manufaa zaidi?",
+          "options": [
+            "Tumia marejeo ya mwongozo kama ushahidi kamili wa athari.",
+            "Hesabu tu wafanyakazi waliosoma mwongozo.",
+            "Chunguza upatikanaji halisi, mahitaji ambayo hayajatimizwa na mabadiliko yanayohusika kwa muda."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mwongozo wenyewe si jaribio la athari za huduma hiyo katika eneo husika.",
+            "Maarifa kuhusu mwongozo hayapimi moja kwa moja upatikanaji wa huduma kwa watumiaji.",
+            "Mapendekezo yanaeleza mifumo; upatikanaji na matokeo yanahitaji uchunguzi wake."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "critical_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_critical_01",
+          "prompt": "Muundo mpya wa msaada wakati wa majanga unapendekezwa katika mwongozo wa kitaaluma. Ni nini kinachopaswa kuchunguzwa kabla ya kudai kwamba muundo unaboresha msaada?",
+          "options": [
+            "Ikiwa mwongozo ni mpya zaidi kuliko mapendekezo ya awali, kama ushahidi wa athari.",
+            "Ikiwa wafanyakazi wengi zaidi wamesoma mwongozo, kama kipimo pekee cha athari.",
+            "Jinsi muundo unavyotekelezwa kwa vitendo, matokeo yanayohusika na maelezo mbadala ya mabadiliko."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fikiria tena mipaka ya utafiti. Mapendekezo na athari za huduma zilizothibitishwa zinapaswa kutofautishwa.",
+            "Fikiria tena mipaka ya utafiti. Mapendekezo na athari za huduma zilizothibitishwa zinapaswa kutofautishwa.",
+            "Mapendekezo na athari za huduma zilizothibitishwa zinapaswa kutofautishwa."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_02",
+          "prompt": "Tathmini ya huduma mpya ya majanga inarekodi matumizi makubwa katika wiki ya kwanza, lakini haina matokeo ya baadaye. Ni dai gani lenye msingi unaofaa?",
+          "options": [
+            "Huduma ina athari za muda mrefu zilizothibitishwa kwa watumiaji wote.",
+            "Hatua hiyo haina athari kwa sababu data za muda mrefu hazikukusanywa.",
+            "Shughuli za huduma zilirekodiwa; athari za kudumu na ufaafu wake zinahitaji tathmini zaidi."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Data za shughuli pekee haziungi mkono dai hili kuhusu athari.",
+            "Ukosefu wa ushahidi wenyewe si uthibitisho wa kutokuwepo kwa athari.",
+            "Mawasiliano ya awali ni kipimo cha utekelezaji, si kipimo cha athari za kudumu."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_critical_03",
+          "prompt": "Tafiti mbili za msaada wakati wa majanga zinatumia makundi lengwa, huduma na matokeo tofauti. Usanisi wa tafiti unapaswa kufanya nini?",
+          "options": [
+            "Bainisha tafiti zinazoweza kulinganishwa na uchunguze umuhimu wa tofauti hizo.",
+            "Unganisha matokeo yote kana kwamba yanapima athari ileile.",
+            "Chagua utafiti wenye mawasiliano mengi zaidi kama utafiti pekee unaofaa."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Usanisi unapaswa kueleza msingi wa ulinganisho na kushughulikia tofauti kati ya tafiti.",
+            "Matokeo tofauti hayawezi kuchukua nafasi ya mengine moja kwa moja.",
+            "Idadi ya mawasiliano pekee haiamui umuhimu au ubora wa utafiti."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ],
+      "comparison_questions": [
+        {
+          "id": "fordypning_kriseintervensjon_comparison_01",
+          "prompt": "Huduma ya majanga iliyobuniwa inaripoti kuboreka kwa hisia ya usalama wakati wa mawasiliano ya kwanza, lakini haina data kuhusu kuelekezwa kwa huduma nyingine na ufuatiliaji. Ulinganisho wa nadharia unafafanua nini?",
+          "options": [
+            "Kuboreka kwa hisia ya usalama kunathibitisha kwamba ufuatiliaji wote wa baadaye umetekelezwa.",
+            "Mtazamo wa usalama unaweza kufafanua uzoefu wa awali, ilhali uingiliaji kati wakati wa majanga kama nyanja ya huduma pia unahitaji uchunguzi wa uratibu na mwendelezo.",
+            "Uingiliaji kati wakati wa majanga unahusu mawasiliano ya kwanza pekee na hauna kipengele cha upangaji."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uzoefu wa mawasiliano ya kwanza si ushahidi wa matukio ya baadaye.",
+            "Hisia ya usalama ya muda mfupi, usalama halisi na mwendelezo wa huduma wa muda mrefu ni masuala tofauti ya tathmini.",
+            "Upangaji, wajibu na ufuatiliaji wa baadaye ni sehemu ya mtazamo wa huduma."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_02",
+          "prompt": "Tathmini inabaini kwamba watumiaji wengi zaidi wanafika katika kituo cha msaada haraka, lakini sehemu ya watumiaji wanaopata kweli ufuatiliaji uliokubaliwa haijabadilika. Ni tofauti gani muhimu?",
+          "options": [
+            "Mawasiliano ya kwanza ya haraka zaidi yanathibitisha kwamba watumiaji wote wako salama na wanafuatiliwa.",
+            "Upatikanaji wa awali uliopimwa umeimarika bila mabadiliko kuthibitishwa katika kiashiria cha ufuatiliaji kilichochunguzwa.",
+            "Ufuatiliaji usiobadilika unathibitisha kwamba upatikanaji haukuweza kuimarika."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Idadi ya watu waliofikiwa pekee haithibitishi usalama au msaada wa baadaye.",
+            "Upatikanaji wa msaada wakati wa majanga, usalama na mwendelezo vinapaswa kuchunguzwa kwa viashiria vyake.",
+            "Mawasiliano ya kwanza na ufuatiliaji wa baadaye vinaweza kuwa na mifumo tofauti ya mabadiliko."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "empirical",
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "fordypning_kriseintervensjon_comparison_03",
+          "prompt": "Huduma ya msaada iliyobuniwa inataka kuchunguza kama mgawanyo ulio wazi zaidi wa wajibu kati ya huduma unatoa usalama na mwendelezo bora. Mitazamo hiyo inawezaje kuunganishwa?",
+          "options": [
+            "Tumia mpango mpya wa upangaji kama ushahidi kwamba mahitaji yote ya usalama yametimizwa.",
+            "Rekodi tu idadi ya watu wanaofika siku ya kwanza na ufasiri hilo kuwa ubora wa huduma wa muda mrefu.",
+            "Fuatilia upangaji, upatikanaji halisi, hali zinazohusika za usalama, uzoefu wa watumiaji na uhamishaji kati ya huduma uliotekelezwa kwa muda, kwa kutumia ulinganisho unaofaa."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mgawanyo rasmi wa wajibu pekee hauthibitishi hali halisi za usalama.",
+            "Mahudhurio ya awali pekee hayapimi mwendelezo wa huduma wa baadaye.",
+            "Usanisi huu unahusisha hali za upangaji na vipimo tofauti vya usalama, uzoefu na ufuatiliaji."
+          ],
+          "source_module_id": "fordypning_kriseintervensjon",
+          "target_theory": "trygghet_tillit_krisehjelp",
+          "comparison_type": "synthesis",
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
     }
   ]
 }
