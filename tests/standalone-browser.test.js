@@ -64,13 +64,21 @@ for(const [name,engine,options] of [
    }
    await page.setViewportSize(homeViewport);
    if(process.env.PSYKO_PRACTICE_PREVIEW){await fs.mkdir('design-preview/practice',{recursive:true});await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-home.png'});}
-   await page.locator('[data-home-feature]').click();
+   await page.locator('[data-home-feature]').press('Enter');
    assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
    assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
+   assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-practice-prompt]')), 'keyboard entry focuses first question');
+   await page.keyboard.press('Tab');
+   assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('[data-practice-choices] button')), 'Tab reaches first response');
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),homeBefore);
-   await page.locator('[data-psych-back="home"]').click();
+   await page.locator('[data-psych-back="home"]').press('Enter');
    assert.ok(await page.locator('[data-home-feature]').isVisible());
+   assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-home-feature]')), 'Back restores home trigger focus');
    assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),homeBefore);
+   // Pointer activation keeps the same direct route.
+   await page.locator('[data-home-feature]').click();
+   assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
+   await page.locator('[data-psych-back="home"]').click();
    await page.locator('[data-room-directory]').click();
    assert.equal(await page.locator('.psyko-workspace-group').count(),4);
    assert.equal(await page.locator('[data-workspace-id]').count(),17);

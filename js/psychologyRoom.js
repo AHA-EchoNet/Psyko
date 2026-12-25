@@ -369,7 +369,7 @@
     return `<button class="psychology-room-back psychology-room-back-nav" type="button" data-psych-back-path="${escapeHtml(pathId)}" aria-label="Tilbake til 7-dagersløpet" title="Tilbake til 7-dagersløpet">←</button>`;
   }
 
-  function bindBack() {
+  function bindBack(restoreHomeFeature = false) {
     document.querySelectorAll("[data-psych-back]").forEach((/** @type {HTMLElement} */ button) => {
       button.addEventListener("click", () => {
         const target = button.dataset.psychBack || "home";
@@ -416,7 +416,12 @@
         }
         else if (target === "tools") renderToolsList();
         else if (target === "paths") renderPathsList();
-        else renderHome();
+        else {
+          renderHome();
+          if (restoreHomeFeature && target === "home") {
+            document.querySelector("[data-home-feature]")?.focus({ preventScroll: true });
+          }
+        }
       });
     });
 
@@ -5071,8 +5076,9 @@
     // One voluntary starting point, drawn from the existing tool catalog.
     // This is editorial navigation, never an inference about mental health.
     const featured = dataCache?.errors?.tools ? null : findById(dataCache?.tools || [], "tanke_fakta_v1");
-    const feature = featured ? `<section class="psyko-home-feature"><div class="psyko-home-feature-copy"><p class="psyko-home-feature-kicker">EN KORT REFLEKSJON · ${Number(featured.duration_minutes || 0)} MIN</p><h3>${escapeHtml(featured.title)}</h3><p>${escapeHtml(featured.short || "")}</p><button type="button" data-home-feature class="psyko-home-feature-start">Start refleksjon <span aria-hidden="true">→</span></button></div><div class="psyko-home-feature-art" aria-hidden="true">${workspaceMark("practice")}<i></i><i></i></div></section>` : "";
-    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><div class="psyko-home-top"><h2>Hva vil du gjøre i dag?</h2><button type="button" class="psychology-room-back" data-room-directory>Alle funksjoner</button></div>${feature}<div class="psyko-home-explore-label">UTFORSK PSYKO</div><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${workspaceMark(["knowledge","relationships","inner-map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${workspaceMark("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
+    const academyMeta = dataCache?.errors?.academy ? "Ikke lastet" : academyCompleted().size + " av " + (dataCache?.academyModules||[]).length + " fullført";
+    const feature = featured ? `<section class="psyko-home-feature"><div class="psyko-home-feature-copy"><p class="psyko-home-feature-kicker">EN KORT REFLEKSJON · ${Number(featured.duration_minutes || 0)} MIN</p><h3>${escapeHtml(featured.title)}</h3><p>${escapeHtml(featured.short || "")}</p><button type="button" data-home-feature class="psyko-home-feature-start">Start refleksjon <span aria-hidden="true">→</span></button></div><div class="psyko-home-feature-art" aria-hidden="true">${workspaceMark("tools")}<i></i><i></i></div></section>` : "";
+    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><div class="psyko-home-top"><h2>Hva vil du gjøre i dag?</h2><button type="button" class="psychology-room-back" data-room-directory>Alle funksjoner</button></div>${feature}<div class="psyko-home-explore-label">UTFORSK PSYKO</div><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${workspaceMark(["knowledge","relationships","inner-map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy" aria-label="PsykoAkademiet ${escapeHtml(academyMeta)}"><span aria-hidden="true">${workspaceMark("academy")}</span><strong>Akademiet</strong><small>${escapeHtml(academyMeta)}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
     document.querySelector("[data-room-directory]")?.addEventListener("click",renderFunctionDirectory);
     document.querySelector("[data-home-feature]")?.addEventListener("click",()=>{ if(featured)renderToolDetail(featured,{type:"home"}); });
     document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>renderRoomPreview(Number(button.dataset.psykoRoom))));
@@ -5297,7 +5303,7 @@
   // A focused presentation of the existing practice form, not a separate
   // reflection engine. The original radio fields remain the single answer
   // source and the existing submit handlers keep ownership of completion.
-  function bindPracticeJourney(form) {
+  function bindPracticeJourney(form, focusStart = false) {
     if (!form) return;
     const sheet = form.querySelector("[data-practice-sheet]");
     const extras = form.querySelector("[data-practice-extras]");
@@ -5420,7 +5426,7 @@
         const missing = firstMissing(); index = missing < 0 ? fields.length : missing; draw(true);
       }
     }, true);
-    draw();
+    draw(focusStart);
   }
 
   function renderExercise(exercise, context = null) {
@@ -5612,8 +5618,9 @@
     const priorCompletions = getToolCompletions(tool.id).length;
 
     setContent(shell(`${back}<form id="psychologyRoomToolForm" class="psychology-room-form psyko-practice-form"><header class="psyko-practice-header"><div class="psyko-practice-label">REFLEKSJONSVERKTØY · ${Number(tool.duration_minutes || 0)} MIN</div><h3>${escapeHtml(tool.title)}</h3><p>${escapeHtml(tool.short || "")}</p>${priorCompletions ? renderTags([`Utfylt ${priorCompletions}×`]) : ""}<details class="psyko-practice-about"><summary>Om verktøyet</summary><p>${escapeHtml(label(tool.type || "verktøy"))}</p>${renderLinkedList("Når brukes det", tool.when_to_use, [])}</details></header><div data-practice-sheet><section class="psychology-room-section"><h4>Velg svar</h4><p class="psychology-room-muted">Ingen fritekst er nødvendig.</p>${steps.map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}</section>${questions.length ? `<section class="psychology-room-section"><h4>Refleksjonsspørsmål</h4>${questions.map((question, index) => renderPracticeChoice({text: question, choices: tool.reflection_choices?.[index]}, `reflection_${index}`)).join("")}</section>` : ""}</div><div data-practice-extras>${renderOptionalPracticeNote("practice_note")}<details><summary>Relatert faginnhold</summary>${renderLinkedList("Relaterte fenomener", tool.related_phenomena, dataCache?.phenomena || [])}${renderLinkedList("Relaterte øvelser", tool.related_exercises, dataCache?.exercises || [])}</details></div><button class="psychology-room-primary" type="submit">Fullfør verktøy${points ? ` (+${escapeHtml(points)} innsikt)` : ""}</button>${dataCache?.toolsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.toolsSafetyNote)}</p>` : ""}</form>`));
-    bindBack();
-    bindPracticeJourney(document.getElementById("psychologyRoomToolForm"));
+    const fromHomeFeature = context?.type === "home";
+    bindBack(fromHomeFeature);
+    bindPracticeJourney(document.getElementById("psychologyRoomToolForm"), fromHomeFeature);
     document.getElementById("psychologyRoomToolForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
       const elements = /** @type {any} */ (event.currentTarget).elements;
