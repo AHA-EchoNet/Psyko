@@ -1414,7 +1414,7 @@ for(const [name,engine,options] of [
 }
 
 for (const [name, engine, options] of [
- ['Chromium', chromium, {viewport:{width:390,height:844}}],
+ ['Chromium', chromium, {viewport:{width:390,height:844},isMobile:true,hasTouch:true}],
  ['iPad WebKit', webkit, devices['iPad Pro 11']]
 ]) {
  test(name+' all practice forms complete without writing', async()=>{
@@ -1445,6 +1445,15 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-question]').isVisible(),true);
      assert.equal(await form.locator('button[type="submit"]').isVisible(),false);
      const allGroups=await groups.all();
+     const capture=process.env.PSYKO_PRACTICE_PREVIEW && item.id==='tanke_fakta_v1';
+     if(capture) {
+      await fs.mkdir('design-preview/practice',{recursive:true});
+      const prefix='design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase();
+      await page.screenshot({path:prefix+'-guided.png'});
+      await form.locator('[data-practice-mode]').click();
+      await page.screenshot({path:prefix+'-sheet.png'});
+      await form.locator('[data-practice-mode]').click();
+     }
      for(const [index,group] of allGroups.entries()) {
       assert.ok(await group.locator('input[type="radio"]').count()>=3);
       const choice=form.locator('[data-practice-choices] button').first();
@@ -1464,8 +1473,34 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-review]').isVisible(),true);
      assert.equal(await form.locator('[data-practice-review-rows] > div').count(),allGroups.length);
      assert.equal(await form.evaluate(el=>el.checkValidity()),true);
+     if(capture) await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-review.png'});
+     const selected=await groups.evaluateAll(els=>els.map(el=>el.querySelector('input:checked').value));
+     // Edit from review, then cancel another edit and preserve the note.
+     const testNote=item.id==='tanke_fakta_v1'?'Synthetic test note':'';
+     if(testNote){await form.locator('[data-practice-extras] summary').click();await form.locator('textarea').fill(testNote);}
+     await form.locator('[data-practice-review-rows] button').first().click();
+     const edited=form.locator('[data-practice-choices] button').last();
+     const replacement=await edited.innerText();
+     await edited.click();
+     assert.ok(await form.locator('[data-practice-review]').isVisible(),'editing must return directly to review');
+     assert.deepEqual(await groups.evaluateAll(els=>els.map(el=>el.querySelector('input:checked').value)),[replacement,...selected.slice(1)]);
+     assert.equal(await form.locator('textarea').inputValue(),testNote);
+     await form.locator('[data-practice-review-rows] button').first().click();
+     await form.locator('[data-practice-previous]').click();
+     assert.ok(await form.locator('[data-practice-review]').isVisible(),'cancel edit returns to review');
+     await form.locator('[data-practice-review-rows] button').first().click();
+     await form.locator('[data-practice-mode]').click();
+     await form.locator('[data-practice-mode]').click();
+     assert.ok(await form.locator('[data-practice-review]').isVisible());
+     assert.equal(await form.locator('textarea').inputValue(),testNote);
+     assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
+     const countBefore=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)||'[]').length);
      await form.locator('button[type="submit"]').click();
      await page.locator('[data-room-directory]').waitFor();
+     const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)||'[]'));
+     assert.equal(saved.length,countBefore+1);
+     assert.equal(saved.at(-1).source_id,item.id);
+     if(testNote)assert.ok(saved.at(-1).reflection.includes(testNote));
      await page.locator('[data-room-directory]').click();
     }
    }

@@ -5317,7 +5317,7 @@
     const prompt = $("[data-practice-prompt]"), options = $("[data-practice-choices]");
     const position = $("[data-practice-position]"), progress = guide.querySelector("progress");
     const previous = $("[data-practice-previous]"), mode = $("[data-practice-mode]");
-    let index = 0, guided = true;
+    let index = 0, guided = true, editingReview = false;
     const selection = field => field.querySelector('input[type="radio"]:checked');
     const firstMissing = () => fields.findIndex(field => !selection(field));
     const focusPanel = node => {
@@ -5333,7 +5333,8 @@
       mode.textContent = guided ? "Vis alle spørsmål" : "Veiledet øvelse";
       mode.setAttribute("aria-pressed", String(!guided));
       progress.hidden = !guided; position.hidden = !guided;
-      previous.hidden = !guided; previous.disabled = index === 0;
+      previous.hidden = !guided; previous.disabled = index === 0 && !editingReview;
+      previous.textContent = editingReview ? "← Til gjennomgang" : "← Forrige";
       if (extras) extras.hidden = guided && index !== fields.length;
       submit.hidden = guided && index !== fields.length;
       form.noValidate = guided; // Guided mode validates before review and explicit submit.
@@ -5350,7 +5351,7 @@
           summary.append(label, answer);
           const edit = document.createElement("button"); edit.type = "button"; edit.className = "psychology-room-back"; edit.textContent = "Endre";
           edit.setAttribute("aria-label", "Endre: " + label.textContent);
-          edit.addEventListener("click", () => { index = i; draw(true); });
+          edit.addEventListener("click", () => { editingReview = true; index = i; draw(true); });
           row.append(summary, edit); rows.append(row);
         });
         submit.disabled = firstMissing() !== -1;
@@ -5358,7 +5359,7 @@
         return;
       }
       submit.disabled = false;
-      position.textContent = "Spørsmål " + (index + 1) + " av " + fields.length;
+      position.textContent = (editingReview ? "Endre spørsmål " : "Spørsmål ") + (index + 1) + " av " + fields.length;
       const field = fields[index];
       prompt.textContent = field.querySelector("legend")?.textContent || "";
       options.replaceChildren();
@@ -5371,15 +5372,19 @@
           // in full-sheet mode never trigger navigation or storage.
           radio.checked = true;
           radio.dispatchEvent(new Event("change", { bubbles: true }));
-          index = Math.min(fields.length, index + 1); draw(true);
+          index = editingReview ? fields.length : Math.min(fields.length, index + 1);
+          editingReview = false; draw(true);
         });
         options.append(answer);
       });
       if (focus) focusPanel(prompt);
     }
-    previous.addEventListener("click", () => { index = Math.max(0, index - 1); draw(true); });
+    previous.addEventListener("click", () => {
+      index = editingReview ? fields.length : Math.max(0, index - 1);
+      editingReview = false; draw(true);
+    });
     mode.addEventListener("click", () => {
-      guided = !guided;
+      guided = !guided; editingReview = false;
       if (guided) { const missing = firstMissing(); index = missing < 0 ? fields.length : missing; }
       submit.disabled = false; draw(guided);
       if (!guided) sheet.querySelector("legend")?.scrollIntoView?.({ block: "nearest" });
@@ -5388,6 +5393,7 @@
       if (!guided) return;
       if (index !== fields.length || firstMissing() !== -1) {
         event.preventDefault(); event.stopImmediatePropagation();
+        editingReview = false;
         const missing = firstMissing(); index = missing < 0 ? fields.length : missing; draw(true);
       }
     }, true);
