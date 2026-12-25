@@ -1,0 +1,1945 @@
+{
+  "schema_version": 2,
+  "baseline_commit": "25af7ab60b1e1f35e8f7c8859492229ded122f51",
+  "scope": "Strukturell kontroll av 200 registrerte arbeider. Trinnvis bibliografisk revisjon og foreløpig klassifisering etter forskningsdesign og evidenstype. Pending betyr ikke at tidligere kildekontroll mangler. Ingen systematisk fulltekstkontroll godkjent i denne revisjonen.",
+  "summary": {
+    "records": 200,
+    "fields": 192,
+    "structural_pass": 200,
+    "bibliographic_rechecked": 26,
+    "bibliographic_pending": 174,
+    "fulltext_pending": 200,
+    "correct_answer_positions": [
+      80,
+      80,
+      40
+    ],
+    "classified": 26,
+    "classification_pending": 174,
+    "design_counts": {
+      "experiment": 9,
+      "research_synthesis": 3,
+      "replication_project": 1,
+      "longitudinal_observational": 1,
+      "psychometric_validation": 4,
+      "meta_analysis": 2,
+      "cross_sectional_observational": 2,
+      "case_study": 2,
+      "structured_observation": 1,
+      "longitudinal_intervention": 1
+    },
+    "evidence_type_counts": {
+      "primary_empirical": 20,
+      "research_synthesis": 3,
+      "quantitative_synthesis": 2,
+      "meta_research": 1
+    }
+  },
+  "issues": [
+    {
+      "id": "answer-position-imbalance",
+      "status": "open",
+      "description": "A=80, B=80, C=40. Ikke endre kanoniske svarindekser uten bakoverkompatibel migrering; eksisterende besvarelser lagres som indekser."
+    },
+    {
+      "id": "harris-correction",
+      "status": "open",
+      "record_id": "harris2003",
+      "description": "Rettelsesnotis registrert, innhold ikke kontrollert."
+    },
+    {
+      "id": "thomson-correction",
+      "status": "open",
+      "record_id": "thomson2018",
+      "description": "Rettelse til tilleggsmateriale registrert, innhold ikke kontrollert i revisjonen."
+    },
+    {
+      "id": "deci1999-commentaries",
+      "status": "open",
+      "record_id": "deci1999",
+      "description": "PubMed registrerer to fagkommentarer til metaanalysen, PMID 10589298 og 10589299. Innholdet og eventuelle metodiske implikasjoner må vurderes separat.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "asch1956",
+      "doi": "10.1037/h0093718",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://doi.org/10.1037/h0093718"
+        ],
+        "note": "Tittel og DOI samsvarer med APA-tidsskriftets bibliografiske opplysninger; design klassifisert fra eksisterende metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "tversky1974",
+      "doi": "10.1126/science.185.4157.1124",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/17835457/"
+        ],
+        "note": "PubMed bekrefter tittel, forfattere, år og DOI; sammendrag beskriver tre heuristikker."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "experimental_research_examples"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "loftus1974",
+      "doi": "10.1016/S0022-5371(74)80011-3",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://www.sciencedirect.com/science/article/pii/S0022537174800113"
+        ],
+        "note": "Utgiver bekrefter tittel, DOI, år, tidsskrift og sider."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "roediger2006",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+          "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.2006.01693.x/"
+        ],
+        "note": "PubMed og APS bekrefter referansen."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "osc2015",
+      "doi": "10.1126/science.aac4716",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26315443/"
+        ],
+        "note": "PubMed bekrefter publikasjonen; prosjektets design skiller seg fra en ordinær metaanalyse."
+      },
+      "classification": {
+        "design": "replication_project",
+        "evidence_type": "meta_research",
+        "tags": [
+          "direct_replication",
+          "experimental_and_correlational"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "stroop1935",
+      "doi": "10.1037/h0054651",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://psychclassics.yorku.ca/Stroop/",
+          "https://forrt.org/flora-replication-atlas/doi/10.1037/h0054651/"
+        ],
+        "note": "Yorks originaltekstgjengivelse og FORRTs DOI-register samsvarer; ikke ny systematisk fulltekstgjennomgang."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "bandura1961",
+      "doi": "10.1037/h0045925",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/13864605/",
+          "https://psychclassics.yorku.ca/Bandura/bobo.htm"
+        ],
+        "note": "PubMed og Yorks originaltekstgjengivelse bekrefter referansen."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "behavioral_observation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "darley1968",
+      "doi": "10.1037/h0025589",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/5645600/"
+        ],
+        "note": "PubMed bekrefter referanse og DOI."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "mischel1989",
+      "doi": "10.1126/science.2658056",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/2658056/"
+        ],
+        "note": "PubMed bekrefter referansen; sammendrag omfatter både eksperimentelle mekanismer og longitudinelle sammenhenger."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "experimental_research_examples",
+          "longitudinal_observational"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "watts2018",
+      "doi": "10.1177/0956797618761661",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29799765/",
+          "https://www.psychologicalscience.org/journals/psychological-science/0956797618761661/"
+        ],
+        "note": "PubMed og APS bekrefter referansen. Konseptuell replikasjon, ikke direkte replikasjon av identisk prosedyre."
+      },
+      "classification": {
+        "design": "longitudinal_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "conceptual_replication",
+          "covariate_adjustment"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "ainsworth1970",
+      "doi": "10.2307/1127388",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/5490680/",
+          "https://www.jstor.org/stable/i247279"
+        ],
+        "note": "PubMed bekrefter forfattere, tittel, år, tidsskrift og sider; JSTOR bekrefter DOI 10.2307/1127388. PubMed har ikke sammendrag; design basert på registrert metode."
+      },
+      "classification": {
+        "design": "structured_observation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "structured_observation",
+          "attachment_behavior"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "hazan1987",
+      "doi": "10.1037/0022-3514.52.3.511",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/3572722/"
+        ],
+        "note": "Indeksert PubMed-post bekrefter bibliografi og DOI (eldre dobbelskråstrek normalisert). Sammendraget beskriver to spørreskjemaundersøkelser og anvendelse av tilknytningsteori på romantisk kjærlighet."
+      },
+      "classification": {
+        "design": "cross_sectional_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "survey",
+          "attachment_self_report"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "gross1998",
+      "doi": "10.1037/0022-3514.74.1.224",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+          "https://spl.stanford.edu/papers"
+        ],
+        "note": "Indeksert PubMed-bibliografi og Stanford-laboratoriets publikasjonsside bekrefter referanse og normalisert DOI. Design basert på registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "emotion_regulation",
+          "physiological_measures"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "mccrae1987",
+      "doi": "10.1037/0022-3514.52.1.81",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/3820081/",
+          "https://scholars.duke.edu/publication/1458392"
+        ],
+        "note": "PubMed og Duke bekrefter referansen. Sammendraget oppgir 738 observatørvurderinger av 275 voksne, to instrumenter og sammenligning med selvrapport."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "factor_analysis",
+          "cross_observer_validation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "deci1999",
+      "doi": "10.1037/0033-2909.125.6.627",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+        ],
+        "note": "PubMed bekrefter tittel, forfattere, DOI og metaanalyse av 128 studier. To publiserte fagkommentarer er registrert separat som oppfølgingsbehov, ikke replikasjoner."
+      },
+      "classification": {
+        "design": "meta_analysis",
+        "evidence_type": "quantitative_synthesis",
+        "tags": [
+          "experimental_study_synthesis",
+          "moderator_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "scoville1957",
+      "doi": "10.1136/jnnp.20.1.11",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/13406589/"
+        ],
+        "note": "PubMed bekrefter referanse og DOI; ingen tilgjengelig sammendrag i posten. Design er foreløpig basert på registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "case_study",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "clinical_case_series",
+          "lesion_observation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "owen2006",
+      "doi": "10.1126/science.1130197",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+          "https://orbi.uliege.be/handle/2268/130307"
+        ],
+        "note": "Indeksert PubMed-post og Université de Liège bekrefter referanse; design basert på registrert metodebeskrivelse. Klinisk enkeltkasus med oppgavestyrt MR, ikke en populasjonsstudie."
+      },
+      "classification": {
+        "design": "case_study",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "single_clinical_case",
+          "functional_mri",
+          "comparison_group"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "simons1999",
+      "doi": "10.1068/p281059",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/10694957/",
+          "https://journals.sagepub.com/doi/10.1068/p281059"
+        ],
+        "note": "PubMed og utgiversiden bekrefter bibliografi og DOI. Sammendrag støtter temaet uoppmerksomhetsblindhet."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "inattentional_blindness"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "mcgurk1976",
+      "doi": "10.1038/264746a0",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://www.nature.com/articles/264746a0",
+          "https://pubmed.ncbi.nlm.nih.gov/1012311/"
+        ],
+        "note": "Nature og PubMed bekrefter tittel, DOI, år og forfattere. Design foreløpig klassifisert fra registrert metodebeskrivelse."
+      },
+      "classification": {
+        "design": "experiment",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "controlled_experiment",
+          "multisensory_perception"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "draganski2004",
+      "doi": "10.1038/427311a",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/14737157/",
+          "https://www.nature.com/articles/427311a?trk=article-ssr-frontend-pulse_little-text-block"
+        ],
+        "note": "PubMed og Nature bekrefter DOI, tittel og bibliografi. Utgiverens sammendragsopplysninger støtter forbigående, selektive MR-endringer. Randomiseringsstatus ikke verifisert i revisjonen."
+      },
+      "classification": {
+        "design": "longitudinal_intervention",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "training_intervention",
+          "comparison_group",
+          "structural_mri"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_bibliographic_source"
+      }
+    },
+    {
+      "id": "smith1977",
+      "doi": "10.1037/0003-066X.32.9.752",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cohen1991",
+      "doi": "10.1056/NEJM199108293250903",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kroenke2001",
+      "doi": "10.1046/j.1525-1497.2001.016009606.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kessler2005",
+      "doi": "10.1001/archpsyc.62.6.593",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cuijpers2023",
+      "doi": "10.1002/wps.21069",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "karasek1979",
+      "doi": "10.2307/2392498",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "edmondson1999",
+      "doi": "10.2307/2666999",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "latane1979",
+      "doi": "10.1037/0022-3514.37.6.822",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "tajfel1971",
+      "doi": "10.1002/ejsp.2420010202",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "markus1991",
+      "doi": "10.1037/0033-295X.98.2.224",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "greene2001",
+      "doi": "10.1126/science.1062872",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "singer2004",
+      "doi": "10.1126/science.1093535",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "batson1981",
+      "doi": "10.1037/0022-3514.40.2.290",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "guth1982",
+      "doi": "10.1016/0167-2681(82)90011-7",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "jost2003",
+      "doi": "10.1037/0033-2909.129.3.339",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "vos2015",
+      "doi": "10.1037/a0037167",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "seligman2005",
+      "doi": "10.1037/0003-066X.60.5.410",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "diener1985",
+      "doi": "10.1207/s15327752jpa4901_13",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "steger2006",
+      "doi": "10.1037/0022-0167.53.1.80",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bonanno2004",
+      "doi": "10.1037/0003-066X.59.1.20",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "amabile1982",
+      "doi": "10.1037/0022-3514.43.5.997",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "deary2007",
+      "doi": "10.1016/j.intell.2006.02.001",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "gick1980",
+      "doi": "10.1016/0010-0285(80)90013-4",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "koriat1997",
+      "doi": "10.1037/0096-3445.126.4.349",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "macnamara2014",
+      "doi": "10.1177/0956797614535810",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "buss1989",
+      "doi": "10.1017/S0140525X00023992",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "polderman2015",
+      "doi": "10.1038/ng.3285",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kagan1988",
+      "doi": "10.1126/science.3353713",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "brosnan2003",
+      "doi": "10.1038/nature01963",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "salthouse2009",
+      "doi": "10.1016/j.neurobiolaging.2008.09.023",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "rasch2013",
+      "doi": "10.1152/physrev.00032.2012",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "siclari2017",
+      "doi": "10.1038/nn.4545",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "czeisler1999",
+      "doi": "10.1126/science.284.5423.2177",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kirschbaum1993",
+      "doi": "10.1159/000119004",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kreibig2010",
+      "doi": "10.1016/j.biopsycho.2010.03.010",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "dunlosky2013",
+      "doi": "10.1177/1529100612453266",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "black1998",
+      "doi": "10.1080/0969595980050102",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "ehri2001",
+      "doi": "10.3102/00346543071003393",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "ashcraft2001",
+      "doi": "10.1037/0096-3445.130.2.224",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "zimmerman2002",
+      "doi": "10.1207/s15430421tip4102_2",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "wixted2017",
+      "doi": "10.1177/1529100616686966",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kassin2008",
+      "doi": "10.1111/j.1467-8721.2008.00584.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "meissner2014",
+      "doi": "10.1007/s11292-014-9207-6",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bonta1998",
+      "doi": "10.1037/0033-2909.123.2.123",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "fazel2012",
+      "doi": "10.1136/bmj.e4692",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "berman2008",
+      "doi": "10.1111/j.1467-9280.2008.02225.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "ulrich1984",
+      "doi": "10.1126/science.6143402",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "strayer2001",
+      "doi": "10.1111/1467-9280.00386",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "endsley1995",
+      "doi": "10.1518/001872095779049543",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "robertson2013",
+      "doi": "10.1016/j.apergo.2012.05.001",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "valkenburg2013",
+      "doi": "10.1111/jcom.12024",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "suler2004",
+      "doi": "10.1089/1094931041291295",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "schmidt2015",
+      "doi": "10.1080/00913367.2015.1018460",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "scheibehenne2010",
+      "doi": "10.1086/651235",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kahneman1990",
+      "doi": "10.1086/261737",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cox1997",
+      "doi": "10.1146/annurev.psych.48.1.243",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "karney1995",
+      "doi": "10.1037/0033-2909.118.1.3",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "pinquart2017",
+      "doi": "10.1037/dev0000295",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "mchale2012",
+      "doi": "10.1111/j.1741-3737.2012.01011.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "verhage2016",
+      "doi": "10.1037/bul0000038",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "brown2017",
+      "doi": "10.1007/s40279-016-0552-7",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hatzigeorgiadis2011",
+      "doi": "10.1177/1745691611413136",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "lochbaum2026",
+      "doi": "10.3390/sports14080334",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "rhodes2015",
+      "doi": "10.1007/s12160-015-9704-5",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kellmann2018",
+      "doi": "10.1123/ijspp.2017-0759",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "pargament1998",
+      "doi": "10.2307/1388152",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "garssen2021",
+      "doi": "10.1080/10508619.2020.1729570",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "chen2025",
+      "doi": "10.1037/pspa0000438",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "stroebe1999",
+      "doi": "10.1080/074811899201046",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hobfoll2007",
+      "doi": "10.1521/psyc.2007.70.4.283",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "brewin2000",
+      "doi": "10.1037/0022-006X.68.5.748",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "wade2014",
+      "doi": "10.1037/a0035268",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "dedreu2003",
+      "doi": "10.1037/0021-9010.88.4.741",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "pettigrew2006",
+      "doi": "10.1037/0022-3514.90.5.751",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "paluck2009",
+      "doi": "10.1037/a0011989",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "zimbardo1999",
+      "doi": "10.1037/0022-3514.77.6.1271",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "lally2010",
+      "doi": "10.1002/ejsp.674",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "deridder2012",
+      "doi": "10.1177/1088868311418749",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "steel2007",
+      "doi": "10.1037/0033-2909.133.1.65",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "michie2011",
+      "doi": "10.1186/1748-5908-6-42",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kutas2011",
+      "doi": "10.1146/annurev.psych.093008.131123",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "lehtonen2018",
+      "doi": "10.1037/bul0000142",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "castles2018",
+      "doi": "10.1177/1529100618772271",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "graham2007",
+      "doi": "10.1037/0022-0663.99.3.445",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "adler2016",
+      "doi": "10.1177/1088868315585068",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "leder2004",
+      "doi": "10.1348/0007126042369811",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bolwerk2014",
+      "doi": "10.1371/journal.pone.0101035",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "koelsch2014",
+      "doi": "10.1038/nrn3666",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "martin2003",
+      "doi": "10.1016/S0092-6566(02)00534-2",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "lillard2013",
+      "doi": "10.1037/a0029321",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "mark2018",
+      "doi": "10.1080/00224499.2018.1437592",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hyde2005",
+      "doi": "10.1037/0003-066X.60.6.581",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "eastwick2008",
+      "doi": "10.1037/0022-3514.94.2.245",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "laurenceau1998",
+      "doi": "10.1037/0022-3514.74.5.1238",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hawkley2010",
+      "doi": "10.1007/s12160-010-9210-8",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "colquitt2007",
+      "doi": "10.1037/0021-9010.92.4.909",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "harris2003",
+      "doi": "10.1207/S15327957PSPR0702_102-128",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/12676643/",
+          "https://journals.sagepub.com/doi/10.1207/S15327957PSPR0702_102-128"
+        ],
+        "note": "Referanse, DOI og registrert rettelse bekreftet. Rettelsens innhold er fortsatt uavklart."
+      },
+      "classification": {
+        "design": "research_synthesis",
+        "evidence_type": "research_synthesis",
+        "tags": [
+          "critical_review",
+          "meta_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "hartup1999",
+      "doi": "10.1111/1467-8721.00018",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "downey1996",
+      "doi": "10.1037/0022-3514.70.6.1327",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hartgerink2015",
+      "doi": "10.1371/journal.pone.0127002",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kim2011",
+      "doi": "10.1037/a0021466",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "tangney2007",
+      "doi": "10.1146/annurev.psych.56.091103.070145",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "tracy2007",
+      "doi": "10.1037/0022-3514.92.3.506",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "vandeven2009",
+      "doi": "10.1037/a0015669",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "choi2025",
+      "doi": "10.1073/pnas.2425193122",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "posner1980",
+      "doi": "10.1080/00335558008248231",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "miyake2000",
+      "doi": "10.1006/cogp.1999.0734",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "sweller1988",
+      "doi": "10.1016/0364-0213(88)90023-7",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "baddeley2000",
+      "doi": "10.1016/S1364-6613(00)01538-2",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "einstein1990",
+      "doi": "10.1037/0278-7393.16.4.717",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kahneman1979",
+      "doi": "10.2307/1914185",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "slovic1987",
+      "doi": "10.1126/science.3563507",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "gilbert1995",
+      "doi": "10.1037/0033-2909.117.1.21",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "roese1997",
+      "doi": "10.1037/0033-2909.121.1.133",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "festinger1959",
+      "doi": "10.1037/h0041593",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "gigerenzer1996",
+      "doi": "10.1037/0033-295X.103.4.650",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "moore2008",
+      "doi": "10.1037/0033-295X.115.2.502",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "nickerson1998",
+      "doi": "10.1037/1089-2680.2.2.175",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "fischhoff1975",
+      "doi": "10.1037/0096-1523.1.3.288",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "fazio2015",
+      "doi": "10.1037/xge0000098",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "gerber2018",
+      "doi": "10.1037/bul0000127",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "sowislo2013",
+      "doi": "10.1037/a0028931",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bandura1977",
+      "doi": "10.1037/0033-295X.84.2.191",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "ferrari2019",
+      "doi": "10.1007/s12671-019-01134-6",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "leary1990",
+      "doi": "10.1037/0033-2909.107.1.34",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "marcia1966",
+      "doi": "10.1037/h0023281",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/5939604/"
+        ],
+        "note": "Tittel, år, tidsskrift, sider og DOI bekreftet; PubMed har ikke tilgjengelig sammendrag. Ikke en faglig fulltekstkontroll."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "construct_validation"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "fenigstein1975",
+      "doi": "10.1037/h0076760",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://eric.ed.gov/?id=EJ122275",
+          "https://ndlsearch.ndl.go.jp/en/books/R100000136-I1360574094427008000"
+        ],
+        "note": "ERIC-post og NDLs DOI-post samsvarer. Tre komponenter bekreftet på sammendragsnivå."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "scale_development",
+          "component_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "wood2008",
+      "doi": "10.1037/0022-0167.55.3.385",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://www.stir.ac.uk/research/hub/publication/711475",
+          "https://wrap.warwick.ac.uk/id/eprint/27595/"
+        ],
+        "note": "Institusjonelle forskningsregistre bekrefter referansen og DOI."
+      },
+      "classification": {
+        "design": "psychometric_validation",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "scale_development",
+          "factor_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "ryandeci2000",
+      "doi": "10.1037/0003-066X.55.1.68",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "chirkov2003",
+      "doi": "10.1037/0022-3514.84.1.97",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "baumeister1995",
+      "doi": "10.1037/0033-2909.117.3.497",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cohenwills1985",
+      "doi": "10.1037/0033-2909.98.2.310",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "rusbult2003",
+      "doi": "10.1146/annurev.psych.54.101601.145059",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "thomson2018",
+      "doi": "10.1073/pnas.1713191115",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29959208/",
+          "https://pubmed.ncbi.nlm.nih.gov/30962369/"
+        ],
+        "note": "Referanse, DOI og registrert rettelse til tilleggsmaterialet bekreftet. Rettelsens konkrete innhold og utvalgsstørrelse er ikke kontrollert i denne revisjonen."
+      },
+      "classification": {
+        "design": "cross_sectional_observational",
+        "evidence_type": "primary_empirical",
+        "tags": [
+          "cross_cultural",
+          "survey"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "stajkovic2009",
+      "doi": "10.1037/a0015659",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kruger2005",
+      "doi": "10.1037/0022-3514.89.6.925",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "huang2017",
+      "doi": "10.1037/pspi0000097",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "collinsmiller1994",
+      "doi": "10.1037/0033-2909.116.3.457",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "epley2004",
+      "doi": "10.1037/0022-3514.87.3.327",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "selcuk2016",
+      "doi": "10.1111/jomf.12272",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "frith2006",
+      "doi": "10.1016/j.neuron.2006.05.001",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "adolphs2009",
+      "doi": "10.1146/annurev.psych.60.110707.163514",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "wellman2001",
+      "doi": "10.1111/1467-8624.00304",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "elfenbein2002",
+      "doi": "10.1037/0033-2909.128.2.203",
+      "structure": "passed",
+      "bibliographic_recheck": "matched",
+      "fulltext_review": "pending",
+      "recheck": {
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/11931516/"
+        ],
+        "note": "Referanse og DOI bekreftet; sammendrag støtter hovedmønstrene om tverrkulturell gjenkjenning og fordel innen egen gruppe."
+      },
+      "classification": {
+        "design": "meta_analysis",
+        "evidence_type": "quantitative_synthesis",
+        "tags": [
+          "moderator_analysis"
+        ],
+        "status": "provisional",
+        "basis": "registered_method_and_prior_recheck"
+      }
+    },
+    {
+      "id": "ickes1993",
+      "doi": "10.1111/j.1467-6494.1993.tb00783.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "fiske2002",
+      "doi": "10.1037/0022-3514.82.6.878",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "sibley2008",
+      "doi": "10.1177/1088868308319226",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "greenwald1998",
+      "doi": "10.1037/0022-3514.74.6.1464",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "haslam2006",
+      "doi": "10.1207/s15327957pspr1003_4",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "stephan1985",
+      "doi": "10.1111/j.1540-4560.1985.tb01134.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "petty1981",
+      "doi": "10.1037/0022-3514.41.5.847",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "glasman2006",
+      "doi": "10.1037/0033-2909.132.5.778",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "rains2013",
+      "doi": "10.1111/j.1468-2958.2012.01443.x",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cialdini2004",
+      "doi": "10.1146/annurev.psych.55.090902.142015",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "banas2010",
+      "doi": "10.1080/03637751003758193",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "isenberg1986",
+      "doi": "10.1037/0022-3514.50.6.1141",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "esser1998",
+      "doi": "10.1006/obhd.1998.2758",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "karau1993",
+      "doi": "10.1037/0022-3514.65.4.681",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bond1983",
+      "doi": "10.1037/0033-2909.94.2.265",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "stasser1985",
+      "doi": "10.1037/0022-3514.48.6.1467",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "judge2002",
+      "doi": "10.1037/0021-9010.87.4.765",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "keltner2003",
+      "doi": "10.1037/0033-295X.110.2.265",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "burger2009",
+      "doi": "10.1037/a0010932",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "anderson2015",
+      "doi": "10.1037/a0038781",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "cheng2013",
+      "doi": "10.1037/a0030398",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "anderson2002",
+      "doi": "10.1146/annurev.psych.53.100901.135231",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "orobiodecastro2002",
+      "doi": "10.1111/1467-8624.00447",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "carlsmith2008",
+      "doi": "10.1037/a0012165",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bandura1996",
+      "doi": "10.1037/0022-3514.71.2.364",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "hui2020",
+      "doi": "10.1037/bul0000298",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "balliet2011",
+      "doi": "10.1037/a0023489",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "fehr2000",
+      "doi": "10.1257/aer.90.4.980",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "dedreu2000",
+      "doi": "10.1037/0022-3514.78.5.889",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "vanlange2013",
+      "doi": "10.1016/j.obhdp.2012.11.003",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "woolley2010",
+      "doi": "10.1126/science.1193147",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "mccullough1998",
+      "doi": "10.1037/0022-3514.75.6.1586",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "shnabel2008",
+      "doi": "10.1037/0022-3514.94.1.116",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "kim2004",
+      "doi": "10.1037/0021-9010.89.1.104",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "tyler1994",
+      "doi": "10.1037/0022-3514.67.5.850",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    },
+    {
+      "id": "bartal2007",
+      "doi": "10.1177/0002764207302462",
+      "structure": "passed",
+      "bibliographic_recheck": "pending",
+      "fulltext_review": "pending"
+    }
+  ],
+  "taxonomy": {
+    "design": {
+      "experiment": "Kontrollert eksperiment",
+      "research_synthesis": "Forskningssyntese/oversikt",
+      "replication_project": "Replikasjonsprosjekt",
+      "longitudinal_observational": "Longitudinell observasjonsstudie",
+      "psychometric_validation": "Psykometrisk utvikling/validering",
+      "meta_analysis": "Metaanalyse",
+      "cross_sectional_observational": "Tverrsnittsstudie",
+      "theoretical": "Teoretisk arbeid",
+      "case_study": "Kasusstudie",
+      "qualitative": "Kvalitativ undersøkelse",
+      "mixed_methods": "Blandet metode",
+      "structured_observation": "Strukturert observasjonsstudie",
+      "longitudinal_intervention": "Longitudinell intervensjonsstudie"
+    },
+    "evidence_type": {
+      "primary_empirical": "Primær empirisk forskning",
+      "research_synthesis": "Forskningssyntese",
+      "quantitative_synthesis": "Kvantitativ syntese",
+      "meta_research": "Metaforskning",
+      "conceptual": "Konseptuell/teoretisk forskning"
+    },
+    "note": "Design og evidenstype er beskrivende, ikke en rangering av forskningskvalitet. Klassifisering er foreløpig og bygger på registrert metodebeskrivelse og tilgjengelig bibliografisk kildeinformasjon; fulltekststatus er separat."
+  },
+  "research_links": [
+    {
+      "from": "watts2018",
+      "to": "mischel1989",
+      "relation": "conceptual_replication_of_research_program",
+      "note": "Watts mfl. undersøker sammenhenger fra forskningsprogrammet om utsatt behovstilfredsstillelse med longitudinelle data og bakgrunnsjustering. Ikke direkte replikasjon av identisk prosedyre.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29799765/"
+    },
+    {
+      "from": "hazan1987",
+      "to": "ainsworth1970",
+      "relation": "theoretical_extension",
+      "note": "Hazan og Shaver anvender tilknytningsperspektivet fra spedbarns omsorgsrelasjoner på romantisk kjærlighet. Forbindelse på teorinivå, ikke direkte replikasjon av Ainsworth og Bells observasjonsprotokoll.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/3572722/"
+    },
+    {
+      "from": "deci1999",
+      "to": "ryandeci2000",
+      "relation": "thematic_evidence_and_theory",
+      "note": "Metaanalysen undersøker ytre belønninger og indre motivasjon; den senere selvbestemmelsesteoretiske oversikten behandler indre motivasjon og psykologiske behov. Tematisk forbindelse, ikke verifisert direkte sitasjonsforhold eller replikasjon.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+      "additional_sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+      ]
+    }
+  ]
+}

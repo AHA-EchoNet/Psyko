@@ -386,6 +386,26 @@
         else if (target.startsWith("project:")) {const [id,returnTo="advanced"]=target.slice(8).split("|");const p=findById(dataCache?.academyAdvanced||[],id);if(p)renderAcademyProject(p,returnTo);else renderAcademyAdvanced();}
         else if (target.startsWith("tutor:")) {const [id,mode]=target.slice(6).split(":");renderAcademyTutor(id,mode);}
         else if (target === "tutor") renderAcademyTutor();
+        else if (target === "research-academy") renderAcademyResearch();
+        else if (target === "research-capstone") renderAcademyResearchCapstone();
+        else if (target === "research-lab") renderAcademyResearchLab();
+        else if (target === "research-analysis") renderAcademyResearchAnalysis();
+        else if (target === "research-qualitative") renderAcademyResearchQualitative();
+        else if (target === "research-mixed") renderAcademyResearchMixed();
+        else if (target === "research-psychometrics") renderAcademyResearchPsychometrics();
+        else if (target === "research-causal") renderAcademyResearchCausal();
+        else if (target === "research-replication") renderAcademyResearchReplication();
+        else if (target === "research-bayes") renderAcademyResearchBayes();
+        else if (target === "research-meta") renderAcademyResearchMeta();
+        else if (target === "research-publication") renderAcademyResearchPublication();
+        else if (target === "research-studio") renderAcademyResearchStudio();
+        else if (target === "research-design") renderAcademyResearchDesign();
+        else if (target === "research-simulation") renderAcademyResearchSimulation();
+        else if (target === "research-critical") renderAcademyResearchCritical();
+        else if (target === "research-philosophy") renderAcademyResearchPhilosophy();
+        else if (target === "research-theory") renderAcademyResearchTheory();
+        else if (target === "research-library") renderAcademyResearchLibrary();
+        else if (target.startsWith("research-course:")) renderAcademyResearchCourse(target.slice(16));
         else if (target === "specializations") renderAcademySpecializations();
         else if (target.startsWith("specialization:")) renderAcademySpecialization(target.slice(15));
         else if (target === "advanced") renderAcademyAdvanced();
@@ -2297,7 +2317,7 @@
       if (!Array.isArray(list) || list.some(e => !e || typeof e !== "object" || Array.isArray(e))) return false;
       const signature = JSON.stringify(questions.map(q => [q.prompt, q.options, q.correct, q.module_id]));
       if (!list.some(e => e.type === "academy_exam_pass" && e.source_id === exam.id && e.exam_signature === signature && e.score === questions.length && e.total === questions.length)) {
-        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.specialization?"Bestått spesialiseringsprøve":exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
+        list.push({id:"academy_exam_pass_"+exam.id+"_"+Date.now(),type:"academy_exam_pass",source_id:exam.id,title:exam.research?"Bestått forskningsprøve":exam.specialization?"Bestått spesialiseringsprøve":exam.level?"Bestått faglig nivåprøve":"Bestått kapittelprøve",reflection:"",insight_points:0,score:questions.length,total:questions.length,exam_signature:signature,created_at:new Date().toISOString()});
         localStorage.setItem(STORAGE_KEYS.sessions, JSON.stringify(list));
       }
       return true;
@@ -2618,6 +2638,7 @@
       <section class="psyko-academy-chapters" aria-label="Fagområder">${chapters.map((ch,i)=>{const list=modules.filter(m=>m.chapter===ch.id),done=list.filter(m=>completed.has(m.id)).length;return `<button type="button" data-academy-chapter="${escapeHtml(ch.id)}" aria-pressed="false"><span class="psyko-chapter-number">${i+1}</span><strong>${escapeHtml(ch.title)}</strong><small>${done} / ${list.length}</small><progress aria-label="Fullførte moduler" max="${list.length||1}" value="${done}"></progress></button>`;}).join("")}</section>
       <div class="academy-entry-actions" aria-label="Velg læringsaktivitet">
       ${dataCache?.academyStudy?`<button type="button" class="psychology-room-primary" data-open-study="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("academy")}</span><span>Start eller fortsett studieprogrammet →</span></button>`:""}
+      <button type="button" class="psychology-room-back" data-open-research-academy>Psykologisk forskningsakademi →</button>
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-specializations>Faglige spesialiseringsløp →</button>`:""}
       ${dataCache?.academyAdvanced?.length?`<button type="button" class="psychology-room-back" data-open-advanced="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("theories")}</span><span>Videregående fordypningsstudier →</span></button>`:""}
       ${modules.length?`<button type="button" class="psychology-room-back" data-open-tutor="1"><span class="psyko-activity-mark" aria-hidden="true">${workspaceMark("knowledge")}</span><span>PsykoAI · faglig læringsassistent →</span></button>`:""}
@@ -2675,6 +2696,7 @@
     document.querySelector("[data-open-study]")?.addEventListener("click",renderAcademyStudy);
     document.querySelector("[data-open-advanced]")?.addEventListener("click",renderAcademyAdvanced);
     document.querySelector("[data-open-specializations]")?.addEventListener("click",renderAcademySpecializations);
+    document.querySelector("[data-open-research-academy]")?.addEventListener("click",renderAcademyResearch);
     document.querySelector("[data-open-tutor]")?.addEventListener("click",()=>renderAcademyTutor());
     const chapterFilter=document.getElementById("academy-chapter-filter"),statusFilter=document.getElementById("academy-status-filter");
     const updateDirectory=()=>{
@@ -2797,6 +2819,12186 @@
   }
 
   // Curated paths reference canonical curriculum; no duplicated lessons or personal storage.
+
+  // Research curriculum uses fictional exercises, not participant data.
+  function academyResearchCurriculum(){
+    return [
+  {
+    "id": "design",
+    "title": "Forskningsdesign og hypotesedannelse",
+    "rank": 1,
+    "modules": [
+      "metode",
+      "fordypning_trekk",
+      "fordypning_attribusjon"
+    ],
+    "lesson": [
+      "En forskbar problemstilling avgrenser populasjon, fenomen og sammenheng. En hypotese er en presis, etterprøvbar forventning. Operasjonalisering knytter teoretiske begreper til observerbare indikatorer; reliabilitet gjelder målingens konsistens, mens validitet gjelder begrunnelsen for tolkningen.",
+      "En observasjon kan være forenlig med flere teorier. Angi konkurrerende forklaringer før datainnsamlingen. Et design må passe spørsmålet: observasjonsstudier kan belyse mønstre, mens tilfeldig tildeling til kontrollerte betingelser kan styrke årsaksslutninger. Tilfeldig utvalg og tilfeldig tildeling har forskjellige formål.",
+      "Definer primært utfall, inklusjonskriterier og analyse før datainnsamling når det er mulig. Merk utforskende analyser som utforskende. Fiktive øvelser her er ikke forskning på virkelige deltakere."
+    ],
+    "exercise": {
+      "scenario": "En oppdiktet lesestudie sammenligner to grupper. Gruppe A får fem minutter øving og gruppe B får ti. Hypotesen gjelder øvingsmetode, ikke øvingstid.",
+      "choices": [
+        "Behold opplegget og tilskriv alle forskjeller metoden.",
+        "Fordel deltakerne tilfeldig, gi begge grupper samme øvingstid og varier bare metoden.",
+        "Gi gruppe B enda mer øving."
+      ],
+      "outcomes": [
+        "Metode og tid er sammenblandet. En eventuell forskjell kan ikke isoleres til metoden.",
+        "Opplegget gir bedre grunnlag for å isolere metodeeffekten. Det garanterer ikke at en effekt oppstår.",
+        "Ytterligere forskjell i øvingstid forsterker sammenblandingen."
+      ]
+    },
+    "exam": {
+      "id": "research_final_design",
+      "research": "design",
+      "title": "Forskningsdesign og hypotesedannelse",
+      "questions": [
+        {
+          "id": "research_design_1",
+          "module_id": "metode",
+          "prompt": "En forsker vil undersøke om planlagt repetisjon påvirker senere hukommelse. Hvilken hypotese er mest etterprøvbar?",
+          "options": [
+            "Deltakere med planlagt repetisjon vil i gjennomsnitt huske flere av de samme ordene etter én uke enn deltakere med like lang samlet øving uten planen.",
+            "Repetisjon har en positiv betydning for alle mennesker i alle sammenhenger.",
+            "Hukommelse er et viktig og interessant fenomen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "En avgrenset hypotese angir sammenligning, utfall og tidsrom.",
+            "En universell påstand uten definerte mål er dårlig avgrenset.",
+            "Interesse for et fenomen er ikke en testbar prediksjon."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_2",
+          "module_id": "fordypning_trekk",
+          "prompt": "Et prosjekt vil måle en relativt stabil sosial tendens. Hva er en begrunnet operasjonalisering?",
+          "options": [
+            "Bruke én samtales varighet som fullstendig trekkmål.",
+            "Bruke et begrunnet trekkmål sammen med gjentatte observasjoner i flere relevante situasjoner.",
+            "Velge en personlighetsetikett ut fra forskerens førsteinntrykk."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Én situasjon kan påvirkes av kontekst.",
+            "Flere relevante indikatorer kan belyse en tendens og dens målebegrensninger.",
+            "Et førsteinntrykk er ikke et systematisk validert mål."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_3",
+          "module_id": "fordypning_attribusjon",
+          "prompt": "En forsker vil vite om situasjonsinformasjon endrer årsaksforklaringer. Hvilket primært utfall passer best?",
+          "options": [
+            "Forskerens vurdering av hva som egentlig forårsaket hendelsen.",
+            "Antall ord i instruksjonen.",
+            "Deltakernes registrerte tilskrivning av årsaker til den samme hendelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Faktisk årsak er ikke identisk med tilskrevet årsak.",
+            "Instruksjonslengde måler ikke deltakernes forklaring.",
+            "Utfallet må svare på hypotesen om deltakernes attribusjoner."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_4",
+          "module_id": "metode",
+          "prompt": "En undersøkelse trekker tilfeldig 300 personer fra en definert liste, men lar dem selv velge tiltak. Hva er det viktig å skille?",
+          "options": [
+            "Tilfeldig utvalg kan støtte representativitet for listen; selvvalg av tiltak kan skape systematiske gruppeforskjeller.",
+            "Tilfeldig utvalg betyr automatisk tilfeldig tildeling av tiltak.",
+            "Selvvalg av tiltak gjør alle årsaksslutninger like sterke som i et kontrollert forsøk."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Utvalg og tildeling løser ulike metodiske problemer.",
+            "De to randomiseringsprosessene er forskjellige.",
+            "Selvseleksjon kan sammenblande tiltak og deltakerkjennetegn."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_design_5",
+          "module_id": "metode",
+          "prompt": "En analyse finner et uventet mønster etter at mange ulike utfall er undersøkt. Hvordan bør det rapporteres?",
+          "options": [
+            "Som en forhåndsdefinert primærhypotese selv om den ble formulert etterpå.",
+            "Som et utforskende funn med tydelig beskrivelse av analysene og forslag til en uavhengig bekreftende undersøkelse.",
+            "Bare rapportere mønsteret uten å opplyse om de andre analysene."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Hypotesens faktiske tidspunkt må ikke omskrives.",
+            "Åpenhet om utforskning skiller hypotesegenerering fra bekreftelse.",
+            "Selektiv rapportering kan gi et skjevt evidensgrunnlag."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "experiment",
+    "title": "Eksperimentell psykologi",
+    "rank": 2,
+    "modules": [
+      "kognisjon",
+      "fordypning_arbeidsminne",
+      "fordypning_persepsjon",
+      "laring"
+    ],
+    "lesson": [
+      "Eksperimenter varierer en eller flere uavhengige variabler og registrerer definerte utfall. En kontrollbetingelse, standardiserte instrukser og tilfeldig tildeling kan redusere alternative forklaringer. En manipulasjonskontroll undersøker om den planlagte forskjellen faktisk ble etablert.",
+      "I faktorielle design kombineres nivåer av flere faktorer. En hovedvirkning gjelder gjennomsnittlig forskjell over den andre faktoren; en interaksjon gjelder om virkningen av én faktor avhenger av den andre. Forskjeller i observerte tall er ikke i seg selv statistisk evidens.",
+      "Ved gjentatte målinger kan rekkefølge, tretthet og øving påvirke resultatet. Motbalansering og passende pauser kan redusere slike problemer. Replikasjon, tydelig rapportering og avgrensning av generaliserbarhet styrker kunnskapsgrunnlaget."
+    ],
+    "exercise": {
+      "scenario": "Et fiktivt 2 × 2-forsøk måler antall riktige (av 20): enkel oppgave uten belastning 18, enkel med belastning 16, krevende uten belastning 15, krevende med belastning 9.",
+      "choices": [
+        "Belastningen har like stor observert virkning på begge oppgavetyper.",
+        "Belastningen reduserer treff med 2 på enkel og 6 på krevende oppgave; dette er et illustrativt samspill på 4 poeng.",
+        "Tallene alene viser statistisk signifikans."
+      ],
+      "outcomes": [
+        "Forskjellene er 2 og 6, ikke like.",
+        "Riktig beskrivelse av de fiktive cellegjennomsnittene. Utvalgsstørrelse og variasjon trengs for inferens.",
+        "Signifikans kan ikke avgjøres fra fire gjennomsnitt alene."
+      ]
+    },
+    "exam": {
+      "id": "research_final_experiment",
+      "research": "experiment",
+      "title": "Eksperimentell psykologi",
+      "questions": [
+        {
+          "id": "research_experiment_1",
+          "module_id": "kognisjon",
+          "prompt": "Et ankerforsøk lar gruppene bruke ulike kalkulatorer i tillegg til ulike starttall. Hvilket design isolerer ankervariabelen bedre?",
+          "options": [
+            "Beholde ulike kalkulatorer og bare øke antallet deltakere.",
+            "La hver deltaker velge både starttall og utstyr.",
+            "Gi gruppene samme utstyr og instruksjon, varier starttallet ved tilfeldig tildeling."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Et større utvalg fjerner ikke en systematisk designforskjell.",
+            "Selvvalg kan introdusere ytterligere gruppeforskjeller.",
+            "Standardisering reduserer sammenblanding av anker og utstyr."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_2",
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "Alle deltakere utfører først en oppgave uten belastning og deretter med belastning. Hvordan kan rekkefølgeeffekter undersøkes?",
+          "options": [
+            "Motbalansere rekkefølgen mellom deltakerne og registrere resultater i begge betingelser.",
+            "Alltid øke belastningen i siste forsøk for å fremheve forskjellen.",
+            "Bare beholde målingen i siste betingelse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Motbalansering kan redusere systematisk sammenblanding med øving eller tretthet.",
+            "En fast rekkefølge gir fortsatt alternative forklaringer.",
+            "Én betingelse er ikke nok til å undersøke forskjellen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_3",
+          "module_id": "fordypning_persepsjon",
+          "prompt": "Et forventningssignal skal påvirke tolkningen av et bilde. Hvorfor kan en manipulasjonskontroll være relevant?",
+          "options": [
+            "Den kan erstatte registreringen av bildetolkning.",
+            "Den kan undersøke om signalet faktisk endret forventningen slik forsøket forutsatte.",
+            "Den beviser i seg selv hvilken persepsjonsteori som er korrekt."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Det primære utfallet må fortsatt måles.",
+            "Kontrollen undersøker om manipulasjonen virker som planlagt, ikke hele teorien.",
+            "En etablert forventningsforskjell avgjør ikke alene mekanismen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_4",
+          "module_id": "laring",
+          "prompt": "I et fiktivt forsøk gir øving A fire poeng høyere forsinket resultat enn B ved lav belastning, men bare ett poeng ved høy belastning. Hva beskriver tallene?",
+          "options": [
+            "Identiske observerte øvingseffekter i begge betingelser.",
+            "Et sikkert bevis på statistisk signifikans.",
+            "En observert forskjell i øvingseffekt mellom belastningsnivåene, som kan undersøkes som en interaksjon."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fire og ett poeng er ikke samme forskjell.",
+            "Inferens krever blant annet informasjon om variasjon og utvalg.",
+            "Interaksjonen gjelder forskjell mellom forskjeller."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_experiment_5",
+          "module_id": "fordypning_persepsjon",
+          "prompt": "Et kontrollert visuelt forsøk finner en effekt hos et avgrenset studentutvalg. Hvordan bør en påstand om generalisering håndteres?",
+          "options": [
+            "Avgrense slutningen til undersøkte oppgaver og utvalg, og undersøke replikasjon i relevante andre grupper og situasjoner.",
+            "Anta at alle perseptuelle prosesser hos alle mennesker påvirkes identisk.",
+            "Forkaste forsøket fordi deltakerne ikke representerer hele befolkningen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Intern kontroll og generaliserbarhet er ulike egenskaper ved evidens.",
+            "En avgrenset studie etablerer ikke universell virkning.",
+            "Avgrensede utvalg kan likevel gi informativ evidens."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "quantitative",
+    "title": "Kvantitativ metode og statistikk",
+    "rank": 3,
+    "modules": [
+      "metode",
+      "kognisjon",
+      "laring",
+      "fordypning_trekk"
+    ],
+    "lesson": [
+      "Kvantitative data beskriver målbare egenskaper ved observasjoner. Gjennomsnitt og median belyser ulike sider av sentraltendens; spredning viser hvor forskjellige observasjonene er. Et gruppesnitt alene beskriver ikke alle deltakerne. Undersøk skala, fordeling, manglende data og ekstreme observasjoner før du velger sammendrag.",
+      "En effektstørrelse uttrykker størrelsen på en forskjell eller sammenheng. Et konfidensintervall uttrykker statistisk usikkerhet under modellens forutsetninger; et 95 prosent konfidensintervall er konstruert med en prosedyre som ved gjentatte forsøk dekker den sanne parameteren i 95 prosent av tilfellene under forutsetningene. En p-verdi er sannsynligheten, gitt nullhypotesen og modellforutsetningene, for et testresultat minst like ekstremt som det observerte. Den er ikke sannsynligheten for at nullhypotesen er sann.",
+      "Korrelasjon kan skyldes flere mekanismer, inkludert felles årsaker og seleksjon. Statistisk signifikans er heller ikke det samme som praktisk betydning. Rapporter effekt, usikkerhet, design og analysevalg sammen. Flere tester øker risikoen for minst ett falskt positivt funn dersom man ikke tar hensyn til testfamilien. Skille mellom bekreftende og utforskende analyser."
+    ],
+    "exercise": {
+      "scenario": "I en fiktiv studie er gjennomsnittet på en 20-poengs prøve 12 i kontrollgruppen og 15 i tiltaksgruppen. Det beregnede 95 prosent konfidensintervallet for differansen er −1 til 7 poeng. Anta at modellforutsetningene er oppfylt.",
+      "choices": [
+        "Tiltaket har sikkert ingen effekt fordi intervallet inkluderer null.",
+        "Den estimerte differansen er 3 poeng, men intervallet viser betydelig usikkerhet og omfatter null.",
+        "Det er 95 prosent sannsynlighet for at den faste sanne differansen ligger i akkurat dette intervallet."
+      ],
+      "outcomes": [
+        "Intervallet utelukker ikke en relevant effekt; manglende statistisk sikkerhet er ikke bevis på fravær.",
+        "Riktig. Resultatet må tolkes sammen med design, usikkerhet og praktisk betydning.",
+        "Denne frekventistiske intervalltolkningen er feil; 95 prosent viser til prosedyren ved gjentatte forsøk."
+      ]
+    },
+    "exam": {
+      "id": "research_final_quantitative",
+      "research": "quantitative",
+      "title": "Kvantitativ metode og statistikk",
+      "questions": [
+        {
+          "id": "research_quantitative_1",
+          "module_id": "metode",
+          "prompt": "Fem fiktive responstider er 200, 210, 220, 230 og 900 millisekunder. Hva er medianen?",
+          "options": [
+            "352 millisekunder.",
+            "220 millisekunder.",
+            "900 millisekunder."
+          ],
+          "correct": 1,
+          "feedback": [
+            "352 er gjennomsnittet, ikke medianen.",
+            "Medianen er den midterste sorterte observasjonen.",
+            "900 er den største observasjonen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_2",
+          "module_id": "laring",
+          "prompt": "En fiktiv studie estimerer en forskjell på 2 poeng med et 95 prosent konfidensintervall fra −2 til 6. Hva er en forsvarlig konklusjon?",
+          "options": [
+            "Tiltaket er bevist virkningsløst.",
+            "Den sanne effekten er med sikkerhet 2 poeng.",
+            "Estimert effekt er 2 poeng; dataene gir under modellforutsetningene betydelig usikkerhet, også om retningen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Usikker evidens er ikke bevis for ingen effekt.",
+            "Punktestimatet er usikkert.",
+            "Intervallet inkluderer både negative og positive differanser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_3",
+          "module_id": "metode",
+          "prompt": "En test av en forhåndsdefinert nullhypotese gir p = 0,03. Hva uttrykker denne verdien under testens forutsetninger?",
+          "options": [
+            "Sannsynligheten under nullhypotesen for et testresultat minst like ekstremt som det observerte.",
+            "Tre prosent sannsynlighet for at nullhypotesen er sann.",
+            "Nittisju prosent sannsynlighet for at forsøket vil replikere."
+          ],
+          "correct": 0,
+          "feedback": [
+            "P-verdien er betinget av nullhypotesen og modellen.",
+            "P-verdien gir ikke sannsynligheten for hypotesen.",
+            "Replikasjonssannsynlighet avhenger av flere forhold."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_4",
+          "module_id": "kognisjon",
+          "prompt": "Et datasett viser positiv korrelasjon mellom øvingstid og testscore. Hvilken opplysning er spesielt relevant før en årsakspåstand fremmes?",
+          "options": [
+            "Om korrelasjonen er skrevet med to eller tre desimaler.",
+            "Om tidligere ferdigheter, motivasjon eller andre forhold påvirker både øvingstid og testscore.",
+            "Om begge variablene har fått samme navn i datasettet."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Flere desimaler løser ikke årsaksproblemet.",
+            "Felles årsaker kan forklare en sammenheng uten at den ene variabelen forårsaker den andre.",
+            "Variabelnavn endrer ikke evidensgrunnlaget."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_quantitative_5",
+          "module_id": "fordypning_trekk",
+          "prompt": "En svært stor studie finner en statistisk signifikant, men svært liten forskjell i gjennomsnittlig trekkskår. Hva bør forskeren rapportere?",
+          "options": [
+            "Bare at p-verdien er under terskelen.",
+            "At forskjellen nødvendigvis er viktig for hvert individ.",
+            "Effektstørrelse, usikkerhet, målekvalitet og betydning for den aktuelle anvendelsen."
+          ],
+          "correct": 2,
+          "feedback": [
+            "En terskel alene beskriver ikke forskjellens størrelse.",
+            "En gruppeforskjell avgjør ikke enkeltpersoners egenskaper.",
+            "Statistisk signifikans og praktisk betydning er forskjellige spørsmål."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qualitative",
+    "title": "Kvalitativ metode",
+    "rank": 4,
+    "modules": [
+      "metode",
+      "fordypning_humanisme",
+      "fordypning_identitet",
+      "fordypning_medvirkning"
+    ],
+    "lesson": [
+      "Kvalitativ forskning undersøker erfaringer, mening, praksiser og kontekst gjennom eksempelvis intervju, observasjon og dokumentanalyse. Utvalget begrunnes ut fra forskningsspørsmålet og den relevante variasjonen i erfaringer. Et strategisk utvalg har ikke automatisk statistisk representativitet.",
+      "I tematisk analyse kan forskeren arbeide med nærlesning, koding, utvikling og revisjon av temaer. Koder er analytiske merkelapper; temaer organiserer meningsmønstre i materialet. Ulike metodetradisjoner har ulike kriterier for kvalitet. Refleksivitet innebærer å synliggjøre hvordan forskerens posisjon og fortolkning påvirker kunnskapsproduksjonen.",
+      "Et transparent analyseforløp gjør det mulig å forstå hvordan konklusjonene er utviklet. Undersøk også materiale som utfordrer en foreløpig fortolkning. Sitater kan illustrere temaer, men antall sitater er ikke uten videre et prevalensmål. Bruk informert samtykke, dataminimering og beskyttelse av konfidensialitet; øvelsene her inneholder bare oppdiktet materiale."
+    ],
+    "exercise": {
+      "scenario": "Tre oppdiktede intervjusitater fra et kurs: A: «Jeg fikk velge oppgave, men skjønte ikke instruksjonen.» B: «Læreren forklarte godt, men alle måtte følge samme plan.» C: «Jeg kunne velge og fikk god forklaring.»",
+      "choices": [
+        "Kode alle tre som tilfredse fordi kurset tilbød valg.",
+        "Kode valgmulighet og forståelig informasjon separat, og undersøke hvordan dimensjonene kombineres.",
+        "Konkludere med at nøyaktig to tredeler av alle kursdeltakere opplever dårlig medvirkning."
+      ],
+      "outcomes": [
+        "En slik kode skjuler relevante forskjeller mellom utsagnene.",
+        "Riktig. De to dimensjonene kan skilles analytisk, og variasjon mellom utsagnene kan undersøkes.",
+        "Tre konstruerte utsagn gir ikke et representativt prevalensestimat."
+      ]
+    },
+    "exam": {
+      "id": "research_final_qualitative",
+      "research": "qualitative",
+      "title": "Kvalitativ metode",
+      "questions": [
+        {
+          "id": "research_qualitative_1",
+          "module_id": "fordypning_humanisme",
+          "prompt": "En studie spør hvordan voksne opplever mening i en ny arbeidssituasjon. Hva er en hensiktsmessig intervjustrategi?",
+          "options": [
+            "Åpne spørsmål om konkrete erfaringer og oppfølgingsspørsmål som gir rom for deltakernes egne beskrivelser.",
+            "Stille bare ledende spørsmål som bekrefter forskerens teori om mening.",
+            "Registrere utelukkende hvor mange timer hver deltaker arbeider."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Åpne spørsmål kan gi tilgang til deltakernes egne meningsfortolkninger.",
+            "Ledende spørsmål kan begrense materialets variasjon.",
+            "Arbeidstid alene beskriver ikke opplevd mening."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_2",
+          "module_id": "fordypning_identitet",
+          "prompt": "I et intervju sier en deltaker at hun har valgt studium, men fortsatt undersøker ulike yrkesmuligheter. Hvilken kodebruk er mest presis?",
+          "options": [
+            "Kode hele utsagnet som fravær av identitet.",
+            "Skille utsagn om forpliktelse til studium fra utsagn om videre utforskning.",
+            "Bruke en fast personlighetsetikett som erstatning for sitatets innhold."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Utsagnet dokumenterer ikke fravær av identitet.",
+            "Separate koder bevarer ulike sider ved erfaringen.",
+            "En etikett kan skjule mening og kontekst."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_3",
+          "module_id": "metode",
+          "prompt": "En kvalitativ forsker merker at egne erfaringer påvirker hvilke intervjuspørsmål som følges opp. Hva er et godt refleksivt grep?",
+          "options": [
+            "Påstå at forskeren er uten perspektiv fordi intervjuene er skrevet ut.",
+            "Utelate alle intervjusvar som ikke samsvarer med forskerens forventninger.",
+            "Dokumentere egen posisjon, valg og antakelser, og undersøke alternative fortolkninger i materialet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Transkripsjon fjerner ikke forskerens perspektiv.",
+            "Selektiv utelatelse kan svekke analysens troverdighet.",
+            "Refleksivitet synliggjør forskerens bidrag til analyseprosessen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_4",
+          "module_id": "fordypning_medvirkning",
+          "prompt": "Et foreløpig tema i en studie er at god informasjon gir opplevd innflytelse. Ett intervju beskriver tydelig informasjon, men ingen reell valgmulighet. Hva bør forskeren gjøre?",
+          "options": [
+            "Undersøke hvordan dette utsagnet utfordrer temaet og eventuelt skille informasjon fra innflytelse.",
+            "Fjerne utsagnet fordi det passer dårlig med det foreløpige temaet.",
+            "Konkludere med at de øvrige intervjuene er falske."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Avvikende materiale kan skjerpe eller endre en analytisk fortolkning.",
+            "Å utelate moteksempler kan gi en for ensidig analyse.",
+            "Ulike erfaringer trenger ikke innebære at noen utsagn er falske."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_qualitative_5",
+          "module_id": "metode",
+          "prompt": "En intervjustudie bruker et strategisk utvalg på tolv personer med ulike erfaringer. Hva kan forskeren mest forsvarlig hevde?",
+          "options": [
+            "Prosentandelen som nevner et tema, er automatisk et befolkningsestimat.",
+            "Studien kan belyse meningsmønstre og relevant variasjon i materialet, med en begrunnet drøfting av overførbarhet.",
+            "Et lite kvalitativt utvalg kan aldri gi noen faglig kunnskap."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Uten egnet sannsynlighetsutvalg er et slikt estimat ikke automatisk gyldig.",
+            "Strategisk utvalg og analytisk overførbarhet har andre formål enn statistisk representativitet.",
+            "Kvalitative studier kan gi dybdekunnskap om erfaringer og prosesser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
+,
+  {
+    "id": "ethics",
+    "title": "Vitenskapsteori og forskningsetikk",
+    "rank": 5,
+    "modules": [
+      "metode",
+      "fordypning_medvirkning",
+      "fordypning_humanisme"
+    ],
+    "lesson": [
+      "Vitenskapsteori undersøker hva kunnskap er og hvordan den begrunnes. En hypotetisk-deduktiv tilnærming utleder testbare forventninger fra teorier. Motstridende resultater kan utfordre teorien, målingen eller hjelpeantakelsene. Empirisk støtte er ikke endelig bevis. Fortolkende tilnærminger undersøker mening og kontekst; metodens egnethet avhenger av spørsmålet.",
+      "Forskningsetikk omfatter redelighet, respekt for deltakere, vurdering av belastning og ansvarlig behandling av informasjon. Informert og frivillig deltakelse krever særlig oppmerksomhet ved avhengighetsforhold. Pseudonymisering er ikke anonymisering når en kobling fortsatt kan identifisere personer. Forskningsetiske hensyn må vurderes i tillegg til rettslige krav.",
+      "Dokumenter analysevalg, relevante avvik og usikkerhet. Forhåndsregistrering synliggjør planlagte analyser; senere utforskning er legitim når den merkes tydelig. Åpenhet må avveies mot konfidensialitet. Kildegrunnlag: De nasjonale forskningsetiske komiteenes generelle retningslinjer og NESHs retningslinjer (forskningsetikk.no)."
+    ],
+    "exercise": {
+      "scenario": "En fiktiv lærer vil undersøke stress blant egne studenter og gi ekstrapoeng bare til dem som deltar. Hva bør endres?",
+      "choices": [
+        "Beholde ordningen fordi studentene kan si nei.",
+        "Redusere avhengighetspress, sikre reell frivillighet, tilby et tilsvarende alternativ og avklare etiske og rettslige krav.",
+        "Fjerne all informasjon om studien."
+      ],
+      "outcomes": [
+        "Formell valgfrihet er ikke nok ved press.",
+        "Riktig. Frivillighet og informasjon må ivaretas før rekruttering.",
+        "Manglende informasjon svekker informert deltakelse."
+      ]
+    },
+    "exam": {
+      "id": "research_final_ethics",
+      "research": "ethics",
+      "title": "Vitenskapsteori og forskningsetikk",
+      "questions": [
+        {
+          "id": "research_ethics_1",
+          "module_id": "metode",
+          "prompt": "En teori forutsier bedre hukommelse etter en øvingsform, men studien finner ingen forskjell. Hva bør forskeren gjøre?",
+          "options": [
+            "Erklære teorien endelig sann.",
+            "Forkaste all hukommelsesforskning.",
+            "Undersøke prediksjonen, målekvaliteten og forsøksforutsetningene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Mulige målefeil beviser ikke teorien.",
+            "Ett funn avgjør ikke hele feltet.",
+            "Motstridende funn må vurderes mot teori og testforutsetninger."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_2",
+          "module_id": "fordypning_medvirkning",
+          "prompt": "En veileder rekrutterer egne studenter. Hva styrker reell frivillighet?",
+          "options": [
+            "Uavhengig rekruttering og klar informasjon om at avslag ikke påvirker vurderingen.",
+            "Offentlig håndsopprekning.",
+            "Deltakelse som vilkår for veiledning."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Dette kan redusere avhengighetspress.",
+            "Offentlige svar kan skape sosialt press.",
+            "Koblingen kan undergrave frivillighet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_3",
+          "module_id": "metode",
+          "prompt": "Intervjudata har koder, men forskeren har en separat nøkkel til navn. Hvordan bør materialet beskrives?",
+          "options": [
+            "Fullstendig anonymt.",
+            "Pseudonymisert.",
+            "Offentlig."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Koblingsnøkkelen muliggjør identifikasjon.",
+            "Pseudonymisering reduserer risiko, men fjerner ikke nødvendigvis personopplysningsstatus.",
+            "Fjerning av navn gjør ikke data offentlige."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_4",
+          "module_id": "metode",
+          "prompt": "En interessant sammenheng ble oppdaget etter datainnsamlingen og var ikke forhåndsregistrert. Hvordan bør den rapporteres?",
+          "options": [
+            "Som den opprinnelige hypotesen.",
+            "Bare dersom den bekrefter teorien.",
+            "Som utforskende, med relevante analysevalg og usikkerhet."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette skjuler tidspunktet for hypotesedannelsen.",
+            "Selektiv rapportering kan villede.",
+            "Åpen merking skiller utforskning fra planlagt hypotesetesting."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_ethics_5",
+          "module_id": "fordypning_humanisme",
+          "prompt": "En fortolkende studie undersøker opplevd mening etter et livsskifte. Hva er et relevant kvalitetskriterium?",
+          "options": [
+            "Transparent, kontekstfølsom fortolkning og drøfting av alternative lesninger.",
+            "At alle erfaringer reduseres til én årsakslov.",
+            "At fortolkningen ikke trenger begrunnelse."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Fortolkningen må begrunnes i materialet.",
+            "Dette er ikke et krav til fortolkende forskning.",
+            "Fortolkning krever faglig begrunnelse."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "critical_reading",
+    "title": "Kritisk lesning av forskningsartikler",
+    "rank": 6,
+    "modules": [
+      "metode",
+      "kognisjon",
+      "laring"
+    ],
+    "lesson": [
+      "Skill mellom problemstilling, tidligere kunnskap, metode, resultater og diskusjon. Identifiser hva som faktisk er målt, hvem som deltok, sammenligningsgrunnlaget og hvilke slutninger designet tillater. Sammendrag erstatter ikke en vurdering av metode og resultater.",
+      "Undersøk utvalgsseleksjon, frafall, målekvalitet, alternative forklaringer og usikkerhet. En statistisk signifikant effekt kan være liten i praksis. Kontroller at data støtter konklusjonen og at generaliseringer er begrunnet. Kvalitative artikler krever også vurdering av kontekst, analyseforløp og fortolkning.",
+      "Se etter analyseplan, avvik, finansiering, interessekonflikter og tilgjengelig dokumentasjon. Fagfellevurdering er en kvalitetskontroll, ikke en garanti. Sammenlign med uavhengige studier. APA Journal Article Reporting Standards (apastyle.apa.org/jars/) gir veiledning om transparent rapportering av kvantitative, kvalitative og kombinerte studier."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv artikkel: 80 frivillige valgte digital eller papirbasert øving. Digitalgruppen fikk to poeng mer på en 100-poengs prøve. Ingen usikkerhetsmål rapporteres. Overskriften hevder årsakssammenheng.",
+      "choices": [
+        "Godta årsakspåstanden fordi studien har 80 deltakere.",
+        "Vurdere selvseleksjon, manglende usikkerhetsmål og praktisk relevans før en begrenset konklusjon.",
+        "Avvise at gruppene kan ha forskjellige resultater."
+      ],
+      "outcomes": [
+        "Utvalgsstørrelse fjerner ikke alternative forklaringer.",
+        "Riktig. Forskjellen gir ikke alene grunnlag for årsakspåstanden.",
+        "Observasjonsdata kan belyse forskjeller."
+      ]
+    },
+    "exam": {
+      "id": "research_final_critical_reading",
+      "research": "critical_reading",
+      "title": "Kritisk lesning av forskningsartikler",
+      "questions": [
+        {
+          "id": "research_critical_reading_1",
+          "module_id": "laring",
+          "prompt": "En studie sammenligner selvvalgte grupper og hevder at lesing forårsaker høyere prøveskår. Hva bør undersøkes først?",
+          "options": [
+            "Overskriftens lengde.",
+            "Om gruppene skilte seg på forhånd og om designet utelukker relevante alternative forklaringer.",
+            "Antall referanser."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Lengden sier lite om kausalitet.",
+            "Selvseleksjon kan skape forskjeller uavhengig av lesing.",
+            "Referanseantall etablerer ikke kausalitet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_2",
+          "module_id": "metode",
+          "prompt": "En artikkel rapporterer p = 0,01 for en forskjell på 0,2 poeng på en 100-poengs skala. Hva bør etterspørres?",
+          "options": [
+            "En garanti for at hypotesen er sann.",
+            "Kun en ny p-verdi.",
+            "Konfidensintervall, målekvalitet og praktisk relevans."
+          ],
+          "correct": 2,
+          "feedback": [
+            "P-verdien gir ingen garanti.",
+            "En ny p-verdi beskriver ikke relevansen.",
+            "Effekt og usikkerhet må tolkes i kontekst."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_3",
+          "module_id": "kognisjon",
+          "prompt": "En hukommelsesstudie med universitetsstudenter konkluderer med at funnet gjelder alle aldersgrupper. Hvilken begrensning er viktig?",
+          "options": [
+            "Utvalget og konteksten begrenser generalisering.",
+            "Funnet er automatisk usant.",
+            "Alder kan aldri være relevant."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Bredere generalisering må begrunnes.",
+            "Et avgrenset utvalg kan gi gyldig kunnskap.",
+            "Alder kan påvirke hukommelsesprosesser."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_4",
+          "module_id": "metode",
+          "prompt": "En randomisert studie har langt større frafall i tiltaksgruppen enn i kontrollgruppen. Hva bør leseren undersøke?",
+          "options": [
+            "Ingenting fordi tildelingen var tilfeldig.",
+            "Frafallsårsaker, håndtering av manglende data og følsomhetsanalyser.",
+            "Om kontrollgruppen kan fjernes."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Differensielt frafall kan svekke sammenlignbarheten.",
+            "Dette belyser risiko for skjevhet.",
+            "Kontrollgruppen er et viktig sammenligningsgrunnlag."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_critical_reading_5",
+          "module_id": "metode",
+          "prompt": "En fagfellevurdert studie finansiert av produsenten av tiltaket viser lovende resultater. Hvordan bør den vurderes?",
+          "options": [
+            "Godtas uten videre.",
+            "Avvises utelukkende på grunn av finansieringen.",
+            "Vurdere interessekonflikter, uavhengighet, metode og uavhengig replikasjon."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Fagfellevurdering er ingen garanti.",
+            "Finansiering alene avgjør ikke gyldighet.",
+            "Interessekonflikter må vurderes sammen med metodisk kvalitet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
+,
+  {
+    "id": "systematic_review",
+    "title": "Systematiske litteraturstudier og metaanalyse",
+    "rank": 7,
+    "modules": [
+      "metode",
+      "laring",
+      "fordypning_arbeidsminne"
+    ],
+    "lesson": [
+      "En systematisk litteraturstudie besvarer et avgrenset spørsmål gjennom eksplisitte metoder for søk, utvalg, kvalitetsvurdering og syntese. For tiltaksstudier kan PICO (populasjon, tiltak, sammenligning og utfall) strukturere spørsmålet. Utarbeid en protokoll, dokumenter databaser, søkestrenger og datoer, fjern dubletter, vurder titler og sammendrag, og dokumenter fulltekstutvalg og eksklusjonsgrunner. Flere rapporter kan beskrive samme studie. PRISMA 2020 er en rapporteringsstandard, ikke i seg selv en garanti for metodisk kvalitet. Kilde: Page mfl. (2021), https://doi.org/10.1136/bmj.n160.",
+      "Metaanalyse er statistisk sammenstilling av tilstrekkelig sammenlignbare effektestimater. Kontroller effektmål, retning, måleenheter, usikkerhet og avhengighet mellom estimater. Ved invers-variansvekting får mer presise estimater vanligvis større vekt. Heterogenitet er variasjon mellom studienes resultater; kliniske, metodiske og statistiske forskjeller må vurderes. Et forest plot viser estimater og intervaller; et samlet estimat er ikke en garanti for samme effekt i alle kontekster. En systematisk oversikt kan være nyttig uten metaanalyse.",
+      "Vurder risiko for systematiske skjevheter, manglende resultater, upresise estimater og hvor direkte studiene belyser spørsmålet. En følsomhetsanalyse undersøker om konklusjonen endres ved forsvarlige alternative valg. Publikasjonsskjevhet kan oppstå når sannsynligheten for publisering avhenger av resultatet. Asymmetri i et traktplott er ikke alene bevis på slik skjevhet. Kilder: Cochrane Handbook, kapittel 10 og 15, https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 og https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv litteraturstudie om øvingsmetoder: 120 treff, 20 dubletter, 100 unike poster, 70 utelatt ved tittel/sammendrag, alle 30 fulltekster vurdert, 18 utelatt med begrunnelse, 12 inkluderte rapporter fra 10 studier. Tre studier måler vesentlig forskjellige utfall. Hva er en god neste handling?",
+      "choices": [
+        "Slå sammen alle tolv rapporter som uavhengige effekter.",
+        "Kartlegge rapporter mot studier, vurdere sammenlignbarhet og skjevhetsrisiko, og begrunne eventuell kvantitativ syntese.",
+        "Bare ta med studier med signifikante resultater."
+      ],
+      "outcomes": [
+        "Flere rapporter kan beskrive samme deltakere og gi dobbelttelling.",
+        "Riktig. Syntesen må ta hensyn til avhengighet og sammenlignbarhet.",
+        "Signifikansbasert seleksjon kan gi en skjev oversikt."
+      ]
+    },
+    "exam": {
+      "id": "research_final_systematic_review",
+      "research": "systematic_review",
+      "title": "Systematiske litteraturstudier og metaanalyse",
+      "questions": [
+        {
+          "id": "research_systematic_review_1",
+          "module_id": "metode",
+          "prompt": "Hva er den viktigste funksjonen til en protokoll før en systematisk litteraturstudie?",
+          "options": [
+            "Dokumentere planlagte spørsmål, inklusjonskriterier, søk og analyser før resultatene påvirker valgene.",
+            "Garantere at alle inkluderte studier har lav risiko for skjevhet.",
+            "Erstatte selve søket og kvalitetsvurderingen."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Protokollen gjør planlagte valg og senere avvik synlige.",
+            "En protokoll kan ikke garantere kvaliteten på primærstudiene.",
+            "Søk og vurdering må faktisk gjennomføres."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_2",
+          "module_id": "laring",
+          "prompt": "To artikler beskriver samme forsøksgruppe og samme utfall ved samme tidspunkt. Hva bør forskeren gjøre?",
+          "options": [
+            "Telle dem som to uavhengige studier.",
+            "Koble rapportene til samme studie og unngå dobbeltelling av deltakere og effekter.",
+            "Utelate begge uavhengig av innhold."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Dobbelttelling kan gi misvisende vekt og presisjon.",
+            "Rapport og studie er ikke nødvendigvis samme analyseenhet.",
+            "Rapportene kan inneholde utfyllende informasjon."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_3",
+          "module_id": "metode",
+          "prompt": "To uavhengige studier bruker samme effektmål og en invers-variansvektet modell uten mellomstudievarians. A har estimat 2 og varians 1; B har estimat 6 og varians 4. Hva er det vektede gjennomsnittet?",
+          "options": [
+            "4,0.",
+            "5,2.",
+            "2,8."
+          ],
+          "correct": 2,
+          "feedback": [
+            "4 er det uvektede gjennomsnittet.",
+            "5,2 ville favorisere den mindre presise studien.",
+            "Vektene 1 og 0,25 gir (2 + 1,5) / 1,25 = 2,8."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_4",
+          "module_id": "fordypning_arbeidsminne",
+          "prompt": "Studier av arbeidsminnetrening bruker ulike aldersgrupper, oppgaver og måletidspunkter. Hva bør vurderes før metaanalyse?",
+          "options": [
+            "Om studiene belyser et sammenlignbart spørsmål og om ulikhetene krever separat syntese.",
+            "Bare om alle bruker ordet arbeidsminne.",
+            "Om et samlet estimat kan fjerne alle metodiske forskjeller."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Populasjon, måling og tidspunkt påvirker meningen med syntesen.",
+            "Felles terminologi sikrer ikke sammenlignbarhet.",
+            "En statistisk modell fjerner ikke metodiske forskjeller."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_systematic_review_5",
+          "module_id": "metode",
+          "prompt": "En oversikt finner flere registrerte studier uten tilgjengelige resultater. Hva er en forsvarlig reaksjon?",
+          "options": [
+            "Anta at alle har null effekt.",
+            "Undersøke risiko for manglende resultater og betydningen for evidensstyrken, uten å dikte opp effekter.",
+            "Ignorere registreringene fordi bare publiserte artikler teller."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Manglende resultater gir ikke et kjent effektestimat.",
+            "Selektiv tilgjengelighet kan gi skjevhet i syntesen.",
+            "Manglende resultater er relevante for skjevhetsvurderingen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scientific_argument",
+    "title": "Vitenskapelig argumentasjon",
+    "rank": 8,
+    "modules": [
+      "metode",
+      "fordypning_attribusjon",
+      "fordypning_kognisjon"
+    ],
+    "lesson": [
+      "Et vitenskapelig argument knytter en avgrenset påstand til relevant evidens gjennom en eksplisitt begrunnelse. Skill mellom observasjon, fortolkning og konklusjon. En deduktiv slutning er gyldig når konklusjonen følger av premissene; premissene må også vurderes. Induktive slutninger støttes i varierende grad av evidensen, og abduksjon vurderer mulige forklaringer. At en teori forutsier et observert resultat, gjør ikke teorien til den eneste mulige forklaringen.",
+      "Formuler konkurrerende hypoteser, vurder alternative forklaringer og undersøk moteksempler. Vær oppmerksom på bekreftelsesskjevhet, selektiv evidensbruk, personangrep og falske dikotomier. Kildekritikk vurderer datagrunnlaget og metoden; forskerens autoritet kan ikke erstatte evidens. Revider konklusjonen når bedre begrunnet kunnskap foreligger.",
+      "Tilpass styrken i språket til evidensens kvalitet, presisjon, konsistens og relevans. En enkelt studie kan gi støtte uten å etablere sikker kunnskap. Fravær av overbevisende evidens er ikke nødvendigvis evidens for fravær; presise estimater som utelukker relevante effekter kan støtte en avgrenset ekvivalenskonklusjon når design og analyse tillater det. Skill normative anbefalinger fra empiriske funn og synliggjør verdipremissene. For tolkning av synteser: Cochrane Handbook, kapittel 15, https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15."
+    ],
+    "exercise": {
+      "scenario": "Fiktiv diskusjon: En liten observasjonsstudie finner sammenheng mellom søvn og konsentrasjon. En student hevder at sammenhengen beviser én bestemt årsaksteori, mens en annen hevder at studien derfor er verdiløs. Velg det best begrunnede argumentet.",
+      "choices": [
+        "Den første studenten har rett fordi teorien forutsier resultatet.",
+        "Funnet er forenlig med teorien, men andre forklaringer må undersøkes; studien gir begrenset evidens uten å avgjøre kausalitet.",
+        "Den andre studenten har rett fordi observasjonsstudier aldri gir kunnskap."
+      ],
+      "outcomes": [
+        "Et forventet resultat kan følge av flere teorier.",
+        "Riktig. Påstanden avgrenses til evidensens styrke og designets muligheter.",
+        "Observasjonsstudier kan gi relevant evidens om mønstre."
+      ]
+    },
+    "exam": {
+      "id": "research_final_scientific_argument",
+      "research": "scientific_argument",
+      "title": "Vitenskapelig argumentasjon",
+      "questions": [
+        {
+          "id": "research_scientific_argument_1",
+          "module_id": "metode",
+          "prompt": "En teori sier at et fenomen vil føre til et bestemt resultat. Resultatet observeres. Hva kan konkluderes rent logisk?",
+          "options": [
+            "Teorien er nødvendigvis sann.",
+            "Alle konkurrerende teorier er falske.",
+            "Resultatet er forenlig med teorien, men beviser den ikke alene."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Dette er en ugyldig slutning som bekrefter konsekventen.",
+            "Andre teorier kan forutsi samme resultat.",
+            "Flere forklaringer kan være forenlige med observasjonen."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_2",
+          "module_id": "fordypning_attribusjon",
+          "prompt": "En forsker forklarer svake prøveresultater med manglende motivasjon, men elevene fikk også ulike instruksjoner. Hva styrker argumentet?",
+          "options": [
+            "Undersøke instruksjonene som konkurrerende forklaring og utforme en test som kan skille hypotesene.",
+            "Ignorere instruksjonene fordi motivasjon er en kjent teori.",
+            "Bruke forskerens status som bevis."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Konkurrerende forklaringer bør gjøres etterprøvbare.",
+            "En kjent teori utelukker ikke situasjonelle forklaringer.",
+            "Autoritet erstatter ikke empirisk evidens."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_3",
+          "module_id": "fordypning_kognisjon",
+          "prompt": "En litteraturdrøfting siterer bare studier som støtter hypotesen, selv om relevante motfunn finnes. Hva er hovedproblemet?",
+          "options": [
+            "Alle støttende studier er nødvendigvis falske.",
+            "Selektiv evidensbruk kan gi et misvisende bilde av kunnskapen.",
+            "En hypotese bør aldri ha støtte."
+          ],
+          "correct": 1,
+          "feedback": [
+            "Ensidig utvalg gjør ikke hvert enkelt funn falskt.",
+            "Relevant motevidens må vurderes sammen med støttende evidens.",
+            "Hypoteser kan få empirisk støtte."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_4",
+          "module_id": "metode",
+          "prompt": "En liten studie gir et bredt konfidensintervall som inkluderer null og en viktig positiv effekt. Hvilken konklusjon er best begrunnet?",
+          "options": [
+            "Tiltaket har ingen effekt.",
+            "Tiltaket har sikkert en viktig effekt.",
+            "Dataene er for upresise til å avgjøre om effekten er neglisjerbar eller viktig."
+          ],
+          "correct": 2,
+          "feedback": [
+            "Intervallet utelukker ikke en viktig effekt.",
+            "Intervallet utelukker ikke null.",
+            "Konklusjonen uttrykker relevant usikkerhet."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        },
+        {
+          "id": "research_scientific_argument_5",
+          "module_id": "metode",
+          "prompt": "En studie finner en liten forbedring i prøveskår. En politisk anbefaling hevder at alle skoler derfor må innføre tiltaket. Hvilken argumentasjon er mest fullstendig?",
+          "options": [
+            "Skille funnet fra anbefalingen og drøfte usikkerhet, kostnader, alternativer og verdipremisser.",
+            "Trekke anbefalingen direkte fra p-verdien.",
+            "Avvise at forskning kan informere praktiske beslutninger."
+          ],
+          "correct": 0,
+          "feedback": [
+            "Normative anbefalinger krever flere premisser enn et effektestimat.",
+            "Statistiske mål avgjør ikke alene hva som bør gjøres.",
+            "Forskning kan informere valg uten å avgjøre dem alene."
+          ],
+          "editorial_state": "draft_not_independently_reviewed"
+        }
+      ]
+    }
+  }
+];
+  }
+  function academyResearchStatus(courses,modules,sessions){
+    const ids=new Set(modules.map(m=>m.id)),records=Array.isArray(sessions)?sessions:[];
+    if(new Set(courses.map(c=>c.id)).size!==courses.length||ids.size!==modules.length)return [];
+    let previous=true;
+    return courses.map((c,i)=>{
+      const e=c.exam,qs=e?.questions||[];
+      const available=c.rank===i+1&&c.modules.length>0&&c.modules.every(id=>ids.has(id))&&e?.id==="research_final_"+c.id&&e.research===c.id&&qs.length===5&&new Set(qs.map(q=>q.id)).size===5&&qs.every(q=>c.modules.includes(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+      const unlocked=available&&previous;
+      const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+      const passed=unlocked&&records.some(r=>r?.type==="academy_exam_pass"&&r.source_id===e.id&&r.exam_signature===signature&&r.score===qs.length&&r.total===qs.length);
+      previous=passed;
+      return {id:c.id,title:c.title,rank:c.rank,examId:e?.id,available,unlocked,passed,total:qs.length};
+    });
+  }
+  function academyResearchCapstone(){
+    return {
+  "id": "research_capstone_v1",
+  "research": "capstone",
+  "title": "Avsluttende forskningsprosjekt",
+  "questions": [
+    {
+      "id": "research_capstone_1",
+      "course": "design",
+      "module_id": "metode",
+      "stage": "Problemstilling",
+      "prompt": "Problemstilling – Hvilken primærhypotese om aktiv gjenhenting sammenlignet med gjenlesing er mest etterprøvbar?",
+      "options": [
+        "Gjenhentingsgruppen får høyere gjennomsnitt på en forhåndsdefinert 20-poengs prøve etter én uke.",
+        "Gjenhenting er alltid best.",
+        "Studentene blir mer intelligente."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Grupper, utfall og tidspunkt er avgrenset.",
+        "Påstanden er uavgrenset.",
+        "Intelligens er ikke planlagt utfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_2",
+      "course": "experiment",
+      "module_id": "laring",
+      "stage": "Forsøksdesign",
+      "prompt": "Forsøksdesign – Hvilket design styrker en årsaksslutning om øvingsmetoden?",
+      "options": [
+        "Selvvalg av metode og ulike tekster.",
+        "Tilfeldig tildeling, samme tekst, øvingstid og prøve, blind vurdering der mulig.",
+        "Test bare tiltaksgruppen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvseleksjon og ulik tekst gir alternative forklaringer.",
+        "Designet reduserer systematiske forskjeller og vurderingsskjevhet.",
+        "Sammenligningsgrunnlag mangler."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_3",
+      "course": "ethics",
+      "module_id": "fordypning_medvirkning",
+      "stage": "Forskningsetikk",
+      "prompt": "Forskningsetikk – En lærer vil rekruttere egne studenter. Hva bør planlegges?",
+      "options": [
+        "Obligatorisk deltakelse.",
+        "Bedre karakterer ved deltakelse.",
+        "Uavhengig rekruttering, tydelig informasjon, frivillighet og alternativ uten negative konsekvenser samt avklaring av personvern og etiske krav."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Tvang undergraver frivillighet.",
+        "Karakterinsentiver kan skape press.",
+        "Planen reduserer press og ivaretar deltakernes rettigheter."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_4",
+      "course": "design",
+      "module_id": "metode",
+      "stage": "Analyseprotokoll",
+      "prompt": "Analyseprotokoll – Hva bør registreres før datainnsamlingen?",
+      "options": [
+        "Primært utfall etter én uke, analyse av gruppedifferanse og plan for manglende data.",
+        "Bare analyser som blir signifikante.",
+        "Utfall valgt etter resultatene uten opplysning om endringen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Planen skiller bekreftende fra utforskende analyser.",
+        "Resultatavhengig seleksjon kan skjeve rapporteringen.",
+        "Avvik må dokumenteres."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_5",
+      "course": "experiment",
+      "module_id": "laring",
+      "stage": "Datainnsamling",
+      "prompt": "Datainnsamling – I den fiktive studien randomiseres 40 voksne til hver gruppe. Ved ukesprøven mangler 2 kontroller og 8 i tiltaksgruppen. Hva må undersøkes?",
+      "options": [
+        "Ingenting fordi studien var randomisert.",
+        "Frafallsårsaker, gruppeforskjeller og følsomhet for antakelser om manglende data.",
+        "Slett seks kontroller for å utligne antallet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Differensielt frafall kan svekke sammenlignbarhet.",
+        "Frafallet må vurderes og rapporteres.",
+        "Vilkårlig sletting kan gi mer skjevhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_6",
+      "course": "quantitative",
+      "module_id": "metode",
+      "stage": "Kvantitativ analyse",
+      "prompt": "Kvantitativ analyse – Blant dem som tok prøven, er gjennomsnittet 12 i kontrollgruppen og 15 i tiltaksgruppen. Hva er den ujusterte observerte differansen?",
+      "options": [
+        "27 poeng.",
+        "25 prosentpoeng.",
+        "3 poeng i favør av tiltaket."
+      ],
+      "correct": 2,
+      "feedback": [
+        "27 er summen.",
+        "25 prosent er relativ økning, ikke prosentpoeng.",
+        "15 minus 12 er 3; estimatet gjelder observerte utfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_7",
+      "course": "quantitative",
+      "module_id": "metode",
+      "stage": "Statistisk usikkerhet",
+      "prompt": "Statistisk usikkerhet – En fiktiv analyse av de observerte resultatene gir differanse 3 og 95 prosent konfidensintervall −1 til 7 poeng. Hva er riktig?",
+      "options": [
+        "Intervallet omfatter null og relevante positive effekter; usikkerhet og frafall må vurderes.",
+        "Effekten er bevist fordi differansen er positiv.",
+        "Tiltaket har sikkert ingen effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Estimatet må tolkes sammen med design og frafall.",
+        "Et positivt estimat er ikke sikkert bevis.",
+        "En relevant positiv effekt er ikke utelukket."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_8",
+      "course": "qualitative",
+      "module_id": "fordypning_humanisme",
+      "stage": "Kvalitativ analyse",
+      "prompt": "Kvalitativ analyse – Tre oppdiktede intervjusvar beskriver gjenhenting som krevende, nyttig eller begge deler. Hva er en god strategi?",
+      "options": [
+        "Generaliser prosentfordelingen til alle voksne.",
+        "Kode vanskelighetsgrad og nytte separat, undersøk variasjon og reflekter over fortolkningen.",
+        "Fjern utsagn som motsier hypotesen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Tre utsagn gir ikke et befolkningsestimat.",
+        "Strategien bevarer variasjon og moteksempler.",
+        "Selektiv utelatelse svekker troverdighet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_9",
+      "course": "systematic_review",
+      "module_id": "metode",
+      "stage": "Litteratursyntese",
+      "prompt": "Litteratursyntese – To tidligere artikler beskriver samme deltakere og utfall. En tredje undersøker barn med en annen prøve. Hvordan brukes de?",
+      "options": [
+        "Tell alle som tre uavhengige direkte replikasjoner.",
+        "Utelat alle fordi de er forskjellige.",
+        "Koble overlappende rapporter til samme studie, vurder sammenlignbarhet og drøft indirekte evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette kan dobbelttelle og overse ulikheter.",
+        "Forskjellene kan være informative.",
+        "Dette unngår å overdrive uavhengighet og relevans."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_10",
+      "course": "critical_reading",
+      "module_id": "metode",
+      "stage": "Fagfellekritikk",
+      "prompt": "Fagfellekritikk – En fagfelle spør om det differensielle frafallet kan forklare resultatet. Hva er et godt svar?",
+      "options": [
+        "Anerkjenn begrensningen, rapporter frafall per gruppe og gjennomfør eller begrunn relevante følsomhetsanalyser.",
+        "Avvis innvendingen fordi studien var randomisert.",
+        "Fjern omtalen av frafallet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Responsen synliggjør og undersøker usikkerhet.",
+        "Randomisering fjerner ikke alle frafallsproblemer.",
+        "Å skjule frafall svekker rapporteringen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_11",
+      "course": "scientific_argument",
+      "module_id": "fordypning_attribusjon",
+      "stage": "Konklusjon",
+      "prompt": "Konklusjon – Hva er den best begrunnede konklusjonen i den simulerte studien?",
+      "options": [
+        "Gjenhenting virker alltid bedre.",
+        "Observert forskjell favoriserer gjenhenting, men usikkerhet og frafall begrenser slutningen; videre forskning trengs.",
+        "Alle læringsteorier er falske."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dataene støtter ikke en universell påstand.",
+        "Konklusjonen samsvarer med data og begrensninger.",
+        "Ett upresist funn avgjør ikke alle teorier."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_capstone_12",
+      "course": "ethics",
+      "module_id": "metode",
+      "stage": "Rapportering",
+      "prompt": "Rapportering – Hvordan bør sluttprosjektet presenteres?",
+      "options": [
+        "Som en faktisk studie med virkelige deltakere.",
+        "Som en fagfellevurdert artikkel fordi eleven har bestått.",
+        "Som en eksplisitt simulering med fiktive data, dokumenterte valg og begrensninger, uten påstand om faktisk publisering."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Deltakerne og tallene er konstruerte.",
+        "En intern prøve er ikke ekstern fagfellevurdering.",
+        "Dette skiller læringsarbeid fra faktisk forskning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};
+  }
+  function academyResearchCapstoneStatus(courses,modules,sessions,exam){
+    const rows=academyResearchStatus(courses,modules,sessions),qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const courseIds=new Set(courses.map(c=>c.id));
+    const available=rows.length===8&&rows.every(r=>r.available)&&exam?.id==="research_capstone_v1"&&exam.research==="capstone"&&qs.length===12&&new Set(qs.map(q=>q.id)).size===12&&new Set(qs.map(q=>q.course)).size===8&&qs.every(q=>courseIds.has(q.course)&&ids.has(q.module_id)&&courses.some(c=>c.id===q.course&&c.modules.includes(q.module_id))&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&rows.every(r=>r.passed);
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===12&&r.total===12);
+    return {id:exam?.id,available,unlocked,passed,total:qs.length,completedCourses:rows.filter(r=>r.passed).length};
+  }
+  function getAcademyResearchCapstoneStatus(){return academyResearchCapstoneStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchCapstone());}
+  // Pedagogical model: independent normal draws generated with a reproducible PRNG.
+  function researchLabModel(n,effect,sigma,offset,seed){
+    if(![20,40,80].includes(n)||![0,2,4].includes(effect)||![2,4,6].includes(sigma)||![0,2].includes(offset)||!Number.isInteger(seed)||seed<1||seed>9999)return null;
+    let state=seed>>>0;
+    const uniform=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return (state+0.5)/4294967296;};
+    const normal=()=>Math.sqrt(-2*Math.log(uniform()))*Math.cos(2*Math.PI*uniform());
+    const control=Array.from({length:n},()=>12+sigma*normal());
+    const treatment=Array.from({length:n},()=>12+effect+offset+sigma*normal());
+    const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
+    const controlMean=mean(control),treatmentMean=mean(treatment),difference=treatmentMean-controlMean;
+    const se=sigma*Math.sqrt(2/n),margin=1.959963984540054*se;
+    return {n,effect,sigma,offset,seed,control,treatment,controlMean,treatmentMean,difference,se,lower:difference-margin,upper:difference+margin,target:effect+offset};
+  }
+  function academyResearchLabExam(){return {
+  "id": "research_lab_v1",
+  "research": "advanced_lab",
+  "title": "Avansert forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_lab_1",
+      "module_id": "metode",
+      "stage": "Utvalgsstørrelse",
+      "prompt": "Utvalgsstørrelse – To uavhengige grupper har samme kjente standardavvik 4. Hva skjer med differansens modellbaserte standardfeil når antallet per gruppe økes fra 20 til 80?",
+      "options": [
+        "Den halveres.",
+        "Den firedobles.",
+        "Den er uendret."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Standardfeilen er 4 × kvadratroten av (2/n); firedoblet n halverer den.",
+        "Større n gir mindre, ikke større, standardfeil.",
+        "Standardfeilen avhenger av n."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_lab_2",
+      "module_id": "metode",
+      "stage": "Spredning",
+      "prompt": "Spredning – Begge gruppenes kjente standardavvik økes fra 2 til 4, mens n holdes fast. Hva skjer med bredden på det modellbaserte 95 prosent-intervallet?",
+      "options": [
+        "Den halveres.",
+        "Den dobles.",
+        "Den er uendret."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Større spredning gir større standardfeil.",
+        "Intervallbredden er proporsjonal med standardavviket i denne modellen.",
+        "Spredningen inngår i standardfeilen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_lab_3",
+      "module_id": "metode",
+      "stage": "Konfundering",
+      "prompt": "Konfundering – I modellen er den direkte tiltakseffekten 0, men tiltaksgruppen har en systematisk grunnforskjell på +2. Hvilken forventet gruppedifferanse har modellen?",
+      "options": [
+        "0, fordi det ikke finnes en tiltakseffekt.",
+        "−2.",
+        "+2, selv om den direkte tiltakseffekten er null."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Grunnforskjellen påvirker den observerte kontrasten.",
+        "Grunnforskjellen er positiv.",
+        "Gruppekontrasten summerer effekt og grunnforskjell."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_lab_4",
+      "module_id": "metode",
+      "stage": "Replikasjon",
+      "prompt": "Replikasjon – Du beholder alle modellparametere, men velger et nytt tilfeldig starttall (seed). Hva illustrerer forskjellen mellom de to simulerte estimatene?",
+      "options": [
+        "Utvalgsvariasjon under samme modell.",
+        "At den sanne effekten nødvendigvis har endret seg.",
+        "At alle reelle studier har samme data."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Nye pseudotilfeldige trekk illustrerer variasjon i utvalgsestimater.",
+        "Parametrene er holdt faste.",
+        "Simuleringene er ikke observerte studier."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_lab_5",
+      "module_id": "metode",
+      "stage": "Intervalltolkning",
+      "prompt": "Intervalltolkning – Modellen bruker kjente standardavvik og uavhengige normalfordelte observasjoner. Hvilken parameter er 95 prosent-intervallet konstruert for?",
+      "options": [
+        "Sannsynligheten for at en enkelt deltaker får et bestemt resultat.",
+        "Forskjellen mellom gruppenes forventede verdier, inkludert en eventuell grunnforskjell.",
+        "Alltid den direkte årsakseffekten alene, også med konfundering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Intervallet gjelder gruppedifferansen, ikke enkeltutfall.",
+        "Dette er parameteren som estimeres; dekningen er en egenskap ved intervallprosedyren under modellen.",
+        "En grunnforskjell inngår også i kontrasten."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_lab_6",
+      "module_id": "metode",
+      "stage": "Vitenskapelig dokumentasjon",
+      "prompt": "Vitenskapelig dokumentasjon – Hva kan et simuleringslaboratorium med oppdiktede data dokumentere?",
+      "options": [
+        "At tiltaket faktisk virker hos pasienter.",
+        "At en statistisk modell alltid passer virkelige data.",
+        "Hvordan utvalgsvariasjon, antakelser og analysemetoder virker i den konstruerte modellen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ingen virkelige deltakere eller behandlingsutfall inngår.",
+        "Virkelige data kan avvike fra modellen.",
+        "Simulering kan belyse metodeegenskaper, men er ikke empirisk evidens for tiltaket."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchLabStatus(capstone,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_lab_v1"&&exam.research==="advanced_lab"&&qs.length===6&&new Set(qs.map(q=>q.id)).size===6&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&capstone?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===6&&r.total===6);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchLabStatus(){return academyResearchLabStatus(getAcademyResearchCapstoneStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchLabExam());}
+  function renderAcademyResearchLab(){
+    const status=getAcademyResearchLabStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-lab-detail><h3>Avansert psykologisk forskningslaboratorium</h3><p>Undervisningsutkast. Fiktive normalfordelte målinger i vilkårlige enheter, ikke faktiske deltakerdata. Modellen antar uavhengige observasjoner og kjent likt standardavvik. Ingen kliniske slutninger.</p><div class="psyko-lab-workspace"><section><h4>Forsøksvariabler</h4><div class="lab-controls"><label>Antall per gruppe<select data-rl-n><option>20</option><option selected>40</option><option>80</option></select></label><label>Direkte effekt i modellen<select data-rl-effect><option>0</option><option selected>2</option><option>4</option></select></label><label>Kjent standardavvik<select data-rl-sigma><option>2</option><option selected>4</option><option>6</option></select></label><label>Systematisk grunnforskjell<select data-rl-offset><option selected>0</option><option>2</option></select></label><label>Replikasjon (starttall)<select data-rl-seed><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div></section><section><h4>Modellresultater</h4><div data-rl-summary aria-live="polite"></div></section></div><details><summary>Vis hele det simulerte datasettet</summary><div data-rl-data></div></details><p>Standardfeil = kjent standardavvik × √(2/n). Modellbasert 95 % z-intervall = observert differanse ± 1,96 × standardfeilen. Intervallet gjelder gruppekontrasten, ikke nødvendigvis årsakseffekten. Dekningen gjelder ved gjentatte uavhengige utvalg under modellantakelsene, ikke en garanti for fem viste replikasjoner.</p><p>Prøv samme starttall med større n eller spredning, eller bytt starttall med faste parametere. Med grunnforskjell 2 er modellens forventede gruppekontrast 2 større enn den direkte effekten. Alle innstillinger og datasett forsvinner når du forlater laboratoriet.</p><button type="button" class="psychology-room-primary" data-rl-exam>${status.passed?"Repeter laboratorieprøven →":"Start laboratorieprøven →"}</button>${status.passed?`<p data-rl-proof>Laboratoriemerke oppnådd · 6 av 6 riktige. Internt læringsmerke, ikke akkreditert.</p>`:""}</article>`));
+    bindBack();
+    const get=name=>Number(document.querySelector("[data-rl-"+name+"]").value);
+    const fmt=n=>n.toFixed(2).replace(".",",");
+    function update(){
+      const r=researchLabModel(get("n"),get("effect"),get("sigma"),get("offset"),get("seed"));
+      if(!r)return;
+      document.querySelector("[data-rl-summary]").innerHTML=`<p>Kontroll: <strong data-rl-control>${fmt(r.controlMean)}</strong> · Tiltak: <strong data-rl-treatment>${fmt(r.treatmentMean)}</strong></p><p>Observert differanse: <strong data-rl-difference>${fmt(r.difference)}</strong></p><p>Standardfeil: <strong data-rl-se>${fmt(r.se)}</strong></p><p>95 % intervall: <strong data-rl-interval>${fmt(r.lower)} til ${fmt(r.upper)}</strong></p><p>Forventet gruppekontrast: <strong data-rl-target>${fmt(r.target)}</strong> · direkte effekt: ${fmt(r.effect)}</p><p>${r.offset?"Grunnforskjellen bidrar til kontrasten; den er ikke et rent estimat av den direkte effekten.":"Ingen systematisk grunnforskjell i modellen."}</p>`;
+      document.querySelector("[data-rl-data]").innerHTML=`<p>Kontroll (${r.n}): ${r.control.map(fmt).join("; ")}</p><p>Tiltak (${r.n}): ${r.treatment.map(fmt).join("; ")}</p><p>Visningen er avrundet; beregninger bruker uavrundede verdier.</p>`;
+    }
+    document.querySelectorAll("[data-research-lab-detail] select").forEach(s=>s.addEventListener("change",update));
+    document.querySelector("[data-rl-exam]")?.addEventListener("click",()=>renderAcademyExam(academyResearchLabExam(),"research-lab"));
+    update();
+  }
+  function researchAnalysisDescribe(values){
+    if(!Array.isArray(values)||values.length<2||!values.every(Number.isFinite))return null;
+    const n=values.length,mean=values.reduce((s,v)=>s+v,0)/n,ss=values.reduce((s,v)=>s+(v-mean)**2,0),sorted=[...values].sort((a,b)=>a-b);
+    return {n,mean,sd:Math.sqrt(ss/(n-1)),median:n%2?sorted[(n-1)/2]:(sorted[n/2-1]+sorted[n/2])/2,ss};
+  }
+  function researchAnalysisRegression(x,y){
+    const a=researchAnalysisDescribe(x),b=researchAnalysisDescribe(y);
+    if(!a||!b||a.n!==b.n||a.ss<=0||b.ss<=0)return null;
+    const cross=x.reduce((s,v,i)=>s+(v-a.mean)*(y[i]-b.mean),0);
+    const slope=cross/a.ss,intercept=b.mean-slope*a.mean,r=Math.max(-1,Math.min(1,cross/Math.sqrt(a.ss*b.ss)));
+    return {slope,intercept,r,r2:r*r};
+  }
+  function researchAnalysisPairs(n,slope,noise,seed){
+    if(![20,40,80].includes(n)||![-1,0,1].includes(slope)||![0,1,3].includes(noise)||![1,2,3,4,5].includes(seed))return null;
+    let state=seed>>>0;
+    const uniform=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return (state+.5)/4294967296;};
+    const normal=()=>Math.sqrt(-2*Math.log(uniform()))*Math.cos(2*Math.PI*uniform());
+    const x=Array.from({length:n},(_,i)=>-3+6*i/(n-1)),y=x.map(v=>10+slope*v+noise*normal());
+    return {x,y,fit:researchAnalysisRegression(x,y)};
+  }
+  function researchAnalysisTwoSidedP(z){
+    if(!Number.isFinite(z))return null;
+    // Standard normal tail approximation (absolute error below 1e-7).
+    const x=Math.abs(z),t=1/(1+0.2316419*x),poly=t*(0.319381530+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));
+    return Math.min(1,Math.max(0,2*Math.exp(-x*x/2)/Math.sqrt(2*Math.PI)*poly));
+  }
+  function researchAnalysisGroups(a,b,sigma){
+    const x=researchAnalysisDescribe(a),y=researchAnalysisDescribe(b);
+    if(!x||!y||!Number.isFinite(sigma)||sigma<=0)return null;
+    const difference=y.mean-x.mean,pooledSD=Math.sqrt((x.ss+y.ss)/(x.n+y.n-2)),se=sigma*Math.sqrt(1/x.n+1/y.n),z=difference/se;
+    return {x,y,difference,pooledSD,d:pooledSD>0?difference/pooledSD:null,z,p:researchAnalysisTwoSidedP(z),lower:difference-1.959963984540054*se,upper:difference+1.959963984540054*se};
+  }
+  function researchAnalysisHistogram(a,b){
+    if(!researchAnalysisDescribe(a)||!researchAnalysisDescribe(b))return null;
+    const min=Math.min(...a,...b),max=Math.max(...a,...b),lo=min===max?min-.5:min,hi=min===max?max+.5:max,width=(hi-lo)/8;
+    const counts=values=>{const bins=Array(8).fill(0);values.forEach(v=>bins[Math.min(7,Math.max(0,Math.floor((v-lo)/width)))]++);return bins;};
+    return {lo,hi,width,a:counts(a),b:counts(b)};
+  }
+  function academyResearchAnalysisExam(){return {
+  "id": "research_analysis_v1",
+  "research": "analysis_workshop",
+  "title": "Statistisk analyseverksted",
+  "questions": [
+    {
+      "id": "research_analysis_1",
+      "module_id": "metode",
+      "stage": "Korrelasjon",
+      "prompt": "Korrelasjon – Hva betyr Pearsons r = −0,8 i et datasett?",
+      "options": [
+        "En sterk negativ lineær sammenheng i materialet.",
+        "En reduksjon på nøyaktig 80 prosent.",
+        "At X nødvendigvis forårsaker Y."
+      ],
+      "correct": 0,
+      "feedback": [
+        "r beskriver retning og styrke av lineær samvariasjon.",
+        "r er en enhetsløs korrelasjon, ikke prosentvis endring.",
+        "Korrelasjon etablerer ikke årsak."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_2",
+      "module_id": "metode",
+      "stage": "Regresjon",
+      "prompt": "Regresjon – En enkel regresjon gir y = 10 + 2x. Hva betyr helningen?",
+      "options": [
+        "Hvert observert y er nøyaktig dobbelt så stort som x.",
+        "Predikert y øker med to enheter når x øker med én enhet.",
+        "Korrelasjonen er 2."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Regresjonen beskriver prediksjoner, ikke nødvendigvis alle observasjoner.",
+        "Helningen uttrykker endring i predikert y per x-enhet.",
+        "Pearsons r ligger mellom −1 og 1."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_3",
+      "module_id": "metode",
+      "stage": "Forklaringsgrad",
+      "prompt": "Forklaringsgrad – I en enkel lineær regresjon med konstantledd er r = −0,5. Hva er R²?",
+      "options": [
+        "−0,25.",
+        "0,50.",
+        "0,25."
+      ],
+      "correct": 2,
+      "feedback": [
+        "R² er ikke negativ i denne modellen.",
+        "r er ikke R².",
+        "Kvadrering gir 0,25, andelen observert variasjon som modellen beskriver."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_4",
+      "module_id": "metode",
+      "stage": "Effektstørrelse",
+      "prompt": "Effektstørrelse – To grupper har gjennomsnitt 12 og 15 og samlet standardavvik 4. Hva er Cohens d for tiltak minus kontroll?",
+      "options": [
+        "3,0.",
+        "0,75.",
+        "1,33."
+      ],
+      "correct": 1,
+      "feedback": [
+        "3 er den ustandardiserte differansen.",
+        "(15 − 12)/4 = 0,75.",
+        "Dette er omtrent den omvendte brøken."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_5",
+      "module_id": "metode",
+      "stage": "Hypotesetesting",
+      "prompt": "Hypotesetesting – En forhåndsdefinert tosidig z-test med gyldige modellantakelser gir p = 0,03. Hva betyr dette?",
+      "options": [
+        "Nullhypotesen har 3 prosent sannsynlighet for å være sann.",
+        "Tiltaket er praktisk viktig.",
+        "Under nullhypotesen er sannsynligheten for en minst like ekstrem absolutt z-verdi 0,03."
+      ],
+      "correct": 2,
+      "feedback": [
+        "p er ikke sannsynligheten for hypotesen.",
+        "Praktisk betydning krever vurdering av effekt og kontekst.",
+        "Dette er den tosidige p-verdiens definisjon."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_6",
+      "module_id": "metode",
+      "stage": "Fordeling",
+      "prompt": "Fordeling – Hvorfor bør to histogrammer bruke felles intervallgrenser når gruppenes fordelinger sammenlignes?",
+      "options": [
+        "For å gjøre frekvenser ved samme verdier sammenlignbare.",
+        "For å tvinge gruppene til å få samme gjennomsnitt.",
+        "For å bevise normalfordeling."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Felles klasser gjør direkte sammenligning mulig; ulikt n krever også oppmerksomhet på relative frekvenser.",
+        "Binning endrer ikke rådataenes gjennomsnitt.",
+        "Et histogram kan ikke bevise en fordelingsmodell."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_7",
+      "module_id": "metode",
+      "stage": "Konstante data",
+      "prompt": "Konstante data – Alle observerte y-verdier er 10, mens x varierer. Hvordan bør Pearson-korrelasjonen rapporteres?",
+      "options": [
+        "Som +1.",
+        "Som 0 med sikkerhet.",
+        "Som udefinert fordi y mangler variasjon."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ingen positiv perfekt lineær samvariasjon kan beregnes.",
+        "Null korrelasjon og udefinert korrelasjon er forskjellige.",
+        "Standardavviket til y er null, så korrelasjonens nevner er null."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_8",
+      "module_id": "metode",
+      "stage": "Nullhypotese",
+      "prompt": "Nullhypotese – En tosidig test gir p = 0,20. Hva er korrekt når alfa = 0,05?",
+      "options": [
+        "Nullhypotesen er bevist.",
+        "Nullhypotesen forkastes ikke; effektestimat og usikkerhet bør fortsatt vurderes.",
+        "Studien viser at effekten er praktisk stor."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Manglende forkastning er ikke bevis for null.",
+        "Beslutningen må skilles fra effekten og evidensstyrken.",
+        "p alene angir ikke praktisk betydning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_analysis_9",
+      "module_id": "metode",
+      "stage": "Modellantakelser",
+      "prompt": "Modellantakelser – Analyseverkstedets z-test bruker kjent standardavvik. Hvordan bør metoden overføres til en virkelig studie der standardavviket er ukjent?",
+      "options": [
+        "Vurder design og antakelser og bruk en egnet metode som tar høyde for estimert varians, for eksempel Welchs t-test ved uavhengige grupper.",
+        "Bruk alltid den samme z-testen og sett standardavviket til 4.",
+        "Erstatt alle analyser med korrelasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Valg av metode må passe data, design og usikkerhet.",
+        "Et vilkårlig kjent standardavvik gir feil inferens.",
+        "Korrelasjon besvarer ikke nødvendigvis spørsmålet om gruppedifferanse."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchAnalysisStatus(lab,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_analysis_v1"&&exam.research==="analysis_workshop"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&lab?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchAnalysisStatus(){return academyResearchAnalysisStatus(getAcademyResearchLabStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchAnalysisExam());}
+  function renderAcademyResearchAnalysis(){
+    const status=getAcademyResearchAnalysisStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-analysis-detail><h3>Statistisk analyseverksted</h3><p>To separate, fiktive datasett i vilkårlige enheter. Ingen empiriske resultater eller personlige målinger. Undervisningsutkast.</p><div class="lab-controls"><label>Antall observasjoner per gruppe og i pardatasettet<select data-ra-n><option>20</option><option selected>40</option><option>80</option></select></label><label>Replikasjon<select data-ra-seed><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div><section><h4>Korrelasjon og regresjon</h4><div class="lab-controls"><label>Helning i modellen<select data-ra-slope><option>-1</option><option>0</option><option selected>1</option></select></label><label>Støyens standardavvik<select data-ra-noise><option>0</option><option selected>1</option><option>3</option></select></label></div><p data-ra-fit aria-live="polite"></p><div data-ra-scatter></div><p>X er fast fordelt fra −3 til 3. Y = 10 + helning × X + normalfordelt støy. r og R² beskriver det genererte materialet; korrelasjon alene etablerer ikke årsak. Ved konstant Y er r og R² udefinert; verkstedet viser da ingen regresjonsresultater.</p></section><section><h4>Gruppeanalyse og hypotesetesting</h4><div class="lab-controls"><label>Direkte effekt<select data-ra-effect><option>0</option><option selected>2</option><option>4</option></select></label><label>Kjent standardavvik<select data-ra-sigma><option>2</option><option selected>4</option><option>6</option></select></label><label>Signifikansnivå<select data-ra-alpha><option selected>0.05</option><option>0.01</option></select></label></div><p data-ra-stats aria-live="polite"></p><div data-ra-hist></div><p>Cohens d = observert differanse / samlet estimert standardavvik. Tosidig z-test av lik forventning bruker modellens kjente standardavvik og uavhengige normalfordelte observasjoner. 95 % intervall er fast uansett valgt alfa. Ved ukjent varians kreves en annen egnet metode. p er ikke sannsynligheten for at nullhypotesen er sann. Histogrammet bruker felles klassegrenser og like gruppestørrelser.</p></section><details><summary>Vis simulerte rådata</summary><p data-ra-pairs></p><p data-ra-groups></p></details><p>Ingen rådata eller innstillinger lagres.</p><button type="button" class="psychology-room-primary" data-ra-exam>${status.passed?"Repeter analyseprøven →":"Start analyseprøven →"}</button>${status.passed?'<p data-ra-proof>Analysemerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    const get=k=>Number(document.querySelector("[data-ra-"+k+"]").value);
+    const f=v=>v===null?"udefinert":v.toFixed(3).replace(".",",");
+    const pv=v=>v<.001?"under 0,001":f(v);
+    function update(){
+      const n=get("n"),seed=get("seed"),p=researchAnalysisPairs(n,get("slope"),get("noise"),seed),raw=researchLabModel(n,get("effect"),get("sigma"),0,seed),g=researchAnalysisGroups(raw.control,raw.treatment,raw.sigma),h=researchAnalysisHistogram(raw.control,raw.treatment);
+      document.querySelector("[data-ra-fit]").textContent=p.fit?"r = "+f(p.fit.r)+" · R² = "+f(p.fit.r2)+" · helning = "+f(p.fit.slope)+" · konstantledd = "+f(p.fit.intercept):"Konstant Y: korrelasjon og R² udefinert.";
+      const yl=Math.min(...p.y)-.5,yh=Math.max(...p.y)+.5,px=x=>35+(x+3)/6*265,py=y=>145-(y-yl)/(yh-yl)*125;
+      document.querySelector("[data-ra-scatter]").innerHTML=`<svg viewBox="0 0 340 180" style="width:100%;max-width:520px" role="img" aria-label="Punktdiagram av fiktive X og Y verdier"><path d="M35 20 V145 H300" stroke="currentColor" fill="none"/><text x="35" y="163" font-size="11" fill="currentColor">−3</text><text x="290" y="163" font-size="11" fill="currentColor">3</text><text x="308" y="145" font-size="11" fill="currentColor">X</text><text x="18" y="15" font-size="11" fill="currentColor">Y</text>${p.x.map((x,i)=>`<circle cx="${px(x)}" cy="${py(p.y[i])}" r="2.5" fill="#548ac9"/>`).join("")}${p.fit?`<line x1="35" y1="${py(p.fit.intercept-3*p.fit.slope)}" x2="300" y2="${py(p.fit.intercept+3*p.fit.slope)}" stroke="#b77928" stroke-width="2"/>`:""}</svg>`;
+      document.querySelector("[data-ra-stats]").textContent="Kontroll M = "+f(g.x.mean)+", SD = "+f(g.x.sd)+" · Tiltak M = "+f(g.y.mean)+", SD = "+f(g.y.sd)+" · Differanse = "+f(g.difference)+" · d = "+f(g.d)+" · z = "+f(g.z)+" · p = "+pv(g.p)+" · 95 % KI "+f(g.lower)+" til "+f(g.upper)+" · "+(g.p<get("alpha")?"Forkast H₀":"Ikke forkast H₀");
+      const top=Math.max(1,...h.a,...h.b);
+      document.querySelector("[data-ra-hist]").innerHTML=`<svg viewBox="0 0 340 170" style="width:100%;max-width:520px" role="img" aria-label="Histogram, felles intervaller, kontroll og tiltak"><path d="M30 20 V125 H318" stroke="currentColor" fill="none"/>${h.a.map((v,i)=>`<rect x="${31+i*36}" y="${125-v/top*100}" width="16" height="${v/top*100}" fill="#548ac9"/><rect x="${47+i*36}" y="${125-h.b[i]/top*100}" width="16" height="${h.b[i]/top*100}" fill="#b77928"/>`).join("")}<text x="30" y="142" font-size="10" fill="currentColor">${f(h.lo)}</text><text x="318" y="142" text-anchor="end" font-size="10" fill="currentColor">${f(h.hi)}</text><text x="30" y="12" font-size="10" fill="currentColor">${top}</text><rect x="30" y="153" width="10" height="10" fill="#548ac9"/><text x="44" y="162" font-size="10" fill="currentColor">Kontroll</text><rect x="130" y="153" width="10" height="10" fill="#b77928"/><text x="144" y="162" font-size="10" fill="currentColor">Tiltak</text></svg>`;
+      document.querySelector("[data-ra-pairs]").textContent=p.x.map((x,i)=>"("+f(x)+"; "+f(p.y[i])+")").join(" ");
+      document.querySelector("[data-ra-groups]").textContent="Kontroll: "+raw.control.map(f).join("; ")+" · Tiltak: "+raw.treatment.map(f).join("; ");
+    }
+    document.querySelectorAll("[data-research-analysis-detail] select").forEach(s=>s.addEventListener("change",update));
+    document.querySelector("[data-ra-exam]")?.addEventListener("click",()=>renderAcademyExam(academyResearchAnalysisExam(),"research-analysis"));
+    update();
+  }
+  function academyResearchQualitativeData(){return {
+  "question": "Hvordan beskriver voksne studenter erfaringene med å øve ved gjenhenting og gjenlesing?",
+  "codes": [
+    {
+      "id": "effort",
+      "title": "Opplevd anstrengelse",
+      "description": "Krevende gjenhenting, frustrasjon eller mental innsats."
+    },
+    {
+      "id": "insight",
+      "title": "Synliggjøring av kunnskapshull",
+      "description": "Å oppdage hva en kan eller ikke kan."
+    },
+    {
+      "id": "security",
+      "title": "Trygghet og vurderingspress",
+      "description": "Frykt for feil, eksponering eller rom for å prøve."
+    },
+    {
+      "id": "agency",
+      "title": "Selvbestemmelse og tilpasning",
+      "description": "Å regulere egen øving, tempo og strategi."
+    },
+    {
+      "id": "context",
+      "title": "Praktiske rammer",
+      "description": "Tid, sted, ressurser og andre situasjonsbetingelser."
+    },
+    {
+      "id": "familiarity",
+      "title": "Gjenkjennelse og mestringsopplevelse",
+      "description": "Opplevd flyt, fortrolighet eller tro på egen mestring."
+    }
+  ],
+  "excerpts": [
+    {
+      "id": "q01",
+      "speaker": "A",
+      "quote": "Da jeg lukket boka, merket jeg hvor mye jeg egentlig ikke kunne. Det var frustrerende, men da visste jeg hva jeg måtte øve på.",
+      "examples": {
+        "effort": "Frustrasjonen er eksplisitt.",
+        "insight": "Kunnskapshullene blir synlige.",
+        "agency": "Utsagnet beskriver også hvordan innsikten kan styre videre øving."
+      },
+      "alternative": "Anstrengelsen kan fortolkes som nyttig tilbakemelding, men også som en belastning."
+    },
+    {
+      "id": "q02",
+      "speaker": "B",
+      "quote": "Når vi måtte svare foran alle, tenkte jeg mer på å unngå feil enn på stoffet. Alene hjemme fungerte det bedre.",
+      "examples": {
+        "security": "Frykt for offentlig feil er sentral.",
+        "context": "Sted og sosial situasjon varierer."
+      },
+      "alternative": "Forskjellen kan handle om vurderingspress eller andre forskjeller mellom øvingsmiljøene."
+    },
+    {
+      "id": "q03",
+      "speaker": "C",
+      "quote": "Jeg liker å lese teksten flere ganger. Da kjennes alt kjent, selv om jeg noen ganger står fast når jeg skal forklare den.",
+      "examples": {
+        "familiarity": "Gjenkjennelse beskrives direkte.",
+        "insight": "Utsagnet skiller opplevd fortrolighet fra evnen til å forklare."
+      },
+      "alternative": "Fortrolighet kan gi motivasjon, men er ikke nødvendigvis et sikkert tegn på varig læring."
+    },
+    {
+      "id": "q04",
+      "speaker": "D",
+      "quote": "Etter jobb har jeg bare tjue minutter. Da velger jeg det jeg rekker, selv om det ikke alltid er den metoden jeg helst vil bruke.",
+      "examples": {
+        "context": "Tid er en uttrykt begrensning.",
+        "agency": "Metodevalg tilpasses tilgjengelig tid."
+      },
+      "alternative": "Valget kan handle om praktisk gjennomførbarhet fremfor vurdering av metodens kvalitet."
+    },
+    {
+      "id": "q05",
+      "speaker": "A",
+      "quote": "Da vi fikk velge spørsmål selv, ble det lettere å starte. Jeg begynte med de enkle og tok de vanskelige etterpå.",
+      "examples": {
+        "agency": "Deltakeren velger rekkefølge og vanskelighetsgrad.",
+        "effort": "Anstrengelse reguleres gjennom gradvis øving."
+      },
+      "alternative": "Selvbestemmelse kan understøtte deltakelse, men strategien kan også utsette krevende materiale."
+    },
+    {
+      "id": "q06",
+      "speaker": "E",
+      "quote": "Jeg syntes gjenhenting var morsomt med en gang. Det var ikke frustrerende for meg, selv når jeg svarte feil.",
+      "examples": {
+        "familiarity": "Utsagnet uttrykker en positiv mestringsnær opplevelse, men ikke målt læring.",
+        "security": "Feil beskrives uten uttrykt frykt.",
+        "effort": "Utsagnet nyanserer antakelsen om at anstrengelse alltid oppleves negativt."
+      },
+      "alternative": "Dette er et viktig moteksempel til en fortolkning om at gjenhenting nødvendigvis oppleves frustrerende."
+    }
+  ],
+  "themes": [
+    {
+      "id": "productive",
+      "title": "Å gjøre usikkerhet produktiv",
+      "interpretation": "Vansker kan gi informasjon om hva som bør øves videre, men verdien avhenger av hvordan feil oppleves.",
+      "evidence": [
+        "q01",
+        "q03",
+        "q05",
+        "q06"
+      ],
+      "tension": "E opplever ikke frustrasjon; anstrengelse og ubehag er ikke det samme."
+    },
+    {
+      "id": "conditions",
+      "title": "Læringsstrategier formes av handlingsrom",
+      "interpretation": "Tid, sosial trygghet og kontroll over øvingen kan forme hvilke strategier som er gjennomførbare.",
+      "evidence": [
+        "q02",
+        "q04",
+        "q05"
+      ],
+      "tension": "Utsagnene gir ikke grunnlag for å rangere betydningen av tid, trygghet og selvbestemmelse."
+    },
+    {
+      "id": "mastery",
+      "title": "Mestringsfølelse og faktisk kunnskap kan skille lag",
+      "interpretation": "Opplevd fortrolighet og motivasjon kan stå i et spenningsforhold til evnen til selvstendig gjenhenting.",
+      "evidence": [
+        "q01",
+        "q03",
+        "q06"
+      ],
+      "tension": "Ingen prestasjonsdata inngår; en kan ikke konkludere om faktisk læringsutbytte."
+    }
+  ]
+};}
+  function researchQualitativeSelection(dataset,selected){
+ const codeIds=new Set(dataset.codes.map(c=>c.id)),ids=new Set(dataset.excerpts.map(e=>e.id));
+ if(!selected||typeof selected!=="object"||Array.isArray(selected)||Object.keys(selected).some(id=>!ids.has(id)))return null;
+ const rows=dataset.excerpts.map(e=>{
+   const chosen=selected[e.id]||[];
+   if(!Array.isArray(chosen)||new Set(chosen).size!==chosen.length||chosen.some(c=>!codeIds.has(c)))return null;
+   return {id:e.id,chosen:[...chosen],notes:chosen.map(c=>({code:c,example:e.examples[c]||"Denne koblingen er ikke belyst av eksempelanalysen. Undersøk om du kan begrunne den i utdraget og forskningsspørsmålet."}))};
+ });
+ if(rows.some(r=>!r))return null;
+ return {rows,covered:rows.filter(r=>r.chosen.length).length,counts:dataset.codes.map(c=>({id:c.id,count:rows.filter(r=>r.chosen.includes(c.id)).length}))};
+}
+  function academyResearchQualitativeExam(){return {
+  "id": "research_qualitative_lab_v1",
+  "research": "qualitative_lab",
+  "title": "Kvalitativt forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_qualitative_lab_1",
+      "module_id": "metode",
+      "stage": "Koding",
+      "prompt": "Koding – Hva skiller en kode fra et analytisk tema i refleksiv tematisk analyse?",
+      "options": [
+        "En kode betegner et relevant meningsaspekt, mens et tema organiserer et bredere mønster rundt en samlende idé.",
+        "Et tema er alltid bare den mest brukte koden.",
+        "En kode og et tema må ha samme ordlyd."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Koder kan inngå i utviklingen av flere temaer.",
+        "Hyppighet alene avgjør ikke analytisk betydning.",
+        "De har ulike analytiske funksjoner."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_2",
+      "module_id": "metode",
+      "stage": "Semantisk nivå",
+      "prompt": "Semantisk nivå – Utsagnet «Etter jobb har jeg bare tjue minutter» får koden «begrenset øvingstid». Hvilket nivå er dette hovedsakelig?",
+      "options": [
+        "En klinisk diagnose.",
+        "En semantisk kode nær det uttrykte innholdet.",
+        "En statistisk årsaksmodell."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utsagnet er ikke diagnostisk informasjon.",
+        "Koden ligger tett på utsagnets eksplisitte betydning.",
+        "Det er kvalitativ fortolkning, ikke statistisk modellering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_3",
+      "module_id": "metode",
+      "stage": "Latent fortolkning",
+      "prompt": "Latent fortolkning – En forsker tolker frykt for å svare foran andre som uttrykk for vurderingsnormer. Hva bør forskeren gjøre?",
+      "options": [
+        "Presentere fortolkningen som deltakerens direkte utsagn.",
+        "Behandle fortolkningen som en bevist årsak.",
+        "Begrunne fortolkningen i materialet og teorien, og skille den fra det som eksplisitt ble sagt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Forskerens slutning er ikke et direkte sitat.",
+        "Materialet etablerer ikke en kausal mekanisme.",
+        "Latent fortolkning krever eksplisitt analytisk begrunnelse."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_4",
+      "module_id": "metode",
+      "stage": "Flertydighet",
+      "prompt": "Flertydighet – Ett utsagn beskriver både frustrasjon og oppdagelse av kunnskapshull. Hvordan kan det kodes?",
+      "options": [
+        "Med flere begrunnede koder dersom de er relevante for spørsmålet.",
+        "Med nøyaktig én kode i all tematisk analyse.",
+        "Bare med en kode som støtter forskerens forventning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Samme utdrag kan bære flere meningsaspekter.",
+        "Én universell koderegel finnes ikke.",
+        "Selektiv koding kan snevre inn fortolkningen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_5",
+      "module_id": "metode",
+      "stage": "Moteksempel",
+      "prompt": "Moteksempel – En student beskriver gjenhenting som morsomt, ikke frustrerende. Hvordan bør dette håndteres i et tema om opplevd anstrengelse?",
+      "options": [
+        "Fjern utsagnet slik at temaet blir mer ensartet.",
+        "Undersøk hvordan utsagnet nyanserer eller utfordrer temaets avgrensning.",
+        "Regn det som en målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Uventede utsagn kan være analytisk viktige.",
+        "Temaet bør vurderes mot variasjon i materialet.",
+        "Avvik er ikke automatisk feil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_6",
+      "module_id": "metode",
+      "stage": "Refleksivitet",
+      "prompt": "Refleksivitet – Forskeren foretrekker selv aktiv gjenhenting. Hva er et godt refleksivt grep?",
+      "options": [
+        "Anta at preferansen ikke har betydning.",
+        "Erstatt all fortolkning med frekvenstelling.",
+        "Synliggjør forventningen, vurder dens betydning for kodingen og undersøk alternative lesninger."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Forskerens posisjon kan forme analysen.",
+        "Frekvens alene løser ikke fortolkningsspørsmålet.",
+        "Refleksivitet undersøker forskerens rolle i kunnskapsproduksjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_7",
+      "module_id": "metode",
+      "stage": "Temautvikling",
+      "prompt": "Temautvikling – Tre koder gjelder tid, offentlig feil og mulighet til å velge spørsmål. Hvilken tematisk syntese har en samlende idé?",
+      "options": [
+        "Handlingsrom former hvilke læringsstrategier som er mulige.",
+        "Tre ting deltakerne nevnte.",
+        "Alle læringsstrategier er identiske."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Temaet knytter kodene til en felles meningsdimensjon.",
+        "En emneliste er ikke nødvendigvis et analytisk tema.",
+        "Materialet støtter ikke en slik universell påstand."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_8",
+      "module_id": "metode",
+      "stage": "Metodekonsistens",
+      "prompt": "Metodekonsistens – I refleksiv tematisk analyse etter Braun og Clarke, hva er rollen til en annen analytiker?",
+      "options": [
+        "Alltid beregne Cohen's kappa og kreve enighet.",
+        "Bruke dialog til å undersøke antakelser og utvikle fortolkninger, uten å kreve én objektivt riktig koding.",
+        "Bare kopiere første analytikers koder."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enighetsmåling er ikke et generelt kvalitetskrav i denne tilnærmingen.",
+        "Dialog kan utvide og utfordre analysen.",
+        "Kopiering erstatter ikke refleksjon."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_qualitative_lab_9",
+      "module_id": "metode",
+      "stage": "Overførbarhet",
+      "prompt": "Overførbarhet – Hva kan seks konstruerte intervjuutdrag fra fem fiktive personer brukes til?",
+      "options": [
+        "Beregne andelen voksne som foretrekker gjenhenting.",
+        "Dokumentere at en metode gir bedre læring.",
+        "Øve på analytiske valg og begrunnelse, uten å presentere materialet som empirisk evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Materialet er ikke et representativt utvalg.",
+        "Ingen faktiske læringsresultater er målt.",
+        "Simuleringen trener metode, ikke empiriske slutninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchQualitativeStatus(analysis,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_qualitative_lab_v1"&&exam.research==="qualitative_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&analysis?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchQualitativeStatus(){return academyResearchQualitativeStatus(getAcademyResearchAnalysisStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchQualitativeExam());}
+  function renderAcademyResearchQualitative(){
+    const status=getAcademyResearchQualitativeStatus(),d=academyResearchQualitativeData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-qualitative-detail><h3>Kvalitativt forskningslaboratorium</h3><p>Fiktive intervjuutdrag fra fem oppdiktede personer. Ingen faktiske forskningsdata. Undervisningsutkast inspirert av refleksiv tematisk analyse.</p><h4>Forskningsspørsmål</h4><p>${escapeHtml(d.question)}</p><p>Les alle utdragene før du koder. Velg én eller flere mulige koder per utdrag. Kodelisten er et pedagogisk stillas, ikke en uttømmende kodebok eller en fasit. En virkelig refleksiv analyse kan utvikle og revidere egne koder og temaer.</p><details><summary>Eksempler på kodebetydninger</summary>${d.codes.map(c=>`<p><strong>${escapeHtml(c.title)}</strong> – ${escapeHtml(c.description)}</p>`).join("")}</details><section><h4>Intervjuverksted</h4>${d.excerpts.map(e=>`<fieldset class="psychology-room-question" data-rq-excerpt="${e.id}"><legend>Utdrag ${e.id} · person ${e.speaker}</legend><blockquote>${escapeHtml(e.quote)}</blockquote>${d.codes.map(c=>`<label><input type="checkbox" data-rq-code="${c.id}"> ${escapeHtml(c.title)}</label>`).join("")}<div data-rq-feedback aria-live="polite"></div></fieldset>`).join("")}</section><section><h4>Kodingsoversikt</h4><p data-rq-progress role="status"></p><div data-rq-counts></div><p>Antall kodede utdrag beskriver bare egne valg. Frekvens avgjør ikke tematisk betydning.</p><button type="button" class="psychology-room-back" data-rq-reset>Nullstill øvingskoding</button></section><section><h4>Temautvikling og konkurrerende fortolkninger</h4><p>Tre mulige, ikke uttømmende tematiske synteser. Undersøk sammenheng og moteksempler.</p><label>Velg eksempeltema<select data-rq-theme>${d.themes.map(t=>`<option value="${t.id}">${escapeHtml(t.title)}</option>`).join("")}</select></label><div data-rq-theme-result aria-live="polite"></div><label>Vis refleksivt perspektiv<select data-rq-lens><option value="learning">Læring og kunnskap</option><option value="social">Sosiale rammer og makt</option><option value="agency">Selvbestemmelse</option></select></label><p data-rq-reflection></p><p>Reflekter over hvilke antakelser som styrer din analyse og hvilke utdrag som utfordrer den. Ingen notater, valg eller data lagres.</p></section><p>Metodegrunnlag: Braun og Clarke, <a href="https://www.thematicanalysis.net/faqs/" target="_blank" rel="noopener noreferrer">Thematic Analysis FAQ</a>; Byrne (2022), <a href="https://doi.org/10.1007/s11135-021-01182-y" target="_blank" rel="noopener noreferrer">eksempel på refleksiv tematisk analyse</a>.</p><button type="button" class="psychology-room-primary" data-rq-exam>${status.passed?"Repeter kvalitativ prøve →":"Start kvalitativ prøve →"}</button>${status.passed?'<p data-rq-proof>Kvalitativt forskningsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    function update(){
+      const fields=[...document.querySelectorAll("[data-rq-excerpt]")],selection=Object.fromEntries(fields.map(f=>[f.dataset.rqExcerpt,[...f.querySelectorAll("[data-rq-code]:checked")].map(c=>c.dataset.rqCode)])),r=researchQualitativeSelection(d,selection);
+      if(!r)return;
+      fields.forEach((field,i)=>{const e=d.excerpts[i],row=r.rows[i];field.querySelector("[data-rq-feedback]").innerHTML=row.chosen.length?`<p>${row.notes.map(n=>escapeHtml(d.codes.find(c=>c.id===n.code).title+": "+n.example)).join(" · ")}</p><p>Alternativ lesning: ${escapeHtml(e.alternative)}</p>`:"";});
+      document.querySelector("[data-rq-progress]").textContent=r.covered+" av "+d.excerpts.length+" utdrag kodet";
+      document.querySelector("[data-rq-counts]").innerHTML=r.counts.map(c=>`<p>${escapeHtml(d.codes.find(x=>x.id===c.id).title)}: ${c.count}</p>`).join("");
+    }
+    function theme(){
+      const t=d.themes.find(t=>t.id===document.querySelector("[data-rq-theme]").value);
+      document.querySelector("[data-rq-theme-result]").innerHTML=`<p>${escapeHtml(t.interpretation)}</p>${t.evidence.map(id=>{const e=d.excerpts.find(x=>x.id===id);return `<blockquote>${id} · ${escapeHtml(e.quote)}</blockquote>`;}).join("")}<p><strong>Nyansering:</strong> ${escapeHtml(t.tension)}</p>`;
+      const lens=document.querySelector("[data-rq-lens]").value;
+      document.querySelector("[data-rq-reflection]").textContent={learning:"En læringsteoretisk lesning kan fremheve kunnskapshull og fortrolighet. Hva kan den overse om tid og sosial trygghet?",social:"En sosial lesning kan fremheve vurderingspress og praktiske vilkår. Hva kan den overse om opplevd mestring?",agency:"En selvbestemmelseslesning kan fremheve valgmuligheter. Hva kan den overse om institusjonelle og tidsmessige begrensninger?"}[lens];
+    }
+    document.querySelectorAll("[data-rq-code]").forEach(c=>c.addEventListener("change",update));
+    document.querySelector("[data-rq-reset]").addEventListener("click",()=>{document.querySelectorAll("[data-rq-code]").forEach(c=>c.checked=false);update();});
+    document.querySelector("[data-rq-theme]").addEventListener("change",theme);
+    document.querySelector("[data-rq-lens]").addEventListener("change",theme);
+    document.querySelector("[data-rq-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchQualitativeExam(),"research-qualitative"));
+    update();theme();
+  }
+  function academyResearchMixedData(){return {
+  "designs": [
+    {
+      "id": "convergent",
+      "title": "Konvergent design",
+      "order": "KVANT + KVAL → integrasjon",
+      "description": "Samle og analysere kvantitative og kvalitative data i samme overordnede fase, og sammenstill resultatene etter separate analyser.",
+      "question": "Hvordan stemmer målte resultater og erfaringer overens?"
+    },
+    {
+      "id": "explanatory",
+      "title": "Forklarende sekvensielt design",
+      "order": "KVANT → kval → integrasjon",
+      "description": "Start med kvantitative resultater. Bruk dem til å velge relevante oppfølgingsspørsmål og deltakere for en kvalitativ utdyping.",
+      "question": "Hvordan kan oppfølgingsintervjuer belyse et uventet statistisk mønster?"
+    },
+    {
+      "id": "exploratory",
+      "title": "Utforskende sekvensielt design",
+      "order": "KVAL → kvant → integrasjon",
+      "description": "Utvikle begreper eller hypoteser fra kvalitativt materiale, og undersøk dem i en etterfølgende kvantitativ fase.",
+      "question": "Hvordan kan foreløpige temaer informere utvikling og utprøving av et måleinstrument?"
+    }
+  ],
+  "relations": [
+    {
+      "id": "convergence",
+      "title": "Sammenfall",
+      "description": "Funnene peker i lignende retning om et sammenlignbart fenomen."
+    },
+    {
+      "id": "complementarity",
+      "title": "Komplementaritet",
+      "description": "Funnene belyser ulike sider ved fenomenet og kan utdype hverandre."
+    },
+    {
+      "id": "dissonance",
+      "title": "Motstrid",
+      "description": "Funnene trekker tilsynelatende i ulike retninger; undersøk måling, utvalg, tidspunkt og kontekst."
+    },
+    {
+      "id": "silence",
+      "title": "Manglende dekning",
+      "description": "En datakilde belyser ikke påstanden; fravær av informasjon er ikke et motfunn."
+    }
+  ],
+  "rows": [
+    {
+      "id": "m01",
+      "topic": "Kunnskapshull",
+      "quant": "I et fiktivt spørreskjema oppgir 28 av 40 studenter at gjenhenting gjør kunnskapshull synlige.",
+      "qual": "«Da jeg lukket boka, oppdaget jeg hva jeg ikke kunne.»",
+      "relation": "convergence",
+      "why": "Begge funnene gjelder opplevd synliggjøring av kunnskapshull. De beviser ikke bedre prøveresultater.",
+      "limit": "Et konstruert spørreskjema og ett utdrag gir ikke grunnlag for generalisering."
+    },
+    {
+      "id": "m02",
+      "topic": "Læring og gjennomførbarhet",
+      "quant": "I et fiktivt eksperiment er observert differanse etter én uke +3 poeng, 95 % KI −1 til 7.",
+      "qual": "«Etter jobb har jeg bare tjue minutter. Jeg velger det jeg rekker.»",
+      "relation": "complementarity",
+      "why": "Resultatet gjelder prestasjon, mens intervjuet belyser praktiske vilkår for metodevalg.",
+      "limit": "Intervjuet forklarer ikke nødvendigvis differansen; intervallet viser usikkerhet."
+    },
+    {
+      "id": "m03",
+      "topic": "Vurderingspress",
+      "quant": "På en fiktiv fempunktsskala (høyere = mer press) rapporterer den samme gruppen gjennomsnitt 2 etter muntlig øving og 3 etter individuell øving.",
+      "qual": "To oppdiktede deltakere fra gruppen beskriver mer press ved muntlig øving enn alene.",
+      "relation": "dissonance",
+      "why": "Gruppens gjennomsnitt og disse individuelle erfaringene peker i ulike retninger. Variasjon kan forklare forskjellen uten at noen datakilde er feil.",
+      "limit": "Undersøk individuelle forskjeller, måletidspunkt, formuleringer og hvem som ble intervjuet."
+    },
+    {
+      "id": "m04",
+      "topic": "Varig læring",
+      "quant": "Et fiktivt eksperiment måler kunnskap etter én uke, men ikke etter seks måneder.",
+      "qual": "Intervjuene inneholder ingen beskrivelser av kunnskap etter seks måneder.",
+      "relation": "silence",
+      "why": "Ingen av datakildene belyser varig læring etter seks måneder.",
+      "limit": "Det er ikke grunnlag for å konkludere om effekt eller fravær av effekt på dette tidspunktet."
+    }
+  ]
+};}
+  function researchMixedSelection(dataset,selected){
+ const ids=new Set(dataset.rows.map(r=>r.id)),relations=new Set(dataset.relations.map(r=>r.id));
+ if(!selected||typeof selected!=="object"||Array.isArray(selected)||Object.keys(selected).some(k=>!ids.has(k)))return null;
+ const rows=dataset.rows.map(r=>{const chosen=selected[r.id]||"";if(chosen&&!relations.has(chosen))return null;return {id:r.id,chosen,match:chosen?chosen===r.relation:null,why:r.why,limit:r.limit};});
+ if(rows.some(r=>!r))return null;
+ return {rows,covered:rows.filter(r=>r.chosen).length,matched:rows.filter(r=>r.match===true).length};
+}
+  function academyResearchMixedExam(){return {
+  "id": "research_mixed_v1",
+  "research": "mixed_methods",
+  "title": "Mixed Methods-laboratorium",
+  "questions": [
+    {
+      "id": "research_mixed_1",
+      "module_id": "metode",
+      "stage": "Integrasjon",
+      "prompt": "Integrasjon – Hva kjennetegner et Mixed Methods-design?",
+      "options": [
+        "Kvantitative og kvalitative tilnærminger integreres for å besvare et forskningsspørsmål.",
+        "Det holder å bruke to statistiske tester.",
+        "Intervjuer må alltid komme før spørreskjema."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon er sentral; det er ikke nok å samle ulike datatyper.",
+        "To kvantitative analyser gir ikke alene Mixed Methods.",
+        "Rekkefølgen avhenger av designet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_2",
+      "module_id": "metode",
+      "stage": "Konvergent design",
+      "prompt": "Konvergent design – En studie analyserer spørreskjema og intervjuer i samme fase og sammenstiller dem etterpå. Hvilket design passer best?",
+      "options": [
+        "Utforskende sekvensielt.",
+        "Konvergent.",
+        "Bare et randomisert eksperiment."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utforskende sekvensielt begynner med kvalitativ utforsking som informerer kvantitativ fase.",
+        "Parallelle faser med integrasjon er typisk konvergent.",
+        "Randomisering beskriver et annet designaspekt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_3",
+      "module_id": "metode",
+      "stage": "Forklarende sekvens",
+      "prompt": "Forklarende sekvens – En uventet gruppedifferanse fører til målrettede oppfølgingsintervjuer. Hva beskriver dette best?",
+      "options": [
+        "En ren fenomenologisk studie.",
+        "Utforskende sekvensielt design.",
+        "Forklarende sekvensielt design."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En kvantitativ fase inngår også.",
+        "Her begynner forskeren med kvantitative resultater.",
+        "Intervjuene utdyper resultatene fra første fase."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_4",
+      "module_id": "metode",
+      "stage": "Utforskende sekvens",
+      "prompt": "Utforskende sekvens – Et prosjekt bruker intervjutemaer til å utvikle og deretter undersøke et spørreskjema. Hva er designet?",
+      "options": [
+        "Utforskende sekvensielt.",
+        "Konvergent med uavhengige analyser.",
+        "Forklarende sekvensielt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Kvalitativ utforsking informerer den kvantitative fasen.",
+        "Fasene bygger her direkte på hverandre.",
+        "Forklarende sekvens begynner vanligvis kvantitativt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_5",
+      "module_id": "metode",
+      "stage": "Sammenstillingsmatrise",
+      "prompt": "Sammenstillingsmatrise – Hva er hovedformålet med en joint display?",
+      "options": [
+        "Erstatte alle primæranalyser.",
+        "Koble relevante kvalitative og kvantitative funn slik at sammenfall, ulikheter og integrerte slutninger blir synlige.",
+        "Tvinge datakildene til å gi samme resultat."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Matrisen bygger på, ikke erstatter, primæranalysene.",
+        "Sammenstillingen støtter integrasjon.",
+        "Motstrid kan gi viktig ny innsikt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_6",
+      "module_id": "metode",
+      "stage": "Komplementaritet",
+      "prompt": "Komplementaritet – En prøve måler hukommelse, mens intervjuer belyser tidsbegrensninger ved øving. Hva er den best begrunnede relasjonen?",
+      "options": [
+        "Direkte motstrid.",
+        "Full bekreftelse av samme påstand.",
+        "Komplementaritet, fordi kildene belyser ulike sider."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Funnene sier ikke det motsatte om samme utfall.",
+        "De måler ikke samme fenomen direkte.",
+        "De kan utdype et bredere forskningsspørsmål."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_7",
+      "module_id": "metode",
+      "stage": "Motstrid",
+      "prompt": "Motstrid – Gjennomsnitt og enkelte individuelle utsagn peker i ulike retninger om vurderingspress. Hva er et godt neste steg?",
+      "options": [
+        "Undersøke variasjon, sammenlignbarhet og mulige forklaringer, og rapportere spenningen.",
+        "Fjerne intervjuene.",
+        "Gjennomsnittliggjøre intervjusitatene uten kodingsgrunnlag."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Motstrid krever metodisk undersøkelse, ikke automatisk avvisning.",
+        "Selektiv utelatelse gir et misvisende bilde.",
+        "Ulike datatyper kan ikke slås sammen vilkårlig."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_8",
+      "module_id": "metode",
+      "stage": "Manglende dekning",
+      "prompt": "Manglende dekning – Verken spørreskjema eller intervjuer inneholder informasjon om et seksmånedersutfall. Hva er riktig?",
+      "options": [
+        "Begge kilder beviser null effekt.",
+        "Konkludere med at dette utfallet ikke er belyst.",
+        "Intervjuene motsier spørreskjemaet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen måling er ikke bevis for null effekt.",
+        "Manglende dekning må rapporteres som begrensning.",
+        "Det foreligger ikke motstridende funn."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_mixed_9",
+      "module_id": "metode",
+      "stage": "Integrert slutning",
+      "prompt": "Integrert slutning – En studie har upresis kvantitativ effekt og intervjuer om opplevd nytte. Hva er forsvarlig?",
+      "options": [
+        "Intervjuene gjør effekten statistisk signifikant.",
+        "Opplevd nytte beviser årsakssammenheng.",
+        "Beholde usikkerheten i effektestimatet og bruke intervjuene til å belyse erfaringer og mulige hypoteser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Kvalitative funn endrer ikke p-verdien.",
+        "Opplevelser alene etablerer ikke effekt.",
+        "Integrasjonen bør bevare begge datakildenes begrensninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchMixedStatus(qualitative,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_mixed_v1"&&exam.research==="mixed_methods"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&qualitative?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchMixedStatus(){return academyResearchMixedStatus(getAcademyResearchQualitativeStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchMixedExam());}
+  function renderAcademyResearchMixed(){
+    const status=getAcademyResearchMixedStatus(),d=academyResearchMixedData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-mixed-detail><h3>Mixed Methods-laboratorium</h3><p>Undervisningsutkast. Alle tall og intervjuer er konstruerte. Radene illustrerer forskjellige delspørsmål i et fiktivt læringsprosjekt, ikke faktiske empiriske resultater.</p><section><h4>Velg forskningsdesign</h4><label>Metoderekkefølge<select data-rm-design>${d.designs.map(x=>`<option value="${x.id}">${escapeHtml(x.title)}</option>`).join("")}</select></label><div data-rm-design-result aria-live="polite"></div><p>Designvalget endrer den pedagogiske beskrivelsen, ikke de faste eksempeldataene nedenfor.</p></section><section><h4>Sammenstillingsmatrise (joint display)</h4><p>Sammenlign datakildene innen hvert delspørsmål. Klassifiseringen er et undervisningseksempel: i faktisk forskning må integrerte fortolkninger begrunnes og kan være flertydige.</p><details><summary>Integrasjonskategorier</summary>${d.relations.map(r=>`<p><strong>${escapeHtml(r.title)}</strong> – ${escapeHtml(r.description)}</p>`).join("")}</details><div style="display:grid;gap:12px;min-width:0">${d.rows.map(r=>`<fieldset class="psychology-room-question" data-rm-row="${r.id}" style="min-width:0;overflow-wrap:anywhere"><legend>${escapeHtml(r.topic)}</legend><p><strong>Kvantitativt funn:</strong> ${escapeHtml(r.quant)}</p><p><strong>Kvalitativt funn:</strong> ${escapeHtml(r.qual)}</p><label>Relasjon for ${escapeHtml(r.topic)}<select data-rm-relation style="max-width:100%"><option value="">Velg</option>${d.relations.map(x=>`<option value="${x.id}">${escapeHtml(x.title)}</option>`).join("")}</select></label><div data-rm-feedback aria-live="polite"></div></fieldset>`).join("")}</div><p data-rm-progress role="status"></p><button type="button" class="psychology-room-back" data-rm-reset>Nullstill matrisen</button></section><section><h4>Integrert slutning</h4><p data-rm-synthesis>Velg en relasjon i alle fire rader for å vise eksempel på en samlet fortolkning.</p><p>Ingen enkelt datakilde får automatisk forrang. Integrasjonen må ta hensyn til både kvantitativ usikkerhet og kvalitativ kontekst. Ingen øvingssvar eller data lagres.</p></section><section style="min-width:0"><h4>Metodeprøve</h4><button type="button" class="psychology-room-primary" data-rm-exam>${status.passed?"Repeter metodeprøven →":"Start metodeprøven →"}</button>${status.passed?'<p data-rm-proof>Mixed Methods-merke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    function design(){const v=d.designs.find(x=>x.id===document.querySelector("[data-rm-design]").value);document.querySelector("[data-rm-design-result]").innerHTML=`<p><strong>${escapeHtml(v.order)}</strong></p><p>${escapeHtml(v.description)}</p><p>${escapeHtml(v.question)}</p>`;}
+    function update(){
+      const fields=[...document.querySelectorAll("[data-rm-row]")],selected=Object.fromEntries(fields.map(f=>[f.dataset.rmRow,f.querySelector("[data-rm-relation]").value])),v=researchMixedSelection(d,selected);
+      if(!v)return;
+      fields.forEach((field,i)=>{const row=v.rows[i],r=d.rows[i];field.querySelector("[data-rm-feedback]").innerHTML=row.chosen?`<p>${row.match?"Samsvarer med eksempelanalysen.":"Eksempelanalysen velger "+escapeHtml(d.relations.find(x=>x.id===r.relation).title)+"."} ${escapeHtml(row.why)}</p><p><strong>Begrensning:</strong> ${escapeHtml(row.limit)}</p>`:"";});
+      document.querySelector("[data-rm-progress]").textContent=v.covered+" av "+d.rows.length+" rader vurdert";
+      document.querySelector("[data-rm-synthesis]").textContent=v.covered===d.rows.length?"Eksempel: Gjenhenting kan synliggjøre kunnskapshull, men det observerte prestasjonsestimatet er usikkert. Tid og vurderingspress varierer og kan belyse gjennomførbarheten. Motstridende erfaringer bør undersøkes, og seksmånedersutfall er ikke belyst. Dette er en fortolkning av fiktive data, ikke empirisk evidens.":"Velg en relasjon i alle fire rader for å vise eksempel på en samlet fortolkning.";
+    }
+    document.querySelector("[data-rm-design]").addEventListener("change",design);
+    document.querySelectorAll("[data-rm-relation]").forEach(s=>s.addEventListener("change",update));
+    document.querySelector("[data-rm-reset]").addEventListener("click",()=>{document.querySelectorAll("[data-rm-relation]").forEach(s=>s.value="");update();});
+    document.querySelector("[data-rm-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchMixedExam(),"research-mixed"));
+    design();update();
+  }
+  function researchPsychometricModel(reverse,weak,omit){
+ if(typeof reverse!=="boolean"||typeof weak!=="boolean"||typeof omit!=="boolean")return null;
+ const raw=[[1,1,5,2],[1,2,4,1],[2,2,4,2],[2,3,3,3],[3,3,3,3],[4,3,2,4],[4,5,1,4],[5,5,1,5]];
+ const unrelated=[4,1,5,2,4,1,5,2];
+ const active=omit?[0,1,2]:[0,1,2,3];
+ const scored=raw.map((row,i)=>active.map(j=>j===2&&reverse?6-row[j]:j===3&&weak?unrelated[i]:row[j]));
+ const variance=a=>{const m=a.reduce((s,v)=>s+v,0)/a.length;return a.reduce((s,v)=>s+(v-m)**2,0)/(a.length-1);};
+ const corr=(a,b)=>{const ma=a.reduce((s,v)=>s+v,0)/a.length,mb=b.reduce((s,v)=>s+v,0)/b.length,sa=variance(a),sb=variance(b);return sa>0&&sb>0?Math.max(-1,Math.min(1,a.reduce((s,v,i)=>s+(v-ma)*(b[i]-mb),0)/(a.length-1)/Math.sqrt(sa*sb))):null;};
+ const totals=scored.map(row=>row.reduce((s,v)=>s+v,0)),k=active.length,totalVariance=variance(totals);
+ const itemVariance=active.map((_,j)=>variance(scored.map(row=>row[j])));
+ const alpha=totalVariance>0?k/(k-1)*(1-itemVariance.reduce((s,v)=>s+v,0)/totalVariance):null;
+ const itemTotal=active.map((id,j)=>({id,r:corr(scored.map(row=>row[j]),scored.map((row,i)=>totals[i]-row[j]))}));
+ return {raw:raw.map((row,i)=>row.map((v,j)=>j===3&&weak?unrelated[i]:v)),active,scored,totals,alpha,itemTotal};
+}
+  function academyResearchPsychometricsExam(){return {
+  "id": "research_psychometrics_v1",
+  "research": "psychometrics_lab",
+  "title": "Psykometrisk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_psychometrics_1",
+      "module_id": "metode",
+      "stage": "Operasjonalisering",
+      "prompt": "Operasjonalisering – Hvordan kan selvregulert øving operasjonaliseres uten å påstå at én enkelt indikator dekker hele fenomenet?",
+      "options": [
+        "Definere fenomenet, velge flere relevante indikatorer og vurdere deres begrensninger.",
+        "Spørre om favorittfarge og kalle svaret selvregulering.",
+        "Bruke begrepet uten målbare indikatorer."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Operasjonalisering knytter begrep til observerbare indikatorer.",
+        "Indikatoren mangler en faglig begrunnelse.",
+        "Da blir empirisk undersøkelse vanskelig."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_2",
+      "module_id": "metode",
+      "stage": "Reversert skåring",
+      "prompt": "Reversert skåring – Et negativt formulert ledd skåres fra 1 til 5. Hvilken transformasjon snur retningen?",
+      "options": [
+        "5 minus råskåren.",
+        "6 minus råskåren.",
+        "Råskåren pluss 1."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Da blir skalaen 0 til 4.",
+        "1 blir 5 og 5 blir 1.",
+        "Dette forskyver skalaen uten å snu den."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_3",
+      "module_id": "metode",
+      "stage": "Intern konsistens",
+      "prompt": "Intern konsistens – Hva beskriver Cronbachs alfa primært?",
+      "options": [
+        "Om en test sikkert måler akkurat ett fenomen.",
+        "Om et instrument er klinisk godkjent.",
+        "Intern konsistens knyttet til samvariasjon mellom ledd og antall ledd."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Alfa etablerer ikke endimensjonalitet.",
+        "Alfa gir ingen klinisk godkjenning.",
+        "Alfa beregnes fra leddvarians og totalskårvarians; tolkning av reliabilitet krever antakelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_4",
+      "module_id": "metode",
+      "stage": "Validitet",
+      "prompt": "Validitet – Et spørreskjema får høy alfa, men alle spørsmål handler om det samme snevre aspektet. Hva bør vurderes?",
+      "options": [
+        "Om innhold og annen validitetsevidens støtter den tiltenkte fortolkningen og bruken.",
+        "Ingenting, høy alfa beviser validitet.",
+        "Om spørreskjemaet kan brukes til å diagnostisere alle respondenter."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Intern konsistens er ikke nok til å støtte en bred fortolkning.",
+        "Reliabilitet og validitet må skilles.",
+        "Ingen klinisk bruk følger av alfa."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_5",
+      "module_id": "metode",
+      "stage": "Leddanalyse",
+      "prompt": "Leddanalyse – Hva viser korrigert ledd–total-korrelasjon?",
+      "options": [
+        "Korrelasjonen mellom leddet og totalen som inkluderer leddet selv.",
+        "Korrelasjonen mellom leddet og summen av de øvrige leddene.",
+        "Sannsynligheten for at respondenten svarer sant."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette kan blåse opp korrelasjonen gjennom del–helhet-overlapp.",
+        "Ved å utelate leddet fra totalen unngås denne mekaniske overlappingen.",
+        "Korrelasjonen måler ikke sannferdighet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_6",
+      "module_id": "metode",
+      "stage": "Målefeil",
+      "prompt": "Målefeil – I klassisk testteori, hva uttrykker standard målefeil når modellens antakelser holder?",
+      "options": [
+        "At den observerte skåren alltid er lik sann skår.",
+        "At alle målinger avviker i samme retning.",
+        "Typisk spredning av målefeil, ofte estimert som SD × √(1 − reliabilitet)."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Målefeil kan gi avvik.",
+        "Feil trenger ikke være systematisk i denne modellen.",
+        "Formelen forutsetter et relevant reliabilitetsestimat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_7",
+      "module_id": "metode",
+      "stage": "Test–retest",
+      "prompt": "Test–retest – Hva undersøkes med gjentatt administrasjon av samme instrument?",
+      "options": [
+        "Stabilitet over tid, tolket i lys av reell endring og måleforhold.",
+        "Bare hvor mange ledd instrumentet har.",
+        "Automatisk innholdsvaliditet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt, øving og endring kan påvirke resultatet.",
+        "Antall ledd er ikke en stabilitetsanalyse.",
+        "Stabilitet beviser ikke innholdsdekning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_8",
+      "module_id": "metode",
+      "stage": "Spørreskjema",
+      "prompt": "Spørreskjema – Hvilket ledd er mest egnet dersom ett spørsmål skal måle planlegging av øving?",
+      "options": [
+        "Jeg planlegger og er alltid motivert og presterer godt.",
+        "Jeg bestemmer på forhånd når jeg skal øve.",
+        "Alle flinke studenter planlegger vel øvingen sin?"
+      ],
+      "correct": 1,
+      "feedback": [
+        "Flere begreper blandes i ett ledd.",
+        "Leddet er avgrenset til planlegging.",
+        "Formuleringen er ledende."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_psychometrics_9",
+      "module_id": "metode",
+      "stage": "Leddseleksjon",
+      "prompt": "Leddseleksjon – Alfa øker når et ledd fjernes. Hva er en forsvarlig beslutning?",
+      "options": [
+        "Fjerne leddet automatisk i alle fremtidige studier.",
+        "Konkludere med at instrumentet nå er validert.",
+        "Vurdere innhold, dimensjonalitet og konsekvenser for fortolkningen før leddet eventuelt fjernes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Alfa alene bør ikke styre innholdsdekningen.",
+        "Validitet krever mer evidens.",
+        "Statistikk og faglig begrunnelse må vurderes sammen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchPsychometricsStatus(mixed,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_psychometrics_v1"&&exam.research==="psychometrics_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&mixed?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchPsychometricsStatus(){return academyResearchPsychometricsStatus(getAcademyResearchMixedStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchPsychometricsExam());}
+  function renderAcademyResearchPsychometrics(){
+    const status=getAcademyResearchPsychometricsStatus(),items=["Jeg planlegger når jeg skal øve.","Jeg følger opp det jeg har planlagt.","Jeg utsetter øving selv når jeg har tid.","Jeg justerer øvingen når planen ikke fungerer."];
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-psychometrics-detail><h3>Psykometrisk forskningslaboratorium</h3><p>Undervisningsutkast. Et konstruert instrument om selvregulert øving, med åtte oppdiktede respondenter. Ikke et validert spørreskjema, en selvtest eller et klinisk instrument.</p><h4>Operasjonalisering</h4><p>Planlegging, gjennomføring og tilpasning er mulige indikatorer på selvregulert øving. De dekker ikke nødvendigvis hele begrepet. Råskår 1–5 (helt uenig til helt enig).</p><ol data-rp-items></ol><div class="lab-controls"><label><input type="checkbox" data-rp-reverse checked> Reverser negativt ledd 3 (6 − råskår)</label><label><input type="checkbox" data-rp-weak> Erstatt ledd 4 med et irrelevant ledd om pennefarge</label><label><input type="checkbox" data-rp-omit> Utelat ledd 4 fra analysen</label></div><h4>Reliabilitetsanalyse</h4><p data-rp-alpha aria-live="polite"></p><div data-rp-correlations></div><details><summary>Vis råskår og analysematrise</summary><div data-rp-matrix style="overflow-x:auto"></div></details><p>Cronbachs alfa = k/(k − 1) × (1 − summen av leddvariansene / totalskårvariansen). Korrigert ledd–total-korrelasjon utelater det aktuelle leddet fra totalen. Negativ alfa kan forekomme; den er ikke en meningsfull positiv reliabilitet. Høy alfa beviser ikke endimensjonalitet eller validitet. Åtte fiktive svar er utilstrekkelig for reell instrumentvalidering.</p><h4>Validitet og målefeil</h4><p>Vurder innholdsdekning, responsprosesser, intern struktur, relasjoner til andre variabler og konsekvenser av bruk. Test–retest kan belyse stabilitet, men reell endring og øving kan påvirke målingene. Klassisk standard målefeil kan anslås som SD × √(1 − reliabilitet) under relevante antakelser. Ikke bruk denne øvelsens alfa som en validert reliabilitet for et individ.</p><h4>Spørreskjemakonstruksjon</h4><p>Eksempel på dobbeltspørsmål: «Jeg planlegger og er alltid motivert». Skill planlegging fra motivasjon, bruk tydelige svarkategorier og undersøk hvordan respondenter forstår leddene. Ingen øvingsdata lagres.</p><button type="button" class="psychology-room-primary" data-rp-exam>${status.passed?"Repeter psykometriprøven →":"Start psykometriprøven →"}</button>${status.passed?'<p data-rp-proof>Psykometrimerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</article>`));
+    bindBack();
+    const checked=k=>document.querySelector("[data-rp-"+k+"]").checked;
+    const f=v=>v===null?"udefinert":v.toFixed(3).replace(".",",");
+    function update(){
+      const r=researchPsychometricModel(checked("reverse"),checked("weak"),checked("omit"));
+      document.querySelector("[data-rp-items]").innerHTML=items.map((x,i)=>`<li>${escapeHtml(i===3&&checked("weak")?"Jeg foretrekker blå penner.":x)}${i===3&&checked("omit")?" (utelatt fra analyse)":""}</li>`).join("");
+      document.querySelector("[data-rp-alpha]").textContent="Cronbachs alfa = "+f(r.alpha)+" · "+r.active.length+" ledd · 8 fiktive respondenter";
+      document.querySelector("[data-rp-correlations]").innerHTML=r.itemTotal.map(x=>`<p>Ledd ${x.id+1}: korrigert ledd–total-r = ${f(x.r)}</p>`).join("");
+      document.querySelector("[data-rp-matrix]").innerHTML=`<table><thead><tr><th>Respondent</th><th>Råskår (alle fire)</th><th>Analyserte ledd</th><th>Sum</th></tr></thead><tbody>${r.raw.map((row,i)=>`<tr><th>${i+1}</th><td>${row.join(", ")}</td><td>${r.scored[i].join(", ")}</td><td>${r.totals[i]}</td></tr>`).join("")}</tbody></table>`;
+    }
+    document.querySelectorAll("[data-research-psychometrics-detail] input").forEach(x=>x.addEventListener("change",update));
+    document.querySelector("[data-rp-exam]").addEventListener("click",()=>renderAcademyExam(academyResearchPsychometricsExam(),"research-psychometrics"));
+    update();
+  }
+  function researchCausalModel(kind,strength,adjust){
+ if(!["confound","mediation","moderation","collider"].includes(kind)||![0,1,2].includes(strength)||typeof adjust!=="boolean")return null;
+ // Explicit population-level toy models, not estimates from real observations.
+ if(kind==="confound"){
+   // Z binary, equally frequent. P(X=1|Z=1)=.5+.15s, P(X=1|Z=0)=.5-.15s. Y=10+2X+3Z.
+   const imbalance=.3*strength;
+   return {kind,observed:2+3*imbalance,comparison:adjust?2:2+3*imbalance,target:2,label:adjust?"Standardisert over Z":"Ujustert gruppeforskjell"};
+ }
+ if(kind==="mediation"){
+   // M=sX; Y=10+2X+1.5M. Deterministic mediator, direct effect defined by intervention, not fitted regression.
+   return {kind,observed:2+1.5*strength,comparison:adjust?2:2+1.5*strength,target:2+1.5*strength,label:adjust?"Kontrollert direkte effekt ved fast M":"Total effekt"};
+ }
+ if(kind==="moderation"){
+   // Y=10+2X+sXZ; Z binary equally frequent. Display conditional contrast, not adjustment for confounding.
+   return {kind,observed:2+strength/2,comparison:adjust?2+strength:2,target:2+strength/2,label:adjust?"Effekt ved Z=1":"Effekt ved Z=0"};
+ }
+ // Independent binary X and Y, each Bernoulli(.5); selection S with probability 1 if either=1, otherwise 1-.4s.
+ const w=1-.4*strength;
+ const selected=0.5-1/(1+w);
+ return {kind,observed:0,comparison:adjust?selected:0,target:0,label:adjust?"Differanse blant selekterte (S=1)":"Differanse i hele populasjonen"};
+}
+  function academyResearchCausalData(){return [
+  {
+    "id": "confound",
+    "title": "Konfundering",
+    "description": "En felles årsak Z påvirker både eksponering X og utfall Y. Y = 10 + 2X + 3Z. Z har to like store grupper. Sannsynligheten for X=1 er 0,5 ± 0,15 × styrke, avhengig av Z.",
+    "nodes": [
+      "Z: forkunnskap",
+      "X: øvingsmetode",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "control": "Standardiser over Z",
+    "interpretation": "I denne modellen identifiserer standardisering over den observerte felles årsaken den totale effekten. Det forutsetter korrekt kausal struktur og positiv sannsynlighet for begge eksponeringer innen hvert Z-nivå."
+  },
+  {
+    "id": "mediation",
+    "title": "Mediering",
+    "description": "X er tilfeldig tildelt (0 eller 1 med lik sannsynlighet) og påvirker M, som påvirker Y. M = styrke × X; Y = 10 + 2X + 1,5M.",
+    "nodes": [
+      "X: øvingsmetode",
+      "M: øvingsinnsats",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "control": "Hold M fast ved intervensjon",
+    "interpretation": "Total effekt inkluderer den indirekte banen gjennom M. Kontrollert direkte effekt er her 2 ved en hypotetisk intervensjon på M. Det er ikke det samme som å estimere effekten ved vanlig regresjonsjustering; i denne deterministiske modellen er M og X kollineære når styrken er positiv."
+  },
+  {
+    "id": "moderation",
+    "title": "Moderering / effektmodifikasjon",
+    "description": "Z har to like store grupper (0 og 1). X er tilfeldig tildelt uavhengig av Z med lik sannsynlighet for 0 og 1. Y = 10 + 2X + styrke × X × Z. Effekten av X avhenger av Z.",
+    "nodes": [
+      "X: øvingsmetode",
+      "Z: kontekst",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "control": "Vis effekt ved Z=1 (ellers Z=0)",
+    "interpretation": "Interaksjonsleddet X × Z i ligningen angir effektmodifikasjon på differanseskalaen. DAG-pilene alene viser ikke interaksjonens størrelse eller form. Effekten varierer med konteksten."
+  },
+  {
+    "id": "collider",
+    "title": "Seleksjonsskjevhet / kollider",
+    "description": "X og Y er uavhengige binære variabler, begge med sannsynlighet 0,5. S=1 med sannsynlighet 1 dersom X eller Y er 1, ellers 1 − 0,4 × styrke.",
+    "nodes": [
+      "X: øvingsvalg",
+      "S: deltakelse",
+      "Y: resultat"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "control": "Begrens analysen til S=1",
+    "interpretation": "S er en felles virkning (kollider). Seleksjon på S kan skape en negativ statistisk sammenheng mellom uavhengige X og Y. Ingen kausal effekt fra X til Y finnes i modellen."
+  }
+];}
+  function academyResearchCausalExam(){return {
+  "id": "research_causal_v1",
+  "research": "causal_lab",
+  "title": "Kausalitet og vitenskapelige forklaringsmodeller",
+  "questions": [
+    {
+      "id": "research_causal_1",
+      "module_id": "metode",
+      "stage": "Årsaksdiagram",
+      "prompt": "Årsaksdiagram – Hva representerer en rettet pil X → Y i et kausalt diagram?",
+      "options": [
+        "En antatt direkte årsaksrelasjon i den spesifiserte modellen.",
+        "En bevist korrelasjon på 1.",
+        "En garanti for at effekten er positiv."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Pilen uttrykker en strukturell antakelse.",
+        "Diagrammet angir ikke en bestemt korrelasjon.",
+        "Fortegn og størrelse må spesifiseres separat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_2",
+      "module_id": "metode",
+      "stage": "Konfundering",
+      "prompt": "Konfundering – Z påvirker både X og Y før eksponeringen. Hva kan en ujustert sammenheng mellom X og Y inneholde?",
+      "options": [
+        "Bare den direkte effekten av X.",
+        "Både en eventuell årsakseffekt og bidrag fra den åpne bakdørsbanen via Z.",
+        "Bare tilfeldig målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En felles årsak kan gi systematisk skjevhet.",
+        "Z kan åpne en ikke-kausal sti mellom X og Y.",
+        "Konfundering er ikke bare tilfeldig målefeil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_3",
+      "module_id": "metode",
+      "stage": "Mediering",
+      "prompt": "Mediering – X påvirker M som igjen påvirker Y. Hvilken effekt inkluderer banen gjennom M?",
+      "options": [
+        "Bare kontrollert direkte effekt.",
+        "Ingen kausal effekt.",
+        "Total effekt av X på Y."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En direkte effekt holder medierende mekanismer fast på en definert måte.",
+        "M kan formidle en årsakseffekt.",
+        "Total effekt inkluderer direkte og indirekte mekanismer."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_4",
+      "module_id": "metode",
+      "stage": "Effektmodifikasjon",
+      "prompt": "Effektmodifikasjon – Effekten av et tiltak er +2 i én kontekst og +5 i en annen, på samme differanseskala. Hva illustrerer dette?",
+      "options": [
+        "Effektmodifikasjon på differanseskalaen.",
+        "At tiltaket nødvendigvis er konfundert.",
+        "At de to utfallene må være feil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekten avhenger av konteksten på den angitte skalaen.",
+        "Effektvariasjon er ikke det samme som konfundering.",
+        "Heterogene effekter kan være reelle i en modell."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_5",
+      "module_id": "metode",
+      "stage": "Kollider",
+      "prompt": "Kollider – X og Y påvirker begge S, men er ellers uavhengige. Hva kan skje ved å begrense analysen til S=1?",
+      "options": [
+        "Alle skjevheter forsvinner.",
+        "En ikke-kausal sammenheng mellom X og Y kan oppstå.",
+        "X blir automatisk en årsak til Y."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Seleksjon på felles virkning kan introdusere skjevhet.",
+        "Kondisjonering på kollideren kan åpne en ellers blokkert sti.",
+        "En assosiasjon er ikke en ny årsakseffekt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_6",
+      "module_id": "metode",
+      "stage": "Intervensjon",
+      "prompt": "Intervensjon – Hva skiller en hypotetisk intervensjon do(X=x) fra å observere at X=x?",
+      "options": [
+        "De er alltid identiske.",
+        "Intervensjon betyr å fjerne alle deltakere med andre verdier.",
+        "Intervensjonen setter X til x og bryter innkommende årsaksbaner i den spesifiserte modellen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ved konfundering kan observasjon og intervensjon gi ulike forventninger.",
+        "Seleksjon er ikke det samme som intervensjon.",
+        "Dette er den strukturelle betydningen av do-operasjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_7",
+      "module_id": "metode",
+      "stage": "Bakdørsjustering",
+      "prompt": "Bakdørsjustering – Hvorfor bør ikke alle tilgjengelige variabler automatisk inngå som kontrollvariabler?",
+      "options": [
+        "Noen kan være mediatorer eller kollidere; variabelvalg må begrunnes ut fra målparameter og årsaksstruktur.",
+        "Flere variabler gjør alltid estimatet identisk med null.",
+        "Kontrollvariabler er aldri nyttige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Justering kan endre målparameteren eller innføre skjevhet.",
+        "Dette følger ikke matematisk.",
+        "Riktig justering kan redusere konfundering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_8",
+      "module_id": "metode",
+      "stage": "Positivitet",
+      "prompt": "Positivitet – For ett nivå av Z finnes bare personer med X=1 og ingen med X=0. Hvilken antakelse er truet ved standardisering?",
+      "options": [
+        "At alle utfall har samme verdi.",
+        "Positivitet: relevante eksponeringsalternativer må ha positiv sannsynlighet innen justeringsstrata.",
+        "At alle variabler må være normalfordelte."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Positivitet gjelder eksponeringsmuligheter, ikke konstante utfall.",
+        "Uten overlapp kreves ekstrapolasjon eller annen identifikasjon.",
+        "Normalfordeling er ikke definisjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_causal_9",
+      "module_id": "metode",
+      "stage": "Kausal evidens",
+      "prompt": "Kausal evidens – En simulering viser at justering for Z gjenfinner den innlagte effekten. Hva kan dette dokumentere?",
+      "options": [
+        "At Z er den eneste konfunderende variabelen i virkelige studier.",
+        "At modellen beviser behandlingseffekt hos mennesker.",
+        "At metoden fungerer i den spesifiserte modellen; virkelige slutninger krever evidens for antakelsene."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Simuleringen fastsetter strukturen, men verifiserer ikke virkeligheten.",
+        "Ingen reelle deltakere inngår.",
+        "Modellresultater må skilles fra empiriske årsaksslutninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchCausalStatus(psychometrics,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_causal_v1"&&exam.research==="causal_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&psychometrics?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchCausalStatus(){return academyResearchCausalStatus(getAcademyResearchPsychometricsStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchCausalExam());}
+  function renderAcademyResearchCausal(){
+    const status=getAcademyResearchCausalStatus(),models=academyResearchCausalData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-causal-detail><h3>Kausalitet og vitenskapelige forklaringsmodeller</h3><p>Undervisningsutkast. Fire konstruerte årsaksmodeller. Tallene følger eksplisitte modellantakelser, ikke data om virkelige deltakere.</p><section><label>Årsaksstruktur<select data-rc-kind>${models.map(m=>`<option value="${m.id}">${escapeHtml(m.title)}</option>`).join("")}</select></label><label>Styrke på modellmekanismen<select data-rc-strength><option>0</option><option selected>1</option><option>2</option></select></label><label><input type="checkbox" data-rc-adjust> <span data-rc-control></span></label><div data-rc-diagram></div><p data-rc-edges></p><p data-rc-description></p></section><section><h4>Modellberegninger</h4><p data-rc-observed></p><p data-rc-target></p><p data-rc-comparison aria-live="polite"></p><p data-rc-interpretation></p><p>Årsaksdiagrammer er hypoteser om struktur. Å identifisere en effekt fra observerte data krever ytterligere antakelser, blant annet om uobserverte årsaker, måling, konsistens og positivitet. Ingen innstillinger lagres.</p></section><section><h4>Kausalitetsprøve</h4><button type="button" class="psychology-room-primary" data-rc-exam>${status.passed?"Repeter kausalitetsprøven →":"Start kausalitetsprøven →"}</button>${status.passed?'<p data-rc-proof>Kausalitetsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rc-"+k+"]");
+    const f=v=>v.toFixed(3).replace(".",",");
+    function update(){
+      const m=models.find(m=>m.id===get("kind").value),r=researchCausalModel(m.id,Number(get("strength").value),get("adjust").checked);
+      const pos=[[70,32],[70,115],[235,115]];
+      if(m.id==="mediation"){pos[0]=[50,115];pos[1]=[150,32];pos[2]=[250,115];}
+      if(m.id==="collider"){pos[0]=[50,32];pos[1]=[150,115];pos[2]=[250,32];}
+      get("diagram").innerHTML=`<svg viewBox="0 0 310 158" style="width:100%;max-width:470px" role="img" aria-label="${escapeHtml(m.title)}"><defs><marker id="rc-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="currentColor"/></marker></defs>${m.edges.map(([a,b])=>{const [x,y]=pos[a],[u,v]=pos[b],d=Math.hypot(u-x,v-y);return `<line x1="${x+(u-x)*23/d}" y1="${y+(v-y)*23/d}" x2="${u-(u-x)*26/d}" y2="${v-(v-y)*26/d}" stroke="currentColor" stroke-width="1.7" marker-end="url(#rc-arrow)"/>`;}).join("")}${pos.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="21" fill="#1a2530" stroke="#709efa" stroke-width="2"/><text x="${x}" y="${y+5}" font-size="15" text-anchor="middle" fill="currentColor">${escapeHtml(m.nodes[i].split(":")[0])}</text><text x="${x}" y="${y+36}" font-size="10" text-anchor="middle" fill="currentColor">${escapeHtml(m.nodes[i].split(": ")[1])}</text>`).join("")}</svg>`;
+      get("edges").textContent=m.edges.map(([a,b])=>m.nodes[a]+" → "+m.nodes[b]).join(" · ");
+      get("control").textContent=m.control;get("description").textContent=m.description;
+      get("observed").textContent="Ujustert marginal differanse: "+f(r.observed);
+      get("target").textContent="Total kausal effekt (populasjonsgjennomsnitt): "+f(r.target);
+      get("comparison").textContent=r.label+": "+f(r.comparison);
+      get("interpretation").textContent=m.interpretation;
+    }
+    get("kind").addEventListener("change",()=>{get("adjust").checked=false;update();});
+    get("strength").addEventListener("change",update);get("adjust").addEventListener("change",update);
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchCausalExam(),"research-causal"));update();
+  }
+  function researchReplicationModel(n,effect,alpha,seed){
+ if(![20,50,100,200].includes(n)||![0,.2,.5,.8].includes(effect)||![.05,.01].includes(alpha)||![1,2,3,4,5].includes(seed))return null;
+ const critical=alpha===.05?1.959963984540054:2.5758293035489004,se=Math.sqrt(2/n),shift=effect/se;
+ // Two-sided z-test for independent equal groups with known population SD = 1.
+ const tail=x=>{const a=Math.abs(x),t=1/(1+.2316419*a),q=Math.exp(-a*a/2)/Math.sqrt(2*Math.PI)*t*(.319381530+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return x>=0?q:1-q;};
+ const power=effect===0?alpha:tail(critical-shift)+tail(critical+shift);
+ let state=seed>>>0;
+ const random=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return (state+.5)/4294967296;};
+ const normal=()=>Math.sqrt(-2*Math.log(random()))*Math.cos(2*Math.PI*random());
+ const trials=1000,estimates=Array.from({length:trials},()=>effect+se*normal()),significant=estimates.filter(x=>Math.abs(x/se)>critical),positive=significant.filter(x=>x>0);
+ const mean=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:null;
+ return {n,effect,alpha,seed,trials,se,power,significant:significant.length,positive:positive.length,allMean:mean(estimates),selectedMean:mean(positive),falsePositiveAny:1-(1-alpha)**20};
+}
+  function academyResearchReplicationExam(){return {
+  "id": "research_replication_v1",
+  "research": "replication_lab",
+  "title": "Replikasjon og åpen vitenskap",
+  "questions": [
+    {
+      "id": "research_replication_1",
+      "module_id": "metode",
+      "stage": "Reproduserbarhet",
+      "prompt": "Reproduserbarhet – Hva skiller beregningsmessig reproduserbarhet fra direkte replikasjon?",
+      "options": [
+        "Reproduserbarhet undersøker om samme data og analyse gir samme resultat; replikasjon undersøker resultatet med nye data.",
+        "Begge krever alltid samme deltakere.",
+        "Replikasjon betyr å kopiere teksten i en artikkel."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette skiller gjenkjøring fra ny datainnsamling.",
+        "Nye data er sentrale i replikasjon.",
+        "Tekstkopiering er ikke en forskningskontroll."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_2",
+      "module_id": "metode",
+      "stage": "Statistisk styrke",
+      "prompt": "Statistisk styrke – Hva er statistisk styrke for en spesifisert alternativ hypotese?",
+      "options": [
+        "Sannsynligheten for at hypotesen er sann.",
+        "Sannsynligheten for å forkaste nullhypotesen når den spesifiserte alternative modellen gjelder.",
+        "Andelen publiserte studier som er korrekte."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Styrke er en egenskap ved testprosedyren under antakelser.",
+        "Styrke avhenger blant annet av effekt, utvalg og signifikansnivå.",
+        "Publiserte resultater kan være selektert."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_3",
+      "module_id": "metode",
+      "stage": "Type I-feil",
+      "prompt": "Type I-feil – En gyldig test har alfa 0,05 og nullhypotesen er sann. Hva betyr dette i gjentatte uavhengige forsøk?",
+      "options": [
+        "At 95 prosent av alle forskningshypoteser er sanne.",
+        "At enhver signifikant konklusjon har 5 prosent sannsynlighet for å være feil.",
+        "Testen forkaster nullhypotesen med sannsynlighet 0,05 under nullmodellen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Alfa angir ikke andelen sanne hypoteser.",
+        "Sannsynlighet for feil gitt signifikans avhenger av flere forhold.",
+        "Dette er testens type I-feilsannsynlighet under de oppgitte antakelsene."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_4",
+      "module_id": "metode",
+      "stage": "Multippel testing",
+      "prompt": "Multippel testing – Tjue uavhengige tester har hver alfa 0,05, og alle nullhypotesene er sanne. Hva er sannsynligheten for minst ett falskt positivt funn?",
+      "options": [
+        "Omtrent 64 prosent: 1 − 0,95²⁰.",
+        "Nøyaktig 5 prosent.",
+        "Nøyaktig 100 prosent."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Komplementet er sannsynligheten for ingen forkastninger.",
+        "5 prosent gjelder hver enkelt test.",
+        "Risikoen er høy, men ikke 1."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_5",
+      "module_id": "metode",
+      "stage": "Forhåndsregistrering",
+      "prompt": "Forhåndsregistrering – Hva er en viktig funksjon ved å forhåndsregistrere en studie?",
+      "options": [
+        "Å garantere signifikante resultater.",
+        "Å dokumentere hypoteser og analysevalg før utfallet er kjent, slik at senere avvik kan synliggjøres.",
+        "Å forby alle utforskende analyser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forhåndsregistrering garanterer ingen effekt.",
+        "Den gjør skillet mellom planlagt og senere analyse tydeligere.",
+        "Utforskende analyser kan være verdifulle hvis de merkes som slike."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_6",
+      "module_id": "metode",
+      "stage": "Selektiv publisering",
+      "prompt": "Selektiv publisering – Bare studier med positiv og statistisk signifikant effekt blir vist. Hva kan dette gjøre med det viste gjennomsnittet?",
+      "options": [
+        "Det blir alltid identisk med den sanne effekten.",
+        "Det blir automatisk mindre enn alle enkeltresultatene.",
+        "Det kan bli oppad skjevt fordi studier velges ut etter resultatet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Seleksjon endrer fordelingen av viste estimater.",
+        "Et gjennomsnitt ligger ikke nødvendigvis under alle verdier.",
+        "Positive, store estimater får uforholdsmessig plass."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_7",
+      "module_id": "metode",
+      "stage": "Registrert rapport",
+      "prompt": "Registrert rapport – Hva kjennetegner en Registered Report?",
+      "options": [
+        "Fagfellevurdering av spørsmål og metode før resultatene foreligger, med prinsipiell aksept på angitte vilkår.",
+        "Artikkelen godkjennes automatisk uten fagfellevurdering.",
+        "Bare signifikante resultater kan publiseres."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette kan redusere resultatavhengig publiseringsseleksjon.",
+        "Metoden vurderes faglig.",
+        "Prinsipiell aksept skal ikke avhenge av ønsket resultat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_8",
+      "module_id": "metode",
+      "stage": "Åpne data",
+      "prompt": "Åpne data – Hva bør forskeren gjøre dersom rådata inneholder identifiserbare opplysninger fra deltakere?",
+      "options": [
+        "Publisere alt uredigert for å oppnå åpenhet.",
+        "Avklare samtykke, rettslig grunnlag og risiko, og eventuelt dele aggregater, syntetiske data eller bruke kontrollert tilgang.",
+        "Slette all metodedokumentasjon."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Åpenhet opphever ikke personvernforpliktelser.",
+        "Deling må tilpasses etiske og rettslige rammer.",
+        "Metodedokumentasjon kan ofte deles uten personopplysninger."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_replication_9",
+      "module_id": "metode",
+      "stage": "Replikasjonsresultat",
+      "prompt": "Replikasjonsresultat – En replikasjon gir et upresist estimat nær null. Hva er faglig forsvarlig?",
+      "options": [
+        "Erklære originalstudien uredelig.",
+        "Telle bare om begge studier har p under 0,05.",
+        "Sammenligne estimater, usikkerhet, design og kontekst, og vurdere hva evidensen samlet støtter."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En forskjell alene dokumenterer ikke uredelighet.",
+        "Signifikansstatus alene er utilstrekkelig.",
+        "Effektstørrelser og usikkerhet må vurderes sammen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchReplicationStatus(causal,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_replication_v1"&&exam.research==="replication_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&causal?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchReplicationStatus(){return academyResearchReplicationStatus(getAcademyResearchCausalStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchReplicationExam());}
+  function renderAcademyResearchReplication(){
+    const status=getAcademyResearchReplicationStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-replication-detail><h3>Replikasjon og åpen vitenskap</h3><p>Undervisningsutkast. 1000 konstruerte, uavhengige forsøksestimater per kjøring. Tosidig z-test, like store grupper, kjent felles populasjonsstandardavvik 1, normalfordelte observasjoner. Ingen faktiske deltakere.</p><section><h4>Statistisk styrke og replikasjon</h4><div class="lab-controls"><label>Antall per gruppe<select data-rr-n><option>20</option><option selected>50</option><option>100</option><option>200</option></select></label><label>Effekt i modellen<select data-rr-effect><option>0</option><option>0.2</option><option selected>0.5</option><option>0.8</option></select></label><label>Alfa<select data-rr-alpha><option selected>0.05</option><option>0.01</option></select></label><label>Replikasjon av simuleringen<select data-rr-seed><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label></div><p data-rr-power></p><p data-rr-rejections aria-live="polite"></p><p data-rr-multiple></p><p>Styrke er sannsynligheten for forkastning under en bestemt alternativ modell. Ved effekt 0 er forkastningssannsynligheten alfa. Simulerte andeler varierer mellom kjøringer. Risiko for minst én type I-feil ved 20 tester forutsetter uavhengige tester og at alle nullhypoteser er sanne.</p></section><section><h4>Publiseringsseleksjon</h4><label><input type="checkbox" data-rr-select> Vis bare positive signifikante estimater</label><p data-rr-count></p><p data-rr-mean></p><p>Ved å velge resultater etter fortegn og signifikans endres hvilke estimater som vises. Dette er en illustrasjon av selektiv rapportering, ikke et estimat av omfanget i forskningslitteraturen.</p></section><section><h4>Forhåndsregistrering og transparens</h4><p>Velg hva en forskningsprotokoll skal dokumentere før dataene undersøkes. Dette er en lokal øvelse, ikke en registrering i et eksternt register.</p><label><input type="checkbox" data-rr-plan="outcome"> Primærutfall, hypotese og planlagt test</label><label><input type="checkbox" data-rr-plan="sample"> Utvalgsstørrelse, inklusjon og stoppregel</label><label><input type="checkbox" data-rr-plan="analysis"> Analysevalg, manglende data og plan for avvik</label><p data-rr-plan-status role="status"></p><p>Utforskende analyser er tillatt, men bør merkes tydelig. En Registered Report vurderer metode før resultatet foreligger. Åpen kode og dokumentasjon støtter reproduserbarhet; deling av data krever vurdering av samtykke, personvern og risiko. Ingen øvingsdata lagres.</p></section><section><h4>Metodeprøve</h4><button type="button" class="psychology-room-primary" data-rr-exam>${status.passed?"Repeter replikasjonsprøven →":"Start replikasjonsprøven →"}</button>${status.passed?'<p data-rr-proof>Replikasjonsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rr-"+k+"]");
+    const percent=v=>(100*v).toFixed(1).replace(".",",")+" %",fmt=v=>v===null?"udefinert (ingen viste funn)":v.toFixed(3).replace(".",",");
+    function update(){
+      const r=researchReplicationModel(Number(get("n").value),Number(get("effect").value),Number(get("alpha").value),Number(get("seed").value)),selected=get("select").checked;
+      get("power").textContent=(r.effect===0?"Teoretisk type I-feil: ":"Teoretisk statistisk styrke: ")+percent(r.power);
+      get("rejections").textContent="Simulerte forkastninger: "+r.significant+" av "+r.trials+" ("+percent(r.significant/r.trials)+")";
+      get("multiple").textContent="Minst én falsk positiv ved 20 uavhengige nulltester: "+percent(r.falsePositiveAny);
+      get("count").textContent="Viste estimater: "+(selected?r.positive:r.trials)+" av "+r.trials;
+      get("mean").textContent="Gjennomsnitt av viste estimater: "+fmt(selected?r.selectedMean:r.allMean)+" · sann effekt i modellen: "+fmt(r.effect);
+    }
+    function plan(){const n=document.querySelectorAll("[data-rr-plan]:checked").length;get("plan-status").textContent=n+" av 3 protokollområder valgt"+(n===3?" – eksempelprotokollen dekker alle tre områder.":"");}
+    document.querySelectorAll("[data-research-replication-detail] select,[data-rr-select]").forEach(x=>x.addEventListener("change",update));
+    document.querySelectorAll("[data-rr-plan]").forEach(x=>x.addEventListener("change",plan));
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchReplicationExam(),"research-replication"));update();plan();
+  }
+  function researchBayesCDF(x,a,b){
+ if(x<=0)return 0;if(x>=1)return 1;
+ const n=a+b-1;let term=(1-x)**n,sum=0;
+ for(let j=0;j<=n;j++){if(j>=a)sum+=term;term*=((n-j)/(j+1))*x/(1-x);}
+ return Math.max(0,Math.min(1,sum));
+}
+  function researchBayesQuantile(q,a,b){
+ let lo=0,hi=1;for(let i=0;i<55;i++){const mid=(lo+hi)/2;if(researchBayesCDF(mid,a,b)<q)lo=mid;else hi=mid;}return (lo+hi)/2;
+}
+  function researchBayesDensity(x,a,b){
+ const n=a+b-1;let coefficient=n;for(let i=1;i<a;i++)coefficient*= (n-i)/i;
+ return coefficient*x**(a-1)*(1-x)**(b-1);
+}
+  function researchBayesModel(prior,n,k){
+ const priors={uniform:[1,1],skeptical:[4,8],optimistic:[8,4]};
+ if(!Object.prototype.hasOwnProperty.call(priors,prior)||![0,10,20,40].includes(n)||!Number.isInteger(k)||k<0||k>n)return null;
+ const [a,b]=priors[prior],ap=a+k,bp=b+n-k;
+ const mean=ap/(ap+bp),lower=researchBayesQuantile(.025,ap,bp),upper=researchBayesQuantile(.975,ap,bp),above=1-researchBayesCDF(.5,ap,bp);
+ const grid=Array.from({length:101},(_,i)=>{const x=i/100;return {x,prior:researchBayesDensity(x,a,b),posterior:researchBayesDensity(x,ap,bp),likelihood:x**k*(1-x)**(n-k)};});
+ const peak=Math.max(...grid.map(p=>p.likelihood));grid.forEach(p=>p.likelihood/=peak);
+ return {prior:[a,b],posterior:[ap,bp],n,k,mean,lower,upper,above,grid};
+}
+  function academyResearchBayesExam(){return {
+  "id": "research_bayes_v1",
+  "research": "bayes_lab",
+  "title": "Bayesiansk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_bayes_1",
+      "module_id": "metode",
+      "stage": "Prior",
+      "prompt": "Prior – Hva beskriver en priorfordeling i en bayesiansk analyse?",
+      "options": [
+        "Den observerte utvalgsandelen alene.",
+        "En garanti for at hypotesen er sann.",
+        "Usikkerhet om parameteren før de aktuelle dataene brukes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Utvalgsandelen kommer fra data.",
+        "En prior uttrykker ikke sikkerhet uten særskilte antakelser.",
+        "Prioren er en modell for forhåndsusikkerhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_2",
+      "module_id": "metode",
+      "stage": "Likelihood",
+      "prompt": "Likelihood – Hva beskriver likelihood som funksjon av parameteren p når de observerte dataene er faste?",
+      "options": [
+        "Hvor godt ulike p-verdier støtter de observerte dataene under modellen.",
+        "Andelen feil i en hypoteseprøve.",
+        "Sannsynlighetsfordelingen til p gitt data, uten prior."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Den er proporsjonal med sannsynligheten for data gitt p.",
+        "Type I-feil er et annet begrep.",
+        "Likelihood er ikke i seg selv en posteriorfordeling."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_3",
+      "module_id": "metode",
+      "stage": "Oppdatering",
+      "prompt": "Oppdatering – En Beta(2,3)-prior kombineres med 7 suksesser og 3 øvrige utfall i uavhengige Bernoulli-forsøk. Hva er posteriorfordelingen?",
+      "options": [
+        "Beta(5,10).",
+        "Beta(9,6).",
+        "Beta(7,3)."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Suksesser og øvrige utfall legges til hver sin parameter.",
+        "Beta(a+k,b+n-k) gir Beta(9,6).",
+        "Priorens parametere må inkluderes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_4",
+      "module_id": "metode",
+      "stage": "Kredibilitetsintervall",
+      "prompt": "Kredibilitetsintervall – Hva betyr et 95 prosent likhalet kredibilitetsintervall i denne modellen?",
+      "options": [
+        "95 prosent av alle andre studiers intervaller må inneholde samme parameter.",
+        "Posterior sannsynlighetsmasse i intervallet er 0,95, gitt prior, likelihood og data.",
+        "95 prosent av framtidige enkeltutfall ligger der."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er ikke definisjonen av et bayesiansk intervall.",
+        "Dette er en betinget posterior sannsynlighet.",
+        "Intervallet gjelder parameteren, ikke enkeltutfall."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_5",
+      "module_id": "metode",
+      "stage": "Sensitivitetsanalyse",
+      "prompt": "Sensitivitetsanalyse – To faglig plausible priorer gir ulike posteriorer ved få observasjoner. Hva bør forskeren gjøre?",
+      "options": [
+        "Velge prior ut fra hvilken posterior som er mest signifikant.",
+        "Skjule prioren som gir det minst ønskede resultatet.",
+        "Rapportere priorvalgene og undersøke hvor følsom slutningen er for dem."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Prioren bør begrunnes uavhengig av ønsket konklusjon.",
+        "Selektiv rapportering skjuler modellavhengighet.",
+        "Sensitivitetsanalyse synliggjør avhengigheten av priorantakelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_6",
+      "module_id": "metode",
+      "stage": "Prediksjon",
+      "prompt": "Prediksjon – Hva er posterior prediktiv sannsynlighet for suksess i ett nytt Bernoulli-forsøk under samme modell?",
+      "options": [
+        "Posterior forventning av p.",
+        "Alltid 0,5.",
+        "Alltid den siste observasjonen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon over posterioren gir E[p|data].",
+        "Data og prior påvirker prediksjonen.",
+        "En enkelt observasjon bestemmer ikke prediksjonen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_7",
+      "module_id": "metode",
+      "stage": "Ingen nye data",
+      "prompt": "Ingen nye data – Hva skjer med Beta(4,8)-prioren hvis n=0?",
+      "options": [
+        "Posterioren er fortsatt Beta(4,8).",
+        "Posterioren blir Beta(0,0).",
+        "Posterioren blir alltid uniform."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Ingen nye data betyr ingen oppdatering i modellen.",
+        "Ingen parametere trekkes fra.",
+        "Prioren beholdes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_8",
+      "module_id": "metode",
+      "stage": "Modellantakelser",
+      "prompt": "Modellantakelser – Hvorfor er uavhengige Bernoulli-forsøk med en felles p en viktig antakelse i denne øvelsen?",
+      "options": [
+        "Fordi modellen automatisk etablerer kausalitet.",
+        "Fordi alle psykologiske data er binære.",
+        "Fordi avhengighet eller ulike individuelle sannsynligheter kan kreve en annen likelihood."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oppdatering alene etablerer ikke årsak.",
+        "Psykologiske data kan ha mange former.",
+        "Likelihood må samsvare med datagenereringen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_bayes_9",
+      "module_id": "metode",
+      "stage": "Evidens",
+      "prompt": "Evidens – Posterior P(p>0,5) er 0,98. Hvilken slutning er forsvarlig?",
+      "options": [
+        "Studien viser at tiltaket virker hos alle.",
+        "Under den spesifiserte modellen og prioren ligger 98 prosent av posterior sannsynlighet over 0,5.",
+        "Nullhypotesen p=0,5 har automatisk sannsynlighet 0,02."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette gjelder en modellparameter, ikke alle personer eller en årsakseffekt.",
+        "Tolkningen er betinget av modellen og dataene.",
+        "Restmassen omfatter p≤0,5, ikke bare punktnull."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchBayesStatus(replication,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_bayes_v1"&&exam.research==="bayes_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&replication?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchBayesStatus(){return academyResearchBayesStatus(getAcademyResearchReplicationStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchBayesExam());}
+  function renderAcademyResearchBayes(){
+    const status=getAcademyResearchBayesStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-bayes-detail><h3>Bayesiansk forskningslaboratorium</h3><p>Undervisningsutkast. Fiktiv undersøkelse av sannsynligheten p for å fullføre en øvingsoppgave. Ingen reelle deltakere, personmålinger eller kausal slutning.</p><section><h4>Fra prior til posterior</h4><div class="lab-controls"><label>Prior<select data-rb-prior><option value="uniform">Uniform Beta(1,1)</option><option value="skeptical">Lavere forventning Beta(4,8)</option><option value="optimistic">Høyere forventning Beta(8,4)</option></select></label><label>Antall observasjoner<select data-rb-n><option>0</option><option selected>10</option><option>20</option><option>40</option></select></label><label>Antall fullførte oppgaver <select data-rb-k></select></label></div><p data-rb-summary aria-live="polite"></p><div data-rb-density></div><div data-rb-likelihood></div><p>Prior og posterior er sannsynlighetstettheter over p, tegnet på samme vertikale skala. Likelihood vises separat relativt til sitt maksimum (ikke en sannsynlighetstetthet). Beta(a,b) oppdateres til Beta(a+k,b+n−k) ved k suksesser i n uavhengige Bernoulli-forsøk med felles p.</p></section><section><h4>Posterior og prediksjon</h4><p data-rb-mean></p><p data-rb-interval></p><p data-rb-above></p><p>Et 95 % likhalet kredibilitetsintervall inneholder 95 % av posterior sannsynlighetsmasse. Sannsynligheten for p &gt; 0,5 er ikke sannsynligheten for en punktnullhypotese. Posterior forventning er også prediktiv sannsynlighet for én ny fullføring under samme modell.</p><p>Prøv forskjellige priorer ved identiske data. Med n=0 forblir prior og posterior like. Tolk resultatene betinget av prior og likelihood; avhengige eller heterogene utfall kan kreve andre modeller. Ingen innstillinger lagres.</p></section><section><h4>Bayesiansk kompetanseprøve</h4><button type="button" class="psychology-room-primary" data-rb-exam>${status.passed?"Repeter Bayes-prøven →":"Start Bayes-prøven →"}</button>${status.passed?'<p data-rb-proof>Bayes-merke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rb-"+k+"]");
+    const fmt=v=>v.toFixed(3).replace(".",","),percent=v=>(100*v).toFixed(1).replace(".",",")+" %";
+    function update(){
+      const r=researchBayesModel(get("prior").value,Number(get("n").value),Number(get("k").value)),max=Math.max(...r.grid.flatMap(p=>[p.prior,p.posterior]));
+      const curve=(key,scale)=>r.grid.map((p,i)=>(i?"L":"M")+(20+p.x*280)+" "+(125-p[key]/scale*105)).join(" ");
+      const axes='<path d="M20 14 V125 H300" stroke="currentColor" fill="none"/><text x="20" y="141" font-size="10" fill="currentColor">0</text><text x="160" y="141" text-anchor="middle" font-size="10" fill="currentColor">0,5</text><text x="300" y="141" text-anchor="end" font-size="10" fill="currentColor">1</text>';
+      get("summary").textContent="Prior Beta("+r.prior.join(", ")+") → posterior Beta("+r.posterior.join(", ")+")";
+      get("density").innerHTML=`<svg viewBox="0 0 320 150" style="width:100%;max-width:500px" role="img" aria-label="Prior og posterior på felles tetthetsskala">${axes}<path d="${curve("prior",max)}" stroke="#b77928" stroke-width="2" fill="none" stroke-dasharray="5 3"/><path d="${curve("posterior",max)}" stroke="#709efa" stroke-width="2" fill="none"/></svg><p>Stiplet: prior · heltrukket: posterior</p>`;
+      get("likelihood").innerHTML=`<svg viewBox="0 0 320 150" style="width:100%;max-width:500px" role="img" aria-label="Relativ likelihood">${axes}<path d="${curve("likelihood",1)}" stroke="#7bab91" stroke-width="2" fill="none"/></svg><p>Relativ likelihood (maksimum = 1)</p>`;
+      get("mean").textContent="Posterior forventning og prediktiv sannsynlighet: "+fmt(r.mean);
+      get("interval").textContent="95 % kredibilitetsintervall: "+fmt(r.lower)+" til "+fmt(r.upper);
+      get("above").textContent="Posterior P(p > 0,5): "+percent(r.above);
+    }
+    function sync(k){const n=Number(get("n").value);get("k").innerHTML=Array.from({length:n+1},(_,i)=>`<option value="${i}">${i}</option>`).join("");get("k").value=String(Math.min(n,k));update();}
+    get("prior").addEventListener("change",update);get("k").addEventListener("change",update);get("n").addEventListener("change",()=>sync(Number(get("k").value)));
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchBayesExam(),"research-bayes"));sync(7);
+  }
+  function researchMetaModel(heterogeneity,method,omit){
+ if(![0,1,2].includes(heterogeneity)||!["common","random"].includes(method)||!Number.isInteger(omit)||omit<0||omit>6)return null;
+ // Fictional comparable mean differences, known standard errors. DL moment estimator for tau squared.
+ const offsets=[-.12,.10,-.06,.08,.02,-.02],spread=[-.5,.3,-.4,.7,-.25,.5],ses=[.12,.18,.24,.15,.30,.20];
+ const studies=offsets.map((v,i)=>({id:i+1,effect:.4+v+heterogeneity*spread[i],se:ses[i]})).filter(s=>s.id!==omit);
+ const sum=a=>a.reduce((s,v)=>s+v,0),weights=studies.map(s=>1/s.se**2),sw=sum(weights);
+ const common=sum(studies.map((s,i)=>s.effect*weights[i]))/sw,Q=sum(studies.map((s,i)=>weights[i]*(s.effect-common)**2)),df=studies.length-1,C=sw-sum(weights.map(w=>w*w))/sw,tau2=Math.max(0,(Q-df)/C),i2=Q>0?Math.max(0,(Q-df)/Q):0;
+ const w=studies.map(s=>1/(s.se**2+(method==="random"?tau2:0))),total=sum(w),mean=sum(studies.map((s,i)=>s.effect*w[i]))/total,se=Math.sqrt(1/total),z=1.959963984540054;
+ return {studies:studies.map((s,i)=>({...s,weight:w[i]/total,lower:s.effect-z*s.se,upper:s.effect+z*s.se})),mean,se,lower:mean-z*se,upper:mean+z*se,Q,df,tau2,i2,method};
+}
+  function academyResearchMetaExam(){return {
+  "id": "research_meta_v1",
+  "research": "meta_lab",
+  "title": "Metaanalytisk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_meta_1",
+      "module_id": "metode",
+      "stage": "Invers-variansvekting",
+      "prompt": "Invers-variansvekting – To uavhengige studier estimerer samme effekt. Standardfeilene er 0,10 og 0,20. Hva er forholdet mellom vektene i en felles-effekt-modell?",
+      "options": [
+        "Begge får samme vekt.",
+        "Den første får fire ganger vekten til den andre.",
+        "Den første får dobbelt så stor vekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Presisjonen er forskjellig.",
+        "Vekten er 1/SE², altså 100 mot 25.",
+        "Standardfeilen kvadreres før inversen beregnes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_2",
+      "module_id": "metode",
+      "stage": "Forest plot",
+      "prompt": "Forest plot – Hva representerer en vannrett linje omkring et studieestimat i dette laboratoriet?",
+      "options": [
+        "Sannsynligheten for at studien er uredelig.",
+        "Studiepopulasjonens individuelle minimum og maksimum.",
+        "Et 95 prosent konfidensintervall for studieeffekten."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette kan ikke leses av intervallet.",
+        "Linjen beskriver usikkerhet i estimatet.",
+        "Intervallene beregnes her som estimat ± 1,96 × standardfeil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_3",
+      "module_id": "metode",
+      "stage": "Felles effekt",
+      "prompt": "Felles effekt – Hvilken antakelse kjennetegner den klassiske felles-effekt-modellen i øvelsen?",
+      "options": [
+        "Studiene estimerer én felles underliggende effekt; avvik skyldes utvalgsvariasjon under modellen.",
+        "Studiene må ha identiske observerte estimater.",
+        "Alle studiene har nødvendigvis samme utvalgsstørrelse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Antakelsen gjelder underliggende effekt, ikke identiske observerte tall.",
+        "Observerte estimater kan variere.",
+        "Ulike presisjoner håndteres gjennom vekter."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_4",
+      "module_id": "metode",
+      "stage": "Varierende effekter",
+      "prompt": "Varierende effekter – Hva uttrykker tau² i en modell med varierende effekter?",
+      "options": [
+        "Andelen studier som er statistisk signifikante.",
+        "Standardfeilen til den største enkeltstudien.",
+        "Estimert varians mellom underliggende studieeffekter."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Signifikansstatus er ikke et heterogenitetsmål.",
+        "Det gjelder variasjon mellom studieeffekter.",
+        "Tau² har enhet lik effektmålets kvadrat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_5",
+      "module_id": "metode",
+      "stage": "Heterogenitet",
+      "prompt": "Heterogenitet – Hva beskriver I² i vanlig Q-basert metaanalyse?",
+      "options": [
+        "Et estimat av andelen observert variasjon i studieestimater knyttet til heterogenitet fremfor utvalgsvariasjon.",
+        "Sannsynligheten for at alle studieeffekter har samme fortegn.",
+        "Prosentandelen av deltakere som responderer på tiltaket."
+      ],
+      "correct": 0,
+      "feedback": [
+        "I² beregnes her som maks(0,(Q−df)/Q); tolkningen avhenger av presisjon og modell.",
+        "I² forteller ikke direkte om fortegn.",
+        "I² er ikke et responsmål."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_6",
+      "module_id": "metode",
+      "stage": "Sensitivitetsanalyse",
+      "prompt": "Sensitivitetsanalyse – Det samlede estimatet endres mye når én studie utelates. Hva er en god fremgangsmåte?",
+      "options": [
+        "Erklære at metaanalysen beviser at studien er feil.",
+        "Undersøke studiens kvalitet, vekt, kontekst og betydning, og rapportere sensitiviteten.",
+        "Fjerne studien permanent bare fordi resultatet blir mer ønskelig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Innflytelse er ikke bevis på feil.",
+        "Sensitivitet bør rapporteres og faglig begrunnes.",
+        "Resultatstyrt eksklusjon kan gi skjevhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_7",
+      "module_id": "metode",
+      "stage": "Sammenlignbarhet",
+      "prompt": "Sammenlignbarhet – Hvorfor bør man undersøke om studiene har sammenlignbare utfall og effektmål før sammenstilling?",
+      "options": [
+        "Et presist samlet tall kan være misvisende dersom estimatene ikke besvarer et meningsfullt felles spørsmål.",
+        "Fordi alle studier må bruke nøyaktig samme ordlyd.",
+        "Fordi heterogenitet automatisk korrigerer alle måleforskjeller."
+      ],
+      "correct": 0,
+      "feedback": [
+        "En syntese trenger en fortolkbar målparameter.",
+        "Sammenlignbarhet krever ikke alltid identiske ord.",
+        "En random-effects-modell løser ikke konseptuell inkompatibilitet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_8",
+      "module_id": "metode",
+      "stage": "Publiseringsskjevhet",
+      "prompt": "Publiseringsskjevhet – En metaanalyse har seks små studier med positive funn. Hvilken vurdering er forsvarlig?",
+      "options": [
+        "Seks studier er alltid nok til å utelukke publiseringsskjevhet.",
+        "Selektiv tilgjengelighet kan skape skjevhet, og en liten studiebank gir begrenset grunnlag for diagnostikk.",
+        "Et smalt konfidensintervall beviser at manglende studier ikke finnes."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Et lite antall studier gir ikke slik garanti.",
+        "Søkestrategi, registrering og seleksjon må vurderes.",
+        "Konfidensintervallet beskriver ikke nødvendigvis seleksjonsskjevhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_meta_9",
+      "module_id": "metode",
+      "stage": "Intervallfortolkning",
+      "prompt": "Intervallfortolkning – Hva bør man skille mellom ved en modell for varierende effekter?",
+      "options": [
+        "Samlet konfidensintervall og individuell deltakers skår er alltid identiske.",
+        "Et konfidensintervall for gjennomsnittseffekten viser nødvendigvis alle fremtidige studieeffekter.",
+        "Usikkerhet om gjennomsnittseffekten og variasjon i underliggende effekter mellom studier."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Intervallene gjelder ulike størrelser.",
+        "Et prediksjonsintervall for en ny studieeffekt krever en egen beregning og antakelser.",
+        "Gjennomsnitt og heterogenitet er forskjellige størrelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchMetaStatus(bayes,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_meta_v1"&&exam.research==="meta_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&bayes?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchMetaStatus(){return academyResearchMetaStatus(getAcademyResearchBayesStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchMetaExam());}
+  function renderAcademyResearchMeta(){
+    const status=getAcademyResearchMetaStatus();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-meta-detail><h3>Metaanalytisk forskningslaboratorium</h3><p>Undervisningsutkast. Seks fiktive, uavhengige studier av samme læringsutfall med sammenlignbare gjennomsnittsdifferanser og gitte standardfeil. Ingen faktiske forskningsresultater.</p><section><h4>Metaanalyse og forest plot</h4><div class="lab-controls"><label>Variasjon mellom studieestimater<select data-rma-heterogeneity><option value="0">Lav</option><option value="1" selected>Moderat</option><option value="2">Høy</option></select></label><label>Modell<select data-rma-method><option value="common">Felles effekt</option><option value="random" selected>Varierende effekter (random effects)</option></select></label><label>Sensitivitet – utelat én studie<select data-rma-omit><option value="0">Ingen</option>${Array.from({length:6},(_,i)=>`<option value="${i+1}">Studie ${i+1}</option>`).join("")}</select></label></div><p data-rma-summary aria-live="polite"></p><div data-rma-forest></div><p>Firkantenes areal er proporsjonalt med studienes relative vekt; linjene er 95 % konfidensintervaller. Diamanten viser det samlede estimatet og dets intervall. Den vertikale stiplede linjen viser null effekt.</p><details><summary>Studier og vekter</summary><div data-rma-weights></div></details></section><section><h4>Heterogenitet og tolkning</h4><p data-rma-hetero></p><p>Q beregnes med invers-variansvekter. I² = maks(0,(Q−df)/Q), med 0 ved Q=0. Tau² estimeres med DerSimonian–Laird og inngår i random-effects-vektene 1/(SE²+tau²). En felles-effekt-modell bruker 1/SE².</p><p>Dette er en forenklet undervisningsmodell med normalbaserte intervaller. Ved få studier kan tau² være svært usikker og slike intervaller underdekke; mer robuste metoder som REML og Hartung–Knapp kan vurderes. Intervallet er for samlet effekt, ikke et prediksjonsintervall for en ny studie. Ingen automatisk eksklusjon eller konklusjon om publiseringsskjevhet. Ingen innstillinger lagres.</p></section><section><h4>Metaanalytisk kompetanseprøve</h4><button type="button" class="psychology-room-primary" data-rma-exam>${status.passed?"Repeter metaanalyseprøven →":"Start metaanalyseprøven →"}</button>${status.passed?'<p data-rma-proof>Metaanalysemerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rma-"+k+"]"),fmt=v=>v.toFixed(3).replace(".",",");
+    function update(){
+      const r=researchMetaModel(Number(get("heterogeneity").value),get("method").value,Number(get("omit").value));
+      const left=Math.min(0,r.lower,...r.studies.map(s=>s.lower))-.15,right=Math.max(0,r.upper,...r.studies.map(s=>s.upper))+.15,x=v=>78+(v-left)/(right-left)*232,sy=i=>22+30*i,py=sy(r.studies.length),h=py+40;
+      get("summary").textContent="Samlet effekt: "+fmt(r.mean)+" · 95 % KI "+fmt(r.lower)+" til "+fmt(r.upper)+" · "+r.studies.length+" studier";
+      get("forest").innerHTML=`<svg viewBox="0 0 330 ${h}" style="width:100%;max-width:540px" role="img" aria-label="Forest plot med studieestimater, intervaller og samlet effekt"><line x1="${x(0)}" x2="${x(0)}" y1="8" y2="${py+12}" stroke="currentColor" stroke-dasharray="4 3" opacity=".6"/>${r.studies.map((s,i)=>{const y=sy(i),size=19*Math.sqrt(s.weight);return `<text x="3" y="${y+4}" font-size="11" fill="currentColor">Studie ${s.id}</text><line x1="${x(s.lower)}" x2="${x(s.upper)}" y1="${y}" y2="${y}" stroke="#709efa" stroke-width="1.8"/><rect x="${x(s.effect)-size/2}" y="${y-size/2}" width="${size}" height="${size}" fill="#709efa"/>`;}).join("")}<text x="3" y="${py+4}" font-size="11" fill="currentColor">Samlet</text><polygon points="${x(r.lower)},${py} ${x(r.mean)},${py-9} ${x(r.upper)},${py} ${x(r.mean)},${py+9}" fill="#7bab91"/><line x1="78" x2="310" y1="${py+19}" y2="${py+19}" stroke="currentColor"/><text x="78" y="${py+33}" font-size="10" fill="currentColor">${fmt(left)}</text><text x="310" y="${py+33}" text-anchor="end" font-size="10" fill="currentColor">${fmt(right)}</text></svg>`;
+      get("weights").innerHTML=r.studies.map(s=>`<p>Studie ${s.id}: effekt ${fmt(s.effect)} · SE ${fmt(s.se)} · 95 % KI ${fmt(s.lower)} til ${fmt(s.upper)} · vekt ${(100*s.weight).toFixed(1)} %</p>`).join("");
+      get("hetero").textContent="Q = "+fmt(r.Q)+" · df = "+r.df+" · I² = "+(100*r.i2).toFixed(1)+" % · tau² (DL) = "+fmt(r.tau2);
+    }
+    document.querySelectorAll("[data-research-meta-detail] select").forEach(s=>s.addEventListener("change",update));
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchMetaExam(),"research-meta"));update();
+  }
+  function academyResearchPublicationData(){return {
+  "title": "Gjenhentingsøving og kunnskap etter én uke",
+  "facts": "Konstruert studie: 80 fiktive voksne studenter, tilfeldig fordelt 40/40. Primærutfall: poeng på en kunnskapsprøve etter én uke. Estimert differanse (gjenhenting minus gjenlesing): +3 poeng; 95 % KI −1 til 7. Ett måletidspunkt. Ingen virkelige data eller personer.",
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Innledning",
+      "draft": "Gjenhenting er alltid bedre enn gjenlesing, derfor undersøker vi læring.",
+      "revised": "Vi undersøker om gjenhentingsøving, sammenlignet med gjenlesing, påvirker kunnskap målt etter én uke.",
+      "why": "Formuler et avgrenset spørsmål uten å forutsette resultatet."
+    },
+    {
+      "id": "method",
+      "title": "Metode",
+      "draft": "Vi delte studentene i grupper og målte læringen.",
+      "revised": "I den konstruerte studien ble 80 voksne studenter tilfeldig fordelt til gjenhenting eller gjenlesing, 40 per gruppe. Primærutfallet var poeng på en kunnskapsprøve etter én uke.",
+      "why": "Rapporter design, grupper og måletidspunkt. En virkelig artikkel må også dokumentere rekruttering, randomiseringsprosedyre, instrument, frafall, analyseplan og etikk."
+    },
+    {
+      "id": "results",
+      "title": "Resultater",
+      "draft": "Gjenhenting virket klart bedre.",
+      "revised": "Estimert gjennomsnittsdifferanse var +3 poeng (gjenhenting minus gjenlesing), med 95 % konfidensintervall fra −1 til 7.",
+      "why": "Rapporter estimat og usikkerhet. Intervallet omfatter null; resultatet er ikke entydig."
+    },
+    {
+      "id": "discussion",
+      "title": "Diskusjon",
+      "draft": "Studien viser at alle bør bruke gjenhenting og at effekten varer i årevis.",
+      "revised": "Estimatet peker mot en positiv forskjell, men intervallet er også forenlig med null og en liten negativ forskjell. Studien sier ikke noe om utfall utover én uke. Videre forskning bør undersøke presisjon, generaliserbarhet og lengre oppfølging.",
+      "why": "Skille funn, tolkning, begrensninger og videre forskning. Unngå generalisering utover designet."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "review": "Fagfelle 1: Konklusjonen er sterkere enn estimatet og intervallet tillater.",
+      "choices": [
+        "Behold konklusjonen fordi punktestimatet er positivt.",
+        "Revider konklusjonen og rapporter både estimat og usikkerhet.",
+        "Fjern intervallet for å gjøre teksten tydeligere."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Positivt punktestimat alene gir ikke sikker evidens.",
+        "Svar til fagfellen: Vi har endret resultat- og diskusjonsavsnittene slik at usikkerheten kommer tydelig frem.",
+        "Usikkerhet må ikke skjules."
+      ]
+    },
+    {
+      "id": "r2",
+      "review": "Fagfelle 2: Beskriv randomiseringsprosedyren nærmere.",
+      "choices": [
+        "Oppgi at prosedyren ikke er spesifisert i øvingsgrunnlaget; i en reell artikkel må den dokumenteres fra protokollen.",
+        "Oppfinn et tilfeldig tallgeneratorfrø og kall det originalprosedyren.",
+        "Avvis kommentaren fordi gruppene er like store."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Svar til fagfellen: Grunnlaget angir tilfeldig fordeling, men ikke prosedyren. Vi markerer denne begrensningen fremfor å konstruere dokumentasjon.",
+        "Å oppfinne metodeopplysninger er fabrikkering.",
+        "Like grupper dokumenterer ikke randomiseringsprosessen."
+      ]
+    },
+    {
+      "id": "r3",
+      "review": "Fagfelle 3: Vis at læringseffekten varer i seks måneder.",
+      "choices": [
+        "Endre måletidspunktet i resultatdelen.",
+        "Skriv at det positive estimatet sannsynligvis gjelder i seks måneder.",
+        "Forklar at utfallet ikke er målt etter seks måneder; foreslå videre forskning."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Det ville forfalske studiegrunnlaget.",
+        "En slik generalisering støttes ikke av dataene.",
+        "Svar til fagfellen: Vi har presisert at oppfølgingen er begrenset til én uke. Lengre oppfølging må undersøkes i en ny studie."
+      ]
+    },
+    {
+      "id": "r4",
+      "review": "Redaktøren ber om rådata. Tenk deg at en virkelig studie inneholder identifiserbare opplysninger.",
+      "choices": [
+        "Last opp alle rådata offentlig uten vurdering.",
+        "Avklar personvern, tillatelser og egnede delingsformer; opplys hva som kan deles.",
+        "Påstå at dataene er åpne selv om ingen har tilgang."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Åpenhet opphever ikke personvernansvar.",
+        "Svar: Vi beskriver tilgjengelighet og begrensninger, og vurderer aggregater, syntetiske data eller kontrollert tilgang når det er forsvarlig.",
+        "En tilgjengelighetserklæring må være korrekt."
+      ]
+    }
+  ]
+};}
+  function researchPublicationReview(manuscript,selected){
+ if(!selected||typeof selected!=="object"||Array.isArray(selected)||Object.keys(selected).some(k=>!manuscript.reviews.some(r=>r.id===k)))return null;
+ const rows=manuscript.reviews.map(r=>{const answer=Object.prototype.hasOwnProperty.call(selected,r.id)?selected[r.id]:null;if(answer!==null&&(!Number.isInteger(answer)||answer<0||answer>=r.choices.length))return null;return {id:r.id,answer,match:answer===null?null:answer===r.correct,feedback:answer===null?"":r.feedback[answer]};});
+ if(rows.some(r=>!r))return null;
+ return {rows,answered:rows.filter(r=>r.answer!==null).length,matched:rows.filter(r=>r.match===true).length};
+}
+  function academyResearchPublicationExam(){return {
+  "id": "research_publication_v1",
+  "research": "publication_lab",
+  "title": "Vitenskapelig publiseringsakademi",
+  "questions": [
+    {
+      "id": "research_publication_1",
+      "module_id": "metode",
+      "stage": "IMRaD",
+      "prompt": "IMRaD – Hvor hører en detaljert beskrivelse av utvalg, måleinstrument og analyseplan vanligvis hjemme i en empirisk IMRaD-artikkel?",
+      "options": [
+        "Diskusjon.",
+        "Metode.",
+        "Resultater."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Diskusjonen fortolker funnene.",
+        "Metodedelen gir grunnlag for å vurdere og gjenta undersøkelsen.",
+        "Resultater presenterer funnene."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_2",
+      "module_id": "metode",
+      "stage": "Resultatrapportering",
+      "prompt": "Resultatrapportering – Et estimat er +3 poeng med 95 % KI −1 til 7. Hvilken formulering er mest presis?",
+      "options": [
+        "Estimert differanse er +3 poeng; intervallet omfatter null og viser usikkerhet.",
+        "Tiltaket virker definitivt hos alle.",
+        "Tiltaket har definitivt ingen effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Rapporter både estimatet og usikkerheten.",
+        "Resultatet begrunner ikke en universell effekt.",
+        "Intervallet beviser ikke eksakt null effekt."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_3",
+      "module_id": "metode",
+      "stage": "Diskusjon",
+      "prompt": "Diskusjon – En studie måler kunnskap etter én uke. Hva kan diskusjonen si om seks måneders effekt?",
+      "options": [
+        "At effekten må vare minst seks måneder.",
+        "At effekten må ha forsvunnet etter seks måneder.",
+        "At lengre oppfølging ikke er undersøkt og krever ytterligere evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Utfall etter seks måneder er ikke målt.",
+        "Fravær av måling er ikke bevis for fravær av effekt.",
+        "Avgrens slutningen til faktisk undersøkt tidsrom."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_4",
+      "module_id": "metode",
+      "stage": "Fagfellevurdering",
+      "prompt": "Fagfellevurdering – En fagfelle påpeker at konklusjonen overdriver funnene. Hva er en god respons?",
+      "options": [
+        "Avvis alltid innvendinger som gjelder fortolkningen.",
+        "Endre rådata slik at konklusjonen blir sann.",
+        "Vurder innvendingen, revider teksten når den er berettiget, og forklar endringen konkret."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Kritikk bør vurderes saklig.",
+        "Endring av data for å oppnå ønsket resultat er uakseptabelt.",
+        "Faglig begrunnede revisjoner kan forbedre manuskriptet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_5",
+      "module_id": "metode",
+      "stage": "Revisjonsbrev",
+      "prompt": "Revisjonsbrev – Hvordan bør et svarbrev til fagfellene organiseres?",
+      "options": [
+        "Bare med en generell takk, uten å angi endringer.",
+        "Punktvis, med kommentar, begrunnet respons og henvisning til endringer eller forklaring på uenighet.",
+        "Med personkarakteristikker av fagfellene."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En generell takk dokumenterer ikke revisjonene.",
+        "Et punktvis svar gjør endringene etterprøvbare.",
+        "Svar på faglig innhold, ikke person."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_6",
+      "module_id": "metode",
+      "stage": "Forfatterskap",
+      "prompt": "Forfatterskap – En kollega har ikke bidratt faglig, men har høy status. Hva er forsvarlig?",
+      "options": [
+        "Avklar relevante forfatterskapskriterier og dokumenter faktiske bidrag; ikke gi æresforfatterskap.",
+        "Gi automatisk forfatterskap på grunn av status.",
+        "Skjul hvem som faktisk gjorde analysen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Forfatterskap må følge relevante kriterier og reelle bidrag.",
+        "Status alene er ikke grunnlag for forfatterskap.",
+        "Åpenhet om bidrag styrker ansvarliggjøring."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_7",
+      "module_id": "metode",
+      "stage": "Interessekonflikt",
+      "prompt": "Interessekonflikt – En finansieringskilde har økonomisk interesse i resultatet. Hva bør forskeren gjøre?",
+      "options": [
+        "Anta at finansiering automatisk beviser uredelighet.",
+        "Opplyse om finansiering, relevante interesser og finansieringskildens rolle.",
+        "Skjule finansieringen dersom resultatet er signifikant."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En interessekonflikt er ikke i seg selv bevis på uredelighet.",
+        "Transparens gjør det mulig å vurdere påvirkning.",
+        "Signifikans endrer ikke behovet for åpenhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_8",
+      "module_id": "metode",
+      "stage": "Kildebruk",
+      "prompt": "Kildebruk – Hvordan bør en forsker håndtere en annen artikkels idé som gjenfortelles med egne ord?",
+      "options": [
+        "Føre opp en tilfeldig kilde som ligner.",
+        "Unngå kildehenvisning fordi ordlyden er ny.",
+        "Henvise til den relevante kilden og gjengi idéen presist."
+      ],
+      "correct": 2,
+      "feedback": [
+        "En irrelevant kilde gir misvisende dokumentasjon.",
+        "Parafraser av andres idéer krever også kildehenvisning.",
+        "Kilden skal være reell, relevant og etterprøvbar."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_publication_9",
+      "module_id": "metode",
+      "stage": "Rettelser",
+      "prompt": "Rettelser – Et publisert resultat inneholder en vesentlig regnefeil. Hva er en forsvarlig første reaksjon?",
+      "options": [
+        "Undersøke konsekvensene, dokumentere feilen og kontakte tidsskriftet for egnet åpen rettelse eller annen oppfølging.",
+        "Skjule feilen dersom ingen har oppdaget den.",
+        "Endre den offentlige teksten i hemmelighet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Rettelse eller tilbaketrekking avhenger av feilens omfang og tidsskriftets prosedyre.",
+        "Feil bør ikke skjules.",
+        "Åpen dokumentasjon er viktig."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchPublicationStatus(meta,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_publication_v1"&&exam.research==="publication_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&meta?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchPublicationStatus(){return academyResearchPublicationStatus(getAcademyResearchMetaStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchPublicationExam());}
+  function renderAcademyResearchPublication(){
+    const status=getAcademyResearchPublicationStatus(),d=academyResearchPublicationData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-publication-detail><h3>Vitenskapelig publiseringsakademi</h3><p>Undervisningsutkast. Fiktivt manuskript og simulerte fagfeller. Ingen faktisk innsending, fagfellevurdering eller publisering.</p><section><h4>${escapeHtml(d.title)}</h4><p>${escapeHtml(d.facts)}</p><p>IMRaD (Introduction, Methods, Results and Discussion) er en vanlig struktur for empiriske artikler, men ikke et universelt krav. Sammendrag, referanser, bidrag, finansiering og data-/kodeerklæringer tilpasses tidsskriftet og studietypen.</p><h4>Manuskriptverksted</h4>${d.sections.map(s=>`<fieldset class="psychology-room-question" data-rpu-section="${s.id}" style="min-width:0"><legend>${escapeHtml(s.title)}</legend><p data-rpu-text>${escapeHtml(s.draft)}</p><label><input type="checkbox" data-rpu-revise> Vis revidert avsnitt</label><p data-rpu-reason aria-live="polite"></p></fieldset>`).join("")}<p data-rpu-revision-status role="status"></p></section><section><h4>Fagfellevurdering og revisjonsbrev</h4><p>Velg den faglig best begrunnede responsen. En simulert respons er ikke et faktisk svarbrev eller en endelig godkjenning.</p>${d.reviews.map(r=>`<fieldset class="psychology-room-question" data-rpu-review="${r.id}" style="min-width:0"><legend>${escapeHtml(r.review)}</legend>${r.choices.map((c,i)=>`<label><input type="radio" name="rpu_${r.id}" value="${i}"> ${escapeHtml(c)}</label>`).join("")}<p data-rpu-feedback aria-live="polite"></p></fieldset>`).join("")}<p data-rpu-review-status role="status"></p><details><summary>Eksempel på punktvis revisjonsbrev</summary><div data-rpu-letter></div></details><button type="button" class="psychology-room-back" data-rpu-reset>Nullstill øvelsen</button></section><section><h4>Publiseringsetikk</h4><p>Oppgi faktiske forfatterbidrag, finansiering og relevante interessekonflikter. Henvis til kilder også ved parafrasering. Del data og kode bare når det er forsvarlig, og rapporter tilgjengelighet korrekt. Ved feil i publisert forskning må konsekvensene undersøkes og egnet åpen rettelse vurderes.</p><p>Manuskriptøvelsen mangler detaljer som ville vært nødvendige i en faktisk forskningsartikkel. Ikke oppfinn protokollopplysninger, referanser eller data. Ingen øvingssvar lagres.</p></section><section><h4>Publiseringsprøve</h4><button type="button" class="psychology-room-primary" data-rpu-exam>${status.passed?"Repeter publiseringsprøven →":"Start publiseringsprøven →"}</button>${status.passed?'<p data-rpu-proof>Publiseringsmerke oppnådd · 9 av 9 riktige. Internt læringsmerke, ikke akkreditert.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rpu-"+k+"]");
+    function update(){
+      let revised=0;
+      document.querySelectorAll("[data-rpu-section]").forEach((field,i)=>{const s=d.sections[i],checked=field.querySelector("[data-rpu-revise]").checked;revised+=Number(checked);field.querySelector("[data-rpu-text]").textContent=checked?s.revised:s.draft;field.querySelector("[data-rpu-reason]").textContent=checked?s.why:"";});
+      get("revision-status").textContent=revised+" av "+d.sections.length+" avsnitt revidert";
+      const fields=[...document.querySelectorAll("[data-rpu-review]")],selected=Object.fromEntries(fields.map(f=>{const c=f.querySelector("input:checked");return [f.dataset.rpuReview,c?Number(c.value):null];})),r=researchPublicationReview(d,selected);
+      fields.forEach((f,i)=>{const row=r.rows[i];f.querySelector("[data-rpu-feedback]").textContent=row.feedback;});
+      get("review-status").textContent=r.answered+" av "+d.reviews.length+" kommentarer vurdert · "+r.matched+" samsvarer med eksempelresponsen";
+      get("letter").innerHTML=r.rows.filter(row=>row.match===true).map(row=>`<p><strong>${escapeHtml(d.reviews.find(x=>x.id===row.id).review)}</strong></p><p>${escapeHtml(row.feedback)}</p>`).join("")||"<p>Velg begrunnede svar for å bygge eksempelbrevet.</p>";
+    }
+    document.querySelectorAll("[data-research-publication-detail] input").forEach(x=>x.addEventListener("change",update));
+    get("reset").addEventListener("click",()=>{document.querySelectorAll("[data-research-publication-detail] input").forEach(x=>x.checked=false);update();});
+    get("exam").addEventListener("click",()=>renderAcademyExam(academyResearchPublicationExam(),"research-publication"));update();
+  }
+  function academyResearchStudioData(){return {
+  "title": "Aktiv gjenhenting eller gjenlesing?",
+  "groups": {
+    "retrieval": [
+      8,
+      10,
+      12,
+      13,
+      14,
+      16,
+      18,
+      19
+    ],
+    "reread": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "stages": [
+    {
+      "id": "question",
+      "title": "Problemstilling",
+      "prompt": "Hvilket spørsmål kan forsøket besvare?",
+      "options": [
+        "Er gjenhenting best for alle?",
+        "Hva er forskjellen i gjennomsnittlig kunnskapsprøveskår etter én uke mellom metodene?",
+        "Hvordan har hukommelsen utviklet seg historisk?"
+      ],
+      "correct": 1,
+      "feedback": [
+        "For bredt.",
+        "Spørsmålet avgrenser sammenligning, utfall og tidspunkt.",
+        "Krever et annet design."
+      ],
+      "record": "Sammenlign gjennomsnittlig kunnskapsprøveskår etter én uke."
+    },
+    {
+      "id": "protocol",
+      "title": "Protokoll og design",
+      "prompt": "Velg analyseplan før dataene vises.",
+      "options": [
+        "Planlegg tilfeldig fordeling, like øvingsvilkår, åtte per gruppe, kunnskapsprøve etter én uke og tosidig Welch-analyse.",
+        "Stopp datainnsamlingen når p < 0,05.",
+        "Velg primærutfall etter resultatene."
+      ],
+      "correct": 0,
+      "feedback": [
+        "En avgrenset undervisningsprotokoll. Reelt utvalg må begrunnes separat.",
+        "Resultatavhengig stopp kan øke feilraten.",
+        "Skill planlagte og utforskende analyser."
+      ],
+      "record": "Simulert randomisert design, 8 per gruppe, ett primærutfall, Welch-analyse."
+    },
+    {
+      "id": "ethics",
+      "title": "Forskningsetikk",
+      "prompt": "Hva må avklares før en virkelig studie?",
+      "options": [
+        "Studentstatus erstatter samtykke.",
+        "Innhent tillatelser etter datainnsamling.",
+        "Avklar risiko, frivillighet, informasjon, personvern og nødvendige tillatelser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studentstatus opphever ikke krav.",
+        "Avklar før rekruttering.",
+        "Dette er en etikkplan, ikke faktisk godkjenning."
+      ],
+      "record": "Etikkplan: risiko, frivillighet, informasjon, personvern og nødvendige tillatelser."
+    },
+    {
+      "id": "data",
+      "title": "Datakontroll",
+      "prompt": "En skår er uventet lav. Hva gjør du?",
+      "options": [
+        "Fjern skåren hvis den svekker effekten.",
+        "Kontroller kilden og forhåndsbestemte regler; behold gyldige skårer.",
+        "Erstatt skåren med ønsket verdi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Resultatstyrt eksklusjon kan skape skjevhet.",
+        "Gyldige observasjoner beholdes.",
+        "Dette forvrenger data."
+      ],
+      "record": "Datakontroll: 16 komplette fiktive observasjoner; ingen eksklusjoner."
+    },
+    {
+      "id": "analysis",
+      "title": "Analyse",
+      "prompt": "Hvordan gjennomføres planlagt analyse?",
+      "options": [
+        "Beregn middelverdier, differanse og Welch-intervall.",
+        "Analyser bare gruppen med høyest skår.",
+        "Velg ensidig test etter å ha sett resultatet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Følger protokollen.",
+        "Mangler sammenligning.",
+        "Retningen må ikke velges resultatstyrt."
+      ],
+      "record": "Analyse: differanse i middelverdier, Welch t og 95 % konfidensintervall."
+    },
+    {
+      "id": "interpretation",
+      "title": "Fortolkning",
+      "prompt": "Et 95 % konfidensintervall omfatter null. Hva kan du si?",
+      "options": [
+        "Metodene er bevist identiske.",
+        "Alle får positiv effekt.",
+        "Punktestimatet kan være positivt, men intervallet er også forenlig med null og negative forskjeller."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ikke-signifikans beviser ikke ekvivalens.",
+        "Gjennomsnitt er ikke individuelle effekter.",
+        "Behold estimat og usikkerhet."
+      ],
+      "record": "Fortolkning: usikkert positivt estimat, ingen slutning om ekvivalens eller langtidseffekt."
+    },
+    {
+      "id": "review",
+      "title": "Manuskript og fagfellekritikk",
+      "prompt": "Fagfellen ber om seksmånedersdata som ikke finnes.",
+      "options": [
+        "Avgrens konklusjonen og forklar behovet for lengre oppfølging.",
+        "Endre måletidspunktet i teksten.",
+        "Oppfinn en referanse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Begrunn uenighet faglig.",
+        "Dette forfalsker grunnlaget.",
+        "Kilder må være reelle."
+      ],
+      "record": "Revisjonsnotat: kun én ukes oppfølging; nye data kreves for langtidsslutninger."
+    }
+  ]
+};}
+  function researchStudioProgress(d,answers){
+ if(!Array.isArray(answers)||answers.length>d.stages.length||answers.some((v,i)=>!Number.isInteger(v)||v<0||v>=d.stages[i].options.length)||answers.slice(0,-1).some((v,i)=>v!==d.stages[i].correct))return null;
+ const complete=answers.filter((v,i)=>v===d.stages[i].correct).length;
+ return {complete,finished:complete===d.stages.length,records:d.stages.slice(0,complete).map(s=>s.record),feedback:answers.length?d.stages[answers.length-1].feedback[answers[answers.length-1]]:""};
+}
+  function researchStudioAnalysis(groups){
+ const a=groups.retrieval,b=groups.reread;
+ if(!Array.isArray(a)||!Array.isArray(b)||a.length!==8||b.length!==8||![...a,...b].every(Number.isFinite))return null;
+ const stats=v=>{const mean=v.reduce((s,x)=>s+x,0)/v.length;return {mean,variance:v.reduce((s,x)=>s+(x-mean)**2,0)/(v.length-1)};};
+ const x=stats(a),y=stats(b),v1=x.variance/8,v2=y.variance/8,se=Math.sqrt(v1+v2);
+ if(!se)return null;
+ const df=(v1+v2)**2/(v1*v1/7+v2*v2/7);
+ const critical=[null,12.706204736,4.30265273,3.182446305,2.776445105,2.570581836,2.446911851,2.364624252,2.306004135,2.262157163,2.228138852,2.20098516,2.17881283,2.160368656,2.144786688][Math.floor(df+1e-10)];
+ if(!critical)return null;
+ const difference=x.mean-y.mean;
+ return {x,y,difference,se,df,t:difference/se,lower:difference-critical*se,upper:difference+critical*se};
+}
+  function researchStudioAuditQuestions(){return [
+  {
+    "id": "studio_audit_1",
+    "title": "Samme data og kode",
+    "prompt": "En kollega gjentar beregningen med de samme dataene og metoden. Hva undersøkes?",
+    "options": [
+      "Beregningsmessig reproduserbarhet.",
+      "Replikasjon med nye data.",
+      "Utvalgets representativitet."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: samme inngangsdata og beregningssteg.",
+      "Replikasjon krever her nye data.",
+      "Dette krever egen undersøkelse av utvalg."
+    ]
+  },
+  {
+    "id": "studio_audit_2",
+    "title": "Nye data",
+    "prompt": "Hva krever en uavhengig replikasjon av øvingsprosjektets spørsmål?",
+    "options": [
+      "Å kopiere den fiktive tabellen.",
+      "En ny undersøkelse med egne data og beskrevet metode.",
+      "Å endre den første analysen til den blir signifikant."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Samme tabell gir ingen nye data.",
+      "Riktig: nye data og en relevant metode.",
+      "Resultatstyrte endringer er ikke replikasjon."
+    ]
+  },
+  {
+    "id": "studio_audit_3",
+    "title": "Versjonering",
+    "prompt": "Hva må dokumenteres når en beregning endres etter første analyse?",
+    "options": [
+      "Bare den nye konklusjonen.",
+      "Ingenting hvis endringen er liten.",
+      "Hva som ble endret, hvorfor, og hvilken versjon som ga hvilke resultater."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Da forsvinner historikken.",
+      "Små endringer kan påvirke resultatet.",
+      "Riktig: dette gir sporbarhet."
+    ]
+  },
+  {
+    "id": "studio_audit_4",
+    "title": "Intervall",
+    "prompt": "Hvorfor oppgir rapporten at frihetsgradene rundes ned ved tabelloppslag?",
+    "options": [
+      "Fordi intervallet da er en uttrykkelig konservativ tilnærming.",
+      "Fordi Welch alltid har heltallige frihetsgrader.",
+      "Fordi avrunding gjør estimatet større."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: lavere frihetsgrader gir bredere intervall her.",
+      "Welch-frihetsgrader kan være desimaltall.",
+      "Punktestimatet endres ikke."
+    ]
+  },
+  {
+    "id": "studio_audit_5",
+    "title": "Tilgang",
+    "prompt": "Hva er forsvarlig når reelle rådata inneholder identifiserbare opplysninger?",
+    "options": [
+      "Publiser alt uten vurdering.",
+      "Vurder lovlig og etisk tilgang, minimer opplysninger og dokumenter begrensninger.",
+      "Erstatt data i hemmelighet."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Åpenhet opphever ikke personvern.",
+      "Riktig: etterprøvbarhet må forenes med forsvarlig tilgang.",
+      "Udokumenterte endringer bryter sporbarheten."
+    ]
+  },
+  {
+    "id": "studio_audit_6",
+    "title": "Evidens",
+    "prompt": "Hva dokumenterer rapporten med konstruerte skårer?",
+    "options": [
+      "At gjenhenting virker for alle.",
+      "At en reell studie har blitt godkjent.",
+      "En demonstrasjon av analyse og dokumentasjon, ikke empirisk evidens."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Konstruerte tall kan ikke fastslå virkelige effekter.",
+      "Ingen virkelig studie er gjennomført.",
+      "Riktig: øvelsen viser metode, ikke et empirisk funn."
+    ]
+  }
+];}
+  function researchStudioReport(d,answers){
+    const progress=researchStudioProgress(d,answers);
+    if(!progress?.finished)return null;
+    const a=researchStudioAnalysis(d.groups);
+    if(!a)return null;
+    return {schema:"psyko.research-studio.report.v1",status:"synthetic_teaching_example",title:d.title,protocol:{comparison:"Aktiv gjenhenting mot gjenlesing",outcome:"Kunnskapsprøveskår etter én uke",design:"Simulert randomisert togruppedesign",samplePerGroup:8,exclusions:0,analysis:"Tosidig Welch-analyse"},data:{retrieval:[...d.groups.retrieval],reread:[...d.groups.reread]},results:{means:[a.x.mean,a.y.mean],sampleVariances:[a.x.variance,a.y.variance],difference:a.difference,standardError:a.se,t:a.t,df:a.df,criticalDf:Math.floor(a.df+1e-10),confidenceLevel:0.95,confidenceInterval:[a.lower,a.upper],intervalMethod:"Konservativ t-kritisk verdi ved nedrundet frihetsgrad"},decisions:[...progress.records],limitations:["Konstruerte data; ingen faktisk datainnsamling eller empirisk evidens.","Ingen slutning om individuelle effekter, ekvivalens eller langtidsvirkning.","Reell studie krever egen dimensjonering og etiske og rettslige avklaringer."],methodReferences:["https://apastyle.apa.org/jars/quantitative.html","https://www.nationalacademies.org/read/25303/chapter/4","https://help.osf.io/article/330-registrations"]};
+  }
+  function academyResearchStudioExam(){return {
+  "id": "research_studio_v1",
+  "research": "studio_lab",
+  "title": "Forskerstudioet – integrert forskningsprøve",
+  "questions": [
+    {
+      "id": "research_studio_1",
+      "module_id": "metode",
+      "stage": "Problemstilling",
+      "prompt": "Problemstilling – Hva gjør et forskningsspørsmål empirisk avgrenset?",
+      "options": [
+        "Bare stor datamengde.",
+        "Et ønske om et bestemt resultat.",
+        "Klart tiltak, sammenligning, utfall og tidspunkt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Datamengde er ikke avgrensning.",
+        "Ønsket resultat definerer ikke en metode.",
+        "Dette angir målparameteren."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_2",
+      "module_id": "metode",
+      "stage": "Protokoll",
+      "prompt": "Protokoll – Hvorfor dokumentere stoppregelen før forsøket?",
+      "options": [
+        "For å gjøre analysevalget etterprøvbart og unngå uplanlagt resultatstyrt stopp.",
+        "For å hindre all utforskning.",
+        "For å garantere signifikans."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Stoppregelen påvirker inferens.",
+        "Utforskning kan merkes som sådan.",
+        "Ingen garanti."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_3",
+      "module_id": "metode",
+      "stage": "Utvalg",
+      "prompt": "Utvalg – Hva sier åtte fiktive skårer per gruppe om nødvendig utvalg i virkeligheten?",
+      "options": [
+        "Utvalg trenger aldri begrunnelse.",
+        "Reell dimensjonering krever egne antakelser om presisjon, effekt og design.",
+        "Åtte er alltid nok."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utvalg bør begrunnes.",
+        "Dette er en didaktisk størrelse.",
+        "Øvingsdata er ikke dimensjonering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_4",
+      "module_id": "metode",
+      "stage": "Etikk",
+      "prompt": "Etikk – Hva må skje før rekruttering til virkelig forskning?",
+      "options": [
+        "Avklar etiske og rettslige krav, risiko og personvern.",
+        "Bestå et lokalt merke.",
+        "Samle persondata før formålet er bestemt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Avklar før innsamling.",
+        "Merket gir ingen forskningstillatelse.",
+        "Formålet må avklares først."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_5",
+      "module_id": "metode",
+      "stage": "Datakvalitet",
+      "prompt": "Datakvalitet – Hva gjør du med en gyldig observasjon som svekker effekten?",
+      "options": [
+        "Erstatt den med gjennomsnittet.",
+        "Slett den.",
+        "Behold den og følg dokumenterte regler."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ubegrunnet imputasjon forvrenger data.",
+        "Resultatstyrt sletting er skjev.",
+        "Dette ivaretar dataintegritet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_6",
+      "module_id": "metode",
+      "stage": "Welch",
+      "prompt": "Welch – Hva skiller Welch-test fra en togruppetest med felles variansestimat?",
+      "options": [
+        "Den eliminerer konfundering.",
+        "Den bruker separate variansestimater og forutsetter ikke lik populasjonsvarians.",
+        "Den garanterer signifikans."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Designproblemer består.",
+        "Andre modellantakelser gjelder fortsatt.",
+        "Ingen garanti."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_7",
+      "module_id": "metode",
+      "stage": "Konklusjon",
+      "prompt": "Konklusjon – Hva er forsvarlig ved positivt estimat og intervall som omfatter null?",
+      "options": [
+        "Erklær bevist null effekt.",
+        "Rapporter estimat og usikkerhet uten å hevde sikker effekt eller ekvivalens.",
+        "Erklær bevist positiv effekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ikke-signifikans beviser ikke null.",
+        "Begge deler rapporteres.",
+        "Usikkerheten utelukker slik sikkerhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_8",
+      "module_id": "metode",
+      "stage": "Integrasjon",
+      "prompt": "Integrasjon – Hvordan kan intervjuer bidra til en kvantitativ studie?",
+      "options": [
+        "Belyse erfaringer og kontekst uten å fjerne statistisk usikkerhet.",
+        "Alltid bekrefte samme resultat.",
+        "Gjøre p-verdien signifikant."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Datakildene har ulike bidrag.",
+        "Motstrid kan være informativ.",
+        "Intervjuer endrer ikke testens p-verdi."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_9",
+      "module_id": "metode",
+      "stage": "Manuskript",
+      "prompt": "Manuskript – Randomiseringsprosedyren mangler dokumentasjon. Hva gjør du?",
+      "options": [
+        "Oppfinn prosedyren.",
+        "Skjul begrensningen.",
+        "Undersøk original dokumentasjon og oppgi det som ikke kan verifiseres."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ikke fabrikkér.",
+        "Begrensninger skal fremgå.",
+        "Dette gir etterprøvbarhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_10",
+      "module_id": "metode",
+      "stage": "Fagfellekritikk",
+      "prompt": "Fagfellekritikk – Fagfellen ber om en konklusjon uten datagrunnlag.",
+      "options": [
+        "Trekk alltid manuskriptet.",
+        "Begrunn uenigheten og avgrens slutningen.",
+        "Endre data."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Tilbaketrekking er ikke alltid nødvendig.",
+        "Faglig dialog kan inneholde begrunnet uenighet.",
+        "Ikke manipuler data."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_11",
+      "module_id": "metode",
+      "stage": "Reproduserbarhet",
+      "prompt": "Reproduserbarhet – Hva kreves for beregningsmessig etterprøvbarhet?",
+      "options": [
+        "Bare forfatterens navn.",
+        "Bare skjermbilde.",
+        "Dokumenterte data, kode, analysevalg og miljø med forsvarlig tilgang."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Identitet erstatter ikke dokumentasjon.",
+        "Ikke nok.",
+        "Dette støtter gjenkjøring."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_studio_12",
+      "module_id": "metode",
+      "stage": "Kompetansebevis",
+      "prompt": "Kompetansebevis – Hva dokumenterer studioets lokale bevis?",
+      "options": [
+        "Bestått intern kunnskapsprøve, ikke formell kvalifikasjon.",
+        "Klinisk forskningsgodkjenning.",
+        "En akkreditert forskergrad."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Beviset har avgrenset omfang.",
+        "Ingen slik godkjenning.",
+        "Ingen akkreditert grad."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchStudioStatus(publication,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_studio_v1"&&exam.research==="studio_lab"&&qs.length===12&&new Set(qs.map(q=>q.id)).size===12&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&publication?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===12&&r.total===12);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchStudioStatus(){return academyResearchStudioStatus(getAcademyResearchPublicationStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchStudioExam());}
+  function renderAcademyResearchStudio(){
+    const status=getAcademyResearchStudioStatus(),d=academyResearchStudioData();
+    if(!status.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    let answers=[],auditAnswers={};
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-studio-detail><h3>Forskerstudioet</h3><p>Undervisningsutkast. Fiktivt prosjekt uten faktiske deltakere, godkjenning eller innsending.</p><h4>${escapeHtml(d.title)}</h4><section><h4>Prosjektforløp</h4><p data-rst-progress role="status"></p><progress data-rst-bar max="7" value="0" aria-label="Fullførte prosjekttrinn"></progress><div data-rst-stage></div><div data-rst-data></div><p data-rst-feedback aria-live="polite"></p><button type="button" class="psychology-room-back" data-rst-reset>Start øvingsprosjektet på nytt</button></section><section><h4>Forskningsmappe</h4><div data-rst-portfolio></div><p>En lokal, midlertidig undervisningsmappe. Ingen øvingsvalg lagres.</p></section><section data-rst-audit hidden></section><section><h4>Integrert forskningsprøve</h4><p>Fullfør sju trinn for å åpne prøven i dette besøket. Kun bestått prøve lagres i eksisterende arkiv.</p><button type="button" class="psychology-room-primary" data-rst-exam disabled>${status.passed?"Repeter forskningsprøven →":"Start forskningsprøven →"}</button>${status.passed?'<p data-rst-proof>Forskerstudioets interne kompetansebevis oppnådd · 12 av 12 riktige. Ikke akkreditert eller en forskningsgodkjenning.</p>':""}</section></article>`));
+    bindBack();
+    const get=k=>document.querySelector("[data-rst-"+k+"]"),fmt=v=>v.toFixed(3).replace(".",",");
+    function update(){
+      const r=researchStudioProgress(d,answers),s=d.stages[r.complete],a=researchStudioAnalysis(d.groups);
+      get("progress").textContent=r.complete+" av 7 trinn fullført";get("bar").value=r.complete;
+      get("stage").innerHTML=s?`<fieldset class="psychology-room-question" style="min-width:0"><legend>${r.complete+1}. ${escapeHtml(s.title)}</legend><p>${escapeHtml(s.prompt)}</p><div class="academy-grid">${s.options.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-rst-choice="${i}">${escapeHtml(o)}</button>`).join("")}</div></fieldset>`:"<p>Alle prosjekttrinn er fullført.</p>";
+      get("data").innerHTML=r.complete>=3?`<details open><summary>Konstruert datasett</summary><p>Gjenhenting: ${d.groups.retrieval.join(", ")}</p><p>Gjenlesing: ${d.groups.reread.join(", ")}</p></details>`:"";
+      if(r.complete>=5)get("data").innerHTML+=`<p>Gjennomsnitt: ${fmt(a.x.mean)} mot ${fmt(a.y.mean)}. Differanse: ${fmt(a.difference)}. Welch t = ${fmt(a.t)}, df = ${fmt(a.df)}. Konservativt 95 % KI (t-kritisk verdi ved nedrundet df): ${fmt(a.lower)} til ${fmt(a.upper)}.</p>`;
+      get("feedback").textContent=r.feedback;
+      get("portfolio").innerHTML=r.records.map(t=>`<p>${escapeHtml(t)}</p>`).join("")||"<p>Mappen bygges trinnvis.</p>";
+      if(r.finished)get("portfolio").innerHTML+=`<h4>Simulert IMRaD-sammendrag</h4><p><strong>Innledning:</strong> Sammenligne læringsmetoder etter én uke.</p><p><strong>Metode:</strong> Simulert togruppedesign, åtte per gruppe, Welch-analyse.</p><p><strong>Resultat:</strong> Differanse ${fmt(a.difference)}, konservativt 95 % KI ${fmt(a.lower)} til ${fmt(a.upper)}.</p><p><strong>Diskusjon:</strong> Positivt estimat, men intervallet omfatter null. Ingen empirisk evidens følger av øvelsen.</p>`;
+      const audit=get("audit"),report=researchStudioReport(d,answers),questions=researchStudioAuditQuestions();
+      audit.hidden=!report;
+      audit.innerHTML=report?`<h4>Etterprøvbar forskningsmappe</h4><p>Rapporten viser samme konstruerte inngangsdata, protokoll, beregningsvalg og begrensninger. Kopier JSON-teksten for å kunne kontrollere beregningen. Ingen innsending eller ny lagring.</p><details><summary>Vis maskinlesbar rapport</summary><label for="rst-report">Forskningsrapport (JSON)</label><textarea id="rst-report" data-rst-report readonly rows="10" style="width:100%;box-sizing:border-box">${escapeHtml(JSON.stringify(report,null,2))}</textarea></details><h4>Etterprøvbarhetsprøve</h4><p data-rst-audit-score role="status">${questions.filter(q=>auditAnswers[q.id]===q.correct).length} av ${questions.length} riktige · frivillig trening</p>${questions.map(q=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(q.title)}</legend><p>${escapeHtml(q.prompt)}</p><div class="academy-grid">${q.options.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-rst-audit-id="${q.id}" data-rst-audit-choice="${i}" aria-pressed="${auditAnswers[q.id]===i}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${Object.hasOwn(auditAnswers,q.id)?escapeHtml(q.feedback[auditAnswers[q.id]]):""}</p></fieldset>`).join("")}`:"";
+      audit.querySelectorAll("[data-rst-audit-choice]").forEach(b=>b.addEventListener("click",()=>{auditAnswers[b.dataset.rstAuditId]=Number(b.dataset.rstAuditChoice);update();}));
+      get("exam").disabled=!r.finished;
+      document.querySelectorAll("[data-rst-choice]").forEach(b=>b.addEventListener("click",()=>{answers=[...answers.slice(0,r.complete),Number(b.dataset.rstChoice)];update();}));
+    }
+    get("reset").addEventListener("click",()=>{answers=[];auditAnswers={};update();});
+    get("exam").addEventListener("click",()=>{if(researchStudioProgress(d,answers).finished)renderAcademyExam(academyResearchStudioExam(),"research-studio");});
+    update();
+  }
+  function academyResearchDesignProjects(){return [
+  {
+    "id": "attention",
+    "title": "Oppmerksomhet og varsler",
+    "question": "Påvirker standardiserte, simulerte varsler prestasjonen i en kort oppmerksomhetsoppgave?",
+    "steps": [
+      {
+        "title": "Hypotese",
+        "prompt": "Velg en testbar, på forhånd formulert hypotese.",
+        "options": [
+          "Varsler kan endre gjennomsnittlig oppgaveskår sammenlignet med ingen varsler.",
+          "Alle mennesker blir avhengige av varsler.",
+          "Hypotesen bestemmes etter analysen."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Avgrenser tiltak, sammenligning og utfall.",
+          "For bredt og måler ikke avhengighet.",
+          "Skill bekreftende og utforskende analyse."
+        ]
+      },
+      {
+        "title": "Design",
+        "prompt": "Hvilket design passer en hypotese om en umiddelbar effekt?",
+        "options": [
+          "Intervju bare den gruppen med dårligst skår.",
+          "Tilfeldig fordeling til varsler eller ingen varsler med like oppgavevilkår.",
+          "Sammenlign selvvalgte mobilvaner uten kontroll."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Seleksjon etter utfall gir skjevhet.",
+          "Randomisering støtter kausal inferens gitt forsvarlig gjennomføring.",
+          "Observasjonsdata alene gir svakere kausal identifikasjon."
+        ]
+      },
+      {
+        "title": "Måling",
+        "prompt": "Velg primærutfall.",
+        "options": [
+          "Deltakerens navn.",
+          "Endre utfallet etter resultatet.",
+          "Antall korrekte svar innen fast tid, med forhåndsdefinert skåring."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Ikke et relevant prestasjonsmål.",
+          "Resultatstyrt utfallsvalg øker risiko for skjevhet.",
+          "Et konkret, reproduserbart prestasjonsmål."
+        ]
+      },
+      {
+        "title": "Analyse",
+        "prompt": "Velg en analyseplan for uavhengige grupper.",
+        "options": [
+          "Tosidig Welch-analyse av gjennomsnittsforskjell med intervall; begrunn utvalg og håndtering av manglende data før start.",
+          "Parvis test uten par.",
+          "Velg analysen med lavest p-verdi."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Planen angir målparameter, usikkerhet og sentrale valg.",
+          "Gruppene er ikke parede.",
+          "Dette er resultatstyrt analysevalg."
+        ]
+      },
+      {
+        "title": "Etikk",
+        "prompt": "Hva må avklares før reell rekruttering?",
+        "options": [
+          "Samle varslingshistorikk fra telefonen uten grunn.",
+          "Frivillighet, lav belastning, dataminimering, informasjon og nødvendige tillatelser.",
+          "Et lokalt kursmerke er nok."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Unødvendige persondata må unngås.",
+          "Planlegg etisk og rettslig før datainnsamling.",
+          "Merket gir ingen tillatelse."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sleep",
+    "title": "Søvn og selvrapportert konsentrasjon",
+    "question": "Hvordan varierer selvrapportert søvnlengde og konsentrasjon sammen i et tenkt tverrsnittsutvalg?",
+    "steps": [
+      {
+        "title": "Hypotese",
+        "prompt": "Velg en hypotese som passer observasjonsdata.",
+        "options": [
+          "Søvn er bevist å være den eneste årsaken.",
+          "Lengre selvrapportert søvn er assosiert med høyere konsentrasjonsskår.",
+          "Alle sover like lenge."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Designet identifiserer ikke dette.",
+          "Dette er en testbar assosiasjon.",
+          "Ikke en hypotese om samvariasjon."
+        ]
+      },
+      {
+        "title": "Design",
+        "prompt": "Velg et design uten manipulering av søvn.",
+        "options": [
+          "Påfør søvnmangel uten vurdering.",
+          "Velg bare personer med høy konsentrasjon.",
+          "Tverrsnittsundersøkelse med forhåndsdefinerte inklusjonsregler og målinger."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Ikke nødvendig og kan innebære risiko.",
+          "Utvalg etter utfall kan fordreie sammenhengen.",
+          "Passer et avgrenset observasjonsspørsmål."
+        ]
+      },
+      {
+        "title": "Måling",
+        "prompt": "Hva bør registreres i protokollen?",
+        "options": [
+          "Samme avgrensede tidsperiode for søvnlengde og standardisert konsentrasjonsskår; vurder målefeil.",
+          "Bare ønskede observasjoner.",
+          "Identitet som primærutfall."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Tidsvindu og målemetode blir eksplisitte.",
+          "Selektiv registrering skaper skjevhet.",
+          "Identitet er ikke målet."
+        ]
+      },
+      {
+        "title": "Analyse",
+        "prompt": "Hvordan vurderes sammenhengen?",
+        "options": [
+          "Erklær kausalitet fra korrelasjon.",
+          "Forhåndsdefinert regresjon med relevant kovariatplan, estimat og intervall; vurder modellantakelser.",
+          "Fjern alle avvik fra ønsket trend."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Assosiasjon alene viser ikke årsak.",
+          "Planen støtter en avgrenset assosiasjonsanalyse.",
+          "Resultatstyrt eksklusjon er skjev."
+        ]
+      },
+      {
+        "title": "Etikk",
+        "prompt": "Hvilken datapraksis er egnet?",
+        "options": [
+          "Krev hele deltakerens helsejournal.",
+          "Publiser identifiserbare rådata.",
+          "Minimer sensitive opplysninger, avklar frivillighet, formål og forsvarlig tilgang."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Unødvendig for dette spørsmålet.",
+          "Åpenhet opphever ikke personvern.",
+          "Relevant og proporsjonal plan."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "belonging",
+    "title": "Tilhørighet i læringsmiljø",
+    "question": "Hvordan beskriver deltakere erfaringer med tilhørighet i et tenkt læringsmiljø?",
+    "steps": [
+      {
+        "title": "Problemstilling",
+        "prompt": "Velg en kvalitativ problemstilling.",
+        "options": [
+          "Hvor mange prosent vil alltid føle tilhørighet?",
+          "Hvilken behandling virker best?",
+          "Hvordan beskriver deltakere situasjoner som styrker eller svekker tilhørighet?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "Krever representativt kvantitativt grunnlag.",
+          "Krever et annet design.",
+          "Åpent og erfaringsorientert spørsmål."
+        ]
+      },
+      {
+        "title": "Design",
+        "prompt": "Velg et design til erfaringer og meningsdannelse.",
+        "options": [
+          "Strategisk utvalg med relevante variasjoner og semistrukturerte intervjuer.",
+          "Tilfeldig fordeling til to medisiner.",
+          "Bare én ledende ja/nei-oppgave."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Gir informasjonsrike beskrivelser; begrunn omfang.",
+          "Ikke tilpasset problemstillingen.",
+          "Gir lite rom for erfaringer."
+        ]
+      },
+      {
+        "title": "Datagrunnlag",
+        "prompt": "Velg intervjustrategi.",
+        "options": [
+          "Spør bare om eksempler som bekrefter forventningen.",
+          "Bruk åpne spørsmål, oppfølgingsspørsmål og refleksjonsnotater om forskerrollen.",
+          "Skriv svarene før intervjuet."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Bekreftelsesstyrt spørsmål begrenser materialet.",
+          "Støtter nyanser og refleksivitet.",
+          "Det ville forfalske data."
+        ]
+      },
+      {
+        "title": "Analyse",
+        "prompt": "Velg en kvalitativ analyseplan.",
+        "options": [
+          "Tell ord og kall det automatisk tematisk analyse.",
+          "Bruk t-test på transkripsjoner.",
+          "Beskriv en konsistent tematisk analyse med koding, temautvikling og refleksivitet."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Ordhyppighet erstatter ikke fortolkning.",
+          "Ikke egnet til dette materialet.",
+          "Analysen kan spore temaer til tekst og metodiske valg."
+        ]
+      },
+      {
+        "title": "Etikk",
+        "prompt": "Hvordan håndteres gjenkjennelige fortellinger?",
+        "options": [
+          "Informert frivillighet, vurder gjenkjenningsrisiko og begrens tilgang; avklar nødvendig godkjenning.",
+          "Publiser alle navn for transparens.",
+          "Lov full anonymitet uten å vurdere konteksten."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Godt utgangspunkt for reell etikkplan.",
+          "Kan påføre skade.",
+          "Anonymitet kan ikke garanteres uten vurdering."
+        ]
+      }
+    ]
+  }
+];}
+  function academyResearchDesignExam(){return {
+  "id": "research_design_v1",
+  "research": "design_lab",
+  "title": "Selvstendig forskningsdesign",
+  "questions": [
+    {
+      "title": "Design",
+      "prompt": "Hvilket design passer best for å undersøke den umiddelbare effekten av en manipulert varsling?",
+      "options": [
+        "Randomisert sammenligning med standardiserte vilkår.",
+        "Kun åpne intervjuer.",
+        "Utvalg basert på ønsket resultat."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Passer avgrenset kausalt spørsmål.",
+        "Intervju kan belyse erfaringer, ikke alene identifisere effekten.",
+        "Seleksjonen skaper skjevhet."
+      ],
+      "id": "research_design_1",
+      "module_id": "metode",
+      "stage": "Design",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Observasjon",
+      "prompt": "Hva kan en tverrsnittsregresjon av søvn og konsentrasjon normalt ikke alene vise?",
+      "options": [
+        "Et statistisk estimat.",
+        "At søvn forårsaker endringen i konsentrasjon.",
+        "En usikkerhetsvurdering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Et estimat kan beregnes.",
+        "Kausal identifikasjon krever ytterligere design eller antakelser.",
+        "Usikkerhet kan rapporteres."
+      ],
+      "id": "research_design_2",
+      "module_id": "metode",
+      "stage": "Observasjon",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Kvalitativt utvalg",
+      "prompt": "Hva er formålet med et strategisk utvalg i en kvalitativ studie?",
+      "options": [
+        "Garantere populasjonsrepresentativitet.",
+        "Sikre signifikans.",
+        "Søke relevante, informasjonsrike erfaringer og variasjon."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ikke en generell garanti.",
+        "Ikke formålet med strategisk utvalg.",
+        "Utvalget knyttes til problemstillingen."
+      ],
+      "id": "research_design_3",
+      "module_id": "metode",
+      "stage": "Kvalitativt utvalg",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Operasjonalisering",
+      "prompt": "Hva gjør et primærutfall etterprøvbart?",
+      "options": [
+        "Klar definisjon av måling, tidspunkt og skåring.",
+        "At forskeren liker resultatet.",
+        "At utfallet kan byttes i skjul."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gir en konkret operasjonalisering.",
+        "Preferanse definerer ikke utfallet.",
+        "Skjult endring undergraver sporbarhet."
+      ],
+      "id": "research_design_4",
+      "module_id": "metode",
+      "stage": "Operasjonalisering",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Utvalgsplan",
+      "prompt": "Hva kreves ved dimensjonering av en kvantitativ studie?",
+      "options": [
+        "Alltid 30 personer.",
+        "Begrunnelse basert på målparameter, presisjon eller styrke og design.",
+        "Valg av størrelse etter ønsket p-verdi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen universell størrelse.",
+        "Begrunnelse må tilpasses undersøkelsen.",
+        "Uplanlagt resultatstyrt stopp kan påvirke feilrater."
+      ],
+      "id": "research_design_5",
+      "module_id": "metode",
+      "stage": "Utvalgsplan",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Tematisk analyse",
+      "prompt": "Hva er et relevant dokumentasjonskrav ved kvalitativ analyse?",
+      "options": [
+        "Kun antall ord.",
+        "Ingen refleksjon over forskerrollen.",
+        "Sporbar beskrivelse av koding, temautvikling og fortolkning."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette erstatter ikke analyse.",
+        "Forskerrollen kan påvirke fortolkningen.",
+        "Dette støtter faglig etterprøving."
+      ],
+      "id": "research_design_6",
+      "module_id": "metode",
+      "stage": "Tematisk analyse",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Protokollendring",
+      "prompt": "Hva gjør du når den planlagte analysen må endres?",
+      "options": [
+        "Dokumenter endring, begrunnelse og tidspunkt; skill planlagt fra utforskende.",
+        "Slett opprinnelig plan.",
+        "Lat som endringen var planlagt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Sporbarhet bevares.",
+        "Historikken forsvinner.",
+        "Feilaktig rapportering."
+      ],
+      "id": "research_design_7",
+      "module_id": "metode",
+      "stage": "Protokollendring",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Personvern",
+      "prompt": "Hvilken praksis støtter etisk forskningsdesign?",
+      "options": [
+        "Samle alt i tilfelle det blir nyttig.",
+        "Avklar formål, nødvendige data, risiko og tilgang før innsamling.",
+        "Del identifiserbare data automatisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dataminimering er viktig.",
+        "Dette er sentrale planleggingsspørsmål.",
+        "Åpenhet krever forsvarlige begrensninger."
+      ],
+      "id": "research_design_8",
+      "module_id": "metode",
+      "stage": "Personvern",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Evidens",
+      "prompt": "Hva viser en godkjent protokoll i dette simulerte verkstedet?",
+      "options": [
+        "Empirisk støtte til hypotesen.",
+        "Formell forskningstillatelse.",
+        "At studenten har valgt en sammenhengende øvingsplan; ingen data er samlet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ingen empiriske data finnes.",
+        "Ingen formell tillatelse gis.",
+        "Dette er en avgrenset undervisningsprestasjon."
+      ],
+      "id": "research_design_9",
+      "module_id": "metode",
+      "stage": "Evidens",
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function researchDesignPlan(project,answers){
+    if(!project||!Array.isArray(answers)||answers.length!==project.steps.length||Array.from(answers).some((v,i)=>!Number.isInteger(v)||v<0||v>=project.steps[i].options.length))return null;
+    const correct=project.steps.map((s,i)=>answers[i]===s.correct);
+    return {correct,score:correct.filter(Boolean).length,ready:correct.every(Boolean),protocol:{status:"synthetic_protocol_no_data",project:project.id,question:project.question,decisions:project.steps.map((s,i)=>({title:s.title,selection:s.options[answers[i]]})),limitations:"Kun undervisningsprotokoll. Ingen faktisk rekruttering, datainnsamling, analyse, godkjenning eller empirisk evidens."}};
+  }
+  function academyResearchDesignStatus(studio,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_design_v1"&&exam.research==="design_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&studio?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchDesignStatus(){return academyResearchDesignStatus(getAcademyResearchStudioStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchDesignExam());}
+  function renderAcademyResearchDesign(){
+    const state=getAcademyResearchDesignStatus(),projects=academyResearchDesignProjects();
+    if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    let project=projects[0],answers=Array(project.steps.length).fill(-1);
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-design-detail><h3>Selvstendig forskningsdesign</h3><p>Velg et av tre fiktive forskningsspørsmål. Utform en protokoll ved å begrunne sammenhengende valg. Ingen faktisk forskning eller lagring av øvingsvalg.</p><label for="research-design-project">Forskningsprosjekt</label><select id="research-design-project" data-rsd-project>${projects.map(p=>`<option value="${escapeHtml(p.id)}">${escapeHtml(p.title)}</option>`).join("")}</select><div data-rsd-steps></div><p data-rsd-result role="status"></p><div data-rsd-report></div><button type="button" class="psychology-room-primary" data-rsd-exam disabled>Start metodeprøven →</button>${state.passed?'<p data-rsd-proof>Internt forskningsdesignmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rsd-"+k+"]");
+    function update(){
+      get("steps").innerHTML=`<h4>${escapeHtml(project.question)}</h4>${project.steps.map((s,i)=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(s.title)}</legend><p>${escapeHtml(s.prompt)}</p><div class="academy-grid">${s.options.map((o,j)=>`<button type="button" class="psychology-room-list-item" data-rsd-step="${i}" data-rsd-choice="${j}" aria-pressed="${answers[i]===j}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${answers[i]>=0?escapeHtml(s.feedback[answers[i]]):""}</p></fieldset>`).join("")}`;
+      const p=researchDesignPlan(project,answers),score=project.steps.filter((s,i)=>answers[i]===s.correct).length;
+      get("result").textContent=score+" av "+project.steps.length+" metodiske valg samsvarer med øvingsprotokollen.";
+      get("report").innerHTML=p?.ready?`<h4>Ferdig øvingsprotokoll</h4><p>${escapeHtml(p.protocol.limitations)}</p><label for="rsd-json">Maskinlesbar protokoll</label><textarea id="rsd-json" data-rsd-json readonly rows="10" style="width:100%;box-sizing:border-box">${escapeHtml(JSON.stringify(p.protocol,null,2))}</textarea>`:"";
+      get("exam").disabled=!p?.ready;
+      get("steps").querySelectorAll("[data-rsd-choice]").forEach(b=>b.addEventListener("click",()=>{answers[Number(b.dataset.rsdStep)]=Number(b.dataset.rsdChoice);update();}));
+    }
+    get("project").addEventListener("change",()=>{project=projects.find(p=>p.id===get("project").value)||projects[0];answers=Array(project.steps.length).fill(-1);update();});
+    get("exam").addEventListener("click",()=>{if(researchDesignPlan(project,answers)?.ready)renderAcademyExam(academyResearchDesignExam(),"research-design");});update();
+  }
+  function researchSimulationCdf(x){
+    const z=Math.abs(x),t=1/(1+0.2316419*z);
+    const tail=Math.exp(-z*z/2)/Math.sqrt(2*Math.PI)*t*(0.319381530+t*(-0.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));
+    return x>=0?1-tail:tail;
+  }
+  function researchSimulationModel(n,effect,noise){
+    if(![10,25,50,100,200].includes(n)||![0,0.2,0.5,0.8].includes(effect)||![0,0.5,1,2].includes(noise))return null;
+    const variance=1+noise*noise,se=Math.sqrt(2*variance/n),critical=1.959963984540054,shift=effect/se;
+    const theoreticalPower=researchSimulationCdf(-critical-shift)+researchSimulationCdf(shift-critical);
+    let seed=20261213,rejected=0,covered=0,sum=0;
+    const trials=2000;
+    function uniform(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed+0.5)/4294967296;}
+    for(let i=0;i<trials;i++){
+      const z=Math.sqrt(-2*Math.log(uniform()))*Math.cos(2*Math.PI*uniform());
+      const estimate=effect+se*z;
+      sum+=estimate;
+      if(Math.abs(estimate/se)>critical)rejected++;
+      if(Math.abs(estimate-effect)<=critical*se)covered++;
+    }
+    return {n,effect,noise,variance,se,critical,theoreticalPower,trials,rejected,covered,simulatedPower:rejected/trials,coverage:covered/trials,meanEstimate:sum/trials,mcse:Math.sqrt(theoreticalPower*(1-theoreticalPower)/trials),seed:20261213};
+  }
+  function academyResearchSimulationExam(){return {
+  "id": "research_simulation_v1",
+  "research": "simulation_lab",
+  "title": "Statistisk simuleringslaboratorium",
+  "questions": [
+    {
+      "id": "research_simulation_1",
+      "module_id": "metode",
+      "stage": "Statistisk styrke",
+      "prompt": "Hva betyr statistisk styrke ved en bestemt sann effekt?",
+      "options": [
+        "Sannsynligheten for å forkaste nullhypotesen under den angitte alternative modellen.",
+        "Sannsynligheten for at hypotesen er sann etter forsøket.",
+        "Andelen deltakere som opplever en effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Riktig, gitt modell, utvalg og testregel.",
+        "Styrke er ikke en posterior sannsynlighet.",
+        "Styrke gjelder testens beslutning, ikke individuelle effekter."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_2",
+      "module_id": "metode",
+      "stage": "Utvalgsstørrelse",
+      "prompt": "Hva skjer med standardfeilen når gruppestørrelsen firedobles i denne modellen?",
+      "options": [
+        "Den firedobles.",
+        "Den halveres.",
+        "Den er uendret."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Standardfeilen avtar med kvadratroten av n.",
+        "Riktig: 1/√4 = 1/2.",
+        "Større utvalg gir mindre standardfeil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_3",
+      "module_id": "metode",
+      "stage": "Målefeil",
+      "prompt": "Hva gjør uavhengig additiv målefeil med denne modellens gjennomsnittsforskjell og varians?",
+      "options": [
+        "Den garanterer at forskjellen blir null.",
+        "Den øker alltid den sanne forskjellen.",
+        "Den bevarer forventet rå forskjell, men øker variansen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Feilen har forventning null, men utsletter ikke forventet differanse.",
+        "Den endrer ikke den forventede rå differansen.",
+        "Riktig, under antakelsen om uavhengig nullsentrert feil."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_4",
+      "module_id": "metode",
+      "stage": "Type I-feil",
+      "prompt": "Ved sann null og en korrekt kalibrert test med alfa 0,05, hva er sannsynligheten for forkastning?",
+      "options": [
+        "Omtrent 5 prosent.",
+        "Alltid null.",
+        "95 prosent."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Riktig: nominell type I-feil.",
+        "Tilfeldig variasjon kan gi forkastning.",
+        "95 prosent er komplementet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_5",
+      "module_id": "metode",
+      "stage": "Simuleringsusikkerhet",
+      "prompt": "Hvorfor kan simulert forkastningsandel avvike fra teoretisk styrke?",
+      "options": [
+        "Teori er alltid feil.",
+        "Et endelig antall simulerte forsøk gir Monte Carlo-variasjon.",
+        "Ethvert avvik beviser målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen kan være korrekt selv ved avvik.",
+        "Riktig; flere simuleringer reduserer Monte Carlo-usikkerheten.",
+        "Avvik kan skyldes tilfeldig variasjon."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_6",
+      "module_id": "metode",
+      "stage": "Konfidensintervall",
+      "prompt": "Hva betyr 95 % dekning ved gjentatte forsøk under modellen?",
+      "options": [
+        "95 % av enkeltpersonene ligger i hvert intervall.",
+        "Sann effekt trekkes på nytt i hvert forsøk.",
+        "Omtrent 95 % av intervallene vil inneholde den faste sanne forskjellen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Intervallet gjelder parameteren, ikke enkeltpersoner.",
+        "Den sanne parameteren holdes fast.",
+        "Riktig: dekning er en egenskap ved fremgangsmåten."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_7",
+      "module_id": "metode",
+      "stage": "Reproduserbarhet",
+      "prompt": "Hva oppnås med samme pseudotilfeldige startverdi og algoritme?",
+      "options": [
+        "Samme simuleringssekvens ved samme innstillinger.",
+        "Uavhengig empirisk replikasjon.",
+        "Bevis for at modellen beskriver virkeligheten."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Riktig: beregningsmessig reproduserbarhet.",
+        "Det krever nye empiriske data.",
+        "Modellantakelser må vurderes separat."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_8",
+      "module_id": "metode",
+      "stage": "Modellbegrensning",
+      "prompt": "Hva kan man ikke uten videre gjøre med dette laboratoriets styrkeanslag?",
+      "options": [
+        "Sammenligne to utvalgsstørrelser under samme modell.",
+        "Bruke dem som eksakt styrke for en studie med ukjent varians, frafall og klynger.",
+        "Undersøke hvordan målefeil påvirker standardfeilen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er et relevant formål.",
+        "Riktig: realistisk dimensjonering krever riktig design og analyse.",
+        "Dette er en del av modellen."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_simulation_9",
+      "module_id": "metode",
+      "stage": "Effektstørrelse",
+      "prompt": "Hvordan påvirker en større absolutt sann forskjell forkastningssannsynligheten i den tosidige testen, alt annet likt?",
+      "options": [
+        "Den må reduseres.",
+        "Den forblir 5 % uansett effekt.",
+        "Den øker."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Større avstand fra null gjør forkastning mer sannsynlig.",
+        "5 % gjelder den sanne nullhypotesen.",
+        "Riktig under modellens antakelser."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchSimulationStatus(design,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_simulation_v1"&&exam.research==="simulation_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&design?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchSimulationStatus(){return academyResearchSimulationStatus(getAcademyResearchDesignStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchSimulationExam());}
+  function renderAcademyResearchSimulation(){
+    const state=getAcademyResearchSimulationStatus();
+    if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    let baseline=null,current=null;
+    const select=(id,label,values,initial)=>`<label for="rsm-${id}">${label}</label><select id="rsm-${id}" data-rsm-${id}>${values.map(v=>`<option value="${v}" ${v===initial?"selected":""}>${String(v).replace(".",",")}</option>`).join("")}</select>`;
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-simulation-detail><h3>Statistisk simuleringslaboratorium</h3><p>Undersøk en tenkt togruppestudie med like store uavhengige normalfordelte grupper, kjent latent varians 1 og uavhengig nullsentrert normal målefeil. Effekt er sann forskjell i latente standardavvik; observert varians er 1 + målefeilens varians. Tosidig z-test, alfa 0,05. Vi simulerer middelverdiforskjellens utvalgsfordeling direkte, ikke individuelle deltakere.</p>${select("n","Antall per gruppe",[10,25,50,100,200],25)}${select("effect","Sann forskjell (latente standardavvik)",[0,0.2,0.5,0.8],0.5)}${select("noise","Målefeilens standardavvik",[0,0.5,1,2],0)}<button type="button" class="psychology-room-primary" data-rsm-run>Kjør 2 000 simulerte forsøk</button><p data-rsm-output role="status"></p><div data-rsm-bars></div><button type="button" class="psychology-room-back" data-rsm-pin disabled>Fest som sammenligningsgrunnlag</button><div data-rsm-compare></div><button type="button" class="psychology-room-primary" data-rsm-exam disabled>Start simuleringsprøven →</button><p>Fast startverdi gir samme tilfeldige tallsekvens ved alle innstillinger, slik at sammenligninger bruker felles tilfeldige tall. Simulert andel har Monte Carlo-usikkerhet. Modellen forutsetter kjent varians, ingen frafall eller klynger og er ikke en generell dimensjoneringskalkulator. Ingen faktiske deltakere, data eller lagring av simuleringer.</p>${state.passed?'<p data-rsm-proof>Internt simuleringsmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rsm-"+k+"]"),pct=x=>(100*x).toFixed(1).replace(".",",")+" %",num=x=>x.toFixed(3).replace(".",",");
+    const values=()=>[Number(get("n").value),Number(get("effect").value),Number(get("noise").value)];
+    const bar=(label,v)=>`<p>${label}: ${pct(v)}</p><progress max="1" value="${v}" aria-label="${label}"></progress>`;
+    function update(){
+      get("output").textContent=current?"Standardfeil "+num(current.se)+" · Gjennomsnittlig simulert differanse "+num(current.meanEstimate)+" · Monte Carlo-standardfeil for forkastningsandel "+pct(current.mcse):"Kjør simuleringen for valgte innstillinger.";
+      get("bars").innerHTML=current?bar(current.effect===0?"Teoretisk type I-feil":"Teoretisk statistisk styrke",current.theoreticalPower)+bar("Simulert forkastningsandel",current.simulatedPower)+bar("Simulert 95 % intervalldekning",current.coverage):"";
+      get("pin").disabled=!current;
+      get("compare").innerHTML=baseline?`<h4>Festet sammenligningsgrunnlag</h4><p>n = ${baseline.n} per gruppe · effekt ${num(baseline.effect)} · målefeil ${num(baseline.noise)} · teoretisk forkastningsandel ${pct(baseline.theoreticalPower)}</p>${current?`<p>Endring fra grunnlaget: ${num(100*(current.theoreticalPower-baseline.theoreticalPower))} prosentpoeng.</p>`:""}`:"";
+      get("exam").disabled=!(current&&baseline&&(current.n!==baseline.n||current.effect!==baseline.effect||current.noise!==baseline.noise));
+    }
+    ["n","effect","noise"].forEach(k=>get(k).addEventListener("change",()=>{current=null;update();}));
+    get("run").addEventListener("click",()=>{current=researchSimulationModel(...values());update();});
+    get("pin").addEventListener("click",()=>{baseline=current;update();});
+    get("exam").addEventListener("click",()=>{if(!get("exam").disabled)renderAcademyExam(academyResearchSimulationExam(),"research-simulation");});update();
+  }
+  function researchCriticalModel(m,alpha,policy){
+    if(![1,5,10,20,50].includes(m)||![0.01,0.05].includes(alpha)||!["all","positive"].includes(policy))return null;
+    const trials=4000,threshold=alpha/m;
+    let seed=20261214,uncorrected=0,corrected=0,shown=0,shownSum=0,allSum=0;
+    function uniform(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return (seed+0.5)/4294967296;}
+    for(let i=0;i<trials;i++){
+      let raw=false,adjusted=false;
+      for(let j=0;j<m;j++){
+        const z=Math.sqrt(-2*Math.log(uniform()))*Math.cos(2*Math.PI*uniform());
+        const p=2*researchSimulationCdf(-Math.abs(z));
+        if(p<alpha)raw=true;
+        if(p<threshold)adjusted=true;
+        allSum+=z;
+        if(policy==="all"||(z>0&&p<alpha)){shown++;shownSum+=z;}
+      }
+      if(raw)uncorrected++;if(adjusted)corrected++;
+    }
+    return {m,alpha,policy,trials,tests:trials*m,threshold,rawRisk:1-(1-alpha)**m,adjustedRisk:1-(1-threshold)**m,rawSim:uncorrected/trials,adjustedSim:corrected/trials,shown,allMean:allSum/(trials*m),shownMean:shown?shownSum/shown:null};
+  }
+  function researchCriticalCases(){return [
+  {
+    "id": "critical_case_1",
+    "title": "Selektiv rapportering",
+    "prompt": "En protokoll angir tre primærutfall. Manuskriptet omtaler bare det signifikante utfallet uten forklaring. Hva er din vurdering?",
+    "options": [
+      "Rapporten er komplett fordi ett utfall er signifikant.",
+      "Sammenhold protokoll og manuskript; be om alle planlagte utfall og begrunnelse for avvik.",
+      "Konkluder automatisk med fabrikkering av data."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Signifikans erstatter ikke fullstendig rapportering.",
+      "Riktig: avviket er en konkret indikasjon på mulig selektiv rapportering.",
+      "Avvik alene beviser ikke fabrikkering."
+    ]
+  },
+  {
+    "id": "critical_case_2",
+    "title": "HARKing",
+    "prompt": "Etter å ha sett data formulerer forskeren en ny hypotese, som i artikkelen presenteres som formulert før datainnsamlingen.",
+    "options": [
+      "Det er uproblematisk fordi hypotesen er interessant.",
+      "Alle etterfølgende hypoteser er forbudt.",
+      "Skill hypotesegenerering fra bekreftende testing og merk hypotesen som etterfølgende."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Tidspunktet har betydning for evidensens fortolkning.",
+      "Utforskende hypoteser kan være verdifulle.",
+      "Riktig: dokumenter tidspunktet og test gjerne hypotesen i nye data."
+    ]
+  },
+  {
+    "id": "critical_case_3",
+    "title": "Resultatavhengige analysevalg",
+    "prompt": "En artikkel oppgir bare én av mange prøvde kovariatmodeller, valgt fordi p-verdien ble lavest.",
+    "options": [
+      "Be om analysehistorikk, forhåndsplan og relevante sensitivitetsanalyser.",
+      "Anta at minste p-verdi alltid er den mest presise.",
+      "Fjern alle kovariater i alle studier."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: undersøk robusthet og seleksjon før slutning.",
+      "Seleksjon etter p-verdi kan fordreie inferens.",
+      "Kovariater kan være metodisk relevante."
+    ]
+  },
+  {
+    "id": "critical_case_4",
+    "title": "Publiseringsskjevhet",
+    "prompt": "Et fagfelt viser nesten bare positive funn, mens et forsøksregister inneholder mange avsluttede, upubliserte studier.",
+    "options": [
+      "Det beviser at effekten er universell.",
+      "Kartlegg upubliserte studier, protokoller og resultater før evidensen vurderes samlet.",
+      "Anta at alle upubliserte studier har effekt nøyaktig null."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Publiserte studier kan være selektert.",
+      "Riktig: manglende evidens kan påvirke syntesen.",
+      "Manglende resultater har ukjent verdi."
+    ]
+  },
+  {
+    "id": "critical_case_5",
+    "title": "Resultatstyrt stopp",
+    "prompt": "En forsker ser på en ordinær p-verdi etter hver ny deltaker og avslutter straks p < 0,05, uten en sekvensiell testplan.",
+    "options": [
+      "Det er det samme som forhåndsbestemt utvalg.",
+      "Det er alltid tillatt hvis forskeren har god hensikt.",
+      "Undersøk stoppregelen; nominell feilrate er ikke nødvendigvis bevart."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Stoppregelen er forskjellig.",
+      "Hensikt erstatter ikke statistisk kalibrering.",
+      "Riktig: gyldige sekvensielle metoder krever tilpasset inferens."
+    ]
+  },
+  {
+    "id": "critical_case_6",
+    "title": "Forskningsintegritet",
+    "prompt": "En fagfelle oppdager en uventet inkonsistens mellom tabell og resultattekst.",
+    "options": [
+      "Be om presisering og sporbar kontroll; skill feil, mistanke og dokumentert uredelighet.",
+      "Anklag for svindel offentlig uten nærmere undersøkelse.",
+      "Ignorer inkonsistensen fordi artikkelen er publisert."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Riktig: proporsjonal og etterprøvbar fagkritikk.",
+      "En inkonsistens alene beviser ikke uredelighet.",
+      "Publisering garanterer ikke feilfrihet."
+    ]
+  }
+];}
+  function researchCriticalScore(answers,cases){
+    if(!Array.isArray(answers)||answers.length!==cases.length||Array.from(answers).some(v=>!Number.isInteger(v)||v<0||v>2))return null;
+    const score=cases.filter((c,i)=>answers[i]===c.correct).length;return {score,ready:score===cases.length};
+  }
+  function academyResearchCriticalExam(){return {
+  "id": "research_critical_v1",
+  "research": "critical_lab",
+  "title": "Forskningskritisk laboratorium",
+  "questions": [
+    {
+      "id": "research_critical_1",
+      "module_id": "metode",
+      "stage": "Testfamilie",
+      "prompt": "Ti uavhengige sanne nullhypoteser testes ved alfa 0,05. Hva er sannsynligheten for minst én falsk forkastning?",
+      "options": [
+        "1 − 0,95¹⁰, omtrent 40,1 %.",
+        "Nøyaktig 5 %.",
+        "Nøyaktig 50 %."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Bruk komplementet til ingen forkastninger.",
+        "Dette er per test, ikke per familie.",
+        "Summen er en øvre grense, ikke den eksakte sannsynligheten."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_2",
+      "module_id": "metode",
+      "stage": "Bonferroni",
+      "prompt": "Hva garanterer Bonferroni ved 20 gyldige tester og familiealfa 0,05?",
+      "options": [
+        "At alle hypoteser er sanne.",
+        "Familievis type I-feil høyst 0,05 ved terskel 0,0025 per test, også ved avhengighet.",
+        "At falske negative funn forsvinner."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Metoden sier ikke hvilke hypoteser som er sanne.",
+        "Union bound gir kontroll uavhengig av testenes avhengighet.",
+        "Strengere terskel kan redusere styrke."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_3",
+      "module_id": "metode",
+      "stage": "Seleksjon",
+      "prompt": "Hvorfor blir et gjennomsnitt beregnet bare blant positive signifikante resultater skjevt i en symmetrisk nullmodell?",
+      "options": [
+        "Utvalget av deltakere er nødvendigvis feil.",
+        "Alle publiserte effekter blir identiske.",
+        "Resultatbasert seleksjon fjerner andre deler av estimatfordelingen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Skjevheten kan oppstå selv ved korrekte enkeltstudier.",
+        "De utvalgte estimatene varierer.",
+        "Riktig: betinget fordeling er ikke den opprinnelige."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_4",
+      "module_id": "metode",
+      "stage": "HARKing",
+      "prompt": "Hvordan kan en ny hypotese etter datainspeksjon rapporteres faglig forsvarlig?",
+      "options": [
+        "Som utforskende, med åpent angitt tidspunkt og eventuell bekreftelse i nye data.",
+        "Som forhåndsregistrert når den ikke var det.",
+        "Bare dersom den er signifikant."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Skillet mellom generering og bekreftelse beholdes.",
+        "Det ville gi feil inntrykk av evidensen.",
+        "Signifikans avgjør ikke rapporteringsetikken."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_5",
+      "module_id": "metode",
+      "stage": "Analysefleksibilitet",
+      "prompt": "Hva er en sentral funksjon ved en sensitivitetsanalyse?",
+      "options": [
+        "Å velge bare modellen som gir ønsket svar.",
+        "Å vise hvordan slutningen påvirkes av forsvarlige alternative analysevalg.",
+        "Å erstatte begrunnet forskningsdesign."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Det ville være selektiv rapportering.",
+        "Riktig: robusthet og begrensninger blir tydeligere.",
+        "Designproblemer forsvinner ikke automatisk."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_6",
+      "module_id": "metode",
+      "stage": "Manglende studier",
+      "prompt": "Hva kan en asymmetrisk traktfigur alene fastslå?",
+      "options": [
+        "At det er dokumentert uredelighet.",
+        "At alle upubliserte studier har null effekt.",
+        "At asymmetri bør undersøkes; flere mekanismer enn publiseringsskjevhet kan gi den."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Asymmetri beviser ikke uredelighet.",
+        "Uobserverte estimater er ukjente.",
+        "Eksempelvis heterogenitet og småstudieeffekter kan bidra."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_7",
+      "module_id": "metode",
+      "stage": "Sekvensiell testing",
+      "prompt": "Hvorfor må gjentatte interimanalyser planlegges eller analyseres med en gyldig sekvensiell metode?",
+      "options": [
+        "Fordi beslutningsregelen kan påvirke feilraten.",
+        "Fordi enhver interimkontroll er forbudt.",
+        "Fordi den sanne effekten endres hver gang."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Kalibrering gjelder hele prosedyren.",
+        "Gyldige sekvensielle design finnes.",
+        "Det er testprosedyren som endres."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_8",
+      "module_id": "metode",
+      "stage": "Protokollavvik",
+      "prompt": "Hvordan håndteres et faglig begrunnet avvik fra en analyseplan?",
+      "options": [
+        "Ved å overskrive originalen uten spor.",
+        "Dokumenter avvik, begrunnelse og tidspunkt; merk hva som var forhåndsplanlagt.",
+        "Ved å skjule avviket hvis det er lite."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Originalplanen må kunne etterprøves.",
+        "Riktig: transparens gir grunnlag for vurdering.",
+        "Også små avvik kan ha betydning."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_critical_9",
+      "module_id": "metode",
+      "stage": "Faglig integritet",
+      "prompt": "Hva er riktig når en studie har flere risikofaktorer for skjevhet, men ingen dokumentasjon på fabrikkering?",
+      "options": [
+        "Påstå at uredelighet er bevist.",
+        "Forkast all forskning i fagfeltet.",
+        "Beskriv dokumenterte svakheter, usikkerhet og behov for videre kontroll uten grunnløse anklager."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Risiko og dokumentert uredelighet er ulike ting.",
+        "Vurder evidensen systematisk.",
+        "Riktig: kritikk må være proporsjonal og etterprøvbar."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchCriticalStatus(simulation,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_critical_v1"&&exam.research==="critical_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&simulation?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchCriticalStatus(){return academyResearchCriticalStatus(getAcademyResearchSimulationStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchCriticalExam());}
+  function renderAcademyResearchCritical(){
+    const state=getAcademyResearchCriticalStatus();
+    if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    const cases=researchCriticalCases(),answers=Array(cases.length).fill(-1);
+    let current=null,seen=new Set();
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-critical-detail><h3>Forskningskritisk laboratorium</h3><p>Fiktiv undervisning: undersøk hvordan seleksjon og multiple tester påvirker evidens. Alle nullhypoteser er sanne; uavhengige standardnormalfordelte z-verdier. Ingen faktiske studier eller deltakere.</p><h4>Laboratorium for testfamilier</h4><label for="rcl-m">Tester per familie</label><select id="rcl-m" data-rcl-m>${[1,5,10,20,50].map(v=>`<option value="${v}" ${v===20?"selected":""}>${v}</option>`).join("")}</select><label for="rcl-alpha">Familiealfa</label><select id="rcl-alpha" data-rcl-alpha><option value="0.05">0,05</option><option value="0.01">0,01</option></select><label for="rcl-policy">Visningsregel for enkeltresultater</label><select id="rcl-policy" data-rcl-policy><option value="all">Vis alle</option><option value="positive">Vis bare positive signifikante</option></select><button type="button" class="psychology-room-primary" data-rcl-run>Kjør 4 000 testfamilier</button><div data-rcl-output aria-live="polite"></div><p data-rcl-seen role="status"></p><p>Bonferroni bruker alfa delt på antall tester. Den viste eksakte familierisikoen gjelder uavhengige tester; Bonferroni-grensen gjelder også avhengige gyldige tester. Visningsregelen endrer ikke selve testene, bare hvilke enkeltresultater som vises. Samme startverdi gir sammenlignbare simulerte tall ved samme innstillinger.</p><h4>Fagfelleverksted</h4><div data-rcl-cases></div><p data-rcl-score role="status"></p><button type="button" class="psychology-room-primary" data-rcl-exam disabled>Start forskningskritisk prøve →</button><p>Ingen øvingsvalg lagres. Bestått prøve lagres lokalt. Indikasjoner på skjevhet er ikke i seg selv bevis på uredelighet.</p>${state.passed?'<p data-rcl-proof>Internt forskningskritisk merke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rcl-"+k+"]"),pct=x=>(100*x).toFixed(1).replace(".",",")+" %",num=x=>x.toFixed(3).replace(".",",");
+    function gate(){get("seen").textContent="Visningsregler undersøkt: "+seen.size+" av 2.";get("exam").disabled=!(seen.size===2&&researchCriticalScore(answers,cases)?.ready);}
+    function show(){
+      const bar=(label,v)=>`<p>${label}: ${pct(v)}</p><progress max="1" value="${v}" aria-label="${label}"></progress>`;
+      get("output").innerHTML=current?bar("Teoretisk risiko uten korreksjon",current.rawRisk)+bar("Simulert risiko uten korreksjon",current.rawSim)+bar("Teoretisk risiko med Bonferroni",current.adjustedRisk)+bar("Simulert risiko med Bonferroni",current.adjustedSim)+`<p>Bonferroni-terskel: ${current.threshold.toPrecision(3)}. Gjennomsnittlig z for alle: ${num(current.allMean)}. Gjennomsnittlig z for viste resultater: ${current.shownMean===null?"Ingen viste resultater":num(current.shownMean)}. Vist: ${current.shown} av ${current.tests} enkeltresultater.</p>`:"Kjør simuleringen for valgte innstillinger.";gate();
+    }
+    function renderCases(){
+      get("cases").innerHTML=cases.map((c,i)=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(c.title)}</legend><p>${escapeHtml(c.prompt)}</p><div class="academy-grid">${c.options.map((o,j)=>`<button type="button" class="psychology-room-list-item" data-rcl-case="${i}" data-rcl-choice="${j}" aria-pressed="${answers[i]===j}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${answers[i]>=0?escapeHtml(c.feedback[answers[i]]):""}</p></fieldset>`).join("");
+      get("score").textContent=cases.filter((c,i)=>answers[i]===c.correct).length+" av "+cases.length+" fagfellevurderinger riktige.";
+      get("cases").querySelectorAll("[data-rcl-choice]").forEach(b=>b.addEventListener("click",()=>{answers[Number(b.dataset.rclCase)]=Number(b.dataset.rclChoice);renderCases();}));gate();
+    }
+    ["m","alpha","policy"].forEach(k=>get(k).addEventListener("change",()=>{current=null;show();}));
+    get("run").addEventListener("click",()=>{current=researchCriticalModel(Number(get("m").value),Number(get("alpha").value),get("policy").value);if(current)seen.add(current.policy);show();});
+    get("exam").addEventListener("click",()=>{if(!get("exam").disabled)renderAcademyExam(academyResearchCriticalExam(),"research-critical");});show();renderCases();
+  }
+  function researchPhilosophyLessons(){return [
+  {
+    "title": "Popper – falsifikasjon",
+    "body": "En empirisk teori må kunne komme i konflikt med mulige observasjoner. At en teori består en streng prøve er ikke et endelig sannhetsbevis. Praktisk kritikk må også vurdere målinger og hjelpeantakelser.",
+    "source": "https://plato.stanford.edu/entries/popper/"
+  },
+  {
+    "title": "Kuhn – paradigmer og normalvitenskap",
+    "body": "Fagfellesskap kan arbeide innenfor delte eksempler, standarder og metoder. Vedvarende alvorlige anomalier kan utløse krise og omorganisering av forskningen, men én uventet observasjon utgjør ikke automatisk et paradigmeskifte.",
+    "source": "https://plato.stanford.edu/entries/thomas-kuhn/"
+  },
+  {
+    "title": "Lakatos – forskningsprogrammer",
+    "body": "Vurder en serie teorier over tid: en stabil kjerne og reviderbare hjelpehypoteser. Nye empiriske forutsigelser som får støtte, taler for et progressivt program; gjentatte ettertilpasninger uten nye bekreftede forutsigelser kan tyde på degenerasjon.",
+    "source": "https://plato.stanford.edu/entries/lakatos/"
+  },
+  {
+    "title": "Vitenskapelig realisme",
+    "body": "Realistiske posisjoner forsvarer i ulike former at godt underbygde teorier kan gi kunnskap også om ikke direkte observerbare forhold. Det følger ikke at alle vellykkede modeller er bokstavelig sanne.",
+    "source": "https://plato.stanford.edu/entries/scientific-realism/"
+  },
+  {
+    "title": "Underbestemmelse",
+    "body": "Det samme observasjonsmaterialet kan passe flere konkurrerende teorier. Nye diskriminerende observasjoner og begrunnede hjelpeantakelser kan bidra til å skille dem; empirisk samsvar alene avgjør ikke nødvendigvis mekanismen.",
+    "source": "https://plato.stanford.edu/entries/scientific-underdetermination/"
+  }
+];}
+  function researchPhilosophyCases(){return [
+  {
+    "id": "philosophy_case_1",
+    "title": "Falsifiserbar prediksjon",
+    "prompt": "En teori om læring hevder at enhver mulig skår, også motsatt av forventningen, bekrefter teorien. Hva bør forskeren gjøre?",
+    "options": [
+      "Presiser hvilke mulige observasjoner som ville tale mot teorien.",
+      "Godta alle utfall som bekreftelse.",
+      "Forkast all læringsforskning."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Dette skaper empirisk risiko.",
+      "Ingen utfall teller da mot påstanden.",
+      "Kritikken gjelder denne formuleringen."
+    ]
+  },
+  {
+    "id": "philosophy_case_2",
+    "title": "Anomali",
+    "prompt": "Et laboratorium får et avvikende resultat i en etablert forskningstradisjon.",
+    "options": [
+      "Dette er automatisk en vitenskapelig revolusjon.",
+      "Undersøk avviket, hjelpeantakelser og om det utfordrer sentrale praksiser ved gjentakelse.",
+      "Skjul resultatet."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Kuhn skiller anomalier fra kriser og revolusjoner.",
+      "En anomali kan være et forskningsproblem før en eventuell krise.",
+      "Det hindrer faglig etterprøving."
+    ]
+  },
+  {
+    "id": "philosophy_case_3",
+    "title": "Forskningsprogram",
+    "prompt": "To programmer justerer teoriene. Det ene forutsier nye resultater som får støtte, det andre forklarer bare allerede kjente avvik.",
+    "options": [
+      "Begge er nødvendigvis like progressive.",
+      "Alle teorirevisjoner er uredelige.",
+      "Det første viser tegn på et progressivt program i Lakatos' forstand."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Forskjellen gjelder ny empirisk støtte.",
+      "Revisjon er legitim; vurder konsekvensene.",
+      "Nye støttede forutsigelser er sentrale."
+    ]
+  },
+  {
+    "id": "philosophy_case_4",
+    "title": "Realisme",
+    "prompt": "En latent hukommelsesmodell forutsier skårer godt.",
+    "options": [
+      "Skjelne prediktiv suksess fra en begrunnet påstand om den faktiske mekanismen.",
+      "Modellen beviser at hver latent variabel er en egen fysisk gjenstand.",
+      "God prediksjon har ingen faglig verdi."
+    ],
+    "correct": 0,
+    "feedback": [
+      "Suksess er relevant, men kan ha flere forklaringer.",
+      "Dette går utover evidensen.",
+      "Prediktiv suksess er nyttig."
+    ]
+  },
+  {
+    "id": "philosophy_case_5",
+    "title": "Underbestemmelse",
+    "prompt": "To modeller for oppmerksomhet forutsier samme resultat i den eneste utførte oppgaven.",
+    "options": [
+      "Velg modellen med flest begreper.",
+      "Utform en ny, kontrollert oppgave der modellene gir ulike prediksjoner.",
+      "Påstå at de alltid er empirisk like."
+    ],
+    "correct": 1,
+    "feedback": [
+      "Kompleksitet alene avgjør ikke.",
+      "Dette kan skille modellene empirisk.",
+      "Likhet i én situasjon er ikke generell ekvivalens."
+    ]
+  },
+  {
+    "id": "philosophy_case_6",
+    "title": "Teori og måling",
+    "prompt": "En hypotese om sosial tilhørighet ser ut til å mislykkes, men måleinstrumentet kan være lite pålitelig.",
+    "options": [
+      "Erklær teorien sann uten videre.",
+      "Erklær forskeren uredelig.",
+      "Kontroller måleegenskapene og hjelpeantakelsene, og dokumenter hvordan dette påvirker teoriprøven."
+    ],
+    "correct": 2,
+    "feedback": [
+      "Svak måling beviser ikke teoriens sannhet.",
+      "Dette gir ikke grunnlag for en slik anklage.",
+      "Et testresultat avhenger av flere antakelser."
+    ]
+  }
+];}
+  function researchPhilosophyModel(){return {
+  "title": "Konkurrerende modeller for oppmerksomhet",
+  "description": "Konstruerte, deterministiske punktprediksjoner for en skår fra 0 til 100. Modell A antar at avbrudd er viktigst, modell B at oppgavebelastning er viktigst. Tallene er didaktiske, ikke empiriske estimater.",
+  "conditions": [
+    {
+      "id": "baseline",
+      "title": "Lav belastning, ingen avbrudd",
+      "a": 80,
+      "b": 80,
+      "observed": 80
+    },
+    {
+      "id": "interrupt",
+      "title": "Lav belastning, avbrudd",
+      "a": 55,
+      "b": 75,
+      "observed": 57
+    },
+    {
+      "id": "load",
+      "title": "Høy belastning, ingen avbrudd",
+      "a": 75,
+      "b": 55,
+      "observed": 73
+    }
+  ]
+};}
+  function researchPhilosophyCompare(ids){
+    const d=researchPhilosophyModel();
+    if(!Array.isArray(ids)||new Set(ids).size!==ids.length||Array.from(ids).some(id=>!d.conditions.some(c=>c.id===id)))return null;
+    const rows=d.conditions.filter(c=>ids.includes(c.id));
+    const a=rows.reduce((sum,c)=>sum+(c.a-c.observed)**2,0),b=rows.reduce((sum,c)=>sum+(c.b-c.observed)**2,0);
+    return {rows,a,b,preferred:rows.length===0?null:a===b?"tie":a<b?"a":"b",complete:rows.length===d.conditions.length};
+  }
+  function researchPhilosophyScore(answers,cases){
+    if(!Array.isArray(answers)||answers.length!==cases.length||Array.from(answers).some(v=>!Number.isInteger(v)||v<0||v>2))return null;
+    const score=cases.filter((c,i)=>answers[i]===c.correct).length;return {score,ready:score===cases.length};
+  }
+  function academyResearchPhilosophyExam(){return {
+  "id": "research_philosophy_v1",
+  "research": "philosophy_lab",
+  "title": "Vitenskapsteoretisk forskningslaboratorium",
+  "questions": [
+    {
+      "id": "research_philosophy_1",
+      "module_id": "metode",
+      "stage": "Falsifikasjon",
+      "prompt": "Hvilken formulering gjør en psykologisk hypotese empirisk risikabel?",
+      "options": [
+        "Den angir observerbare utfall som er uforenlige med prediksjonen under spesifiserte antakelser.",
+        "Den bekreftes av ethvert tenkelig utfall.",
+        "Den er formulert med et vitenskapelig ord."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette åpner for reell kritisk prøving.",
+        "Da kan intet utfall tale mot påstanden.",
+        "Ordvalg er ikke et testkriterium."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_2",
+      "module_id": "metode",
+      "stage": "Korroborrering",
+      "prompt": "Hva innebærer det at en teori består en krevende empirisk prøve hos Popper?",
+      "options": [
+        "At teorien er endelig bevist.",
+        "At teorien har motstått denne prøven, men fortsatt kan utfordres.",
+        "At ingen annen teori kan passe dataene."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Endelig verifikasjon følger ikke.",
+        "Korrekt: prøven er foreløpig støtte.",
+        "Alternative teorier kan fortsatt finnes."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_3",
+      "module_id": "metode",
+      "stage": "Normalvitenskap",
+      "prompt": "Hvordan beskriver Kuhn typisk normalvitenskap?",
+      "options": [
+        "Kontinuerlig forkastning av alle delte rammer.",
+        "Forskning uten teorier.",
+        "Problemløsning innenfor en etablert faglig ramme."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette er ikke hans beskrivelse av normalfasen.",
+        "Rammen gir teorier og redskaper.",
+        "Delte eksempler og standarder organiserer arbeidet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_4",
+      "module_id": "metode",
+      "stage": "Paradigmeskifte",
+      "prompt": "Hva kan en alvorlig vedvarende anomali føre til i Kuhns modell?",
+      "options": [
+        "Krise og mulig konkurranse mellom faglige rammer.",
+        "Nødvendigvis umiddelbar revolusjon.",
+        "At all vitenskapelig fremgang opphører."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Det er mulig, ikke automatisk.",
+        "Enkeltavvik trenger ikke utløse krise.",
+        "Ingen slik generell følge."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_5",
+      "module_id": "metode",
+      "stage": "Lakatos",
+      "prompt": "Hva er en sentral vurderingsenhet hos Lakatos?",
+      "options": [
+        "En isolert p-verdi.",
+        "Et forskningsprogram med en serie teorier og endrede hjelpehypoteser.",
+        "Forskerens popularitet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enkeltresultatet er ikke vurderingsenheten.",
+        "Programmet vurderes over tid.",
+        "Popularitet erstatter ikke empirisk vurdering."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_6",
+      "module_id": "metode",
+      "stage": "Progressivt program",
+      "prompt": "Hvilket forhold støtter vurderingen av et program som empirisk progressivt?",
+      "options": [
+        "Bare omformulering av gamle resultater.",
+        "Skjuling av anomalier.",
+        "Nye forutsigelser som får empirisk støtte."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ettertilpasning alene er utilstrekkelig.",
+        "Skjuling er ikke progresjon.",
+        "Dette er sentralt i Lakatos' rammeverk."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_7",
+      "module_id": "metode",
+      "stage": "Realisme",
+      "prompt": "Hva er en sentral påstand i vitenskapelig realisme?",
+      "options": [
+        "Godt underbygde teorier kan gi kunnskap om ikke direkte observerbare forhold.",
+        "Bare direkte synlige objekter kan omtales vitenskapelig.",
+        "Enhver matematisk modell er sann."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Realistiske posisjoner varierer, men dette er sentralt.",
+        "Dette er ikke realismens generelle påstand.",
+        "Realismen garanterer ikke alle modellers sannhet."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_8",
+      "module_id": "metode",
+      "stage": "Underbestemmelse",
+      "prompt": "To ulike mekanismer gir samme prediksjon i én undersøkelse. Hva følger?",
+      "options": [
+        "De er nødvendigvis identiske mekanismer.",
+        "Denne undersøkelsen alene skiller dem ikke.",
+        "Ingen ytterligere undersøkelser kan noen gang skille dem."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Lik prediksjon gir ikke mekanismeidentitet.",
+        "Ny evidens kan være diskriminerende.",
+        "Lokal likhet innebærer ikke generell ekvivalens."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "id": "research_philosophy_9",
+      "module_id": "metode",
+      "stage": "Hjelpeantakelser",
+      "prompt": "Hvorfor er målevaliditet relevant ved kritisk teoriprøving?",
+      "options": [
+        "Målinger kan aldri være feil.",
+        "En p-verdi fjerner alle måleproblemer.",
+        "Avvik kan skyldes både teorien og antakelser om hvordan den er testet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Målefeil er mulige.",
+        "Statistisk signifikans sikrer ikke validitet.",
+        "Testens tolkning avhenger av måling og design."
+      ],
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchPhilosophyStatus(critical,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_philosophy_v1"&&exam.research==="philosophy_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&critical?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchPhilosophyStatus(){return academyResearchPhilosophyStatus(getAcademyResearchCriticalStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchPhilosophyExam());}
+  function renderAcademyResearchPhilosophy(){
+    const state=getAcademyResearchPhilosophyStatus();if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    const lessons=researchPhilosophyLessons(),cases=researchPhilosophyCases(),model=researchPhilosophyModel(),answers=Array(cases.length).fill(-1),seen=new Set();
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-philosophy-detail><h3>Vitenskapsteoretisk forskningslaboratorium</h3><p>Faglig undervisningsutkast. Ulike vitenskapsteorier belyser ulike sider ved forskningspraksis; ingen av dem er en automatisk fasit for all psykologi.</p><h4>Fem fagperspektiver</h4>${lessons.map(l=>`<details><summary>${escapeHtml(l.title)}</summary><p>${escapeHtml(l.body)}</p><p><a href="${escapeHtml(l.source)}" target="_blank" rel="noopener noreferrer">Fagkilde: Stanford Encyclopedia of Philosophy</a></p></details>`).join("")}<h4>${escapeHtml(model.title)}</h4><p>${escapeHtml(model.description)}</p><p>Se først prediksjonene, åpne deretter konstruerte observasjoner. Lavere sum av kvadrerte avvik betyr bedre samsvar i akkurat disse valgte oppgavene.</p><div data-rph-model></div><p data-rph-result role="status"></p><h4>Vitenskapsteoretiske beslutninger</h4><div data-rph-cases></div><p data-rph-score role="status"></p><button type="button" class="psychology-room-primary" data-rph-exam disabled>Start vitenskapsteoretisk prøve →</button><p>Ingen faktisk undersøkelse eller lagring av øvingsvalg. Bare bestått prøve lagres i eksisterende arkiv.</p>${state.passed?'<p data-rph-proof>Internt vitenskapsteorimerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rph-"+k+"]");
+    function gate(){get("exam").disabled=!(researchPhilosophyCompare([...seen]).complete&&researchPhilosophyScore(answers,cases)?.ready);}
+    function show(){
+      const r=researchPhilosophyCompare([...seen]);
+      get("model").innerHTML=model.conditions.map(c=>`<section><h5>${escapeHtml(c.title)}</h5><p>Prediksjon A: ${c.a} · prediksjon B: ${c.b}</p>${seen.has(c.id)?`<p>Konstruert observasjon: ${c.observed}</p>`:`<button type="button" class="psychology-room-back" data-rph-reveal="${c.id}">Vis observasjonen</button>`}</section>`).join("");
+      get("result").textContent=!r.rows.length?"Ingen observasjoner åpnet.":"Kvadrerte avvik: A = "+r.a+", B = "+r.b+". "+(r.preferred==="tie"?"Like godt samsvar i valgte oppgaver.":"Modell "+r.preferred.toUpperCase()+" passer bedre i valgte oppgaver; dette beviser ikke mekanismen.");
+      get("model").querySelectorAll("[data-rph-reveal]").forEach(b=>b.addEventListener("click",()=>{seen.add(b.dataset.rphReveal);show();}));gate();
+    }
+    function showCases(){
+      get("cases").innerHTML=cases.map((c,i)=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(c.title)}</legend><p>${escapeHtml(c.prompt)}</p><div class="academy-grid">${c.options.map((o,j)=>`<button type="button" class="psychology-room-list-item" data-rph-case="${i}" data-rph-choice="${j}" aria-pressed="${answers[i]===j}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${answers[i]>=0?escapeHtml(c.feedback[answers[i]]):""}</p></fieldset>`).join("");
+      get("score").textContent=cases.filter((c,i)=>answers[i]===c.correct).length+" av "+cases.length+" vurderinger riktige.";
+      get("cases").querySelectorAll("[data-rph-choice]").forEach(b=>b.addEventListener("click",()=>{answers[Number(b.dataset.rphCase)]=Number(b.dataset.rphChoice);showCases();}));gate();
+    }
+    get("exam").addEventListener("click",()=>{if(!get("exam").disabled)renderAcademyExam(academyResearchPhilosophyExam(),"research-philosophy");});show();showCases();
+  }
+  function researchTheoryTopics(){return [
+  {
+    "id": "memory",
+    "title": "Gjenhenting og hukommelse",
+    "cause": "Gjenhentingsøving",
+    "mediator": "Tilgang til minnespor",
+    "outcome": "Forsinket gjenkalling",
+    "rival": "Ekstra studietid",
+    "steps": [
+      {
+        "title": "Mekanisme",
+        "prompt": "Velg en hypotetisk prosess som forklarer effekten.",
+        "options": [
+          "Gjenhentingsøving kan styrke senere tilgang til minnespor.",
+          "Hukommelse er god fordi hukommelsen er god.",
+          "Alle som øver vil huske alt."
+        ],
+        "correct": 0,
+        "feedback": [
+          "En prosess forbinder øving med senere gjenkalling.",
+          "Sirkeldefinisjon forklarer ikke hvordan.",
+          "Påstanden er for absolutt."
+        ]
+      },
+      {
+        "title": "Operasjonalisering",
+        "prompt": "Hvordan skille mekanismeindikatoren fra utfallsmålet?",
+        "options": [
+          "Bruk samme sluttskår som begge variablene uten begrunnelse.",
+          "Mål tilgjengelighet med en separat forhåndsdefinert oppgave før forsinket gjenkalling.",
+          "Velg mekanismen etter sluttresultatet."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Samme mål kan skape kunstig sammenheng.",
+          "Separat tidsordnet indikator er nyttig, men beviser ikke mediering.",
+          "Resultatstyrt teoriutvikling bør merkes som utforskende."
+        ]
+      },
+      {
+        "title": "Rival",
+        "prompt": "Hva er en konkurrerende forklaring på bedre gjenkalling?",
+        "options": [
+          "Ingen forklaring kan konkurrere.",
+          "At deltakerne liker forskeren, uten ytterligere mekanisme.",
+          "Gruppene kan ha brukt ulik samlet studietid."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Rivaler bør vurderes.",
+          "Dette er ikke en tilstrekkelig spesifisert rival her.",
+          "En konkret rival kan kontrolleres eksperimentelt."
+        ]
+      },
+      {
+        "title": "Diskriminerende test",
+        "prompt": "Hvilken prøve kan skille studietid fra gjenhentingsprosessen?",
+        "options": [
+          "Tilfeldig tildel øvingsmetode, hold tid og materiale like, mål forsinket gjenkalling.",
+          "La gruppene velge tid og metode selv.",
+          "Mål bare umiddelbar tilfredshet."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Like vilkår svekker studietid som rival; mekanismen krever ytterligere evidens.",
+          "Selvseleksjon kan forstyrre sammenligningen.",
+          "Dette er ikke det primære utfallet."
+        ]
+      },
+      {
+        "title": "Revisjon",
+        "prompt": "Hvis tidskontrollert øving ikke gir predikert forskjell, hva gjør du?",
+        "options": [
+          "Endre hypotesen i hemmelighet.",
+          "Vurder presisjon, måling, implementering og om hypotesen bør revideres; dokumenter avvik.",
+          "Erklær alle teorier om hukommelse falske."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Revisjoner må være sporbare.",
+          "Et avvik må tolkes med hjelpeantakelser.",
+          "Ett resultat avgjør ikke hele fagfeltet."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "social",
+    "title": "Tilhørighet og deltakelse",
+    "cause": "Inkluderende invitasjon",
+    "mediator": "Opplevd sosial trygghet",
+    "outcome": "Frivillig deltakelse",
+    "rival": "Praktisk tilgjengelighet",
+    "steps": [
+      {
+        "title": "Mekanisme",
+        "prompt": "Hvilken hypotetisk prosess forbinder invitasjon med deltakelse?",
+        "options": [
+          "Alle personer reagerer identisk.",
+          "En inkluderende invitasjon kan øke opplevd trygghet og dermed deltakelse.",
+          "Deltakelse forklares med deltakelse."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Individuelle forskjeller er mulige.",
+          "Dette angir en mulig mekanisme.",
+          "Dette er sirkulært."
+        ]
+      },
+      {
+        "title": "Operasjonalisering",
+        "prompt": "Hvordan undersøke trygghet uten å definere den som deltakelse?",
+        "options": [
+          "Bruk bare oppmøtet som trygghetsskår.",
+          "Anta trygghet fra personens navn.",
+          "Bruk en separat, begrunnet måling av opplevd trygghet før tilbud om deltakelse."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Indikator og utfall bør skilles.",
+          "Navn gir ikke gyldig mål på trygghet.",
+          "Tidsorden og separat måling styrker prøvbarhet."
+        ]
+      },
+      {
+        "title": "Rival",
+        "prompt": "Hva kan forklare oppmøte uavhengig av sosial trygghet?",
+        "options": [
+          "Forskjeller i tidspunkt, transport eller andre praktiske vilkår.",
+          "At alle funn er tilfeldige per definisjon.",
+          "En teori uten observerbare konsekvenser."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Praktisk tilgjengelighet er en konkret rival.",
+          "Tilfeldighet bør modelleres, ikke antas uten vurdering.",
+          "Rivalen bør gi prøvbare prediksjoner."
+        ]
+      },
+      {
+        "title": "Diskriminerende test",
+        "prompt": "Hvordan svekke tilgjengelighetsforklaringen?",
+        "options": [
+          "Gi gruppene ulike tidspunkter og ulik transport.",
+          "Hold praktiske vilkår like, varier invitasjonsform på en forsvarlig måte og mål frivillig oppmøte.",
+          "Tving alle til å møte."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Dette blander forklaringene.",
+          "Kontroll av tilgjengelighet gjør sammenligningen mer informativ.",
+          "Tvang er uetisk og endrer utfallet."
+        ]
+      },
+      {
+        "title": "Revisjon",
+        "prompt": "Invitasjonen endrer oppmøtet, men ikke trygghetsindikatoren. Hva følger?",
+        "options": [
+          "Trygghetsmekanismen er bevist.",
+          "Alle mål på trygghet er ugyldige.",
+          "Det er støtte til en utfallsforskjell, men ikke den predikerte mekanismekjeden; vurder måling og rivaler."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Utfallsforskjell er ikke mekanismebevis.",
+          "Dette følger ikke.",
+          "Skiller effekt fra mekanisme."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "attention",
+    "title": "Avbrudd og oppmerksomhet",
+    "cause": "Oppgaveavbrudd",
+    "mediator": "Kostnad ved oppgavebytte",
+    "outcome": "Prestasjon",
+    "rival": "Generell tretthet",
+    "steps": [
+      {
+        "title": "Mekanisme",
+        "prompt": "Velg en forklaring på at avbrudd kan redusere prestasjonen.",
+        "options": [
+          "Prestasjonen faller fordi den faller.",
+          "Alle avbrudd gir permanent skade.",
+          "Omstilling ved oppgavebytte kan kreve tid og kognitive ressurser."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Sirkelargument.",
+          "Påstanden er for sterk og uten grunnlag.",
+          "En konkret, prøvbar prosess."
+        ]
+      },
+      {
+        "title": "Operasjonalisering",
+        "prompt": "Hvilket separat mål kan indikere omstillingskostnad?",
+        "options": [
+          "Forhåndsdefinert reaksjonstidsforskjell mellom bytte- og gjentakelsesforsøk.",
+          "Personens identitet.",
+          "Velg det største avviket etter datainspeksjon."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Indikatoren er operasjonell, men trenger validering.",
+          "Dette måler ikke omstilling.",
+          "Resultatstyrt valg svekker bekreftende tolkning."
+        ]
+      },
+      {
+        "title": "Rival",
+        "prompt": "Hva kan gi dårligere prestasjon også uten mange oppgavebytter?",
+        "options": [
+          "Ingen andre faktorer er mulige.",
+          "Generell tretthet over tid.",
+          "At målingen har et navn."
+        ],
+        "correct": 1,
+        "feedback": [
+          "Flere forklaringer er plausible.",
+          "Tretthet gir en alternativ prosess.",
+          "Navn er ikke en mekanisme."
+        ]
+      },
+      {
+        "title": "Diskriminerende test",
+        "prompt": "Hvordan kan du skille omstilling fra tretthet?",
+        "options": [
+          "Sammenlign helt ulike oppgaver uten kontroll.",
+          "Mål bare det siste forsøket.",
+          "Varier byttefrekvens og tid på oppgaven separat, med forhåndsdefinerte prediksjoner."
+        ],
+        "correct": 2,
+        "feedback": [
+          "Forskjeller kan skyldes flere forhold.",
+          "Lite grunnlag for å skille mekanismene.",
+          "Separat variasjon kan gi diskriminerende evidens."
+        ]
+      },
+      {
+        "title": "Revisjon",
+        "prompt": "Hva gjør du hvis begge modellene fortsatt passer?",
+        "options": [
+          "Behold usikkerheten og utvikle en ny prøve med forskjellige prediksjoner.",
+          "Velg automatisk den nyeste modellen.",
+          "Erklær begge mekanismer bevist."
+        ],
+        "correct": 0,
+        "feedback": [
+          "Underbestemmelsen er foreløpig ikke løst.",
+          "Nyhet avgjør ikke empirisk støtte.",
+          "Lik prediksjon beviser ikke mekanisme."
+        ]
+      }
+    ]
+  }
+];}
+  function researchTheoryPrediction(a,b,x){
+    if(![0,0.25,0.5,0.75,1].includes(a)||![0,0.25,0.5,0.75,1].includes(b)||![0,1,2].includes(x))return null;
+    return {a,b,x,mediator:a*x,indirect:a*b*x,alternative:b*x};
+  }
+  function researchTheoryPlan(topic,answers){
+    if(!topic||!Array.isArray(answers)||answers.length!==topic.steps.length||Array.from(answers).some(v=>!Number.isInteger(v)||v<0||v>2))return null;
+    const score=topic.steps.filter((s,i)=>answers[i]===s.correct).length;
+    return {score,ready:score===topic.steps.length,protocol:{status:"hypothetical_teaching_model",topic:topic.id,chain:[topic.cause,topic.mediator,topic.outcome],rival:topic.rival,decisions:topic.steps.map((s,i)=>({title:s.title,selection:s.options[answers[i]]})),limitations:"Kun en teoretisk øvingsmodell. Ingen faktiske data, mekanismeidentifikasjon eller empirisk evidens."}};
+  }
+  function academyResearchTheoryExam(){return {
+  "id": "research_theory_v1",
+  "research": "theory_lab",
+  "title": "Psykologisk teoriutviklingslaboratorium",
+  "questions": [
+    {
+      "title": "Mekanisme",
+      "prompt": "Hva skiller en mekanismehypotese fra en beskrivende regularitet?",
+      "options": [
+        "Den angir en mulig prosess som forbinder betingelser og utfall.",
+        "Den gjentar bare korrelasjonen.",
+        "Den trenger ingen empiriske konsekvenser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Prosessen må fortsatt prøves.",
+        "Beskrivelse er ikke alene mekanisme.",
+        "Mekanismehypoteser bør gi prøvbare konsekvenser."
+      ],
+      "id": "research_theory_1",
+      "module_id": "metode",
+      "stage": "Mekanisme",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Konstrukt",
+      "prompt": "Hva krever operasjonalisering av et latent psykologisk begrep?",
+      "options": [
+        "At begrepet er et fysisk objekt.",
+        "Begrunnede observerbare indikatorer og vurdering av målevaliditet.",
+        "At indikatoren alltid er lik utfallet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Latente begreper kan undersøkes indirekte.",
+        "Dette forbinder teori og måling.",
+        "Sammenfall kan gjøre prøven sirkulær."
+      ],
+      "id": "research_theory_2",
+      "module_id": "metode",
+      "stage": "Konstrukt",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Mediering",
+      "prompt": "Hva viser en statistisk indirekte sammenheng alene?",
+      "options": [
+        "At mekanismen er bevist.",
+        "At rivaler er umulige.",
+        "Et mønster som kan være forenlig med mediering, men ikke alene identifiserer kausal mekanisme."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Kausal tolkning krever ytterligere antakelser og design.",
+        "Alternative forklaringer kan bestå.",
+        "Skiller statistisk mønster fra årsaksprosess."
+      ],
+      "id": "research_theory_3",
+      "module_id": "metode",
+      "stage": "Mediering",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Moderator",
+      "prompt": "Hva er en moderatoreffekt?",
+      "options": [
+        "En sammenheng eller effekt som varierer med en annen variabel.",
+        "Et obligatorisk mellomledd i årsakskjeden.",
+        "En variabel som alltid er irrelevant."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Moderering gjelder variasjon i sammenhengen.",
+        "Dette beskriver mulig mediering.",
+        "Moderatoren er relevant for effektvariasjon."
+      ],
+      "id": "research_theory_4",
+      "module_id": "metode",
+      "stage": "Moderator",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Rival",
+      "prompt": "Hva gjør en alternativ hypotese vitenskapelig nyttig?",
+      "options": [
+        "At den kan tilpasses ethvert resultat.",
+        "At den gir presise, potensielt forskjellige prediksjoner.",
+        "At den aldri kan utfordres."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ubegrenset fleksibilitet svekker prøvbarhet.",
+        "Forskjellige prediksjoner kan skille modeller.",
+        "Rivalen bør også kunne prøves."
+      ],
+      "id": "research_theory_5",
+      "module_id": "metode",
+      "stage": "Rival",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Prediksjon",
+      "prompt": "Hvordan skille en prediksjon fra en etterforklaring?",
+      "options": [
+        "Bruk samme navn på begge.",
+        "Ignorer tidspunktet.",
+        "Dokumenter prediksjonen før utfallet er kjent og merk senere hypoteser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Navn endrer ikke evidensgrunnlaget.",
+        "Tidspunktet er sentralt.",
+        "Dette støtter etterprøvbar teoriprøving."
+      ],
+      "id": "research_theory_6",
+      "module_id": "metode",
+      "stage": "Prediksjon",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Grensebetingelse",
+      "prompt": "Hva er en teoretisk grensebetingelse?",
+      "options": [
+        "En spesifisert situasjon eller populasjon hvor en påstand forventes å gjelde eller endre seg.",
+        "Et forbud mot all generalisering.",
+        "Et krav om at alle effekter er identiske."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Avgrenser forventet gyldighetsområde.",
+        "Generaliserbarhet kan undersøkes.",
+        "Effekter kan variere."
+      ],
+      "id": "research_theory_7",
+      "module_id": "metode",
+      "stage": "Grensebetingelse",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Modellrevisjon",
+      "prompt": "Hvordan håndteres en teori som ikke passer nye data?",
+      "options": [
+        "Endre data.",
+        "Vurder måling og hjelpeantakelser, dokumenter revisjon og prøv nye prediksjoner.",
+        "Gjør teorien immun mot alle utfall."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er ikke legitim revisjon.",
+        "Teorirevisjon må være transparent og prøvbar.",
+        "Empirisk risiko forsvinner."
+      ],
+      "id": "research_theory_8",
+      "module_id": "metode",
+      "stage": "Modellrevisjon",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "title": "Generalisering",
+      "prompt": "Hva kan den konstruerte modellen i verkstedet dokumentere?",
+      "options": [
+        "Effekt i en virkelig befolkning.",
+        "At én teori er endelig sann.",
+        "Sammenhengen mellom eksplisitte antakelser og modellens prediksjoner, ikke empirisk evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Det finnes ingen reelle observasjoner.",
+        "Modellen er didaktisk.",
+        "Riktig avgrensning."
+      ],
+      "id": "research_theory_9",
+      "module_id": "metode",
+      "stage": "Generalisering",
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchTheoryStatus(philosophy,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_theory_v1"&&exam.research==="theory_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&philosophy?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchTheoryStatus(){return academyResearchTheoryStatus(getAcademyResearchPhilosophyStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchTheoryExam());}
+  function renderAcademyResearchTheory(){
+    const state=getAcademyResearchTheoryStatus();if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    const topics=researchTheoryTopics();let topic=topics[0],answers=Array(5).fill(-1);const seen=new Set();
+    const select=(id,label,values,initial)=>`<label for="rth-${id}">${label}</label><select id="rth-${id}" data-rth-${id}>${values.map(v=>`<option value="${v}" ${v===initial?"selected":""}>${String(v).replace(".",",")}</option>`).join("")}</select>`;
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-theory-detail><h3>Psykologisk teoriutviklingslaboratorium</h3><p>Utform en teoretisk forklaringsmodell med en mulig mekanisme, en alternativ forklaring og en diskriminerende prøve. Alle eksemplene er hypotetiske.</p><label for="rth-topic">Tema</label><select id="rth-topic" data-rth-topic>${topics.map(t=>`<option value="${t.id}">${escapeHtml(t.title)}</option>`).join("")}</select><div data-rth-chain></div><div data-rth-steps></div><p data-rth-score role="status"></p><div data-rth-protocol></div><h4>Formelt prediksjonsverksted</h4><p>Separat, abstrakt lineær øvingsmodell: M = a × X og Y = b × M. Sammenlign med rivalen Y = b × X, som ikke forutsetter mellomleddet. Ingen støy, direkte tilleggseffekt eller empirisk kalibrering. Koeffisientene er illustrasjoner, ikke estimerte psykologiske effekter.</p>${select("a","Koeffisient a (X → M)",[0,.25,.5,.75,1],.5)}${select("b","Koeffisient b (M → Y / rival X → Y)",[0,.25,.5,.75,1],.5)}${select("x","Abstrakt inngangsverdi X",[0,1,2],2)}<button type="button" class="psychology-room-primary" data-rth-run>Beregn prediksjoner</button><div data-rth-prediction aria-live="polite"></div><p data-rth-seen role="status"></p><button type="button" class="psychology-room-primary" data-rth-exam disabled>Start teoriutviklingsprøven →</button><p>Ingen øvingsdata lagres. Bestått eksamen lagres lokalt i eksisterende arkiv.</p>${state.passed?'<p data-rth-proof>Internt teoriutviklingsmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rth-"+k+"]"),fmt=x=>x.toFixed(3).replace(".",",");
+    function gate(){get("seen").textContent="Ulike prediksjonsinnstillinger undersøkt: "+seen.size+" (minst 2 kreves).";get("exam").disabled=!(researchTheoryPlan(topic,answers)?.ready&&seen.size>=2);}
+    function show(){
+      get("chain").innerHTML=`<h4>Hypotetisk forklaringskjede</h4><p>${escapeHtml(topic.cause)} → ${escapeHtml(topic.mediator)} → ${escapeHtml(topic.outcome)}</p><p>Rival: ${escapeHtml(topic.rival)}</p>`;
+      get("steps").innerHTML=topic.steps.map((s,i)=>`<fieldset class="psychology-room-question" style="min-width:0"><legend>${escapeHtml(s.title)}</legend><p>${escapeHtml(s.prompt)}</p><div class="academy-grid">${s.options.map((o,j)=>`<button type="button" class="psychology-room-list-item" data-rth-step="${i}" data-rth-choice="${j}" aria-pressed="${answers[i]===j}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${answers[i]>=0?escapeHtml(s.feedback[answers[i]]):""}</p></fieldset>`).join("");
+      const r=researchTheoryPlan(topic,answers);get("score").textContent=topic.steps.filter((s,i)=>answers[i]===s.correct).length+" av 5 teoretiske valg riktige.";
+      get("protocol").innerHTML=r?.ready?`<h4>Teoriprotokoll</h4><label for="rth-json">Maskinlesbar modellbeskrivelse</label><textarea id="rth-json" data-rth-json readonly rows="10" style="width:100%;box-sizing:border-box">${escapeHtml(JSON.stringify(r.protocol,null,2))}</textarea>`:"";
+      get("steps").querySelectorAll("[data-rth-choice]").forEach(b=>b.addEventListener("click",()=>{answers[Number(b.dataset.rthStep)]=Number(b.dataset.rthChoice);show();}));gate();
+    }
+    get("topic").addEventListener("change",()=>{topic=topics.find(t=>t.id===get("topic").value)||topics[0];answers=Array(5).fill(-1);show();});
+    ["a","b","x"].forEach(k=>get(k).addEventListener("change",()=>{get("prediction").textContent="Beregn prediksjoner for nye innstillinger.";gate();}));
+    get("run").addEventListener("click",()=>{const r=researchTheoryPrediction(...["a","b","x"].map(k=>Number(get(k).value)));if(!r)return;seen.add([r.a,r.b,r.x].join(":"));get("prediction").innerHTML=`<p>M = ${fmt(r.mediator)}</p><p>Modell med mellomledd: Y = ${fmt(r.indirect)}</p><p>Rival: Y = ${fmt(r.alternative)}</p><p>${r.indirect===r.alternative?"Like prediksjoner i denne innstillingen.":"Forskjellige prediksjoner i denne innstillingen."} Modellberegning, ikke en observert effekt.</p>`;gate();});
+    get("exam").addEventListener("click",()=>{if(!get("exam").disabled)renderAcademyExam(academyResearchTheoryExam(),"research-theory");});show();
+  }
+  function researchLibraryEntries(){return [
+  {
+    "id": "asch1956",
+    "authors": "Solomon E. Asch",
+    "year": 1956,
+    "title": "Studies of independence and conformity: I. A minority of one against a unanimous majority",
+    "field": "Sosialpsykologi",
+    "journal": "Psychological Monographs: General and Applied, 70(9), 1–70",
+    "doi": "10.1037/h0093718",
+    "source": "https://doi.org/10.1037/h0093718",
+    "verification": "Bibliografisk kilde og senere replikeringsoversikt",
+    "question": "Hvordan påvirker et enstemmig flertall en persons offentlige vurdering?",
+    "method": "Kontrollerte linjesammenligningsoppgaver med en gruppe som i kritiske forsøk gir et samordnet feilaktig svar.",
+    "finding": "Flertallspress kunne påvirke offentlige svar, men deltakerne viste også uavhengighet.",
+    "limits": "Oppgaven og den historiske deltakergruppen avgrenser generalisering. Offentlig tilslutning er ikke nødvendigvis privat overbevisning. Senere replikasjoner må vurderes separat.",
+    "quiz": {
+      "prompt": "Hva kan et feilaktig offentlig svar under flertallspress alene ikke etablere?",
+      "options": [
+        "At privat overbevisning faktisk er endret.",
+        "At det offentlige svaret avviker fra fasiten.",
+        "At deltakeren har vært eksponert for gruppens svar."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Offentlig svar og privat tro er ulike utfall.",
+        "Dette kan registreres direkte.",
+        "Eksponeringen inngår i forsøket."
+      ]
+    }
+  },
+  {
+    "id": "tversky1974",
+    "authors": "Amos Tversky og Daniel Kahneman",
+    "year": 1974,
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "field": "Beslutningspsykologi",
+    "journal": "Science, 185(4157), 1124–1131",
+    "doi": "10.1126/science.185.4157.1124",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+    "verification": "Bibliografisk post og artikkeloversikt",
+    "question": "Hvordan former kognitive snarveier vurderinger under usikkerhet?",
+    "method": "Forskningssyntese med oppgaver om representativitet, tilgjengelighet og forankring/justering.",
+    "finding": "Heuristikker kan forenkle vurderinger, men i bestemte oppgaver oppstår systematiske avvik fra normative referansemodeller.",
+    "limits": "Avvik fra en normativ modell innebærer ikke at enhver heuristikk er irrasjonell i alle kontekster. Oppgavetype og informasjonsmiljø må vurderes.",
+    "quiz": {
+      "prompt": "Hva er en rimelig slutning fra artikkelens heuristikkperspektiv?",
+      "options": [
+        "Alle intuitive vurderinger er feil.",
+        "Snarveier kan være nyttige, men gi systematiske avvik i bestemte oppgaver.",
+        "Heuristikker må alltid være bevisst valgte."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Påstanden er for generell.",
+        "Dette bevarer både nytte og mulige skjevheter.",
+        "Snarveier trenger ikke være bevisste."
+      ]
+    }
+  },
+  {
+    "id": "loftus1974",
+    "authors": "Elizabeth F. Loftus og John C. Palmer",
+    "year": 1974,
+    "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+    "field": "Hukommelsespsykologi",
+    "journal": "Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589",
+    "doi": "10.1016/S0022-5371(74)80011-3",
+    "source": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+    "verification": "Tidsskriftets bibliografiske post og replikeringsoversikt",
+    "question": "Kan formuleringen av spørsmål etter en hendelse påvirke rapportert hukommelse?",
+    "method": "Deltakere så filmer av trafikkhendelser og fikk spørsmål med ulik ordlyd.",
+    "finding": "Ordvalget påvirket rapporterte fartsvurderinger; studien undersøkte også senere rapportering av detaljer.",
+    "limits": "Svarforskjeller kan reflektere både rekonstruksjon og responsprosesser. Ikke alle vitneutsagn kan vurderes ut fra denne oppgaven alene. Senere replikeringsresultater bør vurderes.",
+    "quiz": {
+      "prompt": "Hvilken metodisk forskjell er sentral når svar endres etter et ledende spørsmål?",
+      "options": [
+        "Alle minner er nødvendigvis falske.",
+        "Ordlyd kan ikke påvirke svar.",
+        "Svarskjevhet og endring av selve minnet må skilles empirisk."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette følger ikke av forsøket.",
+        "Ordlyden er nettopp en forsøksfaktor.",
+        "Samme observerte svar kan ha ulike mekanismer."
+      ]
+    }
+  },
+  {
+    "id": "roediger2006",
+    "authors": "Henry L. Roediger III og Jeffrey D. Karpicke",
+    "year": 2006,
+    "title": "Test-enhanced learning: Taking memory tests improves long-term retention",
+    "field": "Hukommelsespsykologi",
+    "journal": "Psychological Science, 17(3), 249–255",
+    "doi": "10.1111/j.1467-9280.2006.01693.x",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+    "verification": "Originalartikkelens sammendrag",
+    "question": "Hvordan påvirker gjenhentingsøving senere gjenkalling sammenlignet med gjenlesing?",
+    "method": "To eksperimenter med tekstmateriale; gjenhenting uten tilbakemelding eller gjentatt lesing, med sluttprøve etter ulike tidsintervaller.",
+    "finding": "Gjenlesing ga bedre umiddelbar gjenkalling, mens tidligere gjenhenting ga bedre gjenkalling på forsinkede prøver.",
+    "limits": "Resultatene gjelder det undersøkte materialet og de konkrete øvings- og prøvebetingelsene. De fastslår ikke at gjenhenting alltid er best for alle læringsmål.",
+    "quiz": {
+      "prompt": "Hvorfor er forsinkede sluttprøver viktige i denne studien?",
+      "options": [
+        "De kan vise læringsbevaring som en umiddelbar prøve ikke fanger.",
+        "De garanterer overføring til alle nye oppgaver.",
+        "De fjerner alle individuelle forskjeller."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunktet endrer hva som måles.",
+        "Overføring krever egen evidens.",
+        "Forsinkelse fjerner ikke variasjon."
+      ]
+    }
+  },
+  {
+    "id": "osc2015",
+    "authors": "Open Science Collaboration",
+    "year": 2015,
+    "title": "Estimating the reproducibility of psychological science",
+    "field": "Metaforskning",
+    "journal": "Science, 349(6251), aac4716",
+    "doi": "10.1126/science.aac4716",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26315443/",
+    "verification": "Originalartikkelens sammendrag",
+    "question": "Hvordan samsvarer nye undersøkelser med tidligere publiserte psykologiske resultater?",
+    "method": "100 replikasjoner av eksperimentelle og korrelasjonelle studier fra tre tidsskrifter; flere kriterier for replikeringssamsvar.",
+    "finding": "97 % av originalresultatene var statistisk signifikante mot 36 % av replikasjonene. Gjennomsnittlig effektstørrelse var omtrent halvert i replikasjonene.",
+    "limits": "Dette er et avgrenset studieutvalg. Statistisk signifikans er bare ett kriterium for replikasjon; ikke-signifikans beviser ikke at et originalfunn er falskt.",
+    "quiz": {
+      "prompt": "Hva betyr at 36 % av replikasjonene var statistisk signifikante?",
+      "options": [
+        "At nøyaktig 64 % av all psykologi er falsk.",
+        "At denne andelen nådde signifikanskriteriet i det undersøkte utvalget; andre replikeringskriterier er også relevante.",
+        "At alle opprinnelige forskere var uredelige."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Utvalget og kriteriet avgrenser slutningen.",
+        "Dette er en korrekt avgrensning.",
+        "Studien etablerer ikke uredelighet."
+      ]
+    }
+  },
+  {
+    "id": "stroop1935",
+    "authors": "J. Ridley Stroop",
+    "year": 1935,
+    "title": "Studies of interference in serial verbal reactions",
+    "field": "Kognitiv psykologi",
+    "journal": "Journal of Experimental Psychology, 18(6), 643–662",
+    "doi": "10.1037/h0054651",
+    "source": "https://psychclassics.yorku.ca/Stroop/",
+    "verification": "Originaltekst i Classics in the History of Psychology; DOI kontrollert mot institusjonell bibliografi",
+    "question": "Hvordan påvirker konflikt mellom ord og trykkfarge hastigheten på en verbal respons?",
+    "method": "Sammenligning av ordlesing og fargenavngivning under ulike betingelser, inkludert fargeord skrevet med en annen blekkfarge.",
+    "finding": "Motstridende ordinformasjon bremset særlig navngivning av trykkfargen; interferensen var asymmetrisk.",
+    "limits": "Oppgaveforskjeller alene identifiserer ikke én bestemt kognitiv mekanisme. Testprestasjon er ikke et selvstendig klinisk diagnosegrunnlag.",
+    "quiz": {
+      "prompt": "Hvilken sammenligning undersøker interferens i Stroops fargenavngivningsoppgave?",
+      "options": [
+        "Navngivning av trykkfarge med og uten motstridende ordinformasjon.",
+        "Høyde mot vekt.",
+        "Selvrapportert hukommelse uten oppgave."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette isolerer den relevante oppgavekonflikten i øvingsbeskrivelsen.",
+        "Dette er ikke en Stroop-betingelse.",
+        "Det kreves en relevant prestasjonsoppgave."
+      ]
+    }
+  },
+  {
+    "id": "bandura1961",
+    "authors": "Albert Bandura, Dorothea Ross og Sheila A. Ross",
+    "year": 1961,
+    "title": "Transmission of aggression through imitation of aggressive models",
+    "field": "Utviklingspsykologi",
+    "journal": "Journal of Abnormal and Social Psychology, 63(3), 575–582",
+    "doi": "10.1037/h0045925",
+    "source": "https://psychclassics.yorku.ca/Bandura/bobo.htm",
+    "verification": "Originaltekst i Classics in the History of Psychology; DOI kontrollert mot PubMed",
+    "question": "Kan observasjon av en voksens atferd påvirke barns etterfølgende imitasjon?",
+    "method": "Barn ble eksponert for ulike modeller eller kontrollbetingelse, og etterfølgende atferd ble observert i en laboratoriesituasjon.",
+    "finding": "Barn som observerte aggressive modeller, viste mer imitasjon av slik atferd i forsøket.",
+    "limits": "Kortvarig, situasjonsavgrenset atferd er ikke det samme som varig aggresjon eller vold. Forskningsetikk og generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan kortvarig imitasjon i laboratoriet ikke alene dokumentere?",
+      "options": [
+        "At observert atferd kan kodes.",
+        "At barna utvikler varig voldelig atferd.",
+        "At studien har forskjellige betingelser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Atferd kan observeres og registreres.",
+        "Langtidseffekter krever ytterligere undersøkelser.",
+        "Betingelsene er del av designet."
+      ]
+    }
+  },
+  {
+    "id": "darley1968",
+    "authors": "John M. Darley og Bibb Latané",
+    "year": 1968,
+    "title": "Bystander intervention in emergencies: diffusion of responsibility",
+    "field": "Sosialpsykologi",
+    "journal": "Journal of Personality and Social Psychology, 8(4), 377–383",
+    "doi": "10.1037/h0025589",
+    "source": "https://openalex.org/W2171602877",
+    "verification": "Artikkelsammendrag i OpenAlex; DOI kontrollert mot PubMed",
+    "question": "Hvordan påvirker antatt tilstedeværelse av andre tilskuere en persons tilbøyelighet til å reagere?",
+    "method": "Deltakere hørte en simulert nødsituasjon og trodde at et varierende antall andre kunne høre den samme hendelsen.",
+    "finding": "Når flere andre ble antatt å være til stede, reagerte den enkelte langsommere i denne forsøksbetingelsen.",
+    "limits": "Simulert situasjon og gruppens sammensetning avgrenser resultatet. Effekten kan variere med fare, relasjoner og situasjon; den beviser ikke generell likegyldighet.",
+    "quiz": {
+      "prompt": "Hvorfor bør man ikke slutte fra langsommere reaksjon til moralsk likegyldighet?",
+      "options": [
+        "Fordi ingen atferd kan observeres.",
+        "Fordi alle reagerer likt.",
+        "Fordi situasjon og opplevd ansvar kan påvirke atferden uten at holdningen er målt."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Atferd ble registrert.",
+        "Forsøket undersøkte variasjon.",
+        "Atferd og indre holdning må skilles empirisk."
+      ]
+    }
+  },
+  {
+    "id": "mischel1989",
+    "authors": "Walter Mischel, Yuichi Shoda og M. I. Rodriguez",
+    "year": 1989,
+    "title": "Delay of gratification in children",
+    "field": "Utviklingspsykologi",
+    "journal": "Science, 244(4907), 933–938",
+    "doi": "10.1126/science.2658056",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2658056/",
+    "verification": "Originalpublikasjonens sammendrag i PubMed",
+    "question": "Hvilke prosesser støtter utsatt behovstilfredsstillelse, og hvordan henger tidlige forskjeller sammen med senere utfall?",
+    "method": "Syntese av forskningsprogram med eksperimentelle venteoppgaver, kognitive strategier og longitudinelle sammenhenger.",
+    "finding": "Visse tidlige venteoppgaver hang sammen med senere kompetanseutfall; forskningsprogrammet identifiserte også strategier for selvregulering.",
+    "limits": "Sammenheng over tid dokumenterer ikke i seg selv kausal effekt av venting. Utvalg, familiesituasjon og tidlige ferdigheter kan påvirke sammenhengen. Se også Watts, Duncan og Quan (2018).",
+    "quiz": {
+      "prompt": "Hvorfor kan sammenhengen mellom ventetid og senere utfall ikke alene tolkes kausalt?",
+      "options": [
+        "Andre faktorer kan påvirke både ventetid og senere utfall.",
+        "Fordi longitudinelle data aldri kan undersøkes.",
+        "Fordi all selvregulering er identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en mulig konfundering.",
+        "Longitudinelle data er relevante, men krever design og antakelser.",
+        "Individuelle forskjeller kan forekomme."
+      ]
+    }
+  },
+  {
+    "id": "watts2018",
+    "authors": "Tyler W. Watts, Greg J. Duncan og Haonan Quan",
+    "year": 2018,
+    "title": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+    "field": "Utviklingspsykologi",
+    "journal": "Psychological Science, 29(7), 1159–1177",
+    "doi": "10.1177/0956797618761661",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/",
+    "verification": "Originalpublikasjonens sammendrag og tilgjengelig fulltekstside",
+    "question": "Hvor robuste er sammenhengene mellom tidlig ventetid og senere utfall ved et annet utvalg og flere kontrollvariabler?",
+    "method": "Konseptuell replikasjon med longitudinelle data og modeller som inkluderer bakgrunnsforhold, tidlige kognitive ferdigheter og hjemmemiljø.",
+    "finding": "Sammenhengen med senere prestasjon var svakere enn i tidligere studier og ble ytterligere redusert etter justering for bakgrunnsvariabler.",
+    "limits": "Konseptuell replikasjon er ikke identisk med originalprotokollen. Statistisk justering av observasjonsdata etablerer ikke automatisk kausalitet. Resultatet er ikke et bevis på at selvregulering er irrelevant.",
+    "quiz": {
+      "prompt": "Hva lærer den justerte analysen oss om tolkning av den opprinnelige sammenhengen?",
+      "options": [
+        "At alle opprinnelige funn var fabrikkert.",
+        "At sammenhengen kan være følsom for bakgrunnsfaktorer og modellvalg.",
+        "At alle tiltak for selvregulering er virkningsløse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Replikasjonsforskjeller dokumenterer ikke fabrikkering.",
+        "Dette er en avgrenset metodisk slutning.",
+        "Intervensjonseffekter krever egen evidens."
+      ]
+    }
+  },
+  {
+    "id": "ainsworth1970",
+    "authors": "Mary D. Salter Ainsworth og Silvia M. Bell",
+    "year": 1970,
+    "title": "Attachment, exploration, and separation: Illustrated by the behavior of one-year-olds in a strange situation",
+    "field": "Tilknytningspsykologi",
+    "journal": "Child Development, 41(1), 49–67",
+    "doi": "10.2307/1127388",
+    "source": "https://doi.org/10.2307/1127388",
+    "verification": "Bibliografisk post i PubMed (5490680), DOI og tilgjengelig sammendragsbeskrivelse kontrollert; fulltekst ikke gjennomgått",
+    "question": "Hvordan varierer ettåringers utforsking og nærhetssøking med omsorgspersonens nærvær, fravær og tilbakekomst?",
+    "method": "Strukturerte observasjoner i en fremmed situasjon med episoder som varierer omsorgspersonens og en fremmed voksens nærvær.",
+    "finding": "Gjenforeningsepisoder var forbundet med økt nærhetssøking og kontaktopprettholdende atferd. Utforsking og tilknytningsatferd må forstås i situasjonell sammenheng.",
+    "limits": "En strukturert observasjon er ikke alene et mål på hele omsorgsrelasjonen. Kulturell kontekst, måleprotokoll og andre observasjoner er relevante; funnene er ikke et individuelt diagnostisk verktøy.",
+    "quiz": {
+      "prompt": "Hvorfor er gjenforeningen relevant i en strukturert tilknytningsobservasjon?",
+      "options": [
+        "Den kan belyse hvordan barnet søker nærhet og kontakt etter separasjon.",
+        "Den beviser automatisk hvem som er den beste omsorgspersonen.",
+        "Den måler barnets fremtidige personlighet direkte."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Atferd i en definert situasjon gir avgrenset evidens.",
+        "En slik konklusjon krever langt bredere vurdering.",
+        "Observasjonen identifiserer ikke fremtidig personlighet."
+      ]
+    }
+  },
+  {
+    "id": "hazan1987",
+    "authors": "Cindy Hazan og Phillip R. Shaver",
+    "year": 1987,
+    "title": "Romantic love conceptualized as an attachment process",
+    "field": "Tilknytningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 52(3), 511–524",
+    "doi": "10.1037/0022-3514.52.3.511",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3572722/",
+    "verification": "Bibliografisk post og sammendragsopplysninger kontrollert; fulltekst ikke gjennomgått",
+    "question": "Kan tilknytningsteoretiske begreper bidra til å forstå voksnes romantiske relasjoner?",
+    "method": "Spørreskjemaundersøkelser av selvrapporterte tilknytningsmønstre og erfaringer med kjærlighetsrelasjoner.",
+    "finding": "Selvrapporterte tilknytningsmønstre hang sammen med ulike relasjonserfaringer. Artikkelen anvendte tilknytningsperspektivet på romantisk kjærlighet.",
+    "limits": "Selvrapport og korrelasjon identifiserer ikke årsaksretning eller uforanderlige personlighetstyper. Senere dimensjonale modeller og målinger må vurderes separat.",
+    "quiz": {
+      "prompt": "Hva kan sammenhenger mellom selvrapportert tilknytning og kjærlighetserfaringer ikke alene etablere?",
+      "options": [
+        "At relasjonserfaringer kan beskrives.",
+        "At tilknytningsmønsteret nødvendigvis er en uforanderlig årsak til alle relasjonsutfall.",
+        "At tilknytningsperspektivet kan undersøkes empirisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvrapport kan beskrive erfaringer.",
+        "Korrelasjon viser ikke nødvendig årsak eller uforanderlighet.",
+        "Spørreskjema kan inngå i empiriske studier."
+      ]
+    }
+  },
+  {
+    "id": "gross1998",
+    "authors": "James J. Gross",
+    "year": 1998,
+    "title": "Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology",
+    "field": "Emosjonspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 74(1), 224–237",
+    "doi": "10.1037/0022-3514.74.1.224",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9457784/",
+    "verification": "Originalpublikasjonens bibliografiske post og sammendragsopplysninger kontrollert",
+    "question": "Har kognitiv revurdering og undertrykking av emosjonsuttrykk ulike konsekvenser?",
+    "method": "Filmoppgave med instruksjoner om kognitiv revurdering, undertrykking av synlig emosjonsuttrykk eller ordinær filmvisning; flere responsmål.",
+    "finding": "Revurdering og undertrykking hadde forskjellige konsekvenser for følelsesopplevelse, uttrykk og fysiologisk respons.",
+    "limits": "En kort laboratorieoppgave fastslår ikke hvilken reguleringsstrategi som alltid er best. Situasjon, mål, kultur og langsiktige konsekvenser krever ytterligere evidens.",
+    "quiz": {
+      "prompt": "Hvorfor skiller studien mellom følelsesopplevelse og synlig uttrykk?",
+      "options": [
+        "De er alltid identiske.",
+        "Undertrykking fjerner nødvendigvis følelsen.",
+        "En strategi kan påvirke uttrykket annerledes enn selve opplevelsen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette er ulike responsdimensjoner.",
+        "Uttrykk og opplevelse kan endres forskjellig.",
+        "Skillet er sentralt for å vurdere reguleringsstrategier."
+      ]
+    }
+  },
+  {
+    "id": "mccrae1987",
+    "authors": "Robert R. McCrae og Paul T. Costa Jr.",
+    "year": 1987,
+    "title": "Validation of the five-factor model of personality across instruments and observers",
+    "field": "Personlighetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 52(1), 81–90",
+    "doi": "10.1037/0022-3514.52.1.81",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3820081/",
+    "verification": "Originalartikkelens sammendrag og DOI kontrollert",
+    "question": "Kan femfaktormodellen gjenfinnes på tvers av måleinstrumenter og observatører?",
+    "method": "Faktoranalyse av 738 medpersonvurderinger av 275 voksne, med sammenligning mot selvrapport.",
+    "finding": "Fem brede trekkdimensjoner ble gjenfunnet, og selvrapport og observatørvurderinger viste samsvar på alle fem, med varierende styrke.",
+    "limits": "Faktorstruktur beskriver samvariasjon, ikke nødvendigvis underliggende kausale mekanismer. Resultatet er ikke bevis for fem uforanderlige personlighetstyper.",
+    "quiz": {
+      "prompt": "Hva gir samsvar mellom selvrapport og observatørvurderinger særlig støtte til?",
+      "options": [
+        "Målemodellens konvergente validitet i det undersøkte utvalget.",
+        "At hvert trekk har én kjent biologisk årsak.",
+        "At alle observatører vurderer hver person identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Samsvar mellom målemetoder er relevant valideringsevidens.",
+        "Faktoranalysen etablerer ikke en biologisk årsak.",
+        "Samsvar betyr ikke perfekt enighet."
+      ]
+    }
+  },
+  {
+    "id": "deci1999",
+    "authors": "Edward L. Deci, Richard Koestner og Richard M. Ryan",
+    "year": 1999,
+    "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+    "field": "Motivasjonspsykologi",
+    "journal": "Psychological Bulletin, 125(6), 627–668",
+    "doi": "10.1037/0033-2909.125.6.627",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+    "verification": "Originalartikkelens sammendrag og bibliografi kontrollert i PubMed",
+    "question": "Hvordan påvirker ulike former for ytre belønning indre motivasjon?",
+    "method": "Metaanalyse av 128 eksperimentelle studier med ulike belønningsbetingelser og motivasjonsmål, blant annet frivillig videre aktivitet og selvrapportert interesse.",
+    "finding": "Flere former for forventede, betingede belønninger reduserte frivillig videre aktivitet, mens positiv tilbakemelding økte frivillig aktivitet og rapportert interesse i syntesen.",
+    "limits": "Belønningstype, opprinnelig interesse, alder, kontekst og operasjonalisering er viktige. Metaanalysen er ikke grunnlag for at all belønning skader all motivasjon; senere synteser og faglige innvendinger må undersøkes.",
+    "quiz": {
+      "prompt": "Hvorfor må belønningstype skilles når indre motivasjon vurderes?",
+      "options": [
+        "Fordi alle belønninger har samme virkning.",
+        "Fordi ulike belønninger og tilbakemeldinger kan ha forskjellige konsekvenser.",
+        "Fordi metaanalyser aldri kan sammenligne studier."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Syntesen fant forskjeller mellom betingelser.",
+        "Riktig: belønningens karakter og kontekst er viktig.",
+        "Sammenligning av studier er en sentral metaanalytisk oppgave."
+      ]
+    }
+  },
+  {
+    "id": "scoville1957",
+    "authors": "William B. Scoville og Brenda Milner",
+    "year": 1957,
+    "title": "Loss of recent memory after bilateral hippocampal lesions",
+    "field": "Nevropsykologi",
+    "journal": "Journal of Neurology, Neurosurgery & Psychiatry, 20(1), 11–21",
+    "doi": "10.1136/jnnp.20.1.11",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/13406589/",
+    "verification": "Bibliografi kontrollert i PubMed; funn kontrollert mot tidsskriftets retrospektive fagartikkel (2016). Ikke fulltekstgjennomgang.",
+    "question": "Hvilken betydning har mediale temporallappsstrukturer for hukommelse etter kirurgiske lesjoner?",
+    "method": "Kliniske kasus med nevropsykologiske observasjoner etter kirurgiske inngrep med ulik utbredelse i mediale temporallapper.",
+    "finding": "Omfattende bilaterale inngrep som berørte hippocampusregionen var forbundet med alvorlig og vedvarende hukommelsessvikt.",
+    "limits": "Lesjonene omfattet flere strukturer, og en klinisk kasusserie kan ikke isolere virkningen av hver struktur som i et kontrollert eksperiment. Funnene innebærer ikke at all hukommelse har ett enkelt anatomisk sete.",
+    "quiz": {
+      "prompt": "Hvorfor kan kasusserien ikke alene fastslå at hippocampus er eneste årsak til hukommelsessvikten?",
+      "options": [
+        "Inngrepene berørte flere strukturer, og skadens utbredelse varierte.",
+        "Nevropsykologiske observasjoner er alltid ugyldige.",
+        "Hukommelse er nødvendigvis uavhengig av hjernen."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Lesjonsutbredelse er sentral for anatomisk inferens.",
+        "Kliniske observasjoner kan gi verdifull evidens.",
+        "Dette strider mot forskningsgrunnlaget."
+      ]
+    }
+  },
+  {
+    "id": "owen2006",
+    "authors": "Adrian M. Owen, Martin R. Coleman, Melanie Boly, Matthew H. Davis, Steven Laureys og John D. Pickard",
+    "year": 2006,
+    "title": "Detecting awareness in the vegetative state",
+    "field": "Bevissthetsforskning",
+    "journal": "Science, 313(5792), 1402",
+    "doi": "10.1126/science.1130197",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16959998/",
+    "verification": "Bibliografisk post og DOI kontrollert; tolkningsgrunnlag supplert med Owens fagoversikt fra 2008 (PMID 18591475). Ikke fulltekstgjennomgang.",
+    "question": "Kan oppgaver med mental forestilling avdekke tegn på viljestyrt kognitiv aktivitet hos en pasient uten observerbar respons ved vanlig klinisk vurdering?",
+    "method": "Funksjonell MR under instruksjoner om ulike mentale forestillingsoppgaver hos én pasient, med sammenligning mot mønstre hos friske forsøkspersoner.",
+    "finding": "Oppgaverelaterte aktiveringsmønstre ga evidens som var forenlig med forståelse av instruksjoner og viljestyrt mental aktivitet i det aktuelle tilfellet.",
+    "limits": "Ett kasus fastslår ikke hvor utbredt fenomenet er. Fravær av påvist oppgaverelatert aktivitet er heller ikke alene bevis på fravær av bevissthet. Klinisk diagnostikk krever kvalifisert helhetsvurdering.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av et negativt resultat på en slik forestillingsoppgave?",
+      "options": [
+        "Det beviser at bevissthet mangler.",
+        "Det kan ha flere forklaringer, blant annet oppgaveforståelse, funksjonsnivå eller måling; fravær av bevissthet er ikke etablert.",
+        "Det viser at alle pasienter reagerer identisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Testens sensitivitet er begrenset.",
+        "Dette skiller et negativt måleresultat fra en konklusjon om bevissthet.",
+        "Individuelle forskjeller er viktige."
+      ]
+    }
+  },
+  {
+    "id": "simons1999",
+    "authors": "Daniel J. Simons og Christopher F. Chabris",
+    "year": 1999,
+    "title": "Gorillas in our midst: Sustained inattentional blindness for dynamic events",
+    "field": "Persepsjonspsykologi",
+    "journal": "Perception, 28(9), 1059–1074",
+    "doi": "10.1068/p281059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10694957/",
+    "verification": "Bibliografisk post og originalartikkelens sammendrag kontrollert i PubMed.",
+    "question": "Når kan en uventet hendelse i en dynamisk scene forbli ubemerket under en oppmerksomhetskrevende oppgave?",
+    "method": "Deltakere fulgte bestemte visuelle hendelser i en dynamisk scene mens en uventet hendelse ble introdusert. Oppgaven og egenskapene ved den uventede hendelsen ble variert.",
+    "finding": "Oppdagelse av den uventede hendelsen hang sammen med oppgavevanskelighet og hvor lik hendelsen var det deltakerne fulgte med på.",
+    "limits": "Ikke-rapportering fastslår ikke alle detaljer om ubevisst informasjonsbearbeiding. Resultatene avhenger av stimuli, instruksjoner og målemetode.",
+    "quiz": {
+      "prompt": "Hva viser oppmerksomhetsblindhet i denne typen oppgave?",
+      "options": [
+        "At synet alltid er feilfritt.",
+        "At alle uventede hendelser nødvendigvis oppdages.",
+        "At en synlig, uventet hendelse kan forbli ubemerket når oppmerksomheten er rettet mot noe annet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Synlig informasjon kan overses.",
+        "Studien viser nettopp at oppdagelse varierer.",
+        "Dette er en avgrenset tolkning av fenomenet."
+      ]
+    }
+  },
+  {
+    "id": "mcgurk1976",
+    "authors": "Harry McGurk og John MacDonald",
+    "year": 1976,
+    "title": "Hearing lips and seeing voices",
+    "field": "Språkpsykologi",
+    "journal": "Nature, 264(5588), 746–748",
+    "doi": "10.1038/264746a0",
+    "source": "https://www.nature.com/articles/264746a0",
+    "verification": "Bibliografi kontrollert mot Nature og PubMed (PMID 1012311); artikkelens sammendrag i bibliografisk database kontrollert.",
+    "question": "Kan visuell informasjon om munnbevegelser endre hvilken talelyd en lytter oppfatter?",
+    "method": "Audiovisuelle taleopptak der lyd og synlige munnbevegelser kan uttrykke ulike stavelser.",
+    "finding": "I visse inkongruente betingelser rapporterte lyttere en talelyd som avvek fra det auditive signalet, et eksempel på multisensorisk integrasjon i talepersepsjon.",
+    "limits": "Illusjonens styrke kan variere med person, stimulus, språk og forsøksoppsett. Den demonstrerer ikke at synet alltid overstyrer hørselen.",
+    "quiz": {
+      "prompt": "Hva støtter McGurk-effekten i bestemte audiovisuelle betingelser?",
+      "options": [
+        "Visuell taleinformasjon kan påvirke oppfattet talelyd.",
+        "Alle talelyder bestemmes utelukkende av syn.",
+        "Lyttere oppfatter alltid den fysiske lydstimulusen uendret."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Resultatet støtter multisensorisk talepersepsjon.",
+        "Hørsel er også sentral.",
+        "Effekten viser at oppfatning kan avvike fra lydsignal."
+      ]
+    }
+  },
+  {
+    "id": "draganski2004",
+    "authors": "Bogdan Draganski mfl.",
+    "year": 2004,
+    "title": "Changes in grey matter induced by training",
+    "field": "Nevroplastisitet",
+    "journal": "Nature, 427, 311–312",
+    "doi": "10.1038/427311a",
+    "source": "https://www.nature.com/articles/427311a",
+    "verification": "Bibliografi og originalpublikasjonens tilgjengelige sammendrag kontrollert mot Nature og PubMed (PMID 14737157).",
+    "question": "Er tilegnelse av en ny visuomotorisk ferdighet forbundet med målbare strukturelle endringer i hjernen?",
+    "method": "Strukturelle MR-målinger over tid i forbindelse med trening i sjonglering og en sammenligningsbetingelse.",
+    "finding": "Forskerne rapporterte forbigående, regionsspesifikke endringer i MR-baserte mål på grå substans i områder knyttet til kompleks visuell bevegelse.",
+    "limits": "MR-baserte mål identifiserer ikke direkte de cellulære prosessene bak endringene. Resultatet gir ikke grunnlag for å påstå generell intelligensøkning eller varig vekst i hele hjernen.",
+    "quiz": {
+      "prompt": "Hva kan en endring i et MR-basert mål på grå substans ikke alene fastslå?",
+      "options": [
+        "At et bildemål har endret seg.",
+        "Hvilken bestemt cellulær mekanisme som forårsaket endringen.",
+        "At treningen kan undersøkes med hjernemålinger."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er det målte fenomenet.",
+        "Bildemålet kan reflektere flere biologiske prosesser.",
+        "Designet undersøker nettopp trening og bildemål."
+      ]
+    }
+  },
+  {
+    "id": "smith1977",
+    "authors": "Mary L. Smith og Gene V. Glass",
+    "year": 1977,
+    "title": "Meta-analysis of psychotherapy outcome studies",
+    "field": "Psykoterapiforskning",
+    "journal": "American Psychologist, 32(9), 752–760",
+    "doi": "10.1037/0003-066X.32.9.752",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/921048/",
+    "verification": "Bibliografisk post i PubMed; DOI normalisert fra eldre dobbelskråstrekformat. Sammendragsnivå.",
+    "question": "Hva viser en kvantitativ syntese av undersøkelser av psykoterapi?",
+    "method": "Metaanalyse av kontrollerte studier av psykoterapi og rådgivning med standardisering av utfallsmål.",
+    "finding": "Syntesen rapporterte samlet bedre utfall for terapigrupper enn kontrollgrupper og illustrerte nytten av metaanalyse for behandlingsforskning.",
+    "limits": "Historiske behandlinger, kontrollbetingelser, studievariasjon og metodisk kvalitet begrenser direkte overføring til dagens praksis. Et samlet estimat er ikke en individuell behandlingsprognose.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å undersøke kontrollbetingelsene i en metaanalyse av terapi?",
+      "options": [
+        "Fordi sammenligningsgrunnlaget påvirker tolkningen av effektstørrelsen.",
+        "Fordi alle kontrollgrupper er identiske.",
+        "Fordi kontrollgrupper erstatter utfallsmåling."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekten er relativ til sammenligningsbetingelsen.",
+        "Kontrollbetingelser kan variere betydelig.",
+        "Utfall må fortsatt måles."
+      ]
+    }
+  },
+  {
+    "id": "cohen1991",
+    "authors": "Sheldon Cohen, David A. J. Tyrrell og Andrew P. Smith",
+    "year": 1991,
+    "title": "Psychological Stress and Susceptibility to the Common Cold",
+    "field": "Helsepsykologi",
+    "journal": "New England Journal of Medicine, 325(9), 606–612",
+    "doi": "10.1056/NEJM199108293250903",
+    "source": "https://www.nejm.org/doi/full/10.1056/nejm199108293250903/",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert.",
+    "question": "Er psykologisk stress forbundet med mottakelighet for forkjølelse etter kontrollert viruseksponering?",
+    "method": "Prospektiv undersøkelse med stressmåling før standardisert eksponering for luftveisvirus eller saltvann, og etterfølgende registrering av infeksjon og symptomer.",
+    "finding": "Høyere stressnivå var forbundet med større mottakelighet for forkjølelse i forsøket.",
+    "limits": "Stress ble målt, ikke tilfeldig tildelt. Designet reduserer variasjon i eksponering, men eliminerer ikke alle alternative forklaringer på stressrelaterte forskjeller.",
+    "quiz": {
+      "prompt": "Hvorfor etablerer kontrollert viruseksponering ikke alene en kausal effekt av stress?",
+      "options": [
+        "Fordi infeksjon ikke kan registreres.",
+        "Fordi stressnivået ikke ble randomisert.",
+        "Fordi alle deltakerne hadde samme stressnivå."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Infeksjon kan undersøkes empirisk.",
+        "Randomisering av eksponering er ikke randomisering av stress.",
+        "Stressnivåene varierte."
+      ]
+    }
+  },
+  {
+    "id": "kroenke2001",
+    "authors": "Kurt Kroenke, Robert L. Spitzer og Janet B. W. Williams",
+    "year": 2001,
+    "title": "The PHQ-9: Validity of a Brief Depression Severity Measure",
+    "field": "Klinisk psykologi",
+    "journal": "Journal of General Internal Medicine, 16(9), 606–613",
+    "doi": "10.1046/j.1525-1497.2001.016009606.x",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1495268/",
+    "verification": "Originalpublikasjonens sammendrag og bibliografi kontrollert i PubMed Central.",
+    "question": "Kan et kort selvrapporteringsinstrument gi pålitelig og valid informasjon om depressive symptomers alvorlighetsgrad?",
+    "method": "Valideringsundersøkelse med spørreskjemadata fra kliniske pasientutvalg, funksjonsmål og sammenligning med diagnostiske intervjuer i et delutvalg.",
+    "finding": "PHQ-9 viste støtte for reliabilitet og validitet som mål på depressive symptomer.",
+    "limits": "En symptomskår alene erstatter ikke klinisk vurdering. Måleegenskaper og terskler kan variere med utvalg og kontekst. Biblioteket gir ikke selvdiagnostikk.",
+    "quiz": {
+      "prompt": "Hva skiller et validert symptommål fra en fullstendig klinisk vurdering?",
+      "options": [
+        "De er alltid identiske.",
+        "En spørreskjemaskår gir sikker diagnose hos alle.",
+        "Symptomskåren er én informasjonskilde og må fortolkes i klinisk sammenheng."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Klinisk vurdering omfatter bredere informasjon.",
+        "Målefeil og alternative forklaringer forekommer.",
+        "Validitet betyr ikke feilfri individuell klassifikasjon."
+      ]
+    }
+  },
+  {
+    "id": "kessler2005",
+    "authors": "Ronald C. Kessler, Patricia Berglund, Olga Demler, Robert Jin, Kathleen R. Merikangas og Ellen E. Walters",
+    "year": 2005,
+    "title": "Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication",
+    "field": "Psykiatrisk epidemiologi",
+    "journal": "Archives of General Psychiatry, 62(6), 593–602",
+    "doi": "10.1001/archpsyc.62.6.593",
+    "source": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/208678",
+    "verification": "Originalpublikasjonens bibliografi og sammendragsopplysninger kontrollert hos JAMA; riktig DOI skilt fra erratum og lederartikkel.",
+    "question": "Hvordan fordeler livstidsprevalens og debutalder for utvalgte DSM-IV-lidelser seg i en amerikansk befolkningsundersøkelse?",
+    "method": "Representativ amerikansk intervjuundersøkelse med standardiserte diagnostiske intervjuer og retrospektive opplysninger om debutalder.",
+    "finding": "Studien viste at mange av de undersøkte lidelsene hadde relativt tidlig debut, med betydelig variasjon mellom lidelseskategorier.",
+    "limits": "Retrospektiv debutalder kan påvirkes av hukommelsesfeil. Estimatene gjelder historisk amerikansk kontekst og DSM-IV, ikke automatisk dagens norske befolkning eller andre diagnosesystemer.",
+    "quiz": {
+      "prompt": "Hvorfor bør amerikanske livstidsprevalenstall fra 2005 ikke brukes direkte som dagens norske tall?",
+      "options": [
+        "Befolkning, tidsperiode, målemetode og diagnostiske kriterier kan være forskjellige.",
+        "Prevalens måler alltid samme andel i alle land.",
+        "Et stort utvalg fjerner enhver kontekstforskjell."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Generaliserbarhet må vurderes eksplisitt.",
+        "Forekomst kan variere mellom kontekster.",
+        "Utvalgsstørrelse løser ikke overførbarhet alene."
+      ]
+    }
+  },
+  {
+    "id": "cuijpers2023",
+    "authors": "Pim Cuijpers, Clara Miguel, Mathias Harrer, Clara Y. Plessen, Marketa Ciharova, David D. Ebert og Eirini Karyotaki",
+    "year": 2023,
+    "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients",
+    "field": "Psykoterapiforskning",
+    "journal": "World Psychiatry, 22(1), 105–115",
+    "doi": "10.1002/wps.21069",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/wps.21069",
+    "verification": "Tidsskriftets bibliografi og PubMed-sammendrag (36640411) kontrollert.",
+    "question": "Hvordan sammenlignes kognitiv atferdsterapi for depresjon med kontrollbetingelser og andre behandlingsformer?",
+    "method": "Omfattende metaanalyse av 409 randomiserte studier med 52 702 deltakere og flere sammenligningsbetingelser.",
+    "finding": "Syntesen fant støtte for kognitiv atferdsterapi sammenlignet med kontrollbetingelser. Sammenligninger med andre aktive behandlinger må fortolkes separat.",
+    "limits": "Heterogenitet, risiko for skjevhet, sammenligningsbetingelser og oppfølgingstid påvirker tolkningen. Gjennomsnittlige gruppeeffekter er ikke individuelle behandlingsanbefalinger.",
+    "quiz": {
+      "prompt": "Hvorfor må sammenligning med kontrollbetingelser skilles fra sammenligning med annen aktiv behandling?",
+      "options": [
+        "De gir alltid identisk effektstørrelse.",
+        "De besvarer forskjellige forskningsspørsmål om relativ effekt.",
+        "Aktive behandlinger kan ikke undersøkes i randomiserte studier."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Effektstørrelsen avhenger av sammenligningen.",
+        "Riktig: referansebetingelsen definerer kontrasten.",
+        "Aktive behandlinger kan sammenlignes eksperimentelt."
+      ]
+    }
+  },
+  {
+    "id": "karasek1979",
+    "authors": "Robert A. Karasek Jr.",
+    "year": 1979,
+    "title": "Job Demands, Job Decision Latitude, and Mental Strain: Implications for Job Redesign",
+    "field": "Arbeidspsykologi",
+    "journal": "Administrative Science Quarterly, 24(2), 285–308",
+    "doi": "10.2307/2392498",
+    "source": "https://eric.ed.gov/?id=EJ201358",
+    "verification": "ERIC-sammendrag og EBSCO-bibliografisk DOI-post kontrollert; fulltekst ikke gjennomgått.",
+    "question": "Hvordan henger arbeidskrav og mulighet for å påvirke egne arbeidsbeslutninger sammen med psykisk belastning?",
+    "method": "Analyse av nasjonale spørreundersøkelsesdata fra Sverige og USA; sammenstilling av arbeidskrav, beslutningsrom og belastningsmål.",
+    "finding": "Kombinasjonen av krevende arbeid og begrenset beslutningsrom var forbundet med høyere psykisk belastning og jobbmisnøye.",
+    "limits": "Observasjonsdata kan ikke alene etablere effekten av å endre en arbeidsplass. Måling, yrke, seleksjon og historisk kontekst må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan man ikke slutte direkte fra sammenhengen mellom beslutningsrom og belastning?",
+      "options": [
+        "At en konkret omorganisering nødvendigvis vil redusere belastning med en bestemt størrelse.",
+        "At arbeidsforhold kan undersøkes empirisk.",
+        "At jobbkrav og beslutningsrom kan behandles som ulike begreper."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Intervensjonseffekten krever ytterligere design og evidens.",
+        "Arbeidsforhold kan måles.",
+        "Begrepene har ulike roller i modellen."
+      ]
+    }
+  },
+  {
+    "id": "edmondson1999",
+    "authors": "Amy C. Edmondson",
+    "year": 1999,
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "field": "Organisasjonspsykologi",
+    "journal": "Administrative Science Quarterly, 44(2), 350–383",
+    "doi": "10.2307/2666999",
+    "source": "https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f",
+    "verification": "Harvard-repositoriets sammendrag og tidsskriftets DOI-post kontrollert.",
+    "question": "Hvordan henger teamets psykologiske trygghet sammen med læringsatferd?",
+    "method": "Feltundersøkelse av 51 arbeidslag i én industribedrift med mål på teamforhold, læringsatferd og prestasjon.",
+    "finding": "Psykologisk trygghet var forbundet med læringsatferd, også når tro på teamets effektivitet ble tatt med i analysen.",
+    "limits": "Feltstudien gir kontekstavhengig evidens. Trygghet for mellommenneskelig risikotaking betyr ikke fravær av faglige krav eller konflikt; kausalitet krever ytterligere støtte.",
+    "quiz": {
+      "prompt": "Hva er en relevant indikator på psykologisk trygghet i et team?",
+      "options": [
+        "At alle alltid er enige.",
+        "At medlemmer opplever at de kan stille spørsmål og erkjenne feil uten urimelig sosial risiko.",
+        "At prestasjonskravene er fjernet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enighet er ikke definisjonen av trygghet.",
+        "Dette uttrykker mellommenneskelig risikotaking.",
+        "Trygghet og faglige krav kan sameksistere."
+      ]
+    }
+  },
+  {
+    "id": "latane1979",
+    "authors": "Bibb Latané, Kipling Williams og Stephen Harkins",
+    "year": 1979,
+    "title": "Many hands make light the work: The causes and consequences of social loafing",
+    "field": "Gruppepsykologi",
+    "journal": "Journal of Personality and Social Psychology, 37(6), 822–832",
+    "doi": "10.1037/0022-3514.37.6.822",
+    "source": "https://openurl.ebsco.com/contentitem/pdh%3A1980-30335-001",
+    "verification": "Bibliografisk post og tilgjengelig sammendragsinformasjon kontrollert; fulltekst ikke gjennomgått.",
+    "question": "Hvordan påvirker kollektiv oppgaveløsning den enkeltes innsats?",
+    "method": "To eksperimenter med totalt 84 studenter i klappe- og ropeoppgaver, med betingelser som gjorde det mulig å undersøke individuell innsats i grupper.",
+    "finding": "Den individuelle innsatsen kunne avta ved kollektiv oppgaveløsning sammenlignet med individuell utførelse.",
+    "limits": "Enkle laboratorieoppgaver kan ikke representere alle former for samarbeid. Koordineringstap og motivasjonstap må skilles, og oppgavens mening og individuelle ansvar kan ha betydning.",
+    "quiz": {
+      "prompt": "Hva skiller sosial loffing fra koordineringstap?",
+      "options": [
+        "Begge betyr nødvendigvis at gruppemedlemmene er late.",
+        "Koordineringstap er et mål på personlighet.",
+        "Sosial loffing gjelder redusert individuell innsats, mens koordineringstap kan oppstå selv ved uendret innsats."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Gruppen kan ha flere årsaker til prestasjonstap.",
+        "Det gjelder samordning av bidrag.",
+        "Skillet gjør mekanismene empirisk prøvbare."
+      ]
+    }
+  },
+  {
+    "id": "tajfel1971",
+    "authors": "Henri Tajfel, Michael G. Billig, Robert P. Bundy og Claude Flament",
+    "year": 1971,
+    "title": "Social categorization and intergroup behaviour",
+    "field": "Sosial identitet",
+    "journal": "European Journal of Social Psychology, 1(2), 149–178",
+    "doi": "10.1002/ejsp.2420010202",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.2420010202",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert.",
+    "question": "Kan enkel gruppekategorisering påvirke fordeling av belønninger uten etablert fiendtlighet?",
+    "method": "Eksperimenter der deltakerne ble kategorisert i grupper og fordelte belønninger mellom medlemmer av egen og annen gruppe.",
+    "finding": "Forsøkene viste favorisering av egen gruppe selv ved relativt trivielle gruppeinndelinger.",
+    "limits": "Fordelingsoppgaven må ikke likestilles med alle former for diskriminering eller sosial identitet. Gruppefavorisering betyr ikke nødvendigvis aktiv fiendtlighet.",
+    "quiz": {
+      "prompt": "Hva viser en favorisering av egen gruppe i minimalgruppeforsøket?",
+      "options": [
+        "At enkel kategorisering under bestemte betingelser kan påvirke ressursfordeling.",
+        "At alle mennesker alltid diskriminerer andre grupper.",
+        "At fiendtlighet er en nødvendig forutsetning for enhver gruppefavorisering."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en avgrenset slutning fra designet.",
+        "Universell generalisering følger ikke.",
+        "Forsøket undersøker nettopp kategorisering uten etablert fiendtlighet."
+      ]
+    }
+  },
+  {
+    "id": "markus1991",
+    "authors": "Hazel Rose Markus og Shinobu Kitayama",
+    "year": 1991,
+    "title": "Culture and the self: Implications for cognition, emotion, and motivation",
+    "field": "Kulturpsykologi",
+    "journal": "Psychological Review, 98(2), 224–253",
+    "doi": "10.1037/0033-295X.98.2.224",
+    "source": "https://eric.ed.gov/?id=EJ495676",
+    "verification": "ERIC-bibliografi og EBSCO DOI-post med sammendragsbeskrivelse kontrollert.",
+    "question": "Hvordan kan kulturelt formede selvforståelser bidra til variasjon i kognisjon, emosjoner og motivasjon?",
+    "method": "Teoretisk oversiktsartikkel som utvikler uavhengige og gjensidig avhengige selvforståelser og drøfter relevant empirisk litteratur.",
+    "finding": "Artikkelen foreslår at ulike selvforståelser har betydning for psykologiske prosesser, og utfordrer antakelser om kulturuniverselle mønstre.",
+    "limits": "Teoretisk syntese, ikke ett enkelt kontrollert eksperiment. Innenkulturell variasjon, måleekvivalens og kontekst må undersøkes; nasjonalitet er ikke en sikker indikator på en persons selvforståelse.",
+    "quiz": {
+      "prompt": "Hvordan bør skillet mellom uavhengig og gjensidig avhengig selvforståelse brukes empirisk?",
+      "options": [
+        "Som en fast klassifikasjon av alle personer etter nasjonalitet.",
+        "Som teoretiske dimensjoner som må undersøkes med relevante mål og kontekst.",
+        "Som bevis på at alle psykologiske prosesser er forskjellige på tvers av kulturer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Det ville ignorere individuell og innenkulturell variasjon.",
+        "Begrepene kan gi prøvbare hypoteser uten stereotype antakelser.",
+        "Artikkelen etablerer ikke universell forskjell."
+      ]
+    }
+  },
+  {
+    "id": "greene2001",
+    "authors": "Joshua D. Greene, R. Brian Sommerville, Leigh E. Nystrom, John M. Darley og Jonathan D. Cohen",
+    "year": 2001,
+    "title": "An fMRI investigation of emotional engagement in moral judgment",
+    "field": "Moralpsykologi",
+    "journal": "Science, 293(5537), 2105–2108",
+    "doi": "10.1126/science.1062872",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11557895/",
+    "verification": "PubMed-sammendrag og institusjonell bibliografisk post; ikke fulltekstgjennomgått.",
+    "question": "Hvordan varierer emosjonelt engasjement og hjerneaktivitet mellom ulike typer moralske dilemmaer?",
+    "method": "To fMRI-studier med hypotetiske moralske dilemmaer som varierer blant annet graden av personlig involvering.",
+    "finding": "Ulike typer dilemmaer var forbundet med forskjellige aktiveringsmønstre og responsmønstre, forenlig med at emosjonelle prosesser kan ha betydning for moralske vurderinger.",
+    "limits": "fMRI måler indirekte nevral aktivitet; aktiveringsforskjeller etablerer ikke alene årsaksmekanismer eller hvilke moralske valg som er riktige. Dilemmaenes konstruksjon og generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hva kan forskjeller i fMRI-aktivitet under moralske dilemmaer ikke alene avgjøre?",
+      "options": [
+        "Hvilken moralsk vurdering som normativt er riktig.",
+        "Om registrerte aktiveringsmønstre varierer mellom betingelser.",
+        "Om deltakerne har fått ulike dilemmaer."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Deskriptiv hjerneforskning avgjør ikke normative spørsmål.",
+        "Dette kan undersøkes i designet.",
+        "Dilemmavariasjon inngår i forsøket."
+      ]
+    }
+  },
+  {
+    "id": "singer2004",
+    "authors": "Tania Singer, Ben Seymour, John O'Doherty, Holger Kaube, Raymond J. Dolan og Chris D. Frith",
+    "year": 2004,
+    "title": "Empathy for pain involves the affective but not sensory components of pain",
+    "field": "Empatiforskning",
+    "journal": "Science, 303(5661), 1157–1162",
+    "doi": "10.1126/science.1093535",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14976305/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke deler av hjernens smerterelaterte respons overlapper når man selv opplever smerte og når en nær person har smerte?",
+    "method": "fMRI-sammenligning av egen smertestimulering og signaler om at en nærstående mottok tilsvarende stimulering.",
+    "finding": "Overlapp ble funnet i blant annet fremre insula og fremre cingulate cortex, mens flere områder knyttet til sensorisk smertebearbeiding var mer spesifikke for egen smerte.",
+    "limits": "Nevral overlapping betyr ikke identisk subjektiv opplevelse. Én oppgave med nærstående personer dekker ikke alle former for empati, og aktiveringsmønstre alene identifiserer ikke en kausal mekanisme.",
+    "quiz": {
+      "prompt": "Hva er den mest avgrensede tolkningen av overlappende hjerneaktivitet?",
+      "options": [
+        "At man alltid føler nøyaktig samme smerte som en annen.",
+        "At enkelte prosesser kan være felles ved egen og andres smerte i denne oppgaven.",
+        "At alle empatiske handlinger krever identiske aktiveringsmønstre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Identisk subjektiv opplevelse følger ikke.",
+        "Dette samsvarer med det avgrensede funnet.",
+        "Empati er bredere enn denne oppgaven."
+      ]
+    }
+  },
+  {
+    "id": "batson1981",
+    "authors": "C. Daniel Batson, Bruce D. Duncan, Paula Ackerman, Terese Buckley og Kimberly Birch",
+    "year": 1981,
+    "title": "Is empathic emotion a source of altruistic motivation?",
+    "field": "Altruismeforskning",
+    "journal": "Journal of Personality and Social Psychology, 40(2), 290–302",
+    "doi": "10.1037/0022-3514.40.2.290",
+    "source": "https://doi.org/10.1037/0022-3514.40.2.290",
+    "verification": "PsycINFO-bibliografi og sammendrag via EBSCO kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan empatisk bekymring motivere hjelp også når man enkelt kan unngå å være vitne til andres ubehag?",
+    "method": "To eksperimenter varierte empatisk engasjement og hvor enkelt det var å forlate situasjonen uten å hjelpe.",
+    "finding": "Ved høy empati ble hjelp gitt også når det var lett å forlate situasjonen, et mønster som støttet empati-altruisme-hypotesen.",
+    "limits": "Hjelpeatferd er et indirekte mål på motivasjon. Alternative egoistiske forklaringer og generalisering utover forsøksutvalget må vurderes; et eksperiment avgjør ikke alle spørsmål om altruisme.",
+    "quiz": {
+      "prompt": "Hvorfor var muligheten til å forlate situasjonen viktig i forsøket?",
+      "options": [
+        "Den gjorde alle hjelpevalg identiske.",
+        "Den målte deltakernes moralske verdi.",
+        "Den ga en måte å skille prediksjoner om hjelp motivert av egen lettelse fra hjelp rettet mot andres velferd."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Betingelsene var ment å gi ulike prediksjoner.",
+        "Studien gir ikke grunnlag for moralsk rangering av personer.",
+        "Dette er den sentrale metodiske kontrasten."
+      ]
+    }
+  },
+  {
+    "id": "guth1982",
+    "authors": "Werner Güth, Rolf Schmittberger og Bernd Schwarze",
+    "year": 1982,
+    "title": "An experimental analysis of ultimatum bargaining",
+    "field": "Rettferdighetspsykologi",
+    "journal": "Journal of Economic Behavior & Organization, 3(4), 367–388",
+    "doi": "10.1016/0167-2681(82)90011-7",
+    "source": "https://ideas.repec.org/a/eee/jeborg/v3y1982i4p367-388.html",
+    "verification": "RePEc-bibliografi, DOI-post og tilgjengelig artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan oppfører mennesker seg i en forhandlingssituasjon der den ene kan avvise en foreslått fordeling?",
+    "method": "Laboratorieeksperimenter med ultimatumforhandling: én foreslår en fordeling, den andre aksepterer eller avviser; avvisning gir ingen utbetaling.",
+    "finding": "Atferd i forsøket avvek fra en enkel modell der deltakerne bare maksimerer egen umiddelbar pengebelønning.",
+    "limits": "Avvik kan skyldes flere mekanismer, inkludert rettferdighetsnormer, forventninger og strategisk atferd. Spillet må ikke likestilles med alle virkelige fordelingssituasjoner.",
+    "quiz": {
+      "prompt": "Hva kan avvisning av et positivt, skjevt tilbud vise i ultimatumspillet?",
+      "options": [
+        "At valget ikke nødvendigvis maksimerer egen umiddelbar pengebelønning.",
+        "At rettferdighet er den eneste mulige motivasjonen.",
+        "At alle mennesker avviser samme tilbud."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Avvisning kan koste respondenten penger.",
+        "Flere motiver kan forklare avvisning.",
+        "Atferd varierer mellom personer og situasjoner."
+      ]
+    }
+  },
+  {
+    "id": "jost2003",
+    "authors": "John T. Jost, Jack Glaser, Arie W. Kruglanski og Frank J. Sulloway",
+    "year": 2003,
+    "title": "Political conservatism as motivated social cognition",
+    "field": "Politisk psykologi",
+    "journal": "Psychological Bulletin, 129(3), 339–375",
+    "doi": "10.1037/0033-2909.129.3.339",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12784934/",
+    "verification": "PubMed-bibliografi og sammendrag samt Stanford-repositorium kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger psykologiske disposisjoner og motivasjon for å håndtere usikkerhet og trussel sammen med politisk konservatisme i den undersøkte litteraturen?",
+    "method": "Teoretisk syntese og metaanalyse av 88 utvalg fra 12 land, totalt 22 818 observasjoner.",
+    "finding": "Flere mål knyttet til blant annet åpenhet, behov for orden og toleranse for usikkerhet viste statistiske sammenhenger med konservatisme i det undersøkte materialet.",
+    "limits": "Sammenhengene etablerer ikke årsaksretning, individuell klassifikasjon eller moralsk verdi. Ideologibegreper, kontekster og mål varierer; nyere forskning og alternative modeller, også om motivasjon på tvers av ideologier, må vurderes separat.",
+    "quiz": {
+      "prompt": "Hvordan bør en gruppekorrelasjon mellom psykologiske trekk og politiske holdninger tolkes?",
+      "options": [
+        "Som en sikker personlighetstest for alle med samme politiske syn.",
+        "Som et statistisk mønster i det undersøkte materialet, med usikkerhet og individuelle forskjeller.",
+        "Som bevis på at ett politisk standpunkt er moralsk bedre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gruppekorrelasjoner avgjør ikke enkeltpersoners trekk.",
+        "Dette respekterer evidensens nivå og kontekst.",
+        "Deskriptive funn avgjør ikke normative spørsmål."
+      ]
+    }
+  },
+  {
+    "id": "vos2015",
+    "authors": "Joël Vos, Meghan Craig og Mick Cooper",
+    "year": 2015,
+    "title": "Existential therapies: A meta-analysis of their effects on psychological outcomes",
+    "field": "Eksistensiell psykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 83(1), 115–128",
+    "doi": "10.1037/a0037167",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25045907/",
+    "verification": "PubMed-bibliografi og tilgjengelige sammendragsopplysninger; ikke fulltekstgjennomgått.",
+    "question": "Hvilken empirisk støtte finnes for ulike eksistensielt orienterte terapiformer?",
+    "method": "Metaanalyse av psykologiske intervensjoner som tar utgangspunkt i eksistensielle temaer hos voksne; ulike terapiformer og utfall vurderes separat.",
+    "finding": "Syntesen rapporterte forskjeller i resultater mellom terapiformene; meningsorienterte intervensjoner viste lovende resultater på enkelte utfall.",
+    "limits": "Intervensjoner og kontrollbetingelser varierer. Samlede effekter kan ikke overføres til enhver eksistensiell terapi eller enkeltperson. Studiekvalitet og oppfølgingstid må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å skille mellom ulike eksistensielle terapiformer i en metaanalyse?",
+      "options": [
+        "Fordi deres innhold, mål og effektgrunnlag kan være forskjellige.",
+        "Fordi alle eksistensielle terapier har identiske effekter.",
+        "Fordi en filosofisk teori i seg selv er et randomisert forsøk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Separate estimater kan gi mer presis evidens.",
+        "Lik effekt kan ikke forutsettes.",
+        "Empiriske intervensjonsstudier er noe annet enn filosofisk argumentasjon."
+      ]
+    }
+  },
+  {
+    "id": "seligman2005",
+    "authors": "Martin E. P. Seligman, Tracy A. Steen, Nansook Park og Christopher Peterson",
+    "year": 2005,
+    "title": "Positive psychology progress: Empirical validation of interventions",
+    "field": "Positiv psykologi",
+    "journal": "American Psychologist, 60(5), 410–421",
+    "doi": "10.1037/0003-066X.60.5.410",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16045394/",
+    "verification": "PubMed-bibliografi og originalartikkelens sammendrag kontrollert; replikeringsoversikt i FORRT viser blandede resultater.",
+    "question": "Kan korte psykologiske øvelser forbedre selvrapportert velvære?",
+    "method": "Randomisert nettstudie med fem aktive øvelser og én kontrolløvelse, med måling av lykke og depressive symptomer over tid; artikkelen drøfter også fagfeltets utvikling.",
+    "finding": "Forfatterne rapporterte mer vedvarende forbedring på de undersøkte velværemålene for enkelte øvelser.",
+    "limits": "Selvrekruttert nettutvalg, selvrapport, frafall og variasjon i etterlevelse kan påvirke tolkningen. Senere replikasjoner gir blandede resultater. Studien erstatter ikke klinisk behandling.",
+    "quiz": {
+      "prompt": "Hva er en viktig begrensning ved en randomisert nettstudie med selvrekrutterte deltakere?",
+      "options": [
+        "Randomisering garanterer representativitet i hele befolkningen.",
+        "Randomisering styrker intern sammenligning, men utvalget kan begrense generaliserbarhet.",
+        "Selvrapport kan aldri brukes i psykologi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Randomisering av betingelse er ikke tilfeldig befolkningsutvalg.",
+        "Intern validitet og generaliserbarhet må vurderes separat.",
+        "Selvrapport kan være informativt med passende validering."
+      ]
+    }
+  },
+  {
+    "id": "diener1985",
+    "authors": "Ed Diener, Robert A. Emmons, Randy J. Larsen og Sharon Griffin",
+    "year": 1985,
+    "title": "The Satisfaction With Life Scale",
+    "field": "Livstilfredshetsforskning",
+    "journal": "Journal of Personality Assessment, 49(1), 71–75",
+    "doi": "10.1207/s15327752jpa4901_13",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16367493/",
+    "verification": "PubMed og tidsskriftets bibliografi samt sammendrag kontrollert.",
+    "question": "Hvordan kan en generell, kognitiv vurdering av egen livstilfredshet måles?",
+    "method": "Utvikling og psykometrisk validering av en kort skala for global livstilfredshet, med reliabilitetsundersøkelser og sammenligning med beslektede mål.",
+    "finding": "Skalaen viste god intern konsistens og stabilitet i de undersøkte utvalgene og meningsfulle sammenhenger med andre velværemål.",
+    "limits": "Global livstilfredshet er ikke identisk med positiv affekt, ensomhet eller psykisk helse. Kulturell måleekvivalens og kontekst må vurderes ved nye anvendelser.",
+    "quiz": {
+      "prompt": "Hvilket konstrukt er SWLS primært utviklet for å måle?",
+      "options": [
+        "Hyppigheten av alle positive følelser.",
+        "Fravær av psykiske lidelser.",
+        "En overordnet vurdering av tilfredshet med eget liv."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Affekt er en beslektet, men separat dimensjon.",
+        "Skalaen er ikke et diagnostisk instrument.",
+        "Dette er skalaens spesifiserte konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "steger2006",
+    "authors": "Michael F. Steger, Patricia Frazier, Shigehiro Oishi og Matthew Kaler",
+    "year": 2006,
+    "title": "The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life",
+    "field": "Meningsforskning",
+    "journal": "Journal of Counseling Psychology, 53(1), 80–93",
+    "doi": "10.1037/0022-0167.53.1.80",
+    "source": "https://ppc.sas.upenn.edu/node/213",
+    "verification": "APA-bibliografisk DOI-post, universitetsregister og tilgjengelige sammendragsopplysninger kontrollert.",
+    "question": "Kan opplevelsen av mening og aktiv søken etter mening måles som forskjellige dimensjoner?",
+    "method": "Tre valideringsstudier av et spørreskjema med ti ledd, med analyse av faktorstruktur, reliabilitet og sammenhenger med andre mål.",
+    "finding": "Resultatene støttet to målbare dimensjoner: opplevd mening og søken etter mening, med tilfredsstillende psykometriske egenskaper i undersøkte utvalg.",
+    "limits": "Selvrapportert mening er ikke en objektiv vurdering av et livs verdi. Faktorstruktur og sammenhenger må undersøkes i nye språk og populasjoner; søken er ikke nødvendigvis tegn på mistrivsel.",
+    "quiz": {
+      "prompt": "Hvorfor skille mellom opplevd mening og søken etter mening?",
+      "options": [
+        "De kan variere uavhengig av hverandre og ha ulike sammenhenger med andre mål.",
+        "De er nødvendigvis motpoler på én skala.",
+        "Søken etter mening er i seg selv en diagnose."
+      ],
+      "correct": 0,
+      "feedback": [
+        "To dimensjoner kan gi mer presis beskrivelse.",
+        "Høy verdi på én dimensjon tvinger ikke fram lav verdi på den andre.",
+        "Skalaen etablerer ikke diagnoser."
+      ]
+    }
+  },
+  {
+    "id": "bonanno2004",
+    "authors": "George A. Bonanno",
+    "year": 2004,
+    "title": "Loss, trauma, and human resilience: Have we underestimated the human capacity to thrive after extremely aversive events?",
+    "field": "Resiliensforskning",
+    "journal": "American Psychologist, 59(1), 20–28",
+    "doi": "10.1037/0003-066X.59.1.20",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14736317/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; oversiktsartikkel, ikke ny enkeltstudie.",
+    "question": "Er vedvarende relativt god fungering etter tap eller potensielt traumatiske hendelser mer vanlig enn tidligere kliniske beskrivelser antydet?",
+    "method": "Teoretisk og empirisk oversiktsartikkel om variasjon i tilpasning etter belastende hendelser og begrensninger ved å generalisere fra kliniske utvalg.",
+    "finding": "Artikkelen argumenterer for at mange opprettholder relativt stabil fungering etter belastende hendelser, og skiller resiliens fra gradvis bedring etter større funksjonsfall.",
+    "limits": "Resiliens avhenger av definisjon, målinger og observasjonstidspunkt. Ulike forløp er mulige, og gruppebeskrivelser kan ikke brukes til å forutsi en enkeltpersons sorg eller behov for hjelp.",
+    "quiz": {
+      "prompt": "Hvorfor kan studier av behandlingssøkende personer undervurdere forekomsten av resiliens i befolkningen?",
+      "options": [
+        "Fordi personer som søker behandling aldri opplever bedring.",
+        "Fordi utvalget kan være selektert mot personer med større belastning eller hjelpebehov.",
+        "Fordi tap aldri påvirker fungering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Mange behandlingsforløp kan innebære bedring.",
+        "Seleksjon kan begrense representativiteten.",
+        "Belastning kan påvirke personer på ulike måter."
+      ]
+    }
+  },
+  {
+    "id": "amabile1982",
+    "authors": "Teresa M. Amabile",
+    "year": 1982,
+    "title": "Social psychology of creativity: A consensual assessment technique",
+    "field": "Kreativitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 43(5), 997–1013",
+    "doi": "10.1037/0022-3514.43.5.997",
+    "source": "https://doi.org/10.1037/0022-3514.43.5.997",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan kreativiteten i et produkt vurderes systematisk uten én uttømmende objektiv definisjon?",
+    "method": "Åtte metodestudier med elever og studenter innen kunstneriske og språklige oppgaver. Uavhengige vurderinger av kreative produkter danner grunnlag for en konsensusbasert målemetode.",
+    "finding": "Studiene ga støtte til at relevante bedømmere kan oppnå tilfredsstillende samsvar ved vurdering av kreativitet i bestemte oppgaver.",
+    "limits": "Samsvar mellom bedømmere er ikke i seg selv bevis på universell validitet. Bedømmerkompetanse, oppgavens domene og kulturelle normer kan påvirke vurderingene.",
+    "quiz": {
+      "prompt": "Hva er en sentral forutsetning for konsensusbasert vurdering av kreative produkter?",
+      "options": [
+        "Uavhengige bedømmere med relevant domenekompetanse.",
+        "At alle produkter har samme form.",
+        "At én bedømmer kjenner forsøksbetingelsene og bestemmer fasiten."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gir grunnlag for meningsfull vurdering av bedømmersamsvar.",
+        "Variasjon i produktene er relevant for målingen.",
+        "Én vurderer alene gir ikke konsensus, og kjennskap til betingelser kan gi skjevhet."
+      ]
+    }
+  },
+  {
+    "id": "deary2007",
+    "authors": "Ian J. Deary, Steve Strand, Pauline Smith og Cres Fernandes",
+    "year": 2007,
+    "title": "Intelligence and educational achievement",
+    "field": "Intelligensforskning",
+    "journal": "Intelligence, 35(1), 13–21",
+    "doi": "10.1016/j.intell.2006.02.001",
+    "source": "https://www.research.ed.ac.uk/en/publications/intelligence-and-educational-achievement/",
+    "verification": "Tidsskriftets sammendrag og University of Edinburghs bibliografi kontrollert.",
+    "question": "Hvordan henger kognitive evnemål ved 11 års alder sammen med senere skoleprestasjoner?",
+    "method": "Prospektiv femårig longitudinell undersøkelse av over 70 000 engelske skolebarn, med evnetester ved 11 år og nasjonale eksamensresultater ved 16 år.",
+    "finding": "De latente målene for generell kognitiv evne og skoleprestasjon hadde en korrelasjon på 0,81. Sammenhengene varierte mellom skolefag.",
+    "limits": "Korrelasjonen mellom latente variabler er ikke en individuell prognose eller en årsakseffekt. Undervisning, ressurser, motivasjon og andre forhold kan også bidra til prestasjoner.",
+    "quiz": {
+      "prompt": "Hvordan bør korrelasjonen på 0,81 i denne undersøkelsen tolkes?",
+      "options": [
+        "Som bevis på at skoleprestasjon er uforanderlig.",
+        "Som en sterk statistisk sammenheng mellom de spesifiserte latente målene i utvalget.",
+        "Som at 81 prosent av elevene får samme karakter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien etablerer ikke uforanderlighet.",
+        "Korrekt: sammenheng må skilles fra kausalitet og individuell prediksjon.",
+        "En korrelasjon er ikke en prosentandel elever."
+      ]
+    }
+  },
+  {
+    "id": "gick1980",
+    "authors": "Mary L. Gick og Keith J. Holyoak",
+    "year": 1980,
+    "title": "Analogical problem solving",
+    "field": "Problemløsningspsykologi",
+    "journal": "Cognitive Psychology, 12(3), 306–355",
+    "doi": "10.1016/0010-0285(80)90013-4",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/0010028580900134",
+    "verification": "Originalartikkelens tidsskriftpost og sammendrag kontrollert.",
+    "question": "Hvordan kan en løsning fra ett problemområde overføres til et strukturelt lignende problem i et annet område?",
+    "method": "Fem eksperimenter undersøkte overføring fra en fortelling med en løsningsstruktur til en medisinsk problemoppgave, med variasjon i blant annet hint og analogiens likhet.",
+    "finding": "Deltakere kunne bruke den tidligere løsningens struktur i et nytt problem, særlig når de fikk et hint om analogien. Overføring var følsom for strukturelle forskjeller.",
+    "limits": "Oppgavene er avgrensede og konstruerte. Suksess med hint er ikke det samme som spontan overføring i hverdagen, og resultatet alene identifiserer ikke alle kognitive mekanismer.",
+    "quiz": {
+      "prompt": "Hvorfor er forskjellen mellom spontan og hintstøttet analogisk overføring viktig?",
+      "options": [
+        "Fordi et hint gjør alle problemene identiske.",
+        "Fordi analogier bare handler om overflatelikhet.",
+        "Fordi tilgang til relevant kunnskap ikke nødvendigvis betyr at man spontant gjenkjenner når den kan brukes."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Et hint endrer tilgang til en mulig løsning, ikke problemets identitet.",
+        "Underliggende struktur kan være viktigere enn overflate.",
+        "Dette skiller tilgjengelig kunnskap fra spontan anvendelse."
+      ]
+    }
+  },
+  {
+    "id": "koriat1997",
+    "authors": "Asher Koriat",
+    "year": 1997,
+    "title": "Monitoring one's own knowledge during study: A cue-utilization approach to judgments of learning",
+    "field": "Metakognisjon",
+    "journal": "Journal of Experimental Psychology: General, 126(4), 349–370",
+    "doi": "10.1037/0096-3445.126.4.349",
+    "source": "https://doi.org/10.1037/0096-3445.126.4.349",
+    "verification": "Bibliografisk post og tilgjengelig sammendragsbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke signaler bruker mennesker når de anslår hvor godt de har lært noe?",
+    "method": "Teoretisk signalbasert rammeverk og eksperimentelle læringsoppgaver som undersøker forholdet mellom læringsvurderinger, oppgavebetingelser og senere hukommelse.",
+    "finding": "Rammeverket skiller mellom signaler fra selve materialet, læringsbetingelsene og den subjektive erfaringen med å lære. Slike signaler kan være ulikt informative om senere hukommelse.",
+    "limits": "En subjektiv læringsvurdering er ikke et direkte mål på kunnskap. Resultatene må tolkes i lys av oppgavetype og tidsintervall; de gir ikke en generell personlighetsklassifikasjon.",
+    "quiz": {
+      "prompt": "Hvorfor kan lett bearbeiding under lesing gi en misvisende læringsvurdering?",
+      "options": [
+        "Bearbeidingsletthet kan oppleves som kunnskap uten å forutsi senere selvstendig gjenkalling godt nok.",
+        "Lett bearbeiding betyr alltid null læring.",
+        "Metakognisjon er identisk med hukommelseskapasitet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Signalets prediktive validitet må undersøkes.",
+        "Lett bearbeiding kan også være informativt.",
+        "Vurdering av kunnskap og faktisk prestasjon er ulike konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "macnamara2014",
+    "authors": "Brooke N. Macnamara, David Z. Hambrick og Frederick L. Oswald",
+    "year": 2014,
+    "title": "Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis",
+    "field": "Ekspertiseutvikling",
+    "journal": "Psychological Science, 25(8), 1608–1618",
+    "doi": "10.1177/0956797614535810",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24986855/",
+    "verification": "PubMed-sammendrag og tidsskriftets DOI-post kontrollert.",
+    "question": "Hvor stor del av prestasjonsvariasjonen er statistisk forbundet med målrettet øving på tvers av prestasjonsområder?",
+    "method": "Metaanalyse av studier av målrettet øving og prestasjon innen spill, musikk, idrett, utdanning og profesjoner.",
+    "finding": "Den forklarte variansen varierte mellom områdene: 26 prosent i spill, 21 prosent i musikk, 18 prosent i idrett, 4 prosent i utdanning og under 1 prosent i profesjoner.",
+    "limits": "Forklart varians er ikke andelen av en enkeltpersons ferdighet som skyldes øving. Operasjonalisering av målrettet øving, målefeil, seleksjon og variasjon mellom studier er viktige; definisjonen og syntesen har vært faglig omdiskutert.",
+    "quiz": {
+      "prompt": "Hva betyr 21 prosent forklart varians for musikk i metaanalysen?",
+      "options": [
+        "At en bestemt musiker har fått nøyaktig 21 prosent av ferdigheten sin gjennom øving.",
+        "At øvingsmålet statistisk forklarte denne andelen av prestasjonsvariasjonen i den undersøkte syntesen.",
+        "At øving ikke kan påvirke musikalske ferdigheter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Varians mellom personer kan ikke deles opp i en enkeltpersons årsaker.",
+        "Dette er en avgrenset statistisk fortolkning.",
+        "En statistisk sammenheng utelukker ikke en kausal effekt."
+      ]
+    }
+  },
+  {
+    "id": "buss1989",
+    "authors": "David M. Buss",
+    "year": 1989,
+    "title": "Sex differences in human mate preferences: Evolutionary hypotheses tested in 37 cultures",
+    "field": "Evolusjonspsykologi",
+    "journal": "Behavioral and Brain Sciences, 12(1), 1–14",
+    "doi": "10.1017/S0140525X00023992",
+    "source": "https://doi.org/10.1017/S0140525X00023992",
+    "verification": "Cambridge University Press, bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke prediksjoner om partnerpreferanser fra evolusjonære teorier samsvarer med rapporterte preferanser på tvers av samfunn?",
+    "method": "Sammenligning av spørreskjemadata fra 37 utvalg i 33 land med til sammen 10 047 deltakere; demografiske data om ekteskapsalder ga en separat kontroll i 27 land.",
+    "finding": "Studien rapporterte gjennomsnittlige forskjeller mellom kjønn i vektleggingen av blant annet ressurspotensial og egenskaper knyttet til reproduktiv kapasitet.",
+    "limits": "Selvrapporterte preferanser er ikke identiske med faktiske partnervalg. Tverrkulturelle forskjeller og likheter alene identifiserer ikke evolusjonær årsak, og sosiale roller, økonomiske vilkår og måleforskjeller kan bidra. Gruppegjennomsnitt beskriver ikke nødvendigvis enkeltpersoner.",
+    "quiz": {
+      "prompt": "Hva kan tverrkulturelt gjentatte forskjeller i rapporterte partnerpreferanser ikke alene etablere?",
+      "options": [
+        "At forskjellene nødvendigvis skyldes en bestemt evolusjonær mekanisme.",
+        "At forskerne kan sammenligne gruppegjennomsnitt.",
+        "At preferanser kan undersøkes med spørreskjema."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Alternative forklaringer krever egne diskriminerende undersøkelser.",
+        "Dette er mulig med relevante måleforutsetninger.",
+        "Spørreskjema er én mulig metode."
+      ]
+    }
+  },
+  {
+    "id": "polderman2015",
+    "authors": "Tinca J. C. Polderman, Beben Benyamin, Christiaan A. de Leeuw, Patrick F. Sullivan, Arjen van Bochoven, Peter M. Visscher og Danielle Posthuma",
+    "year": 2015,
+    "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+    "field": "Atferdsgenetikk",
+    "journal": "Nature Genetics, 47(7), 702–709",
+    "doi": "10.1038/ng.3285",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25985137/",
+    "verification": "PubMed-sammendrag og Nature Genetics-bibliografi kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvor mye varierer arvelighetsestimater mellom menneskelige egenskaper i publiserte tvillingstudier?",
+    "method": "Metaanalyse av tvillingkorrelasjoner og varianskomponenter for 17 804 egenskaper fra 2 748 publikasjoner; omfatter både psykologiske og andre menneskelige egenskaper.",
+    "finding": "Gjennomsnittlig rapportert arvelighet på tvers av alle inkluderte egenskaper var 49 prosent, med betydelig variasjon mellom funksjonsområder.",
+    "limits": "Arvelighet angir en andel av variansen i en bestemt populasjon og kontekst, ikke en andel av enkeltpersonens egenskap. Estimatene avhenger av modellantakelser, miljøvariasjon, måling og utvalg. Høy arvelighet betyr ikke uforanderlighet.",
+    "quiz": {
+      "prompt": "Hva er en korrekt fortolkning av et arvelighetsestimat?",
+      "options": [
+        "At en bestemt persons egenskap kan deles i en genetisk og en ikke-genetisk prosentandel.",
+        "At estimatet beskriver genetisk relatert variasjon mellom personer under spesifiserte populasjons- og modellbetingelser.",
+        "At miljøtiltak ikke kan påvirke egenskapen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Varians mellom personer kan ikke deles opp på denne måten hos individet.",
+        "Arvelighet er en populasjonsstatistikk med modellforutsetninger.",
+        "Arvelighet utelukker ikke miljøpåvirkning eller endring."
+      ]
+    }
+  },
+  {
+    "id": "kagan1988",
+    "authors": "Jerome Kagan, J. Steven Reznick og Nancy Snidman",
+    "year": 1988,
+    "title": "Biological bases of childhood shyness",
+    "field": "Temperamentsforskning",
+    "journal": "Science, 240(4849), 167–171",
+    "doi": "10.1126/science.3353713",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3353713/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvor stabile er tidlige forskjeller i atferdshemming overfor ukjente situasjoner, og hvilke fysiologiske kjennetegn følger dem?",
+    "method": "To longitudinelle studier fulgte barn som ved to års alder viste særlig sterk tilbakeholdenhet eller spontanitet i ukjente situasjoner, med atferds- og fysiologiske mål.",
+    "finding": "Ved sju års alder hadde et flertall i de to yttergruppene fortsatt atferdsmønstre som samsvarte med deres tidlige gruppetilhørighet. Fysiologiske gruppeforskjeller ga grunnlag for biologiske hypoteser.",
+    "limits": "Utvalg av yttergrupper begrenser generalisering. Stabilitet på gruppenivå betyr ikke at barnets utvikling er forutbestemt. Fysiologiske sammenhenger alene identifiserer ikke arvelighet eller årsak.",
+    "quiz": {
+      "prompt": "Hvorfor betyr kontinuitet i atferdsmønstre ikke at temperament er uforanderlig?",
+      "options": [
+        "Fordi longitudinelle studier aldri kan måle stabilitet.",
+        "Fordi fysiologiske mål alltid er irrelevante.",
+        "Fordi gruppemønstre kan være relativt stabile samtidig som enkeltbarn utvikler seg forskjellig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Longitudinelle undersøkelser kan nettopp belyse stabilitet.",
+        "Fysiologiske mål kan bidra til hypoteser.",
+        "Relativ stabilitet og individuell endring er forenlige."
+      ]
+    }
+  },
+  {
+    "id": "brosnan2003",
+    "authors": "Sarah F. Brosnan og Frans B. M. de Waal",
+    "year": 2003,
+    "title": "Monkeys reject unequal pay",
+    "field": "Komparativ psykologi",
+    "journal": "Nature, 425(6955), 297–299",
+    "doi": "10.1038/nature01963",
+    "source": "https://www.nature.com/articles/nature01963",
+    "verification": "Nature og PubMed-sammendrag kontrollert, samt kritisk oppfølgingsstudie https://pmc.ncbi.nlm.nih.gov/articles/PMC1560285/.",
+    "question": "Endres kapusinapers villighet til å akseptere belønning når de observerer at en annen ape mottar en mer attraktiv belønning?",
+    "method": "Kontrollerte bytteoppgaver med forskjellige matbelønninger og variasjon i hva en annen ape mottok og måtte gjøre for belønningen.",
+    "finding": "Apene avviste oftere den mindre attraktive belønningen under enkelte betingelser der en annen ape mottok en bedre belønning.",
+    "limits": "Avvisning beviser ikke en menneskelignende rettferdighetsnorm. Senere studier har utfordret ulikhetsfortolkningen og foreslått frustrasjon eller forventning om foretrukket mat som alternative forklaringer.",
+    "quiz": {
+      "prompt": "Hvilken kontroll kan bidra til å skille sosial ulikhetsreaksjon fra frustrasjon over manglende matbelønning?",
+      "options": [
+        "En betingelse der den bedre belønningen er synlig uten at en annen ape mottar den.",
+        "En betingelse der alle målinger fjernes.",
+        "En sammenligning der både sosial situasjon og belønning endres uten separat kontroll."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette kan bidra til å undersøke om synlig foretrukket mat alene påvirker reaksjonen.",
+        "Uten måling kan hypotesene ikke sammenlignes.",
+        "Sammenblanding av faktorene gjør tolkningen vanskeligere."
+      ]
+    }
+  },
+  {
+    "id": "salthouse2009",
+    "authors": "Timothy A. Salthouse",
+    "year": 2009,
+    "title": "When does age-related cognitive decline begin?",
+    "field": "Aldringspsykologi",
+    "journal": "Neurobiology of Aging, 30(4), 507–514",
+    "doi": "10.1016/j.neurobiolaging.2008.09.023",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19231028/",
+    "verification": "PubMed og ScienceDirect, bibliografi og sammendrag kontrollert; DOI skilt fra kommentarer til artikkelen.",
+    "question": "Hvorfor kan tverrsnitts- og longitudinelle undersøkelser gi forskjellige bilder av kognitive aldersendringer?",
+    "method": "Sammenligning av tverrsnittsdata, longitudinelle data og estimater av effekten av tidligere testerfaring.",
+    "finding": "Forfatteren argumenterte for at øvingseffekter ved gjentatt testing kan skjule nedgang i noen kognitive funksjoner, og at enkelte aldersrelaterte endringer kan begynne tidlig i voksenlivet.",
+    "limits": "Aldersforskjeller mellom grupper er ikke det samme som endring innen individet. Kohortforskjeller, seleksjon, måleinstrumenter og retesteffekter må vurderes. Konklusjonen gjelder bestemte kognitive mål og er ikke en generell diagnose eller et presist individuelt tidspunkt.",
+    "quiz": {
+      "prompt": "Hvordan kan gjentatt testing påvirke en longitudinell undersøkelse av kognitiv aldring?",
+      "options": [
+        "Den fjerner nødvendigvis all målefeil.",
+        "Øvingseffekter kan delvis maskere en reell aldersrelatert prestasjonsnedgang.",
+        "Den gjør alder til en tilfeldig tildelt variabel."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gjentatt testing kan selv påvirke prestasjonen.",
+        "Derfor er det relevant å estimere retesteffekter.",
+        "Alder kan ikke randomiseres i dette designet."
+      ]
+    }
+  },
+  {
+    "id": "rasch2013",
+    "authors": "Björn Rasch og Jan Born",
+    "year": 2013,
+    "title": "About sleep's role in memory",
+    "field": "Søvnpsykologi",
+    "journal": "Physiological Reviews, 93(2), 681–766",
+    "doi": "10.1152/physrev.00032.2012",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23589831/",
+    "verification": "PubMed-bibliografi og tidsskriftets oversikt kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilken rolle spiller søvn i stabilisering og omorganisering av minner?",
+    "method": "Omfattende forskningsoversikt over studier av søvn, hukommelse, søvnstadier og nevrale prosesser hos mennesker og dyr.",
+    "finding": "Forfatterne sammenfatter evidens for søvnens bidrag til minnekonsolidering, blant annet hypoteser om reaktivering av minner under langsombølgesøvn.",
+    "limits": "Oversikten er ikke ett enkelt eksperiment. Resultater varierer med hukommelsestype, søvnmanipulasjon og oppgavemål. Den etablerer ikke at alle minner forbedres av alle søvnstadier.",
+    "quiz": {
+      "prompt": "Hva skiller minnekonsolidering fra innkoding?",
+      "options": [
+        "Konsolidering omfatter prosesser som stabiliserer eller omorganiserer allerede innkodede minner.",
+        "Konsolidering er alltid den første eksponeringen for nytt materiale.",
+        "Konsolidering og søvnlengde er identiske mål."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver skillet mellom prosessene.",
+        "Første tilegnelse hører til innkoding.",
+        "Søvn kan påvirke konsolidering, men er ikke samme konstrukt."
+      ]
+    }
+  },
+  {
+    "id": "siclari2017",
+    "authors": "Francesca Siclari, Benjamin Baird, Lampros Perogamvros, Giulio Bernardi, Joshua J. LaRocque, Brady Riedner, Melanie Boly, Bradley R. Postle og Giulio Tononi",
+    "year": 2017,
+    "title": "The neural correlates of dreaming",
+    "field": "Drømmeforskning",
+    "journal": "Nature Neuroscience, 20(6), 872–878",
+    "doi": "10.1038/nn.4545",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28394322/",
+    "verification": "PubMed-bibliografi, sammendrag og Nature-artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke elektrofysiologiske mønstre er forbundet med rapportert drømmeopplevelse?",
+    "method": "Høytetthets-EEG kombinert med oppvåkninger og rapporter om drømmeopplevelse under både REM- og NREM-søvn.",
+    "finding": "Rapporterte drømmer i begge søvnstadier var forbundet med redusert lavfrekvent aktivitet i bakre kortikale områder. Mønstre i dette området bidro også til å predikere drømmerapporter under NREM-søvn.",
+    "limits": "EEG-korrelater og etterfølgende rapporter er ikke direkte tilgang til hele den subjektive opplevelsen. Assosiasjon etablerer ikke alene nødvendighet eller tilstrekkelighet som årsaksmekanisme.",
+    "quiz": {
+      "prompt": "Hva viser sammenhengen mellom EEG-mønstre og drømmerapporter?",
+      "options": [
+        "At drømmer bare forekommer i REM-søvn.",
+        "At bestemte nevrale mønstre kan være forbundet med rapportert drømmeopplevelse også i NREM-søvn.",
+        "At EEG uten videre gir en fullstendig avlesning av alle drømmer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien undersøkte drømmer i begge søvnstadier.",
+        "Dette er en avgrenset fortolkning av resultatene.",
+        "En prediktiv sammenheng er ikke fullstendig avlesning av subjektivt innhold."
+      ]
+    }
+  },
+  {
+    "id": "czeisler1999",
+    "authors": "Charles A. Czeisler mfl.",
+    "year": 1999,
+    "title": "Stability, precision, and near-24-hour period of the human circadian pacemaker",
+    "field": "Døgnrytmeforskning",
+    "journal": "Science, 284(5423), 2177–2181",
+    "doi": "10.1126/science.284.5423.2177",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10381883/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hva er den indre døgnrytmens periode når lysforhold kontrolleres for å redusere påvirkning utenfra?",
+    "method": "Målinger av melatonin, kroppstemperatur og kortisol hos friske yngre og eldre personer under nøye kontrollerte lysforhold.",
+    "finding": "Den estimerte indre perioden var i gjennomsnitt 24,18 timer i begge aldersgrupper i undersøkelsen.",
+    "limits": "Gjennomsnittet er ikke identisk med alle enkeltpersoners døgnrytme. Søvntider i hverdagen påvirkes også av lys, atferd og sosiale forhold. Måleprotokollen og utvalget avgrenser resultatet.",
+    "quiz": {
+      "prompt": "Hvorfor er kontrollerte lysforhold viktige ved estimering av den indre døgnrytmen?",
+      "options": [
+        "Fordi lys aldri påvirker biologiske rytmer.",
+        "Fordi alle mennesker har nøyaktig samme søvnbehov.",
+        "Fordi lys kan påvirke rytmen og dermed forstyrre estimering av dens indre periode."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Lys er en viktig tidsgiver.",
+        "Søvnbehov og døgnrytmeperiode er forskjellige egenskaper.",
+        "Kontroll av ytre påvirkning støtter estimeringen av den indre perioden."
+      ]
+    }
+  },
+  {
+    "id": "kirschbaum1993",
+    "authors": "Clemens Kirschbaum, Karl-Martin Pirke og Dirk H. Hellhammer",
+    "year": 1993,
+    "title": "The 'Trier Social Stress Test'--a tool for investigating psychobiological stress responses in a laboratory setting",
+    "field": "Stressforskning",
+    "journal": "Neuropsychobiology, 28(1–2), 76–81",
+    "doi": "10.1159/000119004",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8255414/",
+    "verification": "PubMed-bibliografi og originalpublikasjonens sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan en standardisert sosialt evaluerende laboratoriesituasjon fremkalle målbare akutte stressresponser?",
+    "method": "Metodeartikkel med resultater fra seks undersøkelser av en standardisert prestasjonssituasjon og fysiologiske mål, blant annet hormoner og hjertefrekvens.",
+    "finding": "Protokollen var forbundet med økt hjertefrekvens og hormonrespons. I de rapporterte undersøkelsene økte spyttkortisol typisk til to–fire ganger utgangsnivået.",
+    "limits": "Akutt laboratoriestress er ikke det samme som langvarig belastning eller klinisk lidelse. Responsen varierer med personer, tidspunkt og kontekst. Faktiske stressforsøk krever forskningsetiske rammer; dette er kun teoriundervisning.",
+    "quiz": {
+      "prompt": "Hvorfor må tidspunktet for kortisolmåling standardiseres i stressforskning?",
+      "options": [
+        "Kortisol varierer over døgnet og har en tidsavhengig respons på belastning.",
+        "Kortisol er alltid konstant uten laboratoriestress.",
+        "En enkelt kortisolmåling fastslår en persons psykiske helse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt og tidsforløp er viktige for fortolkningen.",
+        "Kortisol har naturlig tidsvariasjon.",
+        "En biomarkør alene gir ikke grunnlag for en slik vurdering."
+      ]
+    }
+  },
+  {
+    "id": "kreibig2010",
+    "authors": "Sylvia D. Kreibig",
+    "year": 2010,
+    "title": "Autonomic nervous system activity in emotion: A review",
+    "field": "Psykofysiologi",
+    "journal": "Biological Psychology, 84(3), 394–421",
+    "doi": "10.1016/j.biopsycho.2010.03.010",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20371374/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "I hvilken grad kan forskjellige emosjoner være forbundet med forskjellige mønstre i det autonome nervesystemet?",
+    "method": "Forskningsoversikt over 134 publikasjoner med eksperimentelle undersøkelser av emosjoner og perifer fysiologisk respons hos friske personer.",
+    "finding": "Oversikten fant støtte for differensierte autonome responsmønstre når undergrupper av emosjoner og valg av fysiologiske mål ble tatt i betraktning.",
+    "limits": "Fysiologiske mønstre varierer med oppgave, kontekst, måling og individ. En enkelt puls- eller hudledningsmåling kan ikke entydig identifisere en bestemt emosjon.",
+    "quiz": {
+      "prompt": "Hva er en metodisk forsvarlig tolkning av økt hjertefrekvens?",
+      "options": [
+        "At den alltid identifiserer frykt.",
+        "At den kan inngå i et fysiologisk responsmønster, men må fortolkes sammen med kontekst og andre mål.",
+        "At den beviser at en person skjuler en bestemt følelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Hjertefrekvens kan endres av mange årsaker.",
+        "Dette tar hensyn til målingens begrensede spesifisitet.",
+        "En slik individuell slutning er ikke dokumentert av pulsmålet alene."
+      ]
+    }
+  },
+  {
+    "id": "dunlosky2013",
+    "authors": "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan og Daniel T. Willingham",
+    "year": 2013,
+    "title": "Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+    "field": "Læringspsykologi",
+    "journal": "Psychological Science in the Public Interest, 14(1), 4–58",
+    "doi": "10.1177/1529100612453266",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+    "verification": "PubMed-bibliografi og tidsskriftets artikkelbeskrivelse kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke studieteknikker har støtte på tvers av læringsbetingelser og elevgrupper?",
+    "method": "Forskningsoversikt som vurderer ti læringsteknikker etter evidens og generaliserbarhet på tvers av oppgaver, læringsbetingelser og utfall.",
+    "finding": "Øvingsprøver og fordelt øving fikk høy vurdering av anvendelighet; flere andre teknikker hadde mer avgrenset eller usikkert evidensgrunnlag.",
+    "limits": "En høy vurdering av anvendelighet betyr ikke at teknikken er best for alle mål. Tidspunkt, forkunnskaper, kvalitet på oppgavene og kontekst har betydning.",
+    "quiz": {
+      "prompt": "Hvorfor vurderes en læringsteknikks generaliserbarhet, ikke bare resultatet i ett eksperiment?",
+      "options": [
+        "Fordi læringsmål, oppgaver og elever kan variere.",
+        "Fordi ett eksperiment alltid er ugyldig.",
+        "Fordi alle læringsteknikker har samme effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Effekt og anvendelighet avhenger av kontekst.",
+        "Et enkelt eksperiment kan gi avgrenset evidens.",
+        "Teknikkene har ulike evidensgrunnlag."
+      ]
+    }
+  },
+  {
+    "id": "black1998",
+    "authors": "Paul Black og Dylan Wiliam",
+    "year": 1998,
+    "title": "Assessment and Classroom Learning",
+    "field": "Pedagogisk psykologi",
+    "journal": "Assessment in Education: Principles, Policy & Practice, 5(1), 7–74",
+    "doi": "10.1080/0969595980050102",
+    "source": "https://doi.org/10.1080/0969595980050102",
+    "verification": "Tidsskriftets bibliografiske post og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan vurdering i klasserommet bidra til videre læring?",
+    "method": "Litteraturgjennomgang av formativ vurdering, elevens selvvurdering, lærerens tilbakemeldingsstrategier og undervisningspraksis.",
+    "finding": "Oversikten fant støtte for at vurderingsinformasjon brukt til å tilpasse undervisning og læring kan fremme læringsutbytte.",
+    "limits": "Intervensjonene er heterogene. Formativ vurdering kan ikke reduseres til hyppig testing, og effekten avhenger av hvordan informasjon faktisk brukes.",
+    "quiz": {
+      "prompt": "Hva gjør en vurdering formativ i denne sammenhengen?",
+      "options": [
+        "At den alltid gir en tallkarakter.",
+        "At informasjon fra vurderingen brukes til å forbedre videre undervisning eller læring.",
+        "At den bare gis på slutten av semesteret."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Karakteren alene er ikke det avgjørende.",
+        "Dette er den sentrale funksjonen.",
+        "Tidspunktet alene definerer ikke funksjonen."
+      ]
+    }
+  },
+  {
+    "id": "ehri2001",
+    "authors": "Linnea C. Ehri, Simone R. Nunes, Steven A. Stahl og Dale M. Willows",
+    "year": 2001,
+    "title": "Systematic Phonics Instruction Helps Students Learn to Read: Evidence from the National Reading Panel’s Meta-Analysis",
+    "field": "Leseutvikling",
+    "journal": "Review of Educational Research, 71(3), 393–447",
+    "doi": "10.3102/00346543071003393",
+    "source": "https://journals.sagepub.com/doi/abs/10.3102/00346543071003393",
+    "verification": "Tidsskriftets sammendrag, ERIC EJ648242 og National Reading Panel kontrollert.",
+    "question": "Hvordan påvirker systematisk undervisning i bokstav–lyd-forbindelser tidlig leseutvikling?",
+    "method": "Metaanalyse av 66 sammenligninger mellom tiltak og kontroll fra 38 eksperimenter, med systematisk lydmetode sammenlignet med usystematisk eller ingen slik undervisning.",
+    "finding": "Systematisk undervisning ga bedre resultater i flere leserelaterte ferdigheter enn kontrollbetingelsene; resultatene varierte med alder og utfall.",
+    "limits": "Mye av evidensen gjelder engelskspråklig lesing. Avkoding er ikke identisk med leseforståelse; ordforråd, språkforståelse, tekstarbeid og språkets ortografi må også vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor bør avkoding og leseforståelse vurderes separat?",
+      "options": [
+        "Fordi avkoding aldri er relevant for forståelse.",
+        "Fordi metaanalysen viser at alle språk har identisk ortografi.",
+        "Fordi de er beslektede, men forskjellige ferdigheter som kan påvirkes ulikt av undervisningen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avkoding er relevant, men ikke tilstrekkelig.",
+        "Språksystemer varierer.",
+        "Separate mål gir mer presise slutninger."
+      ]
+    }
+  },
+  {
+    "id": "ashcraft2001",
+    "authors": "Mark H. Ashcraft og Elizabeth P. Kirk",
+    "year": 2001,
+    "title": "The relationships among working memory, math anxiety, and performance",
+    "field": "Matematikkangst",
+    "journal": "Journal of Experimental Psychology: General, 130(2), 224–237",
+    "doi": "10.1037/0096-3445.130.2.224",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11409101/",
+    "verification": "PubMed-sammendrag og OpenAIRE-bibliografi kontrollert; eldre dobbelskråstrek-DOI normalisert.",
+    "question": "Hvordan henger matematikkangst sammen med arbeidsminne og prestasjon under regneoppgaver?",
+    "method": "Eksperimentelle oppgaver sammenlignet personer med ulik grad av matematikkangst, blant annet hoderegning under samtidig minnebelastning.",
+    "finding": "Høy matematikkangst var forbundet med lavere arbeidsminnespenn i relevante oppgaver og flere feil og langsommere svar under samtidig belastning.",
+    "limits": "Angstnivå ble ikke tilfeldig tildelt. Sammenhenger kan påvirkes av ferdigheter, tidligere erfaringer og andre faktorer. Resultatene innebærer ikke at en person med matematikkangst har varig lav arbeidsminnekapasitet.",
+    "quiz": {
+      "prompt": "Hva kan langsommere regning under samtidig minnebelastning bidra til å undersøke?",
+      "options": [
+        "Om matematikkangst henger sammen med situasjonsavhengig belastning av arbeidsminnet.",
+        "Om alle personer med matematikkangst har en permanent kognitiv svikt.",
+        "Om matematikkferdigheter er uforanderlige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oppgaven belyser prestasjon under spesifikke betingelser.",
+        "En slik individuell diagnose følger ikke.",
+        "Ferdigheter kan utvikles."
+      ]
+    }
+  },
+  {
+    "id": "zimmerman2002",
+    "authors": "Barry J. Zimmerman",
+    "year": 2002,
+    "title": "Becoming a Self-Regulated Learner: An Overview",
+    "field": "Selvregulert læring",
+    "journal": "Theory Into Practice, 41(2), 64–70",
+    "doi": "10.1207/s15430421tip4102_2",
+    "source": "https://eric.ed.gov/?id=EJ656632",
+    "verification": "ERIC-sammendrag og tidsskriftets DOI-post kontrollert; teoretisk oversikt, ikke en enkelt intervensjonsstudie.",
+    "question": "Hvordan kan elever styre egen læring gjennom mål, strategier, overvåking og refleksjon?",
+    "method": "Teoretisk forskningsoversikt over selvreguleringsprosesser og pedagogiske måter å støtte selvstendig læring.",
+    "finding": "Modellen beskriver selvregulering som en dynamisk prosess med forberedelse, utførelse og refleksjon som kan informere neste læringssyklus.",
+    "limits": "En oversiktsmodell etablerer ikke i seg selv en bestemt tiltakseffekt. Strategienes egnethet varierer med oppgaven, læringsmiljøet og elevens forutsetninger.",
+    "quiz": {
+      "prompt": "Hva skiller en syklisk selvreguleringsmodell fra en fast læringsplan?",
+      "options": [
+        "At mål ikke kan endres etter erfaring.",
+        "At erfaringer og evaluering kan brukes til å justere neste læringsforsøk.",
+        "At refleksjon erstatter all faglig øving."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Selvregulering innebærer nettopp justering.",
+        "Dette beskriver tilbakekoblingen i modellen.",
+        "Refleksjon støtter, men erstatter ikke, øving."
+      ]
+    }
+  },
+  {
+    "id": "wixted2017",
+    "authors": "John T. Wixted og Gary L. Wells",
+    "year": 2017,
+    "title": "The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis",
+    "field": "Vitnepsykologi",
+    "journal": "Psychological Science in the Public Interest, 18(1), 10–65",
+    "doi": "10.1177/1529100616686966",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28395650/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Når kan et vitnes uttrykte sikkerhet informere vurderingen av identifikasjonens treffsikkerhet?",
+    "method": "Forskningssyntese av laboratorie- og feltstudier av personidentifikasjon.",
+    "finding": "For voksne kan sikkerhet ved første identifikasjon være informativ når prosedyren er rettferdig og uten påvirkning.",
+    "limits": "Senere sikkerhet, ledende tilbakemelding og skjeve identifikasjonsprosedyrer kan endre sammenhengen. Sikkerhet alene beviser ikke identitet.",
+    "quiz": {
+      "prompt": "Hvilken opplysning er særlig relevant når et vitnes sikkerhet skal tolkes?",
+      "options": [
+        "Sikkerheten ved første identifikasjon under en upåvirket prosedyre.",
+        "Hvor sikkert vitnet uttrykker seg mange måneder senere, uansett prosedyre.",
+        "Om vitnet har høy selvtillit generelt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Tidspunkt og prosedyrekvalitet har betydning.",
+        "Senere sikkerhet kan være påvirket.",
+        "Generell selvtillit er ikke et mål på identifikasjonens riktighet."
+      ]
+    }
+  },
+  {
+    "id": "kassin2008",
+    "authors": "Saul M. Kassin",
+    "year": 2008,
+    "title": "False Confessions: Causes, Consequences, and Implications for Reform",
+    "field": "Rettspsykologi",
+    "journal": "Current Directions in Psychological Science, 17(4), 249–253",
+    "doi": "10.1111/j.1467-8721.2008.00584.x",
+    "source": "https://journals.sagepub.com/doi/10.1111/j.1467-8721.2008.00584.x",
+    "verification": "Tidsskriftets bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke psykologiske mekanismer kan bidra til falske tilståelser og feilaktig bevisvurdering?",
+    "method": "Forskningsoversikt som skiller frivillige, ettergivende og internaliserte falske tilståelser.",
+    "finding": "Feilaktige mistanker, avhørsbetingelser og individuell sårbarhet kan bidra til falske tilståelser; beslutningstakere kan overvurdere tilståelsesbevis.",
+    "limits": "Oversikten gir ikke en generell prevalens for alle straffesaker og avgjør ikke om en bestemt tilståelse er falsk.",
+    "quiz": {
+      "prompt": "Hva følger av forskningen om falske tilståelser?",
+      "options": [
+        "Alle tilståelser under avhør er falske.",
+        "En tilståelse må vurderes sammen med uavhengig bevis og omstendighetene rundt den.",
+        "En tilståelse er alltid tilstrekkelig til å fastslå skyld."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forskningen viser mulighet for feil, ikke at alle tilståelser er feil.",
+        "Uavhengig kontroll reduserer risikoen for feilslutninger.",
+        "Tilståelser kan være uriktige."
+      ]
+    }
+  },
+  {
+    "id": "meissner2014",
+    "authors": "Christian A. Meissner, Allison D. Redlich, Stephen W. Michael, Jacqueline R. Evans, Catherine R. Camilletti, Sujeeta Bhatt og Susan Brandon",
+    "year": 2014,
+    "title": "Accusatorial and information-gathering interrogation methods and their effects on true and false confessions: a meta-analytic review",
+    "field": "Avhørspsykologi",
+    "journal": "Journal of Experimental Criminology, 10, 459–486",
+    "doi": "10.1007/s11292-014-9207-6",
+    "source": "https://link.springer.com/article/10.1007/s11292-014-9207-6",
+    "verification": "Springer-sammendrag og bibliografi kontrollert; senere oversikt fra 2024 konsultert som kontekst, ikke fulltekstgjennomgått.",
+    "question": "Hvordan påvirker ulike avhørstilnærminger sanne og falske tilståelser?",
+    "method": "To metaanalyser: fem observasjonelle feltstudier og tolv laboratoriestudier der faktisk skyld eller uskyld var kjent.",
+    "finding": "Informasjonsinnhentende metoder reduserte falske tilståelser i eksperimentene, samtidig som muligheten for sanne tilståelser ble bevart eller økt.",
+    "limits": "Få uavhengige utvalg og forskjeller mellom laboratorier og reelle saker begrenser generalisering; feltstudier kan ikke alltid fastslå sannheten.",
+    "quiz": {
+      "prompt": "Hvorfor er det nyttig å skille laboratoriestudier med kjent faktisk hendelse fra feltstudier?",
+      "options": [
+        "Fordi feltstudier alltid er verdiløse.",
+        "Fordi laboratoriefunn automatisk gjelder alle virkelige avhør.",
+        "Fordi det i laboratoriet kan være mulig å skille sanne fra falske tilståelser med en kjent fasit."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Feltstudier bidrar med praksisnær kunnskap.",
+        "Overførbarhet må undersøkes særskilt.",
+        "Kjent fasit gir grunnlag for å måle begge utfall."
+      ]
+    }
+  },
+  {
+    "id": "bonta1998",
+    "authors": "James Bonta, Moira Law og Karl Hanson",
+    "year": 1998,
+    "title": "The prediction of criminal and violent recidivism among mentally disordered offenders: a meta-analysis",
+    "field": "Kriminalpsykologi",
+    "journal": "Psychological Bulletin, 123(2), 123–142",
+    "doi": "10.1037/0033-2909.123.2.123",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9522681/",
+    "verification": "PubMed-bibliografi og sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilke faktorer var knyttet til tilbakefall blant lovbrytere med psykiske lidelser i de undersøkte utvalgene?",
+    "method": "Metaanalyse av 64 unike utvalg med 35 prediktorer for generelt tilbakefall og 27 for voldelig tilbakefall.",
+    "finding": "Kriminalhistoriske variabler hadde sterkest sammenheng med tilbakefall i analysen; kliniske variabler hadde mindre effektstørrelser.",
+    "limits": "Utvalgene består av lovbrytere. Funnene gir ikke grunnlag for å anta at personer med psykiske lidelser generelt er farlige, og prediksjon er ikke årsaksforklaring.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av metaanalysen?",
+      "options": [
+        "I de undersøkte lovbryterutvalgene var kriminalhistoriske variabler mer informative enn kliniske variabler alene.",
+        "En psykisk lidelse innebærer i seg selv at personen vil begå lovbrudd.",
+        "En statistisk prediktor beviser årsaken til tilbakefall."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette avgrenser konklusjonen til undersøkte utvalg.",
+        "Det følger ikke av studien.",
+        "Prediksjon og kausalitet er forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "fazel2012",
+    "authors": "Seena Fazel, Jay P. Singh, Helen Doll og Martin Grann",
+    "year": 2012,
+    "title": "Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: systematic review and meta-analysis",
+    "field": "Risikovurderingsforskning",
+    "journal": "BMJ, 345, e4692",
+    "doi": "10.1136/bmj.e4692",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22833604/",
+    "verification": "PubMed og BMJ-sammendrag kontrollert; tittelen oppgir 24 827, resultatavsnittet 24 847. Utvalgsstørrelse derfor ikke harmonisert uten videre kontroll.",
+    "question": "Hvor presist klassifiserer risikovurderingsinstrumenter senere lovbrudd?",
+    "method": "Systematisk oversikt og metaanalyse av 73 utvalg; blant annet positive og negative prediktive verdier.",
+    "finding": "For voldelig tilbakefall var median positiv prediktiv verdi 41 % og negativ prediktiv verdi 91 % i de undersøkte utvalgene.",
+    "limits": "Prediktive verdier varierer med grunnrater, terskler og kontekst. Instrumentene kan ikke alene begrunne frihetsberøvelse eller fastslå en bestemt persons fremtidige atferd.",
+    "quiz": {
+      "prompt": "Hva betyr en positiv prediktiv verdi på 41 % i denne sammenhengen?",
+      "options": [
+        "At enhver person har 41 % risiko for vold.",
+        "At omtrent 41 % av dem som ble klassifisert med moderat eller høy risiko i et typisk undersøkt utvalg, senere hadde et registrert voldelig utfall.",
+        "At verktøyet har 41 % sensitivitet."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Verdien gjelder en bestemt klassifisert gruppe, ikke alle personer.",
+        "Dette er den betingede andelen for den aktuelle klassifiseringen.",
+        "Sensitivitet bruker en annen nevner."
+      ]
+    }
+  },
+  {
+    "id": "berman2008",
+    "authors": "Marc G. Berman, John Jonides og Stephen Kaplan",
+    "year": 2008,
+    "title": "The Cognitive Benefits of Interacting With Nature",
+    "field": "Miljøpsykologi",
+    "journal": "Psychological Science, 19(12), 1207–1212",
+    "doi": "10.1111/j.1467-9280.2008.02225.x",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19121124/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan kontakt med naturmiljøer bidra til å gjenopprette styrt oppmerksomhet?",
+    "method": "To eksperimenter sammenlignet natur- og bymiljøer ved hjelp av gåturer eller bilder og kognitive oppmerksomhetsoppgaver.",
+    "finding": "Naturbetingelsene ga forbedringer i mål på styrt oppmerksomhet sammenlignet med bybetingelsene, i tråd med teorien om oppmerksomhetsrestaurering.",
+    "limits": "Avgrensede eksperimenter og kognitive mål etablerer ikke langtidseffekter eller klinisk behandlingseffekt. Naturmiljøer varierer.",
+    "quiz": {
+      "prompt": "Hva undersøkte eksperimentene direkte?",
+      "options": [
+        "Om kontakt med natur påvirket prestasjoner på bestemte oppmerksomhetsoppgaver.",
+        "Om alle psykiske lidelser kan behandles med natur.",
+        "Om bymiljøer alltid gir varig kognitiv skade."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er utfallene undersøkelsene belyser.",
+        "Klinisk behandling ble ikke etablert.",
+        "En slik generell og varig skade er ikke dokumentert."
+      ]
+    }
+  },
+  {
+    "id": "ulrich1984",
+    "authors": "Roger S. Ulrich",
+    "year": 1984,
+    "title": "View through a window may influence recovery from surgery",
+    "field": "Arkitekturpsykologi",
+    "journal": "Science, 224(4647), 420–421",
+    "doi": "10.1126/science.6143402",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6143402/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Henger utsikten fra et sykehusrom sammen med postoperativ restitusjon?",
+    "method": "Retrospektiv sammenligning av journaler fra 23 pasienter med naturutsikt og 23 matchede pasienter med utsikt mot en murvegg etter galleblæreoperasjon.",
+    "finding": "Gruppen med naturutsikt hadde kortere sykehusopphold etter operasjon, færre negative vurderinger i sykepleiernotater og brukte færre sterke smertestillende midler.",
+    "limits": "Lite, retrospektivt, matchet utvalg fra ett sykehus; ikke randomisert. Restkonfundering og begrenset generaliserbarhet må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor etablerer ikke undersøkelsen sikkert at utsikten forårsaket forskjellen?",
+      "options": [
+        "Fordi journaldata aldri kan gi forskningskunnskap.",
+        "Fordi retrospektiv matching ikke utelukker alle andre forklaringer.",
+        "Fordi alle pasienter hadde samme utsikt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Journaldata kan gi verdifull observasjonell evidens.",
+        "Uobserverte forskjeller kan fortsatt påvirke resultatet.",
+        "Gruppene hadde forskjellige utsiktsbetingelser."
+      ]
+    }
+  },
+  {
+    "id": "strayer2001",
+    "authors": "David L. Strayer og William A. Johnston",
+    "year": 2001,
+    "title": "Driven to Distraction: Dual-Task Studies of Simulated Driving and Conversing on a Cellular Telephone",
+    "field": "Trafikkpsykologi",
+    "journal": "Psychological Science, 12(6), 462–466",
+    "doi": "10.1111/1467-9280.00386",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11760132/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan telefonsamtaler svekke oppmerksomheten under kjøring selv uten håndholdt telefon?",
+    "method": "Eksperimenter med simulert kjøring og samtidige oppgaver, inkludert håndholdte og håndfrie samtaler.",
+    "finding": "Frie telefonsamtaler i begge telefonbetingelser ga omtrent dobbelt så hyppige oversette simulerte trafikksignaler og langsommere reaksjoner på oppdagede signaler.",
+    "limits": "Simulatorutfall er ikke direkte estimater av ulykkesrisiko. Samtalens krav, trafikkforhold og teknologisk kontekst kan påvirke effekten.",
+    "quiz": {
+      "prompt": "Hva viser sammenligningen av håndholdte og håndfrie samtaler i disse forsøkene?",
+      "options": [
+        "At håndfrie samtaler alltid er risikofrie.",
+        "At effekten bare skyldes håndbevegelser.",
+        "At kognitiv distraksjon kan forekomme selv når føreren ikke holder telefonen."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Håndfri samtale var også forbundet med svekket prestasjon.",
+        "Resultatene taler mot en rent manuell forklaring.",
+        "Samtalens mentale krav kan konkurrere med kjøreoppgaven."
+      ]
+    }
+  },
+  {
+    "id": "endsley1995",
+    "authors": "Mica R. Endsley",
+    "year": 1995,
+    "title": "Toward a Theory of Situation Awareness in Dynamic Systems",
+    "field": "Human factors",
+    "journal": "Human Factors, 37(1), 32–64",
+    "doi": "10.1518/001872095779049543",
+    "source": "https://journals.sagepub.com/doi/10.1518/001872095779049543",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvordan kan situasjonsforståelse beskrives i dynamiske menneske–system-interaksjoner?",
+    "method": "Teoretisk modell som sammenfatter faktorer og mekanismer for situasjonsforståelse i dynamisk beslutningstaking, med en taksonomi over feil.",
+    "finding": "Modellen skiller mellom persepsjon av relevante elementer, forståelse av deres betydning og projeksjon av fremtidige tilstander. Arbeidsbelastning, design og automatisering kan påvirke prosessen.",
+    "limits": "En teoretisk modell er ikke i seg selv en effektstudie. Måling og anvendelse må valideres i den konkrete oppgaven og konteksten.",
+    "quiz": {
+      "prompt": "En operatør har oppdaget et signal og forstått betydningen. Hvilket nivå gjelder vurdering av hvordan situasjonen kan utvikle seg?",
+      "options": [
+        "Projeksjon av fremtidig tilstand.",
+        "Persepsjon alene.",
+        "Ren motorisk utførelse."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er modellens tredje nivå.",
+        "Persepsjon er modellens første nivå.",
+        "Utførelse av handling er ikke det samme som projeksjon."
+      ]
+    }
+  },
+  {
+    "id": "robertson2013",
+    "authors": "Michelle M. Robertson, Vincent M. Ciriello og Angela M. Garabet",
+    "year": 2013,
+    "title": "Office ergonomics training and a sit-stand workstation: effects on musculoskeletal and visual symptoms and performance of office workers",
+    "field": "Ergonomisk psykologi",
+    "journal": "Applied Ergonomics, 44(1), 73–85",
+    "doi": "10.1016/j.apergo.2012.05.001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22727324/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hva kan ergonomisk opplæring bidra med ved bruk av hev–senk-arbeidsstasjoner?",
+    "method": "Randomisert laboratoriestudie med 22 deltakere fordelt på omfattende eller minimal ergonomisk opplæring, med åtte timers simulert kontorarbeid daglig i 15 dager.",
+    "finding": "Gruppen med mer omfattende opplæring rapporterte mindre ubehag, varierte arbeidsstilling og presterte bedre enn gruppen med minimal opplæring.",
+    "limits": "Små grupper, kort varighet og simulert arbeid. Effekten av arbeidsstasjonen alene ble ikke isolert fra opplæringen i denne sammenligningen.",
+    "quiz": {
+      "prompt": "Hva kan sammenligningen mellom opplæringsgruppene belyse?",
+      "options": [
+        "At hev–senk-bord alene forebygger alle muskel- og skjelettplager.",
+        "At ergonomisk opplæring kan bidra til bedre bruk av arbeidsstasjonen.",
+        "At resultatene dokumenterer livslang effekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien isolerer ikke bordets selvstendige effekt.",
+        "Dette samsvarer med forsøksdesignet og utfallene.",
+        "Oppfølgingen var 15 dager."
+      ]
+    }
+  },
+  {
+    "id": "valkenburg2013",
+    "authors": "Patti M. Valkenburg og Jochen Peter",
+    "year": 2013,
+    "title": "The Differential Susceptibility to Media Effects Model",
+    "field": "Mediepsykologi",
+    "journal": "Journal of Communication, 63(2), 221–243",
+    "doi": "10.1111/jcom.12024",
+    "source": "https://academic.oup.com/joc/article-abstract/63/2/221/4085964",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvorfor påvirkes mennesker ulikt av de samme mediene?",
+    "method": "Teoretisk syntese og videreutvikling av tidligere teorier om medieeffekter.",
+    "finding": "Modellen skiller mellom disposisjonell, utviklingsmessig og sosial mottakelighet, og foreslår kognitive, emosjonelle og aktiveringsrelaterte responsprosesser som mellomledd.",
+    "limits": "Modellen angir hypoteser om betingede effekter, ikke universelle effektstørrelser. De enkelte sammenhengene krever empirisk testing.",
+    "quiz": {
+      "prompt": "Hvorfor er det ifølge modellen utilstrekkelig å kjenne bare medieinnholdet?",
+      "options": [
+        "Mottakeligheten og responsprosessene varierer mellom personer og situasjoner.",
+        "Medier har aldri noen psykologisk effekt.",
+        "Alle mottakere reagerer likt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver nettopp slike forskjeller.",
+        "Modellen undersøker betingelsene for effekter.",
+        "Lik eksponering innebærer ikke nødvendigvis lik respons."
+      ]
+    }
+  },
+  {
+    "id": "suler2004",
+    "authors": "John Suler",
+    "year": 2004,
+    "title": "The online disinhibition effect",
+    "field": "Cyberpsykologi",
+    "journal": "CyberPsychology & Behavior, 7(3), 321–326",
+    "doi": "10.1089/1094931041291295",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15257832/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk arbeid.",
+    "question": "Hvilke forhold kan gjøre mennesker mindre hemmet i digital kommunikasjon?",
+    "method": "Teoretisk analyse av seks samvirkende faktorer, blant annet anonymitet, usynlighet og asynkronitet.",
+    "finding": "Modellen forklarer hvordan digitale forhold kan fremme både åpen selvavsløring og mer fiendtlig atferd. Personlighet kan påvirke graden av hemningsreduksjon.",
+    "limits": "Artikkelen etablerer ikke kausale effektstørrelser for hver faktor. Digitale plattformer og normer varierer.",
+    "quiz": {
+      "prompt": "Hva innebærer asynkronitet i denne modellen?",
+      "options": [
+        "At brukere alltid er anonyme.",
+        "At kommunikasjonen ikke krever umiddelbar respons fra samtalepartneren.",
+        "At all digital kommunikasjon skjer i sanntid."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Anonymitet er en separat faktor.",
+        "Tidsforskyvning kan endre opplevelsen av sosial respons.",
+        "Det beskriver synkron kommunikasjon."
+      ]
+    }
+  },
+  {
+    "id": "schmidt2015",
+    "authors": "Susanne Schmidt og Martin Eisend",
+    "year": 2015,
+    "title": "Advertising Repetition: A Meta-Analysis on Effective Frequency in Advertising",
+    "field": "Reklamepsykologi",
+    "journal": "Journal of Advertising, 44(4), 415–428",
+    "doi": "10.1080/00913367.2015.1018460",
+    "source": "https://ucrisportal.univie.ac.at/en/publications/advertising-repetition-a-meta-analysis-on-effective-frequency-in-/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan varierer responsen på reklame med gjentatt eksponering?",
+    "method": "Metaanalyse av studier om reklamegjentakelse og forbrukerrespons, inkludert hukommelse og holdninger.",
+    "finding": "Gjentakelse kan styrke hukommelse og holdninger, men responsforløpet varierer etter utfallsmål og betingelser; mer eksponering gir ikke nødvendigvis proporsjonalt bedre respons.",
+    "limits": "Resultatene avhenger av eksponeringsmåte, kontekst og utfall. Eksperimentelle gjennomsnitt kan ikke brukes som universelle regler for kampanjer eller kjøpsatferd.",
+    "quiz": {
+      "prompt": "Hvorfor bør reklamens hukommelseseffekt og holdningseffekt vurderes separat?",
+      "options": [
+        "Fordi hukommelse alltid er identisk med kjøpsatferd.",
+        "Fordi reklame aldri påvirker holdninger.",
+        "Fordi gjentakelse kan påvirke de to utfallene forskjellig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Hukommelse og kjøp er forskjellige utfall.",
+        "Det er en ubegrunnet generalisering.",
+        "Separate utfallsmål gir en mer presis tolkning."
+      ]
+    }
+  },
+  {
+    "id": "scheibehenne2010",
+    "authors": "Benjamin Scheibehenne, Rainer Greifeneder og Peter M. Todd",
+    "year": 2010,
+    "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+    "field": "Forbrukerpsykologi",
+    "journal": "Journal of Consumer Research, 37(3), 409–425",
+    "doi": "10.1086/651235",
+    "source": "https://academic.oup.com/jcr/article-abstract/37/3/409/1827647",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Gir flere valgmuligheter generelt mindre beslutningsmotivasjon eller tilfredshet?",
+    "method": "Metaanalyse av 63 betingelser fra 50 publiserte og upubliserte eksperimenter, med til sammen 5036 deltakere.",
+    "finding": "Gjennomsnittseffekten var nær null, med betydelig variasjon mellom studiene. Ingen tilstrekkelig betingelse for valgoverbelastning ble identifisert.",
+    "limits": "En nær null gjennomsnittseffekt utelukker ikke effekter i bestemte kontekster. Moderatoranalyser og utfallsmål krever særskilt vurdering.",
+    "quiz": {
+      "prompt": "Hvordan bør en gjennomsnittseffekt nær null med betydelig variasjon tolkes?",
+      "options": [
+        "Som grunn til å undersøke hvilke betingelser som kan forklare variasjonen.",
+        "Som bevis på at valgoverbelastning aldri forekommer.",
+        "Som bevis på at store utvalg alltid er skadelige."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Gjennomsnittet kan skjule kontekstavhengige forskjeller.",
+        "Enkelte studier kan vise effekter selv om gjennomsnittet er nær null.",
+        "Studiene gir ikke grunnlag for en universell negativ effekt."
+      ]
+    }
+  },
+  {
+    "id": "kahneman1990",
+    "authors": "Daniel Kahneman, Jack L. Knetsch og Richard H. Thaler",
+    "year": 1990,
+    "title": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+    "field": "Økonomisk psykologi",
+    "journal": "Journal of Political Economy, 98(6), 1325–1348",
+    "doi": "10.1086/261737",
+    "source": "https://www.journals.uchicago.edu/doi/10.1086/261737",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan eierskap påvirke hvor mye mennesker krever for å gi fra seg en gjenstand sammenlignet med betalingsvilligheten?",
+    "method": "Kontrollerte markedseksperimenter med tildelte forbruksgoder og muligheter for handel og læring.",
+    "finding": "Eierskapseffekten vedvarte i flere av de undersøkte markedssituasjonene: selgeres kompensasjonskrav kunne overstige kjøperes betalingsvillighet.",
+    "limits": "Eksperimentelle gjenstander, markedsregler og erfaring kan påvirke resultatene. Effekten er ikke en universell verdsettingsregel og identifiserer ikke alene alle underliggende mekanismer.",
+    "quiz": {
+      "prompt": "Hva beskriver eierskapseffekten i disse forsøkene?",
+      "options": [
+        "At selgere alltid kjenner markedsprisen bedre enn kjøpere.",
+        "At eierskap kan påvirke verdsettingen av et gode, slik at kompensasjonskravet overstiger betalingsvilligheten.",
+        "At alle goder har identisk subjektiv verdi."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette følger ikke av verdsettingsforskjellen.",
+        "Dette beskriver den observerte forskjellen mellom eier og kjøper.",
+        "Subjektiv verdsetting kan variere."
+      ]
+    }
+  },
+  {
+    "id": "cox1997",
+    "authors": "Martha J. Cox og Blair Paley",
+    "year": 1997,
+    "title": "Families as Systems",
+    "field": "Familiepsykologi",
+    "journal": "Annual Review of Psychology, 48, 243–267",
+    "doi": "10.1146/annurev.psych.48.1.243",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9046561/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan systemteori bidra til å forstå utvikling og tilpasning i familier?",
+    "method": "Teoretisk og narrativ forskningsoversikt over dynamiske systemmodeller anvendt på familier og relevante empiriske undersøkelser.",
+    "finding": "Systemperspektivet organiserer kunnskap om hvordan gjensidige reguleringsprosesser og flere samtidige påvirkninger former utvikling og nære relasjoner.",
+    "limits": "Oversikten er ikke uttømmende og gir ikke en samlet effektstørrelse eller en kausal test av alle systemteoretiske antakelser.",
+    "quiz": {
+      "prompt": "Hva skiller et dynamisk familiesystemperspektiv fra en rent individuell forklaring?",
+      "options": [
+        "Relasjoner og gjensidige påvirkninger inngår i forklaringen.",
+        "Individuelle forskjeller kan aldri ha betydning.",
+        "Alle familiemedlemmer påvirkes alltid identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Systemperspektivet vektlegger samspill.",
+        "Individuelle og relasjonelle forhold kan begge være relevante.",
+        "Gjensidig påvirkning innebærer ikke identiske reaksjoner."
+      ]
+    }
+  },
+  {
+    "id": "karney1995",
+    "authors": "Benjamin R. Karney og Thomas N. Bradbury",
+    "year": 1995,
+    "title": "The longitudinal course of marital quality and stability: A review of theory, method, and research",
+    "field": "Parpsykologi",
+    "journal": "Psychological Bulletin, 118(1), 3–34",
+    "doi": "10.1037/0033-2909.118.1.3",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7644604/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan endringer i ekteskapets kvalitet og stabilitet forstås over tid?",
+    "method": "Forskningsoversikt over teori, metode og resultater fra 115 longitudinelle studier som omfattet mer enn 45 000 ekteskap.",
+    "finding": "Oversikten integrerer eksisterende teorier og longitudinell forskning i en modell for endring i samlivskvalitet og stabilitet, og identifiserer behov for bedre forskningsmetoder.",
+    "limits": "Studiene varierer i målinger og utvalg. Historiske ekteskapsutvalg kan ikke uten videre representere alle moderne samlivsformer. Longitudinelle sammenhenger etablerer ikke automatisk årsak.",
+    "quiz": {
+      "prompt": "Hvorfor er longitudinelle data særlig relevante når samlivskvalitet undersøkes?",
+      "options": [
+        "De eliminerer automatisk all konfundering.",
+        "De gjør det mulig å undersøke endring i samlivskvalitet over tid.",
+        "De forutsetter at parforhold ikke endrer seg."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Konfundering kan også forekomme i longitudinelle studier.",
+        "Gjentatte observasjoner kan belyse utviklingsforløp.",
+        "Endring er nettopp et sentralt forskningsspørsmål."
+      ]
+    }
+  },
+  {
+    "id": "pinquart2017",
+    "authors": "Martin Pinquart",
+    "year": 2017,
+    "title": "Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis",
+    "field": "Foreldrepsykologi",
+    "journal": "Developmental Psychology, 53(5), 873–932",
+    "doi": "10.1037/dev0000295",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28459276/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger ulike foreldredimensjoner og foreldrestiler sammen med eksternaliserende problemer hos barn og ungdom?",
+    "method": "Metaanalyse av 1 435 studier med samtidige og longitudinelle sammenhenger og undersøkelser av moderatorer.",
+    "finding": "Varme, atferdsregulering og autonomistøtte viste små eller svært små negative sammenhenger med eksternaliserende problemer. Hard og psykologisk kontroll viste sterkere positive sammenhenger. Flere longitudinelle sammenhenger var toveis.",
+    "limits": "Sammenhenger varierer med målemetoder og utvalg. Observasjonsdata gir ikke grunnlag for å fastslå årsak eller trekke sikre slutninger om enkeltfamilier.",
+    "quiz": {
+      "prompt": "Hva innebærer en toveis sammenheng mellom foreldreatferd og barnets atferd?",
+      "options": [
+        "At foreldreatferd er irrelevant.",
+        "At barns atferd alltid er foreldrenes skyld.",
+        "At foreldreatferd og barns atferd kan påvirke hverandre over tid."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Foreldreatferd kan fortsatt være relevant.",
+        "Sammenhenger kan ikke reduseres til ensidig skyld.",
+        "Dette uttrykker gjensidig påvirkning, uten å etablere alle kausale mekanismer."
+      ]
+    }
+  },
+  {
+    "id": "mchale2012",
+    "authors": "Susan M. McHale, Kimberly A. Updegraff og Shawn D. Whiteman",
+    "year": 2012,
+    "title": "Sibling Relationships and Influences in Childhood and Adolescence",
+    "field": "Søskenpsykologi",
+    "journal": "Journal of Marriage and Family, 74(5), 913–930",
+    "doi": "10.1111/j.1741-3737.2012.01011.x",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24653527/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvilken betydning kan søskenrelasjoner ha for barns og ungdommers utvikling?",
+    "method": "Narrativ forskningsoversikt over sentrale teorier og empirisk forskning fra de foregående to tiårene.",
+    "finding": "Forskningen beskriver søsken som sentrale aktører i familielivet og viser variasjon i relasjonskvalitet og sammenhenger med utvikling og tilpasning, blant annet gjennom støtte, konflikt og læring.",
+    "limits": "Søskenroller varierer med kultur, alder og familiekontekst. Oversikten gir ikke en universell kausal effekt eller et fast mønster for fødselsrekkefølge.",
+    "quiz": {
+      "prompt": "Hvorfor bør søskenrelasjoner undersøkes som en del av barnets utviklingsmiljø?",
+      "options": [
+        "De kan innebære både støtte, konflikt og læring som varierer mellom familier.",
+        "Fordi alle søskenrelasjoner har samme virkning.",
+        "Fordi søsken alltid er viktigere enn alle andre relasjoner."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjenspeiler variasjonen i forskningen.",
+        "Relasjonskvalitet og kontekst varierer.",
+        "Oversikten fastslår ikke en universell rangering av relasjoners betydning."
+      ]
+    }
+  },
+  {
+    "id": "verhage2016",
+    "authors": "Marije L. Verhage, Carlo Schuengel, Sheri Madigan, R. M. Pasco Fearon, Mirjam Oosterman, Rosalinda Cassibba, Marian J. Bakermans-Kranenburg og Marinus H. van IJzendoorn",
+    "year": 2016,
+    "title": "Narrowing the transmission gap: A synthesis of three decades of research on intergenerational transmission of attachment",
+    "field": "Intergenerasjonell psykologi",
+    "journal": "Psychological Bulletin, 142(4), 337–366",
+    "doi": "10.1037/bul0000038",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26653864/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Publisert rettelse fra 2018 (DOI 10.1037/bul0000149; https://pubmed.ncbi.nlm.nih.gov/29595300/) kontrollert: prosentfordeling i tabell 7 er korrigert.",
+    "question": "Hvor sterk er sammenhengen mellom omsorgspersoners tilknytningsrepresentasjoner og barnets tilknytning til omsorgspersonen?",
+    "method": "Metaanalyse av 95 utvalg med totalt 4 819 deltakere, moderatoranalyser og stianalyser av omsorgspersonens sensitivitet.",
+    "finding": "Korrelasjonen for trygg/autonom overføring var 0,31 og for uforløst overføring 0,21, svakere enn tidligere rapportert. Sensitivitet forklarte bare deler av sammenhengen, og effektstørrelser varierte mellom utvalg.",
+    "limits": "Korrelasjoner er ikke deterministiske eller tilstrekkelige til individuell prediksjon. Moderatoreffekter og mulige publikasjonsforskjeller begrenser generalisering. Korrigert tabell 7 må brukes ved videre talluttrekk.",
+    "quiz": {
+      "prompt": "Hva betyr det at omsorgspersonens sensitivitet ikke forklarte hele sammenhengen mellom generasjonenes tilknytningsmønstre?",
+      "options": [
+        "At sensitivitet ikke har noen betydning.",
+        "At flere mekanismer kan være relevante, og at den observerte sammenhengen ikke er fullstendig forklart.",
+        "At barnets tilknytning er genetisk forutbestemt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Delvis forklaring er ikke det samme som fravær av sammenheng.",
+        "Dette beskriver det gjenværende forklaringsgapet.",
+        "Studien etablerer ikke genetisk determinisme."
+      ]
+    }
+  },
+  {
+    "id": "brown2017",
+    "authors": "Daniel J. Brown og David Fletcher",
+    "year": 2017,
+    "title": "Effects of Psychological and Psychosocial Interventions on Sport Performance: A Meta-Analysis",
+    "field": "Idrettspsykologi",
+    "journal": "Sports Medicine, 47(1), 77–99",
+    "doi": "10.1007/s40279-016-0552-7",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27241124/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan påvirker psykologiske og psykososiale intervensjoner idrettsprestasjoner?",
+    "method": "Metaanalyse av randomiserte kontrollerte studier; 35 studier med 997 deltakere ved avsluttet tiltak og åtte med 189 deltakere ved oppfølging.",
+    "finding": "Ved avsluttet tiltak var Hedges' g 0,57 (95 % KI 0,22–0,92). Ved oppfølging etter én til fire uker var estimatet 1,16 (95 % KI 0,25–2,08).",
+    "limits": "Tiltak og prestasjonsmål varierer. Det brede intervallet og færre oppfølgingsstudier gir usikkerhet om varighet. Ingen rent sosiale intervensjoner inngikk.",
+    "quiz": {
+      "prompt": "Hvorfor bør den større effektstørrelsen ved oppfølging tolkes forsiktig?",
+      "options": [
+        "Oppfølgingsgrunnlaget var mindre og konfidensintervallet bredere.",
+        "Alle randomiserte studier er ugyldige.",
+        "En standardisert effektstørrelse er alltid en prosentandel."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Færre studier gir et mer usikkert estimat.",
+        "Randomisering er en styrke, men eliminerer ikke all usikkerhet.",
+        "Hedges' g uttrykker en standardisert forskjell."
+      ]
+    }
+  },
+  {
+    "id": "hatzigeorgiadis2011",
+    "authors": "Antonis Hatzigeorgiadis, Nikos Zourbanos, Evangelos Galanis og Yiannis Theodorakis",
+    "year": 2011,
+    "title": "Self-Talk and Sports Performance: A Meta-Analysis",
+    "field": "Prestasjonspsykologi",
+    "journal": "Perspectives on Psychological Science, 6(4), 348–356",
+    "doi": "10.1177/1745691611413136",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26167788/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Kan strukturert indre dialog forbedre utførelsen av idrettsoppgaver?",
+    "method": "Metaanalyse av 32 studier med 62 effektstørrelser og moderatoranalyser av oppgavetype og intervensjon.",
+    "finding": "Gjennomsnittlig standardisert effektstørrelse var 0,48. Effektene var blant annet større for nye oppgaver og oppgaver med finmotoriske krav.",
+    "limits": "Gjennomsnittet sier ikke hvilken strategi som er best for enhver utøver. Oppgaver, tiltak og målemetoder varierer; moderatorfunn bør etterprøves.",
+    "quiz": {
+      "prompt": "Hva tilsier forskjellene mellom oppgavetyper i metaanalysen?",
+      "options": [
+        "Samme indre dialog er alltid optimal.",
+        "Mentale strategier bør vurderes i lys av oppgavens krav.",
+        "Indre dialog erstatter fysisk øving."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Effekten varierer med oppgaven.",
+        "Oppgavespesifikke forskjeller er relevante for valg av strategi.",
+        "Studien etablerer ikke at fysisk øving er overflødig."
+      ]
+    }
+  },
+  {
+    "id": "lochbaum2026",
+    "authors": "Marc Lochbaum og Fanny Arendt",
+    "year": 2026,
+    "title": "A Meta-Analysis of the CSAI-2 and CSAI-2R with Objective Sport Performance from 1985–2026",
+    "field": "Konkurransepsykologi",
+    "journal": "Sports, 14(8), 334",
+    "doi": "10.3390/sports14080334",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42646872/",
+    "verification": "PubMed, tidsskriftets bibliografi og sammendrag samt utvalgte metode- og resultatavsnitt kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger kognitiv angst, somatisk angst og selvtillit før konkurranse sammen med objektive idrettsprestasjoner?",
+    "method": "Systematisk oversikt og metaanalyse med tilfeldige effekter av 48 studier med 3 659 utøvere; standardiserte gruppeforskjeller og korrelasjoner.",
+    "finding": "Samlede sammenhenger var små til moderate i forventet retning, men prediksjonsintervallene var brede. Noen idrettsspesifikke undergrupper viste mer konsistente mønstre.",
+    "limits": "Studiene omfattet hovedsakelig individuelle idretter og brukte oftest det opprinnelige måleinstrumentet. Brede prediksjonsintervaller og observasjonelle sammenhenger begrenser individuell og kausal tolkning.",
+    "quiz": {
+      "prompt": "Hva viser et bredt prediksjonsintervall i en metaanalyse?",
+      "options": [
+        "At alle enkeltstudier gir samme resultat.",
+        "At den samlede sammenhengen nødvendigvis er kausal.",
+        "At resultater fra fremtidige sammenlignbare studier kan variere betydelig."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Et bredt intervall uttrykker tvert imot variasjon.",
+        "Prediksjonsintervaller etablerer ikke årsakssammenheng.",
+        "Dette er relevant når et gjennomsnittsresultat overføres til nye utvalg."
+      ]
+    }
+  },
+  {
+    "id": "rhodes2015",
+    "authors": "Ryan E. Rhodes og Andrew Kates",
+    "year": 2015,
+    "title": "Can the Affective Response to Exercise Predict Future Motives and Physical Activity Behavior? A Systematic Review of Published Evidence",
+    "field": "Treningspsykologi",
+    "journal": "Annals of Behavioral Medicine, 49(5), 715–731",
+    "doi": "10.1007/s12160-015-9704-5",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25921307/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Henger følelsesmessige reaksjoner under og etter trening sammen med senere fysisk aktivitet?",
+    "method": "Systematisk litteraturoversikt etter PRISMA med 24 inkluderte studier.",
+    "finding": "Mer positiv følelsesmessig endring under moderat intensitet hang sammen med senere fysisk aktivitet, mens følelsesrespons etter trening ikke viste tilsvarende sammenheng.",
+    "limits": "Sammenhenger er ikke bevis på at endring av følelsesrespons alene gir varig aktivitetsøkning. Intensitet, måletidspunkt og utvalg varierer.",
+    "quiz": {
+      "prompt": "Hvilket skille er sentralt i oversikten?",
+      "options": [
+        "Følelsesrespons under trening versus etter trening.",
+        "Fysisk aktivitet versus all annen atferd, uten måling av følelser.",
+        "At alle følelser måles identisk uansett tidspunkt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Måletidspunktet var relevant for sammenhengene.",
+        "Følelsesrespons var et sentralt mål.",
+        "Responsen under og etter aktivitet kan ha ulik sammenheng med senere atferd."
+      ]
+    }
+  },
+  {
+    "id": "kellmann2018",
+    "authors": "Michael Kellmann, Maurizio Bertollo, Laurent Bosquet, Michel Brink, Aaron J. Coutts, Rob Duffield, Daniel Erlacher, Shona L. Halson, Anne Hecksteden, Jahan Heidari, K. Wolfgang Kallus, Romain Meeusen, Iñigo Mujika, Claudio Robazza, Sabrina Skorski, Ranel Venter og Jürgen Beckmann",
+    "year": 2018,
+    "title": "Recovery and Performance in Sport: Consensus Statement",
+    "field": "Restitusjonspsykologi",
+    "journal": "International Journal of Sports Physiology and Performance, 13(2), 240–245",
+    "doi": "10.1123/ijspp.2017-0759",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29345524/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Konsensusuttalelse, ikke en enkelt effektstudie.",
+    "question": "Hvordan kan fysisk og psykisk belastning og restitusjon forstås samlet i idrett?",
+    "method": "Tverrfaglig ekspertkonsensus etter et symposium i 2016, med definisjoner, teoretiske rammer og praktiske implikasjoner fra forskningen.",
+    "finding": "Konsensus fremhever at treningsbelastning, konkurranse og øvrige livskrav må vurderes sammen med restitusjon, og at responsen varierer mellom og innen individer.",
+    "limits": "Konsensusuttalelsen gir ikke en samlet kausal effektstørrelse eller en universell restitusjonsplan. Praktiske tiltak må vurderes ut fra utøver og kontekst.",
+    "quiz": {
+      "prompt": "Hvorfor bør restitusjon vurderes sammen med øvrige livsbelastninger?",
+      "options": [
+        "Fordi bare treningsmengden påvirker restitusjon.",
+        "Fordi belastninger utenfor idretten også kan påvirke balansen mellom belastning og restitusjon.",
+        "Fordi alle utøvere trenger identisk hviletid."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Konsensus omfatter også belastning utenfor trening.",
+        "Samlet belastning er sentral i rammeverket.",
+        "Restitusjonsbehov kan variere."
+      ]
+    }
+  },
+  {
+    "id": "pargament1998",
+    "authors": "Kenneth I. Pargament, Bruce W. Smith, Harold G. Koenig og Lisa Perez",
+    "year": 1998,
+    "title": "Patterns of Positive and Negative Religious Coping with Major Life Stressors",
+    "field": "Religionspsykologi",
+    "journal": "Journal for the Scientific Study of Religion, 37(4), 710–724",
+    "doi": "10.2307/1388152",
+    "source": "https://scholars.duke.edu/publication/752176",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike former for religiøs mestring skilles empirisk?",
+    "method": "Eksplorative og konfirmatoriske faktoranalyser i tre utvalg med betydelige livsbelastninger; utvikling av Brief RCOPE med 14 ledd.",
+    "finding": "Forskerne identifiserte mønstre av positiv religiøs mestring, som å søke åndelig støtte, og negativ religiøs mestring, som å oppleve åndelig konflikt. Mønstrene hadde ulike sammenhenger med helse og tilpasning.",
+    "limits": "Faktoranalyser og sammenhenger dokumenterer ikke kausalitet. Utvalgenes religiøse og kulturelle kontekst begrenser generalisering til andre trosretninger og livssyn.",
+    "quiz": {
+      "prompt": "Hva er hovedbegrunnelsen for å skille positiv og negativ religiøs mestring?",
+      "options": [
+        "Ulike religiøse mestringsmønstre kan ha forskjellige sammenhenger med tilpasning.",
+        "All religiøs mestring har identisk virkning.",
+        "Religiøs tilhørighet alene forklarer alle mestringsstrategier."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med de empirisk identifiserte mønstrene.",
+        "Studien skiller nettopp mellom ulike mønstre.",
+        "Tilhørighet alene beskriver ikke hvordan en person håndterer belastning."
+      ]
+    }
+  },
+  {
+    "id": "garssen2021",
+    "authors": "Bert Garssen, Anja Visser og Grieteke Pool",
+    "year": 2021,
+    "title": "Does Spirituality or Religion Positively Affect Mental Health? Meta-analysis of Longitudinal Studies",
+    "field": "Spiritualitetsforskning",
+    "journal": "International Journal for the Psychology of Religion, 31(1), 4–20",
+    "doi": "10.1080/10508619.2020.1729570",
+    "source": "https://doi.org/10.1080/10508619.2020.1729570",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Universitetets forskningsregister og tidsskriftets sammendrag kontrollert.",
+    "question": "Hvordan henger religiøsitet og spiritualitet sammen med senere psykisk helse?",
+    "method": "Metaanalyse med tilfeldige effekter av 48 longitudinelle studier og 59 uavhengige utvalg, med flere mål på psykisk helse.",
+    "finding": "Den samlede sammenhengen var liten: r = 0,08 (95 % KI 0,06–0,10). Blant åtte kategorier av religiøsitet og spiritualitet var offentlig religiøs deltakelse og religionens betydning signifikant forbundet med utfallet.",
+    "limits": "Longitudinelle observasjoner etablerer ikke alene årsak. Analysen fokuserte på positive aspekter ved religiøsitet og spiritualitet, ikke religiøs konflikt eller negative mestringsmønstre.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av r = 0,08?",
+      "options": [
+        "Spiritualitet forklarer 8 prosent av all psykisk helse.",
+        "Det ble funnet en liten gjennomsnittlig positiv sammenheng, uten sikker kausal konklusjon.",
+        "Alle religiøse personer har bedre psykisk helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En korrelasjonskoeffisient kan ikke tolkes slik.",
+        "Dette skiller effektens størrelse fra kausalitet.",
+        "Gjennomsnittlige sammenhenger gjelder ikke alle individer."
+      ]
+    }
+  },
+  {
+    "id": "chen2025",
+    "authors": "Lihan Chen, Rachele Benjamin, Yingchi Guo, Addison Lai og Steven J. Heine",
+    "year": 2025,
+    "title": "Managing the terror of publication bias: A systematic review of the mortality salience hypothesis",
+    "field": "Dødspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 129(1), 20–41",
+    "doi": "10.1037/pspa0000438",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40193452/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Nyere replikasjonsstudier fra 2022 og 2023 kontrollert som kontekst.",
+    "question": "Hvor robust er den empiriske støtten for hypotesen om virkninger av påminnelser om egen dødelighet?",
+    "method": "Systematisk forskningsoversikt og metaanalyser med flere metoder for vurdering og korreksjon av publikasjonsbias; 643–825 studier avhengig av analyse.",
+    "finding": "Analysemetodene ga delvis motstridende resultater. Syntesen tyder på at enkelte effekter kan være reelle, men variasjonen var stor, mange studier hadde lav statistisk styrke, og flere funn kan være tilfeldige.",
+    "limits": "Biasjusteringer bygger på ulike antakelser. Funnene gir ikke grunnlag for å anta at påminnelser om dødelighet alltid fører til verdensbildeforsvar. Replikasjoner med tilstrekkelig statistisk styrke er nødvendige.",
+    "quiz": {
+      "prompt": "Hvorfor brukte forskerne flere metoder for å vurdere publikasjonsbias?",
+      "options": [
+        "Fordi alle metodene nødvendigvis gir samme resultat.",
+        "Fordi publikasjonsbias alltid kan fjernes fullstendig.",
+        "Fordi metodene bygger på ulike antakelser og kan gi forskjellige konklusjoner."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Resultatene var delvis motstridende.",
+        "Ingen enkeltmetode garanterer full korreksjon.",
+        "Flere metoder kan synliggjøre usikkerhet og følsomhet for antakelser."
+      ]
+    }
+  },
+  {
+    "id": "stroebe1999",
+    "authors": "Margaret Stroebe og Henk Schut",
+    "year": 1999,
+    "title": "The dual process model of coping with bereavement: rationale and description",
+    "field": "Sorgpsykologi",
+    "journal": "Death Studies, 23(3), 197–224",
+    "doi": "10.1080/074811899201046",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10848151/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Teoretisk modell.",
+    "question": "Hvordan kan mestring av sorg forstås som en dynamisk prosess?",
+    "method": "Teoretisk modellutvikling med drøfting av tidligere sorgteorier og relevant empirisk forskning.",
+    "finding": "Modellen skiller mellom tapsorienterte og gjenoppbyggingsorienterte belastninger og beskriver veksling mellom å møte og midlertidig unngå disse. Pauser kan inngå i adaptiv mestring.",
+    "limits": "Modellen er ikke en universell tidsplan eller en direkte effektstudie. Sorgforløp varierer mellom individer og kulturelle kontekster.",
+    "quiz": {
+      "prompt": "Hva er et sentralt kjennetegn ved den tosporede sorgmodellen?",
+      "options": [
+        "Veksling mellom å forholde seg til tapet og å håndtere hverdagens nye krav.",
+        "Alle sørgende gjennomgår identiske stadier i samme rekkefølge.",
+        "Enhver pause fra sorgbearbeiding er skadelig."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver en dynamisk reguleringsprosess.",
+        "Den forutsetter ikke en fast stadiesekvens.",
+        "Pauser kan være en del av mestringen."
+      ]
+    }
+  },
+  {
+    "id": "hobfoll2007",
+    "authors": "Stevan E. Hobfoll, Patricia Watson, Carl C. Bell, Richard A. Bryant, Melissa J. Brymer, Matthew J. Friedman, Merle Friedman, Berthold P. R. Gersons, Joop T. V. M. de Jong, Christopher M. Layne, Shira Maguen, Yuval Neria, Ann E. Norwood, Robert S. Pynoos, Dori Reissman, Josef I. Ruzek, Arieh Y. Shalev, Zahava Solomon, Alan M. Steinberg og Robert J. Ursano",
+    "year": 2007,
+    "title": "Five essential elements of immediate and mid-term mass trauma intervention: empirical evidence",
+    "field": "Krisepsykologi",
+    "journal": "Psychiatry, 70(4), 283–315; discussion 316–369",
+    "doi": "10.1521/psyc.2007.70.4.283",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18181708/",
+    "verification": "Bibliografisk post og tilgjengelig sammendrag kontrollert; ikke fulltekstgjennomgått. Ekspertkonsensus og forskningsoversikt, ikke en enkelt effektstudie.",
+    "question": "Hvilke overordnede prinsipper kan veilede tidlig og mellomlangsiktig psykososial støtte etter katastrofer?",
+    "method": "Internasjonalt ekspertpanel som sammenfattet og ekstrapolerte forskning fra relevante fagområder for å utvikle konsensus om støtteprinsipper.",
+    "finding": "Panelet fremhevet trygghet, ro, individuell og kollektiv mestringstro, sosial tilknytning og håp som fem sentrale prinsipper.",
+    "limits": "Rammeverket er ikke en randomisert test av en samlet intervensjon. Tiltak må tilpasses lokale forhold, behov og tilgjengelige ressurser.",
+    "quiz": {
+      "prompt": "Hvordan bør de fem prinsippene forstås?",
+      "options": [
+        "Som en identisk behandlingsprotokoll for alle kriser.",
+        "Som overordnede, forskningsinformerte prinsipper for kontekstsensitiv støtte.",
+        "Som bevis på at spesialisert behandling aldri trengs."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Rammeverket må tilpasses situasjonen.",
+        "Dette gjenspeiler konsensusarbeidets formål.",
+        "Noen personer kan ha behov for ytterligere faglig hjelp."
+      ]
+    }
+  },
+  {
+    "id": "brewin2000",
+    "authors": "Chris R. Brewin, Bernice Andrews og John D. Valentine",
+    "year": 2000,
+    "title": "Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults",
+    "field": "Traumepsykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 68(5), 748–766",
+    "doi": "10.1037/0022-006X.68.5.748",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11068961/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvilke forhold er forbundet med PTSD etter traumatiske hendelser?",
+    "method": "Metaanalyser av 14 risikofaktorer med undersøkelser av variasjon mellom utvalg og studiemetoder.",
+    "finding": "De enkelte risikofaktorene hadde beskjedne effektstørrelser. Hendelsens alvorlighet, manglende sosial støtte og ytterligere belastninger hadde noe sterkere sammenhenger enn forhold før traumet.",
+    "limits": "Statistiske sammenhenger fastslår ikke individuelle utfall eller årsak. Målemetoder, utvalg og tidspunkt varierer.",
+    "quiz": {
+      "prompt": "Hvorfor er en enkelt risikofaktor utilstrekkelig til å forutsi PTSD hos en bestemt person?",
+      "options": [
+        "Effektene var beskjedne og flere kontekstuelle forhold kan bidra.",
+        "Alle personer reagerer identisk på traumer.",
+        "Risikofaktorer er det samme som diagnostiske kriterier."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjenspeiler usikkerheten og variasjonen i funnene.",
+        "Reaksjoner varierer mellom personer.",
+        "Prediktorer og diagnostiske kriterier er forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "wade2014",
+    "authors": "Nathaniel G. Wade, William T. Hoyt, Julia E. M. Kidwell og Everett L. Worthington Jr.",
+    "year": 2014,
+    "title": "Efficacy of psychotherapeutic interventions to promote forgiveness: A meta-analysis",
+    "field": "Tilgivelsespsykologi",
+    "journal": "Journal of Consulting and Clinical Psychology, 82(1), 154–170",
+    "doi": "10.1037/a0035268",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24364794/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan psykoterapeutiske intervensjoner utformet for å fremme tilgivelse påvirke selvrapportert tilgivelse?",
+    "method": "Metaanalyse med tilfeldige effekter av 54 forskningsrapporter, med 53 effektstørrelser etter tiltak (N = 2323) og 41 ved oppfølging.",
+    "finding": "Tiltakene ga større rapportert tilgivelse enn ingen behandling (standardisert effekt 0,56; 95 % KI 0,43–0,68) og alternative tiltak (0,45; 95 % KI 0,21–0,69).",
+    "limits": "Tiltak, krenkelser og mål varierer. Tilgivelse innebærer ikke nødvendigvis forsoning, kontakt, tillit eller opphevelse av ansvar; ingen skal presses til å tilgi.",
+    "quiz": {
+      "prompt": "Hva kan man slutte av at et tiltak øker selvrapportert tilgivelse?",
+      "options": [
+        "At alle deltakere bør gjenoppta kontakt med den som krenket dem.",
+        "At tiltaket kan påvirke tilgivelse uten at forsoning eller gjenopptatt kontakt følger av det.",
+        "At krenkelsen ikke lenger har betydning."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Kontakt er et separat valg, blant annet avhengig av trygghet.",
+        "Tilgivelse og relasjonell forsoning er forskjellige utfall.",
+        "Et endret psykologisk utfall opphever ikke hendelsen eller ansvar."
+      ]
+    }
+  },
+  {
+    "id": "dedreu2003",
+    "authors": "Carsten K. W. De Dreu og Laurie R. Weingart",
+    "year": 2003,
+    "title": "Task versus relationship conflict, team performance, and team member satisfaction: A meta-analysis",
+    "field": "Konfliktpsykologi",
+    "journal": "Journal of Applied Psychology, 88(4), 741–749",
+    "doi": "10.1037/0021-9010.88.4.741",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12940412/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger oppgavekonflikt og relasjonskonflikt sammen med gruppers prestasjon og tilfredshet?",
+    "method": "Metaanalyse av sammenhenger mellom to konflikttyper og mål på teamprestasjon og tilfredshet; moderatorer omfattet oppgavekompleksitet og samvariasjon mellom konflikttypene.",
+    "finding": "Begge konflikttypene hadde negative gjennomsnittlige sammenhenger med prestasjon og tilfredshet. Oppgavekonflikt hadde svakere negativ sammenheng med prestasjon når den i mindre grad hang sammen med relasjonskonflikt.",
+    "limits": "Korrelasjoner fastslår ikke årsak. Resultatene viser ikke at all faglig uenighet er skadelig; konflikttype, intensitet og kontekst må skilles.",
+    "quiz": {
+      "prompt": "Hva utfordrer metaanalysen ved den enkle antakelsen om at oppgavekonflikt alltid er gunstig?",
+      "options": [
+        "At faglig uenighet aldri forekommer.",
+        "At oppgavekonflikt og relasjonskonflikt er identiske.",
+        "At også oppgavekonflikt hadde negative gjennomsnittlige sammenhenger med prestasjon og tilfredshet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Uenighet inngår i fenomenet som undersøkes.",
+        "Analysen skiller mellom konflikttypene.",
+        "Dette er et sentralt resultat, uten at all uenighet dermed er skadelig."
+      ]
+    }
+  },
+  {
+    "id": "pettigrew2006",
+    "authors": "Thomas F. Pettigrew og Linda R. Tropp",
+    "year": 2006,
+    "title": "A meta-analytic test of intergroup contact theory",
+    "field": "Fredspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 90(5), 751–783",
+    "doi": "10.1037/0022-3514.90.5.751",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16737372/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Nyere forskningskritikk: Paluck, Green og Green (2019), DOI 10.1017/bpp.2018.25, kontrollert som kontekst.",
+    "question": "Hvordan henger kontakt mellom grupper sammen med fordommer?",
+    "method": "Metaanalyse av 713 uavhengige utvalg fra 515 studier, med undersøkelser av metodisk kvalitet og kontaktbetingelser.",
+    "finding": "Kontakt var vanligvis forbundet med mindre fordommer. Gunstige kontaktbetingelser som likeverdig status, samarbeid, felles mål og institusjonell støtte samlet var knyttet til sterkere reduksjon.",
+    "limits": "Forskningsdesign og grupper varierer. En nyere oversikt over 27 randomiserte studier med forsinkede utfall påpeker særlig mangel på forskning om voksnes etniske fordommer og usikkerhet om virkningsbetingelser.",
+    "quiz": {
+      "prompt": "Hvorfor bør kontakthypotesen ikke tolkes som at enhver kontakt automatisk reduserer fordommer?",
+      "options": [
+        "Effekten varierer med betingelser, grupper og forskningsdesign.",
+        "Kontakt har aldri noen effekt.",
+        "Metaanalysen fastslår at alle grupper reagerer identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er i tråd med variasjon og begrensninger i evidensen.",
+        "Gjennomsnittsfunnene støtter hypotesen.",
+        "Gjennomsnittsfunn er ikke universelle individuelle regler."
+      ]
+    }
+  },
+  {
+    "id": "paluck2009",
+    "authors": "Elizabeth Levy Paluck",
+    "year": 2009,
+    "title": "Reducing intergroup prejudice and conflict using the media: A field experiment in Rwanda",
+    "field": "Forsoningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 96(3), 574–587",
+    "doi": "10.1037/a0011989",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19254104/",
+    "verification": "Bibliografi og sammendrag kontrollert mot Princeton Universitys forskningsregister og PubMed-indeksering; ikke fulltekstgjennomgått.",
+    "question": "Kan et radiodrama om konflikt og forsoning påvirke opplevde sosiale normer og atferd?",
+    "method": "Ettårig felteksperiment i Rwanda som sammenlignet et forsoningsorientert radiodrama med et helserelatert program.",
+    "finding": "Intervensjonen påvirket opplevde normer og enkelte former for sosial atferd, men ga lite endring i personlige overbevisninger. Studien skiller dermed mellom sosial normendring og privat holdningsendring.",
+    "limits": "Resultatene er kontekstavhengige og fastslår ikke at medieintervensjoner alene skaper varig fred eller endrer alle holdninger. Normer, atferd og overbevisninger må måles separat.",
+    "quiz": {
+      "prompt": "Hva illustrerer forskjellen mellom endring i sosiale normer og personlige overbevisninger?",
+      "options": [
+        "At sosial atferd alltid er identisk med private holdninger.",
+        "At atferd og opplevde forventninger kan endres uten tilsvarende endring i private overbevisninger.",
+        "At forsoning automatisk følger av medieeksponering."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien viser at disse utfallene kan være forskjellige.",
+        "Dette er en sentral implikasjon av forsøket.",
+        "En slik generell slutning er ikke dokumentert."
+      ]
+    }
+  },
+  {
+    "id": "zimbardo1999",
+    "authors": "Philip G. Zimbardo og John N. Boyd",
+    "year": 1999,
+    "title": "Putting time in perspective: A valid, reliable individual-differences metric",
+    "field": "Tidspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 77(6), 1271–1288",
+    "doi": "10.1037/0022-3514.77.6.1271",
+    "source": "https://longevity.stanford.edu/putting-time-in-perspective-a-valid-reliable-individual-differences-metric/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. DOI og bibliografi kontrollert mot forskningsregister.",
+    "question": "Hvordan kan individuelle forskjeller i orientering mot fortid, nåtid og fremtid måles?",
+    "method": "Utvikling og psykometrisk evaluering av Zimbardo Time Perspective Inventory med eksplorativ og konfirmatorisk faktoranalyse, reliabilitets- og validitetsundersøkelser.",
+    "finding": "Fem dimensjoner ble identifisert: negativ og positiv fortidsorientering, hedonistisk og fatalistisk nåtidsorientering samt fremtidsorientering. Målet viste tilfredsstillende reliabilitet i de undersøkte utvalgene.",
+    "limits": "Faktorstrukturen er ikke en universell typologi eller diagnose. Måleinvarians på tvers av kulturer og sammenhenger med atferd må undersøkes særskilt.",
+    "quiz": {
+      "prompt": "Hva er forskjellen mellom tidsorienteringsdimensjoner og en fast personlighetstype?",
+      "options": [
+        "En person kan ha forskjellige skårer på flere dimensjoner samtidig.",
+        "Hver person må tilhøre nøyaktig én tidsorientering.",
+        "Dimensjonene måler objektiv klokketid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dimensjonene beskriver en profil, ikke eksklusive typer.",
+        "Instrumentet gir flere skårer.",
+        "Målet gjelder psykologisk orientering mot tid."
+      ]
+    }
+  },
+  {
+    "id": "lally2010",
+    "authors": "Phillippa Lally, Cornelia H. M. van Jaarsveld, Henry W. W. Potts og Jane Wardle",
+    "year": 2010,
+    "title": "How are habits formed: Modelling habit formation in the real world",
+    "field": "Vanepsykologi",
+    "journal": "European Journal of Social Psychology, 40, 998–1009",
+    "doi": "10.1002/ejsp.674",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ejsp.674",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Først publisert på nett i 2009, tidsskriftår 2010.",
+    "question": "Hvordan utvikles automatisering når en handling gjentas i en stabil hverdagssituasjon?",
+    "method": "96 frivillige valgte en daglig handling i en fast kontekst i 12 uker. 82 ga tilstrekkelige data; individuelle ikke-lineære modeller ble tilpasset automatiseringsskårer.",
+    "finding": "Automatisering økte vanligvis med gjentakelse og nærmet seg et platå. Beregnet tid til 95 prosent av platået varierte fra 18 til 254 dager. En enkelt uteblitt anledning hadde liten betydning i analysen.",
+    "limits": "Selvrapportering, selekterte hverdagsvaner og begrenset modelltilpasning. Estimater over 84 dager innebærer ekstrapolering utover observasjonsperioden. Ingen universell tidsfrist for vanedannelse følger av studien.",
+    "quiz": {
+      "prompt": "Hva betyr variasjonen fra 18 til 254 dager i studien?",
+      "options": [
+        "Alle vaner tar nøyaktig 21 dager.",
+        "Tiden til nær full automatisering varierte betydelig mellom de modellerte forløpene.",
+        "Alle deltakere ble observert i 254 dager."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien støtter ingen slik fast regel.",
+        "Dette gjenspeiler individuelle forskjeller og modellens estimater.",
+        "Observasjonsperioden var 84 dager."
+      ]
+    }
+  },
+  {
+    "id": "deridder2012",
+    "authors": "Denise T. D. de Ridder, Gerty Lensvelt-Mulders, Catrin Finkenauer, F. Marijn Stok og Roy F. Baumeister",
+    "year": 2012,
+    "title": "Taking stock of self-control: A meta-analysis of how trait self-control relates to a wide range of behaviors",
+    "field": "Selvkontroll",
+    "journal": "Personality and Social Psychology Review, 16(1), 76–99",
+    "doi": "10.1177/1088868311418749",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21878607/",
+    "verification": "Bibliografi og tilgjengelig indeksert sammendrag kontrollert; direkte PubMed-visning var begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan henger selvkontroll som individuell forskjell sammen med atferd på ulike livsområder?",
+    "method": "Metaanalyse av 102 studier med 32 648 deltakere og flere etablerte selvkontroll- og impulsivitetsmål.",
+    "finding": "Selvkontroll viste sammenhenger med et bredt spekter av atferdsutfall; sammenhengene varierte mellom målemetoder og atferdstyper.",
+    "limits": "Heterogene mål og hovedsakelig sammenhengsdata gir ikke grunnlag for å anta en entydig årsakseffekt eller tolke selvkontroll som moralsk verdi.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å undersøke flere typer atferd i en metaanalyse av selvkontroll?",
+      "options": [
+        "Fordi alle utfall nødvendigvis er identiske.",
+        "Fordi korrelasjoner beviser årsak.",
+        "Fordi sammenhengen med selvkontroll kan variere mellom atferdsområder og målemetoder."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Utfallene har forskjellige egenskaper.",
+        "Korrelasjon alene etablerer ikke årsak.",
+        "Variasjonen er sentral for tolkningen."
+      ]
+    }
+  },
+  {
+    "id": "steel2007",
+    "authors": "Piers Steel",
+    "year": 2007,
+    "title": "The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure",
+    "field": "Prokrastineringsforskning",
+    "journal": "Psychological Bulletin, 133(1), 65–94",
+    "doi": "10.1037/0033-2909.133.1.65",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17201571/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke forhold henger systematisk sammen med utsettelsesatferd?",
+    "method": "Teoretisk forskningsoversikt og metaanalyse basert på 691 korrelasjoner fra forskningen om prokrastinering.",
+    "finding": "Ubehag ved oppgaven, forsinkelse, mestringstro, impulsivitet og flere aspekter ved planmessighet var sentrale prediktorer. Funnene var forenlige med temporal motivasjonsteori.",
+    "limits": "Sammenhenger er ikke nødvendigvis årsaker. Prokrastinering må skilles fra strategisk eller nødvendig utsettelse, og teorien etablerer ikke én behandling for alle.",
+    "quiz": {
+      "prompt": "Hvilken forklaring er mest forenlig med oversikten?",
+      "options": [
+        "Utsettelse kan henge sammen med oppgaveubehag, forventninger om mestring og avstand til belønning.",
+        "Utsettelse skyldes alltid opprørskhet.",
+        "Alle utsettelser er nødvendigvis dysfunksjonelle."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samler sentrale prediktorer og teoretiske mekanismer.",
+        "Opprørskhet viste bare svak sammenheng.",
+        "Planlagt eller nødvendig utsettelse kan være hensiktsmessig."
+      ]
+    }
+  },
+  {
+    "id": "michie2011",
+    "authors": "Susan Michie, Maartje M. van Stralen og Robert West",
+    "year": 2011,
+    "title": "The behaviour change wheel: A new method for characterising and designing behaviour change interventions",
+    "field": "Atferdsendringspsykologi",
+    "journal": "Implementation Science, 6, 42",
+    "doi": "10.1186/1748-5908-6-42",
+    "source": "https://link.springer.com/article/10.1186/1748-5908-6-42",
+    "verification": "Bibliografi, sammendrag og utvalgte metode- og resultatavsnitt hos utgiver kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan atferdsintervensjoner klassifiseres og kobles til en analyse av atferdens forutsetninger?",
+    "method": "Systematisk gjennomgang av 19 rammeverk, utvikling av en integrerende modell og reliabilitetsprøving gjennom klassifisering av eksisterende folkehelsetiltak.",
+    "finding": "COM-B beskriver kapasitet, mulighet og motivasjon som samvirkende forutsetninger for atferd. Hjulet knytter disse til ni intervensjonsfunksjoner og sju politikkategorier.",
+    "limits": "Klassifiseringsreliabilitet dokumenterer ikke i seg selv at bruk av modellen gir bedre tiltakseffekt. Modellen er dynamisk og kontekstavhengig, ikke en lineær årsakskjede.",
+    "quiz": {
+      "prompt": "En person ønsker å utføre en handling, men mangler nødvendig tilgang til utstyr. Hvilken COM-B-komponent bør vurderes?",
+      "options": [
+        "Motivasjon alene.",
+        "Fysisk mulighet.",
+        "Ingen, fordi intensjonen er tilstrekkelig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Motivasjonen kan være til stede selv om omgivelsene hindrer handling.",
+        "Tilgang til utstyr er en ytre fysisk forutsetning.",
+        "Intensjon garanterer ikke at handling er mulig."
+      ]
+    }
+  },
+  {
+    "id": "kutas2011",
+    "authors": "Marta Kutas og Kara D. Federmeier",
+    "year": 2011,
+    "title": "Thirty Years and Counting: Finding Meaning in the N400 Component of the Event-Related Brain Potential (ERP)",
+    "field": "Språkpsykologi",
+    "journal": "Annual Review of Psychology, 62, 621–647",
+    "doi": "10.1146/annurev.psych.093008.131123",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20809790/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan hendelsesrelaterte elektriske hjerneresponser bidra til å forstå bearbeiding av mening?",
+    "method": "Narrativ forskningsoversikt over oppdagelse, karakterisering og anvendelse av N400 på språklige og ikke-språklige stimuli.",
+    "finding": "N400-amplituden varierer systematisk med semantisk kontekst og andre forhold ved meningsbearbeidingen. Responsen forekommer også ved ikke-språklige stimuli og belyser samspillet mellom innkommende informasjon og eksisterende kunnskap.",
+    "limits": "N400 er ikke et entydig mål på én isolert mental prosess. Alternative teoretiske fortolkninger og forskjeller i eksperimentelle betingelser må vurderes.",
+    "quiz": {
+      "prompt": "Hvorfor bør N400 ikke tolkes som en ren indikator på grammatisk feil?",
+      "options": [
+        "Responsen er knyttet til meningsbearbeiding på tvers av ulike stimulustyper.",
+        "N400 forekommer bare når grammatikk er feil.",
+        "N400 måler direkte en persons intelligens."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oversikten dokumenterer følsomhet for semantisk kontekst og ulike stimuli.",
+        "Responsen er ikke begrenset til grammatiske avvik.",
+        "Et hendelsesrelatert potensial er ikke en intelligenstest."
+      ]
+    }
+  },
+  {
+    "id": "lehtonen2018",
+    "authors": "Minna Lehtonen, Anna Soveri, Aini Laine, Janica Järvenpää, Angela de Bruin og Jan Antfolk",
+    "year": 2018,
+    "title": "Is bilingualism associated with enhanced executive functioning in adults? A meta-analytic review",
+    "field": "Tospråklighetsforskning",
+    "journal": "Psychological Bulletin, 144(4), 394–425",
+    "doi": "10.1037/bul0000142",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29494195/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Nyere metaanalyse (2020), DOI 10.3389/fpsyg.2020.01458, kontrollert som kontekst.",
+    "question": "Har tospråklige voksne systematisk bedre eksekutive funksjoner enn enspråklige voksne?",
+    "method": "Metaanalyse av 891 effektstørrelser fra 152 studier av voksne, med upubliserte data, moderatoranalyser og justering for publikasjonsbias.",
+    "finding": "Små fordeler på enkelte eksekutive mål før biasjustering forsvant etter justering. En liten ulempe i verbal flyt ble observert. Resultatene ga ikke systematisk støtte for en generell fordel i kognitiv kontroll hos voksne.",
+    "limits": "Biasjusteringer bygger på antakelser. En nyere oversikt viser mulig oppgave- og aldersavhengighet. Funnene gjelder ikke alle språklige ferdigheter, barn eller individuelle fordeler ved flerspråklighet.",
+    "quiz": {
+      "prompt": "Hva innebærer det at den observerte fordelen forsvant etter justering for publikasjonsbias?",
+      "options": [
+        "At det er skadelig å lære flere språk.",
+        "At den generelle fordelen i eksekutive funksjoner ikke hadde robust støtte i denne analysen.",
+        "At tospråklige og enspråklige alltid er identiske på alle mål."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien gir ikke grunnlag for en slik slutning.",
+        "Dette skiller evidensens robusthet fra en universell påstand.",
+        "Manglende systematisk støtte etablerer ikke identiske individuelle resultater."
+      ]
+    }
+  },
+  {
+    "id": "castles2018",
+    "authors": "Anne Castles, Kathleen Rastle og Kate Nation",
+    "year": 2018,
+    "title": "Ending the Reading Wars: Reading Acquisition From Novice to Expert",
+    "field": "Lesepsykologi",
+    "journal": "Psychological Science in the Public Interest, 19(1), 5–51",
+    "doi": "10.1177/1529100618772271",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29890888/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. PubMed registrerer en publisert rettelse (DOI 10.1177/1529100618786959).",
+    "question": "Hvilke ferdigheter og læringsprosesser understøtter utviklingen fra begynnerlesing til flytende ordgjenkjenning og tekstforståelse?",
+    "method": "Pedagogisk orientert forskningsoversikt over alfabetiske ferdigheter, ordgjenkjenning og tekstforståelse.",
+    "finding": "Systematisk kunnskap om bokstav–lyd-forbindelser er sentral i tidlig lesing i alfabetiske skriftsystemer som engelsk, men utvikling av avansert lesing krever også språkforståelse og andre kunnskaper og ferdigheter.",
+    "limits": "Oversikten er ikke én intervensjonsstudie med en felles effektstørrelse. Skriftsystemer og undervisningsbehov varierer; funn om engelsk må ikke overføres ukritisk til andre språk.",
+    "quiz": {
+      "prompt": "Hvorfor er avkoding alene ikke tilstrekkelig for avansert leseforståelse?",
+      "options": [
+        "Fordi avkoding er irrelevant.",
+        "Fordi alle skriftsystemer er identiske.",
+        "Fordi forståelse også avhenger av språk, kunnskap og meningskonstruksjon."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avkoding er en viktig forutsetning for mange lesere.",
+        "Skriftsystemer har forskjellige egenskaper.",
+        "Dette gjenspeiler oversiktens brede utviklingsperspektiv."
+      ]
+    }
+  },
+  {
+    "id": "graham2007",
+    "authors": "Steve Graham og Dolores Perin",
+    "year": 2007,
+    "title": "A Meta-Analysis of Writing Instruction for Adolescent Students",
+    "field": "Skrivepsykologi",
+    "journal": "Journal of Educational Psychology, 99(3), 445–476",
+    "doi": "10.1037/0022-0663.99.3.445",
+    "source": "https://asu.elsevierpure.com/en/publications/a-meta-analysis-of-writing-instruction-for-adolescent-students/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Universitetsregister og ERIC-bibliografi kontrollert.",
+    "question": "Hvilke skrivepedagogiske tiltak er forbundet med bedre tekstkvalitet blant elever på 4.–12. klassetrinn?",
+    "method": "Metaanalyse av eksperimentelle og kvasieksperimentelle undersøkelser; 123 dokumenter med 154 effektstørrelser for tekstkvalitet.",
+    "finding": "Strategiundervisning og oppsummering hadde begge en vektet gjennomsnittlig effektstørrelse på 0,82. Elevsamarbeid hadde 0,75 og konkrete tekstmål 0,70.",
+    "limits": "Tiltak, kontrollbetingelser og utvalg varierer. Effektstørrelsene er ikke prosentvis forbedring, og rangeringen er ikke en direkte randomisert sammenligning av alle metodene.",
+    "quiz": {
+      "prompt": "Hva betyr en standardisert effektstørrelse på 0,82 her?",
+      "options": [
+        "En standardisert gjennomsnittsforskjell i tekstkvalitet, ikke 82 prosent forbedring.",
+        "At alle elever skrev 82 prosent bedre.",
+        "At metoden er best i alle undervisningskontekster."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en korrekt fortolkning av effektstørrelsens enhet.",
+        "Effektstørrelsen er ikke et individuelt prosentmål.",
+        "Ulike studier og kontekster gjør en universell rangering uforsvarlig."
+      ]
+    }
+  },
+  {
+    "id": "adler2016",
+    "authors": "Jonathan M. Adler, Jennifer Lodi-Smith, Frederick L. Philippe og Iliane Houle",
+    "year": 2016,
+    "title": "The Incremental Validity of Narrative Identity in Predicting Well-Being: A Review of the Field and Recommendations for the Future",
+    "field": "Narrativ psykologi",
+    "journal": "Personality and Social Psychology Review, 20(2), 142–175",
+    "doi": "10.1177/1088868315585068",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25968138/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan målinger av narrativ identitet bidra med informasjon om velvære utover personlighetstrekk og situasjonsvariabler?",
+    "method": "Teoretisk forankret forskningsoversikt som organiserer narrative variabler i motivasjon, affekt, integrerende mening og strukturelle egenskaper.",
+    "finding": "Oversikten finner støtte for at særlig motivasjonstemaer, følelsesmessige temaer og integrerende mening kan gi supplerende informasjon om samtidig og senere velvære.",
+    "limits": "Inkrementell prediksjon er ikke i seg selv årsaksevidens. Målemetoder og fortellingers kulturelle rammer varierer; ingen bestemt fortellingsform er universelt optimal.",
+    "quiz": {
+      "prompt": "Hva innebærer inkrementell validitet i denne sammenhengen?",
+      "options": [
+        "At personlighetstrekk ikke har betydning.",
+        "At narrative variabler kan gi ytterligere prediktiv informasjon utover andre mål.",
+        "At enhver livsfortelling fører til bedre psykisk helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Andre variabler kan fremdeles være relevante.",
+        "Dette beskriver merverdien ved å inkludere narrative mål.",
+        "Prediktive sammenhenger dokumenterer ikke en universell behandlingseffekt."
+      ]
+    }
+  },
+  {
+    "id": "leder2004",
+    "authors": "Helmut Leder, Benno Belke, Andries Oeberst og Dorothee Augustin",
+    "year": 2004,
+    "title": "A model of aesthetic appreciation and aesthetic judgments",
+    "field": "Estetisk psykologi",
+    "journal": "British Journal of Psychology, 95(4), 489–508",
+    "doi": "10.1348/0007126042369811",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15527534/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Teoretisk modell.",
+    "question": "Hvilke kognitive prosesser kan bidra til estetisk erfaring og vurdering?",
+    "method": "Teoretisk informasjonsbearbeidingsmodell som organiserer empirisk estetikk og beskriver fem bearbeidingsstadier.",
+    "finding": "Modellen skiller mellom persepsjon, implisitt og eksplisitt klassifikasjon, kognitiv mestring og evaluering, og mellom estetiske følelser og estetiske vurderinger som utfall.",
+    "limits": "Modellen er ikke en kausal test av alle stadiene. Estetiske erfaringer varierer med kontekst, erfaring og kunstform; sekvensen skal ikke forstås som universelt rigid.",
+    "quiz": {
+      "prompt": "Hvorfor skiller modellen mellom estetisk følelse og estetisk vurdering?",
+      "options": [
+        "Fordi følelsesmessig erfaring og vurdering av et verk kan være forskjellige utfall.",
+        "Fordi kunst aldri vekker følelser.",
+        "Fordi alle betraktere nødvendigvis gir samme vurdering."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen skiller mellom disse utfallene.",
+        "Følelser inngår i estetisk erfaring.",
+        "Vurderinger kan variere med person og kontekst."
+      ]
+    }
+  },
+  {
+    "id": "bolwerk2014",
+    "authors": "Anne Bolwerk, Jessica Mack-Andrick, Frieder R. Lang, Arnd Dörfler og Christian Maihöfner",
+    "year": 2014,
+    "title": "How Art Changes Your Brain: Differential Effects of Visual Art Production and Cognitive Art Evaluation on Functional Brain Connectivity",
+    "field": "Kunstpsykologi",
+    "journal": "PLOS ONE, 9(7), e101035",
+    "doi": "10.1371/journal.pone.0101035",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24983951/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utvalgte metode- og resultatavsnitt i åpen artikkel kontrollert.",
+    "question": "Hvordan kan aktiv visuell kunstproduksjon og betraktning med kognitiv vurdering av kunst påvirke funksjonell hjernekonnektivitet?",
+    "method": "Randomisert studie med 28 pensjonerte voksne, fordelt på to grupper à 14, med ukentlige kunstaktiviteter over ti uker og fMRI før og etter.",
+    "finding": "Kunstproduksjonsgruppen viste større endringer i funksjonell konnektivitet mellom bakre cingulum/precuneus og frontale og parietale områder enn vurderingsgruppen. Konnektivitet var relatert til resiliens etter tiltaket.",
+    "limits": "Lite, selektert utvalg, to aktive betingelser og kort oppfølging. Resultatene etablerer ikke at kunst behandler psykiske lidelser. En signifikant endring i én gruppe, men ikke den andre, er ikke alene evidens for en signifikant mellomgruppeforskjell i resiliens.",
+    "quiz": {
+      "prompt": "Hva kan en sammenligning av to aktive kunstaktiviteter bidra til å undersøke?",
+      "options": [
+        "Om kunst erstatter all klinisk behandling.",
+        "Om de to aktivitetene har ulike sammenhenger med endring i de målte utfallene.",
+        "Om alle mennesker får samme varige hjerneendring."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Klinisk behandling ble ikke undersøkt.",
+        "Dette er relevant for forsøksdesignet.",
+        "Utvalg og oppfølging begrenser generalisering."
+      ]
+    }
+  },
+  {
+    "id": "koelsch2014",
+    "authors": "Stefan Koelsch",
+    "year": 2014,
+    "title": "Brain correlates of music-evoked emotions",
+    "field": "Musikkpsykologi",
+    "journal": "Nature Reviews Neuroscience, 15, 170–180",
+    "doi": "10.1038/nrn3666",
+    "source": "https://www.nature.com/articles/nrn3666",
+    "verification": "Bibliografi og tilgjengelige sammendragsutdrag kontrollert hos PubMed og utgiver; direkte fullteksttilgang var begrenset.",
+    "question": "Hvordan kan musikk fremkalle følelser, og hvilke nevrale systemer er involvert?",
+    "method": "Narrativ nevrovitenskapelig forskningsoversikt over musikkfremkalte følelser og hjerneaktivitet.",
+    "finding": "Forskningen knytter musikalske følelsesopplevelser til flere nevrale systemer som også deltar i andre emosjonelle og belønningsrelaterte prosesser.",
+    "limits": "Nevrale korrelater er ikke alene bevis for kausalitet eller klinisk behandlingseffekt. Musikalsk erfaring, preferanse og kontekst varierer.",
+    "quiz": {
+      "prompt": "Hva innebærer det at flere nevrale systemer er involvert i musikalske følelser?",
+      "options": [
+        "At alle musikalske følelser kan lokaliseres entydig til ett enkelt område.",
+        "At hjerneaktivitet alene beviser en behandlingseffekt.",
+        "At følelsesopplevelsen kan involvere flere samvirkende prosesser."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oversikten omfatter flere systemer.",
+        "Klinisk effekt krever egne undersøkelser.",
+        "Dette er forenlig med et distribuert nevralperspektiv."
+      ]
+    }
+  },
+  {
+    "id": "martin2003",
+    "authors": "Rod A. Martin, Patricia Puhlik-Doris, Gwen Larsen, Jeanette Gray og Kelly Weir",
+    "year": 2003,
+    "title": "Individual differences in uses of humor and their relation to psychological well-being: Development of the Humor Styles Questionnaire",
+    "field": "Humorpsykologi",
+    "journal": "Journal of Research in Personality, 37(1), 48–75",
+    "doi": "10.1016/S0092-6566(02)00534-2",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0092656602005342",
+    "verification": "Bibliografi og tilgjengelig indeksert sammendrag kontrollert; direkte fulltekstvisning var begrenset.",
+    "question": "Hvordan kan individuelle forskjeller i humorbruk måles, og hvordan henger de sammen med psykologisk velvære?",
+    "method": "Utvikling og innledende validering av Humor Styles Questionnaire med fire dimensjoner og sammenligning med andre psykologiske mål.",
+    "finding": "Fire humorstiler ble skilt ut: tilhørighetsskapende, selvstyrkende, aggressiv og selvnedsettende humor. Dimensjonene hadde ulike sammenhenger med blant annet humør, selvfølelse og sosial støtte.",
+    "limits": "Selvrapporterte dimensjoner er ikke diagnoser eller gjensidig utelukkende personlighetstyper. Korrelasjoner etablerer ikke at en bestemt humorstil forårsaker bedre eller dårligere helse.",
+    "quiz": {
+      "prompt": "Hvorfor er det relevant å skille mellom humorens ulike funksjoner?",
+      "options": [
+        "Humor kan brukes på forskjellige måter med ulike sammenhenger med velvære og relasjoner.",
+        "All humor har nødvendigvis samme sosiale funksjon.",
+        "Hver person må tilhøre nøyaktig én humorstil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med de fire dimensjonene.",
+        "Funksjonene er ulike.",
+        "Skalaene gir separate dimensjonsskårer."
+      ]
+    }
+  },
+  {
+    "id": "lillard2013",
+    "authors": "Angeline S. Lillard, Matthew D. Lerner, Emily J. Hopkins, Rebecca A. Dore, Eric D. Smith og Carolyn M. Palmquist",
+    "year": 2013,
+    "title": "The impact of pretend play on children's development: A review of the evidence",
+    "field": "Lekpsykologi",
+    "journal": "Psychological Bulletin, 139(1), 1–34",
+    "doi": "10.1037/a0029321",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/22905949/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Er fantasilek en nødvendig årsak til positive utviklingsutfall hos barn, én av flere mulige veier, eller et uttrykk for andre utviklingsfaktorer?",
+    "method": "Forskningsoversikt som sammenligner tre kausale forklaringsmodeller på tvers av flere kognitive, språklige og sosioemosjonelle utviklingsområder.",
+    "finding": "Evidensen støttet ikke sterke påstander om fantasilekens unike kausale nødvendighet. Funnene var ulike mellom utviklingsområder og kunne ofte ikke skille konkurrerende forklaringer.",
+    "limits": "Manglende støtte for en unik nødvendig årsak innebærer ikke at lek er verdiløs. Målemetoder, konfundering og uavhengig replikasjon begrenser konklusjonene.",
+    "quiz": {
+      "prompt": "Hva betyr det at flere ulike aktiviteter kan lede til samme positive utviklingsutfall?",
+      "options": [
+        "At fantasilek alltid er skadelig.",
+        "At fantasilek kan være én av flere mulige utviklingsveier.",
+        "At forskning på lek er unødvendig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette følger ikke av oversikten.",
+        "Dette beskriver ekvifinalitet.",
+        "Oversikten fremhever behovet for bedre forskning."
+      ]
+    }
+  },
+  {
+    "id": "mark2018",
+    "authors": "Kristen P. Mark og Julie A. Lasslo",
+    "year": 2018,
+    "title": "Maintaining Sexual Desire in Long-Term Relationships: A Systematic Review and Conceptual Model",
+    "field": "Seksualpsykologi",
+    "journal": "Journal of Sex Research, 55(4–5), 563–581",
+    "doi": "10.1080/00224499.2018.1437592",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29521522/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått.",
+    "question": "Hvilke forhold kan ha betydning for seksuell lyst i langvarige parforhold?",
+    "method": "Systematisk litteraturoversikt over 64 fagfellevurderte engelskspråklige artikler om ikke-kliniske romantiske forhold, organisert i et sosioøkologisk rammeverk.",
+    "finding": "Forskerne organiserte relevante forhold på individuelt, mellommenneskelig og samfunnsmessig nivå. Lyst kan variere over tid og mellom personer.",
+    "limits": "Oversikten etablerer ikke én felles kausal effekt eller norm for ønsket lystnivå. Kliniske utvalg og ikke-engelskspråklig forskning lå utenfor avgrensningen.",
+    "quiz": {
+      "prompt": "Hvorfor er et sosioøkologisk rammeverk relevant for forskning på seksuell lyst?",
+      "options": [
+        "Fordi individuelle, relasjonelle og samfunnsmessige forhold kan bidra samtidig.",
+        "Fordi lyst bare bestemmes av én biologisk faktor.",
+        "Fordi alle par bør ha identisk lystnivå."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med oversiktens organisering.",
+        "Rammeverket omfatter flere nivåer.",
+        "Variasjon er ikke i seg selv en lidelse."
+      ]
+    }
+  },
+  {
+    "id": "hyde2005",
+    "authors": "Janet Shibley Hyde",
+    "year": 2005,
+    "title": "The Gender Similarities Hypothesis",
+    "field": "Kjønnspsykologi",
+    "journal": "American Psychologist, 60(6), 581–592",
+    "doi": "10.1037/0003-066X.60.6.581",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16173891/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Direkte PubMed-visning var begrenset; bibliografi og indeksert sammendrag samt forfatterens oversikt fra 2014 kontrollert.",
+    "question": "Hvor store er gjennomsnittlige psykologiske forskjeller mellom kjønn i undersøkte egenskaper?",
+    "method": "Forskningsoversikt over 46 metaanalyser av psykologiske kjønnslikheter og -forskjeller.",
+    "finding": "Oversikten støttet hypotesen om betydelig likhet på de fleste, men ikke alle, psykologiske mål. Forskjellenes størrelse kan variere med alder og kontekst.",
+    "limits": "Gruppemidler sier lite om bestemte individers egenskaper. Historiske, ofte binære kategorier og målemetoder begrenser generalisering; oversikten forklarer ikke i seg selv forskjellenes årsaker.",
+    "quiz": {
+      "prompt": "Hva innebærer en liten gjennomsnittsforskjell mellom to grupper?",
+      "options": [
+        "At alle individer i gruppene har identiske egenskaper.",
+        "At gruppenes fordelinger kan overlappe betydelig, slik at gruppetilhørighet gir begrenset informasjon om enkeltpersoner.",
+        "At forskjellen nødvendigvis er medfødt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Små gruppeforskjeller utelukker ikke individuell variasjon.",
+        "Dette skiller gruppemidler fra individuell prediksjon.",
+        "Effektstørrelse fastslår ikke årsak."
+      ]
+    }
+  },
+  {
+    "id": "eastwick2008",
+    "authors": "Paul W. Eastwick og Eli J. Finkel",
+    "year": 2008,
+    "title": "Sex differences in mate preferences revisited: Do people know what they initially desire in a romantic partner?",
+    "field": "Tiltrekningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 94(2), 245–264",
+    "doi": "10.1037/0022-3514.94.2.245",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18211175/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått.",
+    "question": "Samsvarer uttalte idealpreferanser med romantisk interesse for personer man faktisk møter?",
+    "method": "Studie med speed dating og longitudinell oppfølging, der idealpreferanser ble sammenlignet med romantisk interesse for faktiske potensielle partnere.",
+    "finding": "Uttalte preferanser viste tradisjonelle kjønnsforskjeller for attraktivitet og inntektsutsikter. Studien fant ikke tilsvarende kjønnsforskjeller i disse egenskapenes sammenheng med faktisk interesse, og idealpreferansene predikerte ikke interesse ved møtene.",
+    "limits": "Innledende tiltrekning er ikke det samme som langsiktig partnervalg. Utvalg, møteformat og historisk kontekst begrenser generalisering; fravær av påvist forskjell etablerer ikke full ekvivalens.",
+    "quiz": {
+      "prompt": "Hvorfor er det relevant å sammenligne uttalte idealpreferanser med interesse ved faktiske møter?",
+      "options": [
+        "Fordi alle uttalte preferanser er bevisst usanne.",
+        "Fordi innledende tiltrekning alltid avgjør langvarige forhold.",
+        "Fordi selvrapporterte idealer og faktisk respons kan avvike."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avvik kan forekomme uten bevisst feilrapportering.",
+        "Langsiktig partnervalg er et annet utfall.",
+        "Studien undersøker nettopp dette skillet."
+      ]
+    }
+  },
+  {
+    "id": "laurenceau1998",
+    "authors": "Jean-Philippe Laurenceau, Lisa Feldman Barrett og Paula R. Pietromonaco",
+    "year": 1998,
+    "title": "Intimacy as an interpersonal process: The importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges",
+    "field": "Intimitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 74(5), 1238–1251",
+    "doi": "10.1037/0022-3514.74.5.1238",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9599440/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvordan henger selvavsløring og opplevd responsivitet sammen med nærhet i sosiale interaksjoner?",
+    "method": "To studier med hendelsesbaserte dagbøker over henholdsvis én og to uker; deltakerne rapporterte etter interaksjoner om åpenhet, responsivitet og opplevd intimitet.",
+    "finding": "Egen og andres selvavsløring hang sammen med intimitet, delvis via opplevd responsivitet. I den andre studien var deling av følelser mer informativ enn deling av fakta.",
+    "limits": "Selvrapporterte observasjoner og statistisk mediering etablerer ikke alene årsaksretning. Åpenhet må være frivillig og tilpasset relasjonens trygghet og grenser.",
+    "quiz": {
+      "prompt": "Hvorfor må partnerens respons vurderes i tillegg til graden av selvavsløring?",
+      "options": [
+        "Fordi opplevd forståelse og responsivitet kan bidra til opplevelsen av nærhet.",
+        "Fordi enhver selvavsløring automatisk skaper intimitet.",
+        "Fordi fakta aldri kan ha betydning i en relasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Responsivitet var en delvis mediator i studiene.",
+        "Åpenhet garanterer ikke nærhet.",
+        "Funnene innebærer ikke at faktadeling er irrelevant."
+      ]
+    }
+  },
+  {
+    "id": "hawkley2010",
+    "authors": "Louise C. Hawkley og John T. Cacioppo",
+    "year": 2010,
+    "title": "Loneliness Matters: A Theoretical and Empirical Review of Consequences and Mechanisms",
+    "field": "Ensomhetsforskning",
+    "journal": "Annals of Behavioral Medicine, 40(2), 218–227",
+    "doi": "10.1007/s12160-010-9210-8",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20652462/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert mot PubMed og indekserte kilder; ikke fulltekstgjennomgått. Direkte PubMed-visning begrenset; indeksert bibliografi og sammendragsopplysninger kontrollert.",
+    "question": "Hvordan kan opplevd sosial isolasjon henge sammen med kognitive prosesser, helse og sosial atferd?",
+    "method": "Teoretisk og empirisk forskningsoversikt som integrerer forskning på ensomhetens følger, mulige mekanismer og intervensjoner.",
+    "finding": "Oversikten beskriver en mulig selvforsterkende prosess der opplevd isolasjon øker sosial trusselberedskap og sårbarhet, samtidig som ønsket om tilknytning øker. Søvn og andre helseutfall kan være berørt.",
+    "limits": "Oversikten dokumenterer ikke én universell årsakskjede. Subjektiv ensomhet må skilles fra objektiv sosial isolasjon og ønsket alenetid; sammenhenger kan være gjensidige.",
+    "quiz": {
+      "prompt": "Hva skiller ensomhet fra objektiv sosial isolasjon?",
+      "options": [
+        "At enhver person som er alene nødvendigvis er ensom.",
+        "At ensomhet gjelder opplevd utilstrekkelig sosial tilknytning, som ikke er identisk med antallet sosiale kontakter.",
+        "At ensomhet bare kan forekomme hos personer uten venner."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Alenetid kan være ønsket.",
+        "Dette er et sentralt begrepsskille.",
+        "Ensomhet kan også oppleves i sosiale omgivelser."
+      ]
+    }
+  },
+  {
+    "id": "colquitt2007",
+    "authors": "Jason A. Colquitt, Brent A. Scott og Jeffery A. LePine",
+    "year": 2007,
+    "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+    "field": "Tillitspsykologi",
+    "journal": "Journal of Applied Psychology, 92(4), 909–927",
+    "doi": "10.1037/0021-9010.92.4.909",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17638454/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger tillit, opplevd troverdighet og generell tillitstilbøyelighet sammen med atferd på arbeidsplassen?",
+    "method": "Metaanalyse av 132 uavhengige utvalg med strukturell modellering av tillitsvariabler, risikotaking og jobbprestasjon.",
+    "finding": "Resultatene støttet delvis mediering: troverdighet og tillitstilbøyelighet bidro med ytterligere informasjon om atferdsutfall også når tillit ble kontrollert.",
+    "limits": "Metaanalytisk modellering etablerer ikke alene kausalitet. Arbeidsrelasjoner er ikke nødvendigvis representative for alle private relasjoner.",
+    "quiz": {
+      "prompt": "Hva skiller tillit fra opplevd troverdighet?",
+      "options": [
+        "Tillit innebærer villighet til å akseptere sårbarhet, mens troverdighet gjelder vurderte egenskaper ved den andre.",
+        "Begrepene er alltid identiske.",
+        "Troverdighet betyr at risiko er umulig."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet som ligger til grunn for analysen.",
+        "Studien undersøker begrepene separat.",
+        "Troverdighet eliminerer ikke all risiko."
+      ]
+    }
+  },
+  {
+    "id": "harris2003",
+    "authors": "Christine R. Harris",
+    "year": 2003,
+    "title": "A review of sex differences in sexual jealousy, including self-report data, psychophysiological responses, interpersonal violence, and morbid jealousy",
+    "field": "Sjalusipsykologi",
+    "journal": "Personality and Social Psychology Review, 7(2), 102–128",
+    "doi": "10.1207/S15327957PSPR0702_102-128",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12676643/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. PubMed registrerer en rettelse i 7(4), s. 400; innholdet er ikke kontrollert. Sagarin mfl. (2012), DOI 10.1016/j.evolhumbehav.2012.02.006, kontrollert som nyere motperspektiv.",
+    "question": "Hvor konsistent er evidensen for kjønnsspesifikke evolusjonære mekanismer i seksuell og emosjonell sjalusi?",
+    "method": "Kritisk oversikt over flere evidenstyper, blant annet selvrapport, fysiologiske mål og kliniske observasjoner, med en avgrenset metaanalyse.",
+    "finding": "Harris fant sprikende støtte mellom målemetoder. En senere metaanalyse av Sagarin mfl. fant små gjennomsnittlige forskjeller også med kontinuerlige mål, men betydelig kontekst- og måleavhengighet.",
+    "limits": "Gruppemidler fastslår ikke individuelle reaksjoner eller evolusjonær årsak. Den eldre oversikten må leses sammen med nyere forskning; publisert rettelse må undersøkes ved fulltekstkontroll.",
+    "quiz": {
+      "prompt": "Hva viser uenighet mellom ulike målemetoder og forskningsoversikter?",
+      "options": [
+        "At sjalusi alltid er lik hos alle.",
+        "At målemetode, kontekst og konkurrerende forklaringer må undersøkes før sterke konklusjoner trekkes.",
+        "At gruppeforskjeller beviser én bestemt årsak."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Individuell variasjon forekommer.",
+        "Dette er en metodisk forsvarlig slutning.",
+        "En forskjell etablerer ikke i seg selv årsak."
+      ]
+    }
+  },
+  {
+    "id": "hartup1999",
+    "authors": "Willard W. Hartup og Nan Stevens",
+    "year": 1999,
+    "title": "Friendships and Adaptation Across the Life Span",
+    "field": "Vennskapspsykologi",
+    "journal": "Current Directions in Psychological Science, 8(3), 76–79",
+    "doi": "10.1111/1467-8721.00018",
+    "source": "https://www.psychologicalscience.org/journals/current-directions/1467-8721.00018/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Sammendrag hos Association for Psychological Science og tidsskriftbibliografi kontrollert.",
+    "question": "Hvordan kan vennskap bidra til tilpasning og utvikling i ulike livsfaser?",
+    "method": "Narrativ forskningsoversikt over vennskapets sosiale funksjoner og utviklingsmessige betydning fra barndom til alderdom.",
+    "finding": "Vennskap kan bidra til støtte, selvfølelse og mestring av overganger. Relasjonenes kvalitet og vennenes egenskaper har betydning for om utfallet er gunstig.",
+    "limits": "Oversikten gir ikke én samlet kausal effektstørrelse. Vennskapets funksjon og kvalitet kan variere mellom livsfaser og kulturelle sammenhenger.",
+    "quiz": {
+      "prompt": "Hvorfor er antallet venner alene et utilstrekkelig mål på vennskapets utviklingsmessige betydning?",
+      "options": [
+        "Fordi vennskap aldri påvirker utvikling.",
+        "Fordi alle vennskap er like.",
+        "Fordi relasjonskvalitet og vennenes egenskaper også kan ha betydning."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Oversikten beskriver flere mulige bidrag.",
+        "Relasjonene varierer.",
+        "Dette er et sentralt skille i oversikten."
+      ]
+    }
+  },
+  {
+    "id": "downey1996",
+    "authors": "Geraldine Downey og Scott I. Feldman",
+    "year": 1996,
+    "title": "Implications of rejection sensitivity for intimate relationships",
+    "field": "Avvisningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 70(6), 1327–1343",
+    "doi": "10.1037/0022-3514.70.6.1327",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8667172/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Hvordan kan forventning om avvisning påvirke fortolkning av sosial atferd og nære relasjoner?",
+    "method": "Fire studier med utvikling av måleinstrument, eksperimentell undersøkelse av tvetydige signaler og undersøkelser av romantiske relasjoner.",
+    "finding": "Engstelige forventninger om avvisning hang sammen med større tilbøyelighet til å tolke tvetydig atferd som bevisst avvisning og med lavere relasjonstilfredshet.",
+    "limits": "Avvisningssensitivitet er ikke en diagnose, og reell avvisning kan forekomme. Sammenhengene kan ikke brukes til å avvise enkeltpersoners erfaringer eller avgjøre andres intensjoner.",
+    "quiz": {
+      "prompt": "Hvorfor er tvetydige sosiale signaler relevante i forskning på avvisningssensitivitet?",
+      "options": [
+        "De gjør det mulig å undersøke hvordan forventninger kan påvirke fortolkning.",
+        "De viser at all avvisning er innbilt.",
+        "De gjør det mulig å fastslå enhver partners intensjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er et sentralt aspekt ved forsøket.",
+        "Reell avvisning kan også forekomme.",
+        "Tvetydige signaler gir ikke sikker kunnskap om intensjon."
+      ]
+    }
+  },
+  {
+    "id": "hartgerink2015",
+    "authors": "Chris H. J. Hartgerink, Ilja van Beest, Jelte M. Wicherts og Kipling D. Williams",
+    "year": 2015,
+    "title": "The Ordinal Effects of Ostracism: A Meta-Analysis of 120 Cyberball Studies",
+    "field": "Sosial eksklusjon",
+    "journal": "PLOS ONE, 10(5), e0127002",
+    "doi": "10.1371/journal.pone.0127002",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127002",
+    "verification": "Bibliografi, sammendrag og utvalgte resultat- og diskusjonsavsnitt hos PLOS kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor store er effektene av eksperimentell utestengelse, og hvordan varierer de med målebetingelser?",
+    "method": "Metaanalyse av 120 Cyberball-studier med totalt 11 869 deltakere; sammenligning av første og siste utfallsmål og moderatoranalyser.",
+    "finding": "Gjennomsnittlig effekt var stor (absolutt d over 1,4). Både første og siste måling kunne påvirkes av moderatorer, noe som utfordret enkelte antakelser i den temporale behovstrusselmodellen.",
+    "limits": "Kortvarig eksperimentell utestengelse er ikke identisk med langvarig sosial eksklusjon. Ulike utfall, heterogenitet og tidspunkt for måling begrenser fortolkning.",
+    "quiz": {
+      "prompt": "Hva kan en stor effekt av utestengelse i Cyberball dokumentere?",
+      "options": [
+        "At alle former for langvarig utestengelse har samme effekt.",
+        "At eksperimentell utestengelse i dette paradigmet kan påvirke målte psykologiske utfall betydelig.",
+        "At alle individer reagerer identisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Overføring til langvarige situasjoner krever egen forskning.",
+        "Dette avgrenser konklusjonen til forskningsdesignet.",
+        "Gjennomsnittseffekter utelukker ikke individuell variasjon."
+      ]
+    }
+  },
+  {
+    "id": "kim2011",
+    "authors": "Sangmoon Kim, Ryan Thibodeau og Randall S. Jorgensen",
+    "year": 2011,
+    "title": "Shame, guilt, and depressive symptoms: A meta-analytic review",
+    "field": "Skampsykologi",
+    "journal": "Psychological Bulletin, 137(1), 68–96",
+    "doi": "10.1037/a0021466",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21219057/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan varierer sammenhengen mellom depressive symptomer og forskjellige former for skam og skyld?",
+    "method": "Metaanalyse av 242 effektstørrelser fra 108 studier med 22 411 deltakere.",
+    "finding": "Skam hadde en sterkere gjennomsnittlig korrelasjon med depressive symptomer (r = 0,43) enn skyld samlet (r = 0,28). Generalisert skyld (r = 0,42) og maladaptiv situasjonsbestemt skyld (r = 0,39) hadde sammenhenger som ikke skilte seg statistisk fra skam.",
+    "limits": "Korrelasjonene etablerer ikke årsaksretning. Operasjonaliseringer av følelser og depresjon varierer, og gruppenivåresultater gir ikke individuell diagnostikk.",
+    "quiz": {
+      "prompt": "Hvorfor er det utilstrekkelig å hevde at skyld alltid er mindre belastende enn skam?",
+      "options": [
+        "Enkelte maladaptive former for skyld hadde omtrent like sterke sammenhenger med depressive symptomer som skam.",
+        "Skyld hadde ingen sammenheng med depressive symptomer.",
+        "Alle korrelasjoner dokumenterer en direkte årsak."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er den sentrale nyansen i metaanalysen.",
+        "Skyld samlet hadde en positiv korrelasjon.",
+        "Korrelasjon fastslår ikke årsak."
+      ]
+    }
+  },
+  {
+    "id": "tangney2007",
+    "authors": "June Price Tangney, Jeff Stuewig og Debra J. Mashek",
+    "year": 2007,
+    "title": "Moral Emotions and Moral Behavior",
+    "field": "Skyldpsykologi",
+    "journal": "Annual Review of Psychology, 58, 345–372",
+    "doi": "10.1146/annurev.psych.56.091103.070145",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3083636/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken funksjon kan skyld og andre moralske følelser ha i forholdet mellom moralske standarder og handling?",
+    "method": "Narrativ forskningsoversikt over selvbevisste og andre moralske følelser, med særlig drøfting av skyld og skam.",
+    "finding": "Oversikten skiller mellom skyld knyttet til vurdering av en handling og skam knyttet til vurdering av selvet. Handlingsorientert skyld kan være forbundet med reparerende atferd, mens skam kan være forbundet med tilbaketrekning eller defensiv respons.",
+    "limits": "Dette er ikke universelle reaksjoner eller en systematisk metaanalyse med én effektstørrelse. Skyld kan også være overdreven eller maladaptiv; situasjon og målemetode har betydning.",
+    "quiz": {
+      "prompt": "Hva er et sentralt skille mellom skyld og skam i oversikten?",
+      "options": [
+        "Skyld er alltid sunn, og skam er alltid skadelig.",
+        "Skyld retter ofte vurderingen mot en handling, mens skam retter vurderingen mot selvet.",
+        "Begge følelsene har identiske sosiale funksjoner."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Begge kan ha ulike konsekvenser avhengig av kontekst.",
+        "Dette er det teoretiske hovedskillet.",
+        "Oversikten drøfter forskjellige funksjoner og handlingsorienteringer."
+      ]
+    }
+  },
+  {
+    "id": "tracy2007",
+    "authors": "Jessica L. Tracy og Richard W. Robins",
+    "year": 2007,
+    "title": "The psychological structure of pride: A tale of two facets",
+    "field": "Stolthetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 92(3), 506–525",
+    "doi": "10.1037/0022-3514.92.3.506",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/17352606/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. Supplerende nyere oversikt og forskning på konstruktvaliditet identifisert.",
+    "question": "Kan stolthet beskrives gjennom to empirisk forskjellige fasetter?",
+    "method": "Sju studier undersøkte betydningen av stolthetsrelaterte ord, selvrapporterte erfaringer, personlighet og attribusjoner; tre av studiene utviklet og validerte måleskalaer.",
+    "finding": "Forskerne identifiserte autentisk og hubristisk stolthet med forskjellige personlighetskorrelater og attribusjonsmønstre, og utviklet to skalaer med sju ledd hver.",
+    "limits": "Fasettenes fortolkning og konstruktvaliditet er omdiskutert. Selvrapport og ordvalg kan påvirke faktorstrukturen; dimensjonene er ikke diagnoser eller faste persontyper.",
+    "quiz": {
+      "prompt": "Hva innebærer det at autentisk og hubristisk stolthet har forskjellige korrelater?",
+      "options": [
+        "At hver person bare kan oppleve én av dem.",
+        "At måleskalaene fastslår moralsk verdi.",
+        "At forskerne fant ulike sammenhengsmønstre for fasettene, uten at det alene fastslår årsak."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Fasetter er ikke gjensidig utelukkende personkategorier.",
+        "Skalaene måler psykologiske konstruksjoner, ikke menneskeverd.",
+        "Dette beskriver den empiriske forskjellen med riktig forbehold."
+      ]
+    }
+  },
+  {
+    "id": "vandeven2009",
+    "authors": "Niels van de Ven, Marcel Zeelenberg og Rik Pieters",
+    "year": 2009,
+    "title": "Leveling up and down: The experiences of benign and malicious envy",
+    "field": "Misunnelsespsykologi",
+    "journal": "Emotion, 9(3), 419–429",
+    "doi": "10.1037/a0015669",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19485619/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. Universitetsregister og forfatterens bibliografi kontrollert.",
+    "question": "Hvordan kan ulike former for misunnelse henge sammen med forskjellige motivasjoner?",
+    "method": "Studier av erindrede og rapporterte følelsesopplevelser i ulike språklige og kulturelle kontekster, med analyse av motivasjon og handlingsorientering.",
+    "finding": "Forskerne skilte mellom konstruktiv misunnelse, knyttet til motivasjon for å forbedre egen posisjon, og fiendtlig misunnelse, knyttet til motivasjon for å svekke den andres posisjon.",
+    "limits": "Rapporterte motivasjoner er ikke nødvendigvis faktisk atferd. Følelseskategorier og språklige betegnelser varierer; funnene innebærer ikke at all misunnelse tilhører én av to rene typer.",
+    "quiz": {
+      "prompt": "Hva er det viktigste skillet mellom de to misunnelsesformene i studien?",
+      "options": [
+        "Om motivasjonen retter seg mot å forbedre egen posisjon eller svekke den andres.",
+        "Om personen er født med eller uten misunnelse.",
+        "Om den andre personen faktisk har gjort noe galt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet mellom de beskrevne handlingsorienteringene.",
+        "Studien etablerer ikke medfødte persontyper.",
+        "Misunnelse forutsetter ikke at den andre har gjort noe galt."
+      ]
+    }
+  },
+  {
+    "id": "choi2025",
+    "authors": "Hyewon Choi, Youngjae Cha, Michael E. McCullough, Nicholas A. Coles og Shigehiro Oishi",
+    "year": 2025,
+    "title": "A meta-analysis of the effectiveness of gratitude interventions on well-being across cultures",
+    "field": "Takknemlighetsforskning",
+    "journal": "Proceedings of the National Academy of Sciences, 122(28), e2425193122",
+    "doi": "10.1073/pnas.2425193122",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40627390/",
+    "verification": "Bibliografi og tilgjengelige sammendragsopplysninger kontrollert; ikke systematisk fulltekstgjennomgått. PubMed oppgir nettpublisering 8. juli 2025 og tidsskriftutgave 15. juli 2025.",
+    "question": "Hvor effektive er takknemlighetsintervensjoner for velvære på tvers av kulturelle kontekster?",
+    "method": "Forhåndsregistrert metaanalyse av 145 artikler, 163 utvalg og 727 effektstørrelser fra 24 804 deltakere i 28 land.",
+    "finding": "Samlet standardisert effekt på velvære var liten (Hedges' g = 0,19, 95 % KI 0,15–0,22). Effektene varierte mellom land, men analysene identifiserte ingen signifikante moderatorer som forklarte den tverrkulturelle variasjonen.",
+    "limits": "Gjennomsnittet er ikke en individuell garanti eller et prosentmål. Tiltak og utfall varierer. Funnene etablerer ikke at takknemlighetsøvelser kan erstatte behandling ved psykiske lidelser.",
+    "quiz": {
+      "prompt": "Hva er en riktig tolkning av Hedges' g = 0,19?",
+      "options": [
+        "Alle deltakere ble 19 prosent lykkeligere.",
+        "Intervensjonene hadde en liten gjennomsnittlig standardisert positiv effekt på velvære.",
+        "Effekten var identisk i alle 28 land."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En standardisert effektstørrelse er ikke prosentvis forbedring.",
+        "Dette er en korrekt beskrivelse av det samlede resultatet.",
+        "Forskerne fant variasjon mellom land."
+      ]
+    }
+  },
+  {
+    "id": "posner1980",
+    "authors": "Michael I. Posner",
+    "year": 1980,
+    "title": "Orienting of attention",
+    "field": "Oppmerksomhetspsykologi",
+    "journal": "Quarterly Journal of Experimental Psychology, 32(1), 3–25",
+    "doi": "10.1080/00335558008248231",
+    "source": "https://journals.sagepub.com/doi/10.1080/00335558008248231",
+    "verification": "PubMed-bibliografi og utgiverens sammendrag kontrollert; PubMed har ikke sammendrag. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan oppmerksomhet orienteres mot et sted uten at blikket flyttes dit?",
+    "method": "Teoretisk og eksperimentelt orientert arbeid om oppmerksomhetsorientering, med reaksjonstid som mål på informasjonsbearbeiding.",
+    "finding": "Arbeidet skiller mellom synlig orientering med øyebevegelse og skjult orientering av oppmerksomheten; forventninger om hvor stimuli opptrer, kan påvirke hvor effektivt de registreres.",
+    "limits": "Reaksjonstid er et indirekte mål. Resultater fra avgrensede laboratorieoppgaver kan ikke uten videre generaliseres til alle former for oppmerksomhet.",
+    "quiz": {
+      "prompt": "Hva menes med skjult orientering av oppmerksomhet?",
+      "options": [
+        "Å rette oppmerksomheten mot et område uten å flytte blikket dit.",
+        "At oppmerksomhet alltid krever øyebevegelser.",
+        "At en stimulus ikke kan påvirke reaksjonstid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er skillet mellom skjult og synlig orientering.",
+        "Oppmerksomhet og blikkretning kan skilles.",
+        "Reaksjonstid er et relevant mål i slike oppgaver."
+      ]
+    }
+  },
+  {
+    "id": "miyake2000",
+    "authors": "Akira Miyake, Naomi P. Friedman, Michael J. Emerson, Alexander H. Witzki, Amy Howerter og Tor D. Wager",
+    "year": 2000,
+    "title": "The Unity and Diversity of Executive Functions and Their Contributions to Complex “Frontal Lobe” Tasks: A Latent Variable Analysis",
+    "field": "Eksekutive funksjoner",
+    "journal": "Cognitive Psychology, 41(1), 49–100",
+    "doi": "10.1006/cogp.1999.0734",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S001002859990734X",
+    "verification": "Utgiverens bibliografi og sammendrag samt PubMed-indeksering kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Er ulike eksekutive funksjoner uttrykk for én felles evne eller delvis forskjellige prosesser?",
+    "method": "Latent variabelanalyse av oppgaver som måler skifte mellom mentale sett, oppdatering av arbeidsminne og hemming av dominerende responser.",
+    "finding": "De tre funksjonene var moderat korrelerte, men kunne skilles statistisk. De bidro på forskjellige måter til prestasjon på mer komplekse eksekutive oppgaver.",
+    "limits": "Latente faktorer avhenger av valgte oppgaver og statistiske modeller. Resultatene etablerer ikke en uttømmende taksonomi eller direkte lokalisering i hjernen.",
+    "quiz": {
+      "prompt": "Hva innebærer enhet og mangfold i eksekutive funksjoner?",
+      "options": [
+        "At alle funksjonene er helt uavhengige.",
+        "At funksjonene har felles varians, men også kan skilles fra hverandre.",
+        "At én enkelt oppgave måler alle funksjonene uten målefeil."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Funksjonene var korrelerte.",
+        "Dette gjengir hovedresultatet.",
+        "Komplekse oppgaver involverer flere prosesser."
+      ]
+    }
+  },
+  {
+    "id": "sweller1988",
+    "authors": "John Sweller",
+    "year": 1988,
+    "title": "Cognitive load during problem solving: Effects on learning",
+    "field": "Kognitiv belastning",
+    "journal": "Cognitive Science, 12(2), 257–285",
+    "doi": "10.1016/0364-0213(88)90023-7",
+    "source": "https://www.sciencedirect.com/science/article/pii/0364021388900237",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Alternativ DOI hos Wiley: 10.1207/s15516709cog1202_4; samme artikkel, ikke egen post.",
+    "question": "Hvordan kan kravene ved problemløsning påvirke kapasiteten til å tilegne seg problemløsningsskjemaer?",
+    "method": "Teoretisk argumentasjon, beregningsmodell og eksperimentell evidens om konvensjonell mål–middel-analyse og skjematilegnelse.",
+    "finding": "Søk etter en løsning kan kreve så mye mental kapasitet at mindre kapasitet er tilgjengelig for å lære generelle skjemaer. Å løse et problem og å lære av problemet er derfor ikke nødvendigvis identiske prosesser.",
+    "limits": "Det følger ikke at all problemløsning er ugunstig. Forkunnskaper, oppgavetype og undervisningsdesign påvirker hvor relevant forklaringen er.",
+    "quiz": {
+      "prompt": "Hvorfor kan en elev løse en oppgave uten å lære et godt generelt løsningsskjema?",
+      "options": [
+        "Fordi alle løste oppgaver hindrer læring.",
+        "Fordi læring aldri krever kognitiv kapasitet.",
+        "Fordi søkeprosessen kan belaste kapasitet som ellers kunne brukes til skjematilegnelse."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gir ikke en slik universell regel.",
+        "Kognitiv kapasitet er sentral i forklaringen.",
+        "Dette beskriver hypotesen som undersøkes."
+      ]
+    }
+  },
+  {
+    "id": "baddeley2000",
+    "authors": "Alan Baddeley",
+    "year": 2000,
+    "title": "The episodic buffer: a new component of working memory?",
+    "field": "Arbeidsminneforskning",
+    "journal": "Trends in Cognitive Sciences, 4(11), 417–423",
+    "doi": "10.1016/S1364-6613(00)01538-2",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11058819/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Teoretisk modellutvidelse.",
+    "question": "Hvordan kan arbeidsminnemodellen forklare integrasjon av informasjon fra ulike modaliteter og langtidsminnet?",
+    "method": "Teoretisk gjennomgang av fenomener den opprinnelige trekomponentmodellen hadde vansker med å forklare, med forslag om en fjerde komponent.",
+    "finding": "Den episodiske bufferen foreslås som et midlertidig, kapasitetsbegrenset system som kan binde sammen informasjon fra ulike delsystemer og langtidsminnet til en helhetlig representasjon.",
+    "limits": "Modellen er en teoretisk forklaring, ikke en direkte anatomisk identifikasjon. Egenskapene ved bufferen må undersøkes gjennom særskilte empiriske studier.",
+    "quiz": {
+      "prompt": "Hva er hovedfunksjonen til den foreslåtte episodiske bufferen?",
+      "options": [
+        "Å integrere informasjon fra ulike kilder midlertidig.",
+        "Å lagre all informasjon permanent.",
+        "Å erstatte alle andre arbeidsminnekomponenter."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Integrasjon er det sentrale tillegget.",
+        "Bufferen er midlertidig og kapasitetsbegrenset.",
+        "Den er foreslått som en ytterligere komponent."
+      ]
+    }
+  },
+  {
+    "id": "einstein1990",
+    "authors": "Gilles O. Einstein og Mark A. McDaniel",
+    "year": 1990,
+    "title": "Normal aging and prospective memory",
+    "field": "Prospektiv hukommelse",
+    "journal": "Journal of Experimental Psychology: Learning, Memory, and Cognition, 16(4), 717–726",
+    "doi": "10.1037/0278-7393.16.4.717",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/2142956/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Eldre dobbelskråstrek i DOI normalisert.",
+    "question": "Er det aldersrelaterte forskjeller i evnen til å huske en planlagt handling når en bestemt hendelse inntreffer?",
+    "method": "To laboratorieeksperimenter med yngre og eldre deltakere, hendelsesbasert prospektiv hukommelse og tre retrospektive hukommelsestester.",
+    "finding": "Forsøkene påviste aldersforskjeller i retrospektiv hukommelse, men ikke i den prospektive oppgaven. Eksterne hjelpemidler og uvanlige målhendelser kunne støtte prospektiv hukommelse.",
+    "limits": "Manglende påvist aldersforskjell er ikke bevis for full ekvivalens. Resultatene gjelder de konkrete hendelsesbaserte oppgavene, ikke alle tidsbaserte eller selvinitierte hukommelsesoppgaver.",
+    "quiz": {
+      "prompt": "Hvilken oppgave måler prospektiv hukommelse?",
+      "options": [
+        "Å gjenkjenne et ord fra en tidligere liste.",
+        "Å huske å utføre en planlagt handling når en bestemt hendelse oppstår.",
+        "Å beskrive en barndomsopplevelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er retrospektiv gjenkjenning.",
+        "Dette måler hukommelse for en fremtidig intensjon.",
+        "Dette gjelder retrospektiv selvbiografisk hukommelse."
+      ]
+    }
+  },
+  {
+    "id": "kahneman1979",
+    "authors": "Daniel Kahneman og Amos Tversky",
+    "year": 1979,
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "field": "Beslutningspsykologi",
+    "journal": "Econometrica, 47(2), 263–291",
+    "doi": "10.2307/1914185",
+    "source": "https://www.jstor.org/stable/1914185",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Replikasjon: Ruggeri mfl. (2020), DOI 10.1038/s41562-020-0886-x, kontrollert via PubMed.",
+    "question": "Hvordan avviker valg under risiko fra forventet nytteteori?",
+    "method": "Valgoppgaver med risikofylte alternativer og utvikling av en deskriptiv matematisk modell.",
+    "finding": "Modellen beskriver verdsetting av gevinster og tap relativt til et referansepunkt og bruk av beslutningsvekter fremfor direkte sannsynligheter. En replikasjon i 19 land med 4098 deltakere i 2020 gjenskapte 12 av 13 teoretiske kontraster, med variasjon.",
+    "limits": "Modellen er ikke en normativ beslutningsregel eller en universell beskrivelse av individer. Valgoppgaver, kontekst og kulturelle forskjeller har betydning.",
+    "quiz": {
+      "prompt": "Hva skiller prospektteoriens verdifunksjon fra verdsetting av sluttformue?",
+      "options": [
+        "Gevinster og tap vurderes relativt til et referansepunkt.",
+        "Sannsynligheter er alltid irrelevante.",
+        "Alle individer verdsetter tap og gevinst identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Referanseavhengighet er sentral i modellen.",
+        "Beslutningsvekter er knyttet til sannsynlighet.",
+        "Modellen gir ikke identiske individuelle preferanser."
+      ]
+    }
+  },
+  {
+    "id": "slovic1987",
+    "authors": "Paul Slovic",
+    "year": 1987,
+    "title": "Perception of risk",
+    "field": "Risikopersepsjon",
+    "journal": "Science, 236(4799), 280–285",
+    "doi": "10.1126/science.3563507",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3563507/",
+    "verification": "Indeksert PubMed-bibliografi og sammendrag kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvilke egenskaper ved farer påvirker menneskers subjektive risikovurdering?",
+    "method": "Forskningsoversikt over psykometriske studier av hvordan personer vurderer ulike aktiviteter og teknologier.",
+    "finding": "Opplevd risiko omfatter flere egenskaper enn beregnet sannsynlighet og skadeomfang. Blant sentrale dimensjoner er frykt, opplevd kontroll og hvor ukjent eller vanskelig observerbar faren er.",
+    "limits": "Subjektive vurderinger er ikke objektive estimater av risiko. Historiske utvalg og teknologier begrenser generalisering; dimensjonene kan variere mellom grupper.",
+    "quiz": {
+      "prompt": "Hvorfor kan to farer med samme beregnede sannsynlighet oppleves ulikt?",
+      "options": [
+        "Fordi sannsynlighet aldri har betydning.",
+        "Fordi blant annet opplevd kontroll og usikkerhet kan påvirke vurderingen.",
+        "Fordi mennesker alltid har identiske erfaringer."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Sannsynlighet er fortsatt relevant.",
+        "Risikopersepsjon omfatter flere dimensjoner.",
+        "Erfaringer og kontekster varierer."
+      ]
+    }
+  },
+  {
+    "id": "gilbert1995",
+    "authors": "Daniel T. Gilbert og Patrick S. Malone",
+    "year": 1995,
+    "title": "The correspondence bias",
+    "field": "Attribusjonspsykologi",
+    "journal": "Psychological Bulletin, 117(1), 21–38",
+    "doi": "10.1037/0033-2909.117.1.21",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7870861/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvorfor kan observatører tilskrive atferd stabile egenskaper selv når situasjonen gir en tilstrekkelig forklaring?",
+    "method": "Teoretisk forskningsoversikt over korrespondanseskjevhetens historie, mekanismer og konsekvenser.",
+    "finding": "Oversikten skiller mellom fire mulige mekanismer: manglende kjennskap til situasjonen, urealistiske forventninger, overdrevet kategorisering av atferden og utilstrekkelig korrigering for situasjonen.",
+    "limits": "Oversikten er ikke en enkelt eksperimentell test av alle mekanismene. Personlige egenskaper kan også være relevante; skjevheten gjelder ikke enhver disposisjonell forklaring.",
+    "quiz": {
+      "prompt": "Hvilken slutning illustrerer korrespondanseskjevhet?",
+      "options": [
+        "Å undersøke både situasjon og personlige forhold.",
+        "Å avstå fra å tilskrive motiv uten tilstrekkelig informasjon.",
+        "Å slutte at en handling skyldes en stabil egenskap selv om situasjonen kan forklare den."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette kan bidra til en mer balansert vurdering.",
+        "Det er ikke i seg selv en korrespondanseskjevhet.",
+        "Dette beskriver skjevheten som oversikten undersøker."
+      ]
+    }
+  },
+  {
+    "id": "roese1997",
+    "authors": "Neal J. Roese",
+    "year": 1997,
+    "title": "Counterfactual thinking",
+    "field": "Kontrafaktisk tenkning",
+    "journal": "Psychological Bulletin, 121(1), 133–148",
+    "doi": "10.1037/0033-2909.121.1.133",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9000895/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke følelsesmessige og kognitive funksjoner kan forestillinger om alternative fortidige hendelser ha?",
+    "method": "Narrativ forskningsoversikt over utløsere, innhold og konsekvenser av kontrafaktiske tanker.",
+    "finding": "Alternative hendelsesforløp kan forsterke negative følelser gjennom sammenligning med et bedre tenkt utfall, men også gi grunnlag for å identifisere mulige endringer i fremtidige handlinger.",
+    "limits": "Tenkte alternativer beviser ikke faktiske årsaker. Nytte avhenger av situasjonen og muligheten til å handle; repetitiv grubling kan være belastende.",
+    "quiz": {
+      "prompt": "Hvordan kan kontrafaktisk tenkning både være belastende og nyttig?",
+      "options": [
+        "Den kan fremkalle negative følelser og samtidig gi ideer til fremtidige handlinger.",
+        "Den beviser alltid hva som ville skjedd.",
+        "Den eliminerer all usikkerhet om fortiden."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette skiller affektive og inferensielle konsekvenser.",
+        "Alternative utfall kan ikke observeres direkte.",
+        "Fortolkningen kan fortsatt være usikker."
+      ]
+    }
+  },
+  {
+    "id": "festinger1959",
+    "authors": "Leon Festinger og James M. Carlsmith",
+    "year": 1959,
+    "title": "Cognitive consequences of forced compliance",
+    "field": "Kognitiv dissonans",
+    "journal": "Journal of Abnormal and Social Psychology, 58(2), 203–210",
+    "doi": "10.1037/h0041593",
+    "source": "https://psychclassics.yorku.ca/Festinger/index.htm",
+    "verification": "PubMed-bibliografi og utvalgte avsnitt i York Universitys artikkelgjengivelse kontrollert. Vaidis mfl. (2024), DOI 10.1177/25152459231213375, kontrollert som replikasjonskritikk.",
+    "question": "Kan ekstern begrunnelse for en handling i strid med egen holdning påvirke senere holdningsvurdering?",
+    "method": "Eksperiment med kontrollgruppe og to betingelser der deltakere mottok én eller tjue dollar for å beskrive en kjedelig oppgave positivt.",
+    "finding": "Deltakere i éndollarbetingelsen vurderte oppgaven som mer interessant enn deltakere i tjuedollarbetingelsen. En konstruktiv flerlaboratoriereplikasjon i 2024 av et beslektet essayparadigme fant ikke den forventede forskjellen mellom høy og lav valgfrihet.",
+    "limits": "Historisk selektert utvalg og spesifikke forsøksbetingelser. Den nyere studien er ikke en direkte replikasjon av 1959-forsøket, men utfordrer generalisering av paradigmet. Ingen av studiene alene avgjør hele teorien.",
+    "quiz": {
+      "prompt": "Hvordan bør en mislykket konstruktiv replikasjon av et beslektet dissonansparadigme tolkes?",
+      "options": [
+        "Som bevis for at ingen kan oppleve kognitiv dissonans.",
+        "Som grunn til å undersøke robusthet og virkningsbetingelser, uten automatisk å forkaste hele teorien.",
+        "Som en direkte gjentakelse av alle betingelsene fra 1959."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En enkelt paradigmetest avgjør ikke alle fenomener.",
+        "Dette avgrenser hva replikasjonen kan vise.",
+        "Essayparadigmet var forskjellig fra den opprinnelige belønningsmanipulasjonen."
+      ]
+    }
+  },
+  {
+    "id": "gigerenzer1996",
+    "authors": "Gerd Gigerenzer og Daniel G. Goldstein",
+    "year": 1996,
+    "title": "Reasoning the fast and frugal way: Models of bounded rationality",
+    "field": "Heuristikkforskning",
+    "journal": "Psychological Review, 103(4), 650–669",
+    "doi": "10.1037/0033-295X.103.4.650",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/8888650/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan enkle beslutningsregler gi presise slutninger uten å integrere all tilgjengelig informasjon?",
+    "method": "Beregningsmodell og datasimulering som sammenlignet Take The Best med mer informasjonskrevende slutningsmetoder.",
+    "finding": "I de undersøkte simuleringene var den enkle algoritmen konkurransedyktig både i hastighet og nøyaktighet. Resultatet illustrerer at begrenset informasjonsbruk kan være effektiv i bestemte miljøer.",
+    "limits": "Simuleringene beviser ikke at mennesker alltid bruker algoritmen, eller at enkle regler er best i alle miljøer. Resultatene avhenger av datastruktur og oppgaver.",
+    "quiz": {
+      "prompt": "Hva viser simuleringene om heuristikker?",
+      "options": [
+        "Enkel informasjonsbruk kan være effektiv under bestemte betingelser.",
+        "Heuristikker gir alltid korrekte svar.",
+        "All tilgjengelig informasjon må alltid integreres for å treffe gode beslutninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er det avgrensede poenget med simuleringen.",
+        "Ytelsen avhenger av miljøet.",
+        "Studien viser at dette ikke er en nødvendig forutsetning."
+      ]
+    }
+  },
+  {
+    "id": "moore2008",
+    "authors": "Don A. Moore og Paul J. Healy",
+    "year": 2008,
+    "title": "The trouble with overconfidence",
+    "field": "Overkonfidens",
+    "journal": "Psychological Review, 115(2), 502–517",
+    "doi": "10.1037/0033-295X.115.2.502",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18426301/",
+    "verification": "Indeksert bibliografi og sammendrag kontrollert; direkte PubMed-visning begrenset. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan tilsynelatende motstridende resultater om overkonfidens forstås?",
+    "method": "Teoretisk integrasjon og eksperimentell evidens som skiller overestimering av egen prestasjon, overplassering relativt til andre og overpresisjon i oppfatninger.",
+    "finding": "De tre måtene å måle overkonfidens på beskriver forskjellige fenomener. Over- og undervurdering kan opptre i ulike retninger avhengig av oppgaven og sammenligningsgrunnlaget.",
+    "limits": "Resultatene etablerer ikke en universell persontype. Målemetode og oppgavevanskelighet påvirker fortolkningen.",
+    "quiz": {
+      "prompt": "Hva er overpresisjon?",
+      "options": [
+        "Å prestere bedre enn andre.",
+        "Å uttrykke større sikkerhet i en vurdering enn kunnskapsgrunnlaget tilsier.",
+        "Å anslå sin egen prestasjon korrekt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Faktisk prestasjon er ikke det samme som sikkerhet i oppfatninger.",
+        "Dette er den tredje formen for overkonfidens.",
+        "Et korrekt anslag er ikke i seg selv overpresisjon."
+      ]
+    }
+  },
+  {
+    "id": "nickerson1998",
+    "authors": "Raymond S. Nickerson",
+    "year": 1998,
+    "title": "Confirmation bias: A ubiquitous phenomenon in many guises",
+    "field": "Bekreftelsesskjevhet",
+    "journal": "Review of General Psychology, 2(2), 175–220",
+    "doi": "10.1037/1089-2680.2.2.175",
+    "source": "https://doi.org/10.1037/1089-2680.2.2.175",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utgiverens bibliografiske post og sammendrag kontrollert.",
+    "question": "På hvilke måter kan eksisterende antakelser påvirke hvordan vi søker og fortolker evidens?",
+    "method": "Narrativ forskningsoversikt over ulike uttrykk for bekreftelsesskjevhet og anvendelser i praktiske sammenhenger.",
+    "finding": "Skjevheten kan opptre både i valget av informasjon som undersøkes, og i fortolkningen av informasjonen som foreligger.",
+    "limits": "Oversikten gir ingen samlet effektstørrelse. Det å undersøke en hypotese er ikke automatisk en skjevhet; alternative forklaringer og kvaliteten på evidensen må vurderes.",
+    "quiz": {
+      "prompt": "Hvilket eksempel illustrerer bekreftelsesskjevhet?",
+      "options": [
+        "Å revidere en hypotese når god motstridende evidens fremkommer.",
+        "Å undersøke både støttende og motstridende kilder etter samme standard.",
+        "Å prioritere støttende kilder og avvise sammenlignbar motstridende evidens uten faglig grunn."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Dette er en måte å oppdatere oppfatninger på.",
+        "Dette kan redusere selektiv vurdering.",
+        "Dette beskriver en systematisk skjevhet til fordel for en eksisterende antakelse."
+      ]
+    }
+  },
+  {
+    "id": "fischhoff1975",
+    "authors": "Baruch Fischhoff",
+    "year": 1975,
+    "title": "Hindsight is not equal to foresight: The effect of outcome knowledge on judgment under uncertainty",
+    "field": "Etterpåklokskap",
+    "journal": "Journal of Experimental Psychology: Human Perception and Performance, 1(3), 288–299",
+    "doi": "10.1037/0096-1523.1.3.288",
+    "source": "https://doi.org/10.1037/0096-1523.1.3.288",
+    "verification": "Originalbibliografi kontrollert mot National Diet Library og forfatterens universitetsregister; sammendragsopplysninger og opptrykk identifisert. Opptrykk 2003 er ikke en egen forskningspost. Fulltekst ikke gjennomgått.",
+    "question": "Hvordan påvirker kunnskap om utfallet vurderingen av hva som var sannsynlig på forhånd?",
+    "method": "Eksperimentelle vurderingsoppgaver med forskjellig tilgang til informasjon om utfallet; senere replikasjonsarbeider er identifisert.",
+    "finding": "Kjennskap til utfallet kan gjøre at hendelsen fremstår mer forutsigbar i ettertid enn den gjorde før utfallet var kjent.",
+    "limits": "Vurderingene i laboratoriet er ikke identiske med alle reelle beslutninger. Replikasjonsregisteret FORRT rapporterer blandede resultater på tvers av forsøk; effekten må ikke antas å ha samme størrelse i alle situasjoner.",
+    "quiz": {
+      "prompt": "Hvordan kan man redusere risikoen for etterpåklokskap når tidligere beslutninger vurderes?",
+      "options": [
+        "Skille informasjonen som forelå før beslutningen fra informasjon som først ble kjent senere.",
+        "Anta at det faktiske utfallet alltid var det mest sannsynlige.",
+        "Bedømme beslutningen utelukkende ut fra utfallet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette bevarer beslutningens opprinnelige informasjonsgrunnlag.",
+        "Det faktiske utfallet trenger ikke ha vært mest sannsynlig.",
+        "Utfallet alene sier ikke om vurderingen var forsvarlig på beslutningstidspunktet."
+      ]
+    }
+  },
+  {
+    "id": "fazio2015",
+    "authors": "Lisa K. Fazio, Nadia M. Brashier, B. Keith Payne og Elizabeth J. Marsh",
+    "year": 2015,
+    "title": "Knowledge does not protect against illusory truth",
+    "field": "Illusorisk sannhet",
+    "journal": "Journal of Experimental Psychology: General, 144(5), 993–1002",
+    "doi": "10.1037/xge0000098",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26301795/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan gjentakelse påvirke sannhetsvurderinger selv når en person har relevant faktakunnskap?",
+    "method": "To eksperimenter med sannhetsvurderinger, kunnskapsmål og multinomial modellering av hvordan kunnskap og bearbeidingsflyt brukes.",
+    "finding": "Gjentakelse kunne øke sannhetsvurderingen også for påstander som motsa deltakernes tilgjengelige kunnskap. Lett bearbeiding kan dermed få vekt selv når annen informasjon er tilgjengelig.",
+    "limits": "Effekten gjelder de målte vurderingene, ikke nødvendigvis varige overbevisninger eller handlinger. Studien fastslår ikke at faktakunnskap aldri beskytter mot feilinformasjon.",
+    "quiz": {
+      "prompt": "Hvorfor er det viktig å skille en påstands gjenkjennelighet fra dens dokumentasjon?",
+      "options": [
+        "Fordi gjentakelse gjør alle påstander objektivt sanne.",
+        "Fordi gjenkjennelighet kan øke opplevd sannhet uten at evidensen er blitt bedre.",
+        "Fordi faktakunnskap aldri har betydning."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Gjentakelse endrer ikke faktiske forhold.",
+        "Dette beskriver den illusoriske sannhetseffekten.",
+        "Studien viser at kunnskap ikke alltid brukes, ikke at den er verdiløs."
+      ]
+    }
+  },
+  {
+    "id": "gerber2018",
+    "authors": "J. P. Gerber, Ladd Wheeler og Jerry Suls",
+    "year": 2018,
+    "title": "A social comparison theory meta-analysis 60+ years on",
+    "field": "Sosial sammenligning",
+    "journal": "Psychological Bulletin, 144(2), 177–197",
+    "doi": "10.1037/bul0000127",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29144145/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvem velger mennesker å sammenligne seg med, og hvordan påvirker sammenligningen selvvurderingen?",
+    "method": "Metaanalyser av forskning på valg av sammenligningsperson og reaksjoner på sosial sammenligning, med moderator- og biasanalyser.",
+    "finding": "Ved valg mellom bedre og dårligere stilte personer var oppadgående sammenligning foretrukket når ingen trussel forelå. Kontrasteffekter dominerte reaksjonsstudiene, særlig ved vurdering av egne evner.",
+    "limits": "Få studier hadde kontrollbetingelser uten sammenligning. Resultatene varierer med oppgave og kontekst og innebærer ikke at oppadgående sammenligning alltid svekker selvvurderingen.",
+    "quiz": {
+      "prompt": "Hva betyr en kontrasteffekt ved sosial sammenligning?",
+      "options": [
+        "Selvvurderingen forskyves i motsatt retning av egenskapen hos sammenligningspersonen.",
+        "Selvvurderingen blir alltid mer lik den andres.",
+        "Sammenligning har ingen betydning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Kontrast innebærer at forskjellen fremheves i selvvurderingen.",
+        "Dette beskriver assimilasjon, ikke kontrast.",
+        "Metaanalysen viser at sammenligning kan påvirke selvvurderingen."
+      ]
+    }
+  },
+  {
+    "id": "sowislo2013",
+    "authors": "Julia Friederike Sowislo og Ulrich Orth",
+    "year": 2013,
+    "title": "Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies",
+    "field": "Selvfølelsespsykologi",
+    "journal": "Psychological Bulletin, 139(1), 213–240",
+    "doi": "10.1037/a0028931",
+    "source": "https://edoc.unibas.ch/entities/publication/e86487d0-7139-411c-9c37-e92abc5e8645",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Universitetet i Basel sitt forskningsregister kontrollert; direkte PubMed-visning begrenset.",
+    "question": "Predikerer lav selvfølelse senere depressive symptomer og angst, eller går sammenhengen i motsatt retning?",
+    "method": "Metaanalyse av longitudinelle data fra 77 studier om depresjon og 18 om angst, med kontroll for tidligere nivå av utfallsvariabelen.",
+    "finding": "Selvfølelse predikerte senere depresjon sterkere (beta = −0,16) enn depresjon predikerte selvfølelse (beta = −0,08). For angst var de to retningene mer balanserte (−0,10 og −0,08).",
+    "limits": "Longitudinell prediksjon er ikke i seg selv kausal evidens. Uobserverte felles årsaker kan bidra, og funnene er ikke diagnostiske eller en direkte test av behandling.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig slutning fra den sterkere prospektive sammenhengen mellom selvfølelse og depresjon?",
+      "options": [
+        "Lav selvfølelse forårsaker alltid depresjon.",
+        "Resultatet støtter sårbarhetsmodellen statistisk, men etablerer ikke alene årsak.",
+        "Depresjon kan aldri påvirke selvfølelsen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Prediksjon er ikke bevis for en universell årsak.",
+        "Dette skiller empirisk støtte fra kausal sikkerhet.",
+        "Også den motsatte retningen viste en sammenheng."
+      ]
+    }
+  },
+  {
+    "id": "bandura1977",
+    "authors": "Albert Bandura",
+    "year": 1977,
+    "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+    "field": "Mestringstro",
+    "journal": "Psychological Review, 84(2), 191–215",
+    "doi": "10.1037/0033-295X.84.2.191",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/847061/",
+    "verification": "Originalbibliografi kontrollert via PubMed; sammendrag kontrollert i utgiverens autoriserte opptrykk fra 1978 (DOI 10.1016/0146-6402(78)90002-4). Opptrykket er ikke en separat forskningspost. Ikke fulltekstgjennomgått.",
+    "question": "Hvordan kan forventninger om egen evne til å handle bidra til å forklare atferdsendring?",
+    "method": "Teoretisk integrasjon av psykologiske endringsprosesser og drøfting av empirisk evidens for mestringsforventninger.",
+    "finding": "Teorien foreslår at mestringsforventninger påvirker om handling igangsettes, innsatsen som legges ned, og utholdenhet ved motstand. Erfaring med å mestre en oppgave kan videre styrke mestringstroen.",
+    "limits": "Mestringstro er ikke identisk med faktiske ferdigheter eller tilgang til ressurser. Teoretiske antakelser krever empirisk testing; sterk tro garanterer ikke mestring.",
+    "quiz": {
+      "prompt": "Hva skiller mestringstro fra forventning om et bestemt utfall?",
+      "options": [
+        "Mestringstro betyr at alle ytre hindringer er fjernet.",
+        "Mestringstro er det samme som generell selvfølelse.",
+        "Mestringstro gjelder opplevd evne til å utføre handlingen, ikke bare hvorvidt handlingen vil gi ønsket utfall."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Ytre hindringer kan fortsatt være til stede.",
+        "Mestringstro er ofte oppgavespesifikk.",
+        "Dette er skillet mellom mestrings- og utfallsforventning."
+      ]
+    }
+  },
+  {
+    "id": "ferrari2019",
+    "authors": "Madeleine Ferrari, Caroline Hunt, Ashish Harrysunker, Maree J. Abbott, Alissa P. Beath og Danielle A. Einstein",
+    "year": 2019,
+    "title": "Self-Compassion Interventions and Psychosocial Outcomes: a Meta-Analysis of RCTs",
+    "field": "Selvmedfølelse",
+    "journal": "Mindfulness, 10(8), 1455–1473",
+    "doi": "10.1007/s12671-019-01134-6",
+    "source": "https://researchers.mq.edu.au/en/publications/self-compassion-interventions-and-psychosocial-outcomes-a-meta-an/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Bibliografi og sammendrag hos Macquarie University kontrollert.",
+    "question": "Kan intervensjoner rettet mot selvmedfølelse forbedre psykososiale utfall?",
+    "method": "Systematisk oversikt og metaanalyse av 27 randomiserte kontrollerte studier med validerte psykososiale mål.",
+    "finding": "Intervensjonene ga gjennomsnittlige forbedringer på 11 utfall sammenlignet med kontrollbetingelser. Blant rapporterte standardiserte effekter var selvmedfølelse g = 0,75, stress g = 0,67 og depresjon g = 0,66.",
+    "limits": "Tiltak og utvalg var heterogene, og mulig publikasjonsbias ble påpekt. Effektstørrelsene er ikke prosentvis forbedring eller garanti for individuelle resultater. Oversikten fastslår ikke hvilken intervensjonstype som er best.",
+    "quiz": {
+      "prompt": "Hvorfor må effektene av selvmedfølelsesintervensjoner tolkes med hensyn til kontrollbetingelser og variasjon mellom tiltak?",
+      "options": [
+        "Fordi disse forholdene påvirker hva den samlede effekten kan fortelle om et konkret tiltak.",
+        "Fordi randomiserte studier alltid gir identiske effekter.",
+        "Fordi en positiv gjennomsnittseffekt garanterer bedring for alle."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette avgrenser generaliseringen fra metaanalysen.",
+        "Randomisering fjerner ikke heterogenitet mellom studier.",
+        "Gjennomsnitt er ikke individuelle garantier."
+      ]
+    }
+  },
+  {
+    "id": "leary1990",
+    "authors": "Mark R. Leary og Robin M. Kowalski",
+    "year": 1990,
+    "title": "Impression management: A literature review and two-component model",
+    "field": "Selvpresentasjon",
+    "journal": "Psychological Bulletin, 107(1), 34–47",
+    "doi": "10.1037/0033-2909.107.1.34",
+    "source": "https://scholars.duke.edu/publication/676864",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Duke University sitt forskningsregister og DOI kontrollert.",
+    "question": "Hvilke prosesser kan forklare hvorfor og hvordan mennesker forsøker å påvirke andres inntrykk av dem?",
+    "method": "Narrativ forskningsoversikt organisert rundt en teoretisk tokomponentmodell for inntrykksstyring.",
+    "finding": "Modellen skiller motivasjonen for å påvirke andres inntrykk fra konstruksjonen av det ønskede inntrykket. Sistnevnte påvirkes blant annet av selvoppfatning, sosiale roller og mottakerens verdier.",
+    "limits": "Modellen er ikke en enkelt kausal test av alle faktorene. Selvpresentasjon innebærer ikke nødvendigvis bedrag; sosial og kulturell kontekst påvirker uttrykksformen.",
+    "quiz": {
+      "prompt": "Hva skiller inntrykksmotivasjon fra inntrykkskonstruksjon?",
+      "options": [
+        "Det første er alltid ubevisst, det andre alltid bevisst.",
+        "Motivasjon gjelder hvorfor og hvor sterkt et inntrykk ønskes, konstruksjon gjelder hvilket inntrykk som forsøkes skapt.",
+        "Begrepene beskriver identiske prosesser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen bygger ikke på dette absolutte skillet.",
+        "Dette gjengir de to komponentenes ulike funksjon.",
+        "Skillet er sentralt i modellen."
+      ]
+    }
+  },
+  {
+    "id": "marcia1966",
+    "authors": "James E. Marcia",
+    "year": 1966,
+    "title": "Development and validation of ego-identity status",
+    "field": "Identitetspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 3(5), 551–558",
+    "doi": "10.1037/h0023281",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/5939604/",
+    "verification": "Bibliografi kontrollert via PubMed og tilgjengelig bibliografisk omtale; originalens fulltekst og fullstendige sammendrag ikke gjennomgått.",
+    "question": "Hvordan kan ulike former for identitetsutvikling skilles fra hverandre?",
+    "method": "Empirisk utvikling og validering av identitetsstatuser med utgangspunkt i krise/utforskning og forpliktelse.",
+    "finding": "Modellen skiller mellom identitetsoppnåelse, moratorium, for tidlig identitetslukking og identitetsdiffusjon på bakgrunn av utforskning og forpliktelse.",
+    "limits": "Statusene er analytiske kategorier, ikke universelle eller irreversible utviklingstrinn. Det opprinnelige utvalget var begrenset til mannlige studenter.",
+    "quiz": {
+      "prompt": "En student undersøker ulike yrker og livssyn, men har ennå ikke forpliktet seg til noen av dem. Hvilken identitetsstatus passer best?",
+      "options": [
+        "Moratorium.",
+        "Identitetsoppnåelse.",
+        "For tidlig identitetslukking."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Aktiv utforskning uten etablert forpliktelse kjennetegner moratorium.",
+        "Identitetsoppnåelse innebærer også forpliktelse.",
+        "Tidlig identitetslukking innebærer forpliktelse uten tilsvarende utforskning."
+      ]
+    }
+  },
+  {
+    "id": "fenigstein1975",
+    "authors": "Allan Fenigstein, Michael F. Scheier og Arnold H. Buss",
+    "year": 1975,
+    "title": "Public and private self-consciousness: Assessment and theory",
+    "field": "Selvbevissthet",
+    "journal": "Journal of Consulting and Clinical Psychology, 43(4), 522–527",
+    "doi": "10.1037/h0076760",
+    "source": "https://eric.ed.gov/?id=EJ122275",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan selvrettet oppmerksomhet deles inn i ulike målbare dimensjoner?",
+    "method": "Utvikling av et spørreskjema og komponentanalyse av svarene.",
+    "finding": "Analysen skilte mellom privat selvbevissthet, offentlig selvbevissthet og sosial angst.",
+    "limits": "Selvrapport og komponentstruktur alene fastslår ikke årsaker til sosial angst, og strukturen bør undersøkes i nye utvalg.",
+    "quiz": {
+      "prompt": "Hvilket eksempel illustrerer offentlig selvbevissthet?",
+      "options": [
+        "Å reflektere over egne følelser i ensomhet.",
+        "Å være opptatt av hvordan man fremstår for andre.",
+        "Å miste evnen til å registrere egne tanker."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette illustrerer privat selvbevissthet.",
+        "Offentlig selvbevissthet gjelder selvet som sosialt synlig objekt.",
+        "Dette følger ikke av konstruksjonen."
+      ]
+    }
+  },
+  {
+    "id": "wood2008",
+    "authors": "Alex M. Wood, P. Alex Linley, John Maltby, Michael Baliousis og Stephen Joseph",
+    "year": 2008,
+    "title": "The Authentic Personality: A Theoretical and Empirical Conceptualization and the Development of the Authenticity Scale",
+    "field": "Autentisitetsforskning",
+    "journal": "Journal of Counseling Psychology, 55(3), 385–399",
+    "doi": "10.1037/0022-0167.55.3.385",
+    "source": "https://www.stir.ac.uk/research/hub/publication/711475/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan autentisitet måles og knyttes til psykologisk velvære?",
+    "method": "Skalautvikling med eksplorativ og bekreftende faktoranalyse, vurdering av reliabilitet og sammenhenger med andre mål.",
+    "finding": "Tre dimensjoner ble støttet: autentisk livsførsel, selvfremmedgjøring og aksept av ytre påvirkning. Underskalaene var relatert til selvfølelse og velvære.",
+    "limits": "Sammenhengene fastslår ikke at autentisitet i seg selv forårsaker bedre velvære. Selvrapport kan være påvirket av kontekst.",
+    "quiz": {
+      "prompt": "Hva er et sentralt skille i autentisitetsskalaen?",
+      "options": [
+        "Autentisitet er identisk med ekstroversjon.",
+        "Autentisitet betyr alltid å avvise andres råd.",
+        "Autentisk livsførsel, selvfremmedgjøring og aksept av ytre påvirkning er ulike dimensjoner."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Skalaen er utviklet som et annet konstrukt enn de fem store personlighetstrekkene.",
+        "Å lytte til andre utelukker ikke autonomt valg.",
+        "Dette gjengir den tredelte modellen."
+      ]
+    }
+  },
+  {
+    "id": "ryandeci2000",
+    "authors": "Richard M. Ryan og Edward L. Deci",
+    "year": 2000,
+    "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+    "field": "Selvbestemmelse",
+    "journal": "American Psychologist, 55(1), 68–78",
+    "doi": "10.1037/0003-066X.55.1.68",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke sosiale betingelser støtter selvbestemt motivasjon og psykologisk utvikling?",
+    "method": "Teoretisk forskningsoversikt om motivasjon, selvregulering og psykologiske behov på flere livsområder.",
+    "finding": "Teorien fremhever autonomi, kompetanse og tilhørighet. Sosiale forhold som støtter disse behovene, antas å fremme selvbestemt motivasjon og velvære.",
+    "limits": "Oversikten er ikke en enkelt randomisert test av alle behovene. Indre motivasjon og autonomt internalisert ytre motivasjon må skilles.",
+    "quiz": {
+      "prompt": "Hvilke tre grunnleggende psykologiske behov fremhever selvbestemmelsesteorien?",
+      "options": [
+        "Autonomi, kompetanse og tilhørighet.",
+        "Status, dominans og økonomisk trygghet.",
+        "Intelligens, hukommelse og oppmerksomhet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er de tre behovene i teorien.",
+        "Disse er ikke teoriens grunnleggende behovstrio.",
+        "Dette er kognitive funksjoner, ikke behovstrioen."
+      ]
+    }
+  },
+  {
+    "id": "chirkov2003",
+    "authors": "Valery Chirkov, Richard M. Ryan, Youngmee Kim og Ulas Kaplan",
+    "year": 2003,
+    "title": "Differentiating autonomy from individualism and independence: A self-determination theory perspective on internalization of cultural orientations and well-being",
+    "field": "Psykologisk autonomi",
+    "journal": "Journal of Personality and Social Psychology, 84(1), 97–110",
+    "doi": "10.1037/0022-3514.84.1.97",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12518973/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Er autonom motivasjon for kulturelle praksiser forbundet med velvære på tvers av ulike kulturelle kontekster?",
+    "method": "Tverrkulturell undersøkelse av 559 personer fra Sør-Korea, Russland, Tyrkia og USA.",
+    "finding": "Mer autonom motivasjon for kulturelle praksiser var forbundet med høyere velvære på tvers av de fire undersøkte kulturene. Autonomi ble skilt fra individualisme og uavhengighet.",
+    "limits": "Fire land representerer ikke alle kulturer. Observasjonelle sammenhenger etablerer ikke alene årsak eller full universell gyldighet.",
+    "quiz": {
+      "prompt": "En person følger en familietradisjon fordi vedkommende selv verdsetter den. Hvordan kan dette forstås i selvbestemmelsesteorien?",
+      "options": [
+        "Handlingen er nødvendigvis ikke-autonom fordi den er kollektiv.",
+        "Handlingen kan være autonom selv om den er sosialt forankret.",
+        "Autonomi krever at personen alltid handler alene."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Kollektiv praksis kan være frivillig internalisert.",
+        "Autonomi gjelder opplevd frivillighet og selvtilslutning.",
+        "Uavhengighet og autonomi er ikke det samme."
+      ]
+    }
+  },
+  {
+    "id": "baumeister1995",
+    "authors": "Roy F. Baumeister og Mark R. Leary",
+    "year": 1995,
+    "title": "The need to belong: Desire for interpersonal attachments as a fundamental human motivation",
+    "field": "Tilhørighetspsykologi",
+    "journal": "Psychological Bulletin, 117(3), 497–529",
+    "doi": "10.1037/0033-2909.117.3.497",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7777651/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. DOI også kontrollert i Duke Universitys forskningsregister.",
+    "question": "Hvilken evidens støtter tilhørighet som en grunnleggende menneskelig motivasjon?",
+    "method": "Narrativ forskningsoversikt over etablering og opprettholdelse av sosiale bånd, emosjonelle reaksjoner og konsekvenser av manglende tilhørighet.",
+    "finding": "Forfatterne fant bred støtte for motivasjonen til å etablere vedvarende relasjoner med gjentatt positiv eller ikke-aversiv kontakt. Manglende bånd var forbundet med flere negative utfall.",
+    "limits": "En narrativ oversikt gir ikke en enkelt samlet effektstørrelse eller kausalt bevis. Behovets uttrykk kan variere med individ og kultur.",
+    "quiz": {
+      "prompt": "Hva skiller tilhørighetshypotesen fra antakelsen om at enhver sosial kontakt er tilstrekkelig?",
+      "options": [
+        "Den fremhever gjentatt kontakt innenfor vedvarende relasjonelle bånd.",
+        "Den forutsetter at alle trenger like mange venner.",
+        "Den sier at tilfeldige møter alltid erstatter nære bånd."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Både kontakt og relasjonell kontinuitet er sentrale.",
+        "Teorien krever ikke et universelt antall venner.",
+        "Tilfeldig kontakt er ikke nødvendigvis tilstrekkelig."
+      ]
+    }
+  },
+  {
+    "id": "cohenwills1985",
+    "authors": "Sheldon Cohen og Thomas A. Wills",
+    "year": 1985,
+    "title": "Stress, social support, and the buffering hypothesis",
+    "field": "Sosial støtte",
+    "journal": "Psychological Bulletin, 98(2), 310–357",
+    "doi": "10.1037/0033-2909.98.2.310",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/3901065/",
+    "verification": "Bibliografi kontrollert i PubMed; DOI og tilgjengelig sammendrag kontrollert via bibliografiske utgiver-/indekskilder. Ikke systematisk fulltekstgjennomgått.",
+    "question": "Har sosial støtte en generell sammenheng med velvære, eller reduserer den spesielt belastningen ved stress?",
+    "method": "Forskningsoversikt som sammenligner direkteffektmodellen og buffermodellen på tvers av måter å måle støtte på.",
+    "finding": "Opplevd tilgang til behovstilpasset støtte ga evidens for en buffereffekt. Mål på sosial nettverksintegrasjon ga evidens for en mer generell sammenheng med velvære.",
+    "limits": "Støttebegrepet og målemetodene varierer mellom studier. Oversikten etablerer ikke at enhver støtteform reduserer alle typer stress.",
+    "quiz": {
+      "prompt": "Hva innebærer en statistisk buffereffekt av sosial støtte?",
+      "options": [
+        "At støtte bare virker når ingen er stresset.",
+        "At sammenhengen mellom stress og negative utfall kan være svakere når relevant støtte er tilgjengelig.",
+        "At støtte og stress er identiske størrelser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette beskriver ikke stressbuffering.",
+        "Bufferhypotesen handler om moderering av stressens sammenheng med utfall.",
+        "Støtte og stress er forskjellige konstruksjoner."
+      ]
+    }
+  },
+  {
+    "id": "rusbult2003",
+    "authors": "Caryl E. Rusbult og Paul A. M. Van Lange",
+    "year": 2003,
+    "title": "Interdependence, Interaction, and Relationships",
+    "field": "Mellommenneskelig avhengighet",
+    "journal": "Annual Review of Psychology, 54, 351–375",
+    "doi": "10.1146/annurev.psych.54.101601.145059",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12415073/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utgiverens sammendrag og DOI kontrollert.",
+    "question": "Hvordan påvirker strukturen i gjensidig avhengige situasjoner menneskers samhandling?",
+    "method": "Teoretisk forskningsoversikt over avhengighetsteori, situasjonsstruktur, motivasjon og relasjonell tilpasning.",
+    "finding": "Teorien organiserer mellommenneskelige situasjoner langs seks dimensjoner. Motivasjon kan transformeres når mennesker tar hensyn til langsiktige mål eller den andres velferd, fremfor bare umiddelbar egeninteresse.",
+    "limits": "Rammeverket er ikke en enkelt empirisk test av alle mekanismer. Relasjonell avhengighet må ikke forveksles med klinisk avhengighet eller manglende autonomi.",
+    "quiz": {
+      "prompt": "En person velger å samarbeide selv om et kortsiktig alternativ gir større egen gevinst, fordi relasjonen er viktig. Hvilken prosess illustrerer dette?",
+      "options": [
+        "At alle relasjoner er uten avhengighet.",
+        "At individuelle preferanser aldri endres.",
+        "Motivasjonstransformasjon gjennom hensyn til relasjonelle og langsiktige mål."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Valget oppstår nettopp i en gjensidig avhengig situasjon.",
+        "Teorien åpner for at motivasjonen påvirkes av bredere hensyn.",
+        "Dette er et sentralt eksempel på transformasjon i avhengighetsteorien."
+      ]
+    }
+  },
+  {
+    "id": "thomson2018",
+    "authors": "Robert Thomson, Masaki Yuki, Thomas Talhelm mfl.",
+    "year": 2018,
+    "title": "Relational mobility predicts social behaviors in 39 countries and is tied to historical farming and threat",
+    "field": "Relasjonell mobilitet",
+    "journal": "Proceedings of the National Academy of Sciences, 115(29), 7521–7526",
+    "doi": "10.1073/pnas.1713191115",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29959208/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Åpen artikkelmetadata og metodeopplysninger kontrollert; registrert erratum (10.1073/pnas.1904483116) er ikke en egen forskningspost.",
+    "question": "Hvordan varierer opplevde muligheter til å velge sosiale relasjoner mellom samfunn, og hvilke sosiale mønstre henger sammen med dette?",
+    "method": "Nettbasert spørreundersøkelse med 16 939 rekrutterte personer i 39 samfunn, kombinert med samfunnsvariabler.",
+    "finding": "Høyere relasjonell mobilitet hang sammen med blant annet større selvavsløring og tillit. Forskerne fant også sammenhenger med historiske livsgrunnlag og trusler.",
+    "limits": "Nettutvalget var ikke nødvendigvis representativt. Samfunnsnivåkorrelasjoner kan ikke uten videre overføres til enkeltindivider, og historiske sammenhenger beviser ikke årsak.",
+    "quiz": {
+      "prompt": "Hva betyr høy relasjonell mobilitet i denne studien?",
+      "options": [
+        "At mennesker opplever større mulighet til å etablere, velge og avslutte sosiale relasjoner.",
+        "At alle flytter geografisk oftere.",
+        "At et samfunn nødvendigvis har sterkere familieforpliktelser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Begrepet gjelder relasjonelle valgmuligheter.",
+        "Geografisk mobilitet er et annet fenomen.",
+        "Familiære forpliktelser kan ikke utledes direkte av begrepet."
+      ]
+    }
+  },
+  {
+    "id": "stajkovic2009",
+    "authors": "Alexander D. Stajkovic, Dongseop Lee og Anthony J. Nyberg",
+    "year": 2009,
+    "title": "Collective efficacy, group potency, and group performance: Meta-analyses of their relationships, and test of a mediation model",
+    "field": "Kollektiv mestringstro",
+    "journal": "Journal of Applied Psychology, 94(3), 814–828",
+    "doi": "10.1037/a0015659",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19450017/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger kollektiv mestringstro, generell gruppetillit til egne evner og gruppeprestasjon sammen?",
+    "method": "Metaanalyser og modelltesting basert på 96 studier, 6 128 grupper og 31 019 individer.",
+    "finding": "Kollektiv mestringstro var positivt korrelert med gruppeprestasjoner (r = 0,35). Måten mestringstro ble målt på og graden av oppgaveavhengighet hadde betydning for sammenhengen.",
+    "limits": "Korrelasjon og metaanalytisk mediering etablerer ikke alene kausalitet. Gruppens tro på mestring er ikke det samme som faktiske ressurser og ferdigheter.",
+    "quiz": {
+      "prompt": "Hvordan skal korrelasjonen på 0,35 mellom kollektiv mestringstro og gruppeprestasjon tolkes?",
+      "options": [
+        "Som bevis på at økt mestringstro alltid gir bedre prestasjoner.",
+        "Som en positiv statistisk sammenheng, ikke et selvstendig bevis for årsak.",
+        "Som at alle grupper forbedret prestasjonen med 35 prosent."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Sammenhengen kan ha flere forklaringer.",
+        "Dette er en forsvarlig tolkning av korrelasjonen.",
+        "Korrelasjon er ikke prosentvis prestasjonsøkning."
+      ]
+    }
+  },
+  {
+    "id": "kruger2005",
+    "authors": "Justin Kruger, Nicholas Epley, Jason Parker og Zhi-Wen Ng",
+    "year": 2005,
+    "title": "Egocentrism over e-mail: Can we communicate as well as we think?",
+    "field": "Kommunikasjonspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 89(6), 925–936",
+    "doi": "10.1037/0022-3514.89.6.925",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16393025/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor godt vurderer avsendere sin evne til å formidle tone i e-post?",
+    "method": "Fem eksperimenter om formidling og vurdering av kommunikasjon via e-post, blant annet tone og sarkasme.",
+    "finding": "Deltakerne overvurderte hvor effektivt tone kunne formidles via e-post. Avsenderens kjennskap til egen intensjon kan gjøre det vanskelig å anslå mottakerens tolkning.",
+    "limits": "Studien gjelder bestemte kommunikasjonsoppgaver og teknologisk kontekst. Resultatene betyr ikke at alle e-poster misforstås.",
+    "quiz": {
+      "prompt": "Hvorfor kan en ironisk e-post være vanskeligere å forstå enn avsenderen antar?",
+      "options": [
+        "Avsenderen kjenner sin egen tone og intensjon, men mottakeren mangler flere av signalene.",
+        "Fordi mottakere aldri kan forstå ironi.",
+        "Fordi skriftlig kommunikasjon alltid er feil."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en sentral mekanisme i studien.",
+        "Ironi kan også forstås skriftlig.",
+        "Studien viser en tendens, ikke en universell regel."
+      ]
+    }
+  },
+  {
+    "id": "huang2017",
+    "authors": "Karen Huang, Michael Yeomans, Alison Wood Brooks, Julia Minson og Francesca Gino",
+    "year": 2017,
+    "title": "It doesn't hurt to ask: Question-asking increases liking",
+    "field": "Samtalepsykologi",
+    "journal": "Journal of Personality and Social Psychology, 113(3), 430–452",
+    "doi": "10.1037/pspi0000097",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28447835/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Rettelsesnotis fra 2025 (10.1037/pspi0000491; https://pubmed.ncbi.nlm.nih.gov/40111841/) opplyser at uavhengig revisjon fant mindre rapporteringsfeil, uten endring i hovedkonklusjoner eller substansielle hypotesetestresultater. Rettelsen telles ikke separat.",
+    "question": "Hvordan henger spørsmål i samtaler sammen med samtalepartnerens sympati?",
+    "method": "Tre studier av samtaler mellom to personer, inkludert eksperimentelle bli-kjent-samtaler og observasjonelle speed-dating-data.",
+    "finding": "Flere spørsmål, særlig oppfølgingsspørsmål, hang sammen med større sympati. Opplevd responsivitet var en mulig forklaringsmekanisme.",
+    "limits": "Ikke alle typer spørsmål er ønskelige. Observasjonelle datingdata etablerer ikke alene årsak, og et ønske om ny date er ikke identisk med sympati.",
+    "quiz": {
+      "prompt": "Hvilken type spørsmål er særlig relevant for å vise at man følger samtalepartneren?",
+      "options": [
+        "Å gjenta et tilfeldig spørsmål uten å lytte.",
+        "Et relevant oppfølgingsspørsmål knyttet til det partneren nettopp fortalte.",
+        "Å presse frem private opplysninger uavhengig av partnerens grenser."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette viser ikke nødvendigvis responsivitet.",
+        "Oppfølging kan signalisere at man lytter og forstår.",
+        "Grenseoverskridende spørsmål kan ha andre konsekvenser."
+      ]
+    }
+  },
+  {
+    "id": "collinsmiller1994",
+    "authors": "Nancy L. Collins og Lynn Carol Miller",
+    "year": 1994,
+    "title": "Self-disclosure and liking: A meta-analytic review",
+    "field": "Selvavsløring",
+    "journal": "Psychological Bulletin, 116(3), 457–475",
+    "doi": "10.1037/0033-2909.116.3.457",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7809308/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger personlig selvavsløring og mellommenneskelig sympati sammen?",
+    "method": "Metaanalyse av tre former for sammenheng mellom selvavsløring og sympati.",
+    "finding": "Resultatene støttet at mennesker ofte åpner seg mer for dem de liker, at personlig åpenhet kan være forbundet med å bli likt, og at man kan komme til å like personer man har åpnet seg for.",
+    "limits": "Sammenhengene varierte med blant annet type selvavsløring og studiedesign. Resultatene tilsier ikke at mest mulig åpenhet alltid er fordelaktig.",
+    "quiz": {
+      "prompt": "Hva viser de tre undersøkte sammenhengene samlet?",
+      "options": [
+        "At selvavsløring er uten betydning for relasjoner.",
+        "At enhver avsløring alltid fører til større sympati.",
+        "At åpenhet og sympati kan påvirkes gjennom flere retninger i et dynamisk relasjonelt samspill."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Metaanalysen fant sammenhenger.",
+        "Kontekst og form for åpenhet har betydning.",
+        "Dette beskriver de ulike relasjonelle prosessene."
+      ]
+    }
+  },
+  {
+    "id": "epley2004",
+    "authors": "Nicholas Epley, Boaz Keysar, Leaf Van Boven og Thomas Gilovich",
+    "year": 2004,
+    "title": "Perspective taking as egocentric anchoring and adjustment",
+    "field": "Perspektivtaking",
+    "journal": "Journal of Personality and Social Psychology, 87(3), 327–339",
+    "doi": "10.1037/0022-3514.87.3.327",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/15382983/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan egen kunnskap eller oppfatning påvirke vurderingen av andres perspektiv?",
+    "method": "Fem studier av perspektivvurdering, tidsbegrensning, insentiver for nøyaktighet og justeringsprosesser.",
+    "finding": "Resultatene støttet en modell der vurderingen starter nær eget perspektiv og deretter justeres. Tidspress økte egosentrisk skjevhet, mens insentiver for nøyaktighet reduserte den i de undersøkte oppgavene.",
+    "limits": "Modellen er testet i avgrensede oppgaver og er ikke en uttømmende forklaring på perspektivtaking. Skjevhet betyr ikke nødvendigvis manglende empati.",
+    "quiz": {
+      "prompt": "Hva forutsier modellen når justeringen fra eget perspektiv blir utilstrekkelig?",
+      "options": [
+        "Vurderingen av den andres perspektiv blir for sterkt preget av ens eget.",
+        "Man blir alltid mer presis under tidspress.",
+        "Eget perspektiv har ingen betydning."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er en egosentrisk forankringsskjevhet.",
+        "Studien fant det motsatte i den aktuelle oppgaven.",
+        "Modellen tar utgangspunkt i eget perspektiv."
+      ]
+    }
+  },
+  {
+    "id": "selcuk2016",
+    "authors": "Emre Selcuk, Gul Gunaydin, Anthony D. Ong og David M. Almeida",
+    "year": 2016,
+    "title": "Does Partner Responsiveness Predict Hedonic and Eudaimonic Well-Being? A 10-Year Longitudinal Study",
+    "field": "Mellommenneskelig responsivitet",
+    "journal": "Journal of Marriage and Family, 78(2), 311–325",
+    "doi": "10.1111/jomf.12272",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/28592909/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Utvalgsstørrelse kontrollert i tilgjengelig metodeavsnitt (PMC5458635).",
+    "question": "Predikerer opplevd responsivitet fra en partner endringer i velvære over ti år?",
+    "method": "Longitudinell analyse av 2 348 gifte voksne i USA, med en åttedagers dagbokprotokoll i et delutvalg.",
+    "finding": "Opplevd partnerresponsivitet predikerte økt eudaimonisk velvære etter justering for kontrollvariabler. Tilsvarende prospektiv sammenheng med hedonisk velvære ble ikke påvist etter justering.",
+    "limits": "Observasjonelle data etablerer ikke alene kausalitet. Utvalget av personer som forble sammen med ektefellen, begrenser generalisering.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av studiens hovedresultat?",
+      "options": [
+        "Responsivitet garanterer et lykkelig liv for alle.",
+        "Opplevd responsivitet var en prospektiv prediktor for eudaimonisk velvære, men dette beviser ikke årsak.",
+        "Responsivitet hadde identiske justerte sammenhenger med begge typer velvære."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen individuell garanti følger av analysen.",
+        "Dette skiller statistisk prediksjon fra kausal slutning.",
+        "Den justerte sammenhengen med hedonisk velvære ble ikke påvist."
+      ]
+    }
+  },
+  {
+    "id": "frith2006",
+    "authors": "Chris D. Frith og Uta Frith",
+    "year": 2006,
+    "title": "The neural basis of mentalizing",
+    "field": "Mentalisering",
+    "journal": "Neuron, 50(4), 531–534",
+    "doi": "10.1016/j.neuron.2006.05.001",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16701204/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke kognitive og nevrale prosesser bidrar til å forstå andres mentale tilstander?",
+    "method": "Kort teoretisk oversikt og kommentar til nevrovitenskapelig forskning.",
+    "finding": "Forfatterne skiller mellom prosesser knyttet til deling av følelser, perspektivtaking og representasjon av egne og andres mentale tilstander. Mentalisering omfatter flere nevrale prosesser.",
+    "limits": "Dette er en forskningskommentar, ikke en ny eksperimentell studie. En antakelse om en annens mentale tilstand er ikke direkte tilgang til denne tilstanden.",
+    "quiz": {
+      "prompt": "Hva innebærer mentalisering?",
+      "options": [
+        "Å forsøke å forstå egne og andres handlinger i lys av mulige mentale tilstander.",
+        "Å vite med sikkerhet hva alle andre tenker.",
+        "Å dele alle andres følelser uten å tolke dem."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Mentalisering omfatter blant annet fortolkning av tanker, følelser og intensjoner.",
+        "Slutninger om andres mentale tilstander kan være feil.",
+        "Følelsesdeling er ikke identisk med mentalisering."
+      ]
+    }
+  },
+  {
+    "id": "adolphs2009",
+    "authors": "Ralph Adolphs",
+    "year": 2009,
+    "title": "The Social Brain: Neural Basis of Social Knowledge",
+    "field": "Sosial kognisjon",
+    "journal": "Annual Review of Psychology, 60, 693–716",
+    "doi": "10.1146/annurev.psych.60.110707.163514",
+    "source": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.60.110707.163514",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan sosiale slutninger forstås gjennom kognitive og nevrale prosesser?",
+    "method": "Narrativ forskningsoversikt som knytter sosialpsykologiske prosesser til kognitiv nevrovitenskap.",
+    "finding": "Oversikten skiller mellom relativt automatiske, stimulusdrevne prosesser og mer kontrollerte prosesser som er følsomme for kontekst og strategi. Flere nevrale systemer bidrar til sosial informasjonsbearbeiding.",
+    "limits": "Oversikten etablerer ikke en entydig lokalisering av sosial kognisjon. Aktivering i et hjerneområde alene beviser ikke hvilken psykologisk prosess som foregår.",
+    "quiz": {
+      "prompt": "Hvilken beskrivelse passer best til sosial kognisjon i denne oversikten?",
+      "options": [
+        "Den foregår bare i ett isolert hjernesenter.",
+        "Den omfatter både relativt automatiske og mer kontrollerte prosesser.",
+        "Den er uavhengig av sosial kontekst."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Oversikten beskriver flere prosesser og nevrale systemer.",
+        "Dette gjengir det sentrale prosesskillet.",
+        "Kontrollerte prosesser kan være kontekstfølsomme."
+      ]
+    }
+  },
+  {
+    "id": "wellman2001",
+    "authors": "Henry M. Wellman, David Cross og Julanne Watson",
+    "year": 2001,
+    "title": "Meta-analysis of theory-of-mind development: The truth about false belief",
+    "field": "Mental tilstandstilskrivning",
+    "journal": "Child Development, 72(3), 655–684",
+    "doi": "10.1111/1467-8624.00304",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11405571/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan utvikler barns forståelse av at andre kan ha feilaktige oppfatninger av virkeligheten?",
+    "method": "Metaanalyse av 178 separate studier av oppgaver om feilaktige oppfatninger. Modellen inkluderte alder, land og fire oppgavefaktorer.",
+    "finding": "Prestasjonene endret seg fra under til over tilfeldighetsnivå i førskoleårene. Den kombinerte modellen forklarte 55 prosent av variasjonen i oppgaveprestasjonene.",
+    "limits": "Oppgavene måler bestemte uttrykk for forståelse av mentale tilstander. Resultatene fastslår ikke at all slik forståelse oppstår ved én bestemt alder.",
+    "quiz": {
+      "prompt": "Et barn vet at en gjenstand er flyttet, men en annen person så ikke flyttingen. Hva må barnet ta hensyn til for å løse en klassisk oppgave om feilaktige oppfatninger?",
+      "options": [
+        "Bare gjenstandens faktiske plassering.",
+        "At begge personer nødvendigvis vet det samme.",
+        "At den andre personen kan ha en oppfatning som avviker fra virkeligheten."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Egen kunnskap om virkeligheten er ikke tilstrekkelig.",
+        "Personer kan ha ulik informasjon.",
+        "Dette er kjernen i en oppgave om feilaktige oppfatninger."
+      ]
+    }
+  },
+  {
+    "id": "elfenbein2002",
+    "authors": "Hillary Anger Elfenbein og Nalini Ambady",
+    "year": 2002,
+    "title": "On the universality and cultural specificity of emotion recognition: A meta-analysis",
+    "field": "Emosjonsgjenkjenning",
+    "journal": "Psychological Bulletin, 128(2), 203–235",
+    "doi": "10.1037/0033-2909.128.2.203",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/11931516/?dopt=Abstract",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor godt gjenkjennes emosjonelle uttrykk innenfor og på tvers av kulturelle grupper?",
+    "method": "Metaanalyse av studier som sammenlignet nøyaktighet i emosjonsgjenkjenning på tvers av kulturelle grupper.",
+    "finding": "Emosjoner kunne gjenkjennes over tilfeldighetsnivå på tvers av grupper, men det var en fordel når uttrykk og fortolkning kom fra samme kulturelle gruppe.",
+    "limits": "Gjenkjenningsoppgaver er ikke det samme som ufeilbarlig forståelse av følelser i naturlige situasjoner. Funnene gir ikke grunnlag for å anta at alle individer i en kultur uttrykker følelser likt.",
+    "quiz": {
+      "prompt": "Hvordan kan tverrkulturell gjenkjenning og en fordel innenfor egen kulturell gruppe eksistere samtidig?",
+      "options": [
+        "Noen emosjonelle signaler kan forstås på tvers av kulturer, mens kjennskap til kulturelle uttrykksformer kan øke nøyaktigheten.",
+        "Hvis kultur har betydning, kan ingen forstå følelser på tvers av grupper.",
+        "En fordel innen egen gruppe betyr at alle gruppemedlemmer tolker følelser identisk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette forener de to hovedmønstrene i metaanalysen.",
+        "Kulturelle forskjeller utelukker ikke felles trekk.",
+        "Gruppegjennomsnitt fastslår ikke individuell identitet."
+      ]
+    }
+  },
+  {
+    "id": "ickes1993",
+    "authors": "William Ickes",
+    "year": 1993,
+    "title": "Empathic Accuracy",
+    "field": "Mellommenneskelig nøyaktighet",
+    "journal": "Journal of Personality, 61(4), 587–610",
+    "doi": "10.1111/j.1467-6494.1993.tb00783.x",
+    "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-6494.1993.tb00783.x",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan forskning på presis forståelse av andres tanker og følelser supplere forskning på vurdering av personlighetstrekk?",
+    "method": "Narrativ forskningsoversikt over empatisk nøyaktighet og vurdering av andre mennesker.",
+    "finding": "Oversikten fremhever relasjonshistorie, relasjonelle mål og begrenset innsikt i egen nøyaktighet som relevante forskningstemaer. Motivasjon for å forstå andre kan variere med situasjonen.",
+    "limits": "Oversikten gir ikke en samlet effektstørrelse for faktorene. Andres selvrapporterte mentale tilstander er dessuten et ufullkomment kriterium for måling av nøyaktighet.",
+    "quiz": {
+      "prompt": "Hva skiller empatisk nøyaktighet fra opplevelsen av å være empatisk?",
+      "options": [
+        "De to begrepene er alltid identiske.",
+        "Nøyaktighet gjelder samsvar med den andres rapporterte tanker og følelser, ikke bare egen opplevelse av forståelse.",
+        "Nøyaktighet innebærer at man føler nøyaktig det samme som den andre."
+      ],
+      "correct": 1,
+      "feedback": [
+        "En subjektiv følelse av forståelse garanterer ikke presisjon.",
+        "Dette skiller faktisk målt samsvar fra subjektiv overbevisning.",
+        "Følelsesmessig samsvar er ikke det samme som presis fortolkning."
+      ]
+    }
+  },
+  {
+    "id": "fiske2002",
+    "authors": "Susan T. Fiske, Amy J. C. Cuddy, Peter Glick og Jun Xu",
+    "year": 2002,
+    "title": "A model of (often mixed) stereotype content: Competence and warmth respectively follow from perceived status and competition",
+    "field": "Stereotypiforskning",
+    "journal": "Journal of Personality and Social Psychology, 82(6), 878–902",
+    "doi": "10.1037/0022-3514.82.6.878",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12051578/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått. Rettelsesnotis publisert på nett 2019 og i tidsskriftutgave 2024 (DOI 10.1037/pspa0000163, PMID 31021105) korrigerer rapporteringen av korrelasjoner mellom konkurranse og varme. Ikke telt separat.",
+    "question": "Hvordan kan innholdet i gruppestereotypier organiseres langs ulike vurderingsdimensjoner?",
+    "method": "Ni varierte utvalg vurderte oppfatninger av ulike sosiale grupper. Forskerne undersøkte sammenhenger med opplevd status og konkurranse.",
+    "finding": "Mange stereotypier kombinerte positive vurderinger på én dimensjon med negative på den andre. Opplevd status hang sammen med tilskrevet kompetanse, mens konkurranse hang sammen med lavere tilskrevet varme.",
+    "limits": "Målene gjelder stereotypiske oppfatninger, ikke gruppenes faktiske egenskaper. Sammenhengene er ikke i seg selv kausale.",
+    "quiz": {
+      "prompt": "Hvorfor kan en stereotypi være ambivalent i denne modellen?",
+      "options": [
+        "En gruppe kan tilskrives høy kompetanse, men lav varme, eller omvendt.",
+        "Varme og kompetanse er alltid identiske.",
+        "Alle stereotypier er utelukkende negative."
+      ],
+      "correct": 0,
+      "feedback": [
+        "De to dimensjonene kan kombineres på forskjellige måter.",
+        "Modellen skiller dimensjonene.",
+        "Blandede vurderinger er et sentralt funn."
+      ]
+    }
+  },
+  {
+    "id": "sibley2008",
+    "authors": "Chris G. Sibley og John Duckitt",
+    "year": 2008,
+    "title": "Personality and prejudice: A meta-analysis and theoretical review",
+    "field": "Fordomspsykologi",
+    "journal": "Personality and Social Psychology Review, 12(3), 248–279",
+    "doi": "10.1177/1088868308319226",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18641385/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger personlighetstrekk, autoritære holdninger, sosial dominansorientering og fordommer sammen?",
+    "method": "Metaanalyse av 71 studier med 22 068 deltakere og teoretisk vurdering av en dobbelprosessmodell.",
+    "finding": "Lav åpenhet var særlig knyttet til høyreorientert autoritarianisme, mens lav medmenneskelighet var særlig knyttet til sosial dominansorientering. Begge ideologiske orienteringer inngikk i statistiske medieringsmodeller for fordommer.",
+    "limits": "Medieringsmodeller basert på korrelasjoner fastslår ikke kausal rekkefølge. Personlighetstrekk kan ikke brukes til å klassifisere enkeltpersoner som fordomsfulle.",
+    "quiz": {
+      "prompt": "Hva innebærer statistisk mediering i denne oversikten?",
+      "options": [
+        "At personlighet bestemmer alle holdninger uavhengig av kontekst.",
+        "At sammenhengen mellom trekk og fordommer statistisk kan gå via ideologiske orienteringer, uten at årsak er bevist.",
+        "At fordommer og personlighet er samme konstrukt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ingen slik determinisme følger av dataene.",
+        "Dette skiller en statistisk modell fra kausal dokumentasjon.",
+        "Konstruktene er analytisk forskjellige."
+      ]
+    }
+  },
+  {
+    "id": "greenwald1998",
+    "authors": "Anthony G. Greenwald, Debbie E. McGhee og Jordan L. K. Schwartz",
+    "year": 1998,
+    "title": "Measuring individual differences in implicit cognition: The implicit association test",
+    "field": "Implisitte holdninger",
+    "journal": "Journal of Personality and Social Psychology, 74(6), 1464–1480",
+    "doi": "10.1037/0022-3514.74.6.1464",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9654756/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan relative assosiasjoner mellom kategorier og egenskaper måles gjennom reaksjonstid?",
+    "method": "Tre eksperimenter med kategoriseringsoppgaver der ulike kombinasjoner av målkategorier og vurderingsattributter delte svartast.",
+    "finding": "Responstidene var følsomme for styrken på relative kategoriassosiasjoner, også i enkelte tilfeller der eksplisitte vurderinger ikke samsvarte med testmønsteret.",
+    "limits": "IAT-resultater er relative mål og ikke en direkte avlesning av skjulte intensjoner. Den opprinnelige studien etablerer ikke individuell diagnostisk presisjon eller sikker prediksjon av atferd.",
+    "quiz": {
+      "prompt": "Hva måler den opprinnelige IAT-prosedyren direkte?",
+      "options": [
+        "En persons moralske verdi.",
+        "Sikker sannsynlighet for fremtidig diskriminering.",
+        "Forskjeller i prestasjon mellom ulike kombinasjoner av kategorier og attributter."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Testen er ikke en moralsk vurdering.",
+        "Individuell atferd kan ikke fastslås slik.",
+        "Relative prestasjonsforskjeller er operasjonaliseringen."
+      ]
+    }
+  },
+  {
+    "id": "haslam2006",
+    "authors": "Nick Haslam",
+    "year": 2006,
+    "title": "Dehumanization: An integrative review",
+    "field": "Dehumanisering",
+    "journal": "Personality and Social Psychology Review, 10(3), 252–264",
+    "doi": "10.1207/s15327957pspr1003_4",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/16859440/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike former for fornektelse av menneskelighet organiseres teoretisk?",
+    "method": "Integrerende narrativ forskningsoversikt og utvikling av en todelt teoretisk modell.",
+    "finding": "Modellen skiller mellom å frata mennesker egenskaper som oppfattes som særskilt menneskelige, og å frata dem egenskaper som oppfattes som grunnleggende menneskelig natur. Den andre formen innebærer en objektliknende fremstilling.",
+    "limits": "Dette er en teoretisk syntese, ikke én eksperimentell test av alle modellens antakelser. Ulike former kan opptre samtidig.",
+    "quiz": {
+      "prompt": "Hvilken form illustreres når mennesker behandles som om de var følelsesløse maskiner?",
+      "options": [
+        "Mekanistisk dehumanisering.",
+        "Animalistisk dehumanisering er den eneste mulige formen.",
+        "En nøytral måling av personlighet."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Modellen beskriver dette som fornektelse av grunnleggende menneskelig natur.",
+        "Modellen skiller to former, og eksemplet passer best med den mekanistiske.",
+        "Det er en reduksjon av tilskrevet menneskelighet."
+      ]
+    }
+  },
+  {
+    "id": "stephan1985",
+    "authors": "Walter G. Stephan og Cookie White Stephan",
+    "year": 1985,
+    "title": "Intergroup Anxiety",
+    "field": "Intergruppeangst",
+    "journal": "Journal of Social Issues, 41(3), 157–175",
+    "doi": "10.1111/j.1540-4560.1985.tb01134.x",
+    "source": "https://spssi.onlinelibrary.wiley.com/doi/10.1111/j.1540-4560.1985.tb01134.x",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke forhold kan henge sammen med angst ved kontakt mellom medlemmer av ulike grupper?",
+    "method": "Teoretisk modell kombinert med regresjonsanalyser av data fra latinamerikanske studenter i USA.",
+    "finding": "Høyere intergruppeangst var knyttet til mindre kontakt, mer stereotypisering og antatt ulikhet. Modellen foreslår at frykt for negative konsekvenser eller vurderinger kan påvirke sosial informasjonsbearbeiding.",
+    "limits": "Regresjonsresultatene fastslår ikke årsaksretning. Utvalget og den historiske konteksten begrenser generalisering.",
+    "quiz": {
+      "prompt": "Hva kan intergruppeangst innebære i modellen?",
+      "options": [
+        "At enhver kontakt nødvendigvis fører til konflikt.",
+        "Bekymring for negative konsekvenser eller vurderinger i møte med medlemmer av en annen gruppe.",
+        "At alle mennesker har identiske reaksjoner i slike møter."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Dette er ikke en nødvendig konsekvens av kontakt.",
+        "Frykt for slike konsekvenser står sentralt i modellen.",
+        "Reaksjonene kan variere med individ og situasjon."
+      ]
+    }
+  },
+  {
+    "id": "petty1981",
+    "authors": "Richard E. Petty, John T. Cacioppo og Rachel Goldman",
+    "year": 1981,
+    "title": "Personal involvement as a determinant of argument-based persuasion",
+    "field": "Overtalelsespsykologi",
+    "journal": "Journal of Personality and Social Psychology, 41(5), 847–855",
+    "doi": "10.1037/0022-3514.41.5.847",
+    "source": "https://www.researchgate.net/publication/229068268_Personal_involvement_as_a_determinant_of_argument-based_persuasion",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirker personlig relevans hvilken informasjon som tillegges vekt ved overtalelse?",
+    "method": "Eksperiment med 145 studenter som mottok et budskap med varierende personlig relevans, argumentstyrke og avsenderekspertise, samt 18 kontrollpersoner.",
+    "finding": "Argumentenes kvalitet hadde størst betydning ved høy personlig relevans, mens avsenderens ekspertise veide tyngre ved lav relevans i dette forsøket.",
+    "limits": "Avgrenset studentutvalg og ett tema. Resultatene betyr ikke at ekspertise aldri er relevant når mottakeren er engasjert.",
+    "quiz": {
+      "prompt": "Hvilken faktor fikk relativt større betydning når temaet var personlig relevant?",
+      "options": [
+        "Argumentenes kvalitet.",
+        "Avsenderens ekspertise uavhengig av argumentene.",
+        "Ingen av faktorene."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette samsvarer med forsøksresultatene.",
+        "Ekspertise hadde relativt større betydning ved lav relevans.",
+        "Både relevans og budskapets egenskaper inngikk i forsøket."
+      ]
+    }
+  },
+  {
+    "id": "glasman2006",
+    "authors": "Laura R. Glasman og Dolores Albarracín",
+    "year": 2006,
+    "title": "Forming attitudes that predict future behavior: A meta-analysis of the attitude-behavior relation",
+    "field": "Holdningsendring",
+    "journal": "Psychological Bulletin, 132(5), 778–822",
+    "doi": "10.1037/0033-2909.132.5.778",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4815429/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Under hvilke betingelser predikerer nyetablerte holdninger senere atferd?",
+    "method": "Metaanalyse av 128 studiebetingelser med 4 598 deltakere; moderatoranalyser av holdningsdannelse og holdningers egenskaper.",
+    "finding": "Stabile og lett tilgjengelige holdninger predikerte atferd bedre. Samlet korrelasjon i modellen med tilfeldige effekter var 0,51 (95 % KI 0,48–0,54).",
+    "limits": "Studiene var hovedsakelig laboratorieundersøkelser med studenter og ofte korte oppfølgingstider. Korrelasjonen innebærer ikke en deterministisk sammenheng.",
+    "quiz": {
+      "prompt": "Hva kan forklare at to like positive holdninger ikke predikerer atferd like godt?",
+      "options": [
+        "Holdningers tilgjengelighet er uten betydning.",
+        "Holdningene kan ha ulik stabilitet og tilgjengelighet i hukommelsen.",
+        "En positiv holdning sikrer alltid tilsvarende handling."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Tilgjengelighet var en relevant faktor.",
+        "Begge egenskaper var knyttet til sterkere holdning–atferd-sammenheng.",
+        "Atferd avhenger også av andre forhold."
+      ]
+    }
+  },
+  {
+    "id": "rains2013",
+    "authors": "Stephen A. Rains",
+    "year": 2013,
+    "title": "The Nature of Psychological Reactance Revisited: A Meta-Analytic Review",
+    "field": "Psykologisk reaktans",
+    "journal": "Human Communication Research, 39(1), 47–73",
+    "doi": "10.1111/j.1468-2958.2012.01443.x",
+    "source": "https://academic.oup.com/hcr/article-abstract/39/1/47/4093682",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan psykologisk reaktans operasjonaliseres og måles?",
+    "method": "Metaanalyse av 20 studier med 4 942 deltakere og sammenligning av modeller for reaktans.",
+    "finding": "Modellen der sinne og motargumenter fungerer som indikatorer på en felles latent reaktansfaktor, passet dataene best blant modellene som ble sammenlignet.",
+    "limits": "Modelltilpasning etablerer ikke at alle reaksjoner på frihetstrusler har samme mekanisme. Sinne alene er ikke et entydig mål på reaktans.",
+    "quiz": {
+      "prompt": "Hvilken modell fikk størst støtte?",
+      "options": [
+        "En modell der reaktans er identisk med fravær av følelser.",
+        "En modell der all motstand skyldes manglende kunnskap.",
+        "En modell der sinne og motargumentasjon er indikatorer på en latent reaktansfaktor."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Følelsesmessige reaksjoner inngikk i modellen.",
+        "Dette ble ikke fastslått i metaanalysen.",
+        "Dette gjengir modellen som hadde best tilpasning."
+      ]
+    }
+  },
+  {
+    "id": "cialdini2004",
+    "authors": "Robert B. Cialdini og Noah J. Goldstein",
+    "year": 2004,
+    "title": "Social influence: Compliance and conformity",
+    "field": "Sosial påvirkning",
+    "journal": "Annual Review of Psychology, 55, 591–621",
+    "doi": "10.1146/annurev.psych.55.090902.142015",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14744228/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan samvirker grunnleggende sosiale mål og situasjonsfaktorer i sosial påvirkning?",
+    "method": "Narrativ forskningsoversikt med hovedvekt på konformitets- og ettergivenhetsforskning publisert 1997–2002.",
+    "finding": "Oversikten organiserer påvirkningsprosesser rundt ønsket om korrekt virkelighetsforståelse, meningsfulle relasjoner og et positivt selvbilde. Påvirkning kan foregå indirekte og uten tydelig bevissthet om prosessen.",
+    "limits": "Oversikten gir ikke en samlet effektstørrelse eller én test av alle mekanismene. Ettergivenhet og konformitet er ikke nødvendigvis varig holdningsendring.",
+    "quiz": {
+      "prompt": "Hvorfor kan en person tilpasse seg andres vurderinger uten å bli eksplisitt bedt om det?",
+      "options": [
+        "Ønsket om korrekt informasjon eller sosial tilhørighet kan bidra til konformitet.",
+        "All sosial påvirkning krever en direkte ordre.",
+        "Konformitet betyr alltid at personen har endret sine private overbevisninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oversikten beskriver både informasjonsrelaterte og relasjonelle motiver.",
+        "Påvirkning kan også være indirekte.",
+        "Ytre tilpasning og privat aksept er ikke nødvendigvis det samme."
+      ]
+    }
+  },
+  {
+    "id": "banas2010",
+    "authors": "John A. Banas og Stephen A. Rains",
+    "year": 2010,
+    "title": "A Meta-Analysis of Research on Inoculation Theory",
+    "field": "Inokulasjonsteori",
+    "journal": "Communication Monographs, 77(3), 281–311",
+    "doi": "10.1080/03637751003758193",
+    "source": "https://experts.arizona.edu/en/publications/a-meta-analysis-of-research-on-inoculation-theory/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan forberedelse på motargumenter styrke motstand mot senere overtalelse?",
+    "method": "Metaanalyse av 54 analyseenheter som undersøkte inokulasjonsbudskap og teoriens mekanismer.",
+    "finding": "Inokulasjonsbudskap ga større motstand mot senere holdningsendring enn rent støttende budskap og ingen intervensjon. Forhåndsgjendrivelse av samme og andre motargumenter hadde sammenlignbar effekt.",
+    "limits": "Motstand mot holdningsendring er ikke i seg selv et mål på sannhet eller god dømmekraft. Effekter kan avhenge av kontekst og tidsintervall.",
+    "quiz": {
+      "prompt": "Hva skiller psykologisk inokulasjon fra et budskap som bare bekrefter en eksisterende holdning?",
+      "options": [
+        "Inokulasjon innebærer at personen aldri vurderer motstridende informasjon.",
+        "Inokulasjon forbereder mottakeren på motargumenter og mulige gjendrivelser.",
+        "Inokulasjon garanterer at den opprinnelige holdningen er sann."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forberedelse innebærer nettopp å forholde seg til motargumenter.",
+        "Dette er en sentral mekanisme i teorien.",
+        "Motstand mot overtalelse fastslår ikke sannhetsverdien."
+      ]
+    }
+  },
+  {
+    "id": "isenberg1986",
+    "authors": "Daniel J. Isenberg",
+    "year": 1986,
+    "title": "Group polarization: A critical review and meta-analysis",
+    "field": "Gruppepolarisering",
+    "journal": "Journal of Personality and Social Psychology, 50(6), 1141–1151",
+    "doi": "10.1037/0022-3514.50.6.1141",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1986-24477-001",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilke mekanismer bidrar til at gruppediskusjoner kan forsterke deltakernes opprinnelige holdningstendenser?",
+    "method": "Forskningsoversikt og metaanalytisk sammenstilling av 33 uavhengige effekter fra 21 publiserte artikler om sosial sammenligning og overbevisende argumentasjon.",
+    "finding": "Begge mekanismene bidro til polarisering; effektene knyttet til argumentasjon var gjennomgående større i materialet.",
+    "limits": "Materialet stammer fra en avgrenset historisk periode og oppgavetyper. Gruppepolarisering innebærer ikke at alle grupper blir mer ekstreme.",
+    "quiz": {
+      "prompt": "En gruppe med en svak felles preferanse utvikler en sterkere preferanse i samme retning etter diskusjon. Hvilket fenomen illustreres?",
+      "options": [
+        "Gruppepolarisering.",
+        "Sosial loffing.",
+        "Tilfeldig fordeling av holdninger."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Forsterkning av en opprinnelig tendens er kjernen i gruppepolarisering.",
+        "Loffing gjelder individuell innsats i kollektive oppgaver.",
+        "Eksemplet beskriver en systematisk forskyvning."
+      ]
+    }
+  },
+  {
+    "id": "esser1998",
+    "authors": "James K. Esser",
+    "year": 1998,
+    "title": "Alive and Well after 25 Years: A Review of Groupthink Research",
+    "field": "Gruppetenkning",
+    "journal": "Organizational Behavior and Human Decision Processes, 73(2–3), 116–141",
+    "doi": "10.1006/obhd.1998.2758",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9705799/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken empirisk støtte og hvilke metodiske utfordringer kjennetegner forskningen på gruppetenkning?",
+    "method": "Narrativ forskningsoversikt som sammenligner historiske kasusstudier av svake gruppebeslutninger med laboratorietester av gruppetenkning.",
+    "finding": "Forfatteren vurderte teorien som en fruktbar kilde til hypoteser, men understreket at evidensgrunnlaget var begrenset og flere teoretiske ideer fortsatt utestet.",
+    "limits": "Historiske kasus kan være utsatt for etterpåklokskap og seleksjon. Oversikten etablerer ikke at samhold alene fører til dårlige beslutninger.",
+    "quiz": {
+      "prompt": "Hva er en metodisk forsvarlig vurdering av gruppetenkningsteorien?",
+      "options": [
+        "Enhver enstemmig beslutning viser gruppetenkning.",
+        "Teorien kan gi nyttige hypoteser, men mekanismene må testes empirisk.",
+        "Sterkt samhold beviser i seg selv at en beslutning er dårlig."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Enstemmighet alene er ikke et tilstrekkelig kriterium.",
+        "Dette gjengir skillet mellom teoretisk nytte og empirisk støtte.",
+        "Samhold er ikke tilstrekkelig til å fastslå utfallet."
+      ]
+    }
+  },
+  {
+    "id": "karau1993",
+    "authors": "Steven J. Karau og Kipling D. Williams",
+    "year": 1993,
+    "title": "Social loafing: A meta-analytic review and theoretical integration",
+    "field": "Sosial loffing",
+    "journal": "Journal of Personality and Social Psychology, 65(4), 681–706",
+    "doi": "10.1037/0022-3514.65.4.681",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/0022-3514.65.4.681",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Under hvilke betingelser reduserer mennesker individuell innsats når de arbeider kollektivt?",
+    "method": "Metaanalyse av 78 studier og teoretisk integrasjon gjennom en modell for kollektiv innsats.",
+    "finding": "Redusert individuell innsats i kollektive oppgaver forekom på tvers av oppgaver og utvalg. Muligheten for evaluering, forventet innsats fra andre, oppgavens betydning og kulturell kontekst modererte fenomenet.",
+    "limits": "Resultatene betyr ikke at gruppeoppgaver alltid svekker motivasjon eller samlet ytelse. Innsats må skilles fra koordinasjonstap.",
+    "quiz": {
+      "prompt": "Hva skiller sosial loffing fra koordinasjonstap?",
+      "options": [
+        "De er identiske i alle gruppeoppgaver.",
+        "Koordinasjonstap innebærer alltid at ingen forsøker å bidra.",
+        "Sosial loffing gjelder redusert individuell innsats, mens koordinasjonstap kan oppstå selv når alle yter stor innsats."
+      ],
+      "correct": 2,
+      "feedback": [
+        "De beskriver forskjellige mekanismer.",
+        "Koordinasjonsproblemer kan oppstå ved høy innsats.",
+        "Dette skiller motivasjonstap fra organisering av innsats."
+      ]
+    }
+  },
+  {
+    "id": "bond1983",
+    "authors": "Charles F. Bond Jr. og Linda J. Titus",
+    "year": 1983,
+    "title": "Social facilitation: A meta-analysis of 241 studies",
+    "field": "Sosial fasilitering",
+    "journal": "Psychological Bulletin, 94(2), 265–292",
+    "doi": "10.1037/0033-2909.94.2.265",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/6356198/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirker andres tilstedeværelse utførelse av enkle og komplekse oppgaver?",
+    "method": "Metaanalyse av 241 studier med nær 24 000 deltakere, inkludert prestasjons- og fysiologiske mål.",
+    "finding": "Andres tilstedeværelse økte hastigheten i enkle oppgaver og reduserte hastighet og nøyaktighet i komplekse oppgaver. Effektene forklarte om lag 0,3–3 prosent av variansen i et typisk eksperiment.",
+    "limits": "Effektene var små. Den observerte forbedringen i nøyaktighet ved enkle oppgaver var sårbar for mulig publikasjonsbias. Individuelle reaksjoner kan variere.",
+    "quiz": {
+      "prompt": "Hvorfor bør sosial fasilitering ikke forstås som at et publikum alltid forbedrer prestasjonen?",
+      "options": [
+        "Fordi virkningen kan variere med oppgavens kompleksitet og hvilket prestasjonsmål som brukes.",
+        "Fordi tilstedeværelse av andre aldri har noen målbar effekt.",
+        "Fordi alle komplekse oppgaver blir enklere med publikum."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjengir moderatorene i metaanalysen.",
+        "Små, men målbare effekter ble funnet.",
+        "Komplekse oppgaver viste tvert imot prestasjonstap i flere mål."
+      ]
+    }
+  },
+  {
+    "id": "stasser1985",
+    "authors": "Garold Stasser og William Titus",
+    "year": 1985,
+    "title": "Pooling of unshared information in group decision making: Biased information sampling during discussion",
+    "field": "Kollektiv beslutningspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 48(6), 1467–1478",
+    "doi": "10.1037/0022-3514.48.6.1467",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1985-28037-001",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Klarer grupper å kombinere informasjon som er fordelt ulikt mellom medlemmene?",
+    "method": "Eksperiment med 156 studenter i firepersoners grupper som vurderte tre fiktive kandidater under ulike fordelinger av informasjon.",
+    "finding": "Gruppediskusjonene favoriserte ofte informasjon og kandidater som allerede hadde støtte før diskusjonen, fremfor å samle alle unike opplysninger og identifisere kandidaten som samlet informasjon støttet.",
+    "limits": "Forsøket brukte fiktive kandidater og konsensuskrav. Resultatene kan ikke uten videre generaliseres til alle beslutningsformer.",
+    "quiz": {
+      "prompt": "En gruppe overser viktig informasjon som bare ett medlem kjenner til. Hva illustrerer dette?",
+      "options": [
+        "At felles informasjon alltid er feil.",
+        "Skjev informasjonsdeling, der felles eller preferansestøttende informasjon får mer plass enn unik informasjon.",
+        "At gruppen nødvendigvis mangler relevant kunnskap."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Felles informasjon kan være korrekt, men ufullstendig.",
+        "Dette er mekanismen studien undersøkte.",
+        "Den nødvendige kunnskapen kan være fordelt mellom medlemmene."
+      ]
+    }
+  },
+  {
+    "id": "judge2002",
+    "authors": "Timothy A. Judge, Joyce E. Bono, Remus Ilies og Megan W. Gerhardt",
+    "year": 2002,
+    "title": "Personality and leadership: A qualitative and quantitative review",
+    "field": "Lederskapspsykologi",
+    "journal": "Journal of Applied Psychology, 87(4), 765–780",
+    "doi": "10.1037/0021-9010.87.4.765",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12184579/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger femfaktormodellens personlighetstrekk sammen med lederskap?",
+    "method": "Narrativ forskningsoversikt og metaanalyse av 222 korrelasjoner fra 73 utvalg, med både fremvekst av lederskap og ledereffektivitet som kriterier.",
+    "finding": "Ekstroversjon viste den mest konsistente sammenhengen med lederskap (r = 0,31). Planmessighet (0,28), åpenhet (0,24), nevrotisisme (−0,24) og medmenneskelighet (0,08) viste ulike styrker og retninger.",
+    "limits": "Sammenhenger mellom trekk og lederskap er ikke bevis for kausalitet eller tilstrekkelig grunnlag for individuelle utvelgelsesbeslutninger. Lederskapskriterier og kontekst varierer.",
+    "quiz": {
+      "prompt": "Hva kan man forsvarlig slutte av sammenhengen mellom ekstroversjon og lederskap?",
+      "options": [
+        "Ekstroversjon er en statistisk prediktor i materialet, men er ikke et nødvendig eller tilstrekkelig vilkår for godt lederskap.",
+        "Alle ekstroverte er gode ledere.",
+        "Introverte kan aldri bli effektive ledere."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Korrelasjonen beskriver en tendens, ikke en individuell garanti.",
+        "Personlighet alene avgjør ikke ledereffektivitet.",
+        "Resultatet utelukker ikke effektivt lederskap hos introverte."
+      ]
+    }
+  },
+  {
+    "id": "keltner2003",
+    "authors": "Dacher Keltner, Deborah H. Gruenfeld og Cameron Anderson",
+    "year": 2003,
+    "title": "Power, approach, and inhibition",
+    "field": "Maktpsykologi",
+    "journal": "Psychological Review, 110(2), 265–284",
+    "doi": "10.1037/0033-295X.110.2.265",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12747524/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulik tilgang til makt påvirke motivasjon og informasjonsbearbeiding?",
+    "method": "Teoretisk integrasjon av tilnærmings- og hemmingsprosesser, med utledning av hypoteser og gjennomgang av relevant empirisk evidens.",
+    "finding": "Forfatterne knytter mer makt til større handlingsrom, belønningsorientering og tilnærmingstendenser, og mindre makt til sosial begrensning, oppmerksomhet på trusler og hemming.",
+    "limits": "Dette er en teoretisk modell med kontekstavhengige prediksjoner, ikke en universell lov om makt. Senere kritisk kommentar (Moskowitz, 2004, DOI 10.1037/0033-295X.111.3.808) bør inngå i en fullstendig faglig vurdering.",
+    "quiz": {
+      "prompt": "Hva er en sentral prediksjon i modellen?",
+      "options": [
+        "Makt medfører nødvendigvis moralsk forfall.",
+        "Større handlingsrom kan fremme tilnærming, mens begrensning kan fremme hemming.",
+        "Makt og sosial status er alltid identiske."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen etablerer ikke en slik universell moralsk konsekvens.",
+        "Dette er modellens sentrale motivasjonsskille.",
+        "Makt og status er beslektede, men analytisk forskjellige konstruksjoner."
+      ]
+    }
+  },
+  {
+    "id": "burger2009",
+    "authors": "Jerry M. Burger",
+    "year": 2009,
+    "title": "Replicating Milgram: Would people still obey today?",
+    "field": "Autoritetspsykologi",
+    "journal": "American Psychologist, 64(1), 1–11",
+    "doi": "10.1037/a0010932",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/a0010932",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i EBSCO/PsycInfo og bibliografisk PubMed-oppføring (PMID 19209958); ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan sammenlignes lydighetsatferd i en nyere, etisk avgrenset undersøkelse med Milgrams opprinnelige forskning?",
+    "method": "Delvis replikasjon utført i 2006 med 70 voksne og en tidligere avslutning av forsøksprosedyren av hensyn til deltakerne.",
+    "finding": "Andelen som fulgte instruksjonen ved det undersøkte sammenligningspunktet, var bare noe lavere enn i det opprinnelige forsøket. Det var ikke en fullstendig replikasjon.",
+    "limits": "Etisk avgrensning gjør videre atferd uobservert. Historiske utvalgsforskjeller og forsøkskontekst begrenser tolkningen; resultatene viser ikke at alle mennesker adlyder enhver autoritet.",
+    "quiz": {
+      "prompt": "Hvorfor kan resultatene fra en delvis replikasjon ikke brukes til å fastslå deltakernes atferd gjennom hele den opprinnelige prosedyren?",
+      "options": [
+        "Fordi sammenligning av forsøk aldri er mulig.",
+        "Fordi deltakerne i den nye studien nødvendigvis handlet identisk med de opprinnelige.",
+        "Fordi videre atferd ikke ble observert etter det etisk bestemte avslutningspunktet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Avgrensede sammenligninger er mulige.",
+        "Likhet i ett mål etablerer ikke identiske forløp.",
+        "Dette skiller observert atferd fra ekstrapolasjon."
+      ]
+    }
+  },
+  {
+    "id": "anderson2015",
+    "authors": "Cameron Anderson, John Angus D. Hildreth og Laura Howland",
+    "year": 2015,
+    "title": "Is the desire for status a fundamental human motive? A review of the empirical literature",
+    "field": "Statuspsykologi",
+    "journal": "Psychological Bulletin, 141(3), 574–601",
+    "doi": "10.1037/a0038781",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25774679/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvilken evidens støtter hypotesen om at ønsket om sosial status er en grunnleggende motivasjon?",
+    "method": "Integrerende forskningsoversikt over statusens sammenheng med velvære, statusrettet atferd og variasjon på tvers av mennesker og kontekster.",
+    "finding": "Forfatterne finner støtte for et selvstendig statusmotiv, knyttet til sosial respekt og anerkjennelse, som ikke uten videre kan reduseres til behovet for tilhørighet.",
+    "limits": "En narrativ oversikt gir ikke én samlet effektstørrelse. Støtte for utbredelse innebærer ikke at status verdsettes like høyt av alle.",
+    "quiz": {
+      "prompt": "Hvordan skiller statusbegrepet i oversikten seg fra økonomisk velstand?",
+      "options": [
+        "Status gjelder sosial anerkjennelse og respekt; økonomisk velstand er et annet konstrukt.",
+        "Status måles utelukkende i penger.",
+        "Status betyr nødvendigvis at andre er tvunget til å adlyde."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Økonomiske ressurser kan ha sammenheng med status uten å være identiske med den.",
+        "Definisjonen er relasjonell, ikke rent økonomisk.",
+        "Frivillig anerkjennelse skiller statusbegrepet her fra tvangsmakt."
+      ]
+    }
+  },
+  {
+    "id": "cheng2013",
+    "authors": "Joey T. Cheng, Jessica L. Tracy, Tom Foulsham, Alan Kingstone og Joseph Henrich",
+    "year": 2013,
+    "title": "Two ways to the top: Evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
+    "field": "Dominanspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 104(1), 103–125",
+    "doi": "10.1037/a0030398",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/23163747/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert i PubMed; ikke systematisk fulltekstgjennomgått.",
+    "question": "Kan dominans og prestisje forstås som ulike veier til sosial rang og innflytelse?",
+    "method": "To studier: vurdering av innflytelse i nyetablerte grupper og øyesporing under observasjon av gruppesamhandling.",
+    "finding": "Både dominans og prestisje hang sammen med innflytelse og oppmerksomhet. Personer med prestisje ble vurdert som mer sympatiske, mens personer med dominans ikke ble tilsvarende godt likt.",
+    "limits": "Resultatene gjelder avgrensede gruppesituasjoner og dokumenterer ikke universell eller varig rangoppnåelse. Sosial innflytelse er ikke det samme som moralsk legitimitet.",
+    "quiz": {
+      "prompt": "Hva skiller prestisje fra dominans i modellen?",
+      "options": [
+        "Prestisje og dominans er identiske når begge gir innflytelse.",
+        "Prestisje bygger på anerkjennelse av kunnskap eller ferdigheter, mens dominans er knyttet til press og frykt.",
+        "Prestisje utelukker enhver form for sosial innflytelse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "De to mekanismene kan gi lignende utfall uten å være identiske.",
+        "Dette gjengir det teoretiske skillet.",
+        "Studiene fant innflytelse knyttet til begge mekanismer."
+      ]
+    }
+  },
+  {
+    "id": "anderson2002",
+    "authors": "Craig A. Anderson og Brad J. Bushman",
+    "year": 2002,
+    "title": "Human aggression",
+    "field": "Aggresjonspsykologi",
+    "journal": "Annual Review of Psychology, 53, 27–51",
+    "doi": "10.1146/annurev.psych.53.100901.135231",
+    "source": "https://www.annualreviews.org/content/journals/10.1146/annurev.psych.53.100901.135231",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike teorier om aggresjon integreres i et felles rammeverk?",
+    "method": "Teoretisk forskningsoversikt som organiserer tidligere teorier gjennom General Aggression Model (GAM).",
+    "finding": "Modellen beskriver hvordan personlige og situasjonelle forhold kan påvirke aggresjon gjennom kognitive, emosjonelle og aktiveringsrelaterte prosesser.",
+    "limits": "Dette er en integrerende oversikt, ikke én eksperimentell test av hele modellen. Mekanismene innebærer ikke at enkeltpersoners atferd kan forutsies sikkert.",
+    "quiz": {
+      "prompt": "Hva er et sentralt trekk ved General Aggression Model?",
+      "options": [
+        "Den integrerer personlige og situasjonelle faktorer med kognitive og emosjonelle prosesser.",
+        "Den forklarer aggresjon utelukkende gjennom medfødte egenskaper.",
+        "Den forutsetter at alle reagerer likt på samme situasjon."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette gjengir modellens integrerende perspektiv.",
+        "Modellen inkluderer også situasjonelle og lærte forhold.",
+        "Individuelle forskjeller inngår i modellen."
+      ]
+    }
+  },
+  {
+    "id": "orobiodecastro2002",
+    "authors": "Bram Orobio de Castro, Jan W. Veerman, Willem Koops, Joop D. Bosch og Heidi J. Monshouwer",
+    "year": 2002,
+    "title": "Hostile attribution of intent and aggressive behavior: A meta-analysis",
+    "field": "Fiendtlig attribusjon",
+    "journal": "Child Development, 73(3), 916–934",
+    "doi": "10.1111/1467-8624.00447",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/12038560/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger barns tilskrivning av fiendtlige intensjoner sammen med aggressiv atferd?",
+    "method": "Metaanalyse av 41 studier med 6 017 deltakere og moderatoranalyser av utvalg og målemetoder.",
+    "finding": "En robust positiv sammenheng ble funnet, men styrken varierte med blant annet alvorlighetsgrad, aldersgruppe og målemetode.",
+    "limits": "Sammenhengene gir ikke grunnlag for å fastslå årsaksretning eller diagnostisere enkeltbarn. Tolkning av tvetydige situasjoner må skilles fra faktisk fiendtlighet.",
+    "quiz": {
+      "prompt": "Et barn antar at et utilsiktet sammenstøt var gjort med vilje. Hvilken prosess illustrerer dette?",
+      "options": [
+        "Sikker kunnskap om den andres intensjon.",
+        "Fiendtlig attribusjon dersom barnet tilskriver den andre et ønske om å skade.",
+        "En nødvendig følge av enhver sosial kontakt."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Intensjonen kan ikke fastslås bare ut fra antakelsen.",
+        "Dette er en mulig feiltolkning av den andres hensikt.",
+        "Tolkninger varierer mellom personer og situasjoner."
+      ]
+    }
+  },
+  {
+    "id": "carlsmith2008",
+    "authors": "Kevin M. Carlsmith, Timothy D. Wilson og Daniel T. Gilbert",
+    "year": 2008,
+    "title": "The paradoxical consequences of revenge",
+    "field": "Hevnpsykologi",
+    "journal": "Journal of Personality and Social Psychology, 95(6), 1316–1324",
+    "doi": "10.1037/a0012165",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19025285/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Samsvarer forventet emosjonell tilfredsstillelse ved hevn med den erfarte konsekvensen?",
+    "method": "Tre studier om forventede og erfarte følelsesmessige reaksjoner på selv å straffe eller å observere straff.",
+    "finding": "I de undersøkte situasjonene kunne det å straffe selv gi mindre emosjonell tilfredsstillelse enn forventet. Fortsatt grubling over den andre var en mulig forklaring.",
+    "limits": "Avgrensede eksperimentelle situasjoner kan ikke generaliseres direkte til alvorlige krenkelser eller rettslige reaksjoner. Funnene innebærer ikke at alle former for ansvarliggjøring svekker velvære.",
+    "quiz": {
+      "prompt": "Hva kan bidra til at hevn ikke gir den forventede emosjonelle lettelsen?",
+      "options": [
+        "At alle former for konfliktløsning er skadelige.",
+        "At mennesker alltid forutser sine følelser korrekt.",
+        "At oppmerksomheten forblir bundet til krenkelsen gjennom grubling."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gjelder bestemte former for gjengjeldelse, ikke all konfliktløsning.",
+        "Studien undersøker nettopp feil i følelsesmessige forventninger.",
+        "Vedvarende grubling var en forklaringsmekanisme i studiene."
+      ]
+    }
+  },
+  {
+    "id": "bandura1996",
+    "authors": "Albert Bandura, Claudio Barbaranelli, Gian Vittorio Caprara og Concetta Pastorelli",
+    "year": 1996,
+    "title": "Mechanisms of moral disengagement in the exercise of moral agency",
+    "field": "Moralsk frakobling",
+    "journal": "Journal of Personality and Social Psychology, 71(2), 364–374",
+    "doi": "10.1037/0022-3514.71.2.364",
+    "source": "https://openurl.ebsco.com/contentitem/pdh:1996-06400-013",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan moralsk selvregulering svekkes i forbindelse med skadelig atferd?",
+    "method": "Empirisk undersøkelse av moralsk frakobling hos barn og unge, inkludert stianalyser av sammenhenger med prososialitet, selvkritikk og skadelig atferd.",
+    "finding": "Moralsk frakobling var knyttet til mindre forventet selvkritikk og prososialitet, samt reaksjoner forbundet med aggressiv atferd.",
+    "limits": "Stianalyser alene etablerer ikke kausalitet. Måling av mekanismene er ikke en individuell moralsk diagnose.",
+    "quiz": {
+      "prompt": "Hva er moralsk frakobling i denne forskningen?",
+      "options": [
+        "Prosesser der moralske selvregulerende reaksjoner svekkes i møte med egen skadelig atferd.",
+        "En fullstendig og permanent mangel på moralsk kapasitet.",
+        "En synonymbetegnelse for all uenighet om etikk."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver den undersøkte selvreguleringsprosessen.",
+        "Frakobling kan være selektiv og situasjonsavhengig.",
+        "Etisk uenighet er et annet fenomen."
+      ]
+    }
+  },
+  {
+    "id": "hui2020",
+    "authors": "Bryant P. H. Hui, Jacky C. K. Ng, Erica Berzaghi, Lauren A. Cunningham-Amos og Aleksandr Kogan",
+    "year": 2020,
+    "title": "Rewards of kindness? A meta-analysis of the link between prosociality and well-being",
+    "field": "Prososial atferd",
+    "journal": "Psychological Bulletin, 146(12), 1084–1116",
+    "doi": "10.1037/bul0000298",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32881540/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvor sterk er sammenhengen mellom prososialitet og velvære, og hvilke faktorer modererer den?",
+    "method": "Metaanalyse med 201 analyseenheter og 198 213 deltakere, inkludert teoretiske, demografiske og metodiske moderatorer.",
+    "finding": "Gjennomsnittlig sammenheng var positiv, men beskjeden (r = 0,13). Sammenhengen var sterkere for eudaimonisk enn hedonisk velvære og varierte med hvordan hjelpeatferd og velvære ble målt.",
+    "limits": "Gjennomsnittseffekten skjuler heterogenitet. Sammenhengen gir ikke alene grunnlag for å hevde at hjelp alltid øker velvære eller at årsaksretningen er entydig.",
+    "quiz": {
+      "prompt": "Hvordan bør korrelasjonen på 0,13 tolkes?",
+      "options": [
+        "Som en forbedring på 13 prosent for alle som hjelper andre.",
+        "Som en beskjeden positiv gjennomsnittlig sammenheng, med betydelig variasjon.",
+        "Som et sikkert bevis på at prososialitet alltid forårsaker bedre helse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Korrelasjon er ikke en prosentvis individuell forbedring.",
+        "Dette gjengir styrken og variasjonen i metaanalysen.",
+        "Kausalitet og individuelle effekter kan ikke utledes direkte."
+      ]
+    }
+  },
+  {
+    "id": "balliet2011",
+    "authors": "Daniel Balliet, Laetitia B. Mulder og Paul A. M. Van Lange",
+    "year": 2011,
+    "title": "Reward, punishment, and cooperation: A meta-analysis",
+    "field": "Samarbeidspsykologi",
+    "journal": "Psychological Bulletin, 137(4), 594–615",
+    "doi": "10.1037/a0023489",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21574679/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan henger belønninger og sanksjoner sammen med samarbeid i sosiale dilemmaer?",
+    "method": "Metaanalyse av 187 effektstørrelser og moderatoranalyser av insentivenes egenskaper og samhandlingsbetingelser.",
+    "finding": "Både belønning (d = 0,51) og sanksjoner (d = 0,70) hadde positive gjennomsnittlige effekter på samarbeid; forskjellen mellom disse estimatene var ikke statistisk signifikant. Effektene varierte med samhandlingsbetingelsene.",
+    "limits": "Samarbeid i forsøksoppgaver er ikke identisk med langsiktige relasjoner. Mål på samarbeid avgjør ikke om en sanksjon er etisk forsvarlig eller samfunnsøkonomisk gunstig.",
+    "quiz": {
+      "prompt": "Hva kan man slutte av at de to gjennomsnittlige effektstørrelsene var 0,51 og 0,70, men forskjellen ikke var statistisk signifikant?",
+      "options": [
+        "Begge insentivtypene viste positive effekter, uten sikker evidens for en forskjell mellom dem i denne analysen.",
+        "Sanksjoner var bevist overlegne i alle situasjoner.",
+        "Belønninger hadde ingen effekt."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette skiller estimerte effekter fra evidens for forskjeller mellom dem.",
+        "Tallforskjellen alene dokumenterer ikke overlegenhet.",
+        "Metaanalysen fant også en positiv effekt av belønning."
+      ]
+    }
+  },
+  {
+    "id": "fehr2000",
+    "authors": "Ernst Fehr og Simon Gächter",
+    "year": 2000,
+    "title": "Cooperation and Punishment in Public Goods Experiments",
+    "field": "Gjensidighet",
+    "journal": "American Economic Review, 90(4), 980–994",
+    "doi": "10.1257/aer.90.4.980",
+    "source": "https://ideas.repec.org/a/aea/aecrev/v90y2000i4p980-994.html",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan påvirkes samarbeid når deltakere kan reagere på andres manglende bidrag, også når reaksjonen koster dem selv noe?",
+    "method": "Kontrollerte økonomiske eksperimenter med kollektive goder og betingelser med eller uten mulighet til å sanksjonere andre deltakeres atferd.",
+    "finding": "Deltakere var villige til å bære kostnader for å sanksjonere gratispassasjeratferd, også uten forventning om fremtidige direkte gevinster. Muligheten for sanksjoner kunne opprettholde samarbeid i forsøket.",
+    "limits": "Økonomiske forsøksoppgaver forenkler virkelige relasjoner og institusjoner. Økt samarbeid er ikke det samme som økt netto velferd eller normativ legitimitet.",
+    "quiz": {
+      "prompt": "Hva illustrerer at en deltaker bærer en kostnad for å reagere på andres manglende bidrag uten forventning om egen fremtidig gevinst?",
+      "options": [
+        "At enhver sanksjon er rettferdig.",
+        "At atferd kan være motivert av negativ gjensidighet, ikke bare av umiddelbar materiell egeninteresse.",
+        "At mennesker aldri tar hensyn til egeninteresse."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Forsøket fastslår ikke moralsk legitimitet.",
+        "Dette beskriver en mulig gjensidighetsmekanisme.",
+        "Egeninteresse og gjensidighet kan begge være relevante."
+      ]
+    }
+  },
+  {
+    "id": "dedreu2000",
+    "authors": "Carsten K. W. De Dreu, Laurie R. Weingart og Seungwoo Kwon",
+    "year": 2000,
+    "title": "Influence of social motives on integrative negotiation: A meta-analytic review and test of two theories",
+    "field": "Forhandlingspsykologi",
+    "journal": "Journal of Personality and Social Psychology, 78(5), 889–905",
+    "doi": "10.1037/0022-3514.78.5.889",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10821196/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan samvirker sosiale motiver og motstand mot å gi etter i forhandlinger?",
+    "method": "Metaanalyse av 28 studier som sammenlignet prososiale og egoistiske motiver og undersøkte motstand mot å gi etter som moderator.",
+    "finding": "Prososiale motiver hang sammen med mer problemløsning, mindre konfrontasjon og bedre felles utfall når motstanden mot å gi etter var høy eller ukjent, men ikke når den var lav.",
+    "limits": "Sammenhengen er betinget av forhandlingssituasjonen. Felles utfall må skilles fra fordeling av gevinster, maktforhold og individuelle utfall.",
+    "quiz": {
+      "prompt": "Hvilket resultat samsvarer med metaanalysen?",
+      "options": [
+        "Prososiale motiver gir alltid bedre felles utfall uansett betingelser.",
+        "Motstand mot å gi etter gjør samarbeid umulig.",
+        "Prososiale motiver kunne fremme felles problemløsning når motstanden mot å gi etter var høy eller ukjent."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Effekten var avhengig av betingelsene.",
+        "Motstand mot å gi etter kan opptre sammen med problemløsning.",
+        "Dette gjengir den observerte moderatorbetingelsen."
+      ]
+    }
+  },
+  {
+    "id": "vanlange2013",
+    "authors": "Paul A. M. Van Lange, Jeff Joireman, Craig D. Parks og Eric Van Dijk",
+    "year": 2013,
+    "title": "The psychology of social dilemmas: A review",
+    "field": "Sosial dilemmaforskning",
+    "journal": "Organizational Behavior and Human Decision Processes, 120(2), 125–141",
+    "doi": "10.1016/j.obhdp.2012.11.003",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0749597812001276",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan samarbeid forstås når kortsiktige individuelle interesser står i motsetning til langsiktige kollektive interesser?",
+    "method": "Narrativ forskningsoversikt over ulike sosiale dilemmaer og strukturelle, psykologiske og dynamiske påvirkningsfaktorer.",
+    "finding": "Oversikten viser hvordan samhandlingsstruktur, individuelle vurderinger og utviklingen av relasjoner over tid kan bidra til å forklare samarbeidsatferd i grupper og organisasjoner.",
+    "limits": "Oversikten gir ikke en felles effektstørrelse for alle tiltak. Ulike dilemmaer har ulike insentiver, ressursbetingelser og tidshorisonter.",
+    "quiz": {
+      "prompt": "Hva kjennetegner et sosialt dilemma?",
+      "options": [
+        "Individuelt fristende valg kan undergrave et kollektivt bedre utfall dersom mange handler på samme måte.",
+        "Alle deltakere har alltid identiske kortsiktige og langsiktige interesser.",
+        "Det finnes ingen mulighet for samarbeid."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette beskriver konflikten mellom individuell og kollektiv interesse.",
+        "Dilemmaet oppstår nettopp når interessene ikke er fullt sammenfallende.",
+        "Samarbeid er mulig selv når insentivene gjør det vanskelig."
+      ]
+    }
+  },
+  {
+    "id": "woolley2010",
+    "authors": "Anita Williams Woolley, Christopher F. Chabris, Alex Pentland, Nada Hashmi og Thomas W. Malone",
+    "year": 2010,
+    "title": "Evidence for a collective intelligence factor in the performance of human groups",
+    "field": "Kollektiv intelligens",
+    "journal": "Science, 330(6004), 686–688",
+    "doi": "10.1126/science.1193147",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20929725/",
+    "verification": "Bibliografiske metadata og tilgjengelige sammendragsopplysninger kontrollert i vitenskapelige indekser eller institusjonelle kilder; ikke systematisk fulltekstgjennomgått.",
+    "question": "Finnes det en felles statistisk faktor som beskriver gruppers prestasjoner på forskjellige kognitive oppgaver?",
+    "method": "To studier med totalt 699 personer i grupper på to til fem, med varierte gruppeoppgaver og analyser av samvariasjon i prestasjon.",
+    "finding": "En generell gruppefaktor (c) ble identifisert. Den var knyttet til sosial sensitivitet og jevnere fordeling av samtaledeltakelse, men ikke sterkt korrelert med gjennomsnittlig eller høyeste individuell intelligens.",
+    "limits": "Faktoranalysen gir ikke i seg selv bevis for kausale mekanismer. Resultatene fra små grupper og bestemte oppgaver kan ikke uten videre generaliseres til alle organisasjoner.",
+    "quiz": {
+      "prompt": "Hva viser identifikasjonen av en kollektiv intelligensfaktor?",
+      "options": [
+        "At individuelle ferdigheter aldri har betydning i grupper.",
+        "At gruppeprestasjoner på ulike oppgaver samvarierte, og at gruppens kapasitet ikke nødvendigvis kan reduseres til individuelle testskårer.",
+        "At jevn taletid er bevist å garantere høy gruppeintelligens."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Studien utelukker ikke betydningen av individuelle ferdigheter.",
+        "Dette er den statistiske og faglige tolkningen av c-faktoren.",
+        "En observert sammenheng er ingen garanti eller kausal dokumentasjon."
+      ]
+    }
+  },
+  {
+    "id": "mccullough1998",
+    "authors": "Michael E. McCullough, K. Chris Rachal, Steven J. Sandage, Everett L. Worthington Jr., Susan W. Brown og Terry L. Hight",
+    "year": 1998,
+    "title": "Interpersonal forgiving in close relationships: II. Theoretical elaboration and measurement",
+    "field": "Tilgivelse i nære relasjoner",
+    "journal": "Journal of Personality and Social Psychology, 75(6), 1586–1603",
+    "doi": "10.1037/0022-3514.75.6.1586",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/9914668/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan endringer i motivasjon etter en mellommenneskelig krenkelse undersøkes?",
+    "method": "Fire undersøkelser av relasjonelle, hendelsesrelaterte og sosialkognitive forhold, inkludert utvikling av et selvrapporteringsinstrument for unngåelse og hevnmotivasjon (TRIM).",
+    "finding": "Selvrapportert tilgivelse hang sammen med blant annet empati, unnskyldninger, grubling og relasjonell nærhet. Måleinstrumentet ga støtte til et skille mellom unngåelses- og hevnmotivasjon.",
+    "limits": "Selvrapportering og observerte sammenhenger etablerer ikke alene kausalitet. Tilgivelse forutsetter ikke at kontakt gjenopptas, at grenser oppheves eller at skade bagatelliseres.",
+    "quiz": {
+      "prompt": "Hvilke to motivasjonskomponenter var sentrale i den opprinnelige TRIM-modellen?",
+      "options": [
+        "Unngåelse og hevnmotivasjon.",
+        "Intelligens og personlighet.",
+        "Sosial status og økonomiske ressurser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er de to komponentene som undersøkes i artikkelen.",
+        "Dette er andre psykologiske konstruksjoner.",
+        "Disse er ikke komponentene i dette måleinstrumentet."
+      ]
+    }
+  },
+  {
+    "id": "shnabel2008",
+    "authors": "Nurit Shnabel og Arie Nadler",
+    "year": 2008,
+    "title": "A needs-based model of reconciliation: Satisfying the differential emotional needs of victim and perpetrator as a key to promoting reconciliation",
+    "field": "Behovsbasert forsoning",
+    "journal": "Journal of Personality and Social Psychology, 94(1), 116–132",
+    "doi": "10.1037/0022-3514.94.1.116",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18179322/",
+    "verification": "Bibliografi og sammendrag kontrollert i PubMed. FLoRA Replication Atlas registrerer én mislykket og én blandet replikasjon: https://forrt.org/flora-replication-atlas/doi/10.1037/0022-3514.94.1.116/. Ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan ulike opplevde psykologiske trusler etter skade påvirke vilje til forsoning?",
+    "method": "Fire undersøkelser av mellommenneskelig forsoning, basert på en modell som skiller mellom trusler mot opplevd handlekraft og moralsk sosial anerkjennelse.",
+    "finding": "De opprinnelige undersøkelsene ga støtte til at gjenopprettet handlekraft hos den som er utsatt for skade, og gjenopprettet moralsk sosial anerkjennelse hos den ansvarlige, kunne øke viljen til forsoning i de undersøkte situasjonene.",
+    "limits": "Senere replikasjoner har gitt blandede og negative resultater. Modellen er ikke en individuell diagnose, og forsoning er ikke en plikt for den som er utsatt for skade. Sikkerhet, ansvarliggjøring og frivillighet må ivaretas.",
+    "quiz": {
+      "prompt": "Hva er en forsvarlig tolkning av modellen?",
+      "options": [
+        "Alle parter har identiske behov etter en krenkelse.",
+        "Ulike psykologiske behov kan påvirke forsoningsvilje, men modellen har usikkert replikasjonsgrunnlag.",
+        "Den utsatte har plikt til å gjenopprette relasjonen."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen skiller mellom ulike mulige behov.",
+        "Dette kombinerer modellens hypotese med metodisk forbehold.",
+        "Forsoning må ikke påtvinges."
+      ]
+    }
+  },
+  {
+    "id": "kim2004",
+    "authors": "Peter H. Kim, Donald L. Ferrin, Cecily D. Cooper og Kurt T. Dirks",
+    "year": 2004,
+    "title": "Removing the shadow of suspicion: The effects of apology versus denial for repairing competence- versus integrity-based trust violations",
+    "field": "Tillitsreparasjon",
+    "journal": "Journal of Applied Psychology, 89(1), 104–118",
+    "doi": "10.1037/0021-9010.89.1.104",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14769123/",
+    "verification": "Bibliografi og tilgjengelig sammendrag kontrollert; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan avhenger vurdering av responsen på et påstått tillitsbrudd av bruddets karakter og etterfølgende evidens?",
+    "method": "To undersøkelser som sammenlignet unnskyldning og benektelse ved påståtte kompetanse- og integritetsbrudd, samt etterfølgende informasjon om skyld eller uskyld.",
+    "finding": "Responsenes virkning på tillit var avhengig av bruddtype og senere evidens. Unnskyldning fikk bedre resultater ved kompetansebrudd, mens benektelse gjorde det bedre ved påståtte integritetsbrudd i den første sammenligningen.",
+    "limits": "Dette gjelder vurderinger i avgrensede undersøkelsessituasjoner, ikke et råd om å benekte faktiske brudd. Ærlighet, dokumentasjon og ansvar må skilles fra kortsiktige endringer i tillitsvurderinger.",
+    "quiz": {
+      "prompt": "Hvilken konklusjon er metodisk forsvarlig?",
+      "options": [
+        "Benektelse av faktiske brudd er alltid en god strategi.",
+        "En unnskyldning garanterer full gjenoppretting av tillit.",
+        "Tillitsvurderinger avhenger blant annet av bruddtype og etterfølgende evidens."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Studien gir ikke etisk eller empirisk grunnlag for løgn.",
+        "En slik garanti følger ikke av studien.",
+        "Dette gjengir de kontekstavhengige resultatene."
+      ]
+    }
+  },
+  {
+    "id": "tyler1994",
+    "authors": "Tom R. Tyler",
+    "year": 1994,
+    "title": "Psychological models of the justice motive: Antecedents of distributive and procedural justice",
+    "field": "Relasjonell rettferdighet",
+    "journal": "Journal of Personality and Social Psychology, 67(5), 850–863",
+    "doi": "10.1037/0022-3514.67.5.850",
+    "source": "https://openurl.ebsco.com/contentitem/doi:10.1037/0022-3514.67.5.850",
+    "verification": "Bibliografi og sammendrag kontrollert i EBSCO/PsycInfo; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvorfor bryr mennesker seg om rettferdighet i møter med myndighetspersoner og ledere?",
+    "method": "To undersøkelser av reaksjoner på erfaringer med juridiske og organisatoriske autoriteter, med sammenligning av ressursorienterte og relasjonelle forklaringsmodeller.",
+    "finding": "Vurderinger av fordelingsrettferdighet hang sammen med både ressursorienterte og relasjonelle forhold, mens vurderinger av prosedyrenes rettferdighet særlig var knyttet til relasjonelle hensyn.",
+    "limits": "Opplevd rettferdighet er ikke identisk med juridisk eller objektiv rettferdighet. Sammenhenger i disse undersøkelsene kan ikke uten videre generaliseres til alle institusjoner.",
+    "quiz": {
+      "prompt": "Hva skiller fordelingsrettferdighet fra prosedyrerettferdighet?",
+      "options": [
+        "Den første gjelder fordeling av utfall, den andre hvordan beslutninger treffes og mennesker behandles.",
+        "De er identiske når et utfall er gunstig.",
+        "Prosedyrerettferdighet gjelder bare mengden ressurser en person får."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Dette er det sentrale analytiske skillet.",
+        "Et gunstig utfall kan følge en urettferdig prosedyre.",
+        "Ressursfordeling er primært et spørsmål om fordelingsrettferdighet."
+      ]
+    }
+  },
+  {
+    "id": "bartal2007",
+    "authors": "Daniel Bar-Tal",
+    "year": 2007,
+    "title": "Sociopsychological Foundations of Intractable Conflicts",
+    "field": "Konflikttransformasjon",
+    "journal": "American Behavioral Scientist, 50(11), 1430–1453",
+    "doi": "10.1177/0002764207302462",
+    "source": "https://cris.tau.ac.il/en/publications/sociopsychological-foundations-of-intractable-conflicts/",
+    "verification": "Bibliografi og sammendrag kontrollert i utgiverens og Tel Aviv Universitys forskningsregister; ikke systematisk fulltekstgjennomgått.",
+    "question": "Hvordan kan samfunnets psykologiske tilpasninger til langvarig konflikt bidra til at konflikten vedvarer?",
+    "method": "Teoretisk artikkel som utvikler et sosialpsykologisk rammeverk for vedvarende konflikter og deres samfunnsmessige reproduksjon.",
+    "finding": "Rammeverket beskriver hvordan kollektiv hukommelse, konfliktrelaterte samfunnsoppfatninger og kollektive emosjonelle orienteringer kan støtte mestring og identitet, samtidig som de kan bli motstandsdyktige mot endring og bidra til å opprettholde konflikt.",
+    "limits": "Artikkelen utvikler et konseptuelt rammeverk, ikke en kontrollert test av en intervensjon. Materielle, juridiske og politiske konfliktårsaker må også vurderes.",
+    "quiz": {
+      "prompt": "Hva innebærer modellens selvforsterkende konfliktdynamikk?",
+      "options": [
+        "At konflikt alltid har én enkelt psykologisk årsak.",
+        "At konfliktpregede fortolkninger kan bidra til å opprettholde forholdene som ga opphav til dem.",
+        "At all kollektiv hukommelse nødvendigvis hindrer fred."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Modellen omhandler flere mekanismer, ikke én universell årsak.",
+        "Dette beskriver den foreslåtte tilbakekoblingen.",
+        "Kollektiv hukommelse kan ha ulike funksjoner."
+      ]
+    }
+  }
+];}
+  function researchLibraryCoreEntries(entries){return entries.filter(e=>["asch1956","tversky1974","loftus1974","roediger2006","osc2015"].includes(e.id));}
+  function researchLibraryFilter(entries,query,field){
+    const term=String(query||"").trim().toLocaleLowerCase("nb");
+    return entries.filter(e=>(field==="all"||e.field===field)&&(!term||[e.title,e.authors,e.year,e.field,e.doi,e.question].join(" ").toLocaleLowerCase("nb").includes(term)));
+  }
+  function researchLibraryProgress(entries,answers){
+    const score=entries.filter(e=>Object.hasOwn(answers,e.id)&&answers[e.id]===e.quiz.correct).length;
+    return {score,total:entries.length,ready:entries.length>0&&score===entries.length};
+  }
+  function academyResearchLibraryExam(){return {
+  "id": "research_library_v1",
+  "research": "library_lab",
+  "title": "Psykologisk forskningsbibliotek – grunnprøve",
+  "questions": [
+    {
+      "prompt": "Hva undersøkte Asch i sine linjesammenligningsoppgaver?",
+      "options": [
+        "Sosial påvirkning på offentlige vurderinger.",
+        "Effekten av søvn på hukommelse.",
+        "Klinisk behandling av angst."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Oppgaven var en sosial vurderingssituasjon.",
+        "Det var ikke søvnforskning.",
+        "Det var ikke en behandlingsstudie."
+      ],
+      "id": "research_library_1",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva bør man undersøke før en offentlig tilpasning til flertallet tolkes som endret privat tro?",
+      "options": [
+        "Bare deltakerens alder.",
+        "Et separat mål på privat vurdering.",
+        "Om artikkelen er gammel."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Alder avgjør ikke dette skillet.",
+        "Det trengs relevant evidens for privat overbevisning.",
+        "Alder på artikkelen løser ikke måleproblemet."
+      ],
+      "id": "research_library_2",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva er representativitet, tilgjengelighet og forankring i Tversky og Kahnemans artikkel?",
+      "options": [
+        "Tre kliniske diagnoser.",
+        "Tre former for randomisering.",
+        "Heuristikker brukt i vurderinger under usikkerhet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Begrepene er ikke diagnoser.",
+        "De beskriver vurderingsprosesser.",
+        "Dette er riktig faglig kategori."
+      ],
+      "id": "research_library_3",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva var den sentrale variasjonen i Loftus og Palmers spørsmål etter filmvisning?",
+      "options": [
+        "Spørsmålets ordlyd.",
+        "Deltakerens diagnose.",
+        "Forskerens alder."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Ordlyden ble variert.",
+        "Dette var ikke en diagnoseoppgave.",
+        "Alder var ikke den sentrale manipulasjonen."
+      ],
+      "id": "research_library_4",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hvorfor kan man ikke automatisk tolke enhver ordlydseffekt som endring av et minnespor?",
+      "options": [
+        "Fordi ord aldri påvirker rapportering.",
+        "Fordi ulike respons- og hukommelsesprosesser kan gi samme observerte svar.",
+        "Fordi minnet ikke kan undersøkes empirisk."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Ordlyd kan påvirke rapporten.",
+        "Mekanismen trenger diskriminerende evidens.",
+        "Hukommelse kan undersøkes med ulike metoder."
+      ],
+      "id": "research_library_5",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva kjennetegnet resultatet hos Roediger og Karpicke på de forsinkede prøvene?",
+      "options": [
+        "Gjenlesing var best i alle betingelser.",
+        "Det ble ikke gjort forsinkede prøver.",
+        "Tidligere gjenhentingsøving ga bedre gjenkalling enn gjenlesing i de undersøkte betingelsene."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Resultatet var tidsavhengig.",
+        "Forsinkelse inngikk i designet.",
+        "Dette beskriver hovedfunnet uten universalisering."
+      ],
+      "id": "research_library_6",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva var en sentral del av Open Science Collaborations prosjekt i 2015?",
+      "options": [
+        "Replikere 100 tidligere studier fra tre psykologitidsskrifter.",
+        "Undersøke alle publiserte studier i psykologi.",
+        "Måle individuelle kliniske diagnoser."
+      ],
+      "correct": 0,
+      "feedback": [
+        "Prosjektet hadde et avgrenset studieutvalg.",
+        "Det var ikke en fullstendig telling av all forskning.",
+        "Studier var analyseenheten."
+      ],
+      "id": "research_library_7",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hvorfor bør et forskningsbibliotek skille hovedfunn fra metodiske begrensninger?",
+      "options": [
+        "For å erstatte originalartiklene.",
+        "For å unngå at et avgrenset funn generaliseres utover evidensen.",
+        "For å velge bare positive funn."
+      ],
+      "correct": 1,
+      "feedback": [
+        "Biblioteket er en inngang til kilden.",
+        "Dette er et sentralt prinsipp for evidensvurdering.",
+        "Seleksjon etter resultat gir skjevhet."
+      ],
+      "id": "research_library_8",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    },
+    {
+      "prompt": "Hva gir en DOI for en forskningsartikkel?",
+      "options": [
+        "Garanti for at resultatet er sant.",
+        "Bevis på vellykket replikasjon.",
+        "En vedvarende identifikator for det registrerte forskningsobjektet."
+      ],
+      "correct": 2,
+      "feedback": [
+        "Identifikasjon er ikke sannhetsgaranti.",
+        "Replikasjon må undersøkes separat.",
+        "DOI støtter entydig referanse."
+      ],
+      "id": "research_library_9",
+      "module_id": "metode",
+      "stage": "Forskningsbibliotek",
+      "editorial_state": "draft_not_independently_reviewed"
+    }
+  ]
+};}
+  function academyResearchLibraryStatus(theory,modules,sessions,exam){
+    const qs=exam?.questions||[],ids=new Set(modules.map(m=>m.id));
+    const available=exam?.id==="research_library_v1"&&exam.research==="library_lab"&&qs.length===9&&new Set(qs.map(q=>q.id)).size===9&&qs.every(q=>ids.has(q.module_id)&&q.options?.length===3&&new Set(q.options).size===3&&q.feedback?.length===3&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3);
+    const unlocked=available&&theory?.passed===true;
+    const signature=JSON.stringify(qs.map(q=>[q.prompt,q.options,q.correct,q.module_id]));
+    const passed=unlocked&&Array.isArray(sessions)&&sessions.some(r=>r?.type==="academy_exam_pass"&&r.source_id===exam.id&&r.exam_signature===signature&&r.score===9&&r.total===9);
+    return {available,unlocked,passed,total:qs.length};
+  }
+  function getAcademyResearchLibraryStatus(){return academyResearchLibraryStatus(getAcademyResearchTheoryStatus(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]),academyResearchLibraryExam());}
+  function renderAcademyResearchLibrary(){
+    const state=getAcademyResearchLibraryStatus(),entries=researchLibraryEntries(),core=researchLibraryCoreEntries(entries);
+    setActiveSection("academy","academy");
+    const answers=Object.create(null),fields=[...new Set(entries.map(e=>e.field))];
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-library-detail><h3>Psykologisk forskningsbibliotek</h3><p>Åpent fagbibliotek med historiske forskningsarbeider og metodekritikk. Referatene er faglige undervisningsutkast basert på tilgjengelige kildeopplysninger, ikke en systematisk litteraturgjennomgang eller fulltekstverifisering.</p><label for="rlb-query">Søk etter forsker, studie, tema, år eller DOI</label><input type="search" id="rlb-query" data-rlb-query><label for="rlb-field">Fagområde</label><select id="rlb-field" data-rlb-field><option value="all">Alle fagområder</option>${fields.map(f=>`<option value="${escapeHtml(f)}">${escapeHtml(f)}</option>`).join("")}</select><p data-rlb-count role="status"></p><div data-rlb-entries></div><p data-rlb-progress role="status"></p><button type="button" class="psychology-room-primary" data-rlb-exam disabled>Start bibliotekets grunnprøve →</button><p>${state.unlocked?"De fem opprinnelige grunnartiklenes oppgaver må besvares riktig i dette besøket. Nye bibliotekoppgaver er frivillig fordypning.":"Biblioteket er åpent; grunnprøven låses opp etter teoriutviklingsprøven."} Ingen øvingsvalg lagres.</p>${state.passed?'<p data-rlb-proof>Internt forskningsbibliotekmerke oppnådd · 9 av 9 riktige. Ikke akkreditert.</p>':""}</article>`));
+    bindBack();const get=k=>document.querySelector("[data-rlb-"+k+"]"),open=new Set();
+    function gate(){const r=researchLibraryProgress(entries,answers),base=researchLibraryProgress(core,answers);get("progress").textContent=r.score+" av "+r.total+" artikkeloppgaver riktige. Grunnprøvens forberedelse: "+base.score+" av "+base.total+" grunnartikler.";get("exam").disabled=!(state.unlocked&&base.total===5&&base.ready);}
+    function show(){
+      const rows=researchLibraryFilter(entries,get("query").value,get("field").value);
+      get("count").textContent=rows.length+" av "+entries.length+" forskningsarbeider.";
+      get("entries").innerHTML=rows.map(e=>`<details data-rlb-entry="${e.id}" ${open.has(e.id)?"open":""}><summary><strong>${escapeHtml(e.authors)} (${e.year})</strong> · ${escapeHtml(e.field)}</summary><h4>${escapeHtml(e.title)}</h4><p>${escapeHtml(e.journal)} · DOI: ${escapeHtml(e.doi)}</p><p><strong>Forskningsspørsmål:</strong> ${escapeHtml(e.question)}</p><p><strong>Metode:</strong> ${escapeHtml(e.method)}</p><p><strong>Hovedfunn:</strong> ${escapeHtml(e.finding)}</p><p><strong>Begrensninger:</strong> ${escapeHtml(e.limits)}</p><p><a href="${escapeHtml(e.source)}" target="_blank" rel="noopener noreferrer">Originalreferanse / kildepost</a> · ${escapeHtml(e.verification)}</p><fieldset class="psychology-room-question" style="min-width:0"><legend>Artikkeloppgave</legend><p>${escapeHtml(e.quiz.prompt)}</p><div class="academy-grid">${e.quiz.options.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-rlb-id="${e.id}" data-rlb-choice="${i}" aria-pressed="${answers[e.id]===i}">${escapeHtml(o)}</button>`).join("")}</div><p aria-live="polite">${Object.hasOwn(answers,e.id)?escapeHtml(e.quiz.feedback[answers[e.id]]):""}</p></fieldset></details>`).join("")||"<p>Ingen treff. Prøv et annet søk.</p>";
+      get("entries").querySelectorAll("[data-rlb-entry]").forEach(d=>d.addEventListener("toggle",()=>{if(d.open)open.add(d.dataset.rlbEntry);else open.delete(d.dataset.rlbEntry);}));
+      get("entries").querySelectorAll("[data-rlb-choice]").forEach(b=>b.addEventListener("click",()=>{answers[b.dataset.rlbId]=Number(b.dataset.rlbChoice);open.add(b.dataset.rlbId);show();}));gate();
+    }
+    get("query").addEventListener("input",show);get("field").addEventListener("change",show);
+    get("exam").addEventListener("click",()=>{if(!get("exam").disabled)renderAcademyExam(academyResearchLibraryExam(),"research-library");});show();
+  }
+  function researchExamUnlocked(exam){
+    if(exam.research==="library_lab")return exam.id===academyResearchLibraryExam().id&&getAcademyResearchLibraryStatus().unlocked;
+    if(exam.research==="theory_lab")return exam.id===academyResearchTheoryExam().id&&getAcademyResearchTheoryStatus().unlocked;
+    if(exam.research==="philosophy_lab")return exam.id===academyResearchPhilosophyExam().id&&getAcademyResearchPhilosophyStatus().unlocked;
+    if(exam.research==="critical_lab")return exam.id===academyResearchCriticalExam().id&&getAcademyResearchCriticalStatus().unlocked;
+    if(exam.research==="simulation_lab")return exam.id===academyResearchSimulationExam().id&&getAcademyResearchSimulationStatus().unlocked;
+    if(exam.research==="design_lab")return exam.id===academyResearchDesignExam().id&&getAcademyResearchDesignStatus().unlocked;
+    if(exam.research==="studio_lab")return exam.id===academyResearchStudioExam().id&&getAcademyResearchStudioStatus().unlocked;
+    if(exam.research==="publication_lab")return exam.id===academyResearchPublicationExam().id&&getAcademyResearchPublicationStatus().unlocked;
+    if(exam.research==="meta_lab")return exam.id===academyResearchMetaExam().id&&getAcademyResearchMetaStatus().unlocked;
+    if(exam.research==="bayes_lab")return exam.id===academyResearchBayesExam().id&&getAcademyResearchBayesStatus().unlocked;
+    if(exam.research==="replication_lab")return exam.id===academyResearchReplicationExam().id&&getAcademyResearchReplicationStatus().unlocked;
+    if(exam.research==="causal_lab")return exam.id===academyResearchCausalExam().id&&getAcademyResearchCausalStatus().unlocked;
+    if(exam.research==="psychometrics_lab")return exam.id===academyResearchPsychometricsExam().id&&getAcademyResearchPsychometricsStatus().unlocked;
+    if(exam.research==="mixed_methods")return exam.id===academyResearchMixedExam().id&&getAcademyResearchMixedStatus().unlocked;
+    if(exam.research==="qualitative_lab")return exam.id===academyResearchQualitativeExam().id&&getAcademyResearchQualitativeStatus().unlocked;
+    if(exam.research==="analysis_workshop")return exam.id===academyResearchAnalysisExam().id&&getAcademyResearchAnalysisStatus().unlocked;
+    if(exam.research==="advanced_lab")return exam.id===academyResearchLabExam().id&&getAcademyResearchLabStatus().unlocked;
+    if(exam.research==="capstone")return exam.id===academyResearchCapstone().id&&getAcademyResearchCapstoneStatus().unlocked;
+    return getAcademyResearchStatus().some(r=>r.examId===exam.id&&r.unlocked);
+  }
+  function renderAcademyResearchCapstone(){
+    const state=getAcademyResearchCapstoneStatus(),exam=academyResearchCapstone();
+    if(!state.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-capstone-detail><h3>Avsluttende forskningsprosjekt</h3><p>Undervisningsutkast. Alle deltakere, data og resultater er oppdiktet; ingen faktisk datainnsamling eller publisering.</p><h4>Prosjekt: aktiv gjenhenting og hukommelse</h4><p>Du følger en sammenhengende simulering fra problemstilling, design og etikk til analyse, litteratursyntese, fagfellekritikk og rapportering. Tallene er konstruerte og endres ikke av valgene dine.</p><h4>Prosjektets 12 beslutninger</h4><ol>${exam.questions.map(q=>`<li>${escapeHtml(q.stage)}</li>`).join("")}</ol><p>12 av 12 riktige kreves. Bare beståttstatus lagres i det eksisterende prøvearkivet.</p><button type="button" class="psychology-room-primary" data-research-capstone-start>${state.passed?"Repeter sluttprosjekt →":"Start sluttprosjekt →"}</button>${state.passed?`<details data-research-capstone-proof><summary>Vis samlet forskningskompetansebevis</summary><p>8 av 8 emneprøver (40 riktige) og sluttprosjektet (12 av 12 riktige). Internt lokalt læringsbevis, ikke identitetsverifisert eller akkreditert, ingen forskergrad eller klinisk kvalifikasjon.</p></details>`:""}</article>`));
+    bindBack();
+    document.querySelector("[data-research-capstone-start]")?.addEventListener("click",()=>renderAcademyExam(exam,"research-capstone"));
+  }
+  function getAcademyResearchStatus(){return academyResearchStatus(academyResearchCurriculum(),dataCache?.academyModules||[],readJson(STORAGE_KEYS.sessions,[]));}
+  function renderAcademyResearch(){
+    setActiveSection("academy","academy");
+    const rows=getAcademyResearchStatus(),capstone=getAcademyResearchCapstoneStatus(),lab=getAcademyResearchLabStatus(),analysis=getAcademyResearchAnalysisStatus(),qualitative=getAcademyResearchQualitativeStatus(),mixed=getAcademyResearchMixedStatus(),psychometrics=getAcademyResearchPsychometricsStatus(),causal=getAcademyResearchCausalStatus(),replication=getAcademyResearchReplicationStatus(),bayes=getAcademyResearchBayesStatus(),meta=getAcademyResearchMetaStatus(),publication=getAcademyResearchPublicationStatus(),studio=getAcademyResearchStudioStatus(),design=getAcademyResearchDesignStatus(),simulation=getAcademyResearchSimulationStatus(),critical=getAcademyResearchCriticalStatus(),philosophy=getAcademyResearchPhilosophyStatus(),theory=getAcademyResearchTheoryStatus(),library=getAcademyResearchLibraryStatus();
+    setContent(shell(backButton("academy")+`<section class="psychology-room-section academy-intro" data-research-academy><h3>Psykologisk forskningsakademi</h3><p>Lær å formulere, undersøke og kritisk vurdere forskningsspørsmål. Øvelsene bruker bare konstruerte situasjoner og tall. Dette er et internt selvstudium, ikke en forskergrad eller klinisk kvalifikasjon.</p><p data-research-progress>${rows.filter(r=>r.passed).length} av ${rows.length} pilotemner bestått</p><progress aria-label="Forskningsmerker" max="${rows.length||1}" value="${rows.filter(r=>r.passed).length}"></progress><p>Alle åtte planlagte emner inngår i piloten. Bestå emneprøvene i rekkefølge for å oppnå alle åtte interne forskningsmerker.</p></section><div class="academy-grid">${rows.map(r=>`<button type="button" class="psychology-room-list-item academy-module" data-research-course="${escapeHtml(r.id)}" ${r.unlocked?"":"disabled"}>${academyAtlasInsignia(0,r.rank,r.passed)}<strong>${r.rank} · ${escapeHtml(r.title)}</strong><span>${r.passed?"Forskningsmerke oppnådd":r.unlocked?"Tilgjengelig":"Låst – bestå forrige emne"}</span></button>`).join("")}</div><section class="psychology-room-section" data-research-capstone><h4>Avsluttende forskningsprosjekt</h4><p>${capstone.passed?"Samlet kompetansebevis oppnådd":capstone.unlocked?"Alle åtte emner bestått – sluttprosjektet er tilgjengelig":"Låst – bestå alle åtte emneprøver først"}</p><button type="button" class="psychology-room-primary" data-open-research-capstone ${capstone.unlocked?"":"disabled"}>${capstone.passed?"Vis sluttprosjekt og kompetansebevis →":"Åpne sluttprosjekt →"}</button></section><section class="psychology-room-section" data-research-lab><h4>Avansert forskningslaboratorium</h4><p>${lab.passed?"Laboratoriemerke oppnådd":lab.unlocked?"Tilgjengelig som frivillig videre fordypning":"Låst – bestå sluttprosjektet først"}</p><button type="button" class="psychology-room-primary" data-open-research-lab ${lab.unlocked?"":"disabled"}>Åpne forskningslaboratoriet →</button></section><section class="psychology-room-section" data-research-analysis><h4>Statistisk analyseverksted</h4><p>${analysis.passed?"Analysemerke oppnådd":analysis.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå laboratorieprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-analysis ${analysis.unlocked?"":"disabled"}>Åpne analyseverkstedet →</button></section><section class="psychology-room-section" data-research-qualitative><h4>Kvalitativt forskningslaboratorium</h4><p>${qualitative.passed?"Kvalitativt forskningsmerke oppnådd":qualitative.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå analyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-qualitative ${qualitative.unlocked?"":"disabled"}>Åpne kvalitativt laboratorium →</button></section><section class="psychology-room-section" data-research-mixed><h4>Mixed Methods-laboratorium</h4><p>${mixed.passed?"Mixed Methods-merke oppnådd":mixed.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kvalitativ metodeprøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-mixed ${mixed.unlocked?"":"disabled"}>Åpne Mixed Methods →</button></section><section class="psychology-room-section" data-research-psychometrics><h4>Psykometrisk forskningslaboratorium</h4><p>${psychometrics.passed?"Psykometrimerke oppnådd":psychometrics.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Mixed Methods-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-psychometrics ${psychometrics.unlocked?"":"disabled"}>Åpne psykometrilaboratoriet →</button></section><section class="psychology-room-section" data-research-causal><h4>Kausalitet og vitenskapelige forklaringsmodeller</h4><p>${causal.passed?"Kausalitetsmerke oppnådd":causal.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå psykometriprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-causal ${causal.unlocked?"":"disabled"}>Åpne kausalitetslaboratoriet →</button></section><section class="psychology-room-section" data-research-replication><h4>Replikasjon og åpen vitenskap</h4><p>${replication.passed?"Replikasjonsmerke oppnådd":replication.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå kausalitetsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-replication ${replication.unlocked?"":"disabled"}>Åpne replikasjonslaboratoriet →</button></section><section class="psychology-room-section" data-research-bayes><h4>Bayesiansk forskningslaboratorium</h4><p>${bayes.passed?"Bayes-merke oppnådd":bayes.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå replikasjonsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-bayes ${bayes.unlocked?"":"disabled"}>Åpne Bayes-laboratoriet →</button></section><section class="psychology-room-section" data-research-meta><h4>Metaanalytisk forskningslaboratorium</h4><p>${meta.passed?"Metaanalysemerke oppnådd":meta.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå Bayes-prøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-meta ${meta.unlocked?"":"disabled"}>Åpne metaanalyselaboratoriet →</button></section><section class="psychology-room-section" data-research-publication><h4>Vitenskapelig publiseringsakademi</h4><p>${publication.passed?"Publiseringsmerke oppnådd":publication.unlocked?"Tilgjengelig som videre fordypning":"Låst – bestå metaanalyseprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-publication ${publication.unlocked?"":"disabled"}>Åpne publiseringsakademiet →</button></section><section class="psychology-room-section" data-research-studio><h4>Forskerstudioet</h4><p>${studio.passed?"Forskerstudioets kompetansebevis oppnådd":studio.unlocked?"Tilgjengelig som integrert forskningsprosjekt":"Låst – bestå publiseringsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-studio ${studio.unlocked?"":"disabled"}>Åpne Forskerstudioet →</button></section><section class="psychology-room-section" data-research-design><h4>Selvstendig forskningsdesign</h4><p>${design.passed?"Forskningsdesignmerke oppnådd":design.unlocked?"Tilgjengelig – velg egen øvingsprotokoll":"Låst – bestå Forskerstudioets prøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-design ${design.unlocked?"":"disabled"}>Åpne forskningsdesign →</button></section><section class="psychology-room-section" data-research-simulation><h4>Statistisk simuleringslaboratorium</h4><p>${simulation.passed?"Simuleringsmerke oppnådd":simulation.unlocked?"Tilgjengelig – sammenlign statistisk styrke":"Låst – bestå forskningsdesignprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-simulation ${simulation.unlocked?"":"disabled"}>Åpne simuleringslaboratoriet →</button></section><section class="psychology-room-section" data-research-critical><h4>Forskningskritisk laboratorium</h4><p>${critical.passed?"Forskningskritisk merke oppnådd":critical.unlocked?"Tilgjengelig – undersøk seleksjon og fagfellekritikk":"Låst – bestå simuleringsprøven først"}</p><button type="button" class="psychology-room-primary" data-open-research-critical ${critical.unlocked?"":"disabled"}>Åpne forskningskritisk laboratorium →</button></section><section class="psychology-room-section" data-research-philosophy><h4>Vitenskapsteoretisk forskningslaboratorium</h4><p>${philosophy.passed?"Vitenskapsteorimerke oppnådd":philosophy.unlocked?"Tilgjengelig – prøv konkurrerende forklaringsmodeller":"Låst – bestå forskningskritisk prøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-philosophy ${philosophy.unlocked?"":"disabled"}>Åpne vitenskapsteoretisk laboratorium →</button></section><section class="psychology-room-section" data-research-theory><h4>Psykologisk teoriutviklingslaboratorium</h4><p>${theory.passed?"Teoriutviklingsmerke oppnådd":theory.unlocked?"Tilgjengelig – bygg og prøv teoretiske modeller":"Låst – bestå vitenskapsteoretisk prøve først"}</p><button type="button" class="psychology-room-primary" data-open-research-theory ${theory.unlocked?"":"disabled"}>Åpne teoriutviklingslaboratorium →</button></section><section class="psychology-room-section" data-research-library><h4>Psykologisk forskningsbibliotek</h4><p>${library.passed?"Forskningsbibliotekmerke oppnådd":library.unlocked?"Åpent bibliotek og tilgjengelig grunnprøve":"Åpent bibliotek – grunnprøven krever teoriutviklingsmerket"}</p><button type="button" class="psychology-room-primary" data-open-research-library>Åpne forskningsbiblioteket →</button></section>`));
+    bindBack();
+    document.querySelector("[data-open-research-library]")?.addEventListener("click",renderAcademyResearchLibrary);
+    document.querySelector("[data-open-research-theory]")?.addEventListener("click",renderAcademyResearchTheory);
+    document.querySelector("[data-open-research-philosophy]")?.addEventListener("click",renderAcademyResearchPhilosophy);
+    document.querySelector("[data-open-research-critical]")?.addEventListener("click",renderAcademyResearchCritical);
+    document.querySelector("[data-open-research-simulation]")?.addEventListener("click",renderAcademyResearchSimulation);
+    document.querySelector("[data-open-research-design]")?.addEventListener("click",renderAcademyResearchDesign);
+    document.querySelector("[data-open-research-studio]")?.addEventListener("click",renderAcademyResearchStudio);
+    document.querySelector("[data-open-research-publication]")?.addEventListener("click",renderAcademyResearchPublication);
+    document.querySelector("[data-open-research-meta]")?.addEventListener("click",renderAcademyResearchMeta);
+    document.querySelector("[data-open-research-bayes]")?.addEventListener("click",renderAcademyResearchBayes);
+    document.querySelector("[data-open-research-replication]")?.addEventListener("click",renderAcademyResearchReplication);
+    document.querySelector("[data-open-research-causal]")?.addEventListener("click",renderAcademyResearchCausal);
+    document.querySelector("[data-open-research-psychometrics]")?.addEventListener("click",renderAcademyResearchPsychometrics);
+    document.querySelector("[data-open-research-mixed]")?.addEventListener("click",renderAcademyResearchMixed);
+    document.querySelector("[data-open-research-qualitative]")?.addEventListener("click",renderAcademyResearchQualitative);
+    document.querySelector("[data-open-research-analysis]")?.addEventListener("click",renderAcademyResearchAnalysis);
+    document.querySelector("[data-open-research-lab]")?.addEventListener("click",renderAcademyResearchLab);
+    document.querySelector("[data-open-research-capstone]")?.addEventListener("click",renderAcademyResearchCapstone);
+    document.querySelectorAll("[data-research-course]").forEach(b=>b.addEventListener("click",()=>renderAcademyResearchCourse(b.dataset.researchCourse)));
+  }
+  function renderAcademyResearchCourse(id){
+    const c=academyResearchCurriculum().find(c=>c.id===id),state=getAcademyResearchStatus().find(r=>r.id===id);
+    if(!c||!state?.unlocked){renderAcademyResearch();return;}
+    setActiveSection("academy","academy");
+    const route="research-course:"+id;
+    const modules=c.modules.map(id=>findById(dataCache?.academyModules||[],id)).filter(Boolean);
+    setContent(shell(backButton("research-academy")+`<article class="academy-lesson psychology-room-detail" data-research-course-detail><h3>${escapeHtml(c.title)}</h3><p>Undervisningsutkast – ikke uavhengig fagvurdert.</p><section><h4>Faglig innføring</h4>${c.lesson.map(p=>`<p>${escapeHtml(p)}</p>`).join("")}</section><section data-research-exercise><h4>Simulert forskningsøvelse</h4><p>${escapeHtml(c.exercise.scenario)}</p><div class="academy-grid">${c.exercise.choices.map((o,i)=>`<button type="button" class="psychology-room-list-item" data-research-choice="${i}" aria-pressed="false">${escapeHtml(o)}</button>`).join("")}</div><p data-research-outcome role="status"></p><p>Øvelsen lagrer ingen svar eller opplysninger.</p></section><section><h4>Tilknyttet pensum</h4>${modules.map(m=>`<button type="button" class="psychology-room-back" data-research-module="${escapeHtml(m.id)}">${escapeHtml(m.title)} →</button>`).join("")}</section><section><h4>Emneprøve</h4><p>Fem flervalgsoppgaver. Alle må være riktige for å åpne neste emne.</p><button type="button" class="psychology-room-primary" data-research-final>${state.passed?"Repeter bestått prøve →":"Start emneprøve →"}</button>${state.passed?`<details data-research-proof><summary>Vis internt forskningsmerke</summary><p>${escapeHtml(c.title)} · 5 av 5 riktige. Lokalt, ikke identitetsverifisert eller akkreditert.</p></details>`:""}</section></article>`));
+    bindBack();
+    document.querySelectorAll("[data-research-choice]").forEach(b=>b.addEventListener("click",()=>{
+      const i=Number(b.dataset.researchChoice);document.querySelectorAll("[data-research-choice]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+      document.querySelector("[data-research-outcome]").textContent=c.exercise.outcomes[i]||"";
+    }));
+    document.querySelectorAll("[data-research-module]").forEach(b=>b.addEventListener("click",()=>{const m=findById(modules,b.dataset.researchModule);if(m)renderAcademyModule(m,route);}));
+    document.querySelector("[data-research-final]")?.addEventListener("click",()=>renderAcademyExam(c.exam,route));
+  }
+
   function academySpecializationDefinitions(){
     return [
   {
@@ -4176,16 +16378,17 @@
   }
 
   function renderAcademyExam(exam,returnTo="academy"){
-    const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization);
+    const isLevel=Boolean(exam.level),isSpecial=Boolean(exam.specialization),isResearch=Boolean(exam.research);
+    if(isResearch&&!researchExamUnlocked(exam)){renderAcademyResearch();return;}
     if(isSpecial&&!getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademySpecialization(exam.specialization);return;}
     if(isLevel&&!getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)){renderAcademyLevelExams();return;}
     setActiveSection("academy", "academy");
-    const title=isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
+    const title=isResearch?exam.title+" · forskningsprøve":isSpecial?exam.title+" · avsluttende prøve":isLevel?exam.chapterTitle+" · "+exam.rank+" · "+exam.levelTitle:findById(dataCache?.theoryChapters||[],exam.chapter)?.title||exam.chapter;
     const questions=exam.questions||[];
     const modules=dataCache?.academyModules||[];
-    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
+    setContent(shell(backButton(returnTo)+`<article class="academy-lesson psychology-room-detail"><button type="button" class="psychology-room-back" data-exam-list>${isResearch?(exam.research==="library_lab"?"Til forskningsbiblioteket":exam.research==="theory_lab"?"Til teoriutviklingslaboratorium":exam.research==="philosophy_lab"?"Til vitenskapsteoretisk laboratorium":exam.research==="critical_lab"?"Til forskningskritisk laboratorium":exam.research==="simulation_lab"?"Til simuleringslaboratoriet":exam.research==="design_lab"?"Til forskningsdesign":exam.research==="studio_lab"?"Til Forskerstudioet":exam.research==="publication_lab"?"Til publiseringsakademiet":exam.research==="meta_lab"?"Til metaanalyselaboratoriet":exam.research==="bayes_lab"?"Til Bayes-laboratoriet":exam.research==="replication_lab"?"Til replikasjonslaboratoriet":exam.research==="causal_lab"?"Til kausalitetslaboratoriet":exam.research==="psychometrics_lab"?"Til psykometrilaboratoriet":exam.research==="mixed_methods"?"Til Mixed Methods":exam.research==="qualitative_lab"?"Til kvalitativt laboratorium":exam.research==="analysis_workshop"?"Til analyseverkstedet":exam.research==="advanced_lab"?"Til forskningslaboratoriet":exam.research==="capstone"?"Til sluttprosjektet":"Til forskningsemnet"):isSpecial?"Til spesialiseringsløpet":isLevel?"Alle nivåprøver":"Alle kapittelprøver"}</button><h3>${escapeHtml(title)}</h3><p>Faglig undervisningsutkast – ikke uavhengig fagvurdert. Beståttstatus lagres lokalt ved alle svar riktige; øvrige resultater og individuelle svar lagres ikke.</p><form id="academy-exam-form" class="psychology-room-form">${academyQuestionPagerMarkup()}${questions.map((q,i)=>`<fieldset class="psychology-room-question" data-exam-question><legend>${i+1}. ${escapeHtml(q.prompt)}</legend>${q.options.map((o,j)=>`<label><input type="radio" name="exam_${i}" value="${j}" required> <span>${escapeHtml(o)}</span></label>`).join("")}</fieldset>`).join("")}${academyQuestionPagerNavigation()}<button class="psychology-room-primary" type="submit">Lever prøve</button></form><section id="academy-exam-result" aria-live="polite"></section></article>`));
     bindBack();
-    document.querySelector("[data-exam-list]")?.addEventListener("click",isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
+    document.querySelector("[data-exam-list]")?.addEventListener("click",isResearch?()=>exam.research==="library_lab"?renderAcademyResearchLibrary():exam.research==="theory_lab"?renderAcademyResearchTheory():exam.research==="philosophy_lab"?renderAcademyResearchPhilosophy():exam.research==="critical_lab"?renderAcademyResearchCritical():exam.research==="simulation_lab"?renderAcademyResearchSimulation():exam.research==="design_lab"?renderAcademyResearchDesign():exam.research==="studio_lab"?renderAcademyResearchStudio():exam.research==="publication_lab"?renderAcademyResearchPublication():exam.research==="meta_lab"?renderAcademyResearchMeta():exam.research==="bayes_lab"?renderAcademyResearchBayes():exam.research==="replication_lab"?renderAcademyResearchReplication():exam.research==="causal_lab"?renderAcademyResearchCausal():exam.research==="psychometrics_lab"?renderAcademyResearchPsychometrics():exam.research==="mixed_methods"?renderAcademyResearchMixed():exam.research==="qualitative_lab"?renderAcademyResearchQualitative():exam.research==="analysis_workshop"?renderAcademyResearchAnalysis():exam.research==="advanced_lab"?renderAcademyResearchLab():exam.research==="capstone"?renderAcademyResearchCapstone():renderAcademyResearchCourse(exam.research):isSpecial?()=>renderAcademySpecialization(exam.specialization):isLevel?renderAcademyLevelExams:renderAcademyExams);
     const form=document.getElementById("academy-exam-form");
     if(form)bindAcademyQuestionPager(form,"[data-exam-question]");
     form?.addEventListener("submit",event=>{
@@ -4193,11 +16396,11 @@
       const answers=questions.map((q,i)=>{const input=form.querySelector('input[name="exam_'+i+'"]:checked');return input?Number(input.value):-1;});
       if(answers.some(a=>a<0)||!questions.length)return;
       const score=questions.filter((q,i)=>q.correct===answers[i]).length;
-      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && recordAcademyExamPass(exam,answers);
+      const passed=score===questions.length && (!isLevel||getAcademyLevelStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isSpecial||getAcademySpecializationFinalStatus().some(r=>r.id===exam.id&&r.unlocked)) && (!isResearch||researchExamUnlocked(exam)) && recordAcademyExamPass(exam,answers);
       const missed=[...new Set(questions.filter((q,i)=>q.correct!==answers[i]).map(q=>q.module_id).filter(id=>modules.some(m=>m.id===id)))];
-      if(!isLevel&&!isSpecial){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
+      if(!isLevel&&!isSpecial&&!isResearch){if(missed.length)academyReviewTopics.set(exam.id,missed);else academyReviewTopics.delete(exam.id);}
       const result=document.getElementById("academy-exam-result");
-      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isSpecial?"Spesialiseringsprøven er bestått og lagret.":isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
+      result.innerHTML=`<h4 tabindex="-1" data-exam-score>${score} av ${questions.length} riktige</h4><p data-exam-pass>${passed?(isResearch?"Forskningsprøven er bestått og lagret.":isSpecial?"Spesialiseringsprøven er bestått og lagret.":isLevel?"Nivåprøven er bestått og lagret.":"Kapittelprøven er bestått og lagret."):score===questions.length?"Alle svar er riktige, men beståttstatus kunne ikke lagres.":"Ikke bestått ennå. Repeter og prøv på nytt."}</p><p>Bruk forklaringene til å repetere. Dette resultatet er ikke en formell karakter eller et mål på psykisk helse.</p>${questions.map((q,i)=>{const m=findById(modules,q.module_id),ok=q.correct===answers[i];return `<section data-exam-review><h5>${i+1}. ${ok?"Riktig":"Repeter temaet"}</h5><p>${escapeHtml(q.feedback[answers[i]])}</p>${ok?"":`<p>Best begrunnede svar: ${escapeHtml(q.options[q.correct])}. ${escapeHtml(q.feedback[q.correct])}</p>`}${m&&!ok?`<button type="button" class="psychology-room-back" data-exam-module="${escapeHtml(m.id)}">Repeter: ${escapeHtml(m.title)} →</button>`:""}</section>`;}).join("")}<button type="button" class="psychology-room-back" data-exam-retry>Ta prøven på nytt</button>`;
       form.hidden=true;
       result.querySelector("[data-exam-score]")?.focus();
       result.querySelector("[data-exam-retry]")?.addEventListener("click",()=>renderAcademyExam(exam,returnTo));
@@ -6264,6 +18467,25 @@
     getAcademySpecializations,
     getAcademySpecializationFinalStatus,
     getAcademySpecializationAwards,
+    getAcademyResearchStatus,
+    getAcademyResearchCapstoneStatus,
+    getAcademyResearchLabStatus,
+    getAcademyResearchAnalysisStatus,
+    getAcademyResearchQualitativeStatus,
+    getAcademyResearchMixedStatus,
+    getAcademyResearchPsychometricsStatus,
+    getAcademyResearchCausalStatus,
+    getAcademyResearchReplicationStatus,
+    getAcademyResearchBayesStatus,
+    getAcademyResearchMetaStatus,
+    getAcademyResearchPublicationStatus,
+    getAcademyResearchStudioStatus,
+    getAcademyResearchDesignStatus,
+    getAcademyResearchSimulationStatus,
+    getAcademyResearchCriticalStatus,
+    getAcademyResearchPhilosophyStatus,
+    getAcademyResearchTheoryStatus,
+    getAcademyResearchLibraryStatus,
     getPathProgress,
     getToolCompletions,
     getWorkbenchEntries,
