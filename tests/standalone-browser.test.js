@@ -49,11 +49,15 @@ for(const [name,engine,options] of [
    const homeViewport=page.viewportSize();
    for(const width of [320,390,768,1024,1440]){
     await page.setViewportSize({width,height:homeViewport.height});
+    if(process.env.PSYKO_PRACTICE_PREVIEW && (width===320||width===390)){
+     await fs.mkdir('design-preview/practice',{recursive:true});
+     await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-home-'+width+'.png'});
+    }
     const homeLayout=await page.evaluate(()=>{
      const feature=document.querySelector('[data-home-feature]'),portals=[...document.querySelectorAll('.psyko-portals button')];
      return {noOverflow:document.documentElement.scrollWidth<=innerWidth+2,
        targets:[feature,...portals].every(el=>el.getBoundingClientRect().height>=44&&el.getBoundingClientRect().width>=44),
-       labels:portals.every(el=>el.scrollWidth<=el.clientWidth+1),
+       labels:portals.every(el=>el.scrollWidth<=el.clientWidth+1&&[...el.querySelectorAll('strong,small')].every(label=>label.scrollWidth<=label.clientWidth+1)),
        featureFirst:feature.getBoundingClientRect().top<portals[0].getBoundingClientRect().top};
     });
     assert.deepEqual(homeLayout,{noOverflow:true,targets:true,labels:true,featureFirst:true},'home layout at '+width);
