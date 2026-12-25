@@ -1539,7 +1539,7 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-review-action] textarea').count(),1);
      if(capture){
        const completePalette=await form.locator('button[type="submit"]').evaluate(el=>{const c=getComputedStyle(el);return {bg:c.backgroundColor,text:c.color};});
-       assert.deepEqual(completePalette,{bg:'rgb(182, 55, 61)',text:'rgb(255, 255, 255)'},'red finish action contrast');
+       assert.deepEqual(completePalette,{bg:'rgb(208, 43, 63)',text:'rgb(255, 255, 255)'},'red finish action contrast');
        const layout=await form.locator('button[type="submit"]').evaluate(el=>({bottom:el.getBoundingClientRect().bottom,top:el.getBoundingClientRect().top,footer:document.querySelector('.psychology-room-footer').getBoundingClientRect().top}));
        assert.ok(layout.bottom<=layout.footer+1&&layout.top>=0,'completion visible at review entry');
      }
