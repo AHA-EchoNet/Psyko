@@ -777,7 +777,10 @@ button { cursor: pointer; }
 .psykorom-app .psyko-practice-about { margin-top:.75rem; }
 .psykorom-app .psyko-practice-guide { display:grid; gap:.8rem; scroll-margin-top:90px; }
 .psykorom-app .psyko-practice-progress { display:grid; gap:.4rem; font-size:.85rem; font-weight:650; }
-.psykorom-app .psyko-practice-progress progress { display:block; width:100%; height:7px; accent-color:#83e0d6; border-radius:999px; }
+.psykorom-app .psyko-practice-progress progress { display:block; width:100%; height:7px; accent-color:#83e0d6; appearance:none; -webkit-appearance:none; border:0; border-radius:999px; overflow:hidden; background:#30414d; color:#83e0d6; }
+.psykorom-app .psyko-practice-progress progress::-webkit-progress-bar { background:#30414d; border-radius:999px; }
+.psykorom-app .psyko-practice-progress progress::-webkit-progress-value { background:#83e0d6; border-radius:999px; }
+.psykorom-app .psyko-practice-progress progress::-moz-progress-bar { background:#83e0d6; border-radius:999px; }
 .psykorom-app .psyko-practice-question,.psykorom-app .psyko-practice-review { border:1px solid #3c5963; background:linear-gradient(130deg,#182d35,#192234 70%); border-radius:22px; padding:clamp(1rem,3vw,2rem); }
 .psykorom-app .psyko-practice-overline { font-size:.7rem; letter-spacing:.12em; color:#a1e3d9; font-weight:700; }
 .psykorom-app .psyko-practice-question h4,.psykorom-app .psyko-practice-review h4 { font-size:clamp(1.25rem,3.5vw,1.95rem); line-height:1.2; margin:.6rem 0; }
@@ -793,6 +796,13 @@ button { cursor: pointer; }
 .psykorom-app .psyko-practice-local { font-size:.8rem; opacity:.82; margin:.2rem 0; }
 @media(max-width:600px) {
  .psykorom-app .psyko-practice-choices { grid-template-columns:1fr; gap:7px; }
- .psykorom-app .psyko-practice-choice { min-height:48px; padding:.55rem .8rem; }
+ .psykorom-app .psyko-practice-choice { min-height:44px; padding:.45rem .8rem; }
+ .psykorom-app .psyko-practice-form { gap:.55rem; }
+ .psykorom-app .psyko-practice-header { padding-bottom:.45rem; }
+ .psykorom-app .psyko-practice-header h3 { margin:.3rem 0 .4rem; }
+ .psykorom-app .psyko-practice-about { margin-top:.35rem; }
+ .psykorom-app .psyko-practice-guide { gap:.65rem; }
+ .psykorom-app .psyko-practice-hint { margin:.25rem 0 .6rem; }
+ .psykorom-app .psyko-practice-question h4 { margin:.4rem 0; }
  .psykorom-app .psyko-practice-question,.psykorom-app .psyko-practice-review { border-radius:16px; padding:1rem; }
 }

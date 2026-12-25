@@ -1427,8 +1427,8 @@ for (const [name, engine, options] of [
    const exerciseData=require('../data/psychology/psychology_exercises.json').exercises;
    const toolData=require('../data/psychology/cbt_tools.json').tools;
    for(const [workspace, itemAttr, formId, items] of [
-    ['exercises','exercise','#psychologyRoomExerciseForm',exerciseData],
-    ['tools','tool','#psychologyRoomToolForm',toolData]
+    ['tools','tool','#psychologyRoomToolForm',[...toolData.filter(x=>x.id==='tanke_fakta_v1'),...toolData.filter(x=>x.id!=='tanke_fakta_v1')]],
+    ['exercises','exercise','#psychologyRoomExerciseForm',exerciseData]
    ]) {
     for(const item of items) {
      await page.locator('[data-workspace-id="'+workspace+'"]').click();
@@ -1447,6 +1447,10 @@ for (const [name, engine, options] of [
      const allGroups=await groups.all();
      const capture=process.env.PSYKO_PRACTICE_PREVIEW && item.id==='tanke_fakta_v1';
      if(capture) {
+      assert.equal(await page.locator('#room-toast').count(),0,'fresh preview must not show a previous completion');
+      const layout=await form.locator('[data-practice-choices] button').evaluateAll(buttons=>({touch:buttons.every(b=>b.getBoundingClientRect().height>=44),lastBottom:buttons.at(-1).getBoundingClientRect().bottom,footerTop:document.querySelector('.psychology-room-footer').getBoundingClientRect().top}));
+      assert.ok(layout.touch,'all answer targets at least 44px');
+      assert.ok(layout.lastBottom<=layout.footerTop+1,'all initial responses visible above mobile/tablet footer');
       await fs.mkdir('design-preview/practice',{recursive:true});
       const prefix='design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase();
       await page.screenshot({path:prefix+'-guided.png'});
@@ -1477,7 +1481,7 @@ for (const [name, engine, options] of [
      const selected=await groups.evaluateAll(els=>els.map(el=>el.querySelector('input:checked').value));
      // Edit from review, then cancel another edit and preserve the note.
      const testNote=item.id==='tanke_fakta_v1'?'Synthetic test note':'';
-     if(testNote){await form.locator('[data-practice-extras] summary').click();await form.locator('textarea').fill(testNote);}
+     if(testNote){const noteDetails=form.locator('[data-practice-extras] details').filter({has:page.locator('textarea')});assert.equal(await noteDetails.count(),1);await noteDetails.locator('summary').click();await form.locator('textarea').fill(testNote);}
      await form.locator('[data-practice-review-rows] button').first().click();
      const edited=form.locator('[data-practice-choices] button').last();
      const replacement=await edited.innerText();
