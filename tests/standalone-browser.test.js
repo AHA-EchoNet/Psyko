@@ -51,9 +51,9 @@ for(const [name,engine,options] of [
     return {background:bg,primary:css.getPropertyValue('--psyko-primary').trim(),focus:css.getPropertyValue('--psyko-focus').trim(),
      featureBg:cta.backgroundColor,featureText:cta.color,brand:document.querySelector('meta[name=theme-color]').content};
    });
-   assert.deepEqual(warmPalette,{background:'rgb(0, 0, 0)',primary:'#d81e2a',focus:'#ffd43b',featureBg:'rgb(216, 30, 42)',featureText:'rgb(255, 255, 255)',brand:'#000000'},'clear red on black, gold only in focus and small identity accents');
+   assert.deepEqual(warmPalette,{background:'rgb(0, 0, 0)',primary:'#d81e2a',focus:'#ffd43b',featureBg:'rgb(0, 0, 0)',featureText:'rgb(255, 255, 255)',brand:'#000000'},'clear red on black, gold only in focus and small identity accents');
    assert.equal(await page.getByRole('heading',{name:'Hva vil du gjøre i dag?'}).count(),0,'removed redundant question heading');
-   assert.equal(await page.getByRole('heading',{name:'Refleksjon',level:2}).count(),1);
+   assert.equal(await page.locator('.psyko-home-entry strong').allTextContents().then(a=>a.join('|')),'Refleksjon|Tankeverksted|Frivillig innsjekk');
    const blackSurfaces=await page.evaluate(()=>{
     const selectors=['.psychology-room-panel','.psychology-room-header','.psychology-room-footer','.psyko-home-feature','.psyko-home-feature-actions button','.psyko-home-v2 .psyko-portals button','.psyko-home-v2 .psyko-portals button>span','[data-room-directory]'];
     return selectors.map(sel=>[sel,[...document.querySelectorAll(sel)].map(el=>{const c=getComputedStyle(el);return [c.backgroundColor,c.backgroundImage]})]);
@@ -64,8 +64,14 @@ for(const [name,engine,options] of [
     const selectors=['.psychology-room-header','.psychology-room-footer','.psychology-room-footer button[aria-current=page]','.psyko-home-feature','.psyko-home-feature-actions','.psyko-home-feature-actions button','.psyko-home-v2 .psyko-portals button','[data-room-directory]'];
     return {lines:selectors.flatMap(sel=>[...document.querySelectorAll(sel)].map(el=>{const c=getComputedStyle(el);return [sel,...['Top','Right','Bottom','Left'].filter(side=>parseFloat(c['border'+side+'Width'])>0&&c['border'+side+'Style']!=='none').map(side=>c['border'+side+'Color'])]})),rings:[...document.querySelectorAll('.psyko-home-feature-art i')].map(el=>getComputedStyle(el).display)};
    });
-   assert.ok(homeLines.lines.every(([, ...values])=>values.every(v=>v==='rgba(0, 0, 0, 0)'||v==='none'||v==='transparent')),JSON.stringify(homeLines));
-   assert.ok(homeLines.rings.length&&homeLines.rings.every(v=>v==='none'),'no decorative rings around front icon');
+   assert.ok(homeLines.lines.every(([, ...values])=>values.every(v=>v==='rgba(0, 0, 0, 0)'||v==='none'||v==='transparent'||v==='rgb(255, 255, 255)'||/^rgba\(255, 255, 255, 0\.(?:38|58|3)\)$/.test(v))),JSON.stringify(homeLines));
+   const structure=await page.evaluate(()=>Object.fromEntries([
+     ['feature','.psyko-home-feature','borderTop'],['actions','.psyko-home-feature-actions','borderTop'],
+     ['explore','.psyko-home-explore-label','borderBottom'],['portal','.psyko-portals button','borderTop'],
+     ['footer','.psychology-room-footer','borderTop']
+   ].map(([key,sel,side])=>{const c=getComputedStyle(document.querySelector(sel));return [key,[c[side+'Style'],c[side+'Color']]]})));
+   assert.deepEqual(structure,{feature:['solid','rgba(255, 255, 255, 0.58)'],actions:['dashed','rgba(255, 255, 255, 0.38)'],explore:['dotted','rgba(255, 255, 255, 0.38)'],portal:['solid','rgba(255, 255, 255, 0.38)'],footer:['solid','rgba(255, 255, 255, 0.38)']},'visible editorial hierarchy without red decorative lines');
+   assert.equal(await page.locator('.psyko-home-feature-art, .psyko-home-entry svg, .psyko-home-feature-start').count(),0,'no featured tool illustration or dominant CTA');
 
    const homeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const homeViewport=page.viewportSize();
@@ -78,11 +84,12 @@ for(const [name,engine,options] of [
     const homeLayout=await page.evaluate(()=>{
      const feature=document.querySelector('[data-home-feature]'),portals=[...document.querySelectorAll('.psyko-portals button')],front=document.querySelector('.psyko-home-feature'),actions=[...front.querySelectorAll('.psyko-home-feature-actions button')];
      return {noOverflow:document.documentElement.scrollWidth<=innerWidth+2,
-       targets:[feature,...actions,...portals].every(el=>el.getBoundingClientRect().height>=44&&el.getBoundingClientRect().width>=44),
+       targets:[...actions,...portals].every(el=>el.getBoundingClientRect().height>=44&&el.getBoundingClientRect().width>=44),
        labels:portals.every(el=>el.scrollWidth<=el.clientWidth+1&&[...el.querySelectorAll('strong,small')].every(label=>label.scrollWidth<=label.clientWidth+1)),
-       featureFirst:front.getBoundingClientRect().bottom<=portals[0].getBoundingClientRect().top && actions.length===2 && actions.every(el=>el.scrollWidth<=el.clientWidth+1 && el.getBoundingClientRect().bottom<=front.getBoundingClientRect().bottom)};
+       equalEntries:actions.length===3&&actions.every(el=>Math.abs(el.getBoundingClientRect().width-actions[0].getBoundingClientRect().width)<2&&Math.abs(el.getBoundingClientRect().height-actions[0].getBoundingClientRect().height)<2&&getComputedStyle(el).backgroundColor==='rgb(0, 0, 0)'&&getComputedStyle(el).borderColor===getComputedStyle(actions[0]).borderColor),
+       featureFirst:front.getBoundingClientRect().bottom<=portals[0].getBoundingClientRect().top && actions.length===3 && actions.every(el=>el.scrollWidth<=el.clientWidth+1 && el.getBoundingClientRect().bottom<=front.getBoundingClientRect().bottom)};
     });
-    assert.deepEqual(homeLayout,{noOverflow:true,targets:true,labels:true,featureFirst:true},'home layout at '+width);
+    assert.deepEqual(homeLayout,{noOverflow:true,targets:true,labels:true,equalEntries:true,featureFirst:true},'home layout at '+width);
    }
    await page.setViewportSize(homeViewport);
    if(process.env.PSYKO_PRACTICE_PREVIEW){await fs.mkdir('design-preview/practice',{recursive:true});await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-home.png'});}
@@ -90,7 +97,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
    assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
    const practicePalette=await page.evaluate(()=>{const b=document.querySelector('.psyko-practice-choice'),c=getComputedStyle(b);return {bg:c.backgroundColor,text:c.color,border:c.borderColor};});
-   assert.deepEqual(practicePalette,{bg:'rgb(0, 0, 0)',text:'rgb(255, 255, 255)',border:'rgba(0, 0, 0, 0)'},'black answer targets without a decorative line');
+   assert.deepEqual(practicePalette,{bg:'rgb(0, 0, 0)',text:'rgb(255, 255, 255)',border:'rgba(255, 255, 255, 0.58)'},'black answer targets with visible neutral outline');
    assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-practice-prompt]')), 'keyboard entry focuses first question');
    await page.keyboard.press('Tab');
    assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('[data-practice-choices] button')), 'Tab reaches first response');
