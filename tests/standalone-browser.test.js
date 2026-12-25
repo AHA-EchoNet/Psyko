@@ -60,6 +60,13 @@ for(const [name,engine,options] of [
    });
    assert.ok(blackSurfaces.every(([,items])=>items.length&&items.every(([bg,img])=>bg==='rgb(0, 0, 0)'&&img==='none')),JSON.stringify(blackSurfaces));
    assert.equal(await page.locator('.psyko-home-explore-label').evaluate(el=>getComputedStyle(el).color),'rgb(255, 212, 59)','visible yellow accent');
+   const homeLines=await page.evaluate(()=>{
+    const selectors=['.psychology-room-header','.psychology-room-footer','.psychology-room-footer button[aria-current=page]','.psyko-home-feature','.psyko-home-feature-actions','.psyko-home-feature-actions button','.psyko-home-v2 .psyko-portals button','[data-room-directory]'];
+    return {lines:selectors.flatMap(sel=>[...document.querySelectorAll(sel)].map(el=>{const c=getComputedStyle(el);return [sel,...['Top','Right','Bottom','Left'].filter(side=>parseFloat(c['border'+side+'Width'])>0&&c['border'+side+'Style']!=='none').map(side=>c['border'+side+'Color'])]})),rings:[...document.querySelectorAll('.psyko-home-feature-art i')].map(el=>getComputedStyle(el).display)};
+   });
+   assert.ok(homeLines.lines.every(([, ...values])=>values.every(v=>v==='rgba(0, 0, 0, 0)'||v==='none'||v==='transparent')),JSON.stringify(homeLines));
+   assert.ok(homeLines.rings.length&&homeLines.rings.every(v=>v==='none'),'no decorative rings around front icon');
+
    const homeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const homeViewport=page.viewportSize();
    for(const width of [320,390,768,1024,1440]){
@@ -83,7 +90,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
    assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
    const practicePalette=await page.evaluate(()=>{const b=document.querySelector('.psyko-practice-choice'),c=getComputedStyle(b);return {bg:c.backgroundColor,text:c.color,border:c.borderColor};});
-   assert.deepEqual(practicePalette,{bg:'rgb(0, 0, 0)',text:'rgb(255, 255, 255)',border:'rgb(181, 43, 50)'},'black answer targets, red outline and white text');
+   assert.deepEqual(practicePalette,{bg:'rgb(0, 0, 0)',text:'rgb(255, 255, 255)',border:'rgba(0, 0, 0, 0)'},'black answer targets without a decorative line');
    assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-practice-prompt]')), 'keyboard entry focuses first question');
    await page.keyboard.press('Tab');
    assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('[data-practice-choices] button')), 'Tab reaches first response');
