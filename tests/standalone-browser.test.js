@@ -51,7 +51,15 @@ for(const [name,engine,options] of [
     return {background:bg,primary:css.getPropertyValue('--psyko-primary').trim(),focus:css.getPropertyValue('--psyko-focus').trim(),
      featureBg:cta.backgroundColor,featureText:cta.color,brand:document.querySelector('meta[name=theme-color]').content};
    });
-   assert.deepEqual(warmPalette,{background:'rgb(14, 14, 16)',primary:'#d02b3f',focus:'#ffd36d',featureBg:'rgb(208, 43, 63)',featureText:'rgb(255, 255, 255)',brand:'#0e0e10'},'clear red on black, gold only in focus and small identity accents');
+   assert.deepEqual(warmPalette,{background:'rgb(0, 0, 0)',primary:'#d81e2a',focus:'#ffd43b',featureBg:'rgb(216, 30, 42)',featureText:'rgb(255, 255, 255)',brand:'#000000'},'clear red on black, gold only in focus and small identity accents');
+   assert.equal(await page.getByRole('heading',{name:'Hva vil du gjøre i dag?'}).count(),0,'removed redundant question heading');
+   assert.equal(await page.getByRole('heading',{name:'Refleksjon',level:2}).count(),1);
+   const blackSurfaces=await page.evaluate(()=>{
+    const selectors=['.psychology-room-panel','.psychology-room-header','.psychology-room-footer','.psyko-home-feature','.psyko-home-feature-actions button','.psyko-home-v2 .psyko-portals button','.psyko-home-v2 .psyko-portals button>span','[data-room-directory]'];
+    return selectors.map(sel=>[sel,[...document.querySelectorAll(sel)].map(el=>{const c=getComputedStyle(el);return [c.backgroundColor,c.backgroundImage]})]);
+   });
+   assert.ok(blackSurfaces.every(([,items])=>items.length&&items.every(([bg,img])=>bg==='rgb(0, 0, 0)'&&img==='none')),JSON.stringify(blackSurfaces));
+   assert.equal(await page.locator('.psyko-home-explore-label').evaluate(el=>getComputedStyle(el).color),'rgb(255, 212, 59)','visible yellow accent');
    const homeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const homeViewport=page.viewportSize();
    for(const width of [320,390,768,1024,1440]){
@@ -75,7 +83,7 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
    assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
    const practicePalette=await page.evaluate(()=>{const b=document.querySelector('.psyko-practice-choice'),c=getComputedStyle(b);return {bg:c.backgroundColor,text:c.color,border:c.borderColor};});
-   assert.deepEqual(practicePalette,{bg:'rgb(39, 33, 36)',text:'rgb(250, 247, 243)',border:'rgb(145, 103, 107)'},'warm neutral answer targets');
+   assert.deepEqual(practicePalette,{bg:'rgb(0, 0, 0)',text:'rgb(255, 255, 255)',border:'rgb(181, 43, 50)'},'black answer targets, red outline and white text');
    assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-practice-prompt]')), 'keyboard entry focuses first question');
    await page.keyboard.press('Tab');
    assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('[data-practice-choices] button')), 'Tab reaches first response');
@@ -178,8 +186,8 @@ for(const [name,engine,options] of [
      return {background:style.backgroundColor,foreground:style.color,appBackground:getComputedStyle(el.querySelector('.psychology-room-panel')).backgroundColor};
    });
    assert.equal(palette.background,'rgba(0, 0, 0, 0)');
-   assert.equal(palette.foreground,'rgb(250, 247, 243)');
-   assert.equal(palette.appBackground,'rgb(14, 14, 16)');
+   assert.equal(palette.foreground,'rgb(255, 255, 255)');
+   assert.equal(palette.appBackground,'rgb(0, 0, 0)');
 
    assert.equal(await page.locator('[role="dialog"],[aria-modal],.psychology-room-close,#open-room').count(),0,'no modal or close launcher');
    assert.equal(await page.locator('main#psykorom-content').count(),1);
@@ -1539,7 +1547,7 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-review-action] textarea').count(),1);
      if(capture){
        const completePalette=await form.locator('button[type="submit"]').evaluate(el=>{const c=getComputedStyle(el);return {bg:c.backgroundColor,text:c.color};});
-       assert.deepEqual(completePalette,{bg:'rgb(208, 43, 63)',text:'rgb(255, 255, 255)'},'red finish action contrast');
+       assert.deepEqual(completePalette,{bg:'rgb(216, 30, 42)',text:'rgb(255, 255, 255)'},'red finish action contrast');
        const layout=await form.locator('button[type="submit"]').evaluate(el=>({bottom:el.getBoundingClientRect().bottom,top:el.getBoundingClientRect().top,footer:document.querySelector('.psychology-room-footer').getBoundingClientRect().top}));
        assert.ok(layout.bottom<=layout.footer+1&&layout.top>=0,'completion visible at review entry');
      }
