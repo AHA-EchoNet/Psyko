@@ -5289,14 +5289,120 @@
     return `<details><summary>Utdyp med egne ord (valgfritt)</summary><label class="psychology-room-textarea-label">Din utdyping (valgfritt)<textarea name="${escapeHtml(name)}" rows="3" maxlength="2400" placeholder="Du trenger ikke skrive noe"></textarea></label></details>`;
   }
 
+  // A focused presentation of the existing practice form, not a separate
+  // reflection engine. The original radio fields remain the single answer
+  // source and the existing submit handlers keep ownership of completion.
+  function bindPracticeJourney(form) {
+    if (!form) return;
+    const sheet = form.querySelector("[data-practice-sheet]");
+    const extras = form.querySelector("[data-practice-extras]");
+    const submit = form.querySelector('button[type="submit"]');
+    const fields = Array.from(sheet?.querySelectorAll("fieldset.psychology-room-question") || []);
+    if (!sheet || !submit || !fields.length || !fields.every(field => field.querySelector('input[type="radio"]'))) return;
+    const guide = document.createElement("section");
+    guide.className = "psyko-practice-guide";
+    guide.setAttribute("aria-label", "Veiledet øvelse");
+    guide.innerHTML = `<div class="psyko-practice-progress"><span data-practice-position role="status"></span><progress aria-label="Trinn i øvelsen" max="${fields.length}" value="0"></progress></div>
+      <div class="psyko-practice-question" data-practice-question>
+        <div class="psyko-practice-overline">REFLEKTER I DITT TEMPO</div><h4 data-practice-prompt tabindex="-1"></h4>
+        <p class="psyko-practice-hint">Velg det som passer. Du kan avstå fra å svare.</p>
+        <div class="psyko-practice-choices" data-practice-choices></div>
+      </div>
+      <div class="psyko-practice-review" data-practice-review hidden><h4 tabindex="-1">Se over refleksjonen din</h4><p>Du kan endre svarene eller legge til egne ord før du fullfører.</p><div data-practice-review-rows></div></div>
+      <div class="psyko-practice-actions"><button type="button" class="psychology-room-back" data-practice-previous>← Forrige</button><button type="button" class="psychology-room-back" data-practice-mode aria-pressed="false">Vis alle spørsmål</button></div>
+      <p class="psyko-practice-local">Ingen svar lagres før du fullfører. Dette er frivillig refleksjon, ikke diagnostikk.</p>`;
+    sheet.before(guide);
+    const $ = selector => guide.querySelector(selector);
+    const question = $("[data-practice-question]"), review = $("[data-practice-review]");
+    const prompt = $("[data-practice-prompt]"), options = $("[data-practice-choices]");
+    const position = $("[data-practice-position]"), progress = guide.querySelector("progress");
+    const previous = $("[data-practice-previous]"), mode = $("[data-practice-mode]");
+    let index = 0, guided = true;
+    const selection = field => field.querySelector('input[type="radio"]:checked');
+    const firstMissing = () => fields.findIndex(field => !selection(field));
+    const focusPanel = node => {
+      node?.focus({ preventScroll: true });
+      if (node && (node.getBoundingClientRect().top < 72 || node.getBoundingClientRect().bottom > window.innerHeight - 100)) {
+        guide.scrollIntoView?.({ block: "start", behavior: "instant" });
+      }
+    };
+    function draw(focus = false) {
+      sheet.hidden = guided;
+      question.hidden = !guided || index === fields.length;
+      review.hidden = !guided || index !== fields.length;
+      mode.textContent = guided ? "Vis alle spørsmål" : "Veiledet øvelse";
+      mode.setAttribute("aria-pressed", String(!guided));
+      progress.hidden = !guided; position.hidden = !guided;
+      previous.hidden = !guided; previous.disabled = index === 0;
+      if (extras) extras.hidden = guided && index !== fields.length;
+      submit.hidden = guided && index !== fields.length;
+      form.noValidate = guided; // Guided mode validates before review and explicit submit.
+      if (!guided) return;
+      progress.value = fields.filter(selection).length;
+      if (index === fields.length) {
+        position.textContent = "Gjennomgå · " + fields.filter(selection).length + " av " + fields.length + " besvart";
+        const rows = $("[data-practice-review-rows]"); rows.replaceChildren();
+        fields.forEach((field, i) => {
+          const row = document.createElement("div"); row.className = "psyko-practice-review-row";
+          const summary = document.createElement("div");
+          const label = document.createElement("strong"); label.textContent = field.querySelector("legend")?.textContent || "";
+          const answer = document.createElement("p"); answer.textContent = selection(field)?.value || "Ikke besvart";
+          summary.append(label, answer);
+          const edit = document.createElement("button"); edit.type = "button"; edit.className = "psychology-room-back"; edit.textContent = "Endre";
+          edit.setAttribute("aria-label", "Endre: " + label.textContent);
+          edit.addEventListener("click", () => { index = i; draw(true); });
+          row.append(summary, edit); rows.append(row);
+        });
+        submit.disabled = firstMissing() !== -1;
+        if (focus) focusPanel(review.querySelector("h4"));
+        return;
+      }
+      submit.disabled = false;
+      position.textContent = "Spørsmål " + (index + 1) + " av " + fields.length;
+      const field = fields[index];
+      prompt.textContent = field.querySelector("legend")?.textContent || "";
+      options.replaceChildren();
+      Array.from(field.querySelectorAll('input[type="radio"]')).forEach(radio => {
+        const answer = document.createElement("button"); answer.type = "button"; answer.className = "psyko-practice-choice";
+        answer.textContent = radio.value;
+        answer.setAttribute("aria-pressed", String(radio.checked));
+        answer.addEventListener("click", () => {
+          // Explicit activation selects and continues; arrow-key radio changes
+          // in full-sheet mode never trigger navigation or storage.
+          radio.checked = true;
+          radio.dispatchEvent(new Event("change", { bubbles: true }));
+          index = Math.min(fields.length, index + 1); draw(true);
+        });
+        options.append(answer);
+      });
+      if (focus) focusPanel(prompt);
+    }
+    previous.addEventListener("click", () => { index = Math.max(0, index - 1); draw(true); });
+    mode.addEventListener("click", () => {
+      guided = !guided;
+      if (guided) { const missing = firstMissing(); index = missing < 0 ? fields.length : missing; }
+      submit.disabled = false; draw(guided);
+      if (!guided) sheet.querySelector("legend")?.scrollIntoView?.({ block: "nearest" });
+    });
+    form.addEventListener("submit", event => {
+      if (!guided) return;
+      if (index !== fields.length || firstMissing() !== -1) {
+        event.preventDefault(); event.stopImmediatePropagation();
+        const missing = firstMissing(); index = missing < 0 ? fields.length : missing; draw(true);
+      }
+    }, true);
+    draw();
+  }
+
   function renderExercise(exercise, context = null) {
     setActiveSection("practice", "exercises");
     const isPathContext = context?.type === "path";
     const path = isPathContext ? findById(dataCache?.paths || [], context.pathId) : null;
     const contextText = path ? `Denne øvelsen hører til: ${path.title} – dag ${Number(context.dayNumber || 1)}` : "";
     const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton();
-    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form"><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p><p class="psychology-room-muted">Velg det som passer best. Du kan også velge å ikke svare. Du trenger ikke skrive noe.</p>${(exercise.steps || []).map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}${renderOptionalPracticeNote()}<button class="psychology-room-primary" type="submit">Fullfør øvelse</button></form>`));
+    setContent(shell(`${back}<form id="psychologyRoomExerciseForm" class="psychology-room-form psyko-practice-form"><header class="psyko-practice-header"><div class="psyko-practice-label">ØVELSE</div><h3>${escapeHtml(exercise.title)}</h3>${contextText ? `<p class="psychology-room-path-context">${escapeHtml(contextText)}</p>` : ""}<p class="psychology-room-muted">${escapeHtml(exercise.description)}</p></header><div data-practice-sheet><p class="psychology-room-muted">Velg det som passer best. Du kan også velge å ikke svare. Du trenger ikke skrive noe.</p>${(exercise.steps || []).map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}</div><div data-practice-extras>${renderOptionalPracticeNote()}</div><button class="psychology-room-primary" type="submit">Fullfør øvelse</button></form>`));
     bindBack();
+    bindPracticeJourney(document.getElementById("psychologyRoomExerciseForm"));
     document.getElementById("psychologyRoomExerciseForm")?.addEventListener("submit", event => {
       event.preventDefault();
       const elements = /** @type {any} */ (event.currentTarget).elements;
@@ -5476,8 +5582,9 @@
     const questions = Array.isArray(tool.reflection_questions) ? tool.reflection_questions : [];
     const priorCompletions = getToolCompletions(tool.id).length;
 
-    setContent(shell(`${back}<form id="psychologyRoomToolForm" class="psychology-room-form"><div class="psychology-room-kicker">${escapeHtml(label(tool.type || "verktøy"))}</div><h3>${escapeHtml(tool.title)}</h3><p>${escapeHtml(tool.short || "")}</p>${renderTags([`${Number(tool.duration_minutes || 0)} min`, ...(priorCompletions ? [`Utfylt ${priorCompletions}×`] : [])])}${renderLinkedList("Når brukes det", tool.when_to_use, [])}<section class="psychology-room-section"><h4>Velg svar</h4><p class="psychology-room-muted">Ingen fritekst er nødvendig.</p>${steps.map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}</section>${questions.length ? `<section class="psychology-room-section"><h4>Refleksjonsspørsmål</h4>${questions.map((question, index) => renderPracticeChoice({text: question, choices: tool.reflection_choices?.[index]}, `reflection_${index}`)).join("")}</section>` : ""}${renderOptionalPracticeNote("practice_note")}${renderLinkedList("Relaterte fenomener", tool.related_phenomena, dataCache?.phenomena || [])}${renderLinkedList("Relaterte øvelser", tool.related_exercises, dataCache?.exercises || [])}<button class="psychology-room-primary" type="submit">Fullfør verktøy${points ? ` (+${escapeHtml(points)} innsikt)` : ""}</button>${dataCache?.toolsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.toolsSafetyNote)}</p>` : ""}</form>`));
+    setContent(shell(`${back}<form id="psychologyRoomToolForm" class="psychology-room-form psyko-practice-form"><header class="psyko-practice-header"><div class="psyko-practice-label">REFLEKSJONSVERKTØY · ${Number(tool.duration_minutes || 0)} MIN</div><h3>${escapeHtml(tool.title)}</h3><p>${escapeHtml(tool.short || "")}</p>${priorCompletions ? renderTags([`Utfylt ${priorCompletions}×`]) : ""}<details class="psyko-practice-about"><summary>Om verktøyet</summary><p>${escapeHtml(label(tool.type || "verktøy"))}</p>${renderLinkedList("Når brukes det", tool.when_to_use, [])}</details></header><div data-practice-sheet><section class="psychology-room-section"><h4>Velg svar</h4><p class="psychology-room-muted">Ingen fritekst er nødvendig.</p>${steps.map((step, index) => renderPracticeChoice(step, `step_${index}`)).join("")}</section>${questions.length ? `<section class="psychology-room-section"><h4>Refleksjonsspørsmål</h4>${questions.map((question, index) => renderPracticeChoice({text: question, choices: tool.reflection_choices?.[index]}, `reflection_${index}`)).join("")}</section>` : ""}</div><div data-practice-extras>${renderOptionalPracticeNote("practice_note")}<details><summary>Relatert faginnhold</summary>${renderLinkedList("Relaterte fenomener", tool.related_phenomena, dataCache?.phenomena || [])}${renderLinkedList("Relaterte øvelser", tool.related_exercises, dataCache?.exercises || [])}</details></div><button class="psychology-room-primary" type="submit">Fullfør verktøy${points ? ` (+${escapeHtml(points)} innsikt)` : ""}</button>${dataCache?.toolsSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.toolsSafetyNote)}</p>` : ""}</form>`));
     bindBack();
+    bindPracticeJourney(document.getElementById("psychologyRoomToolForm"));
     document.getElementById("psychologyRoomToolForm")?.addEventListener("submit", (event) => {
       event.preventDefault();
       const elements = /** @type {any} */ (event.currentTarget).elements;

@@ -1440,10 +1440,29 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('textarea').inputValue(),'');
      const groups=form.locator('fieldset');
      assert.equal(await groups.count(),item.steps.length+(item.reflection_questions||[]).length);
-     for(const group of await groups.all()) {
+     const before=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+     assert.equal(await form.locator('[data-practice-sheet]').isVisible(),false);
+     assert.equal(await form.locator('[data-practice-question]').isVisible(),true);
+     assert.equal(await form.locator('button[type="submit"]').isVisible(),false);
+     const allGroups=await groups.all();
+     for(const [index,group] of allGroups.entries()) {
       assert.ok(await group.locator('input[type="radio"]').count()>=3);
-      await group.locator('input[type="radio"]').first().check();
+      const choice=form.locator('[data-practice-choices] button').first();
+      assert.equal(await choice.innerText(),await group.locator('input[type="radio"]').first().getAttribute('value'));
+      await choice.click();
+      assert.ok(await group.locator('input[type="radio"]').first().isChecked());
+      if(index===0&&allGroups.length>1) {
+       await form.locator('[data-practice-mode]').click();
+       assert.equal(await form.locator('[data-practice-sheet]').isVisible(),true);
+       assert.ok(await group.locator('input[type="radio"]').first().isChecked());
+       await form.locator('[data-practice-mode]').click();
+       assert.equal(await form.locator('[data-practice-position]').innerText(),'Spørsmål 2 av '+allGroups.length);
+      }
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
      }
+     assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
+     assert.equal(await form.locator('[data-practice-review]').isVisible(),true);
+     assert.equal(await form.locator('[data-practice-review-rows] > div').count(),allGroups.length);
      assert.equal(await form.evaluate(el=>el.checkValidity()),true);
      await form.locator('button[type="submit"]').click();
      await page.locator('[data-room-directory]').waitFor();
