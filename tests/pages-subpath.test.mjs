@@ -42,19 +42,20 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
     assert.equal(await page.locator('[data-workspace-id]').count(),17);
     assert.equal(await page.locator('.psyko-workspace-group').count(),4);
     // A mounted shell is not enough: verify the actual public catalog content.
+    const catalogSize=async(file,key)=>JSON.parse(await readFile(resolve(root,'data/psychology',file),'utf8'))[key].length;
     const sections=[
-      ['phenomena','[data-phenomenon-id]',26],
-      ['practice','[data-tool-id]',16],
-      ['theories','[data-theory-id]',35],
-      ['academy','[data-academy-module]',35]
+      ['phenomena','[data-phenomenon-id]',await catalogSize('psychology_phenomena.json','phenomena')],
+      ['practice','[data-tool-id]',await catalogSize('cbt_tools.json','tools')],
+      ['theories','[data-theory-id]',await catalogSize('psychology_theories.json','theories')],
+      ['academy','[data-academy-module]',await catalogSize('psykoakademiet.json','modules')]
     ];
     for(const [nav,selector,count] of sections){
       await page.locator('[data-psych-nav="'+nav+'"]').click();
       assert.equal(await page.locator(selector).count(),count,nav+' must display its catalog');
     }
     for(const [id,selector,count] of [
-      ['exercises','[data-exercise-id]',10],
-      ['paths','[data-path-id]',6]
+      ['exercises','[data-exercise-id]',await catalogSize('psychology_exercises.json','exercises')],
+      ['paths','[data-path-id]',await catalogSize('psychology_paths.json','paths')]
     ]){
       await page.locator('[data-psych-nav="home"]').click();
       await page.locator('[data-room-directory]').click();
@@ -115,7 +116,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         assert.ok(await broken.locator('[data-catalog-retry]').isVisible());
         assert.match(await broken.locator('[role="alert"]').innerText(),/kunne ikke lastes/);
         assert.doesNotMatch(await broken.locator('#psykorom-content').innerText(),/0 av 0/);
-        assert.equal(await broken.locator('#psyko-directory-query').count(),0,'no search controls for unavailable catalog');
+        assert.equal(await broken.locator('#psyko-directory-query, #psyko-atlas-query').count(),0,'no search controls for unavailable catalog');
       }
       // First retry: recover three catalogs while the academy still fails.
       fail=false;
@@ -141,7 +142,7 @@ test('staged public files load under GitHub Pages repository subpath',async()=>{
         await broken.locator('[data-psych-nav="'+nav+'"]').click();
         assert.equal(await broken.locator(selector).count(),count);
         assert.equal(await broken.locator('[data-catalog-retry]').count(),0);
-        if(nav==='phenomena'||nav==='theories') assert.ok(await broken.locator('#psyko-directory-query').isVisible(),'search returns after successful retry');
+        if(nav==='phenomena'||nav==='theories') assert.ok(await broken.locator(nav==='phenomena'?'#psyko-atlas-query':'#psyko-directory-query').isVisible(),'search returns after successful retry');
       }
       assert.equal(await broken.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),storage);
       assert.deepEqual(runtimeErrors,[]);

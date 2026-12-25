@@ -109,6 +109,7 @@
       exercises: Array.isArray(exercises.exercises) ? exercises.exercises : [],
       textConfig: textConfig && typeof textConfig === "object" ? textConfig : {},
       phenomena: Array.isArray(phenomena.phenomena) ? phenomena.phenomena : [],
+      phenomenaEffectGroups: Array.isArray(phenomena.effect_groups) ? phenomena.effect_groups : [],
       phenomenaSafetyNote: String(phenomena.safety_note || "").trim(),
       tools: Array.isArray(tools.tools) ? tools.tools : [],
       toolsSafetyNote: String(tools.safety_note || "").trim(),
@@ -4530,7 +4531,7 @@
         summary:t.teaching_view?.idea||t.idea||"",limit:t.teaching_view?.limit||t.limit||"",
         terms:[t.founders,t.chapter_id,t.id],catalogPath:"data/psychology/psychology_theories.json",source:t})),
       ...(catalog.phenomena||[]).map(t=>({id:t.id,kind:"phenomenon",title:t.title,
-        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description],catalogPath:"data/psychology/psychology_phenomena.json",source:t})),
+        summary:t.short||"",limit:"Faglig begrep, ikke en vurdering av en person.",terms:[t.id,t.category,t.description,t.kind,t.effect_group,t.example,t.english_term],catalogPath:"data/psychology/psychology_phenomena.json",source:t})),
       ...(catalog.tools||[]).map(t=>({id:t.id,kind:"tool",title:t.title,
         summary:t.short||"",limit:"Frivillig refleksjonsverktøy. Ikke behandling eller en individuell anbefaling.",terms:[t.id,...(t.when_to_use||[])],catalogPath:"data/psychology/cbt_tools.json",source:t})),
       ...(catalog.academyModules||[]).map(t=>({id:t.id,kind:"academy",title:t.title,summary:t.goal||"",limit:"Introduksjon til fagstoff, ikke formell utdanning.",terms:[t.id,t.theory,t.chapter,t.goal],catalogPath:"data/psychology/psykoakademiet.json",source:t}))
@@ -5424,18 +5425,47 @@
     fromWorkbench = fromWorkbench === true;
     setActiveSection("phenomena", "phenomena");
     const phenomena = dataCache?.phenomena || [];
-    const workbenchNotice = fromWorkbench ? '<div class="psychology-room-workbench-next"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er begreper fra psykologien, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
-    setContent(shell(`${backButton(fromWorkbench ? "workbench" : "home")}${workbenchNotice}<section class="psychology-room-section"><h3>Fenomenleksikon</h3><p class="psychology-room-muted">Psykologiske fenomener og kognitive mønstre som kan hjelpe deg å forstå egne reaksjoner.</p></section>${dataCache?.errors?.phenomena ? "" : directorySearch("Søk i fenomenene")}<section class="psychology-room-list psyko-compact-directory">${phenomena.map((item) => `<button class="psychology-room-list-item psychology-room-card" type="button" data-phenomenon-id="${escapeHtml(item.id)}"><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.short || "")}</span>${renderTags(item.appears_when)}</button>`).join("") || catalogFailure("phenomena", "Ingen fenomener funnet.", fromWorkbench ? "phenomena-workbench" : "phenomena")}</section>`));
+    const groups = [...(dataCache?.phenomenaEffectGroups || [])];
+    if (phenomena.some(item => !groups.some(group=>group.id===item.effect_group))) groups.push({id:"other",title:"Andre fenomener",description:"Øvrige psykologiske begreper",icon:"◇"});
+    const groupFor = item => groups.some(g=>g.id===item.effect_group) ? item.effect_group : "other";
+    const counts = Object.fromEntries(groups.map(g=>[g.id,phenomena.filter(p=>groupFor(p)===g.id).length]));
+    const notice = fromWorkbench ? '<div class="psychology-room-workbench-next"><span>TRINN 02 / FORSTÅ</span><strong>Velg selv et fenomen å undersøke</strong><p>Dette er fagbegreper, ikke en automatisk tolkning av refleksjonen din.</p></div>' : "";
+    const catalog = phenomena.length ? `<div class="psyko-atlas-controls"><label for="psyko-atlas-query">Søk i leksikonet</label><input id="psyko-atlas-query" type="search" placeholder="F.eks. Stroop, hukommelse eller konformitet" autocomplete="off"><label for="psyko-atlas-kind">Fenomentype</label><select id="psyko-atlas-kind"><option value="">Alle typer</option>${[...new Set(phenomena.map(p=>p.kind||p.category||"fenomen"))].sort((a,b)=>a.localeCompare(b,"nb")).map(k=>`<option value="${escapeHtml(k)}">${escapeHtml(k)}</option>`).join("")}</select></div><section class="psyko-atlas-groups" aria-label="Psykologiske virkningsområder"><button type="button" class="psyko-atlas-group" data-effect-group="" aria-pressed="true"><span class="psyko-atlas-symbol" aria-hidden="true">Ψ</span><strong>Alle fenomener</strong><small>${phenomena.length} oppføringer</small></button>${groups.map(g=>`<button type="button" class="psyko-atlas-group" data-effect-group="${escapeHtml(g.id)}" aria-pressed="false"><span class="psyko-atlas-symbol" aria-hidden="true">${escapeHtml(g.icon||"◇")}</span><strong>${escapeHtml(g.title)}</strong><small>${counts[g.id]} fenomener</small></button>`).join("")}</section><div class="psyko-atlas-results-header"><h4>Utforsk leksikonet</h4><p id="psyko-atlas-count" role="status"></p></div><div id="psyko-atlas-results"></div>` : catalogFailure("phenomena","Ingen fenomener funnet.",fromWorkbench?"phenomena-workbench":"phenomena");
+    setContent(shell(`${backButton(fromWorkbench?"workbench":"home")}${notice}<section class="psyko-atlas"><header class="psyko-atlas-hero"><div><span class="psyko-atlas-eyebrow">PSYKO / KUNNSKAP</span><h3>Fenomenleksikon</h3><p>Utforsk hvordan vi sanser, husker, føler, lærer og påvirker hverandre.</p><span class="psyko-atlas-meta">${phenomena.length} fenomener · ${groups.length} virkningsområder</span></div><span class="psyko-atlas-hero-mark" aria-hidden="true">Ψ</span></header>${catalog}</section>`));
     bindBack();
-    bindDirectorySearch("[data-phenomenon-id]");
-    document.querySelectorAll("[data-phenomenon-id]").forEach((button) => {
-      button.addEventListener("click", () => {
-        const item = findById(phenomena, button.dataset.phenomenonId);
-        if (item) renderPhenomenonDetail(item, fromWorkbench ? { type: "workbench" } : null);
+    if (!phenomena.length) return;
+    let active = "";
+    const query = document.getElementById("psyko-atlas-query");
+    const kind = document.getElementById("psyko-atlas-kind");
+    const results = document.getElementById("psyko-atlas-results");
+    const count = document.getElementById("psyko-atlas-count");
+    const buttons = [...document.querySelectorAll("[data-effect-group]")];
+    const normalize = value => String(value||"").toLocaleLowerCase("nb").trim();
+    function update() {
+      const terms = normalize(query.value).split(/\s+/).filter(Boolean);
+      const matches = phenomena.filter(p=>{
+        const group = groups.find(g=>g.id===groupFor(p));
+        const hay = normalize([p.id.replace(/_/g," "),p.title,p.english_term,p.short,p.description,p.example,p.kind,p.category,group?.title,group?.description].join(" "));
+        return (!active||groupFor(p)===active)&&(!kind.value||(p.kind||p.category||"fenomen")===kind.value)&&terms.every(t=>hay.includes(t));
       });
+      count.textContent = `${matches.length} av ${phenomena.length} fenomener`;
+      results.innerHTML = groups.map(g=>{
+        const entries=matches.filter(p=>groupFor(p)===g.id).sort((a,b)=>a.title.localeCompare(b.title,"nb"));
+        return entries.length?`<section class="psyko-atlas-result-group"><header><span aria-hidden="true">${escapeHtml(g.icon||"◇")}</span><div><h4>${escapeHtml(g.title)}</h4><p>${escapeHtml(g.description||"")}</p></div><small>${entries.length}</small></header><div class="psyko-atlas-cards">${entries.map(p=>`<button class="psyko-atlas-card" type="button" data-phenomenon-id="${escapeHtml(p.id)}"><span class="psyko-atlas-kind">${escapeHtml(p.kind||p.category||"fenomen")}</span><strong>${escapeHtml(p.title)}</strong><span>${escapeHtml(p.short||"")}</span><span class="psyko-atlas-read">Les fenomen <span aria-hidden="true">→</span></span></button>`).join("")}</div></section>`:"";
+      }).join("")||'<p class="psychology-room-muted">Ingen treff. Prøv et annet søkeord eller velg alle fenomener.</p>';
+      buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.effectGroup===active)));
+    }
+    results.addEventListener("click",event=>{
+      const button=event.target.closest("[data-phenomenon-id]");
+      if (!button) return;
+      const item=findById(phenomena,button.dataset.phenomenonId);
+      if (item) renderPhenomenonDetail(item,fromWorkbench?{type:"workbench"}:null);
     });
+    buttons.forEach(b=>b.addEventListener("click",()=>{active=b.dataset.effectGroup;update();}));
+    query.addEventListener("input",update);
+    kind.addEventListener("change",update);
+    update();
   }
-
 
   // Editorial vectors: symbolic chapter identities, not evidence or clinical models.
   function renderChapterIllustration(id) {
@@ -5472,26 +5502,36 @@
     setActiveSection("phenomena", "phenomena");
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
     const back = path ? pathBackButton(path.id) : context?.type === "theory" ? backButton("theory:" + context.theoryId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "phenomena");
+    const relatedPhenomena = (dataCache?.phenomena || []).filter(p=>p.id!==item.id && ((item.related_phenomena || []).includes(p.id) || (p.related_phenomena || []).includes(item.id))).sort((a,b)=>a.title.localeCompare(b.title,"nb"));
     setContent(shell(`${back}<article class="psychology-room-detail psychology-room-phenomenon-detail">
-      <div class="psychology-room-kicker">${escapeHtml(item.category || "fenomen")}</div>
+      <div class="psychology-room-kicker">${escapeHtml(dataCache?.phenomenaEffectGroups?.find(g=>g.id===item.effect_group)?.title || "Fenomen")} · ${escapeHtml(item.kind || item.category || "fenomen")}</div>
       <h3>${escapeHtml(item.title)}</h3>
+      ${item.english_term ? `<p class="psychology-room-muted" lang="en">${escapeHtml(item.english_term)}</p>` : ""}
       ${context?.type === "workbench" ? '<p class="psychology-room-privacy">Du har valgt dette fenomenet selv etter å ha skrevet en refleksjon. Ingen automatisk analyse er gjort.</p>' : ""}
       <p class="psychology-room-lead">${escapeHtml(item.short || "")}</p>
-      <p>${escapeHtml(item.description || "")}</p>
+      ${item.description && item.description!==item.short ? `<p>${escapeHtml(item.description)}</p>` : ""}
+      ${item.example ? `<section class="psyko-atlas-example"><h4>Eksempel fra hverdagen</h4><p>${escapeHtml(item.example)}</p></section>` : ""}
       ${renderPhenomenonIllustration(item.id)}
       ${renderTags(item.appears_when)}
       ${renderLinkedList("Vanlige tegn", item.common_signs, [])}
       ${renderLinkedList("Spørsmål å undersøke", item.helpful_questions, [])}
-      <section class="psychology-room-next"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
+      ${[item.related_tools,item.related_exercises,item.related_tests].some(list=>Array.isArray(list)&&list.length) ? `<section class="psychology-room-next"><div class="psychology-room-eyebrow">FRA BEGREP TIL HANDLING</div><h3>Hva vil du gjøre videre?</h3>
       ${renderRelatedActions("Prøv et refleksjonsverktøy", item.related_tools, dataCache?.tools || [], "tool")}
       ${renderRelatedActions("Prøv en kort øvelse", item.related_exercises, dataCache?.exercises || [], "exercise")}
       ${renderRelatedActions("Undersøk en innsjekk", item.related_tests, dataCache?.tests || [], "test")}
-      </section>
+      </section>` : ""}
+      ${item.evidence_note ? `<section class="psyko-atlas-evidence psychology-room-section"><h4>Forskningsgrunnlag og begrensninger</h4><p><strong>${escapeHtml(item.evidence_type || "Forskningsgrunnlag")}</strong></p><p>${escapeHtml(item.evidence_note)}</p></section>` : ""}
+      ${item.reading_suggestion && /^https:\/\//.test(item.reading_suggestion) ? `<section class="psychology-room-section"><h4>${item.reference ? "Forskningsreferanse" : "Videre lesning"}</h4><p>${escapeHtml(item.reference || "Generell fagressurs for virkningsområdet. Individuell kildekontroll gjenstår.")}</p>${item.source_status ? `<p class="psychology-room-muted">${escapeHtml(item.source_status)}</p>` : ""}<a href="${escapeHtml(item.reading_suggestion)}" target="_blank" rel="noopener noreferrer">Åpne fagressurs</a>${(Array.isArray(item.additional_references)?item.additional_references:[]).filter(r=>r?.reference&&/^https:\/\/[^\s"'<>]+$/.test(String(r.url||""))).map(r=>`<p><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.reference)} ↗</a></p>`).join("")}</section>` : ""}
       ${item.history_go_angle ? `<p class="psychology-room-guidance">${escapeHtml(item.history_go_angle)}</p>` : ""}
+      ${relatedPhenomena.length ? `<section class="psychology-room-section"><h4>Beslektede fenomener</h4><div class="psychology-room-theory-links">${relatedPhenomena.map(p=>`<button type="button" class="psychology-room-mini-action" data-atlas-related="${escapeHtml(p.id)}">${escapeHtml(p.title)} →</button>`).join("")}</div></section>` : ""}
       ${renderTheoryCrossLinks(item)}
       ${dataCache?.phenomenaSafetyNote ? `<p class="psychology-room-safety-note">${escapeHtml(dataCache.phenomenaSafetyNote)}</p>` : ""}
       </article>`));
     bindBack();
+    document.querySelectorAll("[data-atlas-related]").forEach(button=>button.addEventListener("click",()=>{
+      const related = findById(dataCache?.phenomena || [],button.dataset.atlasRelated);
+      if(related)renderPhenomenonDetail(related,context);
+    }));
     document.querySelectorAll("[data-psych-related]").forEach((button) => {
       button.addEventListener("click", () => {
         const kind = button.dataset.psychRelated;

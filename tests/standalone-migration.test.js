@@ -363,3 +363,51 @@ test('academic overview derives progress without new storage or false exam compl
   assert.equal(r.chapterCount,6);assert.deepEqual(r.recent.map(x=>x.id),ids.slice(0,i).reverse().slice(0,3));
  }
 });
+
+
+test('phenomenon atlas has unique IDs, valid effect groups and complete draft examples',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const groups=new Set(atlas.effect_groups.map(g=>g.id));
+ assert.equal(groups.size,atlas.effect_groups.length);
+ assert.ok(groups.size>=14);
+ const ids=new Set(atlas.phenomena.map(p=>p.id));
+ assert.equal(ids.size,atlas.phenomena.length);
+ assert.ok(ids.size>=104);
+ for(const group of atlas.effect_groups)assert.ok(atlas.phenomena.some(p=>p.effect_group===group.id),group.id);
+ for(const p of atlas.phenomena){
+   assert.ok(groups.has(p.effect_group),p.id);
+   assert.ok(p.title&&p.short&&p.kind,p.id);
+   if(p.editorial_status){assert.ok(p.example&&p.reading_suggestion,p.id);assert.match(p.reading_suggestion,/^https:\/\//);}
+ }
+ for(const id of ['katastrofetanke','tankelesing','bekreftelsesbias','arbeidsminne','spotlight_effekten'])assert.ok(ids.has(id),id);
+});
+
+
+test('atlas cross references resolve and do not point to themselves',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const ids=new Set(atlas.phenomena.map(p=>p.id));
+ assert.ok(ids.size>=146);
+ let edges=0;
+ for(const p of atlas.phenomena){
+  const refs=p.related_phenomena||[];
+  assert.equal(new Set(refs).size,refs.length,p.id);
+  for(const ref of refs){assert.ok(ids.has(ref),p.id+' -> '+ref);assert.notEqual(ref,p.id);edges++;}
+ }
+ assert.ok(edges>=42);
+});
+
+
+test('sourced phenomenon articles include English terms, reference and evidence limitations',()=>{
+ const atlas=JSON.parse(fs.readFileSync('data/psychology/psychology_phenomena.json','utf8'));
+ const sourced=atlas.phenomena.filter(p=>p.source_status);
+ assert.ok(atlas.phenomena.length>=161);
+ assert.ok(sourced.length>=15);
+ for(const p of sourced){
+  for(const field of ['english_term','reference','evidence_note','evidence_type','reading_suggestion'])assert.ok(typeof p[field]==='string'&&p[field].trim(),p.id+' '+field);
+  assert.match(p.reading_suggestion,/^https:\/\//);
+ }
+ const z=atlas.phenomena.find(p=>p.id==='zeigarnik_effect');
+ const o=atlas.phenomena.find(p=>p.id==='ovsiankina_effect');
+ assert.equal(z.effect_group,'memory');assert.equal(o.effect_group,'motivation');
+ assert.ok(z.related_phenomena.includes(o.id)&&o.related_phenomena.includes(z.id));
+});
