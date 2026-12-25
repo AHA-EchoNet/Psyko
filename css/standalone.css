@@ -766,3 +766,43 @@ button { cursor: pointer; }
 .psyko-academy-hub .academy-module{min-height:70px;padding:10px;}
 @media(min-width:700px){.psyko-academy-hub .academy-entry-actions{grid-template-columns:repeat(3,minmax(0,1fr));}.psyko-academy-hub .academy-entry-actions>[data-open-study]{grid-column:auto;}}
 @media(max-width:400px){.psyko-academy-hub .psyko-academy-chapters{grid-template-columns:repeat(2,minmax(0,1fr));}.psyko-academy-hub .psyko-academy-chapters button{grid-template-columns:auto minmax(0,1fr);}.psyko-academy-hub .psyko-academy-chapters small{grid-column:2;}.psyko-academy-hub .psyko-academy-chapters progress{grid-column:1/-1;}}
+
+/* Focused practice presentation: reuse the original form and completion. */
+.psykorom-app .psyko-practice-form { max-width:800px; margin-inline:auto; gap:clamp(.65rem,2vw,1.25rem); }
+.psykorom-app .psyko-practice-form [hidden] { display:none!important; }
+.psykorom-app .psyko-practice-header { padding:0 0 .75rem; border-bottom:1px solid var(--psych-border,#405063); }
+.psykorom-app .psyko-practice-label { color:#a1e3d9; font-weight:700; font-size:.75rem; letter-spacing:.1em; }
+.psykorom-app .psyko-practice-header h3 { font-size:clamp(1.6rem,4vw,2.5rem); line-height:1.12; margin:.45rem 0 .65rem; }
+.psykorom-app .psyko-practice-header p { margin:.35rem 0; font-size:clamp(1rem,2vw,1.13rem); }
+.psykorom-app .psyko-practice-about { margin-top:.75rem; }
+.psykorom-app .psyko-practice-guide { display:grid; gap:.8rem; scroll-margin-top:90px; }
+.psykorom-app .psyko-practice-progress { display:grid; gap:.4rem; font-size:.85rem; font-weight:650; }
+.psykorom-app .psyko-practice-progress progress { display:block; width:100%; height:7px; accent-color:#83e0d6; appearance:none; -webkit-appearance:none; border:0; border-radius:999px; overflow:hidden; background:#30414d; color:#83e0d6; }
+.psykorom-app .psyko-practice-progress progress::-webkit-progress-bar { background:#30414d; border-radius:999px; }
+.psykorom-app .psyko-practice-progress progress::-webkit-progress-value { background:#83e0d6; border-radius:999px; }
+.psykorom-app .psyko-practice-progress progress::-moz-progress-bar { background:#83e0d6; border-radius:999px; }
+.psykorom-app .psyko-practice-question,.psykorom-app .psyko-practice-review { border:1px solid #3c5963; background:linear-gradient(130deg,#182d35,#192234 70%); border-radius:22px; padding:clamp(1rem,3vw,2rem); }
+.psykorom-app .psyko-practice-overline { font-size:.7rem; letter-spacing:.12em; color:#a1e3d9; font-weight:700; }
+.psykorom-app .psyko-practice-question h4,.psykorom-app .psyko-practice-review h4 { font-size:clamp(1.25rem,3.5vw,1.95rem); line-height:1.2; margin:.6rem 0; }
+.psykorom-app .psyko-practice-hint { font-size:.9rem; opacity:.9; margin:.35rem 0 1rem; }
+.psykorom-app .psyko-practice-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+.psykorom-app .psyko-practice-choice { width:100%; min-height:56px; padding:.75rem 1rem; border:1px solid #547278; border-radius:12px; text-align:left; font:inherit; font-weight:600; color:#edf8fb; background:#1d3440; cursor:pointer; white-space:normal; overflow-wrap:anywhere; }
+.psykorom-app .psyko-practice-choice:hover,.psykorom-app .psyko-practice-choice[aria-pressed=true] { border-color:#83e0d6; background:#254c50; }
+.psykorom-app .psyko-practice-choice:focus-visible,.psykorom-app .psyko-practice-guide button:focus-visible { outline:3px solid #9cece1; outline-offset:2px; }
+.psykorom-app .psyko-practice-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+.psykorom-app .psyko-practice-actions button,.psykorom-app .psyko-practice-review-row button { min-height:44px; }
+.psykorom-app .psyko-practice-review-row { display:flex; gap:1rem; align-items:center; justify-content:space-between; border-bottom:1px solid #52616e; padding:.7rem 0; }
+.psykorom-app .psyko-practice-review-row p { margin:.3rem 0 0; }
+.psykorom-app .psyko-practice-local { font-size:.8rem; opacity:.82; margin:.2rem 0; }
+@media(max-width:600px) {
+ .psykorom-app .psyko-practice-choices { grid-template-columns:1fr; gap:7px; }
+ .psykorom-app .psyko-practice-choice { min-height:44px; padding:.45rem .8rem; }
+ .psykorom-app .psyko-practice-form { gap:.55rem; }
+ .psykorom-app .psyko-practice-header { padding-bottom:.45rem; }
+ .psykorom-app .psyko-practice-header h3 { margin:.3rem 0 .4rem; }
+ .psykorom-app .psyko-practice-about { margin-top:.35rem; }
+ .psykorom-app .psyko-practice-guide { gap:.65rem; }
+ .psykorom-app .psyko-practice-hint { margin:.25rem 0 .6rem; }
+ .psykorom-app .psyko-practice-question h4 { margin:.4rem 0; }
+ .psykorom-app .psyko-practice-question,.psykorom-app .psyko-practice-review { border-radius:16px; padding:1rem; }
+}
