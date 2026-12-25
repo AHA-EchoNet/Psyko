@@ -45,6 +45,13 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
    assert.equal(await page.locator('.psyko-portals button').count(),4);
+   const warmPalette=await page.evaluate(()=>{
+    const app=document.querySelector('.psykorom-app'),css=getComputedStyle(app),bg=getComputedStyle(app.querySelector('.psychology-room-panel')).backgroundColor;
+    const feature=app.querySelector('[data-home-feature]'),cta=getComputedStyle(feature);
+    return {background:bg,primary:css.getPropertyValue('--psyko-primary').trim(),focus:css.getPropertyValue('--psyko-focus').trim(),
+     featureBg:cta.backgroundColor,featureText:cta.color,brand:document.querySelector('meta[name=theme-color]').content};
+   });
+   assert.deepEqual(warmPalette,{background:'rgb(14, 14, 16)',primary:'#b6373d',focus:'#ffd36d',featureBg:'rgb(255, 211, 109)',featureText:'rgb(23, 18, 15)',brand:'#0e0e10'},'warm black/red/gold identity applied');
    const homeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    const homeViewport=page.viewportSize();
    for(const width of [320,390,768,1024,1440]){
@@ -67,6 +74,8 @@ for(const [name,engine,options] of [
    await page.locator('[data-home-feature]').press('Enter');
    assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
    assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
+   const practicePalette=await page.evaluate(()=>{const b=document.querySelector('.psyko-practice-choice'),c=getComputedStyle(b);return {bg:c.backgroundColor,text:c.color,border:c.borderColor};});
+   assert.deepEqual(practicePalette,{bg:'rgb(39, 33, 36)',text:'rgb(250, 247, 243)',border:'rgb(145, 103, 107)'},'warm neutral answer targets');
    assert.ok(await page.evaluate(()=>document.activeElement.matches('[data-practice-prompt]')), 'keyboard entry focuses first question');
    await page.keyboard.press('Tab');
    assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('[data-practice-choices] button')), 'Tab reaches first response');
@@ -156,8 +165,8 @@ for(const [name,engine,options] of [
      return {background:style.backgroundColor,foreground:style.color,appBackground:getComputedStyle(el.querySelector('.psychology-room-panel')).backgroundColor};
    });
    assert.equal(palette.background,'rgba(0, 0, 0, 0)');
-   assert.equal(palette.foreground,'rgb(241, 245, 251)');
-   assert.equal(palette.appBackground,'rgb(13, 20, 32)');
+   assert.equal(palette.foreground,'rgb(250, 247, 243)');
+   assert.equal(palette.appBackground,'rgb(14, 14, 16)');
 
    assert.equal(await page.locator('[role="dialog"],[aria-modal],.psychology-room-close,#open-room').count(),0,'no modal or close launcher');
    assert.equal(await page.locator('main#psykorom-content').count(),1);
@@ -194,6 +203,7 @@ for(const [name,engine,options] of [
    }
    await page.locator('[data-psych-nav="academy"]').click();
    assert.equal(await page.locator('.academy-entry-actions .psyko-activity-mark svg').count(),5);
+   if(process.env.PSYKO_PRACTICE_PREVIEW)await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-academy-warm.png'});
    await openDirectory(page);
    const beforeRelationships=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    await page.locator('[data-open-relationships]').click();
@@ -1515,6 +1525,8 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-review-action] button[type="submit"]').count(),1);
      assert.equal(await form.locator('[data-practice-review-action] textarea').count(),1);
      if(capture){
+       const completePalette=await form.locator('button[type="submit"]').evaluate(el=>{const c=getComputedStyle(el);return {bg:c.backgroundColor,text:c.color};});
+       assert.deepEqual(completePalette,{bg:'rgb(182, 55, 61)',text:'rgb(255, 255, 255)'},'red finish action contrast');
        const layout=await form.locator('button[type="submit"]').evaluate(el=>({bottom:el.getBoundingClientRect().bottom,top:el.getBoundingClientRect().top,footer:document.querySelector('.psychology-room-footer').getBoundingClientRect().top}));
        assert.ok(layout.bottom<=layout.footer+1&&layout.top>=0,'completion visible at review entry');
      }
@@ -1887,11 +1899,13 @@ for(const [name,engine,options] of [
    await open();
    await page.locator('.psyko-portals [data-psyko-room="0"]').click();
    assert.equal(await page.locator('.psyko-knowledge-map [data-workspace-id]').count(),6);
+   if(process.env.PSYKO_PRACTICE_PREVIEW)await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-understand-warm.png'});
    await page.locator('[data-workspace-id="phenomena"]').click();
    assert.equal(await page.locator('[data-phenomenon-id]').count(),26);
    await open();
    await page.locator('.psyko-portals [data-psyko-room="1"]').click();
    assert.equal(await page.locator('[data-activity-id]').count(),6);
+   if(process.env.PSYKO_PRACTICE_PREVIEW)await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-explore-warm.png'});
    const before=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
    for(const id of ['workbench','relationships','tools','exercises','paths','journal']){
     await page.locator('[data-activity-id="'+id+'"]').click();
