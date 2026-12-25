@@ -5068,8 +5068,13 @@
 
     const safety='<p class="psyko-disclaimer">Faglig informasjon og frivillig refleksjon – ikke diagnostikk eller behandling. Private notater og mål lagres lokalt, ukryptert i nettleseren. Bruk kryptert sikkerhetskopi ved behov.</p>';
     const firstError = Object.keys(dataCache?.errors || {})[0];
-    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><div class="psyko-home-top"><h2>Velg rom</h2><button type="button" class="psychology-room-back" data-room-directory>Alle funksjoner</button></div><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${workspaceMark(["knowledge","relationships","inner-map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${workspaceMark("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
+    // One voluntary starting point, drawn from the existing tool catalog.
+    // This is editorial navigation, never an inference about mental health.
+    const featured = dataCache?.errors?.tools ? null : findById(dataCache?.tools || [], "tanke_fakta_v1");
+    const feature = featured ? `<section class="psyko-home-feature"><div class="psyko-home-feature-copy"><p class="psyko-home-feature-kicker">EN KORT REFLEKSJON · ${Number(featured.duration_minutes || 0)} MIN</p><h3>${escapeHtml(featured.title)}</h3><p>${escapeHtml(featured.short || "")}</p><button type="button" data-home-feature class="psyko-home-feature-start">Start refleksjon <span aria-hidden="true">→</span></button></div><div class="psyko-home-feature-art" aria-hidden="true">${workspaceMark("practice")}<i></i><i></i></div></section>` : "";
+    setContent(shell((firstError && room<0 ? catalogFailure(firstError, "", "home") : "") + (room<0?`<div class="psyko-home-v2"><div class="psyko-home-top"><h2>Hva vil du gjøre i dag?</h2><button type="button" class="psychology-room-back" data-room-directory>Alle funksjoner</button></div>${feature}<div class="psyko-home-explore-label">UTFORSK PSYKO</div><section class="psyko-portals" aria-label="Rom i Psyko">${names.map((name,i)=>`<button type="button" data-psyko-room="${i}"><span aria-hidden="true">${workspaceMark(["knowledge","relationships","inner-map"][i])}</span><strong>${name}</strong><small>${["Fenomener, teori og forskning","Øvelser og perspektiver","Dine tanker og forbindelser"][i]}</small></button>`).join("")}<button type="button" data-workspace-id="academy"><span aria-hidden="true">${workspaceMark("academy")}</span><strong>PsykoAkademiet</strong><small>${dataCache?.errors?.academy?"Ikke lastet":academyCompleted().size+" av "+(dataCache?.academyModules||[]).length+" fullført"}</small></button></section><div class="psyko-quick"><button type="button" data-workspace-id="workbench">Tankeverkstedet →</button><button type="button" data-workspace-id="tests">Frivillig innsjekk →</button></div>${safety}</div>`:`<div class="psyko-room-v2" data-theme="${room}"><button type="button" data-psyko-room="-1" class="psyko-room-back" aria-label="Tilbake til Psyko">←</button><h2>${names[room]}</h2><p>${groups[room].subtitle}</p>${room===0?`<div class="psyko-knowledge-map"><div class="psyko-knowledge-center" aria-hidden="true"><span>Ψ</span><small>PSYKOLOGI</small></div>${groups[room].items.map(renderTile).join("")}</div>`:room===1?renderActivity():renderPersonal()}${safety}</div>`)));
     document.querySelector("[data-room-directory]")?.addEventListener("click",renderFunctionDirectory);
+    document.querySelector("[data-home-feature]")?.addEventListener("click",()=>{ if(featured)renderToolDetail(featured,{type:"home"}); });
     document.querySelectorAll("[data-psyko-room]").forEach(button=>button.addEventListener("click",()=>renderRoomPreview(Number(button.dataset.psykoRoom))));
     document.querySelectorAll("[data-activity-select]").forEach(button=>button.addEventListener("click",()=>renderRoomPreview(1,Number(button.dataset.activitySelect),true)));
     if (room===1 && focusActivity) document.querySelector("[data-activity-heading]")?.focus({preventScroll:true});
@@ -5308,7 +5313,7 @@
         <p class="psyko-practice-hint">Velg det som passer. Du kan avstå fra å svare.</p>
         <div class="psyko-practice-choices" data-practice-choices></div>
       </div>
-      <div class="psyko-practice-review" data-practice-review hidden><h4 tabindex="-1">Se over refleksjonen din</h4><p>Du kan endre svarene eller legge til egne ord før du fullfører.</p><div data-practice-review-rows></div></div>
+      <div class="psyko-practice-review" data-practice-review hidden><h4 tabindex="-1">Se over refleksjonen din</h4><p>Du kan fullføre nå, eller se over og endre svarene under.</p><div class="psyko-practice-review-action" data-practice-review-action></div><div data-practice-review-rows></div></div>
       <div class="psyko-practice-actions"><button type="button" class="psychology-room-back" data-practice-previous>← Forrige</button><button type="button" class="psychology-room-back" data-practice-mode aria-pressed="false">Vis alle spørsmål</button></div>
       <p class="psyko-practice-local">Ingen svar lagres før du fullfører. Dette er frivillig refleksjon, ikke diagnostikk.</p>`;
     sheet.before(guide);
@@ -5317,6 +5322,23 @@
     const prompt = $("[data-practice-prompt]"), options = $("[data-practice-choices]");
     const position = $("[data-practice-position]"), progress = guide.querySelector("progress");
     const previous = $("[data-practice-previous]"), mode = $("[data-practice-mode]");
+    // Move the original controls, never duplicate the submit or note fields.
+    // Their original position stays intact for the optional whole-sheet mode.
+    const reviewAction = $("[data-practice-review-action]");
+    const submitSlot = document.createComment("practice-submit-position");
+    submit.before(submitSlot);
+    const noteDetails = Array.from(extras?.querySelectorAll("details") || []).find(el => el.querySelector("textarea"));
+    const noteSlot = noteDetails && document.createComment("practice-note-position");
+    if (noteSlot) noteDetails.before(noteSlot);
+    function placeReviewControls(inReview) {
+      if (inReview) {
+        if (noteDetails && noteDetails.parentNode !== reviewAction) reviewAction.append(noteDetails);
+        if (submit.parentNode !== reviewAction) reviewAction.append(submit);
+      } else {
+        if (noteSlot && noteDetails && noteDetails.parentNode !== noteSlot.parentNode) noteSlot.after(noteDetails);
+        if (submit.parentNode !== submitSlot.parentNode) submitSlot.after(submit);
+      }
+    }
     let index = 0, guided = true, editingReview = false;
     const selection = field => field.querySelector('input[type="radio"]:checked');
     const firstMissing = () => fields.findIndex(field => !selection(field));
@@ -5330,6 +5352,7 @@
       sheet.hidden = guided;
       question.hidden = !guided || index === fields.length;
       review.hidden = !guided || index !== fields.length;
+      placeReviewControls(guided && index === fields.length);
       mode.textContent = guided ? "Vis alle spørsmål" : "Veiledet øvelse";
       mode.setAttribute("aria-pressed", String(!guided));
       progress.hidden = !guided; position.hidden = !guided;
@@ -5583,7 +5606,7 @@
     const reward = tool.reward || {};
     const points = Number(reward.insight_points || 0);
     const path = context?.type === "path" ? findById(dataCache?.paths || [], context.pathId) : null;
-    const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton(context?.type === "knowledge" ? "knowledge-result" : "tools");
+    const back = path ? pathBackButton(path.id) : context?.type === "phenomenon" ? backButton("phenomenon:" + context.phenomenonId) : backButton(context?.type === "knowledge" ? "knowledge-result" : context?.type === "home" ? "home" : "tools");
     const steps = Array.isArray(tool.steps) ? tool.steps : [];
     const questions = Array.isArray(tool.reflection_questions) ? tool.reflection_questions : [];
     const priorCompletions = getToolCompletions(tool.id).length;

@@ -45,6 +45,28 @@ for(const [name,engine,options] of [
    assert.equal(await page.locator('#psychologyRoomTitle').innerText(),'Psyko');
    assert.equal(await page.title(),'Psyko');
    assert.equal(await page.locator('.psyko-portals button').count(),4);
+   const homeBefore=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort()));
+   const homeViewport=page.viewportSize();
+   for(const width of [320,390,768,1024,1440]){
+    await page.setViewportSize({width,height:homeViewport.height});
+    const homeLayout=await page.evaluate(()=>{
+     const feature=document.querySelector('[data-home-feature]'),portals=[...document.querySelectorAll('.psyko-portals button')];
+     return {noOverflow:document.documentElement.scrollWidth<=innerWidth+2,
+       targets:[feature,...portals].every(el=>el.getBoundingClientRect().height>=44&&el.getBoundingClientRect().width>=44),
+       labels:portals.every(el=>el.scrollWidth<=el.clientWidth+1),
+       featureFirst:feature.getBoundingClientRect().top<portals[0].getBoundingClientRect().top};
+    });
+    assert.deepEqual(homeLayout,{noOverflow:true,targets:true,labels:true,featureFirst:true},'home layout at '+width);
+   }
+   await page.setViewportSize(homeViewport);
+   if(process.env.PSYKO_PRACTICE_PREVIEW){await fs.mkdir('design-preview/practice',{recursive:true});await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-home.png'});}
+   await page.locator('[data-home-feature]').click();
+   assert.equal(await page.locator('#psychologyRoomToolForm h3').innerText(),'Tanke eller fakta?');
+   assert.equal(await page.locator('[data-practice-position]').innerText(),'Spørsmål 1 av 7');
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),homeBefore);
+   await page.locator('[data-psych-back="home"]').click();
+   assert.ok(await page.locator('[data-home-feature]').isVisible());
+   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),homeBefore);
    await page.locator('[data-room-directory]').click();
    assert.equal(await page.locator('.psyko-workspace-group').count(),4);
    assert.equal(await page.locator('[data-workspace-id]').count(),17);
@@ -1477,11 +1499,18 @@ for (const [name, engine, options] of [
      assert.equal(await form.locator('[data-practice-review]').isVisible(),true);
      assert.equal(await form.locator('[data-practice-review-rows] > div').count(),allGroups.length);
      assert.equal(await form.evaluate(el=>el.checkValidity()),true);
+     assert.equal(await form.locator('button[type="submit"]').count(),1);
+     assert.equal(await form.locator('[data-practice-review-action] button[type="submit"]').count(),1);
+     assert.equal(await form.locator('[data-practice-review-action] textarea').count(),1);
+     if(capture){
+       const layout=await form.locator('button[type="submit"]').evaluate(el=>({bottom:el.getBoundingClientRect().bottom,top:el.getBoundingClientRect().top,footer:document.querySelector('.psychology-room-footer').getBoundingClientRect().top}));
+       assert.ok(layout.bottom<=layout.footer+1&&layout.top>=0,'completion visible at review entry');
+     }
      if(capture) await page.screenshot({path:'design-preview/practice/'+name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()+'-review.png'});
      const selected=await groups.evaluateAll(els=>els.map(el=>el.querySelector('input:checked').value));
      // Edit from review, then cancel another edit and preserve the note.
      const testNote=item.id==='tanke_fakta_v1'?'Synthetic test note':'';
-     if(testNote){const noteDetails=form.locator('[data-practice-extras] details').filter({has:page.locator('textarea')});assert.equal(await noteDetails.count(),1);await noteDetails.locator('summary').click();await form.locator('textarea').fill(testNote);}
+     if(testNote){const noteDetails=form.locator('[data-practice-review-action] details').filter({has:page.locator('textarea')});assert.equal(await noteDetails.count(),1);await noteDetails.locator('summary').click();await form.locator('textarea').fill(testNote);}
      await form.locator('[data-practice-review-rows] button').first().click();
      const edited=form.locator('[data-practice-choices] button').last();
      const replacement=await edited.innerText();
@@ -1494,8 +1523,11 @@ for (const [name, engine, options] of [
      assert.ok(await form.locator('[data-practice-review]').isVisible(),'cancel edit returns to review');
      await form.locator('[data-practice-review-rows] button').first().click();
      await form.locator('[data-practice-mode]').click();
+     assert.equal(await form.locator('[data-practice-review-action] button[type="submit"]').count(),0);
+     assert.equal(await form.locator('[data-practice-extras] textarea').count(),1);
      await form.locator('[data-practice-mode]').click();
      assert.ok(await form.locator('[data-practice-review]').isVisible());
+     assert.equal(await form.locator('[data-practice-review-action] button[type="submit"]').count(),1);
      assert.equal(await form.locator('textarea').inputValue(),testNote);
      assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
      const countBefore=await page.evaluate(()=>JSON.parse(localStorage.getItem(window.PsychologyRoom.storageKeys.sessions)||'[]').length);
